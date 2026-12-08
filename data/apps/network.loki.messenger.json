@@ -1,0 +1,54 @@
+{
+  "appId": "network.loki.messenger",
+  "slug": "session-private-messenger",
+  "title": "Session - Private Messenger",
+  "summary": "Privacy you can trust",
+  "description": "Session is a private messaging app that keeps your conversations safe and secure.\n\nThis is a next gen private messenger, with encrypted routing protocols, end-to-end encryption, and strong metadata protection. Built on a decentralized network of user-operated servers spread all over the world, Session private messenger can’t leak or sell your data.\n\nEnjoy a private messaging app with features you love and the privacy you need.\n\n• Secure and private account: No phone number or email required to create your Account ID\n\n• Decentralized server network: Specialized network created for private messaging. No centralized storage, no data breaches\n\n• No metadata logging: Session doesn't store, track, or log your private messaging metadata\n\n• IP address protection: Device IP addresses are never exposed to the person you're talking to or the servers holding your data\n\n• Private messaging with your friends: Private, end-to-end encrypted group chats for up to 100 people\n\n• Secure attachments: Securely share voice snippets, photos, and files with Session private messenger\n\n• Free and open-source: Free to use, free from trackers, free from surveillance — just private messaging\n\nSession is stewarded by the Session Foundation, a Swiss-based foundation dedicated to advancing digital rights and innovation. Take back your messaging privacy today — download Session.\n\nWant to build from source, report a bug, or just take a look at our code? Check out Session on GitHub: https://github.com/session-foundation/session-android/",
+  "developer": "Session Foundation",
+  "developerWebsite": "https://getsession.org/",
+  "genre": "Communication",
+  "genreId": "COMMUNICATION",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/KxSYezXXvC0AYtYxE4BtVOLqrOGDwTzo5dUHSU7Ap5d4yN8sbjEdzwMjSPhzeTnCOrvYLRuW6ismgJ4vLidEZw",
+  "headerImage": "https://play-lh.googleusercontent.com/nNKrupp511t4azzJM_gsUYRiF9FPYmM8O9821BAwd6axV95lJ-vcNXaae7D-5Lx4MQSEU2qAbODsfHlXsL79",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/OHwpeaJYNyjByxm2l321d8blbzb96JkioOUm_Dce_Ne8wk8PJiK8klJ_kV90shaixi4la5Z14QpeDcHUYTKUzw",
+    "https://play-lh.googleusercontent.com/BFbRqK9FEH1wN5QZ9X8Jol3I3jIGBKEAs9xw4lEb3Brb0QV8b0nXu34H9KF2diA-NKNgv-NvvxQ8TuyZ2u_M9Rs",
+    "https://play-lh.googleusercontent.com/gZvBLTqJur_Plp4nNVY-BnUhIZ2BrIFxvwEvWLAUdOYJe05FgHTOxTNX04wBx7d6m-qYBTW_916ffJHYRg",
+    "https://play-lh.googleusercontent.com/lUpuYY2oPOfn3RZJKv-L5BvgsWcEG_v5YlWQM1OFsWweFBnPmUng7ZX1-B5faR-615OQ6KsXxzMkZYmPAFaOPQ",
+    "https://play-lh.googleusercontent.com/sK4iTUzAPT9DUnc4PMNw2OXe-02cr4aX7HnOqOyWpspWo7EOJTkxdxYCqW58QkO9limXQSSF1AkyMqsS1woi-w",
+    "https://play-lh.googleusercontent.com/uzlVHyaWpAhWHGwsAmE-2OAhwFUvnMYqrNZ77WfGMrwHeHD0q8XL50Hgy71Wl38_v3iccLD_I-vkt6GljzsLpg"
+  ],
+  "video": "https://www.youtube.com/embed/6664mpKmccA?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.6,
+  "ratings": 42056,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "1.33.9",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Feb 4, 2020",
+  "updated": "2026-11-18",
+  "recentChanges": "• Fixed an issue where notifications might not show if you hadn&#39;t opened the app for a while\n• Fixed an issue where a sent message could stay on &quot;Failed to sync&quot;, and syncing to your other devices is now retried\n• Fixed an issue where deleting a message for everyone failed for one-to-one messages older than 14 days\n• Fixed several crashes and freezes, including with Screen Lock enabled and during calls\n• Fixed group invite options not showing in landscape",
+  "playUrl": "https://play.google.com/store/apps/details?id=network.loki.messenger&hl=en&gl=us",
+  "privacyPolicy": "https://getsession.org/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "1.33.9",
+      "date": "2026-11-18",
+      "changes": "• Fixed an issue where notifications might not show if you hadn&#39;t opened the app for a while\n• Fixed an issue where a sent message could stay on &quot;Failed to sync&quot;, and syncing to your other devices is now retried\n• Fixed an issue where deleting a message for everyone failed for one-to-one messages older than 14 days\n• Fixed several crashes and freezes, including with Screen Lock enabled and during calls\n• Fixed group invite options not showing in landscape"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:31:38.288Z"
+}

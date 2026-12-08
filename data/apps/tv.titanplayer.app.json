@@ -1,0 +1,56 @@
+{
+  "appId": "tv.titanplayer.app",
+  "slug": "titan-player-iptv",
+  "title": "Titan Player - IPTV",
+  "summary": "Modern IPTV player for your personal Xtream Codes streams and M3U playlists.",
+  "description": "Titan Player is a modern media player designed for Android TV, phones, and tablets. The app lets you manage and stream your own IPTV feeds through the Xtream Codes protocol and M3U/M3U8 playlists.\n\n⚠️ Important: Titan Player provides NO content, channels, movies, or subscriptions. It is purely a player — you must use your own credentials or playlists obtained from a legitimate provider.\n\nKEY FEATURES\n* Live TV with Electronic Program Guide (EPG)\n* Video on Demand with detailed metadata (synopsis, cast, trailers)\n* TV Series with seasons and episodes management\n* Replay / Catch-up TV\n* Ultra-fast global search\n* Multi-account support (Xtream Codes + M3U)\n* Favorites and automatic playback resume\n* Built-in subtitles (OpenSubtitles)\n* DNS support\n* Interface available in 70+ languages\n\nMOBILE-SPECIFIC (phone & tablet)\n* Google Cast (Chromecast) support\n* Picture-in-Picture (PiP)\n* Pinch-to-zoom on video\n* Adaptive phone/tablet layout\n\nANDROID TV-SPECIFIC\n* Optimized D-pad navigation\n* Leanback-compatible interface\n\nPLAYBACK ENGINES\nChoose between ExoPlayer (Google) or libVLC. Supported formats: HLS, DASH, RTSP, MPEG-TS, MP4, MKV.\n\nPREMIUM (optional)\n* Cloud sync of favorites, watch progress, and category order\n* Multi-device backup and restore\n* Priority support\n\nPRIVACY\nTitan Player collects no personal data. Your credentials remain stored locally on your device (or encrypted in your Firebase account if you enable Premium sync).\n\nTitan Player is a neutral tool. Users are solely responsible for the content they choose to stream through the application.",
+  "developer": "Axel App",
+  "developerWebsite": "https://iptv-titan.com/en",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/WUouFsm9oSAwbTkkg3cXpvAP4ku7RtXTcDIyLgSlYI5x4FMWa-mBqfn0NI4vWA0rJbz8UOEt-ZTbr8sTAvqDtQ",
+  "headerImage": "https://play-lh.googleusercontent.com/6DOyPQCQLNhSpGjq-y05OR18lFFVs0Wq8Ih2AQ5gYwfnpa2397shRGFQCh6d-8YDlC6bQkL7pYielYF9u9FVvg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/h_9S-j7kqsDC7RRxdH5HLqf0kVWU-ytOXEd-j1i_WZI0GXndJGRnMg4dD6P_nxz6TD4qeyejQrTnIxm7xgMd4g",
+    "https://play-lh.googleusercontent.com/zISlW8OecusmLMu_B3TrrKs3rOUmy7SdbbjYoebqJkik54Ne4XOKWxmfN71Vk8a2RblejaHpsDblmjxCLNBp8w",
+    "https://play-lh.googleusercontent.com/3JwLbGlfFV3Lm4gxoZqKGcI08vHvQ1fX2-gRt9v8-2n5Dm_EeKiaHXcdigvrTR6irnMJ4aJB487QSsxTVNWN",
+    "https://play-lh.googleusercontent.com/9T0iaQhCKj-Q_XIqS5MRTe3EHyfPgzyFOHDkqD2UV-d0McWRlWLEYKdglI6CsMvgJ-NaLRkJilyWexkA-Jd8SA",
+    "https://play-lh.googleusercontent.com/Xn-1WRrk327jYRVeEhYMuArQNkwUw2dHIURatuUuFLdxrj-fUcgc-2PnfxIt-tiCZOkr9SW2aHo-IjH-lVYA",
+    "https://play-lh.googleusercontent.com/ALX5v3yz8A7woq3vJCRU2l26fvyH0Ac0m7LfTQVPJc7hLrgCoBkKotI0zloj1os3PKUwRiFvAb9QnoKxc5xegyk",
+    "https://play-lh.googleusercontent.com/NPemwG5AAssemlWaabjipOzmXxswTdc8mqzjsrnjF6GKugqdslqlIm0BNgVOZL1IiQzDfjLgBVBrpvo3KUYPAg",
+    "https://play-lh.googleusercontent.com/r0U5lUYSqSwEJdP5pi0ivsw2TyvRqLEmkEkdbOrhvZ-ZIZLxts41qA6DP1gfzwiyQtqqCdH_WOia_azEGUWhcak"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 786,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "5.5.3-cronos",
+  "androidVersion": "7.1",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jul 1, 2026",
+  "updated": "2026-10-30",
+  "recentChanges": "Trailers in the background on movie and series pages, full screen on Android TV\nPlaylists load up to 2× faster\n&quot;At every app launch&quot;: refresh now runs in the background, Home opens right away\nTV guide always up to date: no more finished programmes shown\n&quot;Watched&quot; and &quot;Continue w whatever the quality\nParental control: PIN to open settings\nFixes and stability impro",
+  "playUrl": "https://play.google.com/store/apps/details?id=tv.titanplayer.app&hl=en&gl=us",
+  "privacyPolicy": "https://iptv-titan.com/en/privacy",
+  "versionHistory": [
+    {
+      "version": "5.5.3-cronos",
+      "date": "2026-10-30",
+      "changes": "Trailers in the background on movie and series pages, full screen on Android TV\nPlaylists load up to 2× faster\n&quot;At every app launch&quot;: refresh now runs in the background, Home opens right away\nTV guide always up to date: no more finished programmes shown\n&quot;Watched&quot; and &quot;Continue w whatever the quality\nParental control: PIN to open settings\nFixes and stability impro"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:36.134Z"
+}

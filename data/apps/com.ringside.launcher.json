@@ -1,0 +1,56 @@
+{
+  "appId": "com.ringside.launcher",
+  "slug": "ringside-launcher",
+  "title": "Ringside Launcher",
+  "summary": "One-handed home screen launcher: your apps on rings your thumb can reach.",
+  "description": "Ringside is a free home screen launcher for Android, made for one-handed use: your apps move off the grid onto rings your thumb can reach.\n\nYour apps sit on concentric half-circles anchored to the edge of the screen. Drag a circle and it spins; let go and it settles on the nearest app. The apps you use most stay within reach of the thumb already holding the phone - no app grid, no pages to swipe through. A one-handed launcher for big phones, regular phones, tablets and foldables.\n\nA LAUNCHER BUILT FOR FOLDABLE PHONES\nRingside knows which screen you are looking at. On a foldable or flip phone, the cover screen and the inner screen each keep their own layout, theme and arrangement, and your apps stay exactly where you put them when the phone opens or closes. Turn it sideways and the layout follows. It works just as well on a regular Android phone or tablet.\n\nANIMATIONS\nFold or unfold the phone and the screen you are leaving dims while the one you are opening onto is revealed, in step with the hinge. Apply a theme and the new look sweeps out from the centre button in the shape of your circles. Lock the screen with a gesture and the circles close in around it as the display goes dark. The theme and lock animations are free; the fold animation is part of Ringside Pro.\n\nFIFTEEN HOME SCREEN THEMES\nEach theme is a whole home screen - wallpaper, circle material, centre button, clock face, panels and sound, designed to fit together. Rings of glass, wool, neon, carved stone, carbon, torn paper or flowering vine. Six themes are free; the other nine come with Ringside Pro.\n\nCUSTOMIZE YOUR HOME SCREEN\n• Three circles free, up to six with Ringside Pro - each with its own radius, spacing and icon size\n• Home screen widgets: a clock, weather, calendar, search bar, dock and a canvas you can draw on - move, resize and restyle each one\n• Android widgets, placed and sized for each screen, and widget stacks you swipe through\n• Icon packs in Nova and ADW format, themed icons, or each app's own artwork\n• Folders, hidden apps and notification badges\n• Your own wallpaper - a photo, a video or a GIF - framed with the real launcher drawn over it so nothing important ends up behind an icon\n• Gestures you choose: open the app drawer, open settings, or double tap to turn the screen off\n• Available in thirteen languages\n\nTHE APP DRAWER\nEvery installed app on a curved grid you can pinch to resize. Slide your thumb along the edge and the alphabet fans out beside it, so any letter is one gesture away, however many apps you have. Search, hide apps or group them into folders.\n\nRINGSIDE PRO\nOne optional in-app purchase. No subscription, no account. Pro adds nine more themes with the materials, lamps, panels and clock faces they are made of, three more circles, the fold animation on foldable phones, and a shared canvas that two phones can draw on together.\n\nEverything else is free: every layout setting, widgets, icon packs, gestures, the wallpaper editor, the canvas, the theme and lock animations, and six complete themes.\n\nPRIVACY\nNo accounts, no ads, no analytics SDK and no advertising ID. Only two optional features send anything off your phone, and both are off until you turn them on:\n• Weather sends your approximate location to Open-Meteo to get a forecast\n• The shared canvas relays your drawing to the other phone you are drawing with\nEverything else - your layout, your settings and the events on your calendar card - is used on your phone and stays there.\n\nACCESSIBILITY SERVICE\nRingside uses Android's AccessibilityService API for one feature only: turning the screen off when you use a gesture you set to \"Turn screen off\", such as a double tap on the home screen. Android gives apps no other way to do this. It is optional and off until you agree to it in the app and switch on \"Ringside screen lock\" in Android's Accessibility settings. The service collects, reads, stores and shares no data: it cannot see what is on your screen, what you type or what you tap.",
+  "developer": "Shum Software",
+  "developerWebsite": "https://shumsoftware.com/#/products/ringside",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/itFgPSQQLxDn793FdW7YA-b7PuFplDxcP2SadDkmWRHhEOyVrLOpK2oi7r95pp31Leed5RsqboEHYTcBPAI3pw",
+  "headerImage": "https://play-lh.googleusercontent.com/AkNV71m3DTE7unEabzrTIdBDx2g3yAM-INr_mb7jzxS2snXXdlEBZCXtrjwgkn_csqMVvVeFtc8h1mNenymE",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/vZqVOZjTtEUZCyRpQMsWIloLRf4zn-QEqgliDGo7nG8J03UrzJ8MsPpHyrV58FJOKSojRZJecumRDElV9K2pnxs",
+    "https://play-lh.googleusercontent.com/OVz5aBXe5biH3ZZqDDFLA5pxDdcmuy8B2smzM63C9ICedZVZEV_PrqpwcQffqgDXWb6lDWBw9N1X1SOJYseU7w",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbmrr2c-ziXj3QMqZhEJ5cjfQz0iPfE3Zt8pkX7nBptUahObW-YWW6EYkDVmoUQwgVOn_WCala2DfVf5KzsmucryZikhTE",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZqL7GzT3ToT-RaMuoiEojs1wwDw7GJ4Dv1_qt9TCf56KEWIuoXrKQXvYlpWQNGuvPMxNv-tVaienzh49iUdDuZWB2gOKk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZRJrnKvzrcTHFBalLpO1fRwxvdzIYOUNJVwUWkpT5j67X_nDpx6FSD124CoeOt34yDFhTSxfnXZmkfT6avBMarSEI847_U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaLpaypLp3g4g5Sp3ome3Elgmm67L9uRKCxSjAk5WZF_8w4IvdZ6ghdFHf9As-A1Q6J-6ykwrS03PmApimkhCHrgIF58Q",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZwE-OddW-xxganxLGFsUU20BjXoXRcsJp5hvleb2BynH6MaQlH5AdObnsF_B3yi5LO39EYTxsUyyaI3P6rLjm-MxZN-D0",
+    "https://play-lh.googleusercontent.com/isrh4MvznkFGdMP2P6bzdU154UygasKl11AMM3UULwhpJjvTNIZxeFf-_x5Jc7pvv55ax6ejscH4HbsW5NfJ2sg"
+  ],
+  "video": "https://www.youtube.com/embed/kyHnv52L17o?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.8,
+  "ratings": 450,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "2.10.0",
+  "androidVersion": "12",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Oct 6, 2026",
+  "updated": "2026-12-07",
+  "recentChanges": "New in 2.10.0:\n• Smart rings: your circles can show the music playing, the battery and the apps with notifications waiting\n• Paper: a new fold animation that turns the screen like a book page (Pro)\n• Waves: a new edge lighting style for notifications (Pro)\n• Widget opacity, Lock layout, and circles on the first screen only\n• Mechanica fits phones, the cover screen and landscape better\n• Smoother animations, less battery, fewer freezes",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.ringside.launcher&hl=en&gl=us",
+  "privacyPolicy": "https://shumsoftware.com/#/products/ringside/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "2.10.0",
+      "date": "2026-12-07",
+      "changes": "New in 2.10.0:\n• Smart rings: your circles can show the music playing, the battery and the apps with notifications waiting\n• Paper: a new fold animation that turns the screen like a book page (Pro)\n• Waves: a new edge lighting style for notifications (Pro)\n• Widget opacity, Lock layout, and circles on the first screen only\n• Mechanica fits phones, the cover screen and landscape better\n• Smoother animations, less battery, fewer freezes"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:48:19.036Z"
+}

@@ -1,0 +1,56 @@
+{
+  "appId": "eu.thedarken.sdm",
+  "slug": "sd-maid-1-system-cleaner",
+  "title": "SD Maid 1 - System Cleaner",
+  "summary": "A maid for your Android, to keep it clean &amp; tidy.",
+  "description": "SD Maid will help you keep your device clean and tidy!\nIt offers a collection of tools to manage apps and files.\n\nNobody is perfect and neither is Android.\nApps you have already removed leave something behind.\nLogs, crash reports and other files you don't really want are constantly being created.\nYour storage is collecting files and directories you don't recognize.\nLet’s not go on here... Let SD Maid help you!\n\nSD Maid allows you to:\n• Browse your whole device and manipulate files through a full-fledged file explorer.\n• Remove superfluous files from your system.\n• Manage installed user and system apps.\n• Detect files formerly belonging to uninstalled apps.\n• Search for files by name, content or date.\n• Obtain a detailed overview of your devices storage.\n• Optimize databases.\n• Do actual app cleaning and remove expendable files, which supersedes what others may call 'cache cleaning'.\n• Detect duplicate pictures, music or documents, independent of name or location.\n• Run tools automatically on a schedule or via widgets.\n\nSD Maid has optional features that utilize the AccessibilityService API to automate tedious actions.\nUsing the AccessibilityService API, SD Maid can click buttons for you to perform operations on multiple apps, e.g. deleting caches or force stopping apps.\nSD Maid does not use the AccessibilityService API to collect information.\n\nStill have questions? Just mail me!",
+  "developer": "darken",
+  "developerWebsite": "https://sdmaid.darken.eu/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/hCO0dtqMxIJXdcMfaWEIxFeo_TI6DJLBtjcpLsIgT5zDMchE2T2qmHuzWuFqdoOqLpKav5rr7ioyWdoGKp7Fcz8",
+  "headerImage": "https://play-lh.googleusercontent.com/gX63EJyVK8c3jICunzjuKhpLUT8HRI9Budo_td1VBd1cL7MnAlll7u7rreyY6YSxvgunDC64TCUYj7z5jNmiUA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/FkawZwqlQMklhCAanzxYfqtEVNnEYyq4z0AXlH78NY-P0V62X1ZRKpkNQslWQOFGa64aiJngudVeZH6Bmnkl",
+    "https://play-lh.googleusercontent.com/28K-xErS6QxEbpI7XLbc90r6k4C94KsCiKrCgUU2XLXzHwVZ4olqztx8wohqTMs-9IjEv6-HCiRQfgSGHOelcM0",
+    "https://play-lh.googleusercontent.com/Vcj4uxkEBLyU5NK13u3YoVLLSTgHrtMu_MjB0gIVIXgM-l4MRIL3_FQZ3vKmQ-hPGz-nYcFxErkmkGIRYbJzAg",
+    "https://play-lh.googleusercontent.com/21r6ufmMxNwbNYoPLa-L8Bx3B90XQT_PtOocf2varOEaZbr1BEhfBIwa9CYNMLLa118O0cGgGcIuxOmLogbzBg",
+    "https://play-lh.googleusercontent.com/ZuJ4UYJL6255akneuQFLaxXgEiyKA4gd5cQZjmmVT8AWi1xDwXgyoVTK3Pjkzu_6cekUEbVUc7NblglThXNGew",
+    "https://play-lh.googleusercontent.com/8omvkUjbiGzqLGCFXACvvt3cSS25eMWqwFAoYukDy3_9MjqYQ9DnmhcbT6PvDQCBhj_yeEcvSYyzl4wJ86nj-w",
+    "https://play-lh.googleusercontent.com/d6B6pLkIrcu9VcfszF_u3Pu_AobnpwO_es9QZqTfEGE0XdwtpZY_7UVNSU5QHEp7lvIxhG2JVbWhZ4Amn9nuRA",
+    "https://play-lh.googleusercontent.com/wkuqvxlW-twt8B53J0OPa8mux4Ro5vRNLhmjqAtgbiUJUq9AAgMoiL04R2jp0r8iXC5Q15jwUvXaAU4TUoZdog"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 283507,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Apr 4, 2011",
+  "updated": "2023-12-23",
+  "recentChanges": "v5.6.3\n• Prevent issues rooted Android 14+ devices",
+  "playUrl": "https://play.google.com/store/apps/details?id=eu.thedarken.sdm&hl=en&gl=us",
+  "privacyPolicy": "http://sdmaid.darken.eu/privacy",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2023-12-23",
+      "changes": "v5.6.3\n• Prevent issues rooted Android 14+ devices"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:47:53.737Z"
+}

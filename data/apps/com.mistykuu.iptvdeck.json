@@ -1,0 +1,56 @@
+{
+  "appId": "com.mistykuu.iptvdeck",
+  "slug": "iptv-deck-player-tv-guide",
+  "title": "IPTV Deck: Player & TV Guide",
+  "summary": "IPTV player for M3U, Xtream, MAC, Jellyfin &amp; Plex: live TV, movies, series, EPG",
+  "description": "IPTV Deck is an IPTV player that turns your own playlist into a proper TV experience. Bring an Xtream Codes account, an M3U link or a file from your device — everything else is handled: a full programme guide, catch-up, favourites, offline downloads, and playback that stays smooth on playlists with over 100,000 channels. It also connects to your own Jellyfin, Emby or Plex media server.\n\nHIGHLIGHTS\n• Profiles — everyone in the house gets their own favourites, history and watchlist, with a kids profile and a PIN\n• Live sync — start on your phone, finish somewhere else; playlists, favourites, watchlist and your exact position follow you\n• End-to-end encryption — your provider passwords never sit readable in the cloud\n• Multiview — up to nine channels at once, side by side or stacked\n• Send to TV — pick something on your phone and it starts playing on a television running IPTV Deck\n• Picture in Picture and lock screen controls\n• MAC portals — add a Stalker or Ministra portal next to Xtream Codes and M3U\n• Jellyfin, Emby and Plex — add your own media server next to your playlists: its films and series with posters and episodes, watched status and resume position kept in sync, and the Live TV of Jellyfin and Emby\n• Remembered tracks — subtitles and audio stay as you chose them for every film and episode, on all your devices\n• Genres — browse your films and series by genre (with a TMDB account)\n• Recording — record live programmes, also in the background and on a schedule\n• Live TV buffer — pause and rewind live channels\n\nPLAYLISTS\n• Xtream Codes, M3U link, or a local file\n• Several playlists with a quick switcher\n• 100,000+ channels without lag — the catalogue lives in a local database\n• Automatic refresh every 6, 12 or 24 hours, Wi-Fi-only option, refresh on demand\n• Per-playlist User-Agent and alternative provider hosts\n\nLIVE TV\n• Now and next on every channel, with a progress bar\n• Categories, your own groups, hidden channels, PIN-locked categories\n• Favourites in the order you choose\n• 4K and HD filters, jump to a letter, instant search\n• Channel versions (HD / FHD / 4K) detected and grouped automatically\n\nSPORTS\n• Today's games from the teams and leagues you follow, with live scores\n• The channel showing the match, found in your own playlist and guide\n• Kick-off reminders, goal alerts and a hide-scores mode against spoilers\n\nTV GUIDE\n• Full grid with logos, reaching back as far as your provider's catch-up allows\n• Tap a programme that already aired to watch it from catch-up; tap a future one to set a reminder\n• Several XMLTV sources, automatic channel matching, time offset\n• Reminders arrive even when the app is closed\n\nMOVIES & SERIES\n• Posters, metadata, resume bars, watched episodes\n• Sort by date added, name, year or rating\n• Watchlist and Continue watching\n• Offline downloads — whole films or single episodes\n\nPLAYER\n• Plays what other apps choke on, HEVC and AC-3 included\n• Subtitles from OpenSubtitles, matched to the title, with adjustable size\n• Edge gestures for brightness and volume, double-tap to skip, pinch to zoom\n• Sleep timer, background audio, autoplay next episode\n• Catch-up playback with \"go live\" and \"from the start\"\n\nCHROMECAST\n• Cast anything and pick audio and subtitle tracks from your phone\n\nPRIVACY & PARENTAL CONTROL\n• App lock with a PIN and PIN-locked categories\n• Selective sync — you decide which data ever leaves the device\n• Backup and restore to a file\n\nIPTV Deck does not include, provide or sell any channels, films or subscriptions, and contains no content of its own. You need your own playlist from your provider.",
+  "developer": "MistyK",
+  "developerWebsite": "https://iptv-deck.com/",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/MslFGPfkSeTTHrRG02qFaXGXNVAZl2_CL_nsc8x7vCiwOfQA85_murFpJQG31zok35DDKvfyAGygLJCYA2TCJw",
+  "headerImage": "https://play-lh.googleusercontent.com/lnQehK0-4cwx5frTHTx9Cb6Io_rPFBA0lvGMauT5lOyE9Q0jXLEj2SseoEhz4UPcxiVLvC_BspycGBPvmrDWyA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/cLXVtYoSGyh5f4IWiu0c9ACSErPbLbMay86FZq0E5YJdu0cSpcTXt4an7Sh-I4W1QO_dYki865n_5clnvpuTtA",
+    "https://play-lh.googleusercontent.com/Gw31f-FOjXgJDk6ruOnoyzlhkCciqbtJlEQPNtK2FMPVOEM5uJH-KD5H6BcRrVSIsGJeSTFJUBTRzNONZ6q0JTE",
+    "https://play-lh.googleusercontent.com/mJ0HB_AyNcoi7qslg_q-H9K-8mWvfELZIfGo2re_ZnDIavklAt9gEJumDlmb6-Bnx29WSEYgfSrfZ7u8-SNb",
+    "https://play-lh.googleusercontent.com/NhEyi-EX7ODEL4lgsT1ENpJrY2gth883O_m7qVmUPUdqzZc7PseS0ILgSOlSmsNfpOnEP9_rVwcsoefW4s2n0A",
+    "https://play-lh.googleusercontent.com/XqyRhj_geibRjPqgUlG4gfGFEHwREU4YG6M4hudlb4d58c1SfrIlxj53gufFJciyeLi35SmKIMjWWPF0dpbKVJ0",
+    "https://play-lh.googleusercontent.com/CRb9mPL6s46zL4uWsaaNMVmH0-qIZyMcdmVS59yY8kSl226AdaD17f1wN-wf3-FCc0Q6iEJQEc0Wwj2tvgha2-k",
+    "https://play-lh.googleusercontent.com/-OuRvnwsj-reirFIJcrwZknQZYSGqPceGrnC0zOjnhN8rrT5dwHTTgWwm6e0Jrjc9C2HDDNmREDg2WydulQe",
+    "https://play-lh.googleusercontent.com/N5_0zELJIOY5S3tigfR3sUZBom8GQn41uOMCd-MTHEkuR0IyeSoHY5kMLVb0-l5QheX4C-NnaRnHniFIiYM34g"
+  ],
+  "video": "https://www.youtube.com/embed/EClqXqLDkqs?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.8,
+  "ratings": 169,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.11.0",
+  "androidVersion": "8.0",
+  "contentRating": "Teen",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jul 6, 2026",
+  "updated": "2026-12-05",
+  "recentChanges": "• Movies &amp; Series: a new Rows layout shows Continue watching, Recently added, popular titles, your groups and genres as rows.\n• Multiview: a film or an episode can play beside your channels, and One big, two small is a new layout for three channels.\n• Home: a Tonight row shows what your favorite channels have on at prime time, and a Recordings row lists your finished recordings.\n• The app now speaks Swedish: pick Svenska under Settings, Language.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.mistykuu.iptvdeck&hl=en&gl=us",
+  "privacyPolicy": "https://zssoftware.eu/en/iptv-deck/terms-of-service",
+  "versionHistory": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-05",
+      "changes": "• Movies &amp; Series: a new Rows layout shows Continue watching, Recently added, popular titles, your groups and genres as rows.\n• Multiview: a film or an episode can play beside your channels, and One big, two small is a new layout for three channels.\n• Home: a Tonight row shows what your favorite channels have on at prime time, and a Recordings row lists your finished recordings.\n• The app now speaks Swedish: pick Svenska under Settings, Language."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:39.419Z"
+}

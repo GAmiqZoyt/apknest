@@ -1,0 +1,57 @@
+{
+  "appId": "org.courville.nova",
+  "slug": "nova-video-player",
+  "title": "NOVA Video Player",
+  "summary": "Video player for local/network content with subtitle/metadata download support",
+  "description": "Nova is an opeN sOurce Video plAyer designed for tablets, phones and AndroidTV devices.available at https://github.com/nova-video-player/aos-AVP\n\nUniversal player:  \n- Play videos from your computer, server (FTP, SFTP, WebDAV), NAS (SMB, UPnP)\n- Play videos from external USB storage \n- Videos from all sources integrated in a unified multimedia collection\n- Automatic online retrieval of movie and TV show descriptions with posters and backdrops\n- Integrated subtitle download\n\nBest player:\n- Hardware accelerated video decoding for most devices and video formats\n- Multi-audio tracks and mutli-subtitles support\n- Supported file formats: MKV, MP4, AVI, WMV, FLV, etc.\n- Supported subtitle file types: SRT, SUB, ASS, SMI, etc.\n\nTV friendly:\n- Dedicated “leanback” user interface for Android TV\n- AC3/DTS passthrough (HDMI or S/PDIF) on supported hardware\n- 3D support with side-by-side and top-bottom formats playback for 3D TVs\n- Audio Boost mode to increase the volume level\n- Night Mode to dynamically adjust the volume level\n\nBrowse the way you want:\n- Instant access to recently added and recently played videos\n- Browse movies by name, genre, year, duration, rating\n- Browse TV shows by seasons\n- Folder browsing supported\n\nAnd even more: \n- Multi-device network video resume\n- NFO metadata processing for descriptions and posters\n- Scheduled rescan of your network content (Leanback UI only)\n- Private mode: temporarily disable playback history recording\n- Manually adjust subtitles synchronization\n- Manually adjust audio/video synchronization\n- Track what your collection and what you have watched via Trakt\n\nPlease note that for the application to display and play content, you need to have local video files on your device or add some by indexing network shares.\n\nIn case you have an issue or a request about this app, please check our Reddit support community at this address: https://www.reddit.com/r/NovaVideoPlayer\n\nIf you experience any issue with video hardware decoding you can force software decoding in the application preferences.\n\nYou are welcome to contribute to the translation of the application at https://crowdin.com/project/nova-video-player\n\nNOVA stands for opeN sOurce Video plAyer.",
+  "developer": "Courville Software",
+  "developerWebsite": "http://www.courville.org",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps",
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/dtqGMIWVGXM29O-ZOWY_0XwjWe2ZGMdx-xTORutfslMwAvChAWaQQ3M_T0knUEu7-S0gPHnXzPHrV5Eei27C4Q",
+  "headerImage": "https://play-lh.googleusercontent.com/1dk6Ky4bF1uvaJurvESv7p5N3eZ-5tS_20AWb-viY2S5kioT5eSxaj0WHBbIU2hBehgTvGQPotv0OegB9ircdO0",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/NOLfOcRlb825cWpzm75azSLmuwXMLH11FUVuv02B6JUWXT8ruD9TfEOskO_8v7afIXDPzd59hF8Hnba7u97W",
+    "https://play-lh.googleusercontent.com/zZ-Aq9B1dJEMXpVTFhC0jqAZmmM8ttoC98fFYBQ-S_5zJVvcX5v95kdy02nw8KdJjUMiqEMGaxcdt4QnBzLliw",
+    "https://play-lh.googleusercontent.com/sZhEc-FlRcpib7An-kzWtsWhO60qmK9Z2hiRwbcC05Np86wOburIwAKT3NpCClMQRu1ZHZNX2nGMP8jVc4uW",
+    "https://play-lh.googleusercontent.com/X9YbovvXxer0v1WjiZ-wlkLatHshaqqTs3FMVcMNqvG3CvINXJuu84ZNwboX0G2Ec8IhpA6W20TSED_cewlt",
+    "https://play-lh.googleusercontent.com/cuBwUrT6DMBhVmqLcnbV9eHAXqdAoD3PQhulfSWR5Iih_FQOJ2in1qThkS9qauYNA_MFypxoIzJ_qiCDu8LO8g",
+    "https://play-lh.googleusercontent.com/V3E0hZYdkWpDKe_zCYH9R4Cfod99xchYaodfkDT_Me9qiKBtZLl7apTjv5F7NH2xDbItlVCFZUUO2qgSidBeog",
+    "https://play-lh.googleusercontent.com/HnTW_QgcV4W40m9GuEKKicZwUrFfZNzxIiDiS1X3Rf1E727TXBgMqvL4ZOIsj8glGdmqWOsV7uJx8-IIE1ksVg",
+    "https://play-lh.googleusercontent.com/FZftByEPtBoE9Hn8VfuM9v8A1Fmde-LRNXFAUQCOR1ozcQy3QXp2ALjmALEKU0iCqKipbZsVizDUggdWx_QD"
+  ],
+  "video": "",
+  "score": 4.3,
+  "ratings": 13862,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "6.4.72-20260924.2228",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Aug 19, 2018",
+  "updated": "2026-09-24",
+  "recentChanges": "- ffmpeg 9.0.1 upstep\n- fix jcifs-ng SMB preventing video playback\n- Add provisional video end time on OSD\n- Intro/outro auto-skip feature in player menu\n- Fix locale issues with SMB credentials and host navigation\n- Add option to ignoring leading articles in alphabetical title sorting\n- Fix Trakt resume position conflict handling\n- Restore SAMBA SMBv1 server compatibility by protocol level detection\n- Smarter TV show and movie media scraping\n- Many stability enhancement",
+  "playUrl": "https://play.google.com/store/apps/details?id=org.courville.nova&hl=en&gl=us",
+  "privacyPolicy": "https://home.courville.org/nova_video_player-faq/privacy_policy.html",
+  "versionHistory": [
+    {
+      "version": "6.4.72-20260924.2228",
+      "date": "2026-09-24",
+      "changes": "- ffmpeg 9.0.1 upstep\n- fix jcifs-ng SMB preventing video playback\n- Add provisional video end time on OSD\n- Intro/outro auto-skip feature in player menu\n- Fix locale issues with SMB credentials and host navigation\n- Add option to ignoring leading articles in alphabetical title sorting\n- Fix Trakt resume position conflict handling\n- Restore SAMBA SMBv1 server compatibility by protocol level detection\n- Smarter TV show and movie media scraping\n- Many stability enhancement"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:23:11.529Z"
+}

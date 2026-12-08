@@ -1,0 +1,144 @@
+{
+  "appId": "com.sec.android.app.shealth",
+  "slug": "samsung-health",
+  "title": "Samsung Health",
+  "summary": "Lifestyle companion to track your fitness, weight, diet, food &amp; sleep.",
+  "description": "Start healthy habits for yourself with Samsung Health.\n\nSamsung Health has various features to help you manage your health. As the app allows you to automatically record many activities, creating a healthy lifestyle is easier and simpler than ever.\n\nCheck various health records on the home screen. Easily add and edit the items that you want to manage such as daily steps and activity time.\n\nRecord and manage your fitness activities, such as running, cycling, swimming, etc. Also, Galaxy Watch wearables user can now exercise more effectively through Life Fitness, Technogym and Corehealth.\n\nCreate healthy eating habits by recording your daily meals and snacks with Samsung Health.\n\nWork hard and always maintain your best condition with Samsung Health. Set goals that work for your own level, and keep track of your daily condition including your activity amount, workout intensity, heart rate, stress, oxygen level in the blood, etc.\n\nMonitor your sleep patterns in more detail with Galaxy Watch. Make your mornings more refreshing by improving the quality of your sleep through sleep levels and sleep scores.\n\nChallenge yourself against your friends and family to become healthier in a more fun and interactive way with Samsung Health Together.\n\nSamsung Health has prepared videos of expert coaches who will teach you new fitness programs including stretching, weight loss, and more.\n\nDiscover meditation tools on Mindfulness that will help you relieve stress throughout your day. (Some contents are only available through an optional paid subscription. Content is available in English, German, Spanish, French, Portuguese and Korean.)\n\nCycle tracking offers helpful support in menstrual cycle tracking, related symptom management and personalized insights and contents through your partner, Natural Cycles.\n\nSamsung Health protects your private health data securely. All Samsung Galaxy models released after August 2016, Knox enabled Samsung Health service will be available. Please note that Knox enabled Samsung Health service will not be available from rooted mobile.\n\nTablets and some mobile devices are not supported, and detailed features may vary depending on the user’s country of residence, region, network carrier, model of the device, etc.\n\nRequires Android 10.0 or later. Supports over 70 languages, including English, French, and Chinese. An English language version is available for the rest of the world.\n\nPlease note that Samsung Health is intended for fitness and wellness purposes only and is not intended for use in the diagnosis of disease or other conditions, or in the cure, mitigation, treatment, or prevention of disease.\n\nThe following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.\n\nOptional permissions\n- Location : Used to collect your location data using the trackers(exercises & steps), Used to display a route map for exercise, and to display the weather during exercise\n- Body Sensors : Used to measure heart rate, oxygen saturation, and stress (HR&Stress : Galaxy S5~Galaxy S10 / SpO2 : Galaxy Note4~Galaxy S10)\n- Photos and videos(storage) : You can import/export your exercise data, save exercise photos, save/load food photos\n- Contacts : Used to check if you are logged into your Samsung account, and to create a friend list for Together\n- Camera : Used to scan QR codes when you add friends using the Together, and to take photos of foods, and to recognize numbers on a blood glucose meter&blood pressure monitor(Available in some countries only)\n- Physical activity : Used to count your steps and to detect workouts\n- Microphone : Used to record audio for snore detection\n- Nearby devices : Used to scan for and connect to nearby devices, including Galaxy Watches and other accessories\n- Notifications : Used to provide you with timely information\n- Phone : Used to confirm your phone number for Together.",
+  "developer": "Samsung Electronics Co.,  Ltd.",
+  "developerWebsite": "https://www.samsung.com/global/galaxy/apps/samsung-health/",
+  "genre": "Health & Fitness",
+  "genreId": "HEALTH_AND_FITNESS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/OS7TGfRDIg8sbKxzYpsAr6fcg8vWPBV6Wx85alc0EQivKZY4I6VQuFRNaFSyi07ZydngVcxFkmVUUkr32khBVg",
+  "headerImage": "https://play-lh.googleusercontent.com/tdUvGQYrsCaDvwygwQE9A-TGQtATftZIzUNyyOfJr3aXJdkq9RWc9oIPsO4jMd-U37UlocVaa9P6JNbZFpxLMKA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/WDY-GtM0WR-TPQWMvYMXaq0dV8WkqLpm3qJGevRMVDIknEpsCuMAErJAR_pwjmvNHt7iyKA9ghIF1wq1AY_ElLQ",
+    "https://play-lh.googleusercontent.com/WLIunt-mfh4aZ0kxpkp920daGhW63CTX81Mgw_F-dH2K8NMNDsOYpHTTCxybgn7Ot6JuyiNxE9MUDw4v4CYekA",
+    "https://play-lh.googleusercontent.com/iUNH0RMVd_mpumHB1qsgRr7DncDfPx4XlNgm8vlyAutWIuiLTEE3DN9rIloXV29bLkHNLqPo8KdpBfOdZH-hZg",
+    "https://play-lh.googleusercontent.com/2rkdkI2Nw3iKMZoSf6MrvGOy0Z_FWQbuyvMGnhv5njIxjtcSnbbtFggWgBYyMYrWcMiVE1CXMhW5uRqVjFWgnRE",
+    "https://play-lh.googleusercontent.com/xBrBevYpvcLT8HlKZIEcKOpWL-5QLc9c8yfeKNSGu7F_52c8t2LoE0GTtOhxJawheBjBbzu9pRTsuyeTdd1B",
+    "https://play-lh.googleusercontent.com/3nOC0qy-hSiOFrfgxsLYCHlHEl2OLaQJuOx9hOEr4N2BUdTNKH9S68LBEDdHQ_jIGa3pSBajZKvf5ALSe4l11A"
+  ],
+  "video": "",
+  "score": 3.1,
+  "ratings": 1585541,
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Apr 7, 2015",
+  "updated": "2026-11-24",
+  "recentChanges": "• Track vitals to catch changes\nMonitor your sleep vitals to understand your health and get notified of meaningful changes.\n• Track daily cardio load\nSee how your workouts and daily movement impact your heart — know when to push and when to rest. Your target load adjusts based on your recent activity.\n• Your hub for heart health\nTrack metrics and lifestyle factors that affect your heart. Get a daily score from sleep, exercise, BMI, and vascular load to understand your heart health.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.sec.android.app.shealth&hl=en&gl=us",
+  "privacyPolicy": "https://www.samsunghealth.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-11-24",
+      "changes": "• Track vitals to catch changes\nMonitor your sleep vitals to understand your health and get notified of meaningful changes.\n• Track daily cardio load\nSee how your workouts and daily movement impact your heart — know when to push and when to rest. Your target load adjusts based on your recent activity.\n• Your hub for heart health\nTrack metrics and lifestyle factors that affect your heart. Get a daily score from sleep, exercise, BMI, and vascular load to understand your heart health."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download Samsung Health APK for Free | Manage Fitness",
+    "metaDescription": "Download the official Samsung Health APK. Monitor your fitness, nutrition, sleep, and heart health with this comprehensive activity tracker app.",
+    "intro": [
+      "Samsung Health is a comprehensive fitness and wellness tool designed to help you build and maintain healthy habits. It is suitable for anyone looking to track their daily activities, nutrition, and overall physical condition in one convenient place.",
+      "What sets this app apart is its ability to centralize your wellness data. By connecting with wearable devices or using your phone's built-in sensors, it offers a deep look into your exercise intensity, sleep patterns, and heart health, making it easier to reach your personal fitness goals."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Activity Monitoring",
+        "text": "Automatically log your daily steps, active minutes, and various workout types like running, swimming, or cycling."
+      },
+      {
+        "title": "Nutritional Guidance",
+        "text": "Keep tabs on your daily food and snack intake to help you maintain a balanced diet and reach your nutritional targets."
+      },
+      {
+        "title": "Sleep and Heart Health",
+        "text": "Track your sleep patterns to understand your rest quality and monitor metrics like heart rate and stress levels for a better overview of your health."
+      },
+      {
+        "title": "Fitness Challenges",
+        "text": "Use the Together feature to set up fun, interactive health goals and compete with your friends and family."
+      },
+      {
+        "title": "Guided Programs",
+        "text": "Access professional video tutorials that cover a range of fitness activities, including weight loss programs and stretching routines."
+      },
+      {
+        "title": "Mindfulness Tools",
+        "text": "Improve your daily well-being with meditation features designed to help you manage stress and stay balanced."
+      }
+    ],
+    "benefits": [
+      "Easily view all your health data on a single dashboard.",
+      "Stay motivated by comparing your progress with friends.",
+      "Get personalized insights based on your recent activity levels.",
+      "Keep your health records private and secure."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Activity Tracking",
+        "text": "Wear your device throughout the day to count steps and ensure you are meeting your daily movement goals."
+      },
+      {
+        "title": "Workout Planning",
+        "text": "Log specific exercise sessions to see how your workout intensity and cardio load impact your heart health over time."
+      },
+      {
+        "title": "Sleep Improvement",
+        "text": "Review your nightly sleep stages to identify habits that help you wake up feeling more refreshed."
+      }
+    ],
+    "pros": [
+      "Comprehensive all-in-one health tracking",
+      "Clean and user-friendly interface",
+      "No ads or in-app purchase requirements",
+      "Supports a wide range of languages"
+    ],
+    "cons": [
+      "Some features require specific wearable hardware",
+      "Not compatible with all tablets or older devices",
+      "Does not work on rooted mobile devices"
+    ],
+    "whatsNew": "The app now includes enhanced sleep vital tracking, daily cardio load monitoring, and a heart health hub to help you better understand how your activities affect your heart.",
+    "faqs": [
+      {
+        "q": "Is Samsung Health free to use?",
+        "a": "Yes, Samsung Health is completely free to download and use with no hidden in-app purchases or ads."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, the app is developed by Samsung and secures your private health data using Knox security, provided your device is not rooted."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "It requires Android 10.0 or later and is not compatible with all tablets or some older hardware configurations."
+      },
+      {
+        "q": "Can I use it to diagnose diseases?",
+        "a": "No, Samsung Health is for fitness and wellness purposes only and is not intended for the diagnosis, cure, or treatment of any medical condition."
+      },
+      {
+        "q": "Does it support wearable devices?",
+        "a": "Yes, the app connects seamlessly with devices like the Galaxy Watch to provide more detailed tracking of sleep and exercise metrics."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-08T11:01:53.067Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:49:06.900Z"
+}

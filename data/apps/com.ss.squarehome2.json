@@ -1,0 +1,55 @@
+{
+  "appId": "com.ss.squarehome2",
+  "slug": "square-home-launcher-tile-ui",
+  "title": "Square Home Launcher - Tile UI",
+  "summary": "A clean, fast, and intuitive tile-layout launcher for all modern devices.",
+  "description": "* This app uses the Device Administrator permission.\nIf Android version is lower than 9.0, you should allow the permission to make the \"screen lock\" launcher action work.\n\n* This app uses Accessibility service API for the following Launcher actions only if necessary:\n - Expand notifications\n - Expand quick settings\n - Open recent apps\n - Screen lock\n - Power dialog\n\n\nSquare Home is the ultimate launcher featuring a clean, modern tile layout. Designed for phones, tablets, TV boxes, and especially foldable devices, it offers a user experience that is simple, beautiful, and incredibly powerful.\n\nKey Features:\n* Foldable Screen Support: Perfectly adapts to foldable displays, offering a seamless experience on devices like the Galaxy Z Fold series.\n* Vertical & Horizontal Scrolling: Effortlessly scroll vertically within pages and horizontally between pages.\n* Smart Tile Interface: Experience a dynamic, grid-based tile UI with full tablet and large-screen support.\n* Stunning Tile Effects: Customize your home screen with beautiful tile animations and visual effects, including the new Liquid Glass option that dynamically reacts to tile movement, device motion (accelerometer), and your touch.\n* Live Notifications: View notifications and unread counts directly on your tiles.\n* Smart App Drawer: Automatically sorts your apps based on usage patterns, putting your favorites first.\n* Quick Contacts Access: Reach your important contacts instantly right from your tiles.\n* Limitless Customization: Personalize every aspect of your launcher with extensive layout and styling options.\n\nKeywords: Launcher, Tile Layout, Tile Interface, Foldable Launcher, Custom Launcher, Home Screen, Grid UI, Liquid Glass",
+  "developer": "Total_Apps",
+  "developerWebsite": "https://squarehome2.blogspot.com/",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv",
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/gE79tRpYzXP1TynuYVmq2D8lV6zVXtvJT5cZwNCddFmQ30vmD65CPv7_-gsfefAaRBeFEv7r1GmNHMZx2mp2EQ",
+  "headerImage": "https://play-lh.googleusercontent.com/GyeEJwL9quSlTVxHsSeFVhE2NVCo3lGGduga3Z1KlZZl6RDIp-xQdRvQz67vvQQDh-2H5op75ICq9LaCaNf6UMY",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/cUaaaOCaQOEO7irxpy2ojxZLVbs0glUqvJcwMV4Kl5M6HdZUsM_KusS7vQQqZsUxZneX4BjwcPOaVRBpVBRklQ",
+    "https://play-lh.googleusercontent.com/QUvP89tJe7nFt3SAsodQ7ehIhvu7sHMgVzEFElt62h-ojE3tbPLhxYgJ2NKKQJGqt4tnH88Ip-HXC4P0RG9B-w",
+    "https://play-lh.googleusercontent.com/333fdXQUVO-GCovBUPlfh3b6z47u82SHHoVh8unJYTA9uky26alVcosPK40ceY5fUzxau8b3hrtEXURoSehstQ",
+    "https://play-lh.googleusercontent.com/XDXteeoTo5nD2jNh74pszG4HMOTuAg4rDlsErLjOBpH5jG1HWxDf71Rst1zLln7JITbM8gW4hG7Il5qILYfm",
+    "https://play-lh.googleusercontent.com/qnk0HsFcAoVQRjsrV_G9DtNnTQeW56gzY25Ni9VPSrlSjTQlwjp3uZAtj6__pg-FR_ZMVR3XwQJR5_p4aCkP",
+    "https://play-lh.googleusercontent.com/ilkIGYtvbCmGcFra0xkSBPqL5Ff7qD0dVJYGg0lTphKtRXa9UrInCrG3ESjGC5ORhErSfJXuwaJL0YMaAQ8V"
+  ],
+  "video": "https://www.youtube.com/watch?v=DUfzRRzNCnc",
+  "score": 4.6,
+  "ratings": 105057,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "4.1.7",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Feb 10, 2016",
+  "updated": "2026-12-04",
+  "recentChanges": "- changed app icon\n- added &quot;Liquid glass&quot;, &quot;Edge refraction thickness&quot; in Tile size and style options\n- added &quot;Status bar color&quot;, &quot;Navigation bar color&quot;, &quot;Adaptive system bar colors&quot; in Behavior and U options for Android 15+\n- new built-in widget: Bluetooth battery circle\n- added &quot;Folder lock&quot; in the folder options\n- fixed some bugs and optimized",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.ss.squarehome2&hl=en&gl=us",
+  "privacyPolicy": "http://squarehome2.blogspot.com/p/used-permissions.html",
+  "versionHistory": [
+    {
+      "version": "4.1.7",
+      "date": "2026-12-04",
+      "changes": "- changed app icon\n- added &quot;Liquid glass&quot;, &quot;Edge refraction thickness&quot; in Tile size and style options\n- added &quot;Status bar color&quot;, &quot;Navigation bar color&quot;, &quot;Adaptive system bar colors&quot; in Behavior and U options for Android 15+\n- new built-in widget: Bluetooth battery circle\n- added &quot;Folder lock&quot; in the folder options\n- fixed some bugs and optimized"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:02.329Z"
+}

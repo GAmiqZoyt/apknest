@@ -1,0 +1,56 @@
+{
+  "appId": "com.mobilegames.IPTVPlayer",
+  "slug": "iptv-player-m3u-xtream",
+  "title": "IPTV Player: M3U & Xtream",
+  "summary": "IPTV player for your own M3U playlist or Xtream Codes login, with an EPG guide",
+  "description": "IPTV Player plays the IPTV service you already have. Add your M3U playlist link, an M3U file or your Xtream Codes login, and the app sorts your live channels into groups, loads your provider's EPG TV guide and plays your provider's movies and series. It includes no channels or content of its own.\n\nAdd your M3U playlist or Xtream login\n• Paste an M3U or M3U8 link; the app checks the playlist before saving and shows how many channels and groups it found\n• Import an M3U file from your phone or a cloud storage app through the Android file picker\n• Sign in with the Xtream Codes details from your provider to load your live channels, movies and series\n• Keep several playlists and switch between them (Pro)\n• A demo playlist of open-licensed videos lets you try the IPTV player before you add your own\n\nEPG TV guide\n• Loads your provider's XMLTV guide from the playlist, from your Xtream server, or from a guide link you add\n• Matches channels by guide ID first, then by channel name\n• Shows what's on now under each matched channel in the list\n• The Guide tab (Pro) shows now and next for every matched channel, with a schedule for the rest of today and tomorrow\n• If a refresh fails, the last saved EPG is shown\n\nTwo playback engines\n• A native engine with hardware decoding for HLS and DASH streams\n• A compatibility engine for raw MPEG-TS and other formats\n• Automatic mode retries on the second engine when the first can't open a stream\n• Picture-in-picture keeps a channel on screen while you use other apps\n• Previous and next channel buttons, plus a scrub bar and 10-second skip for movies and episodes\n• A stream info sheet shows the engine, format, server and resolution\n\nYour channels, movies and series, organized\n• Channel logos, groups, search, your last 20 channels and favourites\n• Movies & Series in a poster grid; series from an Xtream login open to seasons and episodes\n• The parental lock hides the groups you choose behind a 4-digit PIN\n\nHow it works\n1. Get the M3U link or Xtream Codes login from your IPTV provider\n2. Paste it into IPTV Player, or import the M3U file\n3. Browse your channels, open the TV guide and start watching\n\nWho it's for\nAnyone who already has an IPTV subscription and wants an M3U player that is quick to set up on an Android phone or tablet. If your provider gives you an M3U8 link or an Xtream login, this IPTV player keeps your playlist, guide and favourites in one place.\n\nPrivacy\nNo account, no ads and no analytics. Streams go directly from your provider to your device, never through our servers. Playlists and logins are stored on your device, not on our servers.\n\nPlans\nOne playlist with full playback, search, 5 favourites and the parental lock comes without a subscription. IPTV Player Pro adds unlimited playlists, the full Guide tab and unlimited favourites. Pro is available as a weekly or annual subscription, or as a one-time Lifetime purchase. Subscriptions renew automatically unless cancelled in Google Play at least 24 hours before renewal.\n\nImportant\nIPTV Player is a player only. It does not include, sell, or provide any channels, streams, playlists, or video content, and is not affiliated with any IPTV provider. You must supply your own playlist or portal login from your provider, and you are responsible for ensuring you have the right to view the content you load.\n\nPrivacy Policy: https://mobilegames.cloud/iptv/privacy-policy.html",
+  "developer": "Mobile Card Games & Travel Apps, LLC",
+  "developerWebsite": "https://mobilegames.cloud",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/RaVK8h6sL5zrDS4t0VwNAhGh3dAFAm2-HX2m61wjHtzwWJrtgZ_pRde5xkn6VoiywCm9Z3j8Cj6-bnHBb7asPaE",
+  "headerImage": "https://play-lh.googleusercontent.com/rFHrGVfkgZCMxjxKCtwKjQYsS6a1lXA8MasnvORc7iWKJKLN59JsvZdBfv3YIa_SJ5gVtrq1iUuB7DgVV7Ui",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/WOVEt_6fbC3U8YAnbkODALie7Wz5R7_C5Oio8MKJ-QV8TuTNyQLAGUYHfVbhtFanIz5ks5z1Exa1s6ZLs8m_",
+    "https://play-lh.googleusercontent.com/uLj_3rqjG4hAk9hmcq8KDJ17SA6LXuGDgiAk-lu5RPMqqPVsNjQ1U2uvVN7Dh4XHM5ujN7yzEb_vEKcEyQNi",
+    "https://play-lh.googleusercontent.com/es--WzAoR5XM5b-0YnbgliOjkhKxSgGJwBdYmU1Isjt2vHVTQyr2OiMZ7xbfh8ozmniSB3kOBreGqyrLexhG34M",
+    "https://play-lh.googleusercontent.com/9jWmfa27Qpz6pTjibeVmG7rvbDsGEQF4oiOP49Hri4bpAqOBqmV7WPAL1UTtGe47O0uEHgeOcMAS9ze1_BYvNg",
+    "https://play-lh.googleusercontent.com/o2TpeDCAbl5mkOC1sgFveUwzxcVheYwbTT96bdmEZgQc4haypHa5xY92WIjuoepDZl1JcXGm59JEMg1MrKsKIw",
+    "https://play-lh.googleusercontent.com/T6fVAHP3xGTrSCFcAZw_FtXDzUGhnna81eioxw9EF2W3lvMKXZWpAE1y-EepJ17xsKQy8QeWlRFmy4nFSMmC",
+    "https://play-lh.googleusercontent.com/QDLffHZwdyAERLCvcYhkOjzkjFqZ-o2NszansNkL3MbU4lOnVerYt6OczyQF-X7uSESahL_UQyaSHOR8KoXf-Q",
+    "https://play-lh.googleusercontent.com/-hmTE_Z5DrRBflhierL3tzaI_pgrcxuqkvoppmmtpi0kkcMD8GtlUATpMBI0SMpn3ZEOevqN6ac099zusUlMNg"
+  ],
+  "video": "",
+  "score": 3.8,
+  "ratings": 75,
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.0.6",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Sep 14, 2026",
+  "updated": "2026-11-11",
+  "recentChanges": "What&#39;s new:\n• Android TV and Google TV: the whole app now works with your TV remote. Up and down change channels, OK shows the controls\n• Fixed crashes on some live channels with the compatibility engine and when switching playback engines",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.mobilegames.IPTVPlayer&hl=en&gl=us",
+  "privacyPolicy": "https://mobilegames.cloud/iptv/privacy-policy.html",
+  "versionHistory": [
+    {
+      "version": "1.0.6",
+      "date": "2026-11-11",
+      "changes": "What&#39;s new:\n• Android TV and Google TV: the whole app now works with your TV remote. Up and down change channels, OK shows the controls\n• Fixed crashes on some live channels with the compatibility engine and when switching playback engines"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:29.712Z"
+}

@@ -1,0 +1,55 @@
+{
+  "appId": "ch.sbb.mobile.android.b2c",
+  "slug": "sbb-mobile",
+  "title": "SBB Mobile",
+  "summary": "Your personal travel companion for public transport.",
+  "description": "SBB Mobile: your personal travel companion for public transport.\n\nWant to know ahead of time if your train will arrive on time? Want to have quicker access to your ticket during ticket inspection? Want to be able to find your way better at the station and have reliable map information? We have good news for you! SBB Mobile can do it all. And much more.\n\nThe heart of the app is the new navigation bar with the following menu points and content. \n\nPlan \n• Plan your journey with a simple timetable search via the touch timetable or use your current position as the origin or destination, locating it on the map. \n• Buy your ticket for the whole of Switzerland in just two clicks. Your travelcards on the SwissPass are applied.\n• Travel particularly affordably with supersaver tickets or Saver Day Passes.\n\nTrips\n• Save your trip and we will provide you with all the information you need during your journey under ‘Single Trips’: everything from departure and arrival times, platform information and service disruptions to train formations and walking routes. \n• Set up your personal commuter route under ‘Commuting’ and receive push notifications about rail service disruptions.\n• The app accompanies you from door to door as you travel and you will receive information about delays, disruption and interchange times via push notification. \n\nEasyRide\n• Check in, hop on and head off – across the entire GA Travelcard network.\n• EasyRide calculates the right ticket for your journey on the basis of the routes you travelled and charges you the relevant amount subsequently.\n\nTickets & Travelcards\n• Show your public transport travelcards digitally with SwissPass Mobile.\n• It also gives you an overview of your valid and expired tickets and travelcards on the SwissPass.\n\nShop & Services\n• Buy regional transport tickets and Day Passes for the GA Travelcard area of validity quickly and easily without searching the timetable. \n• In the ‘Services’ section, you can find lots of useful links about travel.\n\nProfile\n• Straightforward access to your personal settings and our customer support. \n\n\n\n\nContact us.\nIf you have any questions, feel free to get in touch:\n\nhttps://www.sbb.ch/en/timetable/mobile-apps/sbb-mobile/contact.html\n\nData security and authorisations.\nWhat permissions does SBB Mobile need and why?\n\nLocation\nFor connections from your current location, the GPS function must be activated so that SBB Mobile can find the nearest stop. This also applies if you want to have the nearest stop displayed in the timetable.\n\nCalendar and e-mail\nYou can save connections in your own calendar and send them by e-mail (to friends, an external calendar). SBB Mobile requires read and write permissions to be able to import your desired connection into the calendar.\n\nAccess to the camera\nSBB Mobile requires access to your camera to take pictures directly in the app for your personalised touch timetable. \n\nInternet access\nSBB Mobile requires internet access to search the timetable as well as for ticket purchases.\n\nMemory\nTo support offline functions, e.g. station/stop list, connections (history) and purchased tickets, SBB Mobile requires access to your device’s memory (saving app-specific settings).",
+  "developer": "Schweizerische Bundesbahnen SBB",
+  "developerWebsite": "http://www.sbb.ch/en/mobile",
+  "genre": "Maps & Navigation",
+  "genreId": "MAPS_AND_NAVIGATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/CO1GdlFoe4yCdClB25BB9P5tudeErNtHCaCVkvmP-qrvY32ddQfKk3jU6m87h_s6YLkpSlX0nGTN2r7uwE2EwHk",
+  "headerImage": "https://play-lh.googleusercontent.com/NfpBfTErdvzo5RYX6NlE7_pj4ITbznaOTwheK1rTbST32Zj8lY8oeshXa5BDV65WuMyeaKV43pYmkyFrdaHeBw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/zdEUerR34CibjC2tf8BMULTwh-n3NTP_ilKDP8EQyKbrvUk5LS6jUkllQALVA5Kxo8Xhb-5xrxZGZTD2nEkBNA",
+    "https://play-lh.googleusercontent.com/yCgQfZPMNz5H11Cy_u0fsR5MH_0QhLeaNXO1syqrzK-S1cJiRk9kRS_SnZpRSyTidxj_UrTO59MnX7IpoqFs",
+    "https://play-lh.googleusercontent.com/QugdjjvAFOrxRet3x1sEnT3YoTvkOuVR4LFp_8Z3t3Z7DaXzc82q5faMshCPKkh-FZGxfml8inwaC3Ca1qA",
+    "https://play-lh.googleusercontent.com/EfEq5IhV9siqpUrS40BYSiXFw-cr3V9zmRLKrRUCp7CCyUb_bky_RMdPtRMw4bYM4mMs8IlIl76uLoeCPuI70g",
+    "https://play-lh.googleusercontent.com/gkvvF1UPaqeVDoAxESPzUYj-KpgO6G5BssrGkfvAmxtCzTDlCbSw-CPRT_wzL4XTY4CnVSjg_qSh23ARMOcU9g",
+    "https://play-lh.googleusercontent.com/oG-_IIy9o45rXqDOvbogpfPu4n6N7kgb9SIG3SGjiKDdJ7yswErtj-cG6G5UbWLd38_NAOOcbYcWQ11_iHL_k1w",
+    "https://play-lh.googleusercontent.com/gn_tmOyRSBfF8UUDqjMfN7LNV22DXCRbdnf7Hm1dfZLsh_j8aIKxeKG_MV5QVTXw6QXD44Yn0nkuJN9lozjR6Q"
+  ],
+  "video": "",
+  "score": 3.4,
+  "ratings": 33119,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "12.61.0.201.master",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Mar 7, 2011",
+  "updated": "2026-11-17",
+  "recentChanges": "·  Redemption of percentage and fixed-amount coupons for international travel.\n·  Graphical seat reservation for the Montreux–Bernese Oberland Railway.\n·  General bug fixes.",
+  "playUrl": "https://play.google.com/store/apps/details?id=ch.sbb.mobile.android.b2c&hl=en&gl=us",
+  "privacyPolicy": "https://www.sbb.ch/en/meta/legallines/datenschutz.html",
+  "versionHistory": [
+    {
+      "version": "12.61.0.201.master",
+      "date": "2026-11-17",
+      "changes": "·  Redemption of percentage and fixed-amount coupons for international travel.\n·  Graphical seat reservation for the Montreux–Bernese Oberland Railway.\n·  General bug fixes."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:38:08.536Z"
+}

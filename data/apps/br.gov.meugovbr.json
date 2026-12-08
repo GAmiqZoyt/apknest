@@ -1,0 +1,143 @@
+{
+  "appId": "br.gov.meugovbr",
+  "slug": "gov-br",
+  "title": "gov.br",
+  "summary": "Gov.br is a means of user access to digital public services.",
+  "description": "Now yes! We have a new look! And with news!\nThe \"gov.br\" app (formerly My gov.br) is renewed for you to have a more simplified experience:\n\n- For starters, you can access the app without doing facial recognition and if you need to create your gov.br account, we'll do it through the app.\n- You can access any government service that has the “Enter with gov.br” button without needing a password, using only your cell phone's biometrics. Will you forget the password?!\n- And more, in addition to being able to consult your data and digital documents, you can share them with your contacts to make life easier. You can also see your login history on gov.br sites and have more transparency to understand how they are using your data.\n- And to make your account more secure, you can level it up to silver or gold!\n\nAll of this available in the new app, keeping what was already useful: digital proof of life, receiving notifications to sign electronic documents and much more!",
+  "developer": "Serviços e Informações do Brasil",
+  "developerWebsite": "",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/IgGbZYf3uLyGbFNkecfgCoia6aShVvY2AYxRMHLhCF8VDyFz25Vm8SskZ4uGtBNGpquFoEeJlCsrMk7LpCP7",
+  "headerImage": "https://play-lh.googleusercontent.com/MdRUOWj-OKiCzh-4mRN805cRQe0weuLRkbqG928UZnPXdG2R52BMFskDoEKPrYI9gnk-On94xO87bJevxvn-",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/cCns4imQiqeA2szxkhUmNgvBuvxxIKTR0ZBW3n4uCK5YJKmOWOGuGtPhB3jve-H9NfzKzJ5B0O66yBy0no8Nfg",
+    "https://play-lh.googleusercontent.com/UXSoJPx4z-QDl5qykluuXPxO4mLykDlQLjzpbLnRVDfOE_7NsqvmMjKa3-Vy7UFMrcK14IrbBICc26LCwuQ-yxs",
+    "https://play-lh.googleusercontent.com/90aABRaF4cfXznnwz6b6EWuQfV5V2XhVJsqsyLxiRleJKFUDHpxPxDFkoo16p59dAmtYs-YKvR1eGBEbRJXj",
+    "https://play-lh.googleusercontent.com/Czudgxq6WtBSnT7PyLWGkn3tzRGVEcIvF-CQZEnKgCsSsbCCH4lwW-7HRY2FkWz6SfyrqhpSjzMSts9WIBoxR4I",
+    "https://play-lh.googleusercontent.com/eXrj1HkyGomVKkFTzXM9I0tfhLeCUFgUC5dPbSOdRSdS8rbf0zGM-IHN1leMnCqb29Di6_sKWIuchv7gkgB7"
+  ],
+  "video": "",
+  "score": 4.6,
+  "ratings": 14335959,
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "version": "3.9.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Aug 26, 2020",
+  "updated": "2026-10-02",
+  "recentChanges": "- Controle de velocidade do áudio\n- Salvamento da preferência do usuário.\n- Melhoria no contraste\n- Orientações mais claras\n- Integração com leitores de tela\n- Otimização da captura de foto",
+  "playUrl": "https://play.google.com/store/apps/details?id=br.gov.meugovbr&hl=en&gl=us",
+  "privacyPolicy": "https://cadastro.acesso.gov.br/termo-de-uso",
+  "versionHistory": [
+    {
+      "version": "3.9.0",
+      "date": "2026-10-02",
+      "changes": "- Controle de velocidade do áudio\n- Salvamento da preferência do usuário.\n- Melhoria no contraste\n- Orientações mais claras\n- Integração com leitores de tela\n- Otimização da captura de foto"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download gov.br APK - Official Digital Services App",
+    "metaDescription": "Access official Brazilian digital public services securely with the gov.br app. Download the official APK for easy document management and authentication.",
+    "intro": [
+      "The gov.br app is the official portal for Brazilian citizens to access a wide variety of public services directly from their smartphones. It simplifies how you interact with government agencies, allowing you to manage your digital identity in one secure location.",
+      "Designed for ease of use, this application provides a centralized hub for your digital documents and personal data. It helps streamline your digital interactions with the Brazilian government without needing to visit physical offices for basic tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Biometric Authentication",
+        "text": "Access government portals by using your phone's biometric sensors instead of remembering multiple passwords."
+      },
+      {
+        "title": "Digital Document Storage",
+        "text": "Keep your essential personal documents and information accessible in a digital format for quick viewing."
+      },
+      {
+        "title": "Account Security Levels",
+        "text": "Increase your security by upgrading your account level to silver or gold for better protection."
+      },
+      {
+        "title": "Electronic Signatures",
+        "text": "Receive notifications and sign important electronic documents directly within the app interface."
+      },
+      {
+        "title": "Account History Tracking",
+        "text": "Monitor your login activity across various government websites to see how your data is accessed."
+      },
+      {
+        "title": "Account Creation",
+        "text": "Easily set up your official gov.br account directly through the application without needing complex steps."
+      }
+    ],
+    "benefits": [
+      "Manage your public services from anywhere.",
+      "Access platforms without needing complex passwords.",
+      "Share digital documents with contacts easily.",
+      "Receive instant updates on document signatures.",
+      "Ensure your personal data is handled transparently."
+    ],
+    "useCases": [
+      {
+        "title": "Accessing Public Services",
+        "text": "Quickly sign in to any government website that displays the Enter with gov.br button."
+      },
+      {
+        "title": "Managing Identity",
+        "text": "Use the app to perform digital proof of life checks when required by government systems."
+      },
+      {
+        "title": "Document Sharing",
+        "text": "Share your verified digital documents with others securely and conveniently through the app."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to interrupt your experience.",
+      "Centralizes access to many government services.",
+      "Provides transparency regarding your account login history."
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher.",
+      "Dependent on official government server stability."
+    ],
+    "whatsNew": "The latest update introduces audio speed controls, improved screen reader integration, better photo capture optimization, and more user-friendly interface adjustments.",
+    "faqs": [
+      {
+        "q": "Is the gov.br app free?",
+        "a": "Yes, the app is free to download and does not include any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official government tool for managing your digital identity and follows strict security protocols."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the gov.br application does not contain any advertisements."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "You need a device running Android 8.0 or higher to install and run the application."
+      },
+      {
+        "q": "Can I use this on any phone?",
+        "a": "The app is designed for Android smartphones that meet the minimum operating system requirements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.9.0",
+    "writtenAt": "2026-12-08T11:20:30.073Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:33:10.646Z"
+}

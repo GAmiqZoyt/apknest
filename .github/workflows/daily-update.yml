@@ -1,0 +1,40 @@
+# Once a day: fetch new apps, versions and country charts, write content, save.
+# Cloudflare Pages sees the commit and rebuilds the site.
+name: Daily update
+
+on:
+  schedule:
+    - cron: '17 1 * * *'   # 06:17 Pakistan time
+  workflow_dispatch: {}     # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+# never run at the same time as the content writer (both save to data/)
+concurrency:
+  group: apknest-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - run: npm run fetch
+      - run: npm run content
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Save changes
+        run: |
+          git config user.name "apknest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data public/img || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily app update $(date -u +%F)"
+          git pull --rebase origin main
+          git push

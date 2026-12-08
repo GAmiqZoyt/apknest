@@ -1,0 +1,57 @@
+{
+  "appId": "ru.execbit.aiolauncher",
+  "slug": "aio-launcher-productivity",
+  "title": "AIO Launcher: Productivity",
+  "summary": "Minimalist launcher with widgets, notes and tasks. Your day on one home screen.",
+  "description": "AIO Launcher is a productivity launcher that brings your calendar, tasks, notes and useful widgets to your home screen. Find apps and contacts quickly, keep important information in view, and choose a minimal layout or a detailed dashboard.\n\nEveryday tasks\n\nCheck upcoming events, manage your to-do list, jot down notes and see the weather without switching between apps. Add timers, habit tracking, music controls and other tools to suit your routine.\n\nChoose from 50+ built-in widgets and layout tools. Some widgets require Premium or an AI subscription.\n\nSearch\n\nFind apps, contacts and information from your widgets in one place. Search the web or launch a Tasker task directly from the search bar.\n\nCustomization\n\nChoose which widgets appear and arrange them around your priorities. Keep a few essentials on screen or build a dashboard with more detail. Premium adds finer control over fonts, icons, themes and gesture actions.\n\nAutomation\n\nUse Tasker integration to connect your home screen to your routines. Add Lua scripts for custom widgets and actions, or adapt scripts shared by the community.\n\nOptional AI features\n\nUse AI to translate messages, organize apps into categories, filter notification spam, generate scripts and themes, or get a daily summary.\n\nAI is optional. You can use AIO Launcher without it and hide AI widgets, settings and controls with Classic Experience mode.\n\nFree, Premium and AI subscription\n\n- Free: App and contact search, calendar, tasks, notes, weather and many other built-in widgets, with basic home screen customization.\n- Premium: A one-time purchase that adds advanced customization, icon packs, font selection, gesture and button actions, additional widgets such as Telegram, Matrix, Mastodon and Finance, plus cloud sync and cloud backups. Premium does not include the AI subscription.\n- AI subscription: A monthly or annual plan that includes all Premium features and the AI features listed above. You do not need to buy Premium separately. The subscription renews automatically and can be canceled through Google Play.\n\nIndependent development\n\nAIO Launcher is built and maintained by one independent developer. If you encounter a problem or have a suggestion, contact me at zobnin@gmail.com.\n\nPermissions and privacy\n\nSome features need permissions or external services. Weather forecasts use location data sent to MET Norway. AI app categorization sends your app list to OpenAI, and AI notification filtering sends notification text to OpenAI when you enable those features.\n\nAccessibility\n\nAIO Launcher uses the Accessibility Service for gesture actions and device interaction.\n\nFeedback and support: zobnin@gmail.com",
+  "developer": "AIO Mobile Soft",
+  "developerWebsite": "https://aiolauncher.app",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv",
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/6JOgoj0USZ8_71bG8JKBwoMWzmBRkDJdg0O9OdBLhdBfCCY0HjkF2cMsbkApwAzsSzDjV7hjC82X2fU8Z0F83w",
+  "headerImage": "https://play-lh.googleusercontent.com/3qk_k02C4Z46BjGzMCnnK5aN7whufqw_2Xl7QImDDACj20lorvel0uUJnyxuJ1TWstIGQaTxnDiKIBKNC96s4A",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/1dqN8qyqfNNQUWNzN-L_Lw-k0OoTWrGXwjIkktte6B7Vn5wzgDCx7jU11dL1WPdK1RSvO8L67w0ZRzK0qLEn",
+    "https://play-lh.googleusercontent.com/KP1iMnwATWxYTHPWl74zfEGkzpOXjpZM7nU8HdxzxB-FnqxAGP7ah-dpAoC2b-o3rn0VlBRrpdpZUoUnwj1J",
+    "https://play-lh.googleusercontent.com/S5CdA6zSyExsOW4gfrzSqtbolMABDpMw0JXfEmi-sKQpWV4wr9V9SGnnFSW049sbgMTzCLS95zDNJkyt7SBb4U8",
+    "https://play-lh.googleusercontent.com/Ul9FV9AkdejPKsT7qBY9ocwk0Ejf7pMOSTZI7kxglmeXQi34OQTThndfYl-qIm0n1zBhxFtgmI5U8yw3640qKw",
+    "https://play-lh.googleusercontent.com/5M1LtYaebmXazDW9PWYOZnfTqbA9uAGt4dN_mUwCW7u6dUDQsKMlRyMsJvQal3QM7Q0klA-uGxXiKnqujVrZwQ",
+    "https://play-lh.googleusercontent.com/LVRUcqT_v4Tg9eQhUVrPy0pWabLVSXre0I-TpApUJopjPrUVvRxM8DT1_lFLgI-9_S5nWQ2EjM8QfkrDV1dHkA",
+    "https://play-lh.googleusercontent.com/xXKSkK6PCgnfyyLV_i34MOU5lMJxPd5nteIHBneJdbLXfPvU8y5SXDAZ4aGNFuA5YiUea_zo-Ypxm_k2SWwZRIk",
+    "https://play-lh.googleusercontent.com/ncjQBBSb0rOg52OFajaWTcn0OVldi4f3OGFZWUZrEteYKebSPZTPM515G1mc1nhpZ4cnLdx3J8FQPCb1ZEetcg"
+  ],
+  "video": "https://www.youtube.com/embed/kHdnrPLv6xA?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.6,
+  "ratings": 17170,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "7.6.3",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 4, 2017",
+  "updated": "2026-12-02",
+  "recentChanges": "7.6.3:\n- Added the Fluent theme. Removed Quadro from the built-in themes\n- App and shortcut buttons support app colors, pastels, color markers, or no color\n- Today highlights key notifications in the briefing and lists others when expanded\n- Text selection actions now appear in the editor’s dialog header\n- Fixed stale notification badges and duplicate entries in Connected Devices\n- Fixed calculator freezes on complex expressions",
+  "playUrl": "https://play.google.com/store/apps/details?id=ru.execbit.aiolauncher&hl=en&gl=us",
+  "privacyPolicy": "https://aiolauncher.app/privacy.html",
+  "versionHistory": [
+    {
+      "version": "7.6.3",
+      "date": "2026-12-02",
+      "changes": "7.6.3:\n- Added the Fluent theme. Removed Quadro from the built-in themes\n- App and shortcut buttons support app colors, pastels, color markers, or no color\n- Today highlights key notifications in the briefing and lists others when expanded\n- Text selection actions now appear in the editor’s dialog header\n- Fixed stale notification badges and duplicate entries in Connected Devices\n- Fixed calculator freezes on complex expressions"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:18.724Z"
+}

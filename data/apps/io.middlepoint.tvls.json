@@ -1,0 +1,61 @@
+{
+  "appId": "io.middlepoint.tvls",
+  "slug": "launcher-switch-for-tv",
+  "title": "Launcher Switch for TV",
+  "summary": "Make the launcher you installed your TV's home screen. Guided setup, easy undo.",
+  "description": "Launcher Switch makes Home open the launcher you installed. One button in the app brings your TV's own home screen back.\n\nSome TVs keep opening their own home screen, even after you install a new launcher. This app changes that with your TV's built-in debugging connection. It shows you how to turn debugging on, step by step, then connects on the TV itself. You don't need a computer.\n\nNothing changes until you confirm. Before the switch, the app shows you exactly what will change:\n• Your launcher becomes your home screen. Home, startup and Back to home all open it.\n• Your TV's own home screen (Google TV or Android TV) is turned off for you. Nothing is deleted from the TV.\n• Undo any time. One button in this app puts everything back exactly as it was.\n• A system update can bring your TV's own home screen back. It depends on your TV's maker. If it happens, open this app and switch again.\n\nHOW TO UNDO\nOpen Launcher Switch and select \"Bring back the original home\". Your TV's own home screen comes back in one step, and your launcher stays installed.\n\nKEEP THE APP INSTALLED\nAfter the switch, this app is your safety net.\n• After every restart, it checks that Home still opens your launcher.\n• If your TV's own home screen comes back, the app asks whether to switch again or keep it.\n• If your launcher is ever uninstalled, Home opens this app's backup home, with all your apps on it.\n• To remove this app, use \"Undo and uninstall this app\" in its settings. It puts the original home back first.\n\nSUPPORTED TVS\nYou need an Android TV or Google TV device on Android 9 or newer, a launcher you have already installed, and access to Developer options on the TV. Some TV makers hide or lock Developer options, and on those TVs the switch can't run. The app checks your TV before anything changes and tells you if it can't switch it.\nOn some Google TV sets, the app first asks you to forget the Wi-Fi network saved during the TV's first setup and join it again if you use it, because the switch would otherwise delete it. On a few models, the app doesn't change the home screen at all, because owners report a black screen or a TV that keeps restarting. On a few others, it doesn't change it while the TV has more than one profile, such as a Kids profile.\n\nFREE\nLauncher Switch is free. There is no subscription and nothing to buy inside the app.\nYou can write to us at hello@middlepoint.io.\n\nYOUR DATA\nThe app has no account and no ads. It sends usage and crash data to help us fix problems, and you can turn that off at any time in the app's settings. On a TV in the European Union, Norway, Iceland, Liechtenstein, Switzerland or the United Kingdom, the app asks first and sends nothing unless you agree. Elsewhere it starts sending when you first open it. Its connection to the TV's debugging service stays inside the TV.\n\nLauncher Switch is made by MiddlePoint, the makers of TV Control for Parents. It is not affiliated with Google or with the makers of any launcher.",
+  "developer": "MiddlePoint",
+  "developerWebsite": "https://middlepoint.io/launcher-switch/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Dp7HiMrwusbuFnei-b2XVbhYCGuc3VWADUv7oQ0hQP7bHCk9drfHOeh0AxozHot4rjEqgXFJ8imJ3E9MRByv2g",
+  "headerImage": "https://play-lh.googleusercontent.com/cTov-gUUtxg9O0Q4ehruuDEZDZ8YQa9y3ATl-PGrITBZ0dROrQXZJFvvdS0MO9a_5EHimTtOiUdZUS4Sq0s8_A",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/6u_PjkCEDCBWFYN_Uws4Kr-852GgsdBFWULL3WoHgsSKmc4mXQaRFAD5IgaS_jiFKDBek3X5yzJXwvoHcDX-bYI",
+    "https://play-lh.googleusercontent.com/wBAtNQH47gNitFUIuKdYXoLfRVuFQZYDCVUNKQUCC9S5OszcBjXcjGOVt2VbN45G3mz7AeyUIdteHBdU8Q9L3ms",
+    "https://play-lh.googleusercontent.com/PU-1ATiQWyMXzQyCJauFTJvH8c7s1hftsaf_2140WFHUtDNPRS9qlFREJmJTpqJ7NRGhNGFvGjNeI9hUZWMI",
+    "https://play-lh.googleusercontent.com/KEzFJEy_zm3YrYXjUqE83IUQpiAcfVrDbF_7YZusV3CagUKcvX9RCIRtRljtv1isFIPIOC21mF_ePeg4IWb8zn4",
+    "https://play-lh.googleusercontent.com/kzkrL1LYLeYbTL48oxSQpVTF5aA24HxEYTzBD3f5yEQ2JHya0-UZvlILOQ6dI9ikE3trBgsq7DBF-ebU0jeWdA",
+    "https://play-lh.googleusercontent.com/6u_PjkCEDCBWFYN_Uws4Kr-852GgsdBFWULL3WoHgsSKmc4mXQaRFAD5IgaS_jiFKDBek3X5yzJXwvoHcDX-bYI",
+    "https://play-lh.googleusercontent.com/wBAtNQH47gNitFUIuKdYXoLfRVuFQZYDCVUNKQUCC9S5OszcBjXcjGOVt2VbN45G3mz7AeyUIdteHBdU8Q9L3ms",
+    "https://play-lh.googleusercontent.com/PU-1ATiQWyMXzQyCJauFTJvH8c7s1hftsaf_2140WFHUtDNPRS9qlFREJmJTpqJ7NRGhNGFvGjNeI9hUZWMI"
+  ],
+  "video": "https://www.youtube.com/embed/2OVAcodrfb4?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": null,
+  "ratings": 0,
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.0.2",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Oct 4, 2026",
+  "updated": "2026-11-28",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=io.middlepoint.tvls&hl=en&gl=us",
+  "privacyPolicy": "https://tvcp.app/launcher-switch/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-11-28",
+      "changes": ""
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-11-28",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:11.432Z"
+}

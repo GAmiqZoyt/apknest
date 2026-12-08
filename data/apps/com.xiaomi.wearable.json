@@ -1,0 +1,53 @@
+{
+  "appId": "com.xiaomi.wearable",
+  "slug": "mi-fitness-xiaomi-wear",
+  "title": "Mi Fitness (Xiaomi Wear)",
+  "summary": "Your workout and fitness tracker.",
+  "description": "Depending on the device model you’ve paired and the specific usage scenario, the app may request the following device permissions.\nRequired Permissions\nThese permissions are essential for app functionality. Denying any of them will prevent the app from performing its core functions.\nNone\nOptional Permissions\nThese permissions enable additional features. Refusing them will not affect your ability to use the app’s other features and services.\nPhone:\nDisplay phone call information on your wearable device\nAccess the current call status on your phone and show incoming calls on your wearable device\nSMS: Display SMS messages on your wearable device\nNearby Devices: Find and connect to Bluetooth devices for pairing and binding with your wearable device\nCalendar: Synchronize calendar events on your phone and display them on your wearable device\nPhysical Activity: Store and show your physical activity data on your wearable device\nNotifications: Synchronize push notifications from your phone to your wearable device\nCall Logs: Read and synchronize call history on your phone for display on your wearable device\nContacts: Synchronize contact information (such as names) from your phone to your wearable device\nLocation:\nTrack and calibrate your activity route and distance\nProvide weather information using your location\nSend your location to your emergency contact when the Emergency SOS feature is activated\nCamera: Scan QR codes when pairing or binding your wearable device\nMicrophone:\nRecord video and audio for the Sports Vlog feature\nRecord snoring during sleep for snoring monitoring\nMusic and Audio: Manage local audio files imported from your phone\nHealth Connect: Synchronize your fitness and health data to Google Health Connect\n \nThe app will request the above permissions when you use the corresponding functions, and you can choose whether to grant them. If your phone's system version is earlier than Android 6.0, you may be unable to enable or disable permissions manually. We recommend updating your phone system. Note: Updating your operating system will not automatically change the permission settings of the installed app. To reset these permissions, uninstall and reinstall the app.",
+  "developer": "Beijing Xiaomi Mobile Software Co.,Ltd",
+  "developerWebsite": "",
+  "genre": "Health & Fitness",
+  "genreId": "HEALTH_AND_FITNESS",
+  "categories": [
+    "apps",
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/hNcXKR6eZejHpeZxPun8T6yN5t-5FiLRKK-LMp3so2KTg04eDreIq0ed_N9Di7KKa1FZe9nsiXkKmD0_fGA7uTA",
+  "headerImage": "https://play-lh.googleusercontent.com/uG19DhvM1hSgXRyZDPXltMdFvVvxXoScHkPrll7hUsXtmIDRmWjsnfIS_WaH3b9e_QdUznud_wK3LLRkG8OFnrg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/O8I09bm7d0h8qeux6jlfLxVIMbLAlOcaAnQYcLDFNq419_sKNcNB7ju8-pCw8iFHza-0-zEc254P3L7cgUkZ",
+    "https://play-lh.googleusercontent.com/SJPbeduk97x94UsTw_llw2E0oxqKparygwdfFgp35S6f6WKlvWJpXeHFhtiarOoL-oOL73sXqfyeqv3v9y7XrA",
+    "https://play-lh.googleusercontent.com/HEFzLpDAjIlNqoCBS58GroLvhRsW-SIibpEbzU6tTY55r8JVmasS7rHPHkeZfKLDqmk6ricV1FyOTtNlhJoumg",
+    "https://play-lh.googleusercontent.com/bc59YSCU1KMHRkG07xt5JaXoY7Na7Qv_Ij-gPYyImHEER-lnqolQ5z7h4f2O3ekasxa-mc22VDuf2C66InntuA"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 1672983,
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "version": "3.60.0i",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jun 28, 2020",
+  "updated": "2026-11-05",
+  "recentChanges": "1. Improved exit prompts during workouts\n2. Improved button state display on the My routes page\n3. Fix some bugs",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xiaomi.wearable&hl=en&gl=us",
+  "privacyPolicy": "https://us.watch.iot.mi.com/html/privacy/index.html?locale=en_US&type=watch_privacy_policy&model=app#/",
+  "versionHistory": [
+    {
+      "version": "3.60.0i",
+      "date": "2026-11-05",
+      "changes": "1. Improved exit prompts during workouts\n2. Improved button state display on the My routes page\n3. Fix some bugs"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:49:12.154Z"
+}

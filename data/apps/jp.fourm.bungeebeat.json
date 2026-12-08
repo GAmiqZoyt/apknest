@@ -1,0 +1,52 @@
+{
+  "appId": "jp.fourm.bungeebeat",
+  "slug": "bungee-beat",
+  "title": "Bungee Beat",
+  "summary": "A physics action game where you connect enemies and objects with elastic gum.",
+  "description": "Bungee Beat is a physics-based action game built around elastic gum.\nAim and fire gum at enemies, walls, and movable objects to create connections. The connected targets react to movement, weight, and gum tension.\nUse the environment and different connection points to affect enemies and clear each stage. Enemy movement and object reactions are controlled by ragdoll and physics systems, so the result changes depending on where the gum is attached.\nUse simple touch controls to aim, fire, and manage placed gum. Progress through stages and try different connections to complete each encounter.",
+  "developer": "FourM Inc.",
+  "developerWebsite": "http://fourm.jp",
+  "genre": "Action",
+  "genreId": "GAME_ACTION",
+  "categories": [
+    "games"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Dl50kNsd4jzBFXf1bpWvtYi3zzVBHqHJNJ0jyqXjwPjXwSf8iUmH-RoCLGa9rJu6EPc1JxGjjHK_sBr1qWKa",
+  "headerImage": "https://play-lh.googleusercontent.com/sD5fK3PyUvnGO7C4k1Fx3J9xelxP4CWZimm-0N5AT-Pl1wGPteXCofz34qv1ZJAmaMuINGfjY-ykdYkWde_w",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/2NLeu1hQfSS7FjVGQoxSqDgBqSY_SRm9_Xp7vMBxH6ePPHU2eXwuwqqCD34cmwMK7YUfCsE11m74tGGPBXUTNiI",
+    "https://play-lh.googleusercontent.com/iPI2WTurvcGVW8nYLOMatZ3elSI9PhN1j10OmGerrNdoRJEX9buROHBaw70HPBxa9jz_ZkeLBn1txApiBTiS1A",
+    "https://play-lh.googleusercontent.com/XSVmI-0lSuwz0V4oBwYbQZkdkUvYY2_BQhcQrnpKNz8mAcaSgQYEpT2vKKbEc6F0ijIVwQNw5rawI8PqhSAu4w",
+    "https://play-lh.googleusercontent.com/Z7A4KF4-6zxdze_nvR77e2g2P52YTdPAP1laVBwIYghm_S-8_o1rrmDzUvefGG4mUiEUk-oboWsc4xJmNYBJZQ"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 5092,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "0.19",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Aug 3, 2026",
+  "updated": "2026-12-07",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=jp.fourm.bungeebeat&hl=en&gl=us",
+  "privacyPolicy": "https://corp.fourm.jp/game_privacy_policy-1",
+  "versionHistory": [
+    {
+      "version": "0.19",
+      "date": "2026-12-07",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:29:23.512Z"
+}

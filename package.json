@@ -1,0 +1,23 @@
+{
+  "name": "apknest",
+  "version": "1.0.0",
+  "description": "Automated APK info & download-link site",
+  "scripts": {
+    "fetch": "node scripts/fetch-apps.js",
+    "content": "node scripts/generate-content.js",
+    "build": "node scripts/build.js",
+    "update": "npm run fetch && npm run content && npm run build",
+    "demo": "node scripts/demo-data.js && node scripts/build.js",
+    "preview": "npx --yes serve dist -l 3000",
+    "reset-templates": "node scripts/reset-templates.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "flag-icons": "^7.6.0",
+    "google-play-scraper": "^10.1.4"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "appId": "team.alpha.aplayer",
+  "slug": "aplayer-video-player-cast",
+  "title": "aPlayer - Video Player & Cast",
+  "summary": "Play any video format. Cast to Chromecast, Smart TVs. Built-in browser. PiP mode",
+  "description": "aPlayer is a powerful media utility designed to enhance your viewing experience. It combines a robust high-definition video player with seamless casting capabilities, allowing you to bridge the gap between your mobile device and the big screen.\n\nPROFESSIONAL VIDEO PLAYER\nThe most complete video player for your device:\n● All major formats: MP4, MKV, AVI, MOV, FLV, WMV, MTS, RMVB, 3GP, TS, MPG\n● 4K Ultra HD & 1080p Full HD with hardware acceleration\n● Variable speed: 0.5x to 2.0x\n● Subtitles support: SRT, VTT\n● Gesture controls: swipe to adjust volume, brightness, and seek\n● Picture-in-Picture (PiP) mode\n● Night Mode for comfortable low-light viewing\n● Screen lock to prevent accidental touches\n● Automatically organizes videos from local storage and SD card\n● Cache web media into the app's internal sandbox for stable, smooth playback without internet.\n\nCAST TO TV\nCast your videos to the big screen effortlessly:\n● Chromecast & Google Cast: All devices with Google Cast built-in.\n● Smart TVs (Native Receivers): Optimized experience with our dedicated aPlayer Receiver apps available on:\n\t- Android TV & Google TV\n\t- Apple TV\n\t- LG Smart TV\n\t- Samsung Smart TV\n\t- Roku Devices\n\t- Web Browser\n● DLNA receivers: Support for various DLNA-certified video streaming devices.\n\nBUILT-IN WEB BROWSER\nA smooth, privacy-friendly browser integrated directly in the app:\n● Browse your favorite websites and enjoy online video content\n● Multi-tab support for easy navigation\n● Browsing history & bookmarks stored locally on your device\n● Privacy mode for a more secure browsing session\n\n---\nDISCLAIMER\naPlayer is a media playback and transmission tool. It does not host, store, provide, or modify any third-party media content. Users are solely responsible for ensuring that their use of this app complies with all applicable laws and the terms of service of any content platforms they access.\n\nChromecast is a trademark of Google LLC. Apple TV is a trademark of Apple Inc. Roku is a trademark of Roku, Inc. This app is not affiliated with or endorsed by any of these brands.\n\nStreaming performance depends on Wi-Fi network quality and device compatibility.\n\nPRIVACY POLICY\nhttps://aplayer.co/privacy-policy\n\nTERMS OF USE\nhttps://aplayer.co/terms-of-use",
+  "developer": "Alpha Studio Team",
+  "developerWebsite": "https://aplayer.co",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/26BEpz_P9V_7klCnptqzzlSH-0cjBFdwJqXMSzzhf6QVENegWOVC6txEPL_u78h7K3ewTH_A94zaggmF04ksTw",
+  "headerImage": "https://play-lh.googleusercontent.com/90LA84r9s2AUume5ahi45R7FpI6Ixf4LQ2RHZe7oX2Q02iWb7VxqwdZitdGxffIB6P83QVFxjDD329iochqb",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/wTSqNoWzn3c3soytm9S-4kePUNHWyS6cp2m1Z8SVM3uf3nPqLS2r0Us35Z6l-f3-rGIyNv3FpHHkBwtqDYyYXg",
+    "https://play-lh.googleusercontent.com/eJI-dv-c_DtwUvVGIYibniSlSL43aOkPFwz33Dzr99VNyxGb7_8myxQu3Odgj5_iPFtQdc6FhrFGE-UtD1aWFRE",
+    "https://play-lh.googleusercontent.com/BSN2Fz7e0mYKzLC6ZLtVhdSAcYonvQzsKlXd-vEMI2iOEUJ_Qc72Wsjhiqnmj7XSPxmCv2aIE2sdBNVgdSPcog",
+    "https://play-lh.googleusercontent.com/GIa-OLfHbTeK8f47RHtO8Wai6EYSAMcbtrxHHZX4uNmuhWvDC3qCxaSUNtjn9lg8HUpT6yNXfrAgz1S2nRvF",
+    "https://play-lh.googleusercontent.com/Nnrnd5xWxW1u7rd8s2utUugz6-aZwwTFc-i-XatMiGZl_3LlAAAGPCwkPqjzf43gnQXvofsu1gOlU3L84gnA",
+    "https://play-lh.googleusercontent.com/C-rf5pA_g0nMVxTpqpUI-swZyVKwotKsLP7nrFadfqHb2ibddWeRFkijlSq8v3ovUPMvdIkuzuvPlUDpmelNYw",
+    "https://play-lh.googleusercontent.com/9MFZa-C3oHgQ1RMDqPZJtrJenGBTE0uyXh-mHsN2EB2FG0L16IYVcI_nquesiNxmv3lf7xFg6EpzfGwiSveD8w",
+    "https://play-lh.googleusercontent.com/G94lLk87FKeBPWaGHhqJgHFfbLiK_Bh5BKxmph5WBoOR4tU0RcfDlhHFvYjICgDo8ku_50Pq68MJ4a-wGux1"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 4905,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "3.8.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jun 6, 2020",
+  "updated": "2026-12-04",
+  "recentChanges": "Added subtitle support for offline videos.\nFixed Premium being disabled when offline.\nFixed subtitles not showing on the web receiver.",
+  "playUrl": "https://play.google.com/store/apps/details?id=team.alpha.aplayer&hl=en&gl=us",
+  "privacyPolicy": "https://aplayer.co/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "3.8.0",
+      "date": "2026-12-04",
+      "changes": "Added subtitle support for offline videos.\nFixed Premium being disabled when offline.\nFixed subtitles not showing on the web receiver."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:23:22.647Z"
+}

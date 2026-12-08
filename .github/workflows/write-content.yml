@@ -1,0 +1,39 @@
+# Every 3 hours: write AI content until Gemini's free daily limit runs out.
+# When it runs out, the next runs exit in seconds until the limit resets
+# (midnight Pacific ≈ 1 PM Pakistan time), then writing continues automatically.
+name: Write content
+
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apknest-data
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - run: npm run content
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Save new pages
+        run: |
+          git config user.name "apknest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data || true
+          git diff --cached --quiet && exit 0
+          git commit -m "New app pages $(date -u '+%F %H:%M')"
+          git pull --rebase origin main
+          git push

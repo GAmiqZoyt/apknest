@@ -1,0 +1,57 @@
+{
+  "appId": "app.zeniptv.mobile",
+  "slug": "zen-iptv-player",
+  "title": "Zen IPTV Player",
+  "summary": "Your IPTV, simplified.",
+  "description": "The smartest and most beautiful IPTV player application!\n\nL'application de lecture IPTV la plus belle et intelligente !\n\nZen IPTV Player charge vos contenus et les affiche dans une interface claire et soignée digne des plus grandes plateformes de SVOD. Il s'agit de la seule application de ce standard disponible sur tous vos appareils. Commencez à regarder sur la TV puis finissez sur le téléphone, la tablette ou votre ordinateur !\n\nZen IPTV Player  loads your content and displays it in a clear, polished interface worthy of the biggest SVOD platforms. It's the only app of this quality standard available on all your devices! Start watching on your TV and then finish later on your computer, tablet or phone!\n\nAll the basic functions of an IPTV playback application are available: \n\n- TV channels, Catchup, Movies and Series.\n- 4K, HDR and Dolby Vision support.\n- Multi-language subtitles and audio tracks.\n- EPG: Electronic Program Guide (TV Guide).\n\nPlus features never seen before in the IPTV world:\n\n- Picture in Picture.\n- Automatic grouping of different versions of a movie, series or TV channel (SD, HD, FHD, etc.).\n- Popular movies and series.\n- Latest films and series added.\n\nFinally, with Zen Access IAP you can give your IPTV superpowers:\n\n- Create multiple watch profiles for your whole family.\n- Resume movies and series you watch where you left off.\n- Add movies, series and TV channels to your favorites lists.\n- Compositions, statistics and scores of Football matches.\n- Available on all your devices with the same account!\n\n\n\nIMPORTANT / LEGAL: Zen IPTV Player does not and will never provide any content for viewing. The application allows you to play video sources, just as a browser allows you to display web pages. However, you must not use Zen IPTV Player to play sources to which you do not have the rights, under penalty of prosecution by the rights holders. Zen IPTV Player does not endorse illegal IPTV subscriptions.\n\nEULA : https://zeniptv.app/cgu.html",
+  "developer": "Mayutoni Apps",
+  "developerWebsite": "https://zeniptv.app",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "apps",
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/q-Cw7gxd_iFHAIY-XoDd8HIrvrYHvYK83k2EwSMAqjsTw6VyPP6E1U_KwCoYEy0aJSzeUfebovCPWs5B7TJL70Y",
+  "headerImage": "https://play-lh.googleusercontent.com/k_8f7rWd9Kk7sGxgsyeloM3vJOWzXPeJJzpIxgldla5QGl81dgEcN5bYAp3epjvJzoBjUn6cBxpY10Y47KfDRaU",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/2KZSzhgMdUtZ9Z-NSj44evAsjVtea48y7QWt5qxTCPtVl8vSlEv0OGm94bpDQyXRZpNqvwiJuNKnfCj_9jFxuw",
+    "https://play-lh.googleusercontent.com/ERh-Ln2n2bZ5XtSbrJHQcxjo6TUEtORr0PKViZzU0xch2Vo_RZI6-YFJSf4AHyxGqKv8O0ksNNDd2bX9Estz8lQ",
+    "https://play-lh.googleusercontent.com/0jts_CVFmG2j4Gqz8xbZ2vGFyuW-tnDW2BiDhZjP--KHD_i4JSsJ8BEEbI2IVY4vJDmYW6HPIbi36iiUA-J_uJo",
+    "https://play-lh.googleusercontent.com/Qm8limOrTM0CuhrBlHh5pNFr582AhRoX_S7HbFSKC2DlGTjX8zstuikFhP3owbbdfm424OlGt5b5a9dxQxGd",
+    "https://play-lh.googleusercontent.com/7c18VMSL5HzEPbQhbWz424ICnN2hnXJbSGDsZgKsN9lFg3VQK9R9H4LTtYmsLDZXyRQ2eM_qx55s90gbWrNT",
+    "https://play-lh.googleusercontent.com/eh71IWVUP_NZgLQ5tQ5_xJauFdXjlZkTKTyEOVuOx_TCB7neSCxojwUr__eSAJS0qZ4jq4IYo6R2QdeQt0a9Mw",
+    "https://play-lh.googleusercontent.com/kXH0qksxCgBsv7HpgVK5Za7Mksp8SpPqI3IPeQQCV5mhpYb-8S7DR0SzoXXazb7INvGYX97lUPlrjMBBkSxhyw",
+    "https://play-lh.googleusercontent.com/gx4kXwFtKpxFc0a35zjcuAzaWKR2sMG3zxD3fECXvF5d06t8f7sWjf3JvILlC9q4SrIniaBH35HnMCoFZr8x9w"
+  ],
+  "video": "",
+  "score": 4.3,
+  "ratings": 15970,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "2.1.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Sep 21, 2023",
+  "updated": "2026-10-03",
+  "recentChanges": "- Complete redesign of the download manager for improved reliability and stability.\n- Ability to pause and resume downloads at any time.\n- Added localized system notifications for download progress and status.\n- Added an option to configure episode autoplay (never, until the end of the current season, or through all remaining seasons).\n- Replaced all icons with LucideIcons.\n- ... full changelog on Discord",
+  "playUrl": "https://play.google.com/store/apps/details?id=app.zeniptv.mobile&hl=en&gl=us",
+  "privacyPolicy": "https://zeniptv.app/privacy_policy.html",
+  "versionHistory": [
+    {
+      "version": "2.1.0",
+      "date": "2026-10-03",
+      "changes": "- Complete redesign of the download manager for improved reliability and stability.\n- Ability to pause and resume downloads at any time.\n- Added localized system notifications for download progress and status.\n- Added an option to configure episode autoplay (never, until the end of the current season, or through all remaining seasons).\n- Replaced all icons with LucideIcons.\n- ... full changelog on Discord"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:23:51.341Z"
+}

@@ -1,0 +1,56 @@
+{
+  "appId": "com.oumi.utility.media.hub",
+  "slug": "vidhub-video-player-library",
+  "title": "VidHub: Video Player & Library",
+  "summary": "4K video player and scraper: support cloud drives, NAS, Emby, Jellyfin &amp; Plex",
+  "description": "VidHub is a video player and media library manager for Android. Watch your movies and TV shows in HD, 4K HDR and Dolby Vision, play MP4, MKV and ISO files, and use embedded or external subtitles. Stream videos from cloud storage, download files from your connected cloud drives, and access your NAS and media servers in one app.\n\nCloud video player and downloads\nConnect Google Drive, OneDrive, Dropbox, etc.\n\nBrowse your cloud files and stream videos directly from supported cloud drives, or download videos to your device for local playback. Bring your movies and TV collections across multiple cloud storage services together in one video player.\n\nVideo player for MP4, MKV, ISO and more\nPlay a wide range of video formats, including MP4, MKV, AVI, MOV, RMVB and WMV. Open ISO disc images directly in VidHub. From a single video file to a movie collection, use one media player to browse and watch your content.\n\n4K HDR and Dolby Vision playback\nEnjoy HD and 4K video playback with support for HDR and Dolby Vision. Watch compatible movies and TV series with high dynamic range on supported displays. Playback capabilities depend on your device, display and media file.\n\nStream from NAS, SMB and WebDAV\nConnect to network-attached storage (NAS) and shared folders using SMB/CIFS or WebDAV. Browse videos on your network and stream movies from connected storage directly in VidHub. Keep your collection on your NAS and access it through the player.\n\nConnect to Emby, Jellyfin, Plex and fnOS\nAccess your personal media servers from VidHub. Connect to Emby, Jellyfin, Plex or fnOS to browse your movie and TV show libraries and play videos with the same familiar interface.\n\nSubtitles for movies and TV shows\nWatch videos with embedded subtitles or load external subtitle files. VidHub supports subtitle formats including SRT, SSA and SUB. Enable or disable subtitles to match your viewing preferences.\n\nOrganize your movie and TV library\nTurn your video collection into a browsable media library with movie and TV artwork. Use built-in library management tools to organize your content and sort videos by type, date, rating and more. Find a movie or choose a TV series from your collection without searching through scattered files.\n\nManage your cloud files\nRename or delete files on supported cloud connections to keep your video collection organized. Bring cloud file management, video downloads and playback into the same app.\n\nWhether you need an MKV player with subtitles, an ISO player, a NAS video player or a way to watch movies from your cloud drives and media servers, VidHub brings your collection together.\n\nMetadata and artwork are sourced from TMDB, a community-maintained movie and TV database.",
+  "developer": "Oumi Software",
+  "developerWebsite": "https://okaapps.com",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/3gWe8KPZJDZfvdaFklf0gQtpTPvOu6uEyEkqZSEEDDq07dq1WEGHQLhNRp8z3B5AQzMD6VDAdg1xwCtoMD1c",
+  "headerImage": "https://play-lh.googleusercontent.com/QuygNrioouo_fIKnoDxE606gfNt9Yt5PvxEKguzpccYo_PXccW34diszxSmq8IZMFmmNE6zAUd4vNHPGYxxM2w",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/fxIQrPiY4LNU5zso0iMslUX2DZ6r9GCGJyTeNXjUdGxrinqW-jlosZmxQdnfqj9vnMLzBqMtffw7FI4vOKUw",
+    "https://play-lh.googleusercontent.com/GmwqmNCo4baesXHLeBZa0qDyouE1qRA-L5ASUxm7c_w7A9Bauc5uI16J28cxJ3GKiUI3w2G3Tl-KSfpQDqiM",
+    "https://play-lh.googleusercontent.com/qU7PvQtUAcJZKpgLeZN2L-TAexjeQEVpaHso2HeHTn0gALQL4C0yUdOV-FAL12qGfOfdhJbH8YpvRLFD3wL4",
+    "https://play-lh.googleusercontent.com/Qnw1RiMhXJITaECVoIEtz3kNxHR4b3CoAyV85MlEjMWywUVDrcAOWNnkbNbdhvt02gnsKqG1WXMlw3cfL8Hg7Q",
+    "https://play-lh.googleusercontent.com/9W8wXLmglsF8OwERGlGu2xILL8wp1w40nZyoAnCDatvbCT1rztcPR7JGR96dm0f8J0WKY-ncrWsQGNRdYcpIzg",
+    "https://play-lh.googleusercontent.com/91SHKS4_3KZlZS0_JjlL_-QEkrCz_vZFQLeVXDTAEz2c8I4Hjf-oQN9KStQJIvWL_okbuy0SQc6Qhy1PNt5E",
+    "https://play-lh.googleusercontent.com/VOS8pgCzbhHqYgfYIf2HWx8xAmjaXekzg8113r9UdjrIcuTRvASNa6HyPMVOf0f78ApgldodeAq_bswg7m82vsg",
+    "https://play-lh.googleusercontent.com/08QsnmzW2FyDI3vRjlIXXe1e7vlhcrwVPLvlbNWrJ1k2giqAEmoI1kVvyTVEl3ILuBfOQLzdV4GkRSeAOFLn"
+  ],
+  "video": "",
+  "score": 3.7,
+  "ratings": 1199,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "3.0.4",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Dec 18, 2024",
+  "updated": "2026-11-11",
+  "recentChanges": "- Fixed Emby library and subtitle issues.\n- Improved playback stability.\n- Fixed external subtitle sync.\n- Added network buffering progress.\n- Improved file source and player info.\n- Use the current position to set intro/outro skips.\n- Fixed some Jellyfin download failures.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.oumi.utility.media.hub&hl=en&gl=us",
+  "privacyPolicy": "https://okaapps.com/privacy_vidhub",
+  "versionHistory": [
+    {
+      "version": "3.0.4",
+      "date": "2026-11-11",
+      "changes": "- Fixed Emby library and subtitle issues.\n- Improved playback stability.\n- Fixed external subtitle sync.\n- Added network buffering progress.\n- Improved file source and player info.\n- Use the current position to set intro/outro skips.\n- Fixed some Jellyfin download failures."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:23:18.976Z"
+}

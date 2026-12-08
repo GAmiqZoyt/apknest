@@ -1,0 +1,150 @@
+{
+  "appId": "com.mxtech.videoplayer.ad",
+  "slug": "mx-player",
+  "title": "MX Player",
+  "summary": "Powerful video player with advanced hardware acceleration and subtitle supports",
+  "description": "Powerful video and music player with advanced hardware acceleration and subtitle support\n\nKey Features:\n\na) HARDWARE ACCELERATION — Hardware acceleration can be applied to more videos with the help of new HW+ decoder.\n\nb) MULTI-CORE DECODING — MX Player is the first Android video player which supports multi-core decoding. Test results proved that multi-core device's performance is up to 70% better than single-core devices.\n\nc) PINCH TO ZOOM, ZOOM AND PAN — Easily zoom in and out by pinching and swiping across the screen. Zoom and Pan are also available by option.\n\nd) SUBTITLE GESTURES — Scroll forward/backward to move to next/previous text, Up/down to move text up and down, Zoom in/out to change text size.\n\ne) Privacy Folder — Hide your secret videos in your private folder and protect your privacy.\n\nf) KIDS LOCK — Keep your kids entertained without having to worry that they can make calls or touch other apps.\n\nSupported Subtitle Formats:\n\n- DVD, DVB, SSA/ASS subtitle tracks\n- SubStation Alpha (.ssa/.ass) with full styling\n- SAMI (.smi) with Ruby tag support\n- SubRip (.srt)\n- MicroDVD (.sub)\n- VobSub (.sub/.idx)\n- SubViewer2.0 (.sub)\n- MPL2 (.mpl)\n- TMPlayer (.txt)\n- Teletext\n- PJS (.pjs)\n- WebVTT (.vtt)\n\nRequired Permissions:\n\nStorage | All Files Access — To identify, organize, and play media files and subtitles stored on your device.\n\nThe following permissions are required for File Transfer feature only. However, users can deny access and use rest of the app functionality:\n\n- Camera — To scan QR codes and establish Wi-Fi Direct/Hotspot connections for file transfer.\n- Location & Nearby Devices — To discover nearby devices via Wi-Fi and Bluetooth for file transfer.\n- Modify System Settings — To enable Wi-Fi/Bluetooth and establish a P2P connection for file transfer.\n\nOptional permissions:\n\n- Notifications — To display playback controls and file transfer status.\n- Display over other apps — To enable Picture-in-Picture (PIP) playback with custom controls.\n- Phone — To autofill your mobile number during sign-up/login (India only).",
+  "developer": "Amazon Mobile LLC",
+  "developerWebsite": "http://apps.mxplayer.in/",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/kuU8L2zHfkE8rDQ8iUwMpYcV8TzUDBz7n_KYaEV4R5M7W5qHiZGqxWk9f1ysP2Lk72GmRTps3iaXUXfH-18pWw",
+  "headerImage": "https://play-lh.googleusercontent.com/XKObxGg4qaNsG2mR3W3lFs5Pxwdw32hA00QRBblxt5xs7AHVv_oxaV-Hz09cDn_hK_3LGhz9MCRLlQaTgqDtrQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/R2JCFtBNXN58UToZSvV6Tz0vwrIXqfWNj5BvxXWVvVpMKeNGo-AVVMPzekeQtzxMVFhgcVE-7DU-p_oPzl0T",
+    "https://play-lh.googleusercontent.com/-fs7qgh-wQt7hI3g18VUnuyqa81UrIysLsMBLk10bPAIDY4nARdRQXW8Q_8d4r4gaO1QhPWRgIrXpovnCzFpphY",
+    "https://play-lh.googleusercontent.com/r0pUk3_BoDnkg_Zau5AqpUed9h88mGdMd1XB6M-_xXP_dSCQwVD7rpEjnQaWVOAINCd_1SeciU5KjlGKgW3_-Q",
+    "https://play-lh.googleusercontent.com/zvXMj5tAUiW2IE2ajUsnf79C_6ezT0_S4vj-Lz0RFHw57Nf8el96Vc2TDHNMMK17lCAFbOwu-rV-pTCbb4MAjw",
+    "https://play-lh.googleusercontent.com/XTOMBRcFBWS-AMDTbcC-4r2AaEndx1OiBLNrTfMLa-r3YbR_N-1dlrRYoGRX-l-fke2bne6HcN6Qxp6L83TcB4s",
+    "https://play-lh.googleusercontent.com/Md5HOL8hqOEGTi_im9LAL0brR4AJhD5yEQxNb-L00KZROEVBOn3xl-OlvruYYkzi-qprCZGAa8Nj74v1AnE9",
+    "https://play-lh.googleusercontent.com/1AxFNkIiz-4dzNnW3OTzkKHggVl2aG4Yt9-A99sUxJqGfJ-oV635pjQ3W4dV-CMhxoFd4Vc9iBhLrQFMZKXkLg",
+    "https://play-lh.googleusercontent.com/WC9x4se6B-uLzrDG5sC-CW7bj0hXJjPn02SEEQyYARfjYfBK22Vy1iwGqUJmlvIEGbRt0ReYSqZ2vtpm2XGBnmI"
+  ],
+  "video": "",
+  "score": 4.2,
+  "ratings": 14399429,
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "version": "3.7.1",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jul 18, 2011",
+  "updated": "2026-12-03",
+  "recentChanges": "Experience a smoother, faster, and more reliable application with our latest update. We&#39;ve squashed bugs and optimized performance to ensure you have the best possible experience.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad&hl=en&gl=us",
+  "privacyPolicy": "https://mx.j2inter.com/about/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "3.7.1",
+      "date": "2026-12-03",
+      "changes": "Experience a smoother, faster, and more reliable application with our latest update. We&#39;ve squashed bugs and optimized performance to ensure you have the best possible experience."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download MX Player APK",
+    "metaDescription": "Get the official MX Player APK for Android. Enjoy powerful video playback with hardware acceleration, subtitle support, and private folders.",
+    "intro": [
+      "MX Player brought to you by Amazon Mobile LLC is a popular video and music player designed for Android users who want a reliable way to enjoy their media files. Whether you are watching saved movies or listening to audio tracks, this application provides a smooth playback experience directly on your device.",
+      "With a massive following of over one billion installs and a strong average rating of 4.2 stars, this tool stands out for its high performance and helpful viewing options. It requires Android 7.0 or higher and includes support for numerous subtitle formats so you can easily watch foreign films or shows."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Hardware Acceleration",
+        "text": "Apply hardware acceleration to a wider range of videos using the updated HW+ decoder for smoother playback."
+      },
+      {
+        "title": "Multi-Core Decoding",
+        "text": "Take advantage of multi-core decoding support, which offers significantly better performance on supported devices."
+      },
+      {
+        "title": "Screen Gestures",
+        "text": "Easily zoom in and out of your video by pinching and swiping across the display screen."
+      },
+      {
+        "title": "Subtitle Controls",
+        "text": "Scroll forward or backward, adjust text placement, and change text sizes using simple subtitle gestures."
+      },
+      {
+        "title": "Private Folder",
+        "text": "Keep your personal or secret video files hidden away safely inside a secure private folder."
+      },
+      {
+        "title": "Kids Lock",
+        "text": "Hand your phone to children safely by keeping them entertained without letting them open other apps or make phone calls."
+      }
+    ],
+    "benefits": [
+      "Enjoy smooth video and music playback on your phone",
+      "Hide sensitive media files in a private folder",
+      "Watch foreign videos with support for many subtitle types",
+      "Keep children safe from touching other apps with Kids Lock",
+      "Easily zoom and pan across the video screen"
+    ],
+    "useCases": [
+      {
+        "title": "Watching Foreign Films",
+        "text": "Easily load subtitle files in formats like SRT, SUB, or VTT to watch international movies with clear translations."
+      },
+      {
+        "title": "Keeping Kids Entertained",
+        "text": "Enable the Kids Lock feature so children can watch cartoons without accidentally making phone calls or opening other apps."
+      },
+      {
+        "title": "Hiding Private Videos",
+        "text": "Store personal recordings in a secure folder to maintain your privacy when sharing your device with others."
+      }
+    ],
+    "pros": [
+      "Advanced hardware acceleration and multi-core decoding",
+      "Supports a wide variety of subtitle formats",
+      "Includes helpful privacy and child lock features",
+      "Simple gesture controls for zooming and subtitle adjustments"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes optional in-app purchases"
+    ],
+    "whatsNew": "The latest update brings a smoother, faster, and more reliable application experience with bug fixes and performance optimizations.",
+    "faqs": [
+      {
+        "q": "Is MX Player free?",
+        "a": "Yes, the app is listed under free apps, though it contains ads and in-app purchases."
+      },
+      {
+        "q": "Is it safe to download this APK?",
+        "a": "Yes, ApkNest provides original and unmodified Android application files for safe installation."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "Does it support subtitles?",
+        "a": "Yes, it supports a wide variety of subtitle formats including SRT, SUB, VTT, and ASS."
+      },
+      {
+        "q": "Can I hide personal videos?",
+        "a": "Yes, you can use the private folder feature to hide and protect your secret video files."
+      },
+      {
+        "q": "How many people use this app?",
+        "a": "The application has reached over 1,000,000,000 installs on the Google Play Store."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.7.1",
+    "writtenAt": "2026-12-08T10:20:02.167Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:22:04.600Z"
+}

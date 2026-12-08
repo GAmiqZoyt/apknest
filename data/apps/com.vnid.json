@@ -1,0 +1,56 @@
+{
+  "appId": "com.vnid",
+  "slug": "vneid",
+  "title": "VNeID",
+  "summary": "Application for electronic identification and authentication VNeID",
+  "description": "VNeID application is an application developed by the National Population Data Center - Ministry of Public Security of Vietnam based on the application of population data, identification and electronic authentication.\n\nVNeID application applies to people living and traveling in Vietnam.\n\nVNeID application has the value to replace traditional papers, identify citizens in the digital environment, provide utilities to develop digital citizenship, digital government, digital society, help citizens to declare medical reports and quick domestic travel declarations. In addition, the application helps the authorities to trace secondary COVID-19 infections and notify the people in a timely manner.\nAccess: By using the Application, the User agrees to allow the application to have access to the following functions:\n(1) Access to the Internet from the user device\n(2) Accessing the camera to scan the QRcode on the CCCD card helps to shorten the time to enter basic information of Citizens and scan the QRcode at the scanning point for quick travel and medical declaration.\n(3) Access to Photos, videos, audios and files on the device to store QRcode images for inspection when passing through citizen checkpoints.\n(4) Send notifications to the user's device.\nCollection of personal information: The user enters data, declares medical information, moves domestically, or declares on behalf of another person with that person's permission and consent to provide information. Personal information includes: Full name, Phone number, Citizen identification, Gender, Year of birth, Permanent address, Nationality, health status, place of departure, destination, vehicle number plate and exposure to people with COVID-19. All information is collected with the user's permission by entering the forms and submitting them to us.\nUsers are solely responsible for their behavioral capacity in the use and input of information.\n\nProtect privacy and copyright: User's data will be stored and secured by the National Population Data Center, Ministry of Public Security and used only for COVID-19 prevention and control, helping health protection and disease prevention, absolutely do not use for commercial purposes, do not invade private life. Data may be shared with Health Authorities and other competent authorities to better serve the prevention of COVID-19 disease.\nIn addition to the above purposes, the application developer does not collect and use user information for any other purposes. And will not disclose any information that may harm or perform any illegal acts on user privacy according to Vietnamese law or application policy.\n- No location collection: VNeID does not collect data about your location.\n- Anonymity: People join the community anonymously with others. Only the competent authorities can know those infected and those suspected of being infected by close contact with a person with COVID-19 and conduct tracing.\nSee terms of use and privacy policy at: https://sites.google.com/view/chinh-sach-vneid/home",
+  "developer": "Trung tâm dữ liệu quốc gia về dân cư",
+  "developerWebsite": "https://vneid.gov.vn/",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Utqq3TNQjcmk0vSU20EnnkvswdUkehddvz-p99fciGgpuP8ccXnkBS3tadvLh0Yq3szz9kB8i5EtOwOBNkYcMw",
+  "headerImage": "https://play-lh.googleusercontent.com/aGnHRSoxQs5Z5HwYzf0nOp5P4C3EUROzWr_fPeOP3lthcQfKNPF34V_sJiTBMXSWPgddHPhmYfYDpCqRUP4OJM8",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/v9QGGoddiveZZQ7iaem1QFNwTXI5ww2ZufFisLLW-LHQc7kon8ZvSsd038ELzjIvSUzt2ZvLDI6ab0-7Pr3bCA",
+    "https://play-lh.googleusercontent.com/sgXYhG3eHNPz0bcPFlwmGnswOe-ofHTtIKCbBnNngJew3zdy00Az00VntI9pd1lujbPz5vzWFihgR9AnZdrsnA",
+    "https://play-lh.googleusercontent.com/NwjDZqfOmgD1PT4aIAYaQuDkDLgPbCt5qhPxpahyE7O-HsvX-b0zQ8yLlWhWxB4JbA4IblAiHt37A8cvPfR7Uw",
+    "https://play-lh.googleusercontent.com/lD821YQpfOD1oIQKjcv4pMBQt_qjX90P9K7rBRSn5RrGwL_sjoEAedCW4yUHWYtZhoBlAdOGx_tTfwnzfFb2jw",
+    "https://play-lh.googleusercontent.com/v9QGGoddiveZZQ7iaem1QFNwTXI5ww2ZufFisLLW-LHQc7kon8ZvSsd038ELzjIvSUzt2ZvLDI6ab0-7Pr3bCA",
+    "https://play-lh.googleusercontent.com/sgXYhG3eHNPz0bcPFlwmGnswOe-ofHTtIKCbBnNngJew3zdy00Az00VntI9pd1lujbPz5vzWFihgR9AnZdrsnA",
+    "https://play-lh.googleusercontent.com/NwjDZqfOmgD1PT4aIAYaQuDkDLgPbCt5qhPxpahyE7O-HsvX-b0zQ8yLlWhWxB4JbA4IblAiHt37A8cvPfR7Uw",
+    "https://play-lh.googleusercontent.com/lD821YQpfOD1oIQKjcv4pMBQt_qjX90P9K7rBRSn5RrGwL_sjoEAedCW4yUHWYtZhoBlAdOGx_tTfwnzfFb2jw"
+  ],
+  "video": "",
+  "score": 4.2,
+  "ratings": 287019,
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "version": "2.3.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jan 14, 2023",
+  "updated": "2026-11-20",
+  "recentChanges": "- Cập nhật giao diện trang chủ.\n- Bổ sung hiển thị, xuất trình vé điện tử xe khách; hiển thị Giấy chứng nhận giáo viên dạy thực hành lái xe.\n- Bổ sung chức năng ẩn Phiếu lý lịch tư pháp; hủy tích hợp thông tin tình trạng hôn nhân và giấy chứng nhận về đất đai.\n- Cập nhật dịch vụ công hộ chiếu, căn cước, cấp con dấu mới và các thủ tục liên thông.\n- Hoàn thiện chức năng đăng ký, gia hạn chứng thư số.\n- Sửa lỗi, cải thiện độ ổn định và bảo mật.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.vnid&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/vneid-chinh-sach/home",
+  "versionHistory": [
+    {
+      "version": "2.3.0",
+      "date": "2026-11-20",
+      "changes": "- Cập nhật giao diện trang chủ.\n- Bổ sung hiển thị, xuất trình vé điện tử xe khách; hiển thị Giấy chứng nhận giáo viên dạy thực hành lái xe.\n- Bổ sung chức năng ẩn Phiếu lý lịch tư pháp; hủy tích hợp thông tin tình trạng hôn nhân và giấy chứng nhận về đất đai.\n- Cập nhật dịch vụ công hộ chiếu, căn cước, cấp con dấu mới và các thủ tục liên thông.\n- Hoàn thiện chức năng đăng ký, gia hạn chứng thư số.\n- Sửa lỗi, cải thiện độ ổn định và bảo mật."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:43:50.233Z"
+}

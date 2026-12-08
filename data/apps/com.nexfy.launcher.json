@@ -1,0 +1,56 @@
+{
+  "appId": "com.nexfy.launcher",
+  "slug": "nexfy-launcher-for-android-tv",
+  "title": "Nexfy Launcher for Android TV",
+  "summary": "AI-powered, fast, and customizable modern home screen for Android TV",
+  "description": "Nexfy Launcher is a minimalist, fast, and intelligent home screen application specifically developed for Android TV devices, prioritizing speed, simplicity, and an AI-driven user experience. If you are tired of cluttered interfaces, eye-straining ads, and unnecessary bloatware that slow down your system, Nexfy offers the lightweight, modern, and smart alternative you have been looking for.\nDesigned to use your device's resources efficiently, Nexfy Launcher ensures unmatched fluid performance both in your daily multimedia streaming and general television usage.\n\nKey Features:\n\n• AI-Powered Voice Control & Chat: Experience the future of television with an integrated AI assistant. Manage your application workflow, launch apps, and interact with a built-in AI chat bot using advanced voice commands directly from your remote.\n• Advanced Multi-Provider Weather: Stay updated with accurate weather data. Choose your preferred global weather service provider and customize your forecasting experience to match your local needs.\n• Live Atmospheric Backgrounds & Extended Gallery: Transform your living room with beautiful live atmospheric backgrounds that react dynamically, or choose from a massive library of high-quality static wallpapers.\n• Minimalist Design: Focus only on what you need on your TV screen with a clean, modern, and eye-friendly user interface.\n• Fast and Fluid Performance: Thanks to its lightweight and optimized codebase, it runs at maximum speed without stuttering, even on low-end Android TV boxes.\n• Easy and Organized Customization: Easily pin your most-used favorite apps to your home screen, organize them as you wish, and access them with a single click.\n• Advanced Network Tools: Monitor your streaming and cloud gaming performance instantly with smart tools like real-time network traffic tracking and a ping indicator.\n• Resource-Friendly Structure: It operates efficiently without taxing the system in the background, preventing freezing or lagging issues by avoiding unnecessary CPU and RAM consumption.\n• Full Compatibility with Android TV Hardware: Offers flawless navigation and ease of use with standard television remote controls.\n\nAccessibilityService API Disclosure:\nNexfy Launcher uses the AccessibilityService API to detect remote control button presses (such as Home, Back, or custom shortcuts) and enable custom button mapping for seamless TV navigation. This service is strictly used for button action handling. We do not collect, store, or share any personal or sensitive user data through Accessibility APIs.\n\nExperience Nexfy Launcher now to declutter, completely simplify, and bring next-generation AI intelligence to your TV experience!",
+  "developer": "Reefquiet",
+  "developerWebsite": "https://github.com/reefquiet",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/QqxbkIPY8s6_W8LiFA3xtZzQBQCH02zULXO9Bkx_HmyjrdaYWjIb5QrEINL5lIkr-REQFNYHcZqdQyXix9Ptc_E",
+  "headerImage": "https://play-lh.googleusercontent.com/dvTzzIVNSzRpW0ZFfN7e1EmQ7B6Y2jSC_BBbVQvrnHZiNT9aOzW6IUfqSGBmTzO5Xjxgkbw8reSmAkI6adZDGQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/LhIGkOZsPSZLN4YldHUKepy5acvwK0iybQgSgrvseIoh5osEsBaG14HdxJcNZKRL2_iV6UgiMHdS-qUEtlr6zZQ",
+    "https://play-lh.googleusercontent.com/LhIGkOZsPSZLN4YldHUKepy5acvwK0iybQgSgrvseIoh5osEsBaG14HdxJcNZKRL2_iV6UgiMHdS-qUEtlr6zZQ",
+    "https://play-lh.googleusercontent.com/nKY60-rsjvLxI_aPjwSx155QzLS1dQCJfmR9oV0uKk1EL_ObYg2GRuj5N1rdXgmB73FBlJLXkh9EuY4XkaEt4kM",
+    "https://play-lh.googleusercontent.com/K9ttTiMPH5yJjNowVd1WMKx3fx3_1XrnGI7gxn7-IOq1wjm6mVTCuFcMIDru7khBANsDKPHWXzVDywxuoP9LEhQ",
+    "https://play-lh.googleusercontent.com/TQMvyHwC4ogkkJFL3IV5ErMB7EC_byreFQmFi1szYAQUaFschnIa8ZDsVKdJRsw0s7-WPMktv-uK73xLOfI0JII",
+    "https://play-lh.googleusercontent.com/P2DE5zodwOGycjn64DUOeAT2TKag0vif6PRTohNaUv4dXH68thJA0Cetu2UzBAqYMiz8bPIy9lheFICrktup",
+    "https://play-lh.googleusercontent.com/jsWMi3EF56E2JrSiHDfVqGgDp9eq57qjzGToxYLJY1JTrM8HmJbNaEbaK9KuvRAIl2osx3rnZwrynuHXNdzE3lk",
+    "https://play-lh.googleusercontent.com/0KlOfN3_aZlf6CptUlUG1H_RhGGuIkeEZWbV-Fith7_C-BIqEIooVGGw3r7CJ_KvY_Cr3GBLl0FjPOTFXCvpgw"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.3.3",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jul 26, 2026",
+  "updated": "2026-11-22",
+  "recentChanges": "- Version 1.3.3 is live!\n- [NEW] Added show/hide toggles for top bar icons.\n- [NEW] Added a Launcher Settings shortcut in All Apps when the Settings icon is hidden.\n- Fixed visibility/focus behavior for the search, connection, and weather icons.\n- Made football detail screen improvements.\n- Enabled switching to HDMI inputs in the Inputs list.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.nexfy.launcher&hl=en&gl=us",
+  "privacyPolicy": "https://docs.google.com/document/d/1qNE4jPXXUUN2Mj_97Km5nSHRJwen6eObO2YR9Qw2yr0/edit?usp=sharing",
+  "versionHistory": [
+    {
+      "version": "1.3.3",
+      "date": "2026-11-22",
+      "changes": "- Version 1.3.3 is live!\n- [NEW] Added show/hide toggles for top bar icons.\n- [NEW] Added a Launcher Settings shortcut in All Apps when the Settings icon is hidden.\n- Fixed visibility/focus behavior for the search, connection, and weather icons.\n- Made football detail screen improvements.\n- Enabled switching to HDMI inputs in the Inputs list."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:10.219Z"
+}

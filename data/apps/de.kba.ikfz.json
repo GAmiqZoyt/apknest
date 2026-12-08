@@ -1,0 +1,56 @@
+{
+  "appId": "de.kba.ikfz",
+  "slug": "i-kfz",
+  "title": "i-Kfz",
+  "summary": "Vehicle registration document - manage digitally and securely",
+  "description": "The digital vehicle registration document (DFZ) is a digital version of the vehicle registration certificate that can be used in the i-Kfz app on your device. With the i-Kfz app, vehicle owners can view, update and, if necessary, share their vehicle registration document (Zulassungsbescheinigung Teil I (ZB I)) anytime, anywhere. This facilitates access to important vehicle data and reduces the amount of paperwork required. The app also offers a secure and user-friendly way to manage vehicle registration certificates digitally.\n\n\nApp functions:\n\nADD:\nVehicle owners can have a DFZ issued either using the eID function or by scanning a QR code in the app. There are several options for obtaining a QR code: QR codes are provided both on site, during the registration process or on request, as well as when registering online.\n\nUPDATE:\nThe validity and current status of the digital vehicle registration document are automatically checked when the app is opened. The i-Kfz app also offers automatic updates, such as reminders of upcoming periodic technical inspections.\n\nSHARE:\nWith just a few clicks, the vehicle owner can generate any number of shared versions of a DFZ and share them with third parties via link or QR code for permanent or temporary use.\n\nVIEW:\nWith the help of a user-friendly display, you can view your vehicle and owner data at any time, even without an internet connection, and present it during a traffic check or periodic technical inspections, for example.\n\nDELETE:\nYou can delete the DFZ and its shared versions in the app yourself.\n\n\nThe i-Kfz app is constantly being developed. We welcome feedback in the store or in the app.\n\nIf you have any questions or suggestions, our support team will be happy to assist you: i-Kfz@support.bdr.de\n\n\nPrivacy policy:\nhttp://www.kba.de/app-dse_en\n\nAccessibility statement:\nhttp://www.kba.de/app-bfe-android_en\n\nEnd User Licence Agreement (EULA):\nhttp://www.kba.de/app-eula_en",
+  "developer": "Kraftfahrt-Bundesamt",
+  "developerWebsite": "https://www.kba.de/i-kfz-app",
+  "genre": "Auto & Vehicles",
+  "genreId": "AUTO_AND_VEHICLES",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/aSXxzyJgIiTQ-sCMfZbaoRT_GPYLewn67RC_Or2ebNDM7mgN4M2Rqr-F5gEjr90-vRsHUIoXq-8Fw48jO6KhlA",
+  "headerImage": "https://play-lh.googleusercontent.com/q85znjzIUPvt9y3AqFTt2JEhxeZxQpnH4ZSjSNU0_WdW40CbnE9bBJ84VmXaXQwdYChW5Bjwbt8egHIykythzg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/-qAmIImQGLFyvQIvHStsrcE4zmhctabXgyezJfMxcfgT88iK2Acf3jZUdrVpsJqwOyZOfwG_JUX2NwEWD2Vz",
+    "https://play-lh.googleusercontent.com/SzNkT29i2PFK6npi8EdmfgPbGnL5BBtUYuzkhl0nyBnuy7wJZOd0UUQd1-2SrqhfABvZMe6qRGf5vi1KT86p",
+    "https://play-lh.googleusercontent.com/5F64M5VeKz43eS6TgAL5u_tniLjH0lpKyt9rJGi4ZNhZd_z-cUjMP7vp1vl3N4Vo3Uu1rcHM_-AKvNfyTM47pQ",
+    "https://play-lh.googleusercontent.com/zrdzJmAbVrDxVtO0n20qg5oYntFx151qMutdv1OS2TuWaNp2hh7YTrRALAbCWAGonAsgb3BD0MhdSOFzNp9LpXA",
+    "https://play-lh.googleusercontent.com/T36lzbVJ4_ai1GH2jFtfD7f0CsRQk-tBGfWisd0880dtzLMEta41At6YwK7qCaIVrbQQCBq-Aa-IGjOOLKJ0nA",
+    "https://play-lh.googleusercontent.com/XPX6LO7cZjUTbR0Q6mChPNkD4ChXlS8RgHKcn-wu2o8seHhZ3wQ19FI6GC_YJwe0IgOqd94EQ4Jqr9AQub_S",
+    "https://play-lh.googleusercontent.com/VEgwlCy9zUSPXG6gFHfH9jue_4P_yxRKM4xqElIytbZj0v1m9dgWGj_POnG9tnvw23j2caqcJqbtK0z5UtMR",
+    "https://play-lh.googleusercontent.com/n-Ho065O4UEkay0YjekvhpKT6_NuLmoest5vglspz1F2F52Acuyi28LEMAOPLFPY48neO8rcmaz-IvQotW4QlA"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.3.3",
+  "androidVersion": "12",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 26, 2025",
+  "updated": "2026-09-23",
+  "recentChanges": "Update of D-Trust certificates",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.kba.ikfz&hl=en&gl=us",
+  "privacyPolicy": "https://www.kba.de/DE/Service/Hinweise/Datenschutz/datenschutz_node.html",
+  "versionHistory": [
+    {
+      "version": "1.3.3",
+      "date": "2026-09-23",
+      "changes": "Update of D-Trust certificates"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:35:33.001Z"
+}

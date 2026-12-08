@@ -1,0 +1,56 @@
+{
+  "appId": "se.hedekonsult.sparkle",
+  "slug": "sparkle-tv-iptv-player",
+  "title": "Sparkle TV - IPTV Player",
+  "summary": "Watch Live TV from your IPTV provider on your Android TV or Fire TV stick",
+  "description": "Sparkle TV DVR/PVR player lets you watch Live TV from your IPTV provider on your Android TV, Google TV or Fire TV stick. Supports formats such as m3u, xtream codes and xmltv as well as other sources such as HdHomeRun and Jellyfin.\n\n\nImportant:\n- Sparkle does not provide any channels, sources or media. All content is provided legally by the individual user.\n- Sparkle has no affiliation with any content provider.\n- Sparkle does not support streaming of copyrighted material without permission from the copyrighter.\n\n\nFeatures:\n- Support for the most common formats such as m3u, xtream codes and xmltv (complete list below)\n- Program guide (EPG), channel guide and list\n- Logotypes and program images in EPG\n- Favorites (*)\n- Sorting of channels and categories (*)\n- Show/hide channels and categories (*)\n- Multiple audio tracks\n- Subtitles (cc/dvbsub/teletext)\n- Auto Frame Rate (AFR)\n- Multiple languages\n- Timeshift (play/pause live streams) (*)\n- Search for channels, programs, movies or series\n- DVR to schedule and watch recorded programs and series (*)\n- Multiview to watch multiple streams simultaneously (*)\n- VOD - catchup, movies and series (*)\n- Themes\n- Home screen integration for \"Play next\", recent channels and recorded programs\n- Use multiple sources at the same time (*)\n- Parental controls for protecting settings\n- Remote control customization\n- Sleep timer\n\n(*) requires Plus-version\n\n\nSupported PVR sources:\n- DVBLink (6.x+)\n- DVBViewer (Recording Services or Media Server)\n- Enigma2 (VU+, Dreambox and more)\n- HdHomeRun (gen 4+)(including Storage Engine for server side timeshift)\n- Jellyfin\n- Playlist/IPTV (m3u/m3u8 and xmltv)\n- Plex\n- Stalker Portal\n- Tvheadend (4.2+)\n- Tvheadend HTSP (api 24+)\n- TVMosaic\n- Xtream Codes Api/IPTV\n\n\nMade in Sweden\n\n\nNote:\n- Most app features are only available on Android TV/Google TV\n- Mobile version can be used to purchase Sparkle TV Plus to be used with compatible devices\n\n\nAll product names (Android TV, DVBLink, DVBViewer, Enigma2, Fire TV, Google TV, HdHomeRun, Jellyfin, Plex, Stalker, Tvheadend, TVMosaic) are trademarks of their respective owners, which are in no way associated or affiliated with Sparkle TV. Featured movies and artwork: (CC) Blender Foundation | studio.blender.org",
+  "developer": "HKAB",
+  "developerWebsite": "https://www.sparkleplayer.com",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/sa-1tqEJo01dQcTxKnhLbX1T43f8ALX1qb1dpO7i_CGFEBpVOHDIGKUBel54aMzP6BikYiD1Qqwvk8gzpJic1w",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaEQtTtvLgLTPbkSpxG8vwBOyfyBtunMzz7WGmicxHslSmVel_88jqnYQWRpW8pvm00PCnf-nBgh95lMoLeJFOoX-jB5-c",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZVXZ_jR_M3cDfzX1O731xVzQmrZBxfwJaOZIGVrRaH12cfFbq7wtOwvbumphylMGX56zXW8-qd5EoW5HSAe-FEBQehXaI",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZjNSqsovEwc3YOsystBl8BMKu5i_ERpb-g-fgxXFMHML9OLRcVnmqrnKAvR0R8KJs3kNtGO2YeADeWwqD2PxvFkYaBeQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaLzJca2JmvRgeQuMcpNXQkWqZQ1_aG7VR0Ap5MLo8EJUDVkTLIWLiWxS-Kds7Cc3tedrbch-CakVxTqZ_dkalznJxOSJw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZL7YpjdI09wYsJAdRpcRpG27jI6ca0FX0fa-ESEl9w4SrUWIly3jMMmn5kmGnzTHDoP8GjlQlJAEkypeJZTK12z2Tx25I",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbNj_-PkBdFslk4N6ibCJRkvi4cQJMzHdPz66kePdmxCjWnBaWeYLDOzLUSuSYloLnuziiTtTuGDZ7f7k1VtLhfeZif53g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY5Ssv2m9aQ9HTh4Kgt4m8meLE8fSoqI-1YBROgH6KYr4ixRQ3tUR1_Art0zN2JuDLcwnMUqU56ff2fWRLrxAWaa5BesmQ",
+    "https://play-lh.googleusercontent.com/vf4Yinj0mjVysL3ZUBcKtFobYJJjnEq_3fK4oVXp9iBMTze7qwWPMiqMRsD0NSTBjxV11Tk2ZKVc4mDlYeBi",
+    "https://play-lh.googleusercontent.com/MDb94MJZS58rPR88dK3UCwo2Bz8XBJNiZLgml68BCr_nyiQXtaK7zsYfVCo3d6ZCTNNpU_vQlVBchHjX_V3KYA"
+  ],
+  "video": "",
+  "score": 3.7,
+  "ratings": 1149,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "2.4.1",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Mar 28, 2022",
+  "updated": "2026-12-03",
+  "recentChanges": "Version 2.4.1:\n- Option to select only channels and/or vod when adding a source\n- VOD\n * Show &quot;All movies/series&quot; as grid\n * Setting to show &quot;item counter&quot; for movies/series\n * Fixed bug when playing series from playlist/m3u\n * Added button icons\n- Ability to show up to 50 recent channels\n- Support for arabic language\n- Stability and performance improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=se.hedekonsult.sparkle&hl=en&gl=us",
+  "privacyPolicy": "https://www.sparkleplayer.com/privacy-policy.html",
+  "versionHistory": [
+    {
+      "version": "2.4.1",
+      "date": "2026-12-03",
+      "changes": "Version 2.4.1:\n- Option to select only channels and/or vod when adding a source\n- VOD\n * Show &quot;All movies/series&quot; as grid\n * Setting to show &quot;item counter&quot; for movies/series\n * Fixed bug when playing series from playlist/m3u\n * Added button icons\n- Ability to show up to 50 recent channels\n- Support for arabic language\n- Stability and performance improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:51.855Z"
+}

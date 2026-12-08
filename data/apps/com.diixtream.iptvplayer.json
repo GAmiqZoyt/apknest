@@ -1,0 +1,56 @@
+{
+  "appId": "com.diixtream.iptvplayer",
+  "slug": "diixtream-iptv-player",
+  "title": "DIIXTREAM IPTV Player",
+  "summary": "IPTV player for M3U, M3U8 &amp; Xtream with EPG, Catch-up &amp; Sports Guide.",
+  "description": "DIIXTREAM is an IPTV player for Android TV, phones and tablets.\nAdd your own M3U or M3U8 playlists, or connect through the Xtream API. Enjoy Live TV and VOD playback from your own playlists using dedicated players, with support for EPG, Catch-up, Multi-view and Sports Guide.\n\nDESIGNED FOR MOBILE & TV\nInterfaces tailored to phones, tablets and Android TV. Use touch controls on mobile, or navigate the dedicated TV interface with your remote and D-Pad.\n\nBUILT FOR YOUR PLAYLISTS\nAdd and manage multiple IPTV playlist sources in one place. Easily search across your playlists for live TV and VOD.\n\nPOWERFUL LIVE PLAYER\nBrowse channels, preview streams, check EPG information and switch channels easily, with Multi-view support.\n\nTV GUIDE & EPG\nCheck program schedules at a glance using EPG information available from your playlist.\n\nCATCH-UP TV\nReplay past programs when Catch-up is supported by your playlist or provider.\n\nSPORTS GUIDE\nBrowse sports schedules by sport, league and date, then find matching channels available in your own playlist.\n\nVOD PLAYER\nEnjoy VOD playback from your own playlists, with playback controls, subtitle and audio options, and Continue Watching.\n\nTV PAIRING\nPair your Android TV with your phone or tablet by entering the code shown on your TV.\n\nMY DASHBOARD\nManage your playlists on the web. Add, edit and organize playlist sources in MY DASHBOARD, then access them on your supported devices.\n\nSYNC ACROSS DEVICES\nSync your playlists across supported devices with MY DASHBOARD. Premium also lets you sync Favorites and Continue Watching.\n\nIMPORTANT\nDIIXTREAM is a media player and does not provide playable media content.\nUsers must add their own content sources and have the necessary rights to access and use them.\n\nDATA SOURCES\nDIIXTREAM uses Trakt but is not endorsed or certified by Trakt.\nSports data provided by TheSportsDB.",
+  "developer": "MINIQUE.AI",
+  "developerWebsite": "https://diixtream.com",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/VaHY3L2CkgkDVqeqBQlLRknEU4qJjTKN5wWwgyLjQIL2YXWBvRE5huR5qpEgWEmwgtef77hg0oQpKFZtWOiD",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYL3oMJzu-Df3UFVmkz4dJQ1DF4JNNH4ZWLp4Z_7XVGE_eYIV_1xLmbQhDj15AKJWj1U5Yn-VXSgFjjuW8_qMsKbk_YRKaq",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ903gNE-CrP2ZPOc97UNQgBntqT-EXOMWQDeAy13c64du-80u4zTS0FYukEuAA-DzWBkLXTlFOttWl7ldC_9AA5jUmwDU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbBGaSoT21nHMiM9QQy5hkPSDDNf3pQF4Y7ICcxPi20ftuWfM4iKFCIeW2l8xINcxatd0-vaPgyHwjjTROhc_L7lNvaiAk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYlLxHxR83mReXUIcMg_a3pxMdMvGnS4JJHhfjZoApvo0qjpA_GD14o3iDDalraCP8n0bhgYECHFPIQX6t1AhxI5QjyDGU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb_sffdV4NTEAPhJfpRyBmNintkc38b5YPQyMWzdmAjV7w6BEafzoaUkwLzqjdbymCySh7YjzeKb3ybrS_F8PMVbasR147G",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY0uhVyDX3iO7iOKWLN0rLx180qUvPUie1Afc7w9MR4cSwckZ95bESe4pH61902aG4trsUFgdnoEPFfdM-_kL9v1SuqTj0",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ6Og3qaMASfjGJ-Q96N43Vt-ta1gbUpine5gid3BAQu9S4_68xSfx3gU_T4s8bpRWmqTZ24LxAuJywmgUlLzZAo5f5-LY6",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYAcGO3xzvMqbV0Xo4OgW0N4YgE-wwBXhGVhMKihzgPoltyHIWp06DJmbidJdXw_BUIpFJyw9NOqFCKH_vuPGKuYheLz4_q",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYOyHPeO1g8f1CFIw_opt_KMXlTNzF00hdGa6yyskzCHX55J0PVyE3rpzRe_w77xpWi2wspCvKi8gJlJBV87PNJG4tHmPQ"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 362,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "Varies with device",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jun 10, 2025",
+  "updated": "2026-11-19",
+  "recentChanges": "[ v.1.2.4 ]\n• Added: Sports Guide for your playlist\n• Added: Catch-up for your playlist\n• Improved: Smart Metadata and channel matching\n• Improved: Live Player navigation and usability\n• Improved: Performance and overall app stability\n• Fixed: Bug fixes and minor usability issues",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.diixtream.iptvplayer&hl=en&gl=us",
+  "privacyPolicy": "https://diixtream.com/privacy-policy/",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-11-19",
+      "changes": "[ v.1.2.4 ]\n• Added: Sports Guide for your playlist\n• Added: Catch-up for your playlist\n• Improved: Smart Metadata and channel matching\n• Improved: Live Player navigation and usability\n• Improved: Performance and overall app stability\n• Fixed: Bug fixes and minor usability issues"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:50.824Z"
+}

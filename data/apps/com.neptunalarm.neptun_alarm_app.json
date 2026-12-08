@@ -1,0 +1,54 @@
+{
+  "appId": "com.neptunalarm.neptun_alarm_app",
+  "slug": "ukraine-alert-map-dron-alerts",
+  "title": "Ukraine Alert Map: Dron Alerts",
+  "summary": "Air raid alerts by district and live targets: drones and missiles on one map.",
+  "description": "Ukraine Alert Map shows what is happening in the sky over Ukraine on one dark map: official air raid alerts by district and the targets that monitoring channels report, live.\n\nTHE MAP\n• Alerts across the country, by district rather than whole regions.\n• The red danger level in a color of its own.\n• Occupied territories from DeepState data (you can turn them off in the filters).\n• Tap a district to see its name, its alert and how long it has lasted.\n• Towns and labels appear as you zoom in.\n\nTARGETS\n• Colored silhouettes by type: Shahed, jet Shahed, recon drone, aviation, cruise missile, ballistic missile, guided bomb.\n• Counters at the top: how many of each are in the air. Tap a counter to see targets of that type.\n• The “Now” list, nearest to your Home first, and “Last 3 hours.”\n• Target card: distance to your Home, course, estimated time, when it was spotted and the source. Follow a target or share it.\n\nRADIO MODE\n• A voice names targets nearby while the app is open. The voice speaks Ukrainian.\n• A 10, 25 or 50 km radius, volume, “Announce distance” and “Nearest target only.”\n\nMY PLACES AND NOTIFICATIONS\n• Home and one more place for free; up to 10 places with PRO.\n• Notifications about an official alert in your places and about targets nearby.\n• On Android, a siren even in silent mode for an official alert at Home (off by default; turn it on in the settings).\n\nWIDGETS\n• A small and a medium home screen widget: the alert map and the target counters.\n\nSUPPORT THE PROJECT (PRO)\nThe map, official alerts, the voice and the course to your Home are free forever. No alert and no target warning is ever behind the subscription.\nPRO adds Family & SOS (create a circle of close people; joining by code is free), quiet hours, smart night notifications, rules for each place and up to 10 places. Patron is everything in PRO, plus more circle seats and extra voices. Monthly or yearly; cancel any time in your store settings.\n\nSOURCES\nThe official alert status and open monitoring channels; the full list is in the menu under Data sources. Occupied-territory borders: DeepState.\n\nIMPORTANT\nThis is an independent app, not a government service. It does not replace sirens or official warnings: when you hear an alert, follow the official instructions. Target positions and arrival times are estimates. A target can change course at any moment.\n\nLANGUAGE\nThe app is in English and Ukrainian: Menu → Language. Place names stay in Ukrainian, and the voice speaks Ukrainian.",
+  "developer": "Володимир Малік",
+  "developerWebsite": "https://neptun.in.ua/",
+  "genre": "Maps & Navigation",
+  "genreId": "MAPS_AND_NAVIGATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/cLmIHJOXCJysy_Cyqmuc8Z-7o-oReJ8XflrHpCLQ9opGEfc8kGN-L68SHWPM-vVPnsTeU2Qf2HpoRmmN6oGFyg",
+  "headerImage": "https://play-lh.googleusercontent.com/jxn7XYgLhEfR6C-QAWgWTK3bCwj5ZuhlSw6iT3QWHlw1cZ98BjC10S_KgwYJTb0R989tnf1F0S4EP4m-HRQcsw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/SuoJ6LGWdFXfx65radODhgCaks9Vh54_pn5I5cBrlSgABUcnoGuvE6RoICCcz0sMOMWOx-IhOar1qK7xWn2QBeA",
+    "https://play-lh.googleusercontent.com/BPVScxdEEJPZdYOJhcgJfDZvmFp-2kE0L-HpNFwQY5pO0PVAsb2kI3FN1Gt7wtLXbOqtdAj3UuKjOdv1z6Jn",
+    "https://play-lh.googleusercontent.com/cmtCunK7Vp_uRaDAmNskLefnuQp3qghq5zRZ-loHJyGg7nSubQEN13dAgiHcxjGL68rIGuhr1uZ0W4-y9taL4w4",
+    "https://play-lh.googleusercontent.com/hgKOCpINuxxNdC_7TaueT-EV8MqK-jMwE-9lTGCnl7xGhQs6EpJ2oaWrzSX9KyJvHpjE5X3ZUZH_xouorg5h",
+    "https://play-lh.googleusercontent.com/BVgsNHfid5FBTMdK4bdbEBhBmBALgSgKlw5JyGzZ_aXeXPPSwA6JbzW9y4wM1ghRMrtGgKknT6ZGV4ABOEUwJ9U",
+    "https://play-lh.googleusercontent.com/URQZKEUzjD0innFKU4ZelKIacbTsD4vjnxLxZo2Nqnm294Huy2Xw5EdQXGuFIgHFJjcjZgzJ7jFSL3HhB3X0qA"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 36544,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "3.3.8",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Oct 22, 2026",
+  "updated": "2026-12-05",
+  "recentChanges": "• Minor fixes.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.neptunalarm.neptun_alarm_app&hl=en&gl=us",
+  "privacyPolicy": "https://neptun.in.ua/privacy",
+  "versionHistory": [
+    {
+      "version": "3.3.8",
+      "date": "2026-12-05",
+      "changes": "• Minor fixes."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:42:28.719Z"
+}

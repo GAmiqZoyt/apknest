@@ -1,0 +1,56 @@
+{
+  "appId": "com.a0soft.gphone.acc.free",
+  "slug": "1tap-cleaner-clear-cache",
+  "title": "1Tap Cleaner (clear cache)",
+  "summary": "Clear cache, search histories, and defaults",
+  "description": "1-Tap to clean all cache files, defaults settings, and SD card. \n\nAre you running out of application storage?\nYou now can get more available storage space by clearing apps created cache/data files.\n\nThere are some cleaners included in this app. Cache Cleaner helps you to get more free space for the internal phone storage by clearing apps cached files, data files. If you have selected to launch apps by default for some actions. Defaults Cleaner helps you to clear the default settings. SD Cleaner helps to delete junk files from the SD card.\n\nFeatures:\n★ 1-tap to clear all cached files\n★ list all default apps and clear selected defaults\n★ home screen widget shows cache and available size\n★ clear cache or history for a specified application\n★ notify if apps used cache size large than your specified value\n★ list applications by either cache, data, code, total size, or app name\n★ show application details page\n\nRequired permissions:\n* READ_HISTORY_BOOKMARKS, WRITE_HISTORY_BOOKMARKS: show and clear browser navigation history records\n* INTERNET: for sending the crash report\n* GET_PACKAGE_SIZE, PACKAGE_USAGE_STATS: get the size information of apps\n* BIND_ACCESSIBILITY_SERVICE: this app uses Accessibility services to automate the function (e.g. clear cache), optional. It helps those who have difficulty in tapping and complete the task easier\n* WRITE_SETTINGS: prevent the screen rotation during the automatic function\n* SYSTEM_ALERT_WINDOW: draw a wait screen above other apps during the automatic function\n\nFor the user's manual, FAQ, please tap MENU > Settings > About for details.\n\nYou have to install this app on the phone storage if you want to use the widget function. It's required by Android.\n\nWe have been selected as a Google I/O 2011 Developer Sandbox partner, for its innovative design and advanced technology.\n\nCredits:\nArabic - Hazem Hamdi\nCzech - Michal Fiurášek\nDanish - Christian Stangegaard Kappelgaard\nDutch - Niko Strijbol, Vincenzo Messina\nFrench - Philippe LEROY\nGerman - Michael Vollmer\nJapanese - nnnn\nHebrew - אלישיב סבח‎\nHindi - Adarsh Jha\nHungarian - RootRulez\nIndonesian - Khairul Agasta\nItalian - Luca Snoriguzzi\nKorean - 장승훈\nPolish - Grzegorz Jabłoński\nRomanian - Stelian Balinca\nPortuguese - Wagner Santos\nRussian - Идрис a.k.a. Мансур (Ghost-Unit)\nSerbian - Dusan Trojanovic\nSlovak - Patrik Žec\nSlovenian - Matevž Kersnik\nSpanish - Alfredo Ramos (Abaddon Ormuz)\nSwedish - Hampus Westin\nTagalog - Angelo Laus\nTurkish - Kutay KuFTi\nUkrainian - Владислав Іванишин\nVietnamese - Nguyễn Trung Hậu\n\nLet me know if you are interested in translating this app into your native language. Thanks.",
+  "developer": "AZSoft Technology Inc.",
+  "developerWebsite": "http://android.a0soft.com/download.htm",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/RTKE8PfBmgWxT1Q7pdvw1kkyHWegQ6c_sBFTfOByK9Ncl9oVn_WA7pqBzYqjRSLY23AmTIHnaVAMZLVLyrFabQ",
+  "headerImage": "https://play-lh.googleusercontent.com/K1Gvyn6UFIWmzFH1JFVeXhfV_sNI1qIPeS0PxaeXPm1aFCJbFAfO9Rix_add7njx1A1THnlb4Q7bYrr-zxTByg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/q5pVt4X91PI-oHHqr1ptU70KgUcuBPFYNFGO7IE59Br7QrAuFPLPSG_8L41vyp8QnTXU9knYL3N8swpZQRCQTEc",
+    "https://play-lh.googleusercontent.com/oEWkOsXawCL_1RyET-U9gU_G8xQkXq4lEKm9XcZ1dr5pheN24tD-ca18EDRDSvnQE8_CUtNTur7-4Zm1DT5dZQ",
+    "https://play-lh.googleusercontent.com/rmsFJK1NQuAsseIogZGhoWdT-b0yru5JY48JnOEQX53JWPdLu2_fryRCB1WWc3rhRfonnN3zn6t5pUI6L9QY",
+    "https://play-lh.googleusercontent.com/I1XWAlkpG9Afo4j7ndmf5uh2kIWvhK8hqBTYmZ_a-kf5NVK5vTjMScCQ_zbWHtA7_F9qFhaNjmawxm1JS1xNRQ",
+    "https://play-lh.googleusercontent.com/HUTYN7D-F4_2tf_wpvtFpxyb2kS1uvLXhXiZxE6M_-_BSQxqlSkwjoBPWRL8m9xK5ZmYsoRN4Pcp_NRIsaGGhw",
+    "https://play-lh.googleusercontent.com/5ZSiqUIxFwQq-dxRPKEb2PhIT7dgLTWN5c7AGX5KFwvZhXm2-5F4nvNswQABHy2irkSKSQmfXTM9JnJMihfDhR4",
+    "https://play-lh.googleusercontent.com/q2WgTnlVKVxMnielNW4UtjjM60pFr_e0ztVwAANduRIJk_sABKpJRhJSaasZs_Je4CFR_O6lP2MNxXgl4cWx",
+    "https://play-lh.googleusercontent.com/v6YDdSyZ5rg5bKPmw4LyauRKIWyVsKLGd_aI6eeZKaoESuU4QZnqxA8EXiMPpBEFoVryZ7eMU1MU1dVhFnh0tg"
+  ],
+  "video": "",
+  "score": 4.6,
+  "ratings": 208238,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Apr 5, 2011",
+  "updated": "2026-12-03",
+  "recentChanges": "v5.32\n★ Fixed: failed to clear the cache on Android 17 Go and some Motorola (Android 17) devices\n★ Bugs fixed and optimizations\n\nv5.31\n★ Fixed: cache clearing failed on Samsung (One UI 9.5) and Motorola (Android 17) devices when using a right-to-left language\n\nv5.20~v5.28\n★ Fixed UI issues for right-to-left languages\n★ Fixed: failed to clear the cache on LineageOs with Android 17 devices",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.a0soft.gphone.acc.free&hl=en&gl=us",
+  "privacyPolicy": "http://android.a0soft.com/privacy_policy.htm",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-03",
+      "changes": "v5.32\n★ Fixed: failed to clear the cache on Android 17 Go and some Motorola (Android 17) devices\n★ Bugs fixed and optimizations\n\nv5.31\n★ Fixed: cache clearing failed on Samsung (One UI 9.5) and Motorola (Android 17) devices when using a right-to-left language\n\nv5.20~v5.28\n★ Fixed UI issues for right-to-left languages\n★ Fixed: failed to clear the cache on LineageOs with Android 17 devices"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:47:45.379Z"
+}

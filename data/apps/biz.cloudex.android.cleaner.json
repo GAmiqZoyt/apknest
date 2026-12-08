@@ -1,0 +1,56 @@
+{
+  "appId": "biz.cloudex.android.cleaner",
+  "slug": "phone-cleaner-pro-clear-cache",
+  "title": "Phone Cleaner Pro: Clear Cache",
+  "summary": "File manager and cleaner to review and clear cache, duplicates and chat media",
+  "description": "A file manager and phone cleaner that frees up storage safely. Find junk files, app cache, duplicates, large files and media from LINE or social apps, check what's inside, then delete them. It also works as a full file manager.\n\nKEY FEATURES\n\n■ Scan and clean\n\"Scan storage\" checks internal storage and the SD card at once, listing by type and size: temp files, logs, thumbnails, empty files and folders, APKs, app leftovers, old downloads and large files.\nOnly rebuildable data and APKs of installed apps are pre-ticked. Files you may have saved yourself appear unticked under \"Check\".\n\n■ Storage history\nDaily usage is recorded on this phone only: changes over up to a year, apps that suddenly grew, a month in review and an estimate of when storage fills up.\n\n■ Clear the cache of all apps\nClear all apps' cache at once via Android's confirmation screen (Android 11+, if supported), or one by one, leaving out apps you choose.\nFor photos, videos and offline data inside apps like LINE and YouTube, it shows per-app steps.\n\n■ LINE and social media\nPhotos, videos and files saved by LINE, WhatsApp, Telegram, Instagram, X, Facebook, KakaoTalk, TikTok and more are totaled per app. Review by type, then delete what you don't need.\n\n■ Duplicates, large files and screenshots\nFinds identical files, even renamed ones, by SHA-256 hash; \"Keep one, select the rest\" always leaves one copy. Filter large files by size (10 MB to 1 GB) and type, screenshots by age, and sort videos by size.\n\n■ App manager\nSort apps by size, name, last use or install date and see their cache. Uninstall several at once, show system apps and extract APKs. See the Wi-Fi and mobile data each app used.\n\n■ Trash and excluded folders\nYour own files go to the trash first, restorable for 7, 14 or 30 days. Excluded folders are skipped by every scan.\n\n■ File manager\nBrowse internal storage, SD cards and USB drives; copy, move, batch rename, share and delete, with tabs.\n• Categories, favorites, recent files and a storage analyzer with a space map\n• Search with wildcards, regex and text inside files\n• Create ZIP (with password or split), 7z and tar; extract RAR and more\n• View images, videos, PDFs and text, and edit text\n\n■ Device info\nMemory, battery, CPU clock, display, sensors and app usage, shown without closing other apps.\n\nPREMIUM FEATURES\n• Similar photos, with the sharpest marked \"Best\" and nothing preselected, and similar videos\n• Blurry, too dark and blown-out photos\n• Swipe cleanup by month, album, videos, downloads, at random or \"On this day\"; swipe up to move to a folder\n• Photo compression keeping date and location, also to HEIC (skips motion photos and Ultra HDR)\n• Video compression to 1080p, 720p or 480p, also in HEVC\n• Your own clean rules: find files by folder, type, name, age or size\n• Unused apps (30–180 days), archivable with data kept on Android 15+\n• Auto clean of rebuildable junk only; reminders incl. fast-growing apps\n• Charge limit notice at a level you set (80–100%)\n• Home-screen widgets (incl. 1×1) and quick-settings tile\n• Battery, memory and CPU clock in the status bar (battery and memory also floating)\n• Battery history (14 days) and health estimate\n• Pure black theme and wallpaper colors\n\nPRICING\nFreeing up space is free from scan to deletion, never \"free to scan, pay to delete\".\nTry Premium features on built-in samples first. Premium is a one-time purchase, not a subscription, for every device on the same Google account.\n\nSAFETY\n• Hidden \".\" folders are never entered (except thumbnails), protecting other apps' marker files.\n• Notifications are off by default, with no scary warnings.\n• No RAM boosting, antivirus or CPU cooling.\n\nPERMISSIONS\n• All files access: to work as a file manager and find junk across storage.\n• Usage access (optional): app sizes and last-used dates.\n• Installed apps list: app manager, leftover detection and APK install checks.\n• Display over other apps: only for the floating label.\n\nAvailable in 39 languages.",
+  "developer": "CloudEx Inc.",
+  "developerWebsite": "https://phonecleanerpro.cloud-ex.biz/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Py-oBRyRdFEHDH_92Fb_NIbypUlzcIm9kYrqDwADS-jc2PqIJgrsLo5cRbWgg1d9-m_prN2ReQXdfpZzwgEI",
+  "headerImage": "https://play-lh.googleusercontent.com/vKRivxkrASaueF_cjftPq15exQPY91SPMFBujQQY1eQw3ll_i-29w0drZwZWVU_fXHRget44aiQ7YmyEpJcn3g",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/xw5MXDMBhuL8W357Pd5nDlbWG9mpLkqfFdcpYIjaBzzhydtM3W34UCmGYvfDVY0u3UE42Wj8erZ-NMJ3SjrUzg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYvGufxdhWGYiSxmsiR4Q_8Ce7M2gPkYNpssUm2ucrGizkPD1w8qljOKnTnTJkZhQNIJHGLe_DtG1Z8R5gU-SIXBA26YPs",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphabqa1dQ3XktOUwURwxxg2bXaOojw1LNRKt-GSn5p_aX6pJrpkAUNHHJf8m_2VFNyr5SdqnfP-kSpUJeCLiFy1NxEmszw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYo2oNDCrvuH5uN9wEPzmvBzA6_J9yxptIFSjAKZMHYj59afHJe2JkI0fDAEvIMRvo90Wan9otmubRqBn-6KlL_cOX-lQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYQ5wxP_3rzsEpGEQmuksKYburAzqgtzXucfk5LxTqGJ-rywo_YnoebJsCW45y64JsRGhe8dBAImXkKs6Sd7_X40CjBuw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphacbEhaEPb1Bod0QGX7jr6OGOvmOdxDPYyZuZ23_Mpjsg5vkMJBOCZ-OStPKIl0Uzdzo2vaDb-sNW23qcEWJWyiIk_qKRQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY5VcivA0EbSocyaRu7jOjRSoXc9xzAzAtS7J8kU9DT4Mt69ToWFBt2HpRPInscrKwLQcq_3ep6KxqBfK2pbnTZvn6s9QA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYy8i8s6IVzXv0YztAKaBippN1DOfVZQkn3uF5tNXemJy4pQF-OtnpH2GudrQ0PT85EthjvDOCoApZHOJW-fa6N_kzFdHqy"
+  ],
+  "video": "",
+  "score": 3.6,
+  "ratings": 84,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "1.3.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Sep 27, 2026",
+  "updated": "2026-12-04",
+  "recentChanges": "New features and improvements\n\n• Swipe cleanup: sort by album, videos or downloads, not only by month\n• Added similar videos, your own clean rules and HEVC video compression\n• Added data used by each app, a month in review and an estimate of when storage fills up\n• Added clearing cache one app at a time, leaving out the apps you choose\n• Added samples to try Premium features before buying\n• More apps in the in-app data guide and chat media, and other bug fixes",
+  "playUrl": "https://play.google.com/store/apps/details?id=biz.cloudex.android.cleaner&hl=en&gl=us",
+  "privacyPolicy": "https://phonecleanerpro.cloud-ex.biz/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-04",
+      "changes": "New features and improvements\n\n• Swipe cleanup: sort by album, videos or downloads, not only by month\n• Added similar videos, your own clean rules and HEVC video compression\n• Added data used by each app, a month in review and an estimate of when storage fills up\n• Added clearing cache one app at a time, leaving out the apps you choose\n• Added samples to try Premium features before buying\n• More apps in the in-app data guide and chat media, and other bug fixes"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:47:49.598Z"
+}

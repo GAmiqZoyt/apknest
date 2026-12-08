@@ -1,0 +1,56 @@
+{
+  "appId": "ru.bnice.asolver",
+  "slug": "asolver-i-ll-solve-your-puzzle",
+  "title": "ASolver>I'll solve your puzzle",
+  "summary": "Magic Cube 3x3x3, 2x2x2, 4x4x4, 5x5x5, Void, Ivy, Skewb, Pyraminx, Megaminx",
+  "description": "Take a photo of your Magic Cube with the camera and see how to solve the puzzle.\n\nThe 100 patterns on the Magic Cube will not leave you indifferent.\n\nIncredible Feature! Some puzzles have been broken - disassembled and reassembled incorrectly. Such puzzles are impossible to solve. ASolver knows how to solve and fix such a puzzle.\n\nThe app uses the camera to recognize and solve puzzles:\n - 3x3x3 Magic Cube (Speed Cube, Puzzle Cube)\n - 2x2x2 Pocket Cube (Mini Cube)\n - 4x4x4 Revenge (Master Cube)\n - 5x5x5 Professor's Cube\n - 6x6x6 V-Cube 6\n - Pyraminx (Meffet's Pyramid)\n - Megaminx\n - Void Cube\n - Skewb\n - 1x2x3 Puzzle 123\n - 2x3x3 Domino\n - Ivy Cube\n - Kilominx without centers\n - Kilominx with centers  \n - Dino Cube\n - 2x2x3 Tower\nnew puzzles will be ready soon.\n\nScan the puzzle with your camera and ASolver will walk you through the steps to solve it in minutes!\n\nYou can solve the puzzle by looking at the interactive model. Or see a list of moves that solve the puzzle.\n\nThe camera is not always able to recognize the puzzle, for example in poor lighting or due to glare. This is not a problem - the puzzle can easily be entered in manual mode.\n\nFor simple puzzles (2x2x2, 2x2x3, 2x3x3, 1x2x3, Skewb, Ivy, Pyraminx, Dino) ASolver finds the optimal solution with the minimum possible number of moves.\n\nThe solution of the 3x3x3 Magic Cube and the 3x3x3 Void Cube is very close to optimal. For a well tangled puzzle, that's about 19 moves.\n\nFor 4x4x4, 5x5x5, Kilominx with and without centers, and Megaminx the optimal solution is unknown, so nobody knows :)\n\nA well-tangled:\n - 4x4x4 on average is solved in 48 moves\n - 5x5x5 in 83 moves\n - Kilominx with centers in 35 moves\n - Kilominx without centers in 33 moves.\n\nASolver is the solution to any puzzle.",
+  "developer": "B-Nice Soft",
+  "developerWebsite": "https://bnicesoft.com/asolver",
+  "genre": "Puzzle",
+  "genreId": "GAME_PUZZLE",
+  "categories": [
+    "games"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/gWsbQNyeXNWQSpYRMFWP9-Uf3TNJoRRVGgSswtMh_LWNnoTu7AutB3AE2i9uDuTVN1WEdYjF0lYUyX9X4wEL",
+  "headerImage": "https://play-lh.googleusercontent.com/Mqve-oHnykBkiBmx6arvO607FaPSOY8aw6zN2v_YPyUlpifmRxx9dLrsygV2K1pmRwXYExiHndalM-okpoqW",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/45rloapHxQSRA_dG9ZnKmo8Ntzu3S3YQ4oQ6qJ7zJm0IbT8Fl9ed3eOxnjzFGHPj_JTw3ZHTUMTZ4nXtgkHZww",
+    "https://play-lh.googleusercontent.com/oaRCkMDQOBnikSgS1QYo2QlD5SGi15-f1vCVodlyxwWcBxpcY8mfq2UG6dmfhHjfY63g06K39MX4Lf_ggpR-bg",
+    "https://play-lh.googleusercontent.com/MiJmDJNeKs2nxS8erYpY-5BHQIRjunTwuQ95AZaUj-6e2lM4ZxJo00eyUztSKgi-YchWXUBKFnvBic0eCTqYRWs",
+    "https://play-lh.googleusercontent.com/WUeCrg_vPsQ75RtIlX5mzhXjg1ooYwhzT5M54F-MI-zAZLWtXK0qh_4-kCT3JrjarHxvvJmRTTQoFQ27linPp5Q",
+    "https://play-lh.googleusercontent.com/QwNLMdv97egyYXFluD9sQNZGXf-VK16YgUqkwYqpzpdWNYxNP2a5lPeOkMnPITNnbuGQTati3g5GEJ36_Klqs48",
+    "https://play-lh.googleusercontent.com/54I24Bdk0RB6znovJAcHK16hNUSDkYsfJFzx81fHxadnj7y97gcyZq3K7bg_KlDufWBgBAPCZ87STl6OCR7xV20",
+    "https://play-lh.googleusercontent.com/JiJnQVe8u46R62ozbSKkq2phYmS09gtT20LlKSVE7nOC5D_B2NvX6xup3kDWFlLJnOsmB5KcU6YGtDO4-TFh0xY",
+    "https://play-lh.googleusercontent.com/YUs_u3u7QWQ4t1fwb2Ndo66Ufxa15BHv1Ev-fcueE5ntuxYoT-cXNRjHfBBWpxgtij06pGbqhdvM4iDeZN0Q"
+  ],
+  "video": "https://www.youtube.com/embed/o-9H7KnhE3c?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.5,
+  "ratings": 1561726,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "25.09.270",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Nov 27, 2019",
+  "updated": "2025-10-01",
+  "recentChanges": "- Significantly improved puzzle recognition with the camera\n- Some puzzles have been disassembled and assembled incorrectly, such puzzles cannot be completely solved. ASolver can help to fix such a puzzle",
+  "playUrl": "https://play.google.com/store/apps/details?id=ru.bnice.asolver&hl=en&gl=us",
+  "privacyPolicy": "https://bnicesoft.com/asolver/#privacy",
+  "versionHistory": [
+    {
+      "version": "25.09.270",
+      "date": "2025-10-01",
+      "changes": "- Significantly improved puzzle recognition with the camera\n- Some puzzles have been disassembled and assembled incorrectly, such puzzles cannot be completely solved. ASolver can help to fix such a puzzle"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:40:09.344Z"
+}

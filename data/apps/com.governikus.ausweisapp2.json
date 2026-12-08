@@ -1,0 +1,56 @@
+{
+  "appId": "com.governikus.ausweisapp2",
+  "slug": "ausweisapp-bund",
+  "title": "AusweisApp Bund",
+  "summary": "Identify securely online",
+  "description": "The Identity Card App is software that you install on your smartphone/computer/tablet to identify yourself online with your ID card, your electronic residence permit or the eID card for Union citizens. \n\nAll further information can be found at www.kartenapp.bund.de\n\nCheck whether your mobile device is suitable: https://www.kartenapp.bund.de/mobile-geraete\n\nThe accessibility declaration for the software can be found at: https://www.kartenapp.bund.de/barrierfreiheit-app\n\nDeveloped on behalf of the Federal Office for Information Security.",
+  "developer": "Governikus Service GmbH",
+  "developerWebsite": "https://www.ausweisapp.bund.de",
+  "genre": "Libraries & Demo",
+  "genreId": "LIBRARIES_AND_DEMO",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/S_l6et7IDOCPHISMjGUVWAPTbOHI9K_huNIsXhal1wODK6dqi0aDdj5AOMCA5ZJdfuOsVTxHQj1wcHPEwVCAqw",
+  "headerImage": "https://play-lh.googleusercontent.com/8I3gk2jH3DhoxGi8ckxwRQfbcH4nJ3rA0qkxIZKur59ZOayS3ZCa7OlOaaqF16A9yMHWP4KhcDpfhMTgGOoxAH4",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/hs782gAlIMcooOaRed0OYHM-hwqV_VY6wCiDPtmdQ0M-DI6hSa8rtISjUW6o_SKnHzf2PdGUYzLrGR4w2fA2HUg",
+    "https://play-lh.googleusercontent.com/jlZV5MUBLVf9012QAUXSBuVRGA3PcZRuFZ1Gyt_7gme2CdGUyRjqHyr4TDOhME6mUt6UYHXgHubtNc6VGCKsnw",
+    "https://play-lh.googleusercontent.com/IFquudvBIysbuao1WiqpriTGAjazVOnyJr_LJAN3OrSINf7FbmtRG7TsynPdpAuPBHRAK7dCqwBVCtLdjfA8nw",
+    "https://play-lh.googleusercontent.com/yxddTU8jsAYu1soaE6R3zAInikJEx2jrZJZJPI7CDJytxhxv2g6zeZGegg80b141UPynIwPsYjpprw0lyatqcg",
+    "https://play-lh.googleusercontent.com/S0C0eBF8s5gEMNJjXy2MFoMXClHHk7VjtQegv8-2L-nCJzaKUjQqI7G5uKG-JcUHLc7u9xq38rVbSJw8xj9vpQ",
+    "https://play-lh.googleusercontent.com/iPPSKhxlzlk-etGMx75gIEs0JLxR7Me7TPrckLFemdun1wOsbDBO8wj2ShNVPFs66rEJ1gItC6frbVC0tX0ieA",
+    "https://play-lh.googleusercontent.com/cu141ugBiW1uIJf9P5XAubs8FFQ7zNaarC-1Fil60EXt28UjyXRDaJsvndh0KgD9wDZpGPbeZ6dBVUgBCBUG6A",
+    "https://play-lh.googleusercontent.com/YUxAavWWjhsRvIuu75Vzq74r2QEP0SiWIh1ugaAnH1Z-Bo-rLq97Be-cspP-CwoJbfT0VHhqehc-4bF_kyqg"
+  ],
+  "video": "",
+  "score": 3.8,
+  "ratings": 81421,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "2.6.3",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Mar 27, 2017",
+  "updated": "2026-11-16",
+  "recentChanges": "- Visuelle Anpassungen und Optimierungen der grafischen Oberfläche.\n- Optimierung einzelner Barrierefreiheitsfunktionen.\n- Behebung folgender Sicherheitslücken, die die Stabilität der Anwendung gefährden könnten: CVE-2026-89157, CVE-2026-89158, CVE-2026-89160, CVE-2026-89156, CVE-2026-89161, CVE-2026-89162, CVE-2026-105946, CVE-2026-114366, CVE-2026-114369, CVE-2026-116337.\n- RSA-Signaturen mit PKCS#1 v1.5 in TLS werden weiterhin unterstützt.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.governikus.ausweisapp2&hl=en&gl=us",
+  "privacyPolicy": "https://www.ausweisapp.bund.de/datenschutz",
+  "versionHistory": [
+    {
+      "version": "2.6.3",
+      "date": "2026-11-16",
+      "changes": "- Visuelle Anpassungen und Optimierungen der grafischen Oberfläche.\n- Optimierung einzelner Barrierefreiheitsfunktionen.\n- Behebung folgender Sicherheitslücken, die die Stabilität der Anwendung gefährden könnten: CVE-2026-89157, CVE-2026-89158, CVE-2026-89160, CVE-2026-89156, CVE-2026-89161, CVE-2026-89162, CVE-2026-105946, CVE-2026-114366, CVE-2026-114369, CVE-2026-116337.\n- RSA-Signaturen mit PKCS#1 v1.5 in TLS werden weiterhin unterstützt."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:35:27.825Z"
+}

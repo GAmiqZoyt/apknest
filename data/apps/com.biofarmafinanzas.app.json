@@ -1,0 +1,52 @@
+{
+  "appId": "com.biofarmafinanzas.app",
+  "slug": "biofarma-finanzas",
+  "title": "BIOFARMA Finanzas",
+  "summary": "Linking the pharmaceutical supply chain with financial services.",
+  "description": "BIOFARMA Finanzas is a digital platform providing information and technological support to companies in the pharmaceutical supply chain. The application gathers information on financing options for purchasing, procurement, and operational activities, and offers tools to organize and view company requests.\n\nThe platform is primarily aimed at companies that purchase, distribute, or market medications and supplies for the healthcare sector. The plans displayed in the application cover needs such as product acquisition, inventory replenishment and storage, advance payments to suppliers, and working capital management.\n\nEach plan outlines its purpose, the range of loan amounts, and the available terms. By completing the form, the company can indicate the requested amount, select a plan term, and describe the intended use of the funds. The application also allows users to view registered requests and review the data and status displayed in their history.\n\nThe application also includes a company certification section where information such as the company name and tax identification number can be registered, and the required documentation can be attached.\n\nThese features help gather in one place the information your company needs to plan its purchases and document its financing needs. The final loan amount and terms depend on the financial institution's evaluation.\n\nFinancing Information\n- Minimum term available: 120 days\n\n- Maximum term available: 360 days\n\n- Plan A: 120 to 180 days\n\n- Plan D: Fixed term of 120 days\n\n- Plans B, C, E, and F: 120 to 360 days\nThe available terms are in 30-day increments. The form uses 30 days as the reference period. The financial institution confirms the repayment term, payment frequency, interest rate, annual percentage rate (APR), and applicable fees based on the evaluation of each application and the financing terms.\n\nIllustrative Example of Total Financing Costs\n\nTo show how financing costs are calculated, this example uses a principal of USD 50,000.00 for a 360-day term, with 12 installments every 30 days. The calculation assumes a fixed annual nominal interest rate of 16% and no fees.\n\n- Principal Amount: USD 50,000.00\n\n- Repayment Term: 360 days, in 12 installments of 30 days\n\n- Rate per 30-day period: Approximately 1.33%\n\n- Annual Effective Rate (AER) in this example: Approximately 17.23%\n\n- Estimated Installment per Period: USD 4,536.54\n\n- Estimated Total Amount to Pay: USD 54,438.51\n\n- Estimated Total Financing Cost: USD 4,438.51 The example excludes adjustments for the Credit Value Unit (UVC). The final installment may vary due to rounding. Actual terms may vary depending on the loan amount and term requested, the documentation submitted, and the company's evaluation. Before accepting an offer, the company may review the financial institution's documentation for the loan amount, interest rate, fees, payment schedule, and total applicable cost.\n\nPlatform Function\n\nBIOFARMA Finanzas' role is limited to facilitating information access and providing technological support for registering and viewing applications. Credit evaluation, approval, setting terms, contract formalization, and disbursement are the sole responsibility of the financial institution.\n\nBIOFARMA S.A. Contact\n\n358 Beni Street, José María Building, Ground Floor, Office 1-C, Recoleta area, between Santa Cruz Avenue and Tomás Frías Street, Cochabamba, Bolivia.\n\nEmail: service@biofarma-team.com",
+  "developer": "biofarmaDev",
+  "developerWebsite": "https://www.biofarma-team.com",
+  "genre": "Finance",
+  "genreId": "FINANCE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/mX4tfkZuC7ukMVxcU_ILZwd2ZZkt1OBJGGbRNFapcifrfAG2zNs01CjcDc83RCPAXAoLLvuNyv_7ukWLTMOiAA",
+  "headerImage": "https://play-lh.googleusercontent.com/fnoRToNJbpon9iW-9Zfm_-uyLbEzRqpyFaj3VS6fxcweplkWbbqvWhnXaAziinWqzhosK__BvptFBTauskXRFpA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/2nRmYN92H4MoYEl59CIt6ZJjuuXLDMAcwKT60fasdZehJtFU7RMse2FbWTqhRqR3-pJG00sok9wAKtKTGS0o",
+    "https://play-lh.googleusercontent.com/DvpV8HWwMzyk5xvYOaYiZ10jvu1Zs4e21jMTKG7TBrvkRUBYLQCX8RRhQW-ONX1PQMzYH_yK3MM9NWV-6ZnYwA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYG17KlGFp5oUy8_433DkkpTXs5jH8X75IXCJtb-QcjGUyNV3xKg77uQv2ymyM64QN-HFkSR01SqX0qO_XiUPHuA7J0dA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZVRERj_U5IsWztoxUW7ywyUCO5lgXuPsWtTjd9FBPdMtTGqZOAyScr5sC0M0tjIaVLW8VEPeewy6BBbX8yIqHC4Lfe5u8"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.0.3",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-11-27",
+  "recentChanges": "Corregimos algunos errores y mejoramos la estabilidad de la app.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.biofarmafinanzas.app&hl=en&gl=us",
+  "privacyPolicy": "https://www.biofarma-team.com/ve/user_policy.html",
+  "versionHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-11-27",
+      "changes": "Corregimos algunos errores y mejoramos la estabilidad de la app."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:43:43.807Z"
+}

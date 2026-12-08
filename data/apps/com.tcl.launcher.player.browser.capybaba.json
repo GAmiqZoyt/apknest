@@ -1,0 +1,56 @@
+{
+  "appId": "com.tcl.launcher.player.browser.capybaba",
+  "slug": "tv-launcher-capybaba-tv-home",
+  "title": "TV Launcher - Capybaba TV Home",
+  "summary": "Clean, ultra-light TV launcher for TV boxes. Under 1 MB, instant, fast &amp; smooth.",
+  "description": "Capybaba Launcher is a clean, ultra-light TV launcher for Android TV, Google TV and TV boxes: under 1 MB, instant to open with no loading wait, fast and smooth. Keep the apps you use most in front, find things with one search, and play videos from web pages in a player made for the remote.\n\nYOUR HOME SCREEN\n• Favorites row plus all your apps – TV apps and sideloaded phone apps, each shown once\n• Continue watching: what your apps publish to Android TV appears at the top, and follows the favorite you focus\n• Folders, custom icons, icon packs (ADW / Nova format), banner or icon tiles\n• Hide apps you never use, and bring them back at any time\n• Wallpapers, dark or light theme, and accent colors\n\nONE SEARCH\n• Find apps on your TV as you type\n• Optional web results with suggestions and SafeSearch (on by default)\n• A Search button next to the text field, for TV keyboards that have no search key\n\nA BROWSER BUILT FOR THE REMOTE\n• On-screen cursor that moves with the arrow keys\n• Back, forward, address bar and search in one bar\n• Finds MP4 and HLS videos on the page you are viewing and plays them full screen\n\nA PLAYER MADE FOR TV\n• Play, pause and skip 10 seconds with the remote\n• Playback speed, plus subtitles, quality and audio tracks when the video has them\n• Resume where you left off\n\nWIDGETS\n• Weather for your city (found automatically, or pick one)\n• Clock and date\n• 2048, playable with the remote\n\nFOR FAMILIES\n• PIN lock for apps, folders and settings\n• SafeSearch on by default; lowering it needs the PIN\n\nMORE\n• Remote shortcuts (optional, uses an accessibility service – see below): pick one remote button to open any app, and return to Capybaba Launcher when Home is pressed on devices that don't let you change the home app\n• Channels page: choose which apps may show content on your home screen\n• Back up your layout and settings to a file and restore it later\n• 17 interface languages, including Arabic (right to left)\n• Tiny download (under 1 MB) and no ads\n\nPRIVACY\nNo account and no ads. Your layout, PIN, search history and playback positions stay on your TV. Anonymous usage statistics (screens opened, time spent, device model and country) help us improve the app; turn them off any time in Settings > System > Share usage statistics.\n\nACCESSIBILITY SERVICE (AccessibilityService API)\nCapybaba Launcher includes an optional accessibility service, \"Capybaba Launcher Accessibility Service\". It stays off until you agree, and it is used only for two remote shortcuts:\n• Return to Capybaba Launcher when the Google TV or Android TV home screen opens. Many TVs, including Google TV, have no setting to change the home app, so this is how Capybaba Launcher can stay your home screen there.\n• Open an app you choose with one shortcut button on your remote.\nThe first time you open Capybaba Launcher, it explains the service and asks for your agreement (Agree / Not now) before taking you to Android's Accessibility settings. You can open the same explanation later in Settings > Remote shortcuts.\nWhile it is on, the service receives button and key presses (remote, keyboard, game controller) but acts only on the shortcut button you chose; all other buttons work as usual. It is told when the Google TV or Android TV home screen opens. It cannot see or read the screen, and it does not save, collect or share any data: nothing leaves your device, and nothing is used for statistics or ads. You can turn it off at any time in Android Settings > Accessibility.\n\nGOOD TO KNOW\n• Works on Android 8.1 and later.\n• Continue watching and channels need the Android TV system; some TV boxes don't have it.\n• Capybaba Launcher does not provide movies or TV shows. Web pages and videos come from the websites you choose to open. DRM-protected video plays only in its own app.\n\nQuestions or feedback: info@capybaba.io",
+  "developer": "Capybaba AI",
+  "developerWebsite": "https://capybaba.io/policy/terms/en.html",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Eqhp-ZgxRRbyTijZUZWD6RTXFsxZ5lCzXVQulTYh4l78hS0mfz3dq8Q9ZTi1Ts4TaA9TfYBBpIZ4FUzY0JlVVGY",
+  "headerImage": "https://play-lh.googleusercontent.com/wfUImjGK-I9w997jSQ5rPQP732r6Ugc17mvP7W3E6HVtFyL3s6aX24u_SBYDakyj6LNiQbnKmv2Qw0Lch7Vfasw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/PdkyhX3tdvcsEnww6EdjxSF_UH1vrNDfZZML5kUYSdB-4REfPn6W6q2O2Wl8s6lGbuYg3O3HnolSMWyGJy4x",
+    "https://play-lh.googleusercontent.com/dmoxo_2Q5_pZ2urbY_VwxhnxSJB28uoLvCQT_BG985C1GZu8Ydx-u3PUuSjPZ9-9FfuDCbicA8ekbqVvYXS1bQ",
+    "https://play-lh.googleusercontent.com/efWTPJEa3rvk4CWf15kwZB_EsboXtCBaFP-nd_oKAAf4LUdkRpyg7r036hrBfcsskFC4pFZUd2la20rWRYY8DYU",
+    "https://play-lh.googleusercontent.com/p7dpL_sVIHrcOMHFojAnaRx1cDWuEcUZuxrvszOhch8MmeJxuT-oX3Susjm43kvD6c_dldeyVjZkydYhjs9P1Q",
+    "https://play-lh.googleusercontent.com/Ax6NBXGAjEVXkw_236HRYvcQVVTZFC0A4Mpo7yloh7vp-Z-w_fpbx-he5CrVGNGjMrGGBSjTaq3sBGt9svXaNg",
+    "https://play-lh.googleusercontent.com/9DFoMTl8VYGGN5qbOTTA07UiylmR_hoqWbvKa9ISuaKXN5FDj9N2rG6I3x0aeyBzncRu2MIC7gpVKkIJ2T-f",
+    "https://play-lh.googleusercontent.com/kHEJiQ95QZRKhpyvlUeDRbJbL0i4C5QchB9KZN-XWFxH1Uz9yQHQWQ_hgWTC1BfwxO2ZWtcrx-jhwhAbagWn3Q",
+    "https://play-lh.googleusercontent.com/6uvGZdHxpA-AGdTqz4PFDr6Vawm1bQkMUaFlhS2MdpAp043sMb828xPQ4l-kBQ6F8n07w1ql1PhoIxFYg9Nd"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 1888,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "00.11.08_29ccf773_261201",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Sep 28, 2026",
+  "updated": "2026-12-01",
+  "recentChanges": "Added a new wallpaper feature.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.tcl.launcher.player.browser.capybaba&hl=en&gl=us",
+  "privacyPolicy": "https://capybaba.io/policy/launcher/privacy/en.html",
+  "versionHistory": [
+    {
+      "version": "00.11.08_29ccf773_261201",
+      "date": "2026-12-01",
+      "changes": "Added a new wallpaper feature."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:29:46.666Z"
+}

@@ -1,0 +1,52 @@
+{
+  "appId": "com.sixgroup.debixplus",
+  "slug": "debix",
+  "title": "debiX+",
+  "summary": "Securely authenticate 3-D Secure payments and confirm TWINT processes",
+  "description": "PREREQUISITE: You need a registration code (OTRC) to link your debit card or TWINT account to the app. You will receive the OTRC code from your bank.\n\nIMPORTANT: SIX will never ask you to disclose your card or login details via email, phone or SMS. For support requests, questions about your account, your debit card, your TWINT account, or using the app, please contact your bank. Your bank is your first point of contact for all customer concerns.\n\nOnce successfully registered, you can benefit from the new digital features associated with your debit card or use security-related TWINT functions. The app ensures maximum security through hardened native app frameworks and 2-factor biometric authentication methods.\n\nEasy and secure online purchases:\n- Authorize online purchases using the secure 3D Secure procedure directly in the app.\n- Using biometrics, you can approve 3D Secure payments even more easily.\n- Debit card not at hand right now to make an online payment? No problem, look up your card details directly in the app.\n\nKeep an eye on your debit card transactions:\n- Overview of all debit card transactions in the last 100 days and max. 200 transactions (more account transactions can be found in your e-Banking).\n\nKeep track of and manage your digital debit cards:\n- Shows which online provider or wallet your debit card is digitally deposited with.  \n- You can block and unblock the digitally deposited debit card or delete it altogether.\n- An existing subscription is not affected by a block or cancellation. The merchant cannot make a charge to a blocked or deleted digital debit card and no transaction can be made at the payment wallet.\n- Give your debit card a name to better distinguish it from the others.\n- Look up the details of the debit card directly in the app if you don't have the physical card at hand.\n\nMobile Payments - Did you know you can also use your debit card to make contactless payments with your smartphone?\n- Deposit your debit card from the app directly into the payment wallet on your device if your bank is setup for it.\n- Pay at all NFC terminals worldwide without opening the app for it.\n\nCard settings:\n- You can use the card settings to influence online shopping, cash withdrawals at ATMs, transactions to gambling & betting or contactless payment (if your bank is enabled for it).\n- Give your debit card a name in your card settings. This helps especially if you have multiple debit cards. \n- Remove individual debit cards from the app in your card's settings if needed. Please note that you will need a new OTRC code from your bank if you want to register the debit card in the app again.\n- Look up the debit card details directly in the app if you don't have the physical card handy.\n- Change your debit card PIN directly in the app. For a virtual debit card, the PIN is active immediately. If you have a physical debit card, you need to use the new PIN to withdraw money once at ATMs (not Postomats) or to make a balance inquiry so that you can pay in stores with the PIN.\n\nTWINT: Link your TWINT account to the debiX+ app to confirm the execution of security-critical TWINT functions (e.g., re-registration or the authorization of certain payments).\n\nNOTE: debiX+ works for Visa Debit and Debit Mastercard cardholders from selected banks in Switzerland and Liechtenstein, and for TWINT accounts from selected banks in Switzerland.",
+  "developer": "SIX Group",
+  "developerWebsite": "https://www.six-group.com/en/site/debix-plus/faq.html",
+  "genre": "Finance",
+  "genreId": "FINANCE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/o1o-pOxzBhJycla94A9cw_7m6Kvu1qJ0iJWMFKg8VzeRdZtQkKVX9cpmoYAICVa-taj4QWN4TxgJe4l3h-yYSQk",
+  "headerImage": "https://play-lh.googleusercontent.com/F-VSxckzpvhLXMHHT3MMAs3vROBCtEJCLXQGPxrAyj_2b7cRWaaeD2WvCQbbL5wOMVGaI9lQN9LhbkePOcG_AQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/K8soW17oxY29hJ--ooDEikyj0M8HlbbIdbyjEtoKqOOkuUV2AYvjr3T2e54rLhFZEZqWhL5BELRo1nYLK1jB-JI",
+    "https://play-lh.googleusercontent.com/QJrs2Y-Z65WsZrj-W2OO-Cf9tBdYnRH96Ver6AIchcqvDJ8gJUGZUbykPv99QY3JkTn15iJMSN-1rWsuWffUsg",
+    "https://play-lh.googleusercontent.com/y72YJuIMEG6TLuKJiMTbkx_2eQLAKoJIjn1qiZV6YvOGdVBjmNDnTIkCSxd0ZQUJ61B0GzbBC16zBRU6g_sESA",
+    "https://play-lh.googleusercontent.com/sbb7Cz4iOu0xX2VfbZZhjHPxXzYR-CTbwt9Be_9RFvsm-RTXYHSzVdejhrh84CzRlZu-jL7qvJe91-xiykGzHw"
+  ],
+  "video": "",
+  "score": 3.4,
+  "ratings": 12646,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "3.4.0-prod",
+  "androidVersion": "11",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Oct 31, 2021",
+  "updated": "2026-10-15",
+  "recentChanges": "• The sign-up process has been further simplified — faster start, fewer steps.\n• You can add your TWINT account to confirm selected TWINT transactions when an additional security check is required, provided your bank supports this.\n• IMPORTANT: For support inquiries, please contact your bank. It is your primary point of contact for all customer matters.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.sixgroup.debixplus&hl=en&gl=us",
+  "privacyPolicy": "https://www.six-group.com/de/site/debix-plus/terms-of-use.html",
+  "versionHistory": [
+    {
+      "version": "3.4.0-prod",
+      "date": "2026-10-15",
+      "changes": "• The sign-up process has been further simplified — faster start, fewer steps.\n• You can add your TWINT account to confirm selected TWINT transactions when an additional security check is required, provided your bank supports this.\n• IMPORTANT: For support inquiries, please contact your bank. It is your primary point of contact for all customer matters."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:38:03.472Z"
+}

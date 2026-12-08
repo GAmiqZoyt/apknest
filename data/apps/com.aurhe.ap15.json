@@ -1,0 +1,55 @@
+{
+  "appId": "com.aurhe.ap15",
+  "slug": "ap15-launcher",
+  "title": "ap15 Launcher",
+  "summary": "Minimalistic Launcher",
+  "description": "ap15 is a lightweight home screen replacement focused on minimalism and efficiency.\n\nFeatures:\n\n- Automatically manage your favorite apps by counting how many times they were open and give emphasis to them\n- All non-favorite apps are still easily accessible without the need to open an app drawer\n- Color, Size, Shadow and Text Font is configurable for all apps; Name, Color and Shadow of each app individually\n- Hide top and bottom system bars\n- View which app have notifications directly in the apps list\n- Change background to a solid color or image\n- Apps that are never used can be hidden\n- Search for apps, including the ones that were hidden (Pro)\n- Advanced rules allow specifying custom rules to how apps are displayed (Pro)\n  Common rules are:\n    30% most used with larger text size (Default)\n    30% most used at the top\n    All the same size\n    All aligned to the right\n    Usage indicated by color\n  Custom rules can be created and saved\n- Background pattern functionality allows creating custom background images directly in the launcher (Pro)\n- Double tap to lock screen (requires accessibility permission) (Pro)\n\n\nTranslations:\n\nMany thanks to all who helped with the translations:\nCroatian [Denis M.]\nRussian [Ruslan G.]\nItalian [Luca Z.]\n\nCurrently translated to Chinese, Croatian, French, German, Hindi, Italian, Portuguese, Russian and Spanish. Please report any error you found in the translations to apseren@gmail.com",
+  "developer": "Apseren Industries",
+  "developerWebsite": "",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/givRmUWO5Pii8RNkdixyi62_K51PjRbnuLELsXZML1LcS-5q4_DXD6izrBssMFsMkjmicth4zqbvOLFpspqgYw",
+  "headerImage": "https://play-lh.googleusercontent.com/Fs6rexkTGv_XF8EDwMbrr_Kt-RgdZNJE2MvW0bpBr8gHYrHqGwbninnaaT4WB2zhhHjpPidjSdkZw-fO8a7_tQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/gwrJoZxgS_qfl9OESY3vVCOEpa29_HCIb7SIrGq0xUbCt4i72k6E108R6shdM_R5yZKriOnEfpmjegT_VZe9Eg",
+    "https://play-lh.googleusercontent.com/lTRA6HKTEyhOzqNFCRJiPZ1ewFL6uyK3j8VpeKR0L9doSoXUjo3w13y0RUCyTL9-uAEbTPfNmDjz3Gfyi6zZdA",
+    "https://play-lh.googleusercontent.com/w21Xeojzg-fF9Mff0clFuQRICZGin-5eBUgP3qg2fMilBApZGsDyAmaCV8cWeHkDyIAaSffg_ZrbLLy_nrYPzw",
+    "https://play-lh.googleusercontent.com/1scvP91uoEDRJGXt9PIYBUP6zadDYfOShByv8IL4d9EcsmmCGpShfxS9S281rbvzD6-Ih-u2Qxgs8ZQ89bHuMw",
+    "https://play-lh.googleusercontent.com/G9bRh0YCcUXNmAn51F0wkPX2ERCiO-M7AI1giWCDiJEwgoNVKS4H0fmq8o9q_pZyLC89YxBb6c3cEcHVas8wnFY",
+    "https://play-lh.googleusercontent.com/8scvcVwIB8Ka9ZSxpVMp1oXFVfR1Xj5mEzxqetPz_LiCC7UiWtY7g7nvc_GIexb9S7UFnl6qc5D2wVxREQQmWg",
+    "https://play-lh.googleusercontent.com/V9rwMflbEirW1jmBxXY310EaLDGT_l3O1YKh9PK49eHvmWiXEcomT8ymkiJGdl72DOu0W1bLAfE2fUJugUcyfg"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 16415,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "May 31, 2015",
+  "updated": "2026-01-28",
+  "recentChanges": "- Fixed an issue that caused the lock screen wallpaper to also change when setting the normal wallpaper to a specific color.\n- Several minor bug fixes.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.aurhe.ap15&hl=en&gl=us",
+  "privacyPolicy": "https://apseren.com/ap15/privacy_policy/index.html",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-01-28",
+      "changes": "- Fixed an issue that caused the lock screen wallpaper to also change when setting the normal wallpaper to a specific color.\n- Several minor bug fixes."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:19.677Z"
+}

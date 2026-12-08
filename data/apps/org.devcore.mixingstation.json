@@ -1,0 +1,56 @@
+{
+  "appId": "org.devcore.mixingstation",
+  "slug": "mixing-station",
+  "title": "Mixing Station",
+  "summary": "Remote control digital audio mixers with your smartphone or tablet",
+  "description": "Mixing Station allows you to remote control digital mixers from various manufacturers in one unified UI.\n\nThe following models are supported:\n- Behringer X32 / M32\n- Behringer  XAir / MR\n- Behringer WING\n- A&H dLive\n- A&H Avantis \n- A&H GLD\n- A&H iLive\n- A&H CQ\n- A&H SQ / SQ+\n- A&H Qu (new and legacy)\n- Midas HD96\n- PreSonus StudioLive3\n- Soundcraft Si / Vi / Ui\n- Mackie DL32S/16S DL32R DL1608\n- Yamaha DM3 / DM7 / TF / CL / QL\n- TASCAM Sonicview\n- QSC TouchMix\n- Violet Audio dMix\n- Blackmagic Fairlight Live\n\nYou can fully test the app without a license!\n\nFeatures:\n- Fully customizable UI\n- Create unlimited DCAs (IDCAs)\n- Re-Gain / Clipping protection\n- Customizable layers, layouts, channel strip and app theme\n- RTA overlays\n- Channel linking ganging\n- Gain reduction history for gate and dynamics\n- Peak hold for all meters, editable hold times\n- MIDI support for external control\n- High contrast mode for outdoor usage\n- Popgroups\n- Routing Matrix\n- Mix copy\n- Mixer independent channel presets and scenes\n- FX presets\n- Feedback detection for ringing out wedges\n- More features available depending on the connected mixer model\n- Community feature for sharing presets, themes and more with other users\n\nNote: This app is not a DAW! It does not play any audio! It is for remote controlling only.\nFor more details visit the manual: https://mixingstation.app/ms-docs/feature-list/",
+  "developer": "Mixing Station GmbH",
+  "developerWebsite": "https://mixingstation.app/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/91L_UrwIj9zp5fuRypn1T8WgP3PtFp_MvqyrsW8mDpnDUOQWHsDok3rAO_8I4CjI51iUHJn0Q5sWFpyEaWdg",
+  "headerImage": "https://play-lh.googleusercontent.com/ukMK2kH3r8t0GxvWYn3n-bMrIt_-kGDe9EJJpIpJcVF5L_2rRpa0dzM3zzvb8nTZw8mu0X1pAx6JCH80TbplQQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/lUlZi4nw5ZdiwD6Z_jYOIbZDkbkX85RmjuVJWABqDDe1IpTBWrM6pGiFnZcJE-qQBeagkYsELVDqZLqVCAwl",
+    "https://play-lh.googleusercontent.com/DZtmffUEhX8CUEbnFFGz6tYTk_UOGWoW4cR400GR3l_JfAqeW9KiwLuMjytOBAQt8D3eluZPcy-lZpgQSw-M",
+    "https://play-lh.googleusercontent.com/yv9aCzxRvF8f7f5jAePFIjl1kO6EeNDXhUQQHsVn0e8z4mP60wp01gIlVocAjhHJqFFDhPPCUldRgd1nbprHbA",
+    "https://play-lh.googleusercontent.com/1HtN22AWD23ZI52a9hBmggJhz2iCVOq-5nnUaS714ITNzlKdSLYQGbXkNo9yC6zh4cSv_YndjWas9JDwVf08pg",
+    "https://play-lh.googleusercontent.com/USe2smo406niGCqf2VCaZ-RjGuom9SEXH__a5MtvH9pzeQKHiaJq4tthxbgUznhTIrAeeeP8oMQDehhLgsiv",
+    "https://play-lh.googleusercontent.com/rTh-tIJJFBXXj-V21ffOYeGb4jkyu51CySZQowZG6XpNPLFgI9UtyR5_FBslg468BQlvoR_h_zZLkhZ4Cwapgw",
+    "https://play-lh.googleusercontent.com/a8Fxi4jTlj4pXp2Iyd2hTSvBa1r6e3aqD6Ai6grCqytJfG3AAYWco4jSd9yGFPKD9o-oa950-T_iiC4KVN7dO40",
+    "https://play-lh.googleusercontent.com/i7AA8-l41Uvv72Hpx3GKuuIyRZ5HT9IM1hQ42nJ_Odktpl9H7u9dl6viyU5O2ZKBujdpCQy51RhPlr5UFq_fPAQ"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 7425,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "3.2.4",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 4, 2020",
+  "updated": "2026-11-17",
+  "recentChanges": "Changelog 3.2.4\n= Added\n- &quot;Auto Mix On&quot; option: Automatically turn mix on when moving send from -inf position\n- Wing: Mute button in oscillator view\n- dMix: Add missing matrix channels\n\n= Fixed\ndMix: Rare crash on connection loss \n- A&amp;H Qu: FW1.2.0, can&#39;t name scenes\n- Freeze of the app after closing and re-opening window multiple times\n- Split screen crash\nFull changelog: https://mixingstation.app/changelogs",
+  "playUrl": "https://play.google.com/store/apps/details?id=org.devcore.mixingstation&hl=en&gl=us",
+  "privacyPolicy": "https://mixingstation.app/data-protection",
+  "versionHistory": [
+    {
+      "version": "3.2.4",
+      "date": "2026-11-17",
+      "changes": "Changelog 3.2.4\n= Added\n- &quot;Auto Mix On&quot; option: Automatically turn mix on when moving send from -inf position\n- Wing: Mute button in oscillator view\n- dMix: Add missing matrix channels\n\n= Fixed\ndMix: Rare crash on connection loss \n- A&amp;H Qu: FW1.2.0, can&#39;t name scenes\n- Freeze of the app after closing and re-opening window multiple times\n- Split screen crash\nFull changelog: https://mixingstation.app/changelogs"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:31:20.148Z"
+}

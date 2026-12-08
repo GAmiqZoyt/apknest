@@ -1,0 +1,56 @@
+{
+  "appId": "com.studio23apps.smartiptv",
+  "slug": "mystb-smart-iptv-player",
+  "title": "MySTB - Smart IPTV Player",
+  "summary": "A smart IPTV Player and STB emulator",
+  "description": "Transform Your Streaming Experience with MySTB!\n\nDiscover the ultimate IPTV player that brings all your favorite content together in one place. Designed for modern viewers, our app supports Stalker Portals and M3U playlists, giving you unparalleled access to your IPTV subscriptions across multiple devices—without the need for extra costs or additional subscriptions.\n\nKey Features:\n- Seamless Multi-Source Support: Stream content from Stalker-based providers (Mac address), Xtream (Username and Password) and M3U playlists effortlessly.\n- Innovative Device Integration: Import settings directly from your STB box and use your existing IPTV subscription across multiple devices. You don't even need to pay your provider for additional devices!\n- Modern, Intuitive UI: Navigate with ease using a sleek and user-friendly interface.\n- Favorites & Recent Watching: Quickly access your favorite channels and pick up where you left off.\n- External Player Support: Play your streams in popular apps like VLC for a customized viewing experience.\n- Multi-Provider Compatibility: Manage and switch between multiple IPTV providers with ease.\n- Adaptive Streaming: Enjoy uninterrupted playback with automatic quality adjustments based on your network.\n- Customizable Themes: Personalize the app with various themes and layout options.\n- Secure & Private: Your data and viewing habits stay private and protected.\n\nNote: This app does not provide any content. You must add your own IPTV subscription, and you are responsible for the type of content you stream. This app is equivalent to a media player. You are fully responsible for any content you might add in this app\n\nDownload now and turn every device into your ultimate entertainment hub!",
+  "developer": "23apps",
+  "developerWebsite": "https://23apps.org",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/_OYa5UpheyEUfxc7mK65VQttJcxqfiwp0xh9A16Rbxb0oYeLuF_TJ877wC-aEjX21DBH5BQ4oc6GQqE7AtEm6_E",
+  "headerImage": "https://play-lh.googleusercontent.com/lsv2bcFypC21KWH6ewhjWJ1W6omdY1aXGnvAqxOW9bJg-OhntK6l99yHBMbkGMlRNga_7t2KPC8DFl7TgmwPiZU",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/qoxTKl9paBmgvE77pNNLu1rHeZ6K70hOXaNI-J0tk2lPaoJKI9kv7IStBbqNzgTIggaK5tv9jfdJZkm6W2zWog",
+    "https://play-lh.googleusercontent.com/20hcmHDiB3Rj1zTp9xT_Bb0ATIPKyfOaAqEYezaX0UioEdKWTf5Bd_79K-PYX-XolR2P7BExnCI8y7QVohAg",
+    "https://play-lh.googleusercontent.com/P64UyVrTuTS-CIXmQRsJoD-M9DpRaVzuLxfGfAnxebM4Q4xc-zDHIoHlytEoN4tS9p5iK9VkGWQzOmj5-6pPnA",
+    "https://play-lh.googleusercontent.com/M4qOAHcaRJ2j0otW-RqIaV4IoivOVtRafRhLWbF7dXlwTM7GJ31s8MQ1WGohYCze6ms4OpxBaiNe06TBTKnmxUc",
+    "https://play-lh.googleusercontent.com/0CbOTnUDdiV7MgT_291tn-roH4KtHZt0oQ1spb5PyHSxZM5ZmioyQZeSZpyPferPE9kaoxpgA4PG_dySGzCuQQ",
+    "https://play-lh.googleusercontent.com/lMzKSjyx-2sux97js4bNgay4FZKC_1vWlg-tyO8auqDAH2pAdSWLwJGpLSGEvtI6aQoVlViXJQQiLhVB_JYrAA",
+    "https://play-lh.googleusercontent.com/39jszl2q7G7fV2h7uVV4lmYTg0bJ9ki8amUZlVhLPveCGFMuDmJifkbulk3Orf0SZV0Vxobh6Hg_IxN1zuekBw",
+    "https://play-lh.googleusercontent.com/cTSkjKx3MqoyUW7NjhPl3VKly2I5Z_YHFLinKm9Izg0Uin6hx7Muj8Q0yraedzUuE5PjdE8Nt50HB12KcJHv-g"
+  ],
+  "video": "",
+  "score": 4.6,
+  "ratings": 489,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.5.1",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jan 17, 2025",
+  "updated": "2026-11-09",
+  "recentChanges": "- Subtitles now show on Android TV\n- Premium stays on if you have more than one Google account on your device\n- Movie and series tiles keep the rating visible next to the year\n- Fixes crashes on some portals with duplicate categories and while switching tracks\n- Continue Watching shows a spinner while your show starts",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.studio23apps.smartiptv&hl=en&gl=us",
+  "privacyPolicy": "https://23apps.org/privacy/mystb",
+  "versionHistory": [
+    {
+      "version": "1.5.1",
+      "date": "2026-11-09",
+      "changes": "- Subtitles now show on Android TV\n- Premium stays on if you have more than one Google account on your device\n- Movie and series tiles keep the rating visible next to the year\n- Fixes crashes on some portals with duplicate categories and while switching tracks\n- Continue Watching shows a spinner while your show starts"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:43.668Z"
+}

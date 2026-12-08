@@ -1,0 +1,56 @@
+{
+  "appId": "org.xbmc.kodi",
+  "slug": "kodi",
+  "title": "Kodi",
+  "summary": "Kodi media center, a free and open source cross-platform entertainment hub",
+  "description": "Kodi® media center is an award-winning free and open source cross-platform software media player and entertainment hub for digital media for HTPCs (Home theater PCs). It uses a 10-foot user interface designed to be a media player for the living-room, using a remote control as the primary input device. Its graphical user interface (GUI) allows the user to easily browse and view videos, photos, podcasts, and music from a harddrive, optical disc, local network, and the internet using only a few buttons.\n\n\n\nIMPORTANT:\nThe official Kodi version does not contain any content what so ever. This means that you should provide your own content from a local or remote storage location, DVD, Blu-Ray or any other media carrier that you own. Additionally Kodi allows you to install third-party plugins that may provide access to content that is freely available on the official content provider website. Any other means of watching illegal content which would otherwise be paid for is not endorsed or approved by Team Kodi. \n\n  \nEstuary is the new standard skin and is designed to be fast and user friendly. \nWith the skin Estouchy, Kodi has now been enhanced to better work with larger 5\" or up phones and tablets. Kodi is not designed or recommended for use with smaller phones. \n\n\n\nDisclaimer:\n- Kodi does not supply or include any media or content.\n- Users must provide their own content or install one of the third party plug-ins\n- Kodi has no affiliation with any third-part plug-in or add-on provider what so ever.\n- We do not endorse the streaming of copyright protected material without permission of the copyright holder.\n- In order to upgrade from a previous version you must have installed an official released version by Team Kodi. Any other version may cause failure to upgrade.\n\nLicense and development:\nKodi® is a trademark of the XBMC Foundation. For further details you can visit http://kodi.wiki/view/Official:Trademark_Policy\n\n\nKodi® is fully Open-Source and released under the GPLv2.0+ license. It includes many third-party libraries which use compatible licenses. Due to the inclusion of some GPLv3.0 libraries the entire application becomes GPLv3.0 as binary.\nShould you wish to help on future development you can do so by visiting our forum for further questions.\n\n",
+  "developer": "Kodi Foundation",
+  "developerWebsite": "http://kodi.tv",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/-6H51wRiflGv_2wk-YIDtdzTV6t7ZqD9D4xLy7c3EDeaWWYoezZvPMkYNfCUuGU5Ae8XDOKQNfVkq-4t6tY0UA",
+  "headerImage": "https://play-lh.googleusercontent.com/Ve04lGVjxLwR5YKYg6CmfbRYKIiwmr1VdLE89jKm3lPrqNYPrqQaAlM2KgEdOiw83N5Cjl0V0zJ2JWPCKTbetQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/wZpEaPDXrNHSlKw4dX7WfZiJIpmRgNXkwZhcmrcwl3Obx2K-5J3_MH_nh5ChKY6bGpG9V1o0Fu1iBR-QV85QJg",
+    "https://play-lh.googleusercontent.com/vKGTEFdnHH8wWySiEx5yNcoXybEHtoppyJy_u2m7u0FQfUSOgQRoM0g7k-P6d2F4taeLGxrcOZPzjlWqmPjXGQ",
+    "https://play-lh.googleusercontent.com/zMHA24HFXdD4-RwtRv-vBXb2UeNsaTelfaAFOmm5M5GR05vSO3pBS-FK4a-po0MxYV_g1hKXSW8YOLilYvUJ",
+    "https://play-lh.googleusercontent.com/wZpEaPDXrNHSlKw4dX7WfZiJIpmRgNXkwZhcmrcwl3Obx2K-5J3_MH_nh5ChKY6bGpG9V1o0Fu1iBR-QV85QJg",
+    "https://play-lh.googleusercontent.com/vKGTEFdnHH8wWySiEx5yNcoXybEHtoppyJy_u2m7u0FQfUSOgQRoM0g7k-P6d2F4taeLGxrcOZPzjlWqmPjXGQ",
+    "https://play-lh.googleusercontent.com/zMHA24HFXdD4-RwtRv-vBXb2UeNsaTelfaAFOmm5M5GR05vSO3pBS-FK4a-po0MxYV_g1hKXSW8YOLilYvUJ",
+    "https://play-lh.googleusercontent.com/wZpEaPDXrNHSlKw4dX7WfZiJIpmRgNXkwZhcmrcwl3Obx2K-5J3_MH_nh5ChKY6bGpG9V1o0Fu1iBR-QV85QJg",
+    "https://play-lh.googleusercontent.com/vKGTEFdnHH8wWySiEx5yNcoXybEHtoppyJy_u2m7u0FQfUSOgQRoM0g7k-P6d2F4taeLGxrcOZPzjlWqmPjXGQ"
+  ],
+  "video": "",
+  "score": 3.7,
+  "ratings": 342041,
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "version": "21.2",
+  "androidVersion": "5.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jun 14, 2015",
+  "updated": "2025-02-05",
+  "recentChanges": "https://kodi.tv/article/kodi-21-2-omega-release/\n\nFull list of changes can be viewed at https://github.com/xbmc/xbmc/releases/tag/21.2-Omega",
+  "playUrl": "https://play.google.com/store/apps/details?id=org.xbmc.kodi&hl=en&gl=us",
+  "privacyPolicy": "https://kodi.tv/kodi-privacy-policy/",
+  "versionHistory": [
+    {
+      "version": "21.2",
+      "date": "2025-02-05",
+      "changes": "https://kodi.tv/article/kodi-21-2-omega-release/\n\nFull list of changes can be viewed at https://github.com/xbmc/xbmc/releases/tag/21.2-Omega"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:29:38.641Z"
+}

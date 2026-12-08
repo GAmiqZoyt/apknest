@@ -1,0 +1,56 @@
+{
+  "appId": "com.teko.iptvplayer",
+  "slug": "iptv-player",
+  "title": "IPTV Player",
+  "summary": "Play your own Xtream Codes or M3U subscription: Live TV, Movies &amp; Series",
+  "description": "IPTV Player is a fast, clean player for the IPTV subscription you already have. Connect your Xtream Codes account or M3U playlist and enjoy your Live TV, Movies, and Series on your phone, tablet, or Android TV — with a modern interface built for both the touchscreen and the remote.\n\nBRING YOUR OWN PROVIDER\nIPTV Player does not include, sell, or provide any channels, streams, or media. You supply your own Xtream Codes login or M3U playlist URL from a service you already subscribe to. No content is bundled with the app.\n\nLIVE TV\n• Browse channels by category with fast search\n• On-screen program guide (EPG) — what's on now and next\n• Add channels to Favorites for one-tap access\n• Clean, responsive channel grid with logos\n\nMOVIES & SERIES\n• Detailed pages with poster, plot, cast, and rating\n• Full season and episode lists for series\n• Resume exactly where you left off + \"Continue Watching\" row\n• Jump to next/previous episode from the player\n\nDOWNLOADS & OFFLINE\n• Download movies and episodes to watch offline\n• Pause and resume downloads\n• Downloads pause while streaming, so single-connection accounts keep working\n• Play saved titles with no internet\n\nRECOMMENDATIONS\n• Personalized movies, series, and channels based on what you watch\n\nBUILT FOR EVERY SCREEN\n• Adaptive phone/tablet layout\n• Full Android TV support (D-pad + leanback)\n• Picture-in-picture\n\nPLAYBACK YOU CAN RELY ON\n• Reliable, hardware-accelerated playback\n• Smooth channel switching; ±10s skip, fast-forward, aspect ratio\n• Subtitle support; HLS and MPEG-TS\n\nYOUR PRIVACY\n• Credentials encrypted and stored only on your device\n• No account to create, no tracking — talks only to your server\n\nManage multiple providers/playlists with profiles.\n\nDownload IPTV Player, connect your own service, and start watching.",
+  "developer": "Islam Mohamady",
+  "developerWebsite": "",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/XWBh_1YO9GPMrUBxWu687htO-WIWEN2cY-kqvSBw5p7ni4GoIP-kWKmO7MEztPAzyo2HYMbod8TVh1MXcUE7",
+  "headerImage": "https://play-lh.googleusercontent.com/hdhl9LrujHrgHz60w9jTQ85pacBSok4ldsx_6c4hbgkocjKicg6TY6WjO6gwJySTUxy4-P1TNvIY0fvQd0iU8kY",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/s2xwus42jyWRrHASZBVMirZCfuxKEQGfxOv9GLYFrVxzHVakZ0WSYQ0j8_Pil1IUXP-nm58IDoq_l3uZb5GuTA",
+    "https://play-lh.googleusercontent.com/r7B2V6Iwqk5Qbgi2Pt-UX5mA_N8zCqEjHUNv25FH6gKbSDSX2sfp_qUfrfqCDJfg8IvmgZak9pUbnlJYxeXc",
+    "https://play-lh.googleusercontent.com/hbyO5DRyk9j-zNi5PAU2qwzcQaDXNc7g3BROoogxjTE5xRqbGsyxA3EkmXQ-69DNHvZS7UfMuFNhP12n2pYFcg",
+    "https://play-lh.googleusercontent.com/TxudTty8XJ0q0WG_A8Mn3Fa9XPmQhaLhokM0w-Wlg1gJ2rv-bixWSDq40wnJKpyKZDbc5u5V9y1jGsGpvt-YKQ",
+    "https://play-lh.googleusercontent.com/2jYUk0UpqPgwCRaOi-tM-NiO2FQ7IAnAZyV1ND_Kt_EVr9NJ8x_3kUa5A2cS1sPRVDjaWIaFy1zTXiPoVgB2",
+    "https://play-lh.googleusercontent.com/b3hLEscLJsaS_Bme-JnK_BNCrWa3tRrfJq71Jx0kYfEOgmxxCJP_mLzkcUxDVzwT9C5g_O8DEF2lpE2QVZym1Q",
+    "https://play-lh.googleusercontent.com/x54g-Z3Qv4LvU9lxgxfflL02xub53ZsMHbN2N3XJkaJzaQDEo4btG40vMwt8w0oD_N7EI_Sw9On7xu1XUYjFlw",
+    "https://play-lh.googleusercontent.com/Vay2Sny74v5DpR2T7194MohwhA0n7pRXEo_A-Uf4i7z0qYU5G05vNd94Q0bFZir1m2OPJgY9tS248iSD6Xnm"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.23.1",
+  "androidVersion": "6.0",
+  "contentRating": "Teen",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Aug 16, 2026",
+  "updated": "2026-11-21",
+  "recentChanges": "🎉 IPTV Player 1.23.1\n\n⭐ Favorites on M3U playlists no longer disappear or change when your provider updates the list\n📺 Android TV sign-in: the remote keeps working after a slow or failed connection, and typed text is no longer ignored\n⚡ Faster start: your last playlist is reused instead of downloading every time, and used as a fallback when the provider can&#39;t be reached\n🔎 Smoother channel and movie search on large playlists",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.teko.iptvplayer&hl=en&gl=us",
+  "privacyPolicy": "https://islammohamady92.github.io/iptv-player-privacy/",
+  "versionHistory": [
+    {
+      "version": "1.23.1",
+      "date": "2026-11-21",
+      "changes": "🎉 IPTV Player 1.23.1\n\n⭐ Favorites on M3U playlists no longer disappear or change when your provider updates the list\n📺 Android TV sign-in: the remote keeps working after a slow or failed connection, and typed text is no longer ignored\n⚡ Faster start: your last playlist is reused instead of downloading every time, and used as a fallback when the provider can&#39;t be reached\n🔎 Smoother channel and movie search on large playlists"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:44.793Z"
+}

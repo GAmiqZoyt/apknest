@@ -1,0 +1,56 @@
+{
+  "appId": "ca.compugeek.tivi",
+  "slug": "tivi-launcher",
+  "title": "TIVI Launcher",
+  "summary": "The Ultimate Android TV Experience",
+  "description": "TIVI Launcher replaces the cluttered, ad-filled default Android TV home screen with a clean, fully customizable experience built on the native Android TV Leanback framework — delivering a fast, polished launcher that truly feels at home on your Android TV device.\n\n🎬 Smart Content Integration\nFull support for Android TV Watch Next and App Preview Channels, which allows you enjoy personalized recommendations directly on your home screen, with controls to refresh and customize Watch Next and App Channel rows.\n\n📐 Rows, Grids & Layout Control\nArrange apps, TV inputs, and content channels exactly how you want.\n• Display 3–7 apps per row\n• Reorder rows and positions freely\n• Choose compact grids or spacious layouts\n\n📂 Smart App Folders\nCreate custom folders to group apps together inside a single icon. Open folders in a clean overlay designed for quick TV navigation.\n\n🧠 Intelligent Sorting\nEnable “sort by most used” to automatically move frequently used apps and TV inputs to the front of the row. Works independently inside folders too.\n\n🎨 Deep Personalization\nCustomize the launcher your way:\n• Light, Dark, and Auto UI color modes\n• Custom colors for text, widgets, and icons\n• Multiple focus indicator styles with adjustable colors and stroke width\n• Glass card effects and transparent inactive cards\n• Custom app icons using your own images\n• Icon Pack support with compatibility for Android TV icon packs such as Projectivy Icon Pack and more\n\n🌤 Weather Widget\nView current weather conditions directly on your home screen with a 5-day forecast powered by OpenWeather.\n\n🖼 Advanced Background Options\n• Unsplash photography\n• Reddit wallpapers from any subreddit\n• Local images and video wallpapers\n• SMB/NAS network folders\n• Direct image/video URLs\n• Streaming playlists including HLS/M3U8, MPD/DASH, and ISM\n• Aerial Views screensaver integration\nIncludes scaling and dimming controls, plus live video wallpapers with audio playback support.\n\n📡 TV Input Support\nSupports the Android TV Input Framework (TIF) for quick access to HDMI, AV, and other TV inputs on compatible devices.\n\n📹 Camera & Video Feeds\nKeep an eye on your cameras and live streams without leaving your home screen.\n• Add IP cameras and live video streams as launcher cards\n• Supports RTSP/RTSPS, HTTP MJPEG, HLS, DASH, and direct video URLs\n• Live thumbnail previews that refresh automatically\n• Works with password-protected camera streams\n• Optional PIN protection for individual camera feeds\n\n💾 Backup & Restore\nBack up and restore TIVI Launcher settings via local storage or SMB network folders.\n\n📂 Modern File System Support\nBuilt with Android’s Storage Access Framework (SAF) for secure access to files and folders through native system file pickers.\n\n🔗 TIVI Launcher File Manager (Free Companion App)\nModern Android TV devices often restrict file access or lack a built-in file picker. TIVI Launcher File Manager solves this by providing a FREE File Manager Companion App - Now available for download on Google Play\n\n🔒 PIN Lock Controls\nProtect your launcher with one 6-digit PIN to prevent unwanted access to your settings, apps, and folders. Set an auto-lock timeout to control when the PIN is required again.\n\n⚙️ Easy Default Launcher Setup\nTIVI Launcher includes an optional Accessibility Service that makes overriding the stock launcher quick and painless, just enable it and it works. Also includes an optional volume control fix to keep press-and-hold volume input smooth and consistent.\n\n✨ TIVI Premium\nA one-time optional upgrade unlocks the full suite of advanced features, including expanded launcher customization, custom image and video backgrounds with SMB network folder support, Auto UI color mode, advanced security with PIN Lock controls, and Backup & Restore functionality.\n\nTry all the core features free — upgrade when you're ready to go further.\n\nNo ads. No tracking. No clutter. Just your TV, your way.",
+  "developer": "CompuGeek.ca",
+  "developerWebsite": "https://tivilauncher.com",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/6SvsQf_j6hzMXP_4rb5jmEZh73uRdk70JlVd_ik4yXOBNB8BFRA2ri6F2sd14dK6Dcb6VCPaypbd6z6wTun1uw",
+  "headerImage": "https://play-lh.googleusercontent.com/Y6a4LnI-nZVVU87CgAdrvHWkvQJYK16m5UYt1pI7BdFiszjNZ5bWFMPfeGN5SwJuuGx_No1x8hxo1F02IfOxJ5I",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/3xVKsB8NAlYIkLSAHo_QVTvUjshKPKe1SYJmTnGRZeS5laEnS8bbNVXdXC8k4p-WgZxkXpC6psgRsNBleGAx",
+    "https://play-lh.googleusercontent.com/aLhQSLqadiT3dWzlm1WhT4HL_-DHvPluxQdYLfJe3L4-czJRfNBqW-qqyQo7ujM9s6Ddw4Ri7zFXjd2FVjmc",
+    "https://play-lh.googleusercontent.com/Pg5pczSf13HaOAIZpTxz1-RnFY5wdsxulUIy2y-_s5Qr-AkNjjwvEsMpsUEdzWVt0UcyoR-maV-NsW_H2IUCbA",
+    "https://play-lh.googleusercontent.com/RWgm4fxQotcbUH-mU7ktY5jcF6qsDPEY-hXBXDyBnl2dgpjCYKY-YM652Oa-Dekh2XV-aIP2hku6H2KGmspbfg",
+    "https://play-lh.googleusercontent.com/KzIBI0gMR-LcZ_wod_dRfOpSjkML7QyyQbu94Gwc10Nq2RCPOdOlgy3M_DCrkFGgc6EPEP0ku_BLa55dDr26pg",
+    "https://play-lh.googleusercontent.com/QcqSinQzmH9Mlk5G59Tqwv5Wd5XL1iVq274sb_M2bQ6DU7JS3V45t6NKiZtET0J0zf5p3YiWwKe4VlJTPCjc",
+    "https://play-lh.googleusercontent.com/QgH2-rMPXU2v0q3NErpVXbbR6n5Z68uEwFGTqxz9lMJCr8O6E5-dAQU8b29eGJ_5p67Ct-iiWMQmhsadUE2Zgg",
+    "https://play-lh.googleusercontent.com/3zKbXhg6DSHnmDSNqJJK46LXixidArlTcrFX8RI_sOZa7MQr_H778cO4Muqc8Wx7xUZEemefOqBJbdbhOHIQ"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "Varies with device",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Apr 26, 2026",
+  "updated": "2026-09-14",
+  "recentChanges": "What&#39;s new in 1.5:\n• Backup now shows a progress indicator so the launcher doesn&#39;t appear frozen on slower devices\n• Fixed app icons rendering oversized inside folder previews\n• Fixed the launcher freezing when navigating right after uninstalling an app\n• Long setting values (like a full weather location name) now ellipsize and scroll instead of squashing the label\n• Fixed issue with Auto UI mode not changing options menu font color if open during mode change",
+  "playUrl": "https://play.google.com/store/apps/details?id=ca.compugeek.tivi&hl=en&gl=us",
+  "privacyPolicy": "https://tivilauncher.com/privacy",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-09-14",
+      "changes": "What&#39;s new in 1.5:\n• Backup now shows a progress indicator so the launcher doesn&#39;t appear frozen on slower devices\n• Fixed app icons rendering oversized inside folder previews\n• Fixed the launcher freezing when navigating right after uninstalling an app\n• Long setting values (like a full weather location name) now ellipsize and scroll instead of squashing the label\n• Fixed issue with Auto UI mode not changing options menu font color if open during mode change"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:29:53.732Z"
+}

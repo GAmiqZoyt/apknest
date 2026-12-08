@@ -1,0 +1,56 @@
+{
+  "appId": "com.tv.launcher.manager.adb.tvboxtools",
+  "slug": "launcher-manager-tv-adb-tools",
+  "title": "Launcher Manager TV ADB Tools",
+  "summary": "Launcher manager for Android TV box: set the HOME app, ADB tools, kiosk, AI/MCP",
+  "description": "TV Box Tools is a launcher manager and ADB toolbox for Android TV and Google TV boxes. It sets which app opens when you press HOME, keeps it there after reboots, and gives you the everyday box jobs in a guided wizard. Free, no account, no root, one-tap undo — the stock launcher stays installed.\n\nWHO IT IS FOR\n📺 Owners of an Android TV box, stick or Google TV who installed a custom launcher and want HOME to open it — every time\n🔁 People whose launcher \"forgets\" itself after a restart or an update and the stock Google TV home comes back\n🧰 Anyone who wants speed, display, remote and device tools without typing ADB\n🏨 Hotels, BnBs, shops and lobbies that need a box locked to one app (kiosk)\n\nTHE ONE JOB EVERY CUSTOM LAUNCHER NEEDS\nProjectivy, AT4K, Monet, FLauncher and the other TV launchers are excellent — but Android TV has no \"default launcher\" setting. Most of them hold the HOME button through an accessibility service, and the system switches it off — a restart, an update, a cleaner app, Play Protect — so HOME opens the stock launcher again. TV Box Tools does the durable thing: it sets your launcher as the HOME app with a system command over the box's own debugging connection. No accessibility trick, nothing running in the background.\n\n🏠 LAUNCHER\n• Pick any installed launcher as the HOME app — yours, or one from Google Play\n• The stock launcher is never removed; restore it in one step\n• Works with the launcher you already have; brings no launcher of its own\n\n⚡ BOX TOOLS\n• Speed up: animations off\n• Display: resolution, density, text size\n• Device: model, Android version, storage, clock\n• Remote: arrows, HOME, volume and typing from your phone or PC\n• Screenshot: see the TV screen now\n• Console: type ADB yourself, behind the command gate\n\n🔒 KIOSK\n• Lock a box to one app for a room, a shop or a lobby: Device Owner, persistent HOME, maintenance PIN\n• Works with Hotel TV, hospitality launchers and your own app\n\n🤖 FOR AI AGENTS\n• The same engine runs as a CLI (tvlm) and as an MCP server: discover, pair, connect, check, install, provision, link, test, screenshot, report, shell\n• Claude, Gemini, ChatGPT or any MCP client can set up a box step by step, behind the same command gate\n• Agent guide: tvboxtools.com/boxsetupai\n\n🛡 HOW IT STAYS SAFE\n• Everything goes over Developer options › USB or network debugging, which you switch on yourself\n• Every command is shown before it runs; nothing changes until you press\n• Command gate: reads run at once, changes ask first, destructive commands are refused\n\n📺 WORKS ON\nAndroid TV 7+ and Google TV: Nvidia Shield, Xiaomi Mi Box and Mi TV Stick, Chromecast with Google TV, Sony, TCL, Hisense and most Android TV boxes. Fire TV via ADB debugging. Runs on Windows, macOS, Linux, Android (even on the TV itself) and in Chrome. English and Greek.\n\n🔓 OPEN SOURCE\nApache-2.0 licence — app, desktop tool, CLI and MCP server are one code base. Repository link on tvboxtools.com.\n🔐 PRIVACY\nNo account, no ads, no tracking of what you watch. The app sends anonymous install, error and usage statistics, never the list of apps on your box or what you type. Policy: tvboxtools.com/privacy\n❓ FAQ\nIS IT FREE? Yes. No ads, no in-app purchases.\nDOES IT NEED ROOT? No — only the debugging connection you enable in Developer options.\nWHY DOES MY LAUNCHER RESET AFTER A REBOOT? Its accessibility service was switched off. Here HOME is a system default, and that is not.\nCAN I GO BACK TO THE STOCK LAUNCHER? Yes, one tap. It is never uninstalled.\nPREMIUM TV LAUNCHER, PROJECTIVY, AT4K, MONET ? Yes — any launcher installed on the box.\nCAN IT BREAK MY BOX? No. Destructive commands are refused and every change is reversible.\nFIRE TV? Yes, over ADB debugging.\nCOMMAND LINE OR AI? Yes: tvlm CLI and an MCP server, same engine.\nConnect the box, pick the launcher, press HOME. Two minutes.",
+  "developer": "Smartago",
+  "developerWebsite": "https://tvboxtools.com",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/IEL6vpdY6cv574e6jSt6H8bRGMXcx4d2MNZhmOGk329Ah_mQ0ky1TG1ztdnQ8FIwlQN5O9_GUxGLu3Jj33tMGA",
+  "headerImage": "https://play-lh.googleusercontent.com/9KGnPqm2Xq2CAkjQIwC7LSoZpP7NJTyNQs6nDa8QBEz9mCzDcb6vITTjWn_zwux7ge0kIoacaKkA6lt7khBjSQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/-pybXIdEKT7duckruHV9cNicQwi1btfPiKj7lhIbvNfbX6vcKV3dicXmyeieWnbpYbPHxwh4ADO-TrjHHXiebg",
+    "https://play-lh.googleusercontent.com/vKclZu78G3CfZxvnHqyLBpl4fOc3ivegI9dkqb6JZDfpdwwjb4OlostF0pBxX65hksVeUlpcXE3o7oXoQgzO5g",
+    "https://play-lh.googleusercontent.com/4gADfcQZ9XNeGWr-WoyJtI5oKvdFwVy-dTVCF35YOeHICxxt8kYvwN78Xk3-1wQ94gU8I1eUlcssYjvQJSHkwg",
+    "https://play-lh.googleusercontent.com/3Fbai-E5jldU2YysO0IvBXSxJKSxZSYewIaflN-TYhHiYg2EJMANKSjbC2eLIFYiTi_NWTOQbJJKB_P0n1aLOA",
+    "https://play-lh.googleusercontent.com/mY1w9OuQGaSABPl4kSqaUrEPi8E0zp3MULck83xIvKX-CjbbM1g6y0BOb09j31dpJZ5d0-nUKvaAzUKvL7lwcA",
+    "https://play-lh.googleusercontent.com/0fOf1YasCcGCgHclqfXHPodDDZ-Im15nUKHcnZIHc6KyEb6pH-jH-6_d03cxR15lt-p4NRgMDFWGjlgId15HxoY",
+    "https://play-lh.googleusercontent.com/CBBusepYBt9RFZrgZosbT9jWUh0MVCJVJ3rpYSLKsFZnCZWdMUYtR7ks97hf0ni7uQLRdmKHl5DD_nes2MrDUOo",
+    "https://play-lh.googleusercontent.com/O8sKLndPGXkOvpxpEa3Q5xUfFeOuHwxoAf0NjdD-LSMAkuxTcVjrEhaYxw_s1ayLIckcJ5cmQogHC5bK5bUt"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 171,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.26.11.03",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Sep 30, 2026",
+  "updated": "2026-11-24",
+  "recentChanges": "• Finding boxes: a box that is on the network but does not answer is now listed, with what to do. Boxes on Wi-Fi power saving are no longer missed.\n• Lock screen: clearer choices, Google TV with a Google account explained, maintenance on a locked box.\n• New progress window: larger, step by step, and it names the permission that failed.\n• More reliable transfers to Sony BRAVIA and older boxes.\n• Remote: OK on a card picks it and moves to the button.\n• Small fixes.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.tv.launcher.manager.adb.tvboxtools&hl=en&gl=us",
+  "privacyPolicy": "https://tvboxtools.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.26.11.03",
+      "date": "2026-11-24",
+      "changes": "• Finding boxes: a box that is on the network but does not answer is now listed, with what to do. Boxes on Wi-Fi power saving are no longer missed.\n• Lock screen: clearer choices, Google TV with a Google account explained, maintenance on a locked box.\n• New progress window: larger, step by step, and it names the permission that failed.\n• More reliable transfers to Sony BRAVIA and older boxes.\n• Remote: OK on a card picks it and moves to the button.\n• Small fixes."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:29:45.483Z"
+}

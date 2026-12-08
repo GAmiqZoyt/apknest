@@ -1,0 +1,56 @@
+{
+  "appId": "pt.television.hitv",
+  "slug": "axonstream-iptv-player",
+  "title": "AxonStream IPTV Player",
+  "summary": "IPTV app with menu for channels, series, movies, and playlist playback.",
+  "description": "Take control of your streaming with AxonStream  IPTV , a powerful IPTV player designed for your playlists and Xtream Codes. This app doesn’t show any content—think of it as your personal media hub, built to play what you bring to the table. With a clean, intuitive interface, it’s perfect for accessing live TV channels, series, and movies from your own sources.\n\n\n\nKey Features:\n\nUser-Provided Content: We don’t supply channels, series, or movies—you must provide your own IPTV playlists or Xtream Codes login details to get started.\n\nEasy Menu Navigation: Jump between your live channels, series, and films with a straightforward menu designed for speed and simplicity.\n\nPlaylist & Xtream Codes Support: Load your playlists or connect via Xtream Codes for seamless playback of your curated content.\n\nReliable Streaming: Enjoy smooth, high-quality playback with minimal buffering, optimized for devices like 10-inch tablets and beyond.\n\nYour Experience, Your Way: Manage your playlists easily and tailor your viewing to suit your preferences.\n\nWhy Choose AxonStream  IPTV?\n\nAxonStream  IPTV is all about giving you the tools to stream your content effortlessly. It’s lightweight, compatible with a wide range of Android devices, and built for users who already have their IPTV subscriptions sorted. No built-in channels, no preloaded media—just a sleek player for your personal entertainment.\n\n\n\nHow It Works\n\nDownload the app, enter your own IPTV playlist URL or Xtream Codes credentials (from your IPTV provider), and you’re ready to go. The menu puts your channels, series, and movies a tap away. It’s that simple—no content included, just pure playback power.\n\n\n\nImportant Notice\n\nThis app does not provide any content, channels, or subscriptions. Users must have their own valid IPTV playlist or Xtream Codes access from a third-party provider to use this app. We’re a player, not a provider.\n\n\n\nStart Streaming Your Way\n\nGot your playlist or Xtream Codes ready? Install AxonStream IPTV today and turn your device into a custom streaming powerhouse. Perfect for those who value flexibility and control.",
+  "developer": "Many apps",
+  "developerWebsite": "https://carrinhoff.github.io",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/NzWVHlvXIv_IZtNDS3XS9RLpUwHszeDGQ-jkNvHB5lzHBuwYIo8_vEgVoEvMBrJq5r2ky7FkTMRLu44qvc78",
+  "headerImage": "https://play-lh.googleusercontent.com/rINdMSwQHmpW37m6fIUOY6bcsc9Oh3WrqY-cCfTcrU4H1LCMx7madtdE7g26go1J-gPfhPpFTytX6dtDrL_aWw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/dnZzVBVsooCru4j1x1cqWd2AqbariLI1p08g-vj4Dw0iu0r1MHqOO-TGr0o2pln6GV-58V1ParOCY04K86NGhA",
+    "https://play-lh.googleusercontent.com/ihHbqxgbm9SpBgB58jlh1AceewotaFXnnc_cgI6yzUnRwBSox6P4qc-k-AZ9tOpeqvrtQQgIVd7JX6Yw-m-b",
+    "https://play-lh.googleusercontent.com/wrf1-5cz7JaGXx3XPKmymHl_MgrEx8bjxeoqZY84wSrTsKXjxlD0GxST_X4SXPf7HmYePFn342aO8Cbr8-eZC_4",
+    "https://play-lh.googleusercontent.com/u0s_X7VKcqFgP-R7sA6nL_GJR3EN-SbI3Fks9rePT-fTEZq6KgSZEii_aYuNQjurQ_biZxDAc9GGNG8Aav1lEA",
+    "https://play-lh.googleusercontent.com/dPy49zJUjAM3NR32sE4lVY6ksjJ7GjryQXIQtMcwnBXDGRWRLnvXvGgmYCbyY1QCn1OIF7Ok_BQe3487zsQvLw",
+    "https://play-lh.googleusercontent.com/qsxVt0GW03c6p7AxvaFexBnUKj6LOPBE7nf2N69be_LCn7SqMUSCAH-pXFwRP-h4doyp6QG_0W75ichw0hFw6g",
+    "https://play-lh.googleusercontent.com/rSTAVr82SxXb1nHRKEKY7aW6qloeWyacP9oScSznxpj5jZEwJBsVkX9jF_3XINWStylD1El8WmcwXzvmWxZI",
+    "https://play-lh.googleusercontent.com/EHoKXNZLem6ECIlHG9Oeayrj6A4mVxJLOhdks_oMznCEOCaTGXU1Ehaj1WmxAdNv36v-SiwdMhLiTC9qfEcT"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "2.1.7",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Mar 29, 2025",
+  "updated": "2026-12-01",
+  "recentChanges": "• More stable: fixed the app closing on its own during background sync and when opening Live TV, Movies and Series categories.\n• Live TV recovers by itself when a stream drops.\n• Clearer sign-in error messages and more reliable QR pairing.\n• A notice when your provider subscription has expired.\n• Trailers play again.",
+  "playUrl": "https://play.google.com/store/apps/details?id=pt.television.hitv&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/hitvpolicyprivacy/p%C3%A1gina-inicial",
+  "versionHistory": [
+    {
+      "version": "2.1.7",
+      "date": "2026-12-01",
+      "changes": "• More stable: fixed the app closing on its own during background sync and when opening Live TV, Movies and Series categories.\n• Live TV recovers by itself when a stream drops.\n• Clearer sign-in error messages and more reliable QR pairing.\n• A notice when your provider subscription has expired.\n• Trailers play again."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T09:30:47.837Z"
+}
