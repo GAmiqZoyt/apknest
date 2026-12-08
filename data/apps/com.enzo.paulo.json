@@ -47,8 +47,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Seekee - AI Search & Assistant APK for Android",
+    "metaDescription": "Discover Seekee, an all-in-one AI search engine and assistant for learning, news tracking, voice notes, image editing, and document translation.",
+    "intro": [
+      "Seekee is a versatile mobile application designed to simplify web searches, content creation, and daily learning tasks through built-in artificial intelligence. Designed for students, professionals, and curious everyday users, it serves as an intelligent hub for discovering information quickly.",
+      "Beyond standard search capabilities, the app packs a wide array of practical tools into a single platform. It combines real-time global news feeds, speech-to-text recording, photo-based homework help, text generation, and image editing features to streamline your daily digital activities."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart AI Search",
+        "text": "Delivers direct and accurate search results tailored to your query without cluttering your screen with irrelevant ads or endless web links."
+      },
+      {
+        "title": "Real-Time News Feed",
+        "text": "Aggregates global news stories according to your personal interests, covering topics like technology, sports, and world events."
+      },
+      {
+        "title": "Voice Recording & Summaries",
+        "text": "Transcribes spoken audio from meetings or lectures into clear text and automatically extracts key highlights for easy reviewing."
+      },
+      {
+        "title": "Photo Homework Assistance",
+        "text": "Allows you to take pictures of difficult study problems to receive step-by-step guidance and explanations."
+      },
+      {
+        "title": "AI Writing & Image Editing",
+        "text": "Helps generate emails, social media copy, and reports, while providing tools to remove backgrounds, enhance picture quality, and create ID photos."
+      },
+      {
+        "title": "Document Tools & Translation",
+        "text": "Offers cloud storage, document format conversion, visual object identification, and multi-language web page translation."
+      }
+    ],
+    "benefits": [
+      "Saves time by extracting core summaries from long voice recordings and meetings.",
+      "Helps you understand complex study topics with step-by-step explanations.",
+      "Streamlines photo touch-ups and background removal without needing complex editing software.",
+      "Keeps you updated on breaking news tailored specifically to your chosen topics.",
+      "Makes reading foreign language websites easier through built-in translation features."
+    ],
+    "useCases": [
+      {
+        "title": "Taking Notes in Class or Meetings",
+        "text": "Students and workers can record live audio to get immediate speech-to-text transcriptions alongside key takeaway notes."
+      },
+      {
+        "title": "Solving Tough Study Problems",
+        "text": "Learners can snapshot homework questions to view structured guides that explain how to solve them."
+      },
+      {
+        "title": "Creating Content on the Go",
+        "text": "Writers and marketers can draft emails or social posts and retouch images using templates directly on their phone."
+      },
+      {
+        "title": "Identifying Unknown Items",
+        "text": "Travelers or curious users can take a photo of an unfamiliar plant, object, or text to get instant details and translation."
+      }
+    ],
+    "pros": [
+      "Combines search, writing, image editing, and note-taking into one app.",
+      "Converts speech into structured text and key summaries automatically.",
+      "Offers interactive step-by-step guidance for learning.",
+      "Supports bilingual webpage translation and object recognition through photos."
+    ],
+    "cons": [
+      "Contains advertisements within the app.",
+      "Includes optional in-app purchases for additional features."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Seekee free to download?",
+        "a": "Yes, Seekee is free to download and use. It contains advertisements and offers in-app purchases for extra services."
+      },
+      {
+        "q": "Is Seekee safe to install on Android?",
+        "a": "Yes, downloading the official, unmodified app package ensures a safe installation on compatible devices."
+      },
+      {
+        "q": "What version of Android do I need to run Seekee?",
+        "a": "Your mobile device must be running Android 7.0 or a higher version to install and use Seekee."
+      },
+      {
+        "q": "Can Seekee translate full web pages?",
+        "a": "Yes, the app features multi-language support, including bilingual translation for web pages."
+      },
+      {
+        "q": "How does the voice note feature work?",
+        "a": "You record speech during a meeting or class, and the app transcribes the audio into text while creating an automated summary of main points."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "2.20.0",
+    "writtenAt": "2026-12-08T17:12:03.989Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-08T09:45:35.584Z"
