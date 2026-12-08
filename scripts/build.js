@@ -1,5 +1,6 @@
 // Step 3 — build the static website into /dist (deploy this folder to Vercel).
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import config from '../config.js';
 import { ROOT, DIST, loadAllApps, writeFile, slugify, readJson, trendingCountries } from './lib.js';
@@ -66,6 +67,10 @@ function mirrorUrl(m, a) {
   return fillUrl(m.url, a);
 }
 const dlUrl = (a) => `/app/${a.slug}/download/`;
+// Versioned asset links: every change to style.css/app.js gets a new URL,
+// so browsers never keep using an old copy after an update.
+const assetVer = (f) => { try { return crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', 'assets', f))).digest('hex').slice(0, 8); } catch { return '1'; } };
+const CSS_V = assetVer('style.css'), JS_V = assetVer('app.js');
 const PLAY_SVG = `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.6 11.6 2.5 2.5-11 6.3 8.5-8.8Zm3.9-2.2c.8.5.8 1.6 0 2.1l-2.6 1.5-2.7-2.8 2.7-2.8 2.6 2ZM6.7 1.8l11 6.3-2.5 2.5-8.5-8.8Z"/></svg>`;
 
 function ad(slot) {
@@ -100,7 +105,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? abs(
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
 ${head}
 </head>
 <body data-cc-live="${LIVE_CC.join(',')}" data-cc-default="${LIVE_CC.includes(T.default) ? T.default : LIVE_CC[0] || ''}">
@@ -132,7 +137,7 @@ ${body}
   </div>
   <div class="wrap copy muted">© ${YEAR} ${esc(S.name)}. All app names, logos and trademarks belong to their respective owners.</div>
 </footer>
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js?v=${JS_V}" defer></script>
 </body>
 </html>`;
 }
