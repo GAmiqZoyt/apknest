@@ -4,7 +4,12 @@ import path from 'node:path';
 import config from '../config.js';
 import { ROOT, DIST, loadAllApps, writeFile, slugify, readJson, trendingCountries } from './lib.js';
 
-const S = config.site;
+// Brand = name + domain ending (e.g. "ApkNest.app") so search results and
+// visitors can tell this site apart from look-alike names on other domains.
+const TLD = (() => { try { const h = new URL(config.site.url).hostname; return h.includes('example') ? '' : h.slice(h.lastIndexOf('.')); } catch { return ''; } })();
+const BASE_NAME = config.site.name;
+const S = { ...config.site, name: config.site.brand || BASE_NAME + TLD };
+const LOGO = `<span class="logo-mark">▲</span><span>${BASE_NAME.replace(/[&<>"]/g, '')}${TLD ? `<span class="tld">${TLD}</span>` : ''}</span>`;
 // Download buttons open in a new tab unless config says downloadLinksNewTab: false
 const NEWTAB = config.downloadLinksNewTab === false ? '' : ' target="_blank"';
 const YEAR = new Date().getFullYear();
@@ -90,6 +95,8 @@ function layout({ title, description, canonical, body, jsonld = [], image = '', 
 <meta property="og:site_name" content="${esc(S.name)}">
 ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? abs(image) : image)}">` : ''}
 <meta name="theme-color" content="#0b1220">
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -99,11 +106,12 @@ ${head}
 <body data-cc-live="${LIVE_CC.join(',')}" data-cc-default="${LIVE_CC.includes(T.default) ? T.default : LIVE_CC[0] || ''}">
 <header class="top">
   <div class="wrap top-in">
-    <a class="logo" href="/"><span class="logo-mark">▲</span>${esc(S.name)}</a>
+    <a class="logo" href="/">${LOGO}</a>
     <form class="top-search" action="/search/" role="search">
-      <input name="q" type="search" placeholder="Search apps & games…" aria-label="Search apps">
+      <input name="q" type="search" placeholder="Search apps & games…" aria-label="Search apps" autocomplete="off">
     </form>
     ${LIVE_CC.length ? `<a class="cc-btn" id="cc-btn" href="/trending/" title="Change country"><span class="cc-f">🌍</span><span class="cc-c">Country</span><span class="cc-v">▾</span></a>` : ''}
+    <button class="theme-btn" id="theme-btn" aria-label="Switch dark / light mode" title="Dark / light mode"><span class="i-moon">🌙</span><span class="i-sun">☀️</span></button>
     <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
   </div>
   <nav class="wrap nav">
@@ -116,7 +124,7 @@ ${body}
 <footer class="foot">
   <div class="wrap foot-in">
     <div>
-      <a class="logo" href="/"><span class="logo-mark">▲</span>${esc(S.name)}</a>
+      <a class="logo" href="/">${LOGO}</a>
       <p class="muted">${esc(S.tagline)}. We never host or modify app files — every download link goes to Google Play or a trusted mirror that verifies the developer's original signature.</p>
     </div>
     <div><h4>Browse</h4>${config.categories.map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join('')}</div>
@@ -219,6 +227,45 @@ function installSteps(a) {
 </div>`;
 }
 
+// ── trust check + comparison ───────────────────────────────
+const daysSince = (d) => (d ? Math.floor((Date.now() - Date.parse(d)) / 86400000) : null);
+function trustCheck(a) {
+  const age = daysSince(a.updated);
+  const items = [];
+  const add = (ok, text) => items.push({ ok, text });
+  add(true, `Original app by <b>${esc(a.developer)}</b> — we never link to modified versions`);
+  if (a.region) add(true, `Listed on Google Play (in ${esc(CC_NAME[a.region] || a.region.toUpperCase())})`);
+  else add(true, 'Listed on Google Play');
+  if (a.minInstalls >= 1e6) add(true, `Used by <b>${esc(a.installs)}</b> people`);
+  else if (a.minInstalls >= 1e4) add(null, `${esc(a.installs)} installs — smaller but established`);
+  else add(false, `Only ${esc(a.installs || 'a few')} installs — newer or niche app`);
+  if (a.score >= 4) add(true, `Rated <b>${a.score}/5</b> by ${a.ratings.toLocaleString('en')} users`);
+  else if (a.score >= 3.5) add(null, `Rated ${a.score}/5 — mixed reviews`);
+  else if (a.score) add(false, `Rated ${a.score}/5 — read reviews before installing`);
+  if (age !== null) {
+    if (age <= 180) add(true, `Updated ${age <= 1 ? 'today' : `${age} days ago`}`);
+    else if (age <= 365) add(null, `Last updated ${Math.round(age / 30)} months ago`);
+    else add(false, `Not updated for over ${Math.floor(age / 365)} year${age >= 730 ? 's' : ''} — may not work on new Android versions`);
+  }
+  add(a.adSupported ? null : true, a.adSupported ? 'Contains ads' : 'No ads listed');
+  add(a.offersIAP ? null : true, a.offersIAP ? 'Free, with optional in-app purchases' : 'Completely free — no in-app purchases');
+  const bad = items.filter((i) => i.ok === false).length;
+  const verdict = bad === 0 ? ['good', 'Looks trustworthy'] : bad === 1 ? ['mid', 'Mostly fine — check the note below'] : ['low', 'Be careful — read the notes below'];
+  return `<section class="trust-box t-${verdict[0]}" id="trust"><div class="trust-h"><h2>🛡️ Trust check</h2><span class="verdict">${verdict[1]}</span></div>
+  <ul>${items.map((i) => `<li class="${i.ok === true ? 'ok' : i.ok === false ? 'bad' : 'mid'}">${i.text}</li>`).join('')}</ul>
+  <p class="muted small">Based on Google Play information, checked ${fmtDate(a.fetchedAt || a.updated)}. This is not a virus scan — always install the original APK from a trusted source.</p></section>`;
+}
+
+function compareTable(a, others) {
+  const rows = [a, ...others].slice(0, 5);
+  if (rows.length < 3) return '';
+  const age = (x) => { const d = daysSince(x.updated); return d === null ? '—' : d <= 30 ? 'This month' : d <= 365 ? `${Math.round(d / 30)} mo ago` : `${Math.floor(d / 365)} yr+ ago`; };
+  return `<section id="compare"><h2>${esc(a.title)} vs alternatives</h2>
+  <div class="tbl-wrap"><table class="tbl cmp"><thead><tr><th>App</th><th>Rating</th><th>Installs</th><th>Updated</th><th>Needs</th><th>Ads</th></tr></thead><tbody>
+  ${rows.map((x, i) => `<tr${i === 0 ? ' class="me"' : ''}><td><a href="${appUrl(x)}"><img src="${esc(iconOf(x, 64))}" alt="" width="28" height="28" loading="lazy">${esc(x.title)}</a></td><td>${x.score ? '★ ' + x.score : '—'}</td><td>${esc(x.installs || '—')}</td><td>${age(x)}</td><td>Android ${esc(String(x.androidVersion).replace(' and up', '+'))}</td><td>${x.adSupported ? 'Yes' : 'No'}</td></tr>`).join('')}
+  </tbody></table></div></section>`;
+}
+
 // ── app page ────────────────────────────────────────────────
 function appPage(a, all) {
   const c = a.content;
@@ -293,6 +340,8 @@ ${crumbs(crumbItems)}
     <p class="dl-note">🔒 ${esc(S.name)} doesn't host files. Download links go to Google Play or trusted mirrors that verify the APK is signed by ${esc(a.developer)}. Avoid "mod" or "unlocked" versions — they often contain malware.</p>
   </section>
 
+  ${trustCheck(a)}
+
   ${ad('1111111111')}
 
   ${shots.length ? `<section><h2>Screenshots</h2><div class="shots">${shots.map((s, i) => `<img src="${esc(s)}" alt="${esc(a.title)} screenshot ${i + 1}" loading="lazy" data-full="${esc(s)}">`).join('')}</div></section>` : ''}
@@ -308,6 +357,8 @@ ${crumbs(crumbItems)}
   <section class="pc"><div><h2>👍 Pros</h2><ul>${c.pros.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div><div><h2>👎 Cons</h2><ul>${c.cons.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div></section>
 
   ${ad('2222222222')}
+
+  ${compareTable(a, related)}
 
   <section id="compatibility"><h2>Compatibility &amp; requirements</h2><table class="tbl">${compat.map(([k, v]) => `<tr><th>${k}</th><td>${k === 'Package name' ? v : esc(v)}</td></tr>`).join('')}</table></section>
 
@@ -442,7 +493,7 @@ function homePage(apps) {
   <div class="wrap hero-in">
     <h1>Original Android apps.<br><span>Every device. No mods.</span></h1>
     <p>Find the official APK for your phone, Huawei device, Android TV or Fire Stick — with install guides, requirements and full version history.</p>
-    <form class="hero-search" action="/search/" role="search"><input name="q" type="search" placeholder="Search ${apps.length.toLocaleString('en')}+ apps and games…" aria-label="Search"><button>Search</button></form>
+    <form class="hero-search" action="/search/" role="search"><input name="q" type="search" placeholder="Search ${apps.length.toLocaleString('en')}+ apps and games…" aria-label="Search" autocomplete="off"><button>Search</button></form>
     <div class="trust"><span>✔ Original, signed APKs</span><span>✔ No modified files</span><span>✔ Updated daily</span></div>
   </div>
 </section>
@@ -463,6 +514,8 @@ ${config.categories.map((c) => {
     <div><b>📺 Guides for every device</b><p>Step-by-step install help for phones, Huawei, Android TV and Fire TV Stick.</p></div>
     <div><b>🕑 Full version history</b><p>See what changed in each update and roll back if a new version breaks something.</p></div>
     <div><b>⚡ Updated daily</b><p>New versions are detected automatically, so you always see the latest release.</p></div>
+    <div><b>🚫 No mods, ever</b><p>No "premium unlocked", cracked or hacked apps — those are where most Android malware hides.</p></div>
+    <div><b>✅ Trust check on every app</b><p>See who made it, how many people use it, how recently it was updated and what it costs — before you install.</p></div>
   </div>
 </section>`;
   writeFile('index.html', layout({
@@ -602,11 +655,11 @@ function developerPages(apps) {
 
 function staticPages() {
   const pages = {
-    about: ['About us', `<p>${esc(S.name)} helps people find and install original Android apps on any device — phones, tablets, Huawei devices without Google Play, Android TV and Fire TV.</p><p>We don't host, modify or repackage any files. App information comes from Google Play, and download links point to Google Play or well-known mirrors that verify each APK is signed by its original developer.</p>`],
+    about: ['About us', `<p class="notice">ℹ️ <b>${esc(S.name)}</b> is an independent site. We are <b>not affiliated</b> with other websites that use a similar name on other domains, and we <b>never</b> offer modded, "premium unlocked" or cracked apps.</p><p>${esc(S.name)} helps people find and install original Android apps on any device — phones, tablets, Huawei devices without Google Play, Android TV and Fire TV.</p><p>We don't host, modify or repackage any files. App information comes from Google Play, and download links point to Google Play or well-known mirrors that verify each APK is signed by its original developer.</p>`],
     contact: ['Contact', `<p>Questions, corrections or partnership ideas? Email us at <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a>.</p>`],
     dmca: ['DMCA & removal requests', `<p>${esc(S.name)} does not host any APK files. We show publicly available app information and link to Google Play and third-party mirrors.</p><p>If you are a developer or rights holder and want your app removed from ${esc(S.name)}, email <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a> with the app's package name and proof of ownership. We remove listings within 48 hours.</p>`],
     privacy: ['Privacy policy', `<p>We don't require accounts and don't collect personal information directly. We use cookies for analytics${S.adsenseClient ? ' and advertising (Google AdSense). Google may use cookies to show ads based on your visits to this and other sites; you can opt out at <a href="https://adssettings.google.com" rel="nofollow">adssettings.google.com</a>' : ''}.</p><p>Links to third-party sites (Google Play, mirrors) are governed by their own privacy policies.</p><p>Contact: <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a></p>`],
-    disclaimer: ['Disclaimer', `<p>All app names, logos, screenshots and trademarks are the property of their respective owners and are shown for identification only. ${esc(S.name)} is not affiliated with Google or any app developer.</p><p>We only list free apps and never link to modified, cracked or pirated files.</p>`],
+    disclaimer: ['Disclaimer', `<p>All app names, logos, screenshots and trademarks are the property of their respective owners and are shown for identification only. ${esc(S.name)} is not affiliated with Google or any app developer.</p><p>We only list free apps and never link to modified, cracked or pirated files.</p><p>${esc(S.name)} (at ${esc(S.url.replace(/^https?:\/\//, ''))}) is not affiliated with other websites using a similar name. If you found "mod" or "unlocked" downloads under a similar name elsewhere, they are not from us.</p>`],
   };
   for (const [slug, [title, html]] of Object.entries(pages)) {
     writeFile(`${slug}/index.html`, layout({ title: `${title} | ${S.name}`, description: `${title} – ${S.name}`, canonical: `/${slug}/`, body: `<section class="wrap prose"><h1>${title}</h1>${html}</section>` }));

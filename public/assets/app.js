@@ -264,3 +264,61 @@ const Country = (function () {
   const box = document.querySelector('.dl-box .btn-play');
   if (box) box.classList.add('play-dim');
 })();
+
+// Dark / light mode toggle (follows the device setting until the visitor picks)
+(function () {
+  const btn = document.getElementById('theme-btn');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    const root = document.documentElement;
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+  });
+})();
+
+// Instant search suggestions in the header and homepage search boxes
+(function () {
+  const forms = [...document.querySelectorAll('form.top-search, form.hero-search[action="/search/"]')];
+  if (!forms.length) return;
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  let index = null, loading = null;
+  const load = () => (index ? Promise.resolve(index) : (loading ||= fetch('/search-index.json').then((r) => r.json()).then((d) => (index = d))));
+
+  forms.forEach((form) => {
+    const input = form.querySelector('input[name="q"]');
+    if (!input) return;
+    const list = document.createElement('ul');
+    list.className = 'ac';
+    list.hidden = true;
+    form.appendChild(list);
+    let hits = [], sel = -1;
+
+    const render = () => {
+      const q = input.value.trim().toLowerCase();
+      if (q.length < 2 || !index) { list.hidden = true; return; }
+      const terms = q.split(/\s+/);
+      hits = index
+        .filter((a) => { const h = `${a.t} ${a.d} ${a.p}`.toLowerCase(); return terms.every((t) => h.includes(t)); })
+        .map((a) => ({ a, s: (a.t.toLowerCase().startsWith(q) ? 3 : 0) + (a.t.toLowerCase().includes(q) ? 2 : 0) + (a.n || 0) / 1e10 }))
+        .sort((x, y) => y.s - x.s).slice(0, 6).map((x) => x.a);
+      sel = -1;
+      list.innerHTML = hits.map((a) => `<li><a href="/app/${a.s}/"><img src="${esc(a.i)}" alt="" loading="lazy"><span><b>${esc(a.t)}</b><small>${esc(a.d)}${a.r ? ' · ★ ' + a.r : ''}</small></span></a></li>`).join('')
+        + `<li class="ac-all"><a href="/search/?q=${encodeURIComponent(input.value.trim())}">${hits.length ? 'See all results' : 'No quick matches — search all'} →</a></li>`;
+      list.hidden = false;
+    };
+    const mark = () => [...list.children].forEach((li, i) => li.classList.toggle('on', i === sel));
+
+    input.addEventListener('focus', () => load().then(render));
+    input.addEventListener('input', () => load().then(render));
+    input.addEventListener('keydown', (e) => {
+      if (list.hidden) return;
+      const n = list.children.length;
+      if (e.key === 'ArrowDown') { sel = (sel + 1) % n; mark(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp') { sel = (sel - 1 + n) % n; mark(); e.preventDefault(); }
+      else if (e.key === 'Enter' && sel >= 0) { e.preventDefault(); location.href = list.children[sel].querySelector('a').href; }
+      else if (e.key === 'Escape') list.hidden = true;
+    });
+    document.addEventListener('click', (e) => { if (!form.contains(e.target)) list.hidden = true; });
+  });
+})();
