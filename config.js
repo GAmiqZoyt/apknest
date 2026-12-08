@@ -52,6 +52,15 @@ export default {
 
   // Existing apps re-checked per run for new versions (oldest-checked first)
   recheckPerRun: 250,
+  featured: {
+    title: '🎮 Our games',
+    subtitle: 'Made by the ApkNest — free on Google Play',
+    apps: [
+      'com.mindrivals.app',
+      'com.cortexlabstudios.boxstead',
+      'com.cortexlabstudios.drawline',
+    ],
+  },
 
   // ── Trending by country ─────────────────────────────────────
   // Top free apps + games charts are fetched for each country daily.

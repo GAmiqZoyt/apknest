@@ -433,3 +433,29 @@ details{background:var(--glass-strong);border-color:var(--glass-edge)}
   .app-main>section,.side-box,.why,.trend,.prose,.dl-card,.dl-tips,.cc-card,.cat-ico,.s-page{background:var(--card)}
   .top{background:var(--ink)}
 }
+
+/* ── your own games: auto-scrolling strip (moves left → right) ── */
+.feat-strip .block-h{margin-bottom:10px}
+.fs-sub{margin:.1rem 0 0;font-size:.9rem}
+.fs-viewport{overflow:hidden;border-radius:var(--r);padding:6px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.fs-track{display:flex;gap:14px;width:max-content;animation:fs-slide calc(var(--n) * 4s) linear infinite}
+.fs-viewport:hover .fs-track,.fs-viewport:focus-within .fs-track{animation-play-state:paused}
+@keyframes fs-slide{from{transform:translateX(calc(-50% - 7px))}to{transform:translateX(0)}}
+.fs-item{display:flex;align-items:center;gap:12px;width:280px;flex:none;padding:12px 14px;border-radius:var(--r);color:var(--text);
+  background:var(--glass-strong);border:1px solid var(--glass-border);outline:1px solid var(--glass-edge);outline-offset:-1px;box-shadow:var(--glass-shadow);transition:transform .15s}
+.fs-item:hover{text-decoration:none;transform:translateY(-2px)}
+.fs-item img{width:64px;height:64px;border-radius:16px;flex:none;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.fs-item span{display:flex;flex-direction:column;min-width:0;flex:1}
+.fs-item b{color:var(--head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fs-item small{color:var(--muted);font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fs-item em{font-style:normal;font-size:.78rem;font-weight:800;color:#fff;background:var(--acc);padding:5px 10px;border-radius:999px;flex:none}
+/* people who turn off animations get a normal swipeable row */
+@media (prefers-reduced-motion:reduce){
+  .fs-track{animation:none}.fs-viewport{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .fs-track [aria-hidden="true"]{display:none}
+}
+@media (max-width:640px){.fs-item{width:240px;padding:10px 12px}.fs-item img{width:52px;height:52px;border-radius:13px}}
+.fs-item{width:300px;align-items:center}
+.fs-item b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25}
+@media (max-width:640px){.fs-item{width:250px;gap:10px}.fs-item em{font-size:.72rem;padding:4px 8px}.fs-item b{font-size:.92rem}}

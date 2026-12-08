@@ -146,8 +146,10 @@ async function main() {
   // Queue: unpublished apps first (most installs → most traffic), then refreshes
   const pop = (x, y) => (y.minInstalls || 0) - (x.minInstalls || 0) || (y.ratings || 0) - (x.ratings || 0);
   const all = loadAllApps().filter((a) => !a.hidden);
+  const featured = new Set((config.featured?.apps || []).filter((f) => typeof f === 'string'));
+  const first = (x, y) => (featured.has(y.appId) ? 1 : 0) - (featured.has(x.appId) ? 1 : 0) || pop(x, y);
   const apps = [
-    ...all.filter((a) => !a.content).sort(pop),
+    ...all.filter((a) => !a.content).sort(first),
     // with an API key, template pages also get upgraded to AI content over time
     ...all.filter((a) => a.content && (a.contentStale || (KEY && a.content.generatedBy === 'template'))).sort(pop),
   ];

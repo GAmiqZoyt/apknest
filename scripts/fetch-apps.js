@@ -108,6 +108,9 @@ async function main() {
     console.log(`  ${ids.size} apps`);
   }
 
+  // 1a. Your own featured games — always fetched and kept up to date
+  for (const f of config.featured?.apps || []) if (typeof f === 'string') addTo(catMap, f, 'auto');
+
   // 1b. Trending charts by country: big countries daily, the rest in rotation
   const T = config.trending;
   const originCountry = new Map(); // appId -> country it was found in (for region-locked apps)

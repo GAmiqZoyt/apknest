@@ -232,6 +232,31 @@ function installSteps(a) {
 </div>`;
 }
 
+// ── your own games: auto-scrolling strip ────────────────────
+function featuredStrip() {
+  const F = config.featured;
+  if (!F?.apps?.length) return '';
+  const items = F.apps.map((f) => {
+    if (typeof f === 'string') {
+      const a = BY_ID.get(f);
+      return a && { title: a.title, icon: iconOf(a, 128), url: appUrl(a), meta: [a.genre, a.score ? '★ ' + a.score : ''].filter(Boolean).join(' · '), cta: 'Play free', ext: false };
+    }
+    return f?.title && { title: f.title, icon: f.icon || '/assets/favicon.svg', url: f.url || '#', meta: f.meta || 'Free game', cta: f.cta || (f.url ? 'Play free' : 'Soon'), ext: /^https?:/.test(f.url || '') };
+  }).filter(Boolean);
+  if (!items.length) return '';
+  // repeat the games so the strip is always full, then double it for a seamless loop
+  const set = [];
+  while (set.length < 10) set.push(...items);
+  const item = (g, hidden) => `<a class="fs-item" href="${esc(g.url)}"${g.ext ? ' target="_blank" rel="noopener"' : ''}${hidden ? ' aria-hidden="true" tabindex="-1"' : ''}>
+    <img src="${esc(g.icon)}" alt="${hidden ? '' : esc(g.title) + ' logo'}" width="64" height="64" loading="lazy"><span><b>${esc(g.title)}</b><small>${esc(g.meta)}</small></span><em>${esc(g.cta)}</em></a>`;
+  return `<section class="wrap block feat-strip" aria-label="${esc(F.title)}">
+  <div class="block-h"><div><h2>${esc(F.title)}</h2>${F.subtitle ? `<p class="muted fs-sub">${esc(F.subtitle)}</p>` : ''}</div></div>
+  <div class="fs-viewport"><div class="fs-track" style="--n:${set.length}">
+    ${set.map((g, i) => item(g, i >= items.length)).join('')}${set.map((g) => item(g, true)).join('')}
+  </div></div>
+</section>`;
+}
+
 // ── trust check + comparison ───────────────────────────────
 const daysSince = (d) => (d ? Math.floor((Date.now() - Date.parse(d)) / 86400000) : null);
 function trustCheck(a) {
@@ -468,6 +493,7 @@ function categoryPages(cat, apps) {
     description: cat.description, canonical: `/category/${cat.slug}/`, jsonld: [crumbsLd(base)],
     body: `${crumbs(base)}
 <section class="wrap cat-head"><span class="cat-ico">${cat.icon}</span><div><h1>${esc(cat.name)}</h1><p class="muted">${esc(cat.description)} <b>${list.length}</b> apps.</p></div></section>
+${featuredStrip()}
 <section class="wrap">${filterBar(cat, genres)}${filteredGrid(list)}</section>`,
   }));
 
@@ -482,6 +508,7 @@ function categoryPages(cat, apps) {
       canonical: `/category/${cat.slug}/${g.slug}/`, jsonld: [crumbsLd(items)],
       body: `${crumbs(items)}
 <section class="wrap cat-head"><span class="cat-ico">${cat.icon}</span><div><h1>${esc(g.name)} <span class="muted h-sub">in ${esc(cat.name)}</span></h1><p class="muted">${esc(desc)}</p></div></section>
+${featuredStrip()}
 <section class="wrap">${filterBar(cat, genres, g.slug)}${filteredGrid(sub)}</section>`,
     }));
     subs++;
@@ -503,6 +530,7 @@ function homePage(apps) {
   </div>
 </section>
 ${trendingSection(apps)}
+${featuredStrip()}
 ${ad('4444444444')}
 <section class="wrap block"><div class="block-h"><h2>🆕 Recently updated</h2><a href="/latest/">See all →</a></div>${grid(recent)}</section>
 ${topRated.length >= 6 ? `<section class="wrap block"><div class="block-h"><h2>⭐ Top rated</h2></div>${grid(topRated)}</section>` : ''}
@@ -583,6 +611,7 @@ function trendingPages(apps) {
     <button class="set-home">⭐ Show ${esc(name)} on my homepage</button>
     <span class="is-home" hidden>✓ ${esc(name)} is shown on your homepage · <button class="reset-home">Reset to my location</button></span>
   </div><p class="muted">The most popular free games and apps on Google Play in ${esc(name)}, ${daily.includes(cc) ? 'updated daily' : 'updated every few days'}${date ? ` (last update ${fmtDate(date)})` : ''}.</p></div></section>
+${featuredStrip()}
 <section class="wrap"><div class="tabs latest-tabs">
   <input type="radio" name="tc" id="lt-u" checked><label for="lt-u">🎮 Top games</label>
   <input type="radio" name="tc" id="lt-a"><label for="lt-a">📱 Top apps</label>
