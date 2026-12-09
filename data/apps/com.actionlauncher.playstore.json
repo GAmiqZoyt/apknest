@@ -9,7 +9,8 @@
   "genre": "Personalization",
   "genreId": "PERSONALIZATION",
   "categories": [
-    "android-tv"
+    "android-tv",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/R5YCQ8Qjyl4ov9pakHKNc0uexhSNCpaSlkErHJPUjAlOYTASxuYegsp84vQAaPRDJXPQa3s-_TQrgUpDFjkgxg",
   "headerImage": "https://play-lh.googleusercontent.com/GPthd-k2q4xomdPZimumLUAB_Luuuj_TMczXdx9AUIwe4vElZhrANTLvtAnsSzpCbmL8NvkIpIERo0UFjdsm3A",
@@ -43,11 +44,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/action-launcher-pixel-edition/com.actionlauncher.playstore",
+    "checkedAt": "2026-12-09T12:57:10.201Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:29.799Z"
+  "fetchedAt": "2026-12-09T12:57:09.862Z"
 }

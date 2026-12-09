@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 805490,
+  "ratings": 808605,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.21.2",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Payme - to'lov va o'tkazmalar APK for Android",
+    "metaDescription": "Download Payme for simple mobile payments, money transfers, and bill tracking. Manage your finances safely on Android with this official app.",
+    "intro": [
+      "Payme is an official financial tool designed for users in Uzbekistan to handle daily payments and money transfers directly from their smartphones. It serves as a comprehensive digital wallet that helps you manage your bank cards and settle various financial obligations without needing physical cash.",
+      "What makes Payme stand out is its all-in-one approach to utility management and expense tracking. The app secures your transactions using international standards while providing a straightforward interface to monitor your spending habits and earn points on regular transactions."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Bill Payments",
+        "text": "Settle utility bills, taxes, and traffic fines directly through the app without paying extra commission fees."
+      },
+      {
+        "title": "Card-to-Card Transfers",
+        "text": "Send money quickly between bank cards, including support for Visa, Humo, and Uzcard systems."
+      },
+      {
+        "title": "Payme Go",
+        "text": "Make payments at physical shops, cafes, and restaurants by scanning a QR code, eliminating the need to carry your physical debit or credit card."
+      },
+      {
+        "title": "Expense Tracking",
+        "text": "Access detailed analytics regarding your income and expenditures, complete with digital receipts for every transaction."
+      },
+      {
+        "title": "Loyalty Program",
+        "text": "Earn points through the Payme People program for your payments and transfers, which can be redeemed for discounts and cashback."
+      },
+      {
+        "title": "Secure Infrastructure",
+        "text": "All financial activities and data are protected by PCI DSS certifications to ensure your money and personal details remain safe."
+      }
+    ],
+    "benefits": [
+      "Manage all your finances in one centralized mobile dashboard.",
+      "Avoid late payments by tracking service balances and using autopay options.",
+      "Earn rewards and cashback on everyday financial transactions.",
+      "Enjoy higher flexibility and lower fees by opting for the Payme Plus subscription."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Use the Payme Go feature to pay for your groceries or coffee by simply showing a QR code at the checkout counter."
+      },
+      {
+        "title": "Managing Monthly Utilities",
+        "text": "Keep your home connected by paying for internet and utility services, and monitor your usage to avoid missing payment deadlines."
+      },
+      {
+        "title": "Transferring Funds",
+        "text": "Easily send money to family or friends by transferring funds between your linked bank cards securely."
+      }
+    ],
+    "pros": [
+      "User-friendly and intuitive navigation",
+      "High security standards for every transaction",
+      "Wide range of supported payment services",
+      "Helpful built-in expense analysis tools"
+    ],
+    "cons": [
+      "Requires an internet connection to process payments",
+      "Some exclusive features are limited to the subscription plan",
+      "Service availability is primarily focused on the Uzbekistan market"
+    ],
+    "whatsNew": "The home screen has been updated with a new bottom navigation bar to provide quicker access to the most important sections of the app.",
+    "faqs": [
+      {
+        "q": "Is the Payme app free to use?",
+        "a": "Yes, the app is free to download and use for various standard financial transactions."
+      },
+      {
+        "q": "Is it safe to conduct transactions in Payme?",
+        "a": "Yes, Payme uses international security standards and PCI DSS certification to protect all user data and transactions."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need Android 7.0 or higher to run the latest version of the application."
+      },
+      {
+        "q": "Does Payme contain ads?",
+        "a": "No, the application does not include any advertisements."
+      },
+      {
+        "q": "Can I use Payme on a device without Google Play Services?",
+        "a": "The app is designed for Android, but performance on devices lacking official Google services may vary."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.21.2",
+    "writtenAt": "2026-12-09T15:30:47.997Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:12.374Z"
+  "fetchedAt": "2026-12-09T13:13:29.422Z"
 }

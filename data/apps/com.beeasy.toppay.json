@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 131644,
+  "ratings": 131718,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "5.63.04",
@@ -48,9 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ShopeePay APK for Android - Financial Wallet App",
+    "metaDescription": "Download ShopeePay APK for Android. Easily pay utility bills, top up mobile data, scan QR codes, and access flexible credit options.",
+    "intro": [
+      "ShopeePay is a mobile finance and e-wallet application designed to simplify daily payments and money management for users in Vietnam. It offers an easy way to handle everyday financial tasks directly from your smartphone, eliminating the need to keep track of physical cash for routine expenses.",
+      "Beyond simple payments, ShopeePay serves as an all-in-one financial center. Users can recharge mobile data across networks, cover home utility bills, scan QR codes in stores or online, and access flexible finance solutions like buy-now-pay-later services provided by banking partners."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Bill Payments",
+        "text": "Settle monthly household obligations including electricity, water, internet connection fees, television subscriptions, and tuition."
+      },
+      {
+        "title": "Mobile Top-Ups and Data",
+        "text": "Recharge prepaid mobile phone credit and buy cellular data packages for any major mobile network operator."
+      },
+      {
+        "title": "QR Code Scanning",
+        "text": "Make quick payments at local and international retail outlets, as well as digital platforms like Shopee and Garena, by scanning QR codes."
+      },
+      {
+        "title": "SPayLater Flexible Shopping",
+        "text": "Shop upfront with an interest-free period of up to 45 days, or select flexible installment plans spanning up to 24 cycles."
+      },
+      {
+        "title": "SEasy Fast Online Loans",
+        "text": "Apply completely online for quick cash loans reaching up to 100 million VND, with 24/7 disbursement straight to your linked bank account."
+      }
+    ],
+    "benefits": [
+      "Manage routine home expenses and mobile services in one convenient app.",
+      "Pay quickly in physical stores and online platforms with simple QR scans.",
+      "Take advantage of interest-free credit options on shopping purchases.",
+      "Access fast loan applications completely online with direct bank disbursement."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Monthly House Bills",
+        "text": "Pay off electricity, water, and internet bills at the beginning of every month without visiting physical service locations."
+      },
+      {
+        "title": "Paying at Retail Stores and Web Shops",
+        "text": "Scan QR codes at offline retail checkouts or pay directly during online shopping sessions on Shopee and Garena."
+      },
+      {
+        "title": "Splitting Big Expenses Over Time",
+        "text": "Use SPayLater to purchase necessary items today while dividing the payments into manageable monthly installments."
+      }
+    ],
+    "pros": [
+      "Free to download with no built-in advertising or hidden in-app purchases.",
+      "Supports a wide range of utility providers and mobile carriers.",
+      "Offers flexible financing options backed by partner banks.",
+      "Compatible with a wide variety of devices running Android 5.0 and above."
+    ],
+    "cons": [
+      "Financial credit and loan approvals are subject to qualification by partner banks.",
+      "Mainly aimed at users operating within supported regions and partner ecosystems."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is ShopeePay free to download?",
+        "a": "Yes, ShopeePay is completely free to download and does not display advertisements or charge for standard app installation."
+      },
+      {
+        "q": "Is ShopeePay safe to use for money transactions?",
+        "a": "Yes, the app operates securely, and its integrated financial services are provided in partnership with authorized banks."
+      },
+      {
+        "q": "What Android version is required to run ShopeePay?",
+        "a": "ShopeePay requires an Android device running version 5.0 or higher."
+      },
+      {
+        "q": "Can I install ShopeePay on an Android TV?",
+        "a": "No, ShopeePay is created for touch-screen mobile devices like smartphones and tablets, not Android TV platforms."
+      },
+      {
+        "q": "Does ShopeePay allow international QR payments?",
+        "a": "Yes, you can scan eligible QR codes for payments both within Vietnam and at supported international merchants."
+      },
+      {
+        "q": "How does SPayLater work inside the app?",
+        "a": "SPayLater allows eligible users to buy products immediately and defer payment interest-free for up to 45 days or pay through monthly installments up to 24 cycles."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "5.63.04",
+    "writtenAt": "2026-12-09T16:34:26.595Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:59.343Z"
+  "fetchedAt": "2026-12-09T13:14:05.628Z"
 }

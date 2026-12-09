@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 539282,
+  "ratings": 539423,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "Varies with device",
@@ -31,7 +31,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 6, 2020",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "recentChanges": "А ми знову стали ще кращими, бо це на часі!\nПідтягнули фічі, пофіксили баги і просто залишилися цифровою державою в кишені.\nПоліт нормальний, оновлюйте!",
   "playUrl": "https://play.google.com/store/apps/details?id=ua.gov.diia.app&hl=en&gl=us",
   "privacyPolicy": "https://diia.gov.ua/app_policy",
@@ -45,9 +45,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Diya APK for Android - Official Productivity App",
+    "metaDescription": "Access official digital documents and government services on your phone with the official Diya app. Download the secure APK today.",
+    "intro": [
+      "Diya is an official productivity application developed by the Ministry of Digital Transformation of Ukraine. It allows Ukrainian citizens and residents with a valid residence permit to manage essential government documents and services directly from their Android smartphone.",
+      "This platform serves as a mobile digital hub that prioritizes accessibility and efficiency. By keeping your official records in one place, it simplifies interactions with state services and ensures that your necessary personal information is always within reach."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Documents",
+        "text": "Access your official identification and documents in digital form, which hold the same legal status as their physical counterparts."
+      },
+      {
+        "title": "Healthcare Certificates",
+        "text": "View and manage records for your family, including COVID vaccination details, recovery certificates, and recent PCR test results."
+      },
+      {
+        "title": "Document Sharing",
+        "text": "Easily share digital copies of your documents as needed without relying on paper or plastic cards."
+      },
+      {
+        "title": "Government Services",
+        "text": "Complete various administrative tasks and requests with just a few taps directly through the mobile interface."
+      },
+      {
+        "title": "Automatic Synchronization",
+        "text": "Once you authorize your account, your existing records from state registers are automatically loaded into the app."
+      }
+    ],
+    "benefits": [
+      "Keeps all your legal identity documents in a single digital location.",
+      "Eliminates the need to carry physical originals for many daily tasks.",
+      "Quick access to important medical records for you and your children.",
+      "Simplifies the process of interacting with government agencies.",
+      "User-friendly design makes managing digital state services convenient."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Identity Verification",
+        "text": "Use your digital ID instead of a plastic card when you need to prove your identity in public or business situations."
+      },
+      {
+        "title": "Medical Appointments",
+        "text": "Quickly present your vaccination or recovery certificates when visiting clinics or traveling."
+      },
+      {
+        "title": "Document Submission",
+        "text": "Digitally share copies of your official documents with organizations that require them for verification."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden fees or in-app purchases.",
+      "No advertisements to clutter the user experience.",
+      "Official government-backed application for high reliability.",
+      "Easy setup process for citizens and residents."
+    ],
+    "cons": [
+      "Requires an active internet connection to retrieve real-time data from registers.",
+      "Functionality depends on your data being correctly listed in official government databases."
+    ],
+    "whatsNew": "The latest update includes general performance improvements, minor bug fixes, and system optimizations to keep the digital government services running smoothly.",
+    "faqs": [
+      {
+        "q": "Is Diya free to use?",
+        "a": "Yes, the app is completely free and contains no in-app purchases or ads."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is the official application developed by the Ministry of Digital Transformation of Ukraine."
+      },
+      {
+        "q": "Who can use this app?",
+        "a": "It is designed for citizens of Ukraine and foreigners who hold a valid residence permit."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "The app requirements vary based on your specific device model."
+      },
+      {
+        "q": "Do the digital documents replace paper originals?",
+        "a": "Yes, digital documents in the app have the same legal force as physical documents."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-09T15:38:50.180Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:42:31.750Z"
+  "fetchedAt": "2026-12-09T13:13:09.190Z"
 }

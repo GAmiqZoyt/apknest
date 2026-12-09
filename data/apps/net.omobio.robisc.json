@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1332910,
+  "ratings": 1333176,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "10.16.1",
@@ -53,9 +53,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My Robi APK for Android - Manage Your Account Easily",
+    "metaDescription": "Download My Robi APK to manage your mobile balance, data plans, and exclusive offers conveniently on your Android device.",
+    "intro": [
+      "My Robi is the official productivity application developed by ROBI AXIATA PLC. It is designed for Robi customers who want a streamlined way to manage their mobile services directly from their Android smartphones without needing to remember complex USSD codes.",
+      "With over 50 million installs and a high user rating, this app serves as a central hub for everything related to your mobile connection. It simplifies account management, saving you the time and effort of contacting customer service for routine tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Easily view your current balance and check your usage history whenever you need to."
+      },
+      {
+        "title": "Customized Plans",
+        "text": "Use the EasyPlan option to build and purchase mobile packs tailored specifically to your needs."
+      },
+      {
+        "title": "Family Account Control",
+        "text": "Manage up to five secondary accounts and share family-specific mobile packs with your loved ones."
+      },
+      {
+        "title": "Digital Services",
+        "text": "Access a variety of additional features including news, games, sports updates, and online shopping."
+      },
+      {
+        "title": "Bill and Recharge",
+        "text": "Pay your bills and recharge your mobile balance directly through the application interface."
+      },
+      {
+        "title": "Gift and Transfer",
+        "text": "Send mobile packs as gifts to friends or transfer your balance to other users seamlessly."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to memorize long service codes.",
+      "Provides quick access to balance and account history.",
+      "Allows for easy management of multiple family members.",
+      "Includes convenient, all-in-one digital entertainment features.",
+      "Offers direct access to official customer support."
+    ],
+    "useCases": [
+      {
+        "title": "Monitoring Usage",
+        "text": "Check your data consumption and balance before starting a large download."
+      },
+      {
+        "title": "Helping Family",
+        "text": "Top up the accounts of family members or share mobile packages with them."
+      },
+      {
+        "title": "Emergency Credit",
+        "text": "Request a balance loan instantly when you run out of credit unexpectedly."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Clean interface without any distracting advertisements.",
+      "Provides a wide range of administrative and lifestyle services.",
+      "High user satisfaction with a 4.7-star average rating."
+    ],
+    "cons": [
+      "Requires Android 6.0 or higher to function.",
+      "Designed primarily for Robi network users in specific regions."
+    ],
+    "whatsNew": "The latest update introduces exclusive partner deals, improved Robi WiFi management, daily login rewards via superdeals, and general performance optimizations.",
+    "faqs": [
+      {
+        "q": "Is the My Robi app free to use?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is the official application developed by Robi Axiata PLC."
+      },
+      {
+        "q": "Does this app have ads?",
+        "a": "No, the app does not display any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 6.0 or newer to run."
+      },
+      {
+        "q": "Can I manage multiple numbers?",
+        "a": "Yes, the app allows you to manage up to 5 secondary accounts."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "This app is designed for mobile devices, so compatibility with Android TV is not guaranteed."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "10.16.1",
+    "writtenAt": "2026-12-09T14:59:08.990Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:38:46.525Z"
+  "fetchedAt": "2026-12-09T13:00:48.351Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.1,
-  "ratings": 9672,
+  "ratings": 9674,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "7.8.9-1024466822-f",
@@ -46,11 +46,101 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/android-tv-home/com.google.android.tvlauncher",
+    "checkedAt": "2026-12-09T12:57:20.114Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Android TV Home APK - Official Launcher for Android TV",
+    "metaDescription": "Download the official Android TV Home APK. Organize your entertainment, discover new shows, and enjoy a seamless experience on your TV.",
+    "intro": [
+      "Android TV Home is the official interface designed by Google for your smart television devices. It serves as the primary hub, helping you navigate your favorite apps, streaming services, and media content with ease.",
+      "This launcher is built specifically for the television experience, focusing on simplicity and quick access. By organizing your media into intuitive channels, it ensures that your most-watched shows and current apps are always within reach."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Centralized Dashboard",
+        "text": "The main hub provides a clear overview of all your installed apps and media services."
+      },
+      {
+        "title": "Channel Organization",
+        "text": "Content is displayed in organized channels so you can find what you want to watch without digging through menus."
+      },
+      {
+        "title": "Resume Playback",
+        "text": "Easily jump back into shows or movies exactly where you left off."
+      },
+      {
+        "title": "Recommendation Engine",
+        "text": "Discover new content tailored to your viewing habits directly on your home screen."
+      },
+      {
+        "title": "Optimized Navigation",
+        "text": "Designed specifically for remote control input, making it easy to browse your library."
+      }
+    ],
+    "benefits": [
+      "Makes finding your favorite apps fast and simple.",
+      "Brings your entertainment to the front of your screen.",
+      "Helps you stay updated with new trending content.",
+      "Provides a clean and consistent user experience.",
+      "Ensures quick access to your most frequently used services."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Entertainment",
+        "text": "Use the home screen to quickly launch your favorite streaming apps after turning on your TV."
+      },
+      {
+        "title": "Discovering New Shows",
+        "text": "Browse the built-in recommendation channels to find popular new series to binge-watch."
+      },
+      {
+        "title": "Organizing Apps",
+        "text": "Keep your most essential streaming and utility apps at the top of your app list for easy access."
+      }
+    ],
+    "pros": [
+      "Official Google product",
+      "Clean and user-friendly interface",
+      "Excellent remote control support",
+      "Tailored recommendations"
+    ],
+    "cons": [
+      "Includes advertisements",
+      "Offers in-app purchases",
+      "Requires Android 8.0 or higher"
+    ],
+    "whatsNew": "This update introduces visual design refinements and general performance improvements for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Android TV Home free to download?",
+        "a": "Yes, it is a free utility application provided by Google."
+      },
+      {
+        "q": "Is this APK safe to install?",
+        "a": "Yes, this is the official, unmodified launcher software from Google."
+      },
+      {
+        "q": "Does this work on all smart TVs?",
+        "a": "It is designed specifically for devices running the Android TV operating system."
+      },
+      {
+        "q": "Will this work on my phone?",
+        "a": "This app is optimized for television interfaces and will not function correctly on a mobile phone display."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "Yes, the interface may display promotional content or advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.8.9-1024466822-f",
+    "writtenAt": "2026-12-09T14:50:35.497Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:32.015Z"
+  "fetchedAt": "2026-12-09T12:57:14.978Z"
 }

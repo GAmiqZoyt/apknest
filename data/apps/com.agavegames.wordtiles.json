@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 115554,
+  "ratings": 115860,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.10.0",
@@ -45,7 +45,15 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.agavegames.findthecat2",
+    "com.agavegames.wordtiles",
+    "com.ventogames.findthecat",
+    "com.agavegames.findemall",
+    "com.moonstep.artpuzzle",
+    "com.agavegames.whatthehex",
+    "com.agavegames.liquidmatch"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/word-tiles-relaxing-puzzle/com.agavegames.wordtiles",
     "checkedAt": "2026-12-09T07:31:23.886Z"
@@ -55,5 +63,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:31:23.554Z"
+  "fetchedAt": "2026-12-09T12:51:02.804Z"
 }

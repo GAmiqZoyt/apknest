@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 8949,
+  "ratings": 8962,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.1.44",
+  "version": "1.1.45",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 27, 2023",
   "updated": "2026-09-07",
-  "recentChanges": "",
+  "recentChanges": "- Cập nhật chức năng phản ánh\n- Tối ưu hiệu năng ứng dụng và sửa các lỗi giao diện khác",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/ots.vn/vnetraffic?usp=sharing",
   "versionHistory": [
+    {
+      "version": "1.1.45",
+      "date": "2026-09-07",
+      "changes": "- Cập nhật chức năng phản ánh\n- Tối ưu hiệu năng ứng dụng và sửa các lỗi giao diện khác"
+    },
     {
       "version": "1.1.44",
       "date": "2026-09-07",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:53.336Z"
+  "fetchedAt": "2026-12-09T13:14:01.199Z"
 }

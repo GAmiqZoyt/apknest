@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 333374,
+  "ratings": 333405,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "2.70.234",
@@ -48,9 +48,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Call & SMS Blocker - Phone app APK Download",
+    "metaDescription": "Manage your communications with Call & SMS Blocker. Filter spam calls and texts, organize messages, and take control of your phone with this free APK.",
+    "intro": [
+      "Call & SMS Blocker is a communication utility designed for Android users who want to regain control over their incoming calls and text messages. Developed by KiteTech, this app serves as a comprehensive tool to filter out unwanted spam while maintaining a clear and organized messaging experience.",
+      "This app is ideal for anyone tired of constant interruption from unknown numbers or marketing automated messages. It allows you to customize your communication preferences so that only the people and messages you want to hear from can reach you."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Spam Filtering",
+        "text": "Add specific numbers to a blacklist or choose to block all incoming calls from non-contacts to stop telemarketers."
+      },
+      {
+        "title": "Customizable Blocking Rules",
+        "text": "Easily block calls from specific area codes or private numbers and use a whitelist to ensure important contacts never get filtered out."
+      },
+      {
+        "title": "Integrated SMS Management",
+        "text": "Serve as your default messaging app to handle standard SMS and MMS, including group chats and large file support."
+      },
+      {
+        "title": "Keyword-Based Text Blocking",
+        "text": "Filter out annoying promotional text messages by identifying specific keywords that trigger the blocking system."
+      },
+      {
+        "title": "Message Scheduling",
+        "text": "Write your text messages in advance and set them to be delivered at a time that works best for you."
+      },
+      {
+        "title": "Backup and Recovery",
+        "text": "Keep your conversation history safe by utilizing the built-in features to backup and restore your important text messages."
+      }
+    ],
+    "benefits": [
+      "Reduces distractions by filtering spam calls.",
+      "Centralizes your SMS and MMS management.",
+      "Provides logs for both blocked calls and texts.",
+      "Supports dual SIM devices for better flexibility.",
+      "Includes search and emoji support for texting."
+    ],
+    "useCases": [
+      {
+        "title": "Stop Telemarketing Calls",
+        "text": "Simply add persistent marketing phone numbers to your blacklist to silence them automatically."
+      },
+      {
+        "title": "Organize Your SMS",
+        "text": "Use the keyword filter to hide promotional SMS, keeping your primary inbox clear for personal conversations."
+      },
+      {
+        "title": "Delayed Sending",
+        "text": "Use the scheduling feature to send birthday greetings or reminders exactly when you need them to be delivered."
+      }
+    ],
+    "pros": [
+      "Effective at silencing unwanted spam callers.",
+      "Straightforward interface for managing messages.",
+      "Includes useful tools like message scheduling.",
+      "Supports dual SIM phones for wider compatibility."
+    ],
+    "cons": [
+      "Requires setting as default SMS app to enable message blocking.",
+      "Contains advertisements within the interface.",
+      "In-app purchases are available for some features."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Call & SMS Blocker free to use?",
+        "a": "Yes, the app is free to download and use for managing calls and texts."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is an original application that provides communication filtering services."
+      },
+      {
+        "q": "Does it work with dual SIM phones?",
+        "a": "Yes, the app is built to support dual SIM functionality."
+      },
+      {
+        "q": "Can I block texts from specific numbers?",
+        "a": "Yes, you can use the blacklist feature to block specific numbers or use keyword filters for texts."
+      },
+      {
+        "q": "Do I need to change my default SMS app?",
+        "a": "Yes, in order for the application to block spam text messages, it must be set as your default SMS handler."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.70.234",
+    "writtenAt": "2026-12-09T15:15:59.671Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T07:41:57.380Z"
+  "fetchedAt": "2026-12-09T13:03:43.511Z"
 }

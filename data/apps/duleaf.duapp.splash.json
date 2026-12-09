@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 281252,
+  "ratings": 281277,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "9.0.4",
@@ -53,9 +53,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "du App APK: Manage Your Telecom Services Easily",
+    "metaDescription": "Download the official du app to manage your UAE telecom account, pay bills, recharge, and access exclusive offers directly from your Android device.",
+    "intro": [
+      "The du app is an official productivity tool developed by EITC for customers of du telecom in the UAE. It serves as a comprehensive dashboard for users to oversee their mobile and home services directly from their smartphones.",
+      "Designed for simplicity, the application streamlines account management, allowing users to handle everything from balance inquiries to service upgrades without needing to visit a physical store or contact customer support."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Monitoring",
+        "text": "Keep a close watch on your current data consumption, credit balance, and plan details in real-time."
+      },
+      {
+        "title": "Payments and Recharges",
+        "text": "Quickly pay your bills or recharge your mobile line. You can also process payments or recharges for friends and family."
+      },
+      {
+        "title": "Service Customization",
+        "text": "Modify your current plan or purchase additional data and roaming packages whenever you need extra connectivity."
+      },
+      {
+        "title": "Shopping and Rewards",
+        "text": "Browse and purchase du products and gain access to exclusive prepaid offers and rewards through the app."
+      },
+      {
+        "title": "Customer Support",
+        "text": "Get immediate help via integrated chat support or schedule an appointment at a nearby du retail location."
+      }
+    ],
+    "benefits": [
+      "Manage your telecom services from anywhere at any time.",
+      "Fast and secure payment options for bills and recharges.",
+      "Access to exclusive offers tailored for prepaid users.",
+      "Easy navigation to find roaming data and service plans.",
+      "Eliminate wait times with in-app chat and store appointment booking."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Monthly Bills",
+        "text": "Check how much data you have used and pay your monthly bill instantly with a few taps."
+      },
+      {
+        "title": "Travel Preparation",
+        "text": "Purchase international roaming add-ons right before you fly so you stay connected abroad."
+      },
+      {
+        "title": "Helping Others",
+        "text": "Use the app to recharge a friend or family member's phone line if they are running low on balance."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface",
+      "Contains no advertisements",
+      "No in-app purchases required",
+      "Frequent updates for better performance"
+    ],
+    "cons": [
+      "Requires a valid du account in the UAE to function",
+      "Requires Android 10 or higher"
+    ],
+    "whatsNew": "The latest update includes general bug fixes, performance improvements, and the introduction of exclusive rewards for prepaid users.",
+    "faqs": [
+      {
+        "q": "Is the du app free to download?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is the official application developed by du telecom for their customers."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the du app does not contain any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 10 or a newer version to run correctly."
+      },
+      {
+        "q": "Can I use this app outside of the UAE?",
+        "a": "The app is intended for du customers. While you can access it while roaming, primary functionality is designed for UAE-based services."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "9.0.4",
+    "writtenAt": "2026-12-09T15:56:27.577Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:39:58.594Z"
+  "fetchedAt": "2026-12-09T13:01:52.722Z"
 }

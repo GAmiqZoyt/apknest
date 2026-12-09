@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Uzum Bank APK: Download the Official Finance App",
+    "metaDescription": "Manage your finances with Uzum Bank. Open a virtual card, pay bills, get loans, and enjoy cashback. Download the official app for secure banking.",
+    "intro": [
+      "Uzum Bank is a comprehensive financial application designed for users in Uzbekistan. It acts as an all-in-one hub for managing your money, from everyday payments to accessing credit services directly from your mobile device.",
+      "The app is part of the Uzum ecosystem, offering a streamlined experience that includes virtual Visa cards, cashback rewards, and easy transfers. It is built to help you handle your banking needs efficiently without needing to visit a physical bank branch."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Virtual Visa Cards",
+        "text": "Get a free virtual Visa card instantly after verifying your identity, perfect for online shopping and contactless payments via Google Pay."
+      },
+      {
+        "title": "Cashback Rewards",
+        "text": "Earn cashback on various transactions, including purchases, services, and public transport fares in Tashkent."
+      },
+      {
+        "title": "Loans and Microcredits",
+        "text": "Apply for microloans up to 25,000,000 sums or larger credits up to 100,000,000 sums entirely online with quick approval."
+      },
+      {
+        "title": "Utility and Service Payments",
+        "text": "Easily pay for mobile balance, internet, television, and monthly utility bills like electricity, water, and gas."
+      },
+      {
+        "title": "Easy Transfers",
+        "text": "Send money to Uzcard and Humo cards using a phone number or card number, with free transfers available between Uzum cards."
+      },
+      {
+        "title": "Insurance Services",
+        "text": "Purchase travel, health, or OSAGO insurance policies directly within the app and keep your documents accessible at all times."
+      }
+    ],
+    "benefits": [
+      "Manage all your banking tasks in a single mobile interface.",
+      "Free virtual card issuance and account management.",
+      "Quick and paperless loan application process.",
+      "Seamless integration with daily transport payments.",
+      "Reliable history tracking for all your financial transactions."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Use your virtual Uzum card for secure daily shopping in stores or online without extra conversion fees."
+      },
+      {
+        "title": "Commuting",
+        "text": "Pay for your trips on buses and the Tashkent metro conveniently through the app while earning cashback."
+      },
+      {
+        "title": "Emergency Funds",
+        "text": "Quickly access microcredits if you need funds before your next paycheck arrives."
+      }
+    ],
+    "pros": [
+      "User-friendly and intuitive interface",
+      "Instant virtual card setup",
+      "No in-app purchases or ads",
+      "Efficient customer support and online management"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Services are specific to the Uzbekistan region"
+    ],
+    "whatsNew": "The latest version makes it even easier to invite friends and family to open a free Uzum card, allowing for commission-free transfers between users.",
+    "faqs": [
+      {
+        "q": "Is Uzum Bank free to use?",
+        "a": "Yes, the app is free to download, and you can open virtual cards without extra costs."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Uzum Bank is a licensed financial institution under the Central Bank of Uzbekistan, ensuring it operates according to official security standards."
+      },
+      {
+        "q": "Can I use it on older Android phones?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Does it include ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Can I order a physical card?",
+        "a": "Yes, you can order a plastic card through the app and have it delivered to a pickup point."
+      },
+      {
+        "q": "Is it available for Huawei or Android TV?",
+        "a": "The app is designed for Android smartphones; it may not be optimized for Android TV or specific Huawei devices lacking Google services."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "v2.55.1",
+    "writtenAt": "2026-12-09T15:57:57.276Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:49:07.688Z"

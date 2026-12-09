@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/hOZXcTL16qY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 701733,
+  "ratings": 701818,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "4.7.2",
@@ -48,9 +48,105 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My Vodafone UA APK - Official Mobile Management App",
+    "metaDescription": "Download the official My Vodafone UA app to manage your balance, data usage, tariffs, and mobile services easily. Safe and free for Android users.",
+    "intro": [
+      "My Vodafone UA is the official mobile application designed for Vodafone Ukraine subscribers. It provides an all-in-one dashboard to manage your personal mobile account directly from your smartphone, helping you stay updated on your usage and account status.",
+      "This application stands out by consolidating essential telecom tasks into a single interface. Whether you need to monitor your internet data, update your tariff plan, or top up your account, this tool offers a secure and straightforward way to handle your mobile needs without visiting a service center."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Dashboard",
+        "text": "View your current balance, remaining mobile data, voice minutes, and SMS count directly on the home screen."
+      },
+      {
+        "title": "Tariff Management",
+        "text": "Review your active tariff plan details and explore options to upgrade or change your services as needed."
+      },
+      {
+        "title": "Easy Top-Ups",
+        "text": "Add funds to your own mobile number or the numbers of your family and friends without paying additional fees."
+      },
+      {
+        "title": "eSIM Integration",
+        "text": "Easily activate a virtual SIM card to expand your device capabilities and use multiple numbers on one phone."
+      },
+      {
+        "title": "TOBi Digital Assistant",
+        "text": "Get 24/7 support for your questions through the automated online assistant, TOBi."
+      },
+      {
+        "title": "Bonus Rewards",
+        "text": "Exchange your accumulated loyalty bonuses for extra internet traffic or other available benefits."
+      }
+    ],
+    "benefits": [
+      "Manage multiple accounts in one place",
+      "No fees for topping up your balance",
+      "Secure registration via Diia integration",
+      "Constant updates on your data consumption",
+      "Quick access to customer support locations"
+    ],
+    "useCases": [
+      {
+        "title": "Checking Daily Usage",
+        "text": "Quickly verify how much data you have left before you reach your limit for the month."
+      },
+      {
+        "title": "Family Assistance",
+        "text": "Help loved ones by topping up their Vodafone mobile accounts directly from your own app."
+      },
+      {
+        "title": "Customer Support",
+        "text": "Find the closest service center or contact support immediately if you have trouble with your connection."
+      }
+    ],
+    "pros": [
+      "Official and original application",
+      "Completely free to use with no in-app purchases",
+      "Clean interface with no advertisements",
+      "Helpful 24/7 digital assistant",
+      "Secure login and registration options"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Money transfers are restricted to the Vodafone network only",
+      "Requires an active mobile or Wi-Fi connection to function"
+    ],
+    "whatsNew": "The latest version includes updates to improve overall app stability and user experience.",
+    "faqs": [
+      {
+        "q": "Is the My Vodafone UA app free to download?",
+        "a": "Yes, this is an official, free application with no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use this app?",
+        "a": "Yes, it is the official app from Vodafone Ukraine and supports secure registration using Diia to protect your data."
+      },
+      {
+        "q": "Does this app work for all mobile networks?",
+        "a": "No, this application is specifically designed for Vodafone Ukraine subscribers."
+      },
+      {
+        "q": "Can I use this on a tablet or Android TV?",
+        "a": "The app is optimized for smartphones running Android 7.0 and up; it may not be fully compatible with Android TV interfaces."
+      },
+      {
+        "q": "Can I use it on Huawei devices?",
+        "a": "Yes, as long as your device meets the minimum Android version requirement of 7.0."
+      },
+      {
+        "q": "How can I get help if I have an issue?",
+        "a": "You can use the built-in TOBi assistant for instant answers or look up the contact details for the support line within the app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.7.2",
+    "writtenAt": "2026-12-09T15:34:17.108Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:42:39.472Z"
+  "fetchedAt": "2026-12-09T13:13:14.565Z"
 }

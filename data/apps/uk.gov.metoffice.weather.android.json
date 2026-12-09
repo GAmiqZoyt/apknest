@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 155224,
+  "ratings": 155330,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.81.0",
+  "version": "3.84.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 15, 2016",
-  "updated": "2026-11-27",
+  "updated": "2026-12-07",
   "recentChanges": "In this release we have:\n* fixed some bugs to improve your experience",
   "playUrl": "https://play.google.com/store/apps/details?id=uk.gov.metoffice.weather.android&hl=en&gl=us",
   "privacyPolicy": "https://www.metoffice.gov.uk/policies/app-privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.84.0",
+      "date": "2026-12-07",
+      "changes": "In this release we have:\n* fixed some bugs to improve your experience"
+    },
     {
       "version": "3.81.0",
       "date": "2026-11-27",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:47:08.483Z"
+  "fetchedAt": "2026-12-09T13:15:51.345Z"
 }

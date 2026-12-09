@@ -28,17 +28,22 @@
   "ratings": 849,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "6.19.0",
+  "version": "6.20.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 12, 2015",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "recentChanges": "Performance updates and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.oeticket.mobile.app.Android&hl=en&gl=us",
   "privacyPolicy": "https://www.oeticket.com/help/data-protection/",
   "versionHistory": [
+    {
+      "version": "6.20.0",
+      "date": "2026-12-07",
+      "changes": "Performance updates and bug fixes."
+    },
     {
       "version": "6.19.0",
       "date": "2026-11-23",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:45:49.771Z"
+  "fetchedAt": "2026-12-09T13:15:05.651Z"
 }

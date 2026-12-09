@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 287019,
+  "ratings": 287253,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "2.3.0",
@@ -48,9 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download VNeID APK for Secure Electronic Identification",
+    "metaDescription": "Download the official VNeID APK to manage electronic identification and public services in Vietnam. Secure, free, and easy to use on Android.",
+    "intro": [
+      "VNeID is the official mobile application developed by the National Population Data Center under the Ministry of Public Security of Vietnam. It is designed to help residents living in or traveling through Vietnam manage their digital identification and authentication securely.",
+      "This application serves as a digital alternative to traditional paper documentation. It focuses on building digital citizenship and supporting administrative tasks, helping users handle government services directly from their mobile devices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Identification",
+        "text": "Acts as a secure platform to identify citizens within the digital environment, serving as a replacement for physical documents."
+      },
+      {
+        "title": "Public Service Access",
+        "text": "Easily access and manage government services, including passport applications, citizen ID procedures, and seal registration."
+      },
+      {
+        "title": "Document Integration",
+        "text": "Supports the display of various electronic documents, such as passenger bus tickets and driving instructor certificates."
+      },
+      {
+        "title": "QR Code Functionality",
+        "text": "Uses the device camera to scan QR codes for quick data entry and checkpoints, saving time on repetitive form filling."
+      },
+      {
+        "title": "Digital Certification",
+        "text": "Allows users to register for and renew digital certificates directly through the interface."
+      },
+      {
+        "title": "Information Management",
+        "text": "Provides options to hide specific details like criminal records or cancel the integration of marriage and land status documents."
+      }
+    ],
+    "benefits": [
+      "Streamlines administrative procedures without paperwork.",
+      "Provides a secure and centralized digital identity.",
+      "Completely free to download and use without ads.",
+      "Ensures data privacy under government oversight."
+    ],
+    "useCases": [
+      {
+        "title": "Public Services",
+        "text": "Use the app to apply for or update legal documents like passports and citizen identification cards."
+      },
+      {
+        "title": "Travel Convenience",
+        "text": "Quickly present your electronic bus tickets or identity documents during transit using the app's display features."
+      },
+      {
+        "title": "Verification",
+        "text": "Easily show your credentials, such as professional instructor certificates, when requested by authorities."
+      }
+    ],
+    "pros": [
+      "Official government-developed app.",
+      "No advertisements or hidden costs.",
+      "User-friendly interface with frequent updates.",
+      "Replaces the need for bulky paper documentation."
+    ],
+    "cons": [
+      "Requires a stable internet connection.",
+      "Limited to users with registered Vietnamese identification."
+    ],
+    "whatsNew": "The latest version features an updated home screen, new support for electronic bus tickets and driving instructor certificates, and improved public service processing.",
+    "faqs": [
+      {
+        "q": "Is VNeID free to use?",
+        "a": "Yes, VNeID is a free official application with no in-app purchases or ads."
+      },
+      {
+        "q": "Is my data safe?",
+        "a": "Yes, all user data is stored and managed by the National Population Data Center and is strictly used for official purposes."
+      },
+      {
+        "q": "Does it track my location?",
+        "a": "No, the application does not collect data regarding your geographical location."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I use this on any phone?",
+        "a": "It is designed for Android devices running version 7.0 and up, though performance may vary based on your device specifications."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.3.0",
+    "writtenAt": "2026-12-09T15:16:46.271Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:50.233Z"
+  "fetchedAt": "2026-12-09T13:13:52.359Z"
 }

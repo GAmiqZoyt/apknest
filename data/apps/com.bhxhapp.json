@@ -20,7 +20,7 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 156490,
+  "ratings": 156505,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.1",
@@ -43,9 +43,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "VssID APK for Android - Download Official App",
+    "metaDescription": "Download VssID APK for Android. Access official Vietnam Social Security services, digital health insurance cards, and payment records easily.",
+    "intro": [
+      "VssID is the official mobile application developed by Vietnam Social Security. Designed for Android smartphones, this business utility allows citizens in Vietnam to connect with public services and manage their insurance information directly from their mobile devices.",
+      "The app serves as a centralized hub for viewing personal records regarding social security, health insurance, and unemployment insurance. It also provides a legally recognized digital format of your health insurance card, eliminating the need to carry physical paper cards."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Health Insurance Card",
+        "text": "Display verified identity details inside the app as a legally valid replacement for physical insurance cards at medical visits."
+      },
+      {
+        "title": "Insurance Records Lookup",
+        "text": "View personal social insurance history, health insurance card details, and unemployment insurance status in one place."
+      },
+      {
+        "title": "Payment History Tracking",
+        "text": "Check your health insurance payment logs and monitor your ongoing insurance participation progress."
+      },
+      {
+        "title": "Agency and Facility Search",
+        "text": "Find official Vietnam Social Security offices, covered medical facilities, payment locations, and social security numbers."
+      },
+      {
+        "title": "Policy Updates and Support",
+        "text": "Get information about insurance policies through integrated support channels including email, SMS, direct calls, and an in-app chatbot."
+      }
+    ],
+    "benefits": [
+      "Replaces the necessity of carrying a physical health insurance card.",
+      "Provides immediate access to official social security and payment records.",
+      "Helps you quickly locate authorized healthcare facilities and local security offices.",
+      "Completely free to use with no advertisements or paid subscriptions.",
+      "Offers official legal validity for authenticating your insurance services."
+    ],
+    "useCases": [
+      {
+        "title": "Presenting Credentials at Hospitals",
+        "text": "Use the authenticated digital card feature inside the app during check-in at participating medical facilities."
+      },
+      {
+        "title": "Monitoring Insurance Contributions",
+        "text": "Review your social security participation timeline and historical records whenever needed."
+      },
+      {
+        "title": "Finding Local Support Offices",
+        "text": "Search for official Social Security office addresses and payment points across Vietnam."
+      }
+    ],
+    "pros": [
+      "Official application built by Vietnam Social Security.",
+      "Free of charge with no ads or in-app purchases.",
+      "Legally valid identity verification for medical care.",
+      "Simple search tools for local insurance offices and medical centers."
+    ],
+    "cons": [
+      "Requires an active internet connection to access digital records.",
+      "Only compatible with devices running Android 7.0 or higher."
+    ],
+    "whatsNew": "The latest release improves the feature for entering your OTP code via email.",
+    "faqs": [
+      {
+        "q": "Is VssID free to use?",
+        "a": "Yes, VssID is completely free to download and use. It contains no ads or in-app purchases."
+      },
+      {
+        "q": "Is VssID safe to download?",
+        "a": "Yes, VssID is the official mobile application created directly by Vietnam Social Security."
+      },
+      {
+        "q": "Can VssID replace a physical health insurance card?",
+        "a": "Yes, your verified identity details within VssID hold legal validity for authenticating insurance services at medical facilities."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "VssID requires Android version 7.0 or higher to install and operate on your phone."
+      },
+      {
+        "q": "What information can I check using VssID?",
+        "a": "You can view personal social security records, health insurance card details, unemployment insurance progress, and health insurance payment history."
+      },
+      {
+        "q": "How can I contact the developer for support?",
+        "a": "You can reach support by calling 1900.9068 or emailing lienhe@vss.gov.vn."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "3.1",
+    "writtenAt": "2026-12-09T16:26:14.505Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:44:01.280Z"
+  "fetchedAt": "2026-12-09T13:14:07.393Z"
 }

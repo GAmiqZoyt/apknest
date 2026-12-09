@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 424906,
+  "ratings": 425795,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "11.17.1",
+  "version": "11.18.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 31, 2016",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "recentChanges": "Zalopay tiếp tục nâng cấp để mang đến trải nghiệm thanh toán thuận tiện và liền mạch hơn. Dễ dàng quét và thanh toán mọi QR trong nước, đồng thời hỗ trợ quét QR quốc tế tại Singapore, Nhật Bản, Hàn Quốc, Malaysia, Thái Lan và Trung Quốc.\nPhiên bản mới cũng tối ưu hiệu năng, giúp ứng dụng vận hành mượt mà và ổn định hơn, đồng thời giúp bạn dễ dàng tiếp cận các dịch vụ tài chính trên Zalopay. Cập nhật ngay để khám phá những cải tiến mới trên Zalopay nhé!",
   "playUrl": "https://play.google.com/store/apps/details?id=vn.com.vng.zalopay&hl=en&gl=us",
   "privacyPolicy": "https://zalopay.vn/quy-dinh/chinhsach.html",
   "versionHistory": [
+    {
+      "version": "11.18.0",
+      "date": "2026-12-08",
+      "changes": "Zalopay tiếp tục nâng cấp để mang đến trải nghiệm thanh toán thuận tiện và liền mạch hơn. Dễ dàng quét và thanh toán mọi QR trong nước, đồng thời hỗ trợ quét QR quốc tế tại Singapore, Nhật Bản, Hàn Quốc, Malaysia, Thái Lan và Trung Quốc.\nPhiên bản mới cũng tối ưu hiệu năng, giúp ứng dụng vận hành mượt mà và ổn định hơn, đồng thời giúp bạn dễ dàng tiếp cận các dịch vụ tài chính trên Zalopay. Cập nhật ngay để khám phá những cải tiến mới trên Zalopay nhé!"
+    },
     {
       "version": "11.17.1",
       "date": "2026-12-02",
@@ -59,9 +64,100 @@
   ],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Zalopay: Finance & Payment App APK Download",
+    "metaDescription": "Download Zalopay APK to easily manage your finances, transfer money between banks, pay bills, and scan domestic and international QR codes securely.",
+    "intro": [
+      "Zalopay is a comprehensive financial and payment application designed to simplify your everyday monetary needs. It acts as a digital wallet that allows users to perform various transactions, including bank transfers, bill payments, and expense tracking, all from their Android device.",
+      "This platform stands out by bridging the gap between traditional banking and modern digital convenience. It connects users to licensed financial partners for loan applications, supports international QR code payments in multiple countries, and provides a secure environment for managing personal income and expenses."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Versatile QR Payments",
+        "text": "Easily scan and pay using domestic bank or e-wallet QR codes, as well as international QR codes while traveling in countries like Japan, Singapore, and Thailand."
+      },
+      {
+        "title": "24/7 Bank Transfers",
+        "text": "Send money instantly to over 42 different banks at any time of the day directly through the application."
+      },
+      {
+        "title": "Integrated Loan Services",
+        "text": "Connect with reputable financial partners to apply for, manage, and track unsecured consumer loans without needing external applications."
+      },
+      {
+        "title": "Expense and Finance Management",
+        "text": "Keep track of your daily spending and income flow, and utilize tools for calculating personal income tax and insurance contributions."
+      },
+      {
+        "title": "Utility and Service Payments",
+        "text": "Conveniently pay for electricity, water, internet, and television bills, or top up mobile phone data and credits."
+      },
+      {
+        "title": "Postpaid Options",
+        "text": "Take advantage of the buy now, pay later feature to handle shopping or bill payments immediately and settle the costs later."
+      }
+    ],
+    "benefits": [
+      "Secure transactions protected by OTP, fingerprint, and FaceID authentication.",
+      "Centralized management for all your bills and financial accounts.",
+      "Wide compatibility with major Vietnamese banks and service providers.",
+      "Convenient international payment capabilities for travelers.",
+      "Official and transparent ticket purchasing for Vietlott SMS."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Quickly pay for items at local stores or online platforms by scanning a QR code with your phone."
+      },
+      {
+        "title": "Managing Bills",
+        "text": "Set up and pay your monthly utility bills like electricity and internet without visiting physical payment centers."
+      },
+      {
+        "title": "Travel Payments",
+        "text": "Use your phone to make payments via QR code while visiting supported countries abroad."
+      }
+    ],
+    "pros": [
+      "Supports a wide range of bank transfers.",
+      "Strong security certifications including PCI DSS Level 1.",
+      "Very user-friendly interface for daily financial tasks.",
+      "No ads within the application."
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to function.",
+      "Some financial services depend on third-party partners.",
+      "Contains in-app purchase options."
+    ],
+    "whatsNew": "The latest version offers improved performance for a smoother, more stable experience and makes financial services more accessible to users.",
+    "faqs": [
+      {
+        "q": "Is Zalopay free to use?",
+        "a": "Yes, Zalopay is free to download and use for your daily financial transactions."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is licensed by the State Bank of Vietnam and holds PCI DSS Level 1 and ISO 27001 certifications to ensure your data is secure."
+      },
+      {
+        "q": "Does Zalopay work on all Android devices?",
+        "a": "It requires Android 8.0 or higher to run properly on your device."
+      },
+      {
+        "q": "Can I use Zalopay to pay for international services?",
+        "a": "Yes, it supports QR code payments in several international locations, including Singapore, Japan, South Korea, and more."
+      },
+      {
+        "q": "How do I make payments within the app?",
+        "a": "You can fund your payments using your Zalopay balance, linked bank accounts, Apple Pay, or major credit/debit cards."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "11.18.0",
+    "writtenAt": "2026-12-09T15:41:44.456Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:55.328Z"
+  "fetchedAt": "2026-12-09T13:14:02.632Z"
 }

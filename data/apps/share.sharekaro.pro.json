@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 279729,
+  "ratings": 279806,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "5.1.69",
@@ -48,9 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ShareKaro Lite APK: Fast File Sharing for Android",
+    "metaDescription": "Download ShareKaro Lite APK for fast, offline file transfers. Easily share apps, photos, videos, and music between devices without using mobile data.",
+    "intro": [
+      "ShareKaro Lite is a productivity tool designed to help you move files quickly between devices. It is an ideal solution for anyone needing to send photos, videos, apps, or documents to friends or colleagues without relying on a slow internet connection.",
+      "What sets this app apart is its focus on efficiency and simplicity. By using QR codes for quick connections, it allows you to transfer large files or entire folders instantly. It acts as a bridge between devices, making digital content sharing smooth and hassle-free."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Offline File Transfer",
+        "text": "Send files to other devices without needing Wi-Fi or using your mobile data plan."
+      },
+      {
+        "title": "Quick QR Connectivity",
+        "text": "Easily pair with other devices by simply scanning a QR code, eliminating complex setup steps."
+      },
+      {
+        "title": "Unlimited Sharing",
+        "text": "There are no restrictions on file sizes, allowing you to share large folders or high-quality videos."
+      },
+      {
+        "title": "Integrated File Manager",
+        "text": "Use the built-in tools to browse, search, and clean up your device storage effectively."
+      },
+      {
+        "title": "Resume Interrupted Transfers",
+        "text": "If a transfer is paused, you can easily resume it from where you left off instead of starting from the beginning."
+      },
+      {
+        "title": "Versatile Compatibility",
+        "text": "The app handles various file types, including music, pictures, videos, and applications."
+      }
+    ],
+    "benefits": [
+      "Share content instantly without waiting for an internet connection.",
+      "Manage your device storage by identifying and removing unnecessary files.",
+      "Transfer files between multiple devices at high speeds.",
+      "Save on mobile data costs by using local wireless transfer methods."
+    ],
+    "useCases": [
+      {
+        "title": "Sharing Memories",
+        "text": "Quickly send high-resolution photos and long videos to friends after a group event."
+      },
+      {
+        "title": "Moving Apps",
+        "text": "Easily share installed applications with another user’s device."
+      },
+      {
+        "title": "Storage Cleanup",
+        "text": "Use the file management features to scan your phone and free up space by deleting unused files."
+      }
+    ],
+    "pros": [
+      "Does not require an internet connection.",
+      "No login or account registration is needed.",
+      "Simple, easy-to-navigate user interface.",
+      "Supports large file transfers without limitations."
+    ],
+    "cons": [
+      "Requires specific permissions like location and camera to function properly.",
+      "Best suited for transferring files between devices in close proximity."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is ShareKaro Lite free to use?",
+        "a": "Yes, the app is completely free and does not contain in-app purchases."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "Can I transfer files without Wi-Fi?",
+        "a": "Yes, the app uses a direct connection method that does not require an active internet connection or mobile data."
+      },
+      {
+        "q": "What permissions does the app need?",
+        "a": "The app requires access to your location, storage, and camera to discover nearby devices and complete the transfer process."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "The requested permissions are strictly used to facilitate the transfer of files between your local devices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.1.69",
+    "writtenAt": "2026-12-09T14:45:36.676Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:44:53.849Z"
+  "fetchedAt": "2026-12-09T13:14:39.522Z"
 }

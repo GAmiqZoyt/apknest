@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 611937,
+  "ratings": 612778,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.9.68",
+  "version": "1.9.69",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 28, 2025",
-  "updated": "2026-11-28",
-  "recentChanges": "",
+  "updated": "2026-12-07",
+  "recentChanges": "- new invite and referral system\n- reminder notifications for draft arcs\n- report stories, arcs, worlds, and comments for improved moderation\n- other bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=link.socialai.app&hl=en&gl=us",
   "privacyPolicy": "https://wishroll.notion.site/Status-Privacy-Policy-f1bc0338439f485fb0ed2de2c3df2cb0?pvs=4",
   "versionHistory": [
+    {
+      "version": "1.9.69",
+      "date": "2026-12-07",
+      "changes": "- new invite and referral system\n- reminder notifications for draft arcs\n- report stories, arcs, worlds, and comments for improved moderation\n- other bug fixes"
+    },
     {
       "version": "1.9.68",
       "date": "2026-11-28",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:39:00.674Z"
+  "fetchedAt": "2026-12-09T13:01:02.345Z"
 }

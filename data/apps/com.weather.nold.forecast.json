@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/ZLFdx0R9wYw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 222329,
+  "ratings": 222379,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.1.42",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Live Weather: Weather Forecast APK - Download Original App",
+    "metaDescription": "Get accurate weather updates with Live Weather: Weather Forecast. Track hourly reports, radar maps, and air quality on your Android device.",
+    "intro": [
+      "Live Weather: Weather Forecast is a comprehensive tool designed for Android users who want reliable, real-time meteorological data. Developed by WaiWao Studio, this application delivers detailed insights into current conditions, whether you are planning your daily commute or looking for long-term climate trends.",
+      "This app stands out due to its extensive feature set, which includes everything from minute-by-minute rain tracking to global radar maps. With over 10 million installs and a high user rating, it provides a user-friendly way to stay prepared for changing environments anywhere in the world."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Tracking",
+        "text": "Access live temperature readings, wind speeds, and visibility data for your exact location."
+      },
+      {
+        "title": "Interactive Radar",
+        "text": "Monitor clouds, rain, snow, and thunderstorms using an enhanced map view that tracks storm movements."
+      },
+      {
+        "title": "Detailed Forecasts",
+        "text": "Plan ahead with hourly forecasts for the next 72 hours and daily summaries extending up to 25 days."
+      },
+      {
+        "title": "Environmental Alerts",
+        "text": "Receive timely warnings for severe weather events like heavy rain, strong winds, and snowstorms."
+      },
+      {
+        "title": "Air Quality Monitoring",
+        "text": "Check local pollution levels, including PM2.5, ozone, and pollen counts, along with health recommendations."
+      },
+      {
+        "title": "Customizable Widgets",
+        "text": "Place weather widgets on your home screen to see current time, temperature, and upcoming conditions at a glance."
+      }
+    ],
+    "benefits": [
+      "Stay informed with daily notifications regarding local weather shifts.",
+      "Use rain tracker to see specific precipitation patterns for the next two hours.",
+      "Easily switch between light and dark themes to match your device preference.",
+      "Manage and monitor weather for multiple global locations simultaneously.",
+      "Choose from over 100 languages for a personalized user experience."
+    ],
+    "useCases": [
+      {
+        "title": "Commute Planning",
+        "text": "Check the morning forecast and minute-by-minute rain updates before heading out to work."
+      },
+      {
+        "title": "Outdoor Activity Safety",
+        "text": "Use the radar map and UV index to determine the best times for outdoor sports or hiking trips."
+      },
+      {
+        "title": "Global Travel",
+        "text": "Add and save various cities to your list to stay updated on conditions before you travel to new destinations."
+      }
+    ],
+    "pros": [
+      "Comprehensive and accurate climate data",
+      "Highly detailed radar and storm tracking",
+      "Extensive support for over 100 languages",
+      "Highly customizable settings for units and formats"
+    ],
+    "cons": [
+      "The application displays advertisements",
+      "Some features require in-app purchases"
+    ],
+    "whatsNew": "The latest update includes minor bug fixes to improve overall application stability.",
+    "faqs": [
+      {
+        "q": "Is the Live Weather app free?",
+        "a": "Yes, it is a free application, though it includes in-app purchases and advertisements."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, we provide the original, unmodified installation file for your security."
+      },
+      {
+        "q": "What version of Android is required?",
+        "a": "This app requires Android 6.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I track multiple cities?",
+        "a": "Yes, you can manually add, remove, and manage as many locations as you need within the app."
+      },
+      {
+        "q": "Does the app provide weather warnings?",
+        "a": "Yes, it provides alerts for natural disasters and severe weather, including storms and heavy precipitation."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.42",
+    "writtenAt": "2026-12-09T16:09:41.760Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:51.720Z"
+  "fetchedAt": "2026-12-09T13:15:40.409Z"
 }

@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 283399,
+  "ratings": 283706,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "7.2.3",
@@ -44,9 +44,104 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Повітряна тривога APK Download - Official Air Alarm",
+    "metaDescription": "Download the official Повітряна тривога app for instant air alarm notifications in Ukraine. Safe, simple, and reliable alerts for your Android device.",
+    "intro": [
+      "Повітряна тривога is an essential application designed for residents of Ukraine to receive immediate air alarm alerts directly on their Android devices. Developed by Ajax Systems Inc with support from the Ministry of Digital Transformation, it acts as a reliable communication channel for official civil defense warnings.",
+      "The application is built for simplicity and reliability, ensuring users are informed as soon as a regional authority issues an alert. It works by monitoring signal transmissions from regional state administrations, delivering notifications straight to your selected districts."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Instant Alerts",
+        "text": "Receive notifications immediately when a regional alarm signal is issued by authorities."
+      },
+      {
+        "title": "Region Selection",
+        "text": "Choose specific cities, regions, or territorial communities to receive only the most relevant alarms."
+      },
+      {
+        "title": "Silent Mode Override",
+        "text": "The app can be configured to play a loud alert sound even if your phone is currently set to silent mode."
+      },
+      {
+        "title": "No Registration Required",
+        "text": "You can start using the service immediately without the need to create an account or provide personal details."
+      },
+      {
+        "title": "Privacy Focused",
+        "text": "The software does not collect your personal information or track your physical geolocation data."
+      },
+      {
+        "title": "Broad Compatibility",
+        "text": "The app is lightweight and compatible with Android 5.0 and newer versions."
+      }
+    ],
+    "benefits": [
+      "Receive life-saving information in real time.",
+      "Completely free to use with no hidden fees or in-app purchases.",
+      "Completely ad-free experience.",
+      "Easy to set up and customize your notification preferences.",
+      "Protects your privacy by not tracking location."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Safety",
+        "text": "Stay informed while at home or work by selecting your specific city to receive live air alert updates."
+      },
+      {
+        "title": "Community Awareness",
+        "text": "Monitor alerts for specific districts to stay aware of the current status in your local area."
+      },
+      {
+        "title": "Emergency Preparedness",
+        "text": "Ensure you are alerted immediately during the night by adjusting settings to override silent phone modes."
+      }
+    ],
+    "pros": [
+      "Official, government-supported application",
+      "No ads or in-app purchases",
+      "Respects user privacy with no data tracking",
+      "Works even when the phone is on silent",
+      "Simple and intuitive interface"
+    ],
+    "cons": [
+      "Requires an active internet connection to receive alerts",
+      "Functionality is limited specifically to regions within Ukraine"
+    ],
+    "whatsNew": "The latest version includes minor technical improvements to ensure more stable and efficient app performance.",
+    "faqs": [
+      {
+        "q": "Is the Повітряна тривога app free?",
+        "a": "Yes, the app is completely free to use with no in-app purchases or advertisements."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is an official application created with the support of the Ministry of Digital Transformation of Ukraine."
+      },
+      {
+        "q": "Does the app track my location?",
+        "a": "No, the application does not collect or store your geolocation data."
+      },
+      {
+        "q": "Can I receive alerts for multiple regions?",
+        "a": "Yes, the app allows you to customize and select specific regions or districts that you wish to monitor."
+      },
+      {
+        "q": "Does it work in silent mode?",
+        "a": "Yes, you can adjust the settings so the app emits a loud signal even if your phone is set to silent."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No, there is no registration process required to use this application."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.2.3",
+    "writtenAt": "2026-12-09T15:55:48.317Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:42:38.457Z"
+  "fetchedAt": "2026-12-09T13:13:13.635Z"
 }

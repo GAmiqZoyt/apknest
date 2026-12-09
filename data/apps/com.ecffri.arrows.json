@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 2337149,
+  "ratings": 2337743,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "0.25.0",
+  "version": "0.26.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://lessmore.games/datenschutzerklarung/",
   "versionHistory": [
     {
+      "version": "0.26.0",
+      "date": "2026-12-04",
+      "changes": "- Bug fixes\nThanks for playing!"
+    },
+    {
       "version": "0.25.0",
       "date": "2026-12-04",
       "changes": "- Bug fixes\nThanks for playing!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/arrows-%E2%80%93-puzzle-escape/com.ecffri.arrows",
+    "checkedAt": "2026-12-09T12:53:12.190Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Arrows – Puzzle Escape APK for Android",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:33:26.278Z"
+  "fetchedAt": "2026-12-09T12:53:11.734Z"
 }

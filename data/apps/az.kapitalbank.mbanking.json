@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 699491,
+  "ratings": 699517,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "2.90.3",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Birbank APK: Mobile Banking by Kapital Bank OJSC",
+    "metaDescription": "Manage your finances, pay bills, and handle transfers easily with the official Birbank app. Download the secure mobile banking solution for your Android.",
+    "intro": [
+      "Birbank is a comprehensive mobile banking application developed by Kapital Bank OJSC. It is designed for customers who want to manage their finances, cards, and loans directly from their smartphones, eliminating the need for frequent visits to physical bank branches.",
+      "The app distinguishes itself by offering a centralized hub for all banking needs, including utility payments, international transfers, and contactless payment options. With over 10 million installs, it provides a stable and feature-rich experience for daily financial management."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Bill Payments",
+        "text": "Easily pay for utilities, internet, TV, taxes, and government fines directly from your account without leaving your home."
+      },
+      {
+        "title": "Flexible Transfers",
+        "text": "Send money to domestic or international cards, use Cash by Code, or transfer funds to other Birbank users using just their mobile number."
+      },
+      {
+        "title": "Contactless Payments",
+        "text": "Make secure transactions using NFC technology, QR codes, or by integrating your cards with Apple Pay."
+      },
+      {
+        "title": "Loan and Deposit Management",
+        "text": "Apply for cash loans or installment cards at any time, and track the status of your existing deposits and credit debts."
+      },
+      {
+        "title": "Card Administration",
+        "text": "Manage your digital and physical cards, change PIN codes, set transaction limits, and enable 3D secure features for added safety."
+      },
+      {
+        "title": "VAT and Cashback",
+        "text": "Earn cashback on purchases and receive VAT refunds by scanning your receipts within the application."
+      }
+    ],
+    "benefits": [
+      "Available 24/7 for all banking transactions.",
+      "No fees for in-app purchases or usage.",
+      "Convenient digital card issuance without branch visits.",
+      "Real-time tracking of currency exchange rates.",
+      "Easy access to branch and ATM locators."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Utility Payments",
+        "text": "Quickly settle your monthly gas, water, and electricity bills using the saved payment templates."
+      },
+      {
+        "title": "Instant Transfers",
+        "text": "Send money to friends or family immediately using their phone number or card details."
+      },
+      {
+        "title": "Shopping with Bonuses",
+        "text": "Use the app to earn cashback and store rewards while shopping at various partner merchants."
+      }
+    ],
+    "pros": [
+      "User-friendly interface for all experience levels",
+      "Covers a wide range of services beyond basic banking",
+      "Reliable and secure account management",
+      "Helps manage multiple bank accounts in one place"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Feature set is primarily tailored for Kapital Bank services"
+    ],
+    "whatsNew": "The latest update introduces automated savings account top-ups on a set schedule. Additionally, the Open Banking feature now displays cards and balances from other banks directly on your home screen.",
+    "faqs": [
+      {
+        "q": "Is the Birbank app free to download?",
+        "a": "Yes, Birbank is a free app with no in-app purchases required to access its services."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app is developed by a reputable financial institution and includes modern security features like 3D secure and PIN management."
+      },
+      {
+        "q": "What version of Android is required?",
+        "a": "You need Android 7.0 or a newer version to run the application."
+      },
+      {
+        "q": "Can I see my other bank cards in the app?",
+        "a": "Yes, the updated Open Banking feature allows you to link and view cards and balances from other banks directly within the app."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "No, Birbank is designed for smartphone use and is not optimized for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.90.3",
+    "writtenAt": "2026-12-09T15:34:25.003Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:05.497Z"
+  "fetchedAt": "2026-12-09T13:15:12.432Z"
 }

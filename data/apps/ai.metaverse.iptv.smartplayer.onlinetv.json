@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1780919,
+  "ratings": 1781052,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "8.2.3",
@@ -46,11 +46,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-09T12:57:32.885Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download IPTV Player - Smart Live TV APK for Android",
+    "metaDescription": "Watch your live IPTV playlists easily with the IPTV Player - Smart Live TV APK. Compatible with Android TV and Fire TV for a smooth viewing experience.",
+    "intro": [
+      "IPTV Player - Smart Live TV by Metaverse Labs is an entertainment application designed to help you organize and watch live television streams. It serves as a dedicated portal for users who want to manage their own online playlists and enjoy digital content directly on their mobile devices.",
+      "This app stands out by offering a built-in player that handles various stream formats while providing tools like brightness and volume controls. It is built to be flexible, supporting high-quality resolutions up to 4K and offering compatibility with Android TV and Fire TV systems."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Playlist Management",
+        "text": "Easily add and organize your television playlists using simple URLs, M3U, or M3U Plus files."
+      },
+      {
+        "title": "High-Quality Playback",
+        "text": "The app supports various video qualities, ranging from standard definition to high-definition 4K streams."
+      },
+      {
+        "title": "Screen Mirroring",
+        "text": "Cast your favorite live programs from your mobile device directly to a larger screen for a better viewing experience."
+      },
+      {
+        "title": "Personalization Tools",
+        "text": "Mark your preferred channels as favorites to build a custom library that is easy to access at any time."
+      },
+      {
+        "title": "Versatile Player Controls",
+        "text": "Enjoy granular control over your viewing experience with adjustable volume, screen locking, and playback timers."
+      },
+      {
+        "title": "Broad Compatibility",
+        "text": "The application is optimized for use on a wide variety of Android devices, including dedicated TV boxes."
+      }
+    ],
+    "benefits": [
+      "Stream live content in high resolution.",
+      "Organize unlimited playlists and channels.",
+      "Quickly search for specific content.",
+      "Cast streams from your phone to your TV.",
+      "Customize settings like volume and brightness."
+    ],
+    "useCases": [
+      {
+        "title": "Personal TV Hub",
+        "text": "Aggregate all your favorite international live channels into one easy-to-navigate interface."
+      },
+      {
+        "title": "Living Room Entertainment",
+        "text": "Install the app on your Android TV or Fire TV to watch your playlists on the big screen."
+      },
+      {
+        "title": "On-the-Go Viewing",
+        "text": "Keep up with live broadcasts while traveling by using the mobile interface on your smartphone."
+      }
+    ],
+    "pros": [
+      "Supports 4K video resolution.",
+      "Compatible with major streaming formats like M3U.",
+      "Includes useful playback tools like timers.",
+      "User-friendly interface."
+    ],
+    "cons": [
+      "Does not include pre-loaded content or channels.",
+      "Contains advertisements within the interface.",
+      "Requires users to source their own playlists."
+    ],
+    "whatsNew": "The latest version includes general bug fixes and performance enhancements for a smoother playback experience.",
+    "faqs": [
+      {
+        "q": "Is IPTV Player - Smart Live TV free to use?",
+        "a": "Yes, the app is free to download and install, though it contains advertisements and optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the original and unmodified version of the application provided by the developer."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "Yes, it is specifically designed for compatibility with Android TV and Fire TV devices."
+      },
+      {
+        "q": "Does the app come with channels pre-installed?",
+        "a": "No, the app is a player only. You must import your own M3U or M3U8 playlists to view content."
+      },
+      {
+        "q": "Can I use this on my Huawei phone?",
+        "a": "The app is compatible with most Android devices running version 9 or higher."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "8.2.3",
+    "writtenAt": "2026-12-09T15:25:56.280Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:38.046Z"
+  "fetchedAt": "2026-12-09T12:57:32.638Z"
 }

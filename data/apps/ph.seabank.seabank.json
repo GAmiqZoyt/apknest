@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 555621,
+  "ratings": 556033,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.32.0",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MariBank PH APK - Secure Digital Banking App",
+    "metaDescription": "Download the MariBank PH app to manage your finances, earn daily interest, and enjoy convenient payments. Regulated, secure, and user-friendly banking.",
+    "intro": [
+      "MariBank PH is a digital banking application designed to help Filipinos manage their money with ease. Managed by MariBank Philippines, Inc. and part of the Sea Group, this app provides a simple and secure way to handle daily financial tasks directly from your smartphone.",
+      "The app stands out by offering a seamless experience that combines savings, transfers, and rewards. It is highly rated by millions of users who appreciate its clear interface and the ability to grow their savings while enjoying perks on their everyday spending."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Daily Interest Savings",
+        "text": "Earn up to 3.75% interest per year on your savings, with interest credited to your account daily."
+      },
+      {
+        "title": "Free Fund Transfers",
+        "text": "Enjoy unlimited free money transfers to other banks through the InstaPay and PESONet networks."
+      },
+      {
+        "title": "Flexible Time Deposits",
+        "text": "Grow your funds with time deposit options starting at ₱100, featuring instant interest upon placement."
+      },
+      {
+        "title": "Rewards and Cashback",
+        "text": "Earn cashback on everyday purchases, QRPh transactions, and discounted rates on mobile load and data."
+      },
+      {
+        "title": "Secure Card Management",
+        "text": "Use a numberless physical card with customizable security settings and enjoy 0% foreign transaction fees when shopping abroad."
+      },
+      {
+        "title": "Shopee Integration",
+        "text": "Link your ShopeePay and SPayLater accounts to the app for faster payments and easier loan repayments."
+      }
+    ],
+    "benefits": [
+      "No maintaining balance or hidden account fees.",
+      "Earn rewards on daily spending and bill payments.",
+      "Deposits are insured by the PDIC for your peace of mind.",
+      "Fast account opening process in just five minutes.",
+      "Easy access to personal loans for qualified users."
+    ],
+    "useCases": [
+      {
+        "title": "Everyday Spending",
+        "text": "Use your linked card or QRPh for seamless, reward-earning payments at stores and cafes."
+      },
+      {
+        "title": "Budget Management",
+        "text": "Keep your savings and daily spending in one organized place with real-time transaction tracking."
+      },
+      {
+        "title": "International Travel",
+        "text": "Spend money abroad without worrying about high foreign transaction fees or finding an ATM to withdraw cash."
+      }
+    ],
+    "pros": [
+      "High interest rates on savings accounts.",
+      "Very easy and intuitive user interface.",
+      "Regulated by the Bangko Sentral ng Pilipinas.",
+      "Extensive cashback and reward programs."
+    ],
+    "cons": [
+      "Some advanced features like loans are limited to selected users.",
+      "Requires a stable internet connection for most transactions."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is MariBank PH free to use?",
+        "a": "Yes, the app is free to download, and there are no maintaining balances or account fees."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, MariBank is regulated by the BSP and uses multi-factor authentication, with deposits insured by the PDIC up to ₱1 Million."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need Android 6.0 or higher to install and run the app."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is designed for mobile devices, so it is not officially supported or optimized for Android TV."
+      },
+      {
+        "q": "Does this work on Huawei devices?",
+        "a": "The app can be installed on most Android devices, including Huawei, provided they meet the minimum Android 6.0 requirement."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.32.0",
+    "writtenAt": "2026-12-09T15:38:25.610Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:38:58.533Z"
+  "fetchedAt": "2026-12-09T13:01:00.161Z"
 }

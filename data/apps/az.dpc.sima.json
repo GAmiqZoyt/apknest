@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/wzqKgAXeTeY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 31589,
+  "ratings": 31600,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.3.35",
+  "version": "3.3.45",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 2, 2022",
-  "updated": "2026-11-02",
-  "recentChanges": "Fixes only.\n\n• The &quot;please wait&quot; cover no longer stays after your certificate is ready.\n• The app no longer stops on the opening screen.\n• The camera opens at the face check; switching apps no longer ends it.\n• &quot;Try again&quot; now really starts a new attempt.\n• Documents sent together are signed together.\n• Signing that cannot finish shows an error, not an endless spinner.\n• Home, information pages and damaged documents no longer close the app.\n• Error headings are in your language.",
+  "updated": "2026-12-08",
+  "recentChanges": "Fixes only",
   "playUrl": "https://play.google.com/store/apps/details?id=az.dpc.sima&hl=en&gl=us",
   "privacyPolicy": "https://sima.az/az/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.3.45",
+      "date": "2026-12-08",
+      "changes": "Fixes only"
+    },
     {
       "version": "3.3.35",
       "date": "2026-11-02",
@@ -65,5 +70,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:04.530Z"
+  "fetchedAt": "2026-12-09T13:15:11.721Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/dWjTO8BOsUM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 3635077,
+  "ratings": 3635632,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "16.30.0",
+  "version": "16.31.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
   "updated": "2026-12-03",
-  "recentChanges": "We’re always working to make The Weather Channel app the best experience for our users. This update includes improvements to My Plans and Travel, plus performance improvements and bug fixes. Clear skies ahead.🌦️\n\nQuestions? Contact us at android.support@weather.com",
+  "recentChanges": "We’re always working to make The Weather Channel app the best experience for our users. This update includes performance improvements and bug fixes. Clear skies ahead.🌦️\n\nQuestions? Contact us at android.support@weather.com",
   "playUrl": "https://play.google.com/store/apps/details?id=com.weather.Weather&hl=en&gl=us",
   "privacyPolicy": "https://weather.com/en-US/twc/privacy-policy",
   "versionHistory": [
+    {
+      "version": "16.31.0",
+      "date": "2026-12-03",
+      "changes": "We’re always working to make The Weather Channel app the best experience for our users. This update includes performance improvements and bug fixes. Clear skies ahead.🌦️\n\nQuestions? Contact us at android.support@weather.com"
+    },
     {
       "version": "16.30.0",
       "date": "2026-12-03",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:31.676Z"
+  "fetchedAt": "2026-12-09T13:15:31.586Z"
 }

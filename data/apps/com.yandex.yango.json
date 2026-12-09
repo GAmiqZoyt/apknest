@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 3728323,
+  "ratings": 3728811,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "5.107.1",
@@ -45,9 +45,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yango: Taxi, Food, Delivery APK - Reliable Ride-Hailing",
+    "metaDescription": "Download the Yango APK for easy ride-hailing and delivery. Enjoy a convenient way to get around your city with options for every budget and schedule.",
+    "intro": [
+      "Yango is a comprehensive ride-hailing and delivery app designed to help you move around your city with ease. Available in 19 countries, it provides a simple interface for booking cars for personal travel, deliveries, or to help friends and family get where they need to go.",
+      "The platform stands out by offering multiple service classes, ranging from budget-friendly options to more comfortable rides. With smart features like predictive destination suggestions and the ability to manage multiple stops in a single route, it simplifies daily commuting tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Service Classes",
+        "text": "Choose between different tiers of service, including Start, Economy, and Comfort, to find the right balance of price and luxury for your trip."
+      },
+      {
+        "title": "Safety Features",
+        "text": "Review driver information and vehicle details before your ride starts, and easily share your route with others so they can track your progress."
+      },
+      {
+        "title": "Multi-Stop Routes",
+        "text": "Add multiple locations to your trip itinerary so you can drop off friends, pick up family, or run errands while on the way to your final destination."
+      },
+      {
+        "title": "Book for Others",
+        "text": "Order a ride for someone else directly through the app, with the ability to manage up to three concurrent taxi bookings."
+      },
+      {
+        "title": "Smart Suggestions",
+        "text": "The app learns your routine and suggests common destinations based on your history, making it faster to book a ride to home or work."
+      },
+      {
+        "title": "Referral Rewards",
+        "text": "Invite friends to join the platform using your personal code to earn bonuses and discounts on your future taxi trips."
+      }
+    ],
+    "benefits": [
+      "Quick access to transportation in your local area.",
+      "Transparent pricing options to fit your budget.",
+      "Real-time tracking for peace of mind.",
+      "Easily manage multiple passenger bookings at once.",
+      "Personalized ride suggestions save you time."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Use the app to get to and from your office, with the system learning your preferred routine for weekday travel."
+      },
+      {
+        "title": "Running Errands",
+        "text": "Use the multi-stop feature to pick up groceries or drop off items while completing your commute."
+      },
+      {
+        "title": "Helping Others",
+        "text": "Book a ride for a family member or friend to ensure they reach their appointments or home safely after a night out."
+      }
+    ],
+    "pros": [
+      "User-friendly interface",
+      "Excellent safety and tracking features",
+      "Flexible booking for multiple passengers",
+      "Frequent discount opportunities"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Availability is limited to specific countries",
+      "Depends on driver availability in your immediate area"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Yango app free to download?",
+        "a": "Yes, the Yango app is free to download and use."
+      },
+      {
+        "q": "Is Yango safe to use?",
+        "a": "The app prioritizes safety by providing driver details, vehicle information, and ride sharing tools for your contacts."
+      },
+      {
+        "q": "Does this app include in-app purchases?",
+        "a": "No, there are no in-app purchases within the Yango application."
+      },
+      {
+        "q": "Are there ads in this app?",
+        "a": "No, Yango does not contain any advertisements."
+      },
+      {
+        "q": "What are the minimum system requirements?",
+        "a": "You must be using a device running Android 10 or later."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.107.1",
+    "writtenAt": "2026-12-09T14:52:12.897Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:42:14.892Z"
+  "fetchedAt": "2026-12-09T13:04:00.713Z"
 }

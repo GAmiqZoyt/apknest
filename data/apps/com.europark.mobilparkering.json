@@ -28,7 +28,7 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "26.12.1",
+  "version": "26.13.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.europark.mobilparkering&hl=en&gl=us",
   "privacyPolicy": "https://www.apcoa.com/privacy-policy-flow/",
   "versionHistory": [
+    {
+      "version": "26.13.0",
+      "date": "2026-12-04",
+      "changes": "We&#39;re always working to make APCOA FLOW better for your parking and EV charging experience. Enjoy a smoother, more reliable app performance with this update."
+    },
     {
       "version": "26.12.1",
       "date": "2026-12-04",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T07:45:33.650Z"
+  "fetchedAt": "2026-12-09T13:06:58.696Z"
 }

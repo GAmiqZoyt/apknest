@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 342047,
+  "ratings": 342050,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "21.2",
@@ -46,11 +46,101 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/kodi-app/org.xbmc.kodi",
+    "checkedAt": "2026-12-09T12:56:21.415Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Kodi APK: Download Official Media Player for Android",
+    "metaDescription": "Transform your device into a powerful media hub with Kodi. Download the official, free, and open-source APK to manage your personal entertainment library.",
+    "intro": [
+      "Kodi is an award-winning, open-source media player that serves as a central hub for all your digital entertainment. Designed to organize and play your personal collection of videos, music, photos, and podcasts, it works seamlessly across various platforms, including Android TVs and Fire TV devices.",
+      "What sets Kodi apart is its highly customizable interface that is specifically built for large screens. Whether you are browsing through a local network, an external drive, or digital files, the platform offers an intuitive experience that brings a professional home theater feel directly to your living room."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Versatile Media Support",
+        "text": "Play virtually any type of media file, including videos, music, and photos, from various sources like hard drives, discs, or local networks."
+      },
+      {
+        "title": "Living-Room Interface",
+        "text": "The 10-foot user interface is specially crafted to be navigated easily using a remote control, making it perfect for your TV setup."
+      },
+      {
+        "title": "Customizable Skins",
+        "text": "Enjoy the fast and user-friendly Estuary interface, or switch to Estouchy if you are using a larger mobile device or tablet."
+      },
+      {
+        "title": "Plugin Support",
+        "text": "Expand the functionality of the player by installing third-party plugins that allow you to access freely available content from official websites."
+      },
+      {
+        "title": "Open Source",
+        "text": "Developed by the Kodi Foundation, this software is fully open-source and provides a transparent, community-driven entertainment experience."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no hidden fees.",
+      "No advertisements or intrusive marketing.",
+      "Clean, organized library management for all your files.",
+      "Excellent optimization for TV-based hardware.",
+      "No in-app purchases required for full access."
+    ],
+    "useCases": [
+      {
+        "title": "Home Theater Setup",
+        "text": "Use it on your Android TV or Fire TV to turn your living room into a cinema where you can watch your own movie collection."
+      },
+      {
+        "title": "Media Organization",
+        "text": "Consolidate scattered photos, music, and home videos from different hard drives into one central, easy-to-browse library."
+      },
+      {
+        "title": "Large-Screen Browsing",
+        "text": "Utilize the tablet-friendly interface to manage and display your digital media library comfortably on a larger screen."
+      }
+    ],
+    "pros": [
+      "Completely free with no ads",
+      "Highly customizable interface",
+      "Great support for large displays and TVs",
+      "Open-source and reliable"
+    ],
+    "cons": [
+      "Does not include any pre-loaded media content",
+      "Not optimized for small smartphone screens",
+      "Requires user effort to set up sources"
+    ],
+    "whatsNew": "The latest version 21.2 release brings performance improvements and various stability fixes to enhance your media playback experience.",
+    "faqs": [
+      {
+        "q": "Is Kodi free to download and use?",
+        "a": "Yes, Kodi is a completely free, open-source project with no in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is the official Kodi APK safe?",
+        "a": "Yes, the official application provided by the Kodi Foundation is safe, ad-free, and contains no hidden malicious code."
+      },
+      {
+        "q": "Does Kodi work on Android TV?",
+        "a": "Absolutely. Kodi is designed specifically for media centers, making it a perfect fit for Android TV and Fire TV devices."
+      },
+      {
+        "q": "Does the app come with movies or music?",
+        "a": "No, the official version of Kodi does not include any media or content. You must provide your own files or authorized plugins."
+      },
+      {
+        "q": "Can I use Kodi on my phone?",
+        "a": "While it works on tablets and larger phones, it is not recommended for smaller mobile devices due to the interface design."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "21.2",
+    "writtenAt": "2026-12-09T15:15:51.936Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:08.374Z"
+  "fetchedAt": "2026-12-09T12:56:20.833Z"
 }

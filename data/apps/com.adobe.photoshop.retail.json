@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/iXwYvXnwkFE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 5018,
+  "ratings": 5023,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.7.0.2333",
@@ -45,7 +45,18 @@
       "changes": "- Generative Fill, now powered by Firefly Image 5: higher-quality results\n- Smarter AI Assistant: select an object for tailored edit suggestions, and guide any edit with a reference image or style\n- A fresh, easier-to-use AI Assistant design\n- Enhanced mouse support, including zoom in and out of the canvas\n- Larger touch targets for easier, more comfortable tapping\n- Stability improvements and bug fixes for a smoother editing experience"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.adobe.reader",
+    "com.adobe.lrmobile",
+    "com.adobe.scan.android",
+    "com.adobe.premiere",
+    "com.adobe.psmobile",
+    "com.adobe.spark.post",
+    "com.adobe.aqua",
+    "com.adobe.connect.android.mobile",
+    "com.adobe.firefly",
+    "com.adobe.photoshop.retail"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-09T07:30:24.349Z"
@@ -55,5 +66,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:30:24.052Z"
+  "fetchedAt": "2026-12-09T12:50:37.694Z"
 }

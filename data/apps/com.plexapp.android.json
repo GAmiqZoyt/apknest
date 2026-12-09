@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 490525,
+  "ratings": 490537,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2026.23.1",
+  "version": "2026.24.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 16, 2011",
   "updated": "2026-12-07",
-  "recentChanges": "FIXES:\n- [Android TV] Pressing Down on the PIN pad closed it and returned to the user list.\n- [Android TV] The PIN pad focused the 1 instead of the 5 after the first time it was opened.\n- [Android] Setting a Plex Home PIN opened without the keyboard and took an extra tap before you could type.\n\nMuch more, see https://l.plex.tv/h9HDtkm",
+  "recentChanges": "NEW:\n- An artist&#39;s albums, singles and EPs now show before their popular tracks.\n- Browse your photo libraries, view photos and videos full screen, and play them as a slideshow.\n- List cards on profiles show who can see each list.\n- Live TV plays without conversion when your device can decode the channel, with a new Live TV Direct Play setting to turn it off.\n- Long titles that don&#39;t fit now scroll in a continuous loop instead of sliding out of view.\n\nMuch more, see https://l.plex.tv/h9HDtkm",
   "playUrl": "https://play.google.com/store/apps/details?id=com.plexapp.android&hl=en&gl=us",
   "privacyPolicy": "https://plex.tv/legal",
   "versionHistory": [
+    {
+      "version": "2026.24.0",
+      "date": "2026-12-07",
+      "changes": "NEW:\n- An artist&#39;s albums, singles and EPs now show before their popular tracks.\n- Browse your photo libraries, view photos and videos full screen, and play them as a slideshow.\n- List cards on profiles show who can see each list.\n- Live TV plays without conversion when your device can decode the channel, with a new Live TV Direct Play setting to turn it off.\n- Long titles that don&#39;t fit now scroll in a continuous loop instead of sliding out of view.\n\nMuch more, see https://l.plex.tv/h9HDtkm"
+    },
     {
       "version": "2026.23.1",
       "date": "2026-12-07",
@@ -46,11 +51,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-09T12:56:28.767Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Plex: Find Movies & TV Shows APK for Android",
+    "metaDescription": "Discover, stream, and organize your entertainment with Plex. Download the original Plex APK to watch free movies, live TV, and manage your personal media.",
+    "intro": [
+      "Plex is a versatile entertainment hub designed for movie and TV enthusiasts who want to simplify their streaming experience. It serves as a central discovery platform that helps you keep track of what is trending while providing direct access to a vast library of content.",
+      "What sets Plex apart is its ability to combine your various streaming services into one organized interface. Whether you are looking for free on-demand movies, live television channels, or a way to host your own personal media collection, this app acts as a single destination for all your viewing needs."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Universal Streaming Library",
+        "text": "Connect all your existing streaming subscriptions to one place so you can browse and find shows across multiple platforms without switching between apps."
+      },
+      {
+        "title": "Free On-Demand Content",
+        "text": "Access over 50,000 free movies and television episodes spanning various genres from major studios."
+      },
+      {
+        "title": "Live TV Channels",
+        "text": "Stream more than 600 live television channels, covering categories like news, sports, and kids' programming."
+      },
+      {
+        "title": "Personal Media Server",
+        "text": "Use the Plex Media Server to organize and stream your own local photos, music, and videos to any device."
+      },
+      {
+        "title": "Social Discovery",
+        "text": "Create lists, share reviews with friends, and find recommendations based on human suggestions rather than just algorithms."
+      },
+      {
+        "title": "Unified Watchlist",
+        "text": "Easily add movies and series to a single watchlist, ensuring you never lose track of what you want to watch next."
+      }
+    ],
+    "benefits": [
+      "Consolidate all your streaming apps into one clean dashboard.",
+      "Enjoy thousands of movies and live channels at no extra cost.",
+      "Manage and stream your personal video and photo collections easily.",
+      "Get reliable recommendations from real people you trust.",
+      "Keep your entire entertainment library organized in one location."
+    ],
+    "useCases": [
+      {
+        "title": "Organizing Home Media",
+        "text": "Use the Plex Media Server to store and stream your home movies and personal photo libraries to your TV or mobile device."
+      },
+      {
+        "title": "Finding New Content",
+        "text": "Explore trending titles and read reviews from friends to decide on your next movie night pick."
+      },
+      {
+        "title": "Streamlined Binge-Watching",
+        "text": "Add shows from different platforms to your universal watchlist so everything is ready to go when you sit down to watch."
+      }
+    ],
+    "pros": [
+      "Large library of free content",
+      "Excellent organization for local media files",
+      "Supports Android TV and Fire TV devices",
+      "Great social features for sharing recommendations"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires a separate server setup for personal media streaming",
+      "Not all content is free"
+    ],
+    "whatsNew": "The latest update improves music library display, enhances photo browsing with slideshow support, and introduces a Direct Play setting for live TV channels.",
+    "faqs": [
+      {
+        "q": "Is Plex free to use?",
+        "a": "Yes, you can download the app and access a large selection of movies and live TV channels for free, though some features may include advertisements."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Plex is a reputable and widely used entertainment platform. As long as you download the official app, it is safe to use."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, Plex is fully compatible with Android TV and Fire TV devices for a big-screen experience."
+      },
+      {
+        "q": "Can I use it to stream my own files?",
+        "a": "Yes, by installing the free Plex Media Server on your computer, you can stream your personal movies, music, and photos to the mobile app."
+      },
+      {
+        "q": "Do I need an account to watch free content?",
+        "a": "While the app is free to download, a user account is typically required to access the various features, watchlists, and social tools."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2026.24.0",
+    "writtenAt": "2026-12-09T14:39:22.175Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:09.092Z"
+  "fetchedAt": "2026-12-09T12:56:28.540Z"
 }

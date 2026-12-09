@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 286067,
+  "ratings": 286095,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.124.0",
@@ -46,9 +46,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Bolt Food: Delivery & Takeaway APK for Android",
+    "metaDescription": "Download Bolt Food APK for quick delivery of meals and groceries. Track your orders in real-time and discover top local restaurants in your area.",
+    "intro": [
+      "Bolt Food is a popular service from Bolt Technology designed to bring your favorite meals, groceries, and everyday essentials directly to your home. It serves as a comprehensive platform for users who want a convenient way to order food from local eateries and shops without having to leave their house.",
+      "What sets this app apart is its versatility, offering both delivery and pickup options, along with integrated features like real-time order tracking and secure payment processing. It provides a simple, user-friendly interface that helps you manage your food and grocery shopping needs efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-time Order Tracking",
+        "text": "Monitor your order and the courier's location on the map from the moment it leaves the restaurant until it reaches your door."
+      },
+      {
+        "title": "Flexible Ordering",
+        "text": "Choose between having your items delivered to your specified address or opting for a pickup to collect your order yourself."
+      },
+      {
+        "title": "Grocery Shopping",
+        "text": "Use the Bolt Market feature to order daily essentials like bread, milk, coffee, and household supplies quickly."
+      },
+      {
+        "title": "Schedule Ahead",
+        "text": "Plan your meals by scheduling your food or grocery deliveries in advance to fit your personal routine."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Complete your transactions easily within the app using Google Pay or standard credit and debit cards."
+      },
+      {
+        "title": "DineOut Options",
+        "text": "Find nearby restaurants and take advantage of special in-restaurant offers when you choose to eat out."
+      }
+    ],
+    "benefits": [
+      "Order food from popular local restaurants and global fast-food chains.",
+      "Save time by skipping long supermarket lines with quick grocery delivery.",
+      "Get helpful notifications to track your food from the kitchen to your doorstep.",
+      "Access exclusive benefits and priority delivery through Bolt Plus in available markets.",
+      "Enjoy a seamless checkout experience with multiple digital payment methods."
+    ],
+    "useCases": [
+      {
+        "title": "Quick Weeknight Dinner",
+        "text": "When you are too busy to cook, you can order a meal from your favorite local restaurant and have it delivered in minutes."
+      },
+      {
+        "title": "Stocking Up on Essentials",
+        "text": "Use the app to grab milk, snacks, or household items from the store if you cannot make it to the shop yourself."
+      },
+      {
+        "title": "Planning Office Lunches",
+        "text": "Use the scheduling feature to ensure your lunch arrives at your office exactly when your break begins."
+      }
+    ],
+    "pros": [
+      "Easy to navigate and user-friendly design.",
+      "Wide selection of restaurants and grocery stores.",
+      "Real-time GPS tracking for accurate delivery estimates.",
+      "No in-app purchases or ads to interrupt the experience."
+    ],
+    "cons": [
+      "Service availability depends on your specific location.",
+      "Certain features like Bolt Plus or DineOut are only available in selected markets."
+    ],
+    "whatsNew": "The latest update includes minor bug fixes and general performance improvements to ensure a smoother app experience.",
+    "faqs": [
+      {
+        "q": "Is Bolt Food free to use?",
+        "a": "Yes, the Bolt Food app is free to download and install on your Android device."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, the app is an official release from Bolt Technology and contains no malicious code."
+      },
+      {
+        "q": "Does Bolt Food require a specific Android version?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I use this app on my Huawei phone?",
+        "a": "If your device supports the necessary Google services and can access the app store, the app will work as intended."
+      },
+      {
+        "q": "Does the app work on Android TV?",
+        "a": "Bolt Food is primarily designed for mobile smartphones, so it is not optimized for Android TV screens."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.124.0",
+    "writtenAt": "2026-12-09T15:55:40.650Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T07:45:00.728Z"
+  "fetchedAt": "2026-12-09T13:06:29.420Z"
 }

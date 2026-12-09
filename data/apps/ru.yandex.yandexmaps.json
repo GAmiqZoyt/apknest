@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yandex Maps and Navigator APK",
+    "metaDescription": "Download the official Yandex Maps and Navigator APK to find directions, check real-time traffic, track public transit, and explore offline.",
+    "intro": [
+      "Yandex Maps and Navigator is a comprehensive navigation and city exploration tool created by Direct Cursus Computer Systems Trading LLC. Designed for everyday commuters, drivers, and pedestrians, this application helps you easily find your way around urban areas, locate businesses, and check public transit schedules.",
+      "With over 100 million installs and a solid rating of 4 from millions of user reviews, the app stands out by offering real-time traffic updates, live public transport tracking, voice assistance with Alice, and helpful offline mapping capabilities so you never lose your way."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart Navigator",
+        "text": "Get real-time traffic forecasts, alternative route suggestions, and voice prompts for turns, speed limits, cameras, and roadworks."
+      },
+      {
+        "title": "Public Transport Tracking",
+        "text": "Track buses, trams, trolleybuses, and minibuses on the map in real time, and view schedules for the next 30 days."
+      },
+      {
+        "title": "Business Directory and Search",
+        "text": "Search for places by address, name, or category to view contact details, working hours, reviews, indoor mall maps, and visitor ratings."
+      },
+      {
+        "title": "Offline Maps",
+        "text": "Download maps to your device to search for addresses, find places, and create driving routes without an internet connection."
+      },
+      {
+        "title": "Voice Assistant Alice",
+        "text": "Use the built-in voice assistant to find locations, create routes, or call phone numbers from your contact list hands-free."
+      },
+      {
+        "title": "Multiple Travel Modes",
+        "text": "Plan trips tailored for cars, walking, biking, scooters, or public transport with specific warnings and route suggestions for each."
+      }
+    ],
+    "benefits": [
+      "Avoid heavy traffic jams with real-time routing updates.",
+      "Navigate safely using hands-free voice prompts and alerts.",
+      "Find businesses, cafes, and services with detailed entrance info.",
+      "Save favorite spots to your My places list across devices.",
+      "Access maps and search destinations even without an internet connection."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Driving Commutes",
+        "text": "Drivers can rely on live traffic forecasts, speed camera warnings, and automatic rerouting to avoid delays on their way to work."
+      },
+      {
+        "title": "Public Transit Planning",
+        "text": "Commuters taking buses or the metro can track vehicle arrival times in advance and learn the most convenient station exits."
+      },
+      {
+        "title": "Exploring New Neighborhoods",
+        "text": "Pedestrians and cyclists can use voice-guided walking routes, indoor mall maps, and street panoramas to navigate unfamiliar areas easily."
+      }
+    ],
+    "pros": [
+      "Real-time tracking for various public transport options",
+      "Comprehensive offline map functionality",
+      "Helpful built-in voice assistant Alice",
+      "Detailed business information with reviews and indoor maps"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires Android 8.0 or higher to install",
+      "Some specific metro features are limited to select major cities"
+    ],
+    "whatsNew": "Discover rewards, discounts, and special offers in Select Pluses by choosing a cashback category and viewing deals directly on the map.",
+    "faqs": [
+      {
+        "q": "Is Yandex Maps and Navigator free to download?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "Yes, the application contains advertisements."
+      },
+      {
+        "q": "Does the app require an internet connection to work?",
+        "a": "While internet access is required for real-time traffic and live transit updates, you can download offline maps to search and navigate without the internet."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or a newer version to run properly."
+      },
+      {
+        "q": "Can I use it on my car screen?",
+        "a": "Yes, you can use the app on your car screen via Android Auto."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "31.1.5",
+    "writtenAt": "2026-12-09T13:35:45.412Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T07:48:50.844Z"

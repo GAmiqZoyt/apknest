@@ -47,8 +47,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Türk Telekom APK for Android - Free Official App",
+    "metaDescription": "Manage your mobile, internet, and home phone services with the official Türk Telekom app. Check usage, pay bills, and get support easily.",
+    "intro": [
+      "The Türk Telekom application is the official tool for customers to manage their mobile, home internet, and home phone subscriptions directly from their Android devices. It provides a centralized digital space to handle account tasks at any time of the day.",
+      "Designed with a fresh interface, the app simplifies daily account management. Whether you need to pay a bill, check your remaining data balance, or explore new packages, the platform offers a secure and efficient way to stay in control of all your telecommunication services."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Link multiple service accounts like mobile, internet, and IPTV into one profile for easier navigation."
+      },
+      {
+        "title": "Usage Tracking",
+        "text": "Monitor your mobile data, minutes, and package status directly from the home dashboard."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Review your current invoices, manage payment settings, and make secure bill payments inside the app."
+      },
+      {
+        "title": "Exclusive Rewards",
+        "text": "Participate in weekly Sil Süpür activities to potentially earn extra data, minutes, or special gifts."
+      },
+      {
+        "title": "Service Support",
+        "text": "Submit support requests for top-ups or connection issues and manage modem settings like Wi-Fi credentials."
+      },
+      {
+        "title": "Digital Storefront",
+        "text": "Explore available tariffs, purchase new packages, and find discounts on popular brands through the store menu."
+      }
+    ],
+    "benefits": [
+      "Handle all your telecommunications needs from a single application.",
+      "Access exclusive digital-only offers and special package deals.",
+      "Gain quick access to frequently used tasks via the shortcuts menu.",
+      "Enjoy better accessibility features tailored for visually impaired users.",
+      "View and resolve internet connection quality issues quickly."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Use the application to view your current statement and pay your invoice safely without visiting a store."
+      },
+      {
+        "title": "Managing Home Internet",
+        "text": "Check your current contract end date, renew your commitment, or change your Wi-Fi password in just a few taps."
+      },
+      {
+        "title": "Top-up and Data Balance",
+        "text": "Mobile users can easily check their remaining usage, request TL top-ups, or purchase extra packages when needed."
+      }
+    ],
+    "pros": [
+      "Clean and modern user interface.",
+      "Consolidates multiple account types into one app.",
+      "Completely free to use with no in-app purchases.",
+      "Ad-free experience."
+    ],
+    "cons": [
+      "Requires an active internet connection to function.",
+      "Specific features depend on your subscription type."
+    ],
+    "whatsNew": "The latest update adds a new support request screen for mobile users and improves connectivity information for home internet customers. Accessibility has also been enhanced for users with screen readers.",
+    "faqs": [
+      {
+        "q": "Is the Türk Telekom app free?",
+        "a": "Yes, the app is free to download and does not contain in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official application developed by TT Mobil İletişim Hizmetleri A.Ş. and is safe for managing your account."
+      },
+      {
+        "q": "Do I need to be a customer to use the app?",
+        "a": "Yes, the app is designed specifically for Türk Telekom mobile, home internet, and home phone subscribers."
+      },
+      {
+        "q": "Does it have ads?",
+        "a": "No, the application does not contain advertisements."
+      },
+      {
+        "q": "What are the minimum system requirements?",
+        "a": "The app requires a device running Android 7.0 or higher."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "11.3.1",
+    "writtenAt": "2026-12-09T14:54:33.828Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:52:07.681Z"

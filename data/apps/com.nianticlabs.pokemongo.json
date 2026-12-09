@@ -24,7 +24,7 @@
   ],
   "video": "https://www.youtube.com/watch?v=RDGFFrH2hGU",
   "score": 3.4,
-  "ratings": 15355800,
+  "ratings": 15355816,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
   "version": "0.441.0",
@@ -50,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pokemon-go-game/com.nianticlabs.pokemongo",
+    "checkedAt": "2026-12-09T12:51:37.791Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Pokémon GO APK for Android - ApkNest",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:32:30.249Z"
+  "fetchedAt": "2026-12-09T12:51:37.140Z"
 }

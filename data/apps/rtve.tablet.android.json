@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "RTVE Play APK - Stream Spanish TV and Movies for Free",
+    "metaDescription": "Download the official RTVE Play APK to stream live Spanish television, classic movies, documentaries, and exclusive series directly on your Android device.",
+    "intro": [
+      "RTVE Play is the official streaming platform for Radio Televisión Española, designed to bring a vast library of entertainment directly to your Android device. It is perfect for viewers who want to catch up on their favorite Spanish television programs, news, and cinema from anywhere.",
+      "This app stands out by offering a comprehensive collection of content on demand, ranging from historical archives to the latest series. With a high user rating and millions of installs, it serves as a reliable hub for high-quality Spanish entertainment without any extra costs or in-app purchases."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live and On-Demand Streaming",
+        "text": "Access live broadcasts from channels like La 1, La 2, Teledeporte, and Canal 24 Horas, or browse the extensive library of shows whenever you want."
+      },
+      {
+        "title": "Offline Viewing",
+        "text": "Download your chosen movies or series directly to your device so you can watch them later without needing an active internet connection."
+      },
+      {
+        "title": "Cross-Device Continuity",
+        "text": "Never lose your spot in a show; the app saves your progress, allowing you to pick up exactly where you left off across different sessions."
+      },
+      {
+        "title": "Smart Casting",
+        "text": "Easily send the media you are watching on your mobile device to a television screen for a more cinematic viewing experience."
+      },
+      {
+        "title": "Personalized Discovery",
+        "text": "Receive tailored recommendations based on your viewing habits to help you find new documentaries, movies, and series you might enjoy."
+      },
+      {
+        "title": "Wear OS Compatibility",
+        "text": "The app is optimized to work with Wear OS, giving you flexibility in how you interact with the platform."
+      }
+    ],
+    "benefits": [
+      "Access a massive archive of Spanish media for free.",
+      "No hidden costs or in-app purchases required.",
+      "Save data by downloading content for offline play.",
+      "Resume watching instantly from your last saved position.",
+      "Cast your favorite programs to your TV easily."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commute Entertainment",
+        "text": "Download episodes of your favorite series before leaving the house to watch them during your bus or train ride without using mobile data."
+      },
+      {
+        "title": "Catching Up on Live Events",
+        "text": "Use the live broadcast feature to watch sports, debates, or news updates in real-time while you are away from your home TV."
+      },
+      {
+        "title": "Family Movie Night",
+        "text": "Cast classic Spanish films from the RTVE archive onto your big screen TV for an easy and entertaining movie night at home."
+      }
+    ],
+    "pros": [
+      "Entirely free service with no ads",
+      "Extensive catalog of classic and modern content",
+      "Useful offline download capability",
+      "Simple, user-friendly interface"
+    ],
+    "cons": [
+      "Some live streams may be restricted due to broadcasting rights",
+      "Interface relies on a stable connection for smooth live playback"
+    ],
+    "whatsNew": "The latest update includes graphical improvements and various bug fixes to ensure a smoother viewing experience.",
+    "faqs": [
+      {
+        "q": "Is RTVE Play free to use?",
+        "a": "Yes, the app is completely free to use with no in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official, unmodified application provided by RTVE Medios Interactivos."
+      },
+      {
+        "q": "Can I watch this on my Android TV?",
+        "a": "While designed for mobile, you can use the casting feature to stream content from your phone to your television."
+      },
+      {
+        "q": "Does it work on Huawei devices?",
+        "a": "The app is available for Android, provided your device meets the version requirements specified in the store."
+      },
+      {
+        "q": "Will I see ads while watching?",
+        "a": "The app does not contain internal ads, allowing you to enjoy the content without interruptions."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-09T16:10:21.905Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:49:49.306Z"

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 208238,
+  "ratings": 208334,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "Varies with device",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 5, 2011",
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "recentChanges": "v5.32\n★ Fixed: failed to clear the cache on Android 17 Go and some Motorola (Android 17) devices\n★ Bugs fixed and optimizations\n\nv5.31\n★ Fixed: cache clearing failed on Samsung (One UI 9.5) and Motorola (Android 17) devices when using a right-to-left language\n\nv5.20~v5.28\n★ Fixed UI issues for right-to-left languages\n★ Fixed: failed to clear the cache on LineageOs with Android 17 devices",
   "playUrl": "https://play.google.com/store/apps/details?id=com.a0soft.gphone.acc.free&hl=en&gl=us",
   "privacyPolicy": "http://android.a0soft.com/privacy_policy.htm",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "1Tap Cleaner APK: Free Cache and Storage Manager",
+    "metaDescription": "Free up space on your Android device with 1Tap Cleaner. Quickly clear cache, browser history, and default app settings with this easy-to-use utility app.",
+    "intro": [
+      "1Tap Cleaner is a practical tool developed by AZSoft Technology Inc. designed to help Android users reclaim storage space. If you frequently find yourself running low on memory, this app provides a simple way to manage your device by cleaning out unnecessary cache files, data clutter, and reset default app preferences.",
+      "The app distinguishes itself through its straightforward, one-tap interface and a helpful home screen widget that lets you monitor your storage status at a glance. Recognized for its innovative design as a Google I/O 2011 Developer Sandbox partner, it offers a reliable way to organize your applications based on size or name while keeping your phone running smoothly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Quick Cache Removal",
+        "text": "Clean all cached files from your applications with a single tap to immediately gain more internal storage space."
+      },
+      {
+        "title": "Default Settings Manager",
+        "text": "Easily view and clear the default apps you have assigned for specific actions, giving you more control over your phone's behavior."
+      },
+      {
+        "title": "Home Screen Widget",
+        "text": "Keep track of your available storage and cache size directly from your home screen with a convenient, real-time widget."
+      },
+      {
+        "title": "Application Sorting",
+        "text": "Organize your installed apps by cache, data, code, total size, or name to identify which ones are consuming the most space."
+      },
+      {
+        "title": "Storage Notifications",
+        "text": "Receive alerts if the cache size for any of your apps exceeds a specific limit you define, helping you stay ahead of clutter."
+      },
+      {
+        "title": "SD Card Cleanup",
+        "text": "The app includes a dedicated tool to scan and remove junk files stored on your SD card."
+      }
+    ],
+    "benefits": [
+      "Instantly creates more free space for your photos and apps.",
+      "Simplifies the complex task of managing app cache and data.",
+      "Provides quick access to browser history and navigation logs.",
+      "Helps your device stay organized with advanced sorting tools."
+    ],
+    "useCases": [
+      {
+        "title": "Before Installing New Apps",
+        "text": "When you lack enough space to download a new game or tool, use 1Tap Cleaner to remove temporary data and free up the necessary room."
+      },
+      {
+        "title": "Resetting App Defaults",
+        "text": "If you accidentally set the wrong app to open a certain file type, this tool allows you to clear those defaults so you can choose again."
+      },
+      {
+        "title": "Monitoring Memory Hoggers",
+        "text": "Use the sorting feature to see which apps are the largest, helping you decide which ones to keep and which ones to clear."
+      }
+    ],
+    "pros": [
+      "Very easy to use with a one-tap action",
+      "Helpful storage monitoring widget",
+      "Recognized by Google for quality design",
+      "Supports a wide range of languages"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires app to be installed on internal phone storage for the widget to function",
+      "Some advanced automated features require accessibility service permissions"
+    ],
+    "whatsNew": "The latest updates include bug fixes to ensure cache clearing works properly on various devices, including specific Motorola and Samsung models.",
+    "faqs": [
+      {
+        "q": "Is 1Tap Cleaner free to use?",
+        "a": "Yes, it is a free app available for download, though it includes advertisements and optional in-app purchases."
+      },
+      {
+        "q": "Is it safe to clear my cache?",
+        "a": "Yes, clearing cache files generally only removes temporary data that the system can recreate, and it does not delete your personal files like photos or messages."
+      },
+      {
+        "q": "Does this app work on all Android versions?",
+        "a": "The app requirements vary based on your specific device and Android version. Please check your device compatibility on the store page."
+      },
+      {
+        "q": "Can I use the widget feature if the app is on my SD card?",
+        "a": "No, to use the home screen widget, the app must be installed on your internal phone storage as required by the Android operating system."
+      },
+      {
+        "q": "Why does the app ask for Accessibility permissions?",
+        "a": "The accessibility service is used to automate the cache clearing function, making it easier for users who may have difficulty tapping multiple buttons manually."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-09T16:10:45.626Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:47:45.379Z"
+  "fetchedAt": "2026-12-09T13:16:08.995Z"
 }

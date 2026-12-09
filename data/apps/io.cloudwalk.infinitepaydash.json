@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/37IVqkeWtng?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 1094511,
+  "ratings": 1094759,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "2.351.0",
@@ -53,9 +53,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "InfinitePay Tap, Conta, Cartão APK Download | ApkNest",
+    "metaDescription": "Download the official InfinitePay app to manage your business finances, accept card payments on your phone, and handle Pix transactions easily.",
+    "intro": [
+      "InfinitePay Tap, Conta, Cartão is a comprehensive financial application developed by CloudWalk for business owners and personal users. It combines a digital account with powerful tools to help you manage your money, process sales, and monitor your business performance directly from your Android device.",
+      "The platform is designed to make commerce accessible by turning your smartphone into a payment terminal. By integrating digital banking features with point-of-sale capabilities, it offers a centralized hub for managing invoices, inventory, and payment links without needing complex, expensive hardware."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Mobile Card Reader",
+        "text": "Accept credit and debit card payments directly on your phone using NFC technology, acting as a portable card machine."
+      },
+      {
+        "title": "Digital Account",
+        "text": "A full-featured account for both personal and business use that allows you to manage funds and track transactions effortlessly."
+      },
+      {
+        "title": "Payment Links",
+        "text": "Generate and share links via WhatsApp or email to sell products online and offer installment options to your customers."
+      },
+      {
+        "title": "Billing Management",
+        "text": "Issue invoices through Pix or card payments and automate notifications to keep your customers updated on their payments."
+      },
+      {
+        "title": "Inventory and Catalog",
+        "text": "Maintain an online product catalog and keep track of your stock levels directly within the app interface."
+      },
+      {
+        "title": "Smart Card with Cashback",
+        "text": "Access a card with no annual fee that provides 1.5% cashback on purchases made through the account."
+      }
+    ],
+    "benefits": [
+      "Manage sales and personal finances in one single app.",
+      "Eliminate the need for traditional, bulky card machine hardware.",
+      "Access instant loan options based on your sales history.",
+      "Profit more with transparent, lower transaction fees.",
+      "Receive sales proceeds within one business day."
+    ],
+    "useCases": [
+      {
+        "title": "Retail and Small Business",
+        "text": "Local shop owners can process in-person payments instantly using their own phones as the point-of-sale terminal."
+      },
+      {
+        "title": "Delivery and Mobile Services",
+        "text": "Delivery drivers can carry their smartphone to accept secure card payments at the customer's doorstep."
+      },
+      {
+        "title": "Online Freelancing",
+        "text": "Professionals can create payment links to charge clients for services remotely, making it easier to close deals over messaging apps."
+      }
+    ],
+    "pros": [
+      "User-friendly interface for managing complex financial tasks",
+      "No monthly fees or activation costs for the payment service",
+      "Comprehensive support for various payment methods including Pix",
+      "Secure transaction environment using industry-standard encryption"
+    ],
+    "cons": [
+      "Requires an NFC-enabled Android device for card tapping features",
+      "Some services are subject to identity verification and first-transaction requirements",
+      "Does not support older Android versions below 8.0"
+    ],
+    "whatsNew": "The latest version includes general bug fixes and stability improvements to ensure a smoother navigation experience for all users.",
+    "faqs": [
+      {
+        "q": "Is the InfinitePay app free to download and use?",
+        "a": "Yes, the app is free to download and does not have in-app purchase requirements."
+      },
+      {
+        "q": "Is this app safe for my financial transactions?",
+        "a": "Yes, it uses secure NFC technology and encryption similar to traditional card machines to ensure your data stays protected."
+      },
+      {
+        "q": "Can I use this on my tablet or older Android phone?",
+        "a": "The app requires Android 8.0 or higher. For card tapping, you specifically need a device with NFC capabilities."
+      },
+      {
+        "q": "Does this app work on Huawei devices?",
+        "a": "The app is designed for the Android platform; however, ensure your specific device has the necessary Google services and NFC hardware to support all features."
+      },
+      {
+        "q": "Is this app suitable for personal use?",
+        "a": "Yes, the app provides both personal and business account features for all users."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.351.0",
+    "writtenAt": "2026-12-09T15:28:28.085Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:37:54.905Z"
+  "fetchedAt": "2026-12-09T12:59:55.482Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 931018,
+  "ratings": 931480,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "7.8.1-release",
@@ -48,9 +48,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "YPF App APK - Download Original Official Version",
+    "metaDescription": "Download the official YPF app to manage your fuel payments, collect ServiClub points, and find gas stations easily. Secure, free, and simple to use.",
+    "intro": [
+      "The YPF App is the official mobile tool for YPF S.A. customers looking to simplify their fuel and service experiences. Designed for drivers and travelers, it provides a centralized platform to manage various tasks at YPF stations directly from your smartphone.",
+      "What sets this application apart is its comprehensive approach to managing your vehicle needs without the need for cash. It integrates payment systems, a loyalty program, and a location finder into one cohesive experience that is completely free to use with no in-app purchases."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Contactless Payments",
+        "text": "Complete your fuel payments quickly by scanning a QR code using your phone."
+      },
+      {
+        "title": "Flexible Payment Options",
+        "text": "Pay using your linked bank cards or by adding funds directly to your digital account."
+      },
+      {
+        "title": "ServiClub Integration",
+        "text": "Easily earn, transfer, and redeem your loyalty points for exclusive rewards."
+      },
+      {
+        "title": "Station Locator",
+        "text": "Use the integrated map to find the nearest YPF gas stations along your planned route."
+      },
+      {
+        "title": "Full Store Ordering",
+        "text": "Speed up your shopping process by ordering items from Full stores to pick up at your convenience."
+      },
+      {
+        "title": "Vehicle Service Booking",
+        "text": "Schedule appointments for car maintenance services at Boxes locations remotely."
+      }
+    ],
+    "benefits": [
+      "Faster checkout times at gas stations.",
+      "Seamless access to loyalty rewards and points.",
+      "Eliminates the need to carry cash.",
+      "Convenient planning for car maintenance.",
+      "Easy navigation to the closest service points."
+    ],
+    "useCases": [
+      {
+        "title": "Paying for Fuel",
+        "text": "Pull into a station, scan the QR code via the app, and pay for your fuel without interacting with physical currency."
+      },
+      {
+        "title": "Trip Planning",
+        "text": "Open the map feature before a long drive to identify which YPF stations are along your path for fuel or snacks."
+      },
+      {
+        "title": "Vehicle Maintenance",
+        "text": "Use the app to book a time slot for a car check-up at a nearby Boxes center to avoid waiting in line."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden fees.",
+      "No in-app purchases or subscription costs.",
+      "Clear and intuitive user interface.",
+      "Maintained and updated regularly by the developer."
+    ],
+    "cons": [
+      "Requires Android 10 or higher.",
+      "Functions best when a standard browser like Chrome is set as the default.",
+      "Limited to users in areas served by YPF stations."
+    ],
+    "whatsNew": "The latest version includes stability improvements and bug fixes to ensure a smoother and more reliable user experience.",
+    "faqs": [
+      {
+        "q": "Is the YPF app free to download?",
+        "a": "Yes, the app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official, unmodified application provided by YPF S.A. and is secure for managing your payment methods."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application is free of advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "This app requires Android 10 or higher to function properly."
+      },
+      {
+        "q": "Will this work on my device?",
+        "a": "As long as you are running Android 10 or newer, the app should be compatible with your smartphone."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.8.1-release",
+    "writtenAt": "2026-12-09T15:29:29.614Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:45:34.533Z"
+  "fetchedAt": "2026-12-09T13:14:59.724Z"
 }

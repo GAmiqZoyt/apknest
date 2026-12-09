@@ -48,8 +48,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "e-Devlet Kapısı APK - Official Government Services App",
+    "metaDescription": "Access Turkish government services securely from your phone with the official e-Devlet Kapısı app. Download the latest version for Android today.",
+    "intro": [
+      "The e-Devlet Kapısı app is the official mobile platform provided by the Presidency of the Republic of Turkey. It allows citizens to access a wide range of public services and municipal information directly from their Android smartphones, providing a convenient alternative to visiting government offices in person.",
+      "Designed for simplicity and security, the app acts as a digital bridge to the turkiye.gov.tr portal. It enables users to manage their personal government records, check official documents, and perform administrative tasks quickly without needing to be at a computer."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Service Access",
+        "text": "Access the most frequently used public services such as SGK statements, tax debt inquiries, and court case tracking."
+      },
+      {
+        "title": "Personalized Dashboard",
+        "text": "Manage your user profile and save your favorite services for quicker access whenever you log in."
+      },
+      {
+        "title": "Instant Notifications",
+        "text": "Stay updated with important alerts and information from public institutions directly on your device."
+      },
+      {
+        "title": "Document Management",
+        "text": "The app allows for file access to view and save documents, such as profile pictures or special records, to your device."
+      },
+      {
+        "title": "Location-Based Services",
+        "text": "Use your device location to access tools like the BTK Base Station Inquiry accurately."
+      }
+    ],
+    "benefits": [
+      "Manage official business anywhere without visiting a branch.",
+      "Secure access to sensitive government information.",
+      "Save time by checking payroll and tax data instantly.",
+      "Receive important official notifications in real-time.",
+      "Simple interface designed for all age groups."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Social Security",
+        "text": "Users can quickly verify their 4A service statements or GSS premium debt status."
+      },
+      {
+        "title": "Managing Legal Affairs",
+        "text": "Check the status of court cases handled by the Ministry of Justice."
+      },
+      {
+        "title": "Financial Inquiries",
+        "text": "Look up tax debts through the Revenue Administration or check your Ministry of Finance e-payroll."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Official application managed by government authorities.",
+      "No advertisements or in-app purchase distractions.",
+      "Highly efficient for checking status updates quickly."
+    ],
+    "cons": [
+      "Requires an e-Government password or mobile signature to log in.",
+      "Requires Android 10 or higher.",
+      "Some features rely heavily on valid identification processes through PTT."
+    ],
+    "whatsNew": "The latest update includes minor bug fixes along with improvements to overall app performance and visual design.",
+    "faqs": [
+      {
+        "q": "Is the e-Devlet Kapısı app free to use?",
+        "a": "Yes, the app is completely free to download and does not contain any advertisements or hidden costs."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, as the official application of the Turkish Presidency, it uses secure authentication methods like passwords and mobile signatures to protect your data."
+      },
+      {
+        "q": "What do I need to start using the app?",
+        "a": "You must have an official e-Government password, which you can obtain from PTT branches, or a valid mobile signature from your network operator."
+      },
+      {
+        "q": "Does this app work on all Android devices?",
+        "a": "The app requires Android version 10 or higher to function properly."
+      },
+      {
+        "q": "Can I use this app on my Huawei phone?",
+        "a": "The app can be installed on any device running the required Android version that supports the official application services."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2026.10.5070",
+    "writtenAt": "2026-12-09T14:46:55.836Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:51:58.880Z"

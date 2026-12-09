@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/uB1jVP96uOw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 181820,
+  "ratings": 181874,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "62.0.0",
+  "version": "62.1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 28, 2023",
-  "updated": "2026-11-17",
-  "recentChanges": "- After updating, the game now automatically takes you to the chapter you last played.\n- The pop-up shown when you&#39;re short on currency has been unified into one.\n- Frame rate optimizations make combat and screen transitions smoother.\n- Fixed various bugs, including Goat/Pterosaur Event reward and ranking display issues.",
+  "updated": "2026-12-09",
+  "recentChanges": "- Fixed various bugs and improved game stability.",
   "playUrl": "https://play.google.com/store/apps/details?id=io.supercent.ageofdinosaurs&hl=en&gl=us",
   "privacyPolicy": "http://corp.supercent.io/PrivacyPolicy",
   "versionHistory": [
+    {
+      "version": "62.1.0",
+      "date": "2026-12-09",
+      "changes": "- Fixed various bugs and improved game stability."
+    },
     {
       "version": "62.0.0",
       "date": "2026-11-17",
@@ -46,11 +51,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/dino-dino/io.supercent.ageofdinosaurs",
+    "checkedAt": "2026-12-09T12:56:14.674Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Dino Universe APK - Download for Android",
+    "metaDescription": "Survive and evolve in a prehistoric world with Dino Universe. Download the official APK on ApkNest to lead your raptor pack to victory.",
+    "intro": [
+      "Dino Universe is an action-packed survival game developed by Supercent, Inc. that takes you deep into a prehistoric world. Designed for players who enjoy role-playing games with a prehistoric theme, you take charge of a pack of raptors to explore, hunt, and fight for survival in a dangerous Jurassic environment.",
+      "The game stands out by combining active combat with idle mechanics, allowing your team of dinosaurs to continue progressing even when you are not actively playing. With a blend of creature collection, evolution, and strategic territory defense, it offers a rewarding loop for fans of monster-raising games."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dinosaur Combat",
+        "text": "Participate in intense battles against prehistoric rivals using a pack of trained raptors."
+      },
+      {
+        "title": "Egg Hunting and Evolution",
+        "text": "Explore the game map to find eggs, which you can hatch, tame, and evolve into more powerful creatures."
+      },
+      {
+        "title": "Idle Survival Mechanics",
+        "text": "Your dinosaurs gain strength and resources through automatic progression, making the game accessible even during busy times."
+      },
+      {
+        "title": "Skill Development",
+        "text": "Upgrade the unique abilities of your prehistoric pack to ensure they are prepared for the most challenging encounters."
+      },
+      {
+        "title": "Vast Exploration",
+        "text": "Travel across a wide, wild prehistoric world filled with ancient creatures and hidden areas to discover."
+      },
+      {
+        "title": "Territory Defense",
+        "text": "Protect your pack and your territory from powerful enemies like the Tyrannosaurus."
+      }
+    ],
+    "benefits": [
+      "Enjoy intuitive gameplay that works offline.",
+      "Watch your team grow stronger while you are away.",
+      "Deep strategy options for customizing your dino pack.",
+      "A free-to-play adventure with no entry cost."
+    ],
+    "useCases": [
+      {
+        "title": "Casual Gaming",
+        "text": "Perfect for quick sessions during commutes or breaks thanks to the idle progression system."
+      },
+      {
+        "title": "Strategic Planning",
+        "text": "Use your free time to manage your roster, evolve creatures, and plan your next survival moves."
+      },
+      {
+        "title": "Offline Entertainment",
+        "text": "Ideal for playing on the go when you do not have a reliable internet connection."
+      }
+    ],
+    "pros": [
+      "Engaging idle progression system",
+      "Large variety of dinosaurs to evolve",
+      "Works without an internet connection",
+      "Fun, straightforward combat mechanics"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes optional in-app purchases",
+      "Requires Android 7.0 or higher"
+    ],
+    "whatsNew": "The latest update focuses on improving overall game stability and resolving various bugs to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Dino Universe free to play?",
+        "a": "Yes, you can download and play the game for free."
+      },
+      {
+        "q": "Is this app safe to install from ApkNest?",
+        "a": "We provide the original, unmodified APK files directly, ensuring you get the authentic experience provided by the developer."
+      },
+      {
+        "q": "What are the minimum system requirements?",
+        "a": "The game requires a device running Android 7.0 or newer."
+      },
+      {
+        "q": "Does this game support offline play?",
+        "a": "Yes, Dino Universe can be played without an active internet connection."
+      },
+      {
+        "q": "Can I make purchases in the game?",
+        "a": "Yes, the game contains optional in-app purchases to help with your progress."
+      },
+      {
+        "q": "Is this available on all Android devices?",
+        "a": "The game is compatible with most Android devices running version 7.0 and up, regardless of the brand."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "62.1.0",
+    "writtenAt": "2026-12-09T16:13:50.393Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:05.441Z"
+  "fetchedAt": "2026-12-09T12:56:13.975Z"
 }

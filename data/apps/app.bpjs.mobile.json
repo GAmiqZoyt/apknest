@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1071290,
+  "ratings": 1071341,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "5.1.0",
@@ -45,9 +45,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Mobile JKN APK for Android",
+    "metaDescription": "Get the official Mobile JKN APK to easily manage your BPJS Kesehatan membership, check contributions, find healthcare locations, and monitor fitness.",
+    "intro": [
+      "Mobile JKN is a helpful medical application created by BPJS Kesehatan to give users simple and direct access to the National Health Insurance program. It is designed for members who want to manage their healthcare services conveniently right from their Android devices.",
+      "The application stands out by bringing together membership details, contribution payments, clinic locations, and fitness tracking into one easy-to-use platform. With over 100 million installs and a high rating of 4.6, it serves as a reliable digital companion for healthcare administration."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Program and Member Info",
+        "text": "Quickly view complete details about the JKN program and look up your membership data using your JKN card number, NIK, or family card number."
+      },
+      {
+        "title": "Healthcare Location Finder",
+        "text": "Easily search and view a map of nearby medical facilities or branch offices to find where you need to go for care."
+      },
+      {
+        "title": "Billing and Virtual Account",
+        "text": "Check your contribution bills and find your virtual account number conveniently using your NIK."
+      },
+      {
+        "title": "New Member Registration",
+        "text": "Sign up as an independent participant in the Non-Wage Earner category directly through your phone."
+      },
+      {
+        "title": "BUGAR Health Tracking",
+        "text": "Monitor your fitness, physical activity, body measurements, and vital signs by integrating with Google Health Connect."
+      },
+      {
+        "title": "Emergency SOS",
+        "text": "Connect quickly to the 112 emergency service whenever you need urgent medical assistance."
+      }
+    ],
+    "benefits": [
+      "Access your BPJS Kesehatan information anytime and anywhere.",
+      "Easily check your contribution status and bills without visiting an office.",
+      "Locate nearby healthcare providers using built-in map support.",
+      "Keep track of your daily fitness activities and health vitals in one place."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Membership and Bills",
+        "text": "Use the app to verify your membership data and check if you have any pending contribution payments before visiting a clinic."
+      },
+      {
+        "title": "Finding Nearby Clinics",
+        "text": "Open the location finder to locate the nearest approved health facility or BPJS Kesehatan branch office when you need medical attention."
+      },
+      {
+        "title": "Monitoring Personal Health",
+        "text": "Track your daily steps, heart rate, blood pressure, and other vital signs using the integrated health monitoring features."
+      }
+    ],
+    "pros": [
+      "Official application developed directly by BPJS Kesehatan",
+      "Contains no advertisements and has no in-app purchases",
+      "High user rating supported by millions of reviews",
+      "Comprehensive tools for membership management and health tracking"
+    ],
+    "cons": [
+      "Requires Android 10 or higher, which may not support older devices",
+      "Internet connection is required to access account data and maps"
+    ],
+    "whatsNew": "The latest version 5.1.0 introduces the Prolanis Report, doctor contact options, and general bug fixes for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Mobile JKN free to use?",
+        "a": "Yes, the app is completely free to download and use, with no hidden costs or in-app purchases."
+      },
+      {
+        "q": "Is this app safe and official?",
+        "a": "Yes, it is the official application developed by BPJS Kesehatan for managing your national health insurance."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android version 10 or higher to run properly."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "How can I contact support if I have issues?",
+        "a": "You can reach the BPJS Kesehatan information center by calling 165 or visiting their official website."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.1.0",
+    "writtenAt": "2026-12-09T13:46:09.042Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:38:19.120Z"
+  "fetchedAt": "2026-12-09T13:00:12.037Z"
 }

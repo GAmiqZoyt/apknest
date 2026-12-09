@@ -26,7 +26,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 68961,
+  "ratings": 68978,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "2.0.4-ForGoogleAndroidDevices",
@@ -47,11 +47,104 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/downloader-by-aftvnews-app/com.esaba.downloader",
+    "checkedAt": "2026-12-09T12:56:30.407Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Downloader by AFTVnews APK Download",
+    "metaDescription": "Download files and APKs easily on your Android TV, phone, or tablet with Downloader by AFTVnews. Fast, reliable, and user-friendly file management.",
+    "intro": [
+      "Downloader by AFTVnews is a versatile utility tool designed to help you quickly pull files from the internet onto your Android devices. Whether you are using an Android phone, tablet, or a streaming device like Google TV or Android TV, this app simplifies the process of grabbing files directly via a web address or specific short code.",
+      "This application is built for users who want a streamlined way to manage their downloads without complex setups. It acts as a bridge between the vast web and your local device storage, providing a clean interface to locate, save, and manage your downloaded content."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Direct URL Downloads",
+        "text": "Simply type in the direct web address of a file to initiate a download to your device."
+      },
+      {
+        "title": "Short Code Support",
+        "text": "The app allows you to use specific short codes to instantly access and download your desired files."
+      },
+      {
+        "title": "Built-in Web Browser",
+        "text": "Browse the internet directly within the app to find and download files from websites you frequent."
+      },
+      {
+        "title": "Integrated File Manager",
+        "text": "Once your download finishes, use the built-in file manager to open, install, or remove files."
+      },
+      {
+        "title": "Favorites Management",
+        "text": "Save your most visited websites or download pages to your Favorites list for quick one-tap access later."
+      },
+      {
+        "title": "Broad Device Compatibility",
+        "text": "Optimized to function smoothly across smartphones, tablets, and various Android-powered TV systems."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for complex file transfer workarounds.",
+      "Saves time by letting you bookmark frequently used download links.",
+      "Provides a simple, centralized way to install downloaded APK files.",
+      "Works perfectly with remotes on Android TV platforms.",
+      "Keeps your device storage tidy with easy deletion options."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming Device Setup",
+        "text": "Use the app on your Android TV or Fire TV to quickly pull in external applications not found in the primary app store."
+      },
+      {
+        "title": "Mobile File Management",
+        "text": "Easily download document or media files on your smartphone by entering their direct web links."
+      },
+      {
+        "title": "Quick Access Downloads",
+        "text": "Save links to your most used websites in the Favorites section to avoid retyping long URLs every time."
+      }
+    ],
+    "pros": [
+      "Extremely simple and intuitive interface",
+      "Works exceptionally well with TV remotes",
+      "Lightweight and does not slow down system performance",
+      "Free to use"
+    ],
+    "cons": [
+      "Contains advertisements within the application",
+      "Includes in-app purchase options"
+    ],
+    "whatsNew": "The latest version fixed a bug that prevented some files from downloading correctly when using MediaFire.",
+    "faqs": [
+      {
+        "q": "Is Downloader by AFTVnews free?",
+        "a": "Yes, the app is free to download and use, though it does contain advertisements."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, it is fully compatible with Android TV and Google TV devices."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Downloader by AFTVnews is a well-established utility that safely handles file transfers for millions of users."
+      },
+      {
+        "q": "Can I install APK files with this app?",
+        "a": "Yes, the integrated file manager allows you to select downloaded APK files and install them directly."
+      },
+      {
+        "q": "Does it require special permissions?",
+        "a": "Like any file management tool, it will require permission to access your device storage to save and manage files."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.4-ForGoogleAndroidDevices",
+    "writtenAt": "2026-12-09T15:24:04.963Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:09.934Z"
+  "fetchedAt": "2026-12-09T12:56:29.970Z"
 }

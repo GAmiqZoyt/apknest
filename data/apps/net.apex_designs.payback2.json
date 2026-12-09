@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 2292073,
+  "ratings": 2292236,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.106.18",
+  "version": "2.106.19",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 10, 2014",
   "updated": "2026-12-08",
-  "recentChanges": "• Added chat report button\n• Now resizes properly on foldables and in split-screen\n• New options: effects volume, and a compact weapon selector\n• Google Play Games Sidekick support\n• Now requires Android 7.0 or later\n• Bug fixes",
+  "recentChanges": "• The chat settings tab now lists players you&#39;ve seen recently, so you can block or report someone who never chats\n• Chat and multiplayer robustness improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=net.apex_designs.payback2&hl=en&gl=us",
   "privacyPolicy": "http://www.apex-designs.net/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "2.106.19",
+      "date": "2026-12-08",
+      "changes": "• The chat settings tab now lists players you&#39;ve seen recently, so you can block or report someone who never chats\n• Chat and multiplayer robustness improvements"
+    },
     {
       "version": "2.106.18",
       "date": "2026-11-16",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:40:23.956Z"
+  "fetchedAt": "2026-12-09T13:02:15.664Z"
 }

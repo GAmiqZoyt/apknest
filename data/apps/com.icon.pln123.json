@@ -48,8 +48,104 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PLN Mobile APK: Manage Electricity Services Easily",
+    "metaDescription": "Download the official PLN Mobile APK to handle electricity payments, report outages, and request new installations directly from your Android device.",
+    "intro": [
+      "PLN Mobile is the official application developed by P L N to help customers in Indonesia manage their electricity services conveniently. Designed for all users, it simplifies essential tasks like paying bills and tracking power usage directly from your phone.",
+      "What makes this app stand out is its comprehensive approach to electricity management. Instead of visiting a physical branch, you can handle almost every service aspect digitally, including reporting technical issues and requesting new installations or power upgrades."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Payments",
+        "text": "Purchase electricity tokens and pay your monthly bills directly within the app using digital wallets, credit cards, or bank transfers."
+      },
+      {
+        "title": "Self-Service Metering",
+        "text": "The SwaCAM feature allows you to record your own electricity usage, providing more control over your billing process without waiting for an officer."
+      },
+      {
+        "title": "Complaint Management",
+        "text": "Report power outages or technical issues instantly. The app connects you to local technicians and sends notifications about the status of your reports."
+      },
+      {
+        "title": "Service Applications",
+        "text": "Request new electricity installations or apply for power increases for your home or office through a simplified digital form."
+      },
+      {
+        "title": "Additional Services",
+        "text": "The app offers access to other services, including internet installation via ICONNET, electrical repairs, and charging location support for electric vehicles."
+      },
+      {
+        "title": "Personalized Dashboard",
+        "text": "The latest version features a modern interface that lets you personalize your main page with relevant electrical information."
+      }
+    ],
+    "benefits": [
+      "Save time by managing electricity needs from home.",
+      "Receive automatic updates on local power outages.",
+      "Access exclusive and affordable token options.",
+      "Monitor your electricity consumption history easily.",
+      "Direct communication with technical support teams."
+    ],
+    "useCases": [
+      {
+        "title": "Emergency Outages",
+        "text": "If your power goes out, use the app to report the issue immediately and track when the technical team will arrive to fix it."
+      },
+      {
+        "title": "Monthly Bill Payments",
+        "text": "Avoid late fees by paying your electricity bills or buying tokens whenever you need them using your preferred digital payment method."
+      },
+      {
+        "title": "Home Upgrades",
+        "text": "Use the application to easily apply for a power increase if you have installed new appliances that require more electricity capacity."
+      }
+    ],
+    "pros": [
+      "Free to download and use",
+      "No in-app purchases or subscription fees",
+      "Official app from the service provider",
+      "Modern and user-friendly interface",
+      "Ad-free experience"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Some features may be location-dependent",
+      "Requires an internet connection to function"
+    ],
+    "whatsNew": "The latest update brings a modern, easier-to-navigate interface, improved reporting status updates, and better support for electric vehicle charging locations.",
+    "faqs": [
+      {
+        "q": "Is the PLN Mobile app free?",
+        "a": "Yes, the app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official application provided by PT PLN (Persero), ensuring your data and transactions are handled securely."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "You need an Android device running version 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Can I use this app outside of Indonesia?",
+        "a": "The services provided by this app are specifically tailored for PLN electricity customers in Indonesia."
+      },
+      {
+        "q": "Does the app support Android TV?",
+        "a": "The app is optimized primarily for mobile phones, so usage on Android TV is not officially supported."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "8.1.3",
+    "writtenAt": "2026-12-09T15:26:11.710Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:49:37.103Z"

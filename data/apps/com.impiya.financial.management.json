@@ -22,11 +22,11 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 9353,
+  "ratings": 9374,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.2.5",
-  "androidVersion": "5.0",
+  "version": "1.2.6",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.impiya.financial.management&hl=en&gl=us",
   "privacyPolicy": "https://impiya.com/zm/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.6",
+      "date": "2026-11-27",
+      "changes": ""
+    },
     {
       "version": "1.2.5",
       "date": "2026-11-27",
@@ -49,5 +54,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:44:39.367Z"
+  "fetchedAt": "2026-12-09T13:14:31.438Z"
 }

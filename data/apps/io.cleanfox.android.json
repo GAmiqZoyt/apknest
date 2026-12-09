@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/ZIXrRsNh0f4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 341099,
+  "ratings": 341320,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.30.37-1203",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Cleanfox: Spam & Email Cleaner APK for Android",
+    "metaDescription": "Organize your inbox and remove unwanted subscriptions easily with Cleanfox. Download the original Cleanfox email cleaner APK for free today.",
+    "intro": [
+      "Cleanfox is a productivity application designed to help users declutter their email accounts by identifying and removing unwanted newsletters. It is perfect for anyone feeling overwhelmed by spam or an overcrowded inbox who wants a simpler way to organize their messages.",
+      "What sets this app apart is its completely free nature and its focus on privacy. With no advertisements and no restricted features, it provides a straightforward, user-friendly interface that lets you manage multiple email accounts in one central location."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Email Subscription Management",
+        "text": "View all your newsletters in one list and choose which ones to keep and which to unsubscribe from permanently."
+      },
+      {
+        "title": "Swipe Controls",
+        "text": "Efficiently sort through your emails using simple gestures: swipe left to unsubscribe or delete, and swipe right to keep."
+      },
+      {
+        "title": "Universal Provider Support",
+        "text": "The app works with all major email services including Gmail, Outlook, Yahoo, Hotmail, AOL, and iCloud."
+      },
+      {
+        "title": "Automatic Organization",
+        "text": "The built-in system automatically groups your newsletters, making it easy to spot and remove junk mail."
+      },
+      {
+        "title": "Storage Optimization",
+        "text": "Easily delete thousands of old messages to free up storage space in your email account."
+      },
+      {
+        "title": "Undo Functionality",
+        "text": "If you accidentally delete a message, you can use the undo button to recover it instantly."
+      }
+    ],
+    "benefits": [
+      "Quickly clean your entire inbox in just a few minutes.",
+      "Get rid of annoying spam and unwanted newsletters.",
+      "Free up valuable storage space in your mailbox.",
+      "Manage multiple email accounts from a single app interface.",
+      "Save time by automating your email organization tasks."
+    ],
+    "useCases": [
+      {
+        "title": "Clearing Outdated Newsletters",
+        "text": "Use the app to scan for newsletters you no longer read and unsubscribe from them in bulk."
+      },
+      {
+        "title": "Managing Professional Emails",
+        "text": "Keep your work email tidy by filtering out junk and keeping only essential correspondence."
+      },
+      {
+        "title": "Device Storage Cleanup",
+        "text": "If your email app is taking up too much storage, use Cleanfox to delete thousands of old, unnecessary emails."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements.",
+      "Intuitive swipe-based interface.",
+      "Supports all major email providers.",
+      "Follows strict European privacy and GDPR standards."
+    ],
+    "cons": [
+      "Requires access to your email account to function.",
+      "Not intended for encrypted or highly specialized private email servers."
+    ],
+    "whatsNew": "The latest update includes an improved statistics section that provides more detailed insights into your cleaning progress and the storage space recovered.",
+    "faqs": [
+      {
+        "q": "Is Cleanfox really free?",
+        "a": "Yes, the app is 100% free with no ads or hidden charges for features."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Cleanfox follows strict European privacy standards and is GDPR compliant; it does not read or sell your personal emails."
+      },
+      {
+        "q": "Can I use this with my Gmail account?",
+        "a": "Yes, it supports Gmail along with Outlook, Yahoo, Hotmail, AOL, and other standard email providers."
+      },
+      {
+        "q": "Does it work if I have multiple accounts?",
+        "a": "Yes, you can connect and manage multiple email accounts within the app."
+      },
+      {
+        "q": "What happens if I delete an email by mistake?",
+        "a": "The app includes an undo button that allows you to instantly recover any emails you may have accidentally removed."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.30.37-1203",
+    "writtenAt": "2026-12-09T15:50:23.400Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:47:50.706Z"
+  "fetchedAt": "2026-12-09T13:16:10.452Z"
 }

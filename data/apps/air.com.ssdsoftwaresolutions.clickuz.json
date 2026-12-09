@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 783055,
+  "ratings": 783667,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "Varies with device",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Click SuperApp APK - Fast Financial Payments",
+    "metaDescription": "Manage your UZCARD and HUMO finances effortlessly. Download the official Click SuperApp APK to handle transfers, utility bills, and payments in one place.",
+    "intro": [
+      "Click SuperApp is a comprehensive digital finance tool designed to help users in Uzbekistan manage their money, bank cards, and daily payments. It serves as a personal mobile wallet that connects directly to UZCARD and HUMO cards for secure, real-time financial control.",
+      "This application simplifies your daily routine by combining money transfers, utility bill management, and retail payments into one interface. Whether you need to pay for services, check your balances, or handle contactless payments at stores, the app provides a centralized platform for all your banking needs."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Card Management",
+        "text": "Link your UZCARD and HUMO cards to view transaction history, check balances, and perform transfers between accounts or to other users."
+      },
+      {
+        "title": "Versatile Payments",
+        "text": "Pay for utilities, internet, taxes, transportation, and online shopping services directly through the app interface."
+      },
+      {
+        "title": "Contactless Options",
+        "text": "Utilize Humo Pay for NFC-based phone payments at retail terminals and Click Pass for quick cashier transactions via QR codes."
+      },
+      {
+        "title": "Automated Billing",
+        "text": "Set up scheduled or event-based auto-payments for gas and other recurring bills to ensure you never miss a due date."
+      },
+      {
+        "title": "Virtual Banking",
+        "text": "Open virtual Visa cards, top them up using your local cards, and manage a digital Click Wallet for funds without visiting a bank branch."
+      },
+      {
+        "title": "Flexible Connectivity",
+        "text": "Manage your finances regardless of connection status, as the app supports both internet-based transactions and offline USSD requests."
+      }
+    ],
+    "benefits": [
+      "Perform money transfers with zero fees during your first month of use.",
+      "Access your account details and payment options via customizable home screen widgets.",
+      "Simplify loan repayments across a wide network of major local banks.",
+      "Request funds from friends easily if you happen to run out of balance.",
+      "Track your spending habits with clear graphical financial reports."
+    ],
+    "useCases": [
+      {
+        "title": "Monthly Utility Payments",
+        "text": "Configure automatic payments for gas and electricity so your bills are settled automatically every month without manual input."
+      },
+      {
+        "title": "Shopping at Retailers",
+        "text": "Skip carrying physical cards by using your phone to pay via NFC terminals or by scanning QR codes at local shops."
+      },
+      {
+        "title": "Sending Money",
+        "text": "Transfer funds to family or friends instantly using their phone number or card details."
+      }
+    ],
+    "pros": [
+      "Supports both online and offline (USSD) operations.",
+      "Wide range of supported banks for loan repayments.",
+      "Clean interface with customizable widgets.",
+      "No fees for card-to-card transfers during the first month."
+    ],
+    "cons": [
+      "Some features rely on specific local card types like UZCARD or HUMO.",
+      "Regional availability is focused primarily on the Uzbekistan financial market."
+    ],
+    "whatsNew": "New users now receive fee-free transfers for their first month. Additionally, you can now enable automatic gas bill payments to avoid debt.",
+    "faqs": [
+      {
+        "q": "Is Click SuperApp free to use?",
+        "a": "Yes, the application is free to download and use for managing your payments and cards."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Click SuperApp is a legitimate financial tool developed by Click JSC for managing UZCARD and HUMO accounts."
+      },
+      {
+        "q": "Can I use this app without an internet connection?",
+        "a": "Yes, the app supports USSD requests, allowing you to perform essential financial tasks even without an active data connection."
+      },
+      {
+        "q": "Does it support international cards?",
+        "a": "The app allows you to open and manage virtual Visa cards, though primary local card support is centered on UZCARD and HUMO."
+      },
+      {
+        "q": "Can I pay my utility bills through the app?",
+        "a": "Yes, the app supports payments for a wide variety of services including gas, electricity, internet, and taxes."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-09T15:31:57.862Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:10.358Z"
+  "fetchedAt": "2026-12-09T13:13:28.703Z"
 }

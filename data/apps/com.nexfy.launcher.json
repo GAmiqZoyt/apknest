@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.3.3",
+  "version": "1.3.6",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 26, 2026",
-  "updated": "2026-11-22",
-  "recentChanges": "- Version 1.3.3 is live!\n- [NEW] Added show/hide toggles for top bar icons.\n- [NEW] Added a Launcher Settings shortcut in All Apps when the Settings icon is hidden.\n- Fixed visibility/focus behavior for the search, connection, and weather icons.\n- Made football detail screen improvements.\n- Enabled switching to HDMI inputs in the Inputs list.",
+  "updated": "2026-12-07",
+  "recentChanges": "- Version 1.3.6 is live!\n- [NEW] Basketball: Added NBA and Euroleague widgets with schedules, standings, and match details.\n- Updated football match details with VAR decisions, and refreshed Next Goal and league predictions.\n- [NEW] Football: Added Who Will Win and Next Goal widgets.\n- [NEW] Added IGDB game wallpapers, selectable by game category and image type.\n- [NEW] Added a Licenses section.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nexfy.launcher&hl=en&gl=us",
   "privacyPolicy": "https://docs.google.com/document/d/1qNE4jPXXUUN2Mj_97Km5nSHRJwen6eObO2YR9Qw2yr0/edit?usp=sharing",
   "versionHistory": [
+    {
+      "version": "1.3.6",
+      "date": "2026-12-07",
+      "changes": "- Version 1.3.6 is live!\n- [NEW] Basketball: Added NBA and Euroleague widgets with schedules, standings, and match details.\n- Updated football match details with VAR decisions, and refreshed Next Goal and league predictions.\n- [NEW] Football: Added Who Will Win and Next Goal widgets.\n- [NEW] Added IGDB game wallpapers, selectable by game category and image type.\n- [NEW] Added a Licenses section."
+    },
     {
       "version": "1.3.3",
       "date": "2026-11-22",
@@ -46,11 +51,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/nexfy-launcher-for-android-tv/com.nexfy.launcher",
+    "checkedAt": "2026-12-09T12:57:07.025Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:35:27.390Z"
+  "fetchedAt": "2026-12-09T12:57:06.630Z"
 }

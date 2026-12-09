@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 1442596,
+  "ratings": 1442522,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.2.6",
+  "version": "3.2.7",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 5, 2010",
   "updated": "2026-12-04",
-  "recentChanges": "Thanks for using Yahoo Weather! This update includes bug fixes and performance improvements.",
+  "recentChanges": "Share the weather\nWeekend plans? Morning run? Send the forecast to the group chat. Pick the Today or 5 day card and send it in Messages, WhatsApp and more. Your card looks great in the chat and shows the forecast at a glance. One tap opens the full forecast in Yahoo Weather.\n\nShare severe weather alerts\nWhen an alert affects people you care about, open it and tap the share button to send it their way.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.weather&hl=en&gl=us",
   "privacyPolicy": "https://privacy.yahoo.com/",
   "versionHistory": [
+    {
+      "version": "3.2.7",
+      "date": "2026-12-04",
+      "changes": "Share the weather\nWeekend plans? Morning run? Send the forecast to the group chat. Pick the Today or 5 day card and send it in Messages, WhatsApp and more. Your card looks great in the chat and shows the forecast at a glance. One tap opens the full forecast in Yahoo Weather.\n\nShare severe weather alerts\nWhen an alert affects people you care about, open it and tap the share button to send it their way."
+    },
     {
       "version": "3.2.6",
       "date": "2026-12-04",
@@ -48,9 +53,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yahoo Weather: Forecast & Maps APK Download",
+    "metaDescription": "Download Yahoo Weather APK for reliable hourly and 10-day forecasts, live radar maps, and severe weather alerts. Get accurate local updates today.",
+    "intro": [
+      "Yahoo Weather provides users with reliable and detailed meteorological data to help plan their daily lives. It is designed for anyone needing accurate temperature, precipitation, and severe weather updates directly on their Android device.",
+      "The app distinguishes itself by pairing essential climate information with beautiful photography that reflects your current local conditions. It offers a clean, easy-to-use interface that makes tracking global weather patterns across multiple cities simple and efficient."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Forecasts",
+        "text": "Access precise hourly, 5-day, and 10-day forecasts to stay prepared for changing conditions throughout the week."
+      },
+      {
+        "title": "Live Radar and Maps",
+        "text": "Monitor rain and storm movements in real-time using interactive radar maps that provide global coverage."
+      },
+      {
+        "title": "Health and Air Quality",
+        "text": "Keep tabs on local air quality, UV index levels, pollen counts, and humidity to help manage your health and comfort."
+      },
+      {
+        "title": "Severe Weather Alerts",
+        "text": "Receive important notifications regarding heatwaves, storms, and other significant weather events to keep your family safe."
+      },
+      {
+        "title": "Multi-City Tracking",
+        "text": "Add up to 20 different locations to your dashboard and easily swipe between them to check forecasts for hometowns or travel destinations."
+      },
+      {
+        "title": "RealFeel Technology",
+        "text": "Understand how the weather actually feels outside by accounting for wind and humidity levels in your daily planning."
+      }
+    ],
+    "benefits": [
+      "Plan your day with minute-by-minute precipitation tracking.",
+      "Stay informed about travel disruptions by checking airport weather.",
+      "Enjoy a visually appealing experience with location-based photography.",
+      "Easily share weather forecasts and alerts with friends and family.",
+      "Track lunar cycles with moon phase and rise/set information."
+    ],
+    "useCases": [
+      {
+        "title": "Planning Outdoor Activities",
+        "text": "Use the 10-day forecast and rain tracking to decide the best time for a weekend run or a backyard barbecue."
+      },
+      {
+        "title": "Managing Health Concerns",
+        "text": "Check pollen and air quality readings before heading outdoors if you suffer from allergies or sensitivities."
+      },
+      {
+        "title": "Travel Coordination",
+        "text": "Monitor weather conditions at your destination or flight hubs to better prepare for your upcoming trips."
+      }
+    ],
+    "pros": [
+      "Extremely detailed weather data and maps.",
+      "Very clean and modern user interface.",
+      "Easy to manage multiple locations.",
+      "Helpful health-related insights like UV and pollen counts."
+    ],
+    "cons": [
+      "Includes advertisements within the interface.",
+      "Requires Android 10 or higher for installation."
+    ],
+    "whatsNew": "You can now share current forecasts and severe weather alerts directly with friends and family through various messaging apps.",
+    "faqs": [
+      {
+        "q": "Is Yahoo Weather free to use?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is an original application provided by Yahoo."
+      },
+      {
+        "q": "Does this app include in-app purchases?",
+        "a": "No, there are no in-app purchases available in this app."
+      },
+      {
+        "q": "Can I track multiple cities?",
+        "a": "Yes, you can add up to 20 different cities to your dashboard."
+      },
+      {
+        "q": "Does it show the weather for the whole world?",
+        "a": "Yes, the app provides global radar coverage and forecasts for cities worldwide."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.2.7",
+    "writtenAt": "2026-12-09T15:26:34.459Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:48.611Z"
+  "fetchedAt": "2026-12-09T13:15:38.181Z"
 }

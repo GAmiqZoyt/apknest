@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "e-Nabız APK Download for Secure Personal Health Tracking",
+    "metaDescription": "Access your medical records, test results, and health history safely with e-Nabız. Download the official app to manage your personal health information.",
+    "intro": [
+      "e-Nabız is the official personal health system developed by the Turkish Ministry of Health. It provides a centralized digital space where citizens can view their health data gathered from various medical facilities directly from their mobile devices.",
+      "The application serves as a comprehensive bridge between patients and healthcare providers. By gathering information electronically, it allows users to keep a digital record of their medical journey, including appointments, treatments, and diagnostics, all in one secure location."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Health History",
+        "text": "Access your past diagnoses, hospital visits, and treatments stored systematically."
+      },
+      {
+        "title": "Test Result Management",
+        "text": "View your laboratory reports and test results as soon as they are uploaded by the health institution."
+      },
+      {
+        "title": "Medical Imaging Archive",
+        "text": "Review medical images and scans taken during your visits to healthcare centers."
+      },
+      {
+        "title": "Prescription and Medication Tracking",
+        "text": "Keep track of the medicines prescribed to you and monitor your vaccination schedule."
+      },
+      {
+        "title": "Allergy Monitoring",
+        "text": "Identify and view detected allergies directly within your health profile."
+      },
+      {
+        "title": "Athlete Health Documentation",
+        "text": "Apply for athlete health status certificates directly through the app interface."
+      }
+    ],
+    "benefits": [
+      "Securely access your personal health data anytime.",
+      "Keep a reliable record of your medical tests and imaging.",
+      "Conveniently manage your vaccination and allergy records.",
+      "Share authorized data with your healthcare providers easily.",
+      "Streamlined process for athlete health documentation."
+    ],
+    "useCases": [
+      {
+        "title": "Reviewing Lab Results",
+        "text": "Check your latest blood or diagnostic test results without needing to return to the hospital."
+      },
+      {
+        "title": "Doctor Consultations",
+        "text": "Provide your doctor with quick access to your medical history and past treatments for more accurate care."
+      },
+      {
+        "title": "Documenting Athlete Status",
+        "text": "Submit applications for your sports health certificates efficiently through the digital system."
+      }
+    ],
+    "pros": [
+      "Official government-backed application",
+      "Completely free to use with no advertisements",
+      "Centralizes medical data from multiple sources",
+      "Supports secure login via e-Government"
+    ],
+    "cons": [
+      "Requires initial setup via the e-Nabız website",
+      "Dependent on data entry from healthcare providers",
+      "Requires Android 8.0 or higher"
+    ],
+    "whatsNew": "The latest update introduces a new application area for athlete health status certificates and includes various performance improvements and bug fixes.",
+    "faqs": [
+      {
+        "q": "Is e-Nabız free to use?",
+        "a": "Yes, e-Nabız is a free official service provided by the Turkish Ministry of Health."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, the app is the official system of the Ministry of Health and utilizes secure e-Government login protocols."
+      },
+      {
+        "q": "Do I need an e-Government account?",
+        "a": "Yes, you must first activate your account through the official e-Nabız website using your e-Government credentials."
+      },
+      {
+        "q": "Can I use this on any phone?",
+        "a": "The application requires Android 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Are there any hidden costs or in-app purchases?",
+        "a": "No, the app does not contain any in-app purchases, ads, or hidden costs."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.1.0",
+    "writtenAt": "2026-12-09T15:17:38.992Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:52:09.263Z"

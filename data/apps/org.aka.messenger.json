@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 130196,
+  "ratings": 130267,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.8.5",
@@ -44,9 +44,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download aka APK for Android - Free Messaging App",
+    "metaDescription": "Stay connected worldwide with aka. Enjoy free video calls, secret encrypted chats, and unlimited cloud storage on Android.",
+    "intro": [
+      "aka is a free communication app built for users who want a simple, secure, and fast way to connect with people globally. It lets you send messages and make voice or video calls to your contacts without any complicated setup.",
+      "The app makes managing your conversations easy by automatically organizing chats into distinct tabs on the main screen. It also provides private encrypted messaging options and unlimited cloud space so you can access your personal files from any device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Voice and Video Calls",
+        "text": "Reach out to your friends anytime with direct high-quality audio and video calling."
+      },
+      {
+        "title": "Organized Chat Tabs",
+        "text": "Easily navigate through your conversations using bottom tabs that sort chats by category."
+      },
+      {
+        "title": "Encrypted Secret Chats",
+        "text": "Keep sensitive messages confidential using secret chat rooms backed by three strong encryption methods."
+      },
+      {
+        "title": "Unlimited Cloud Storage",
+        "text": "Store your documents and personal media in a free cloud space accessible from any device."
+      },
+      {
+        "title": "Multi-Device Sync",
+        "text": "Keep your conversations synchronized so you can seamlessly pick up where you left off."
+      },
+      {
+        "title": "Fast Sign-Up",
+        "text": "Get started quickly with a streamlined registration process that takes under a minute."
+      }
+    ],
+    "benefits": [
+      "Connect with friends around the world without subscription fees or ads.",
+      "Keep your main screen neat with automatic chat filtering.",
+      "Store as many files as you need without taking up local phone memory.",
+      "Protect sensitive personal discussions with advanced security settings.",
+      "Easily retrieve shared files whenever you switch devices."
+    ],
+    "useCases": [
+      {
+        "title": "International Calling",
+        "text": "Use video and audio calling to talk with friends and relatives living in different countries."
+      },
+      {
+        "title": "Personal File Backup",
+        "text": "Upload important photos and documents to your personal cloud so you can access them anywhere."
+      },
+      {
+        "title": "Private Conversations",
+        "text": "Start a secret chat when sharing confidential details that require an extra layer of privacy."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or in-app purchases.",
+      "Includes free unlimited online storage for your files.",
+      "Features triple encryption for high-security secret chats.",
+      "Offers clear chat organization via bottom navigation tabs."
+    ],
+    "cons": [
+      "Requires an operating system of Android 7.0 or higher.",
+      "May require a short time to explore all privacy and sorting options."
+    ],
+    "whatsNew": "Updated the core platform components to Telegram version 13.2.2.",
+    "faqs": [
+      {
+        "q": "Is aka free to download and use?",
+        "a": "Yes, aka is entirely free. It contains no advertisements and offers no in-app purchases."
+      },
+      {
+        "q": "Is aka secure for private chatting?",
+        "a": "Yes, it offers a secret chat feature that utilizes three standard-setting encryption methods to protect your privacy."
+      },
+      {
+        "q": "What Android version do I need to run aka?",
+        "a": "Your device must be running Android 7.0 or a newer version."
+      },
+      {
+        "q": "Does aka offer file storage?",
+        "a": "Yes, the app provides free unlimited cloud storage so you can access your uploaded files from any location or device."
+      },
+      {
+        "q": "How fast is the setup process?",
+        "a": "You can create your account and begin messaging in less than one minute."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "1.8.5",
+    "writtenAt": "2026-12-09T16:36:26.141Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:14.587Z"
+  "fetchedAt": "2026-12-09T13:13:31.015Z"
 }

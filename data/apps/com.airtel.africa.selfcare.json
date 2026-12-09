@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My Airtel APK Download for Android",
+    "metaDescription": "Manage your Airtel services easily with My Airtel. Handle recharges, bill payments, and money transfers directly from your Android device.",
+    "intro": [
+      "My Airtel is an official lifestyle application developed by Airtel Africa designed to help users manage their mobile services with ease. It serves as a central hub for subscribers to handle their account activities directly from their smartphones.",
+      "This application stands out by consolidating essential tasks like airtime top-ups, utility bill payments, and financial transactions into one clean interface. It is built for simplicity, ensuring users can take care of their daily service needs without needing to visit a physical store."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Mobile Recharge",
+        "text": "Quickly add airtime to your mobile number whenever you need to stay connected."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Easily pay your utility bills and other recurring charges directly through the app."
+      },
+      {
+        "title": "Bank Transfers",
+        "text": "Manage your finances by performing secure money transfers between accounts."
+      },
+      {
+        "title": "Wallet Services",
+        "text": "Access your digital wallet features to handle mobile money transactions efficiently."
+      },
+      {
+        "title": "Account Management",
+        "text": "Keep track of your usage and account balance in real-time."
+      }
+    ],
+    "benefits": [
+      "Manage all your Airtel services in one place.",
+      "Save time by avoiding physical payment queues.",
+      "Perform financial transactions securely from home.",
+      "Access your account details 24/7.",
+      "Enjoy a clean, ad-free user experience."
+    ],
+    "useCases": [
+      {
+        "title": "Instant Top-Ups",
+        "text": "Use the app to reload your phone balance instantly when you are running low on airtime."
+      },
+      {
+        "title": "Monthly Utilities",
+        "text": "Use the platform to settle your monthly household bills without leaving the comfort of your home."
+      },
+      {
+        "title": "Sending Funds",
+        "text": "Transfer money to friends or family using the integrated banking and wallet features."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs",
+      "No advertisements to disrupt your workflow",
+      "Simple and intuitive user interface",
+      "Reliable management of account balances"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to function",
+      "Limited to users within Airtel Africa service regions"
+    ],
+    "whatsNew": "The latest update includes minor bug fixes and general performance improvements to ensure the app runs smoothly.",
+    "faqs": [
+      {
+        "q": "Is My Airtel free to download?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, My Airtel is the official application provided by Airtel Africa."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application does not include any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need Android 8.0 or newer to use this application."
+      },
+      {
+        "q": "Can I make in-app purchases?",
+        "a": "The app does not feature in-app purchases."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.4.30",
+    "writtenAt": "2026-12-09T15:07:37.945Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:51:08.201Z"

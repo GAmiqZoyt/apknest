@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 331999,
+  "ratings": 332022,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "2.4.15.2",
@@ -48,9 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Cleaner - Clean Phone APK for Android",
+    "metaDescription": "Keep your device running smoothly with Cleaner - Clean Phone. Download the official APK to manage your storage and organize files efficiently.",
+    "intro": [
+      "Cleaner - Clean Phone by TarrySoft is a handy utility designed to help Android users maintain their devices. If your phone feels cluttered or you struggle to find specific files, this app offers a straightforward way to keep your storage organized.",
+      "What sets this app apart is its simplicity and focus on user-friendly maintenance. It analyzes your current storage usage and provides helpful recommendations on which files might be safe to remove, making it an excellent choice for anyone looking to declutter without technical stress."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart Storage Analysis",
+        "text": "The app scans your device to identify data taking up unnecessary space."
+      },
+      {
+        "title": "Easy File Management",
+        "text": "Keep all your documents, images, and folders neatly organized in one central place."
+      },
+      {
+        "title": "Automated Cleaning Suggestions",
+        "text": "Get clear recommendations on which files you can delete to reclaim storage capacity."
+      },
+      {
+        "title": "Accessibility Integration",
+        "text": "Uses the AccessibilityService API to assist with the device cleaning process."
+      },
+      {
+        "title": "User-Friendly Interface",
+        "text": "Designed with a clean layout that makes navigating tools and settings simple for everyone."
+      }
+    ],
+    "benefits": [
+      "Free up valuable space on your Android device.",
+      "Easily locate and sort your personal files.",
+      "Remove unnecessary clutter with guided suggestions.",
+      "Streamline your phone's storage management."
+    ],
+    "useCases": [
+      {
+        "title": "Decluttering Large Files",
+        "text": "Use the analysis feature to quickly find and remove bulky files you no longer need."
+      },
+      {
+        "title": "Organizing Downloads",
+        "text": "Use the file manager to sort through your downloads folder and keep your documents accessible."
+      },
+      {
+        "title": "Routine Maintenance",
+        "text": "Run the cleaner regularly to ensure your phone remains organized and avoids storage bottlenecks."
+      }
+    ],
+    "pros": [
+      "Very easy to use for beginners.",
+      "Helpful file organization tools.",
+      "Provides clear recommendations for cleaning.",
+      "Compatible with Android 8.0 and up."
+    ],
+    "cons": [
+      "The app contains advertisements.",
+      "Features include optional in-app purchases."
+    ],
+    "whatsNew": "The latest version includes general improvements and bug fixes for better performance.",
+    "faqs": [
+      {
+        "q": "Is Cleaner - Clean Phone free to use?",
+        "a": "Yes, it is a free app, though it does offer optional in-app purchases."
+      },
+      {
+        "q": "Is it safe to use this app?",
+        "a": "Yes, the app is safe. It does not collect or send your personal device data to third parties when using its cleaning features."
+      },
+      {
+        "q": "Does this work on all Android devices?",
+        "a": "The app requires Android 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Does the app require special permissions?",
+        "a": "It utilizes the AccessibilityService API to help manage device storage effectively."
+      },
+      {
+        "q": "Can I use this for file management?",
+        "a": "Yes, the built-in file manager helps you keep your files categorized and organized."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.4.15.2",
+    "writtenAt": "2026-12-09T15:52:03.543Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:48:04.526Z"
+  "fetchedAt": "2026-12-09T13:16:18.573Z"
 }

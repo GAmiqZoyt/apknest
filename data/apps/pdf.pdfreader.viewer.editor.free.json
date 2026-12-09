@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1266521,
+  "ratings": 1266607,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.1.9",
@@ -48,9 +48,105 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PDF Reader - Easy PDF APK for Android",
+    "metaDescription": "Download PDF Reader - Easy PDF APK to view, edit, convert, and manage documents on Android with helpful AI features.",
+    "intro": [
+      "PDF Reader - Easy PDF is a productivity tool created by QR Code Scanner for Android users who need to handle various document types on their mobile devices. Whether you are dealing with academic notes, office reports, or personal receipts, this application helps you keep your files organized and accessible.",
+      "The app serves as an all-in-one document viewer and editor that automatically detects files stored on your device. It supports formats like PDF, Word, Excel, PPT, and TXT, making it a handy companion for students, professionals, and anyone who regularly reads or edits digital documents."
+    ],
+    "keyFeatures": [
+      {
+        "title": "All-in-One Document Viewer",
+        "text": "Automatically detects and displays PDF, Word, Excel, and PPT files on your device with options for night mode, bookmarks, and continuous scrolling."
+      },
+      {
+        "title": "Smart AI Assistant",
+        "text": "Summarizes long reports, translates content into multiple languages, generates outlines, and reads files aloud on the go."
+      },
+      {
+        "title": "Efficient PDF Editor",
+        "text": "Allows you to edit text and images, fill in forms, sign documents, add annotations, and highlight key sections with vibrant colors."
+      },
+      {
+        "title": "Powerful Converter and Scanner",
+        "text": "Converts images, Word files, and scanned documents to PDF format, or turns PDFs into images and Word files."
+      },
+      {
+        "title": "Full-Featured Manager",
+        "text": "Lets you merge, split, password-protect, rename, and print your documents directly from your device."
+      },
+      {
+        "title": "Offline Search",
+        "text": "Search through entire documents for specific text without needing an active internet connection."
+      }
+    ],
+    "benefits": [
+      "Quickly find and organize all office and PDF files in one place.",
+      "Save time by having an AI assistant summarize and translate documents for you.",
+      "Sign and fill out important forms directly from your phone.",
+      "Convert physical receipts and notes into digital PDFs instantly using your camera.",
+      "Manage large documents easily with a lightweight app size of only 12MB."
+    ],
+    "useCases": [
+      {
+        "title": "Reviewing Business Contracts",
+        "text": "Open business documents, sign forms, fill in necessary details, and highlight important clauses while on the move."
+      },
+      {
+        "title": "Studying Academic Materials",
+        "text": "Read textbooks, bookmark important pages, use night mode for comfortable reading, and let the AI assistant summarize long chapters."
+      },
+      {
+        "title": "Preparing Professional CVs",
+        "text": "Organize your resume, convert document formats as needed, and protect your finalized files with a password."
+      }
+    ],
+    "pros": [
+      "Lightweight app size of only 12MB",
+      "Supports multiple document formats including PDF, Word, Excel, and PPT",
+      "Includes helpful AI tools for summarization and translation",
+      "Allows offline full-text search across documents",
+      "Free to download and use"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes optional in-app purchases",
+      "Requires specific storage permissions on newer Android versions to manage all files"
+    ],
+    "whatsNew": "The latest version brings easier document management, a new Text to PDF creation tool, offline full-text search, and overall performance improvements.",
+    "faqs": [
+      {
+        "q": "Is PDF Reader - Easy PDF free to download?",
+        "a": "Yes, the app is free to download and use, with optional in-app purchases available."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, you can download the original, unmodified APK file safely to your Android device."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Does it require special storage permissions?",
+        "a": "For users on Android 11 and above, the MANAGE_EXTERNAL_STORAGE permission is required to read and edit all files on your device."
+      },
+      {
+        "q": "Can I use the search feature without internet?",
+        "a": "Yes, the full-text offline search lets you look through entire documents without an internet connection."
+      },
+      {
+        "q": "What file formats are supported?",
+        "a": "The app supports PDF, Word, Excel, PPT, and TXT files."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.1.9",
+    "writtenAt": "2026-12-09T13:45:25.254Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T07:40:38.863Z"
+  "fetchedAt": "2026-12-09T13:02:35.152Z"
 }

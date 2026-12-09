@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 1167951,
+  "ratings": 1168181,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "9.20.2",
+  "version": "9.21.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,6 +40,11 @@
   "privacyPolicy": "https://monobank.ua/doc/umovy.html",
   "versionHistory": [
     {
+      "version": "9.21.0",
+      "date": "2026-12-06",
+      "changes": ""
+    },
+    {
       "version": "9.20.2",
       "date": "2026-12-06",
       "changes": ""
@@ -48,9 +53,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "monobank – Modern Digital Bank APK | Free Download",
+    "metaDescription": "Manage your finances entirely from your phone with monobank. Open accounts, pay bills, and handle transfers easily with this secure digital banking app.",
+    "intro": [
+      "monobank is a complete digital banking solution designed for users who want to manage their money entirely through their smartphone. It serves as a full-featured replacement for traditional bank branches, allowing you to handle everything from daily spending and savings to credit management and utility payments directly from your Android device.",
+      "The app distinguishes itself by removing the need to visit physical offices. By using digital verification methods, you can open an account, order physical cards, and manage complex financial tasks like currency exchange, business accounts for entrepreneurs, and government bond investments, all within a clean and user-friendly interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Account Management",
+        "text": "Open your banking account online by verifying your identity with documents and receive a virtual card instantly for immediate use."
+      },
+      {
+        "title": "Comprehensive Bill Payments",
+        "text": "Easily pay for utilities, internet, and mobile recharges, or set up regular payments and settle government fines in just a few taps."
+      },
+      {
+        "title": "Flexible Financing Options",
+        "text": "Access credit limits, apply for installment plans on purchases, and use the Buy in Parts feature for electronics and other goods."
+      },
+      {
+        "title": "Business Banking Tools",
+        "text": "Entrepreneurs can manage business accounts, handle tax reporting, and use integrated tools like software cash registers and digital signatures."
+      },
+      {
+        "title": "Savings and Investment",
+        "text": "Create digital saving pots called Banka, open deposits in various currencies, or invest in government bonds directly through the app."
+      },
+      {
+        "title": "Travel and Security",
+        "text": "Purchase travel and car insurance, buy currency, and set up an eSIM for mobile internet when traveling abroad."
+      }
+    ],
+    "benefits": [
+      "No need to visit physical bank branches.",
+      "Real-time transaction notifications and balance tracking.",
+      "24/7 customer support via popular messaging apps.",
+      "Choice of monthly cashback categories for extra savings.",
+      "Contactless payment support via Google Pay."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Money Management",
+        "text": "Use your virtual or physical card for everyday shopping and track your spending habits categorized by the app."
+      },
+      {
+        "title": "Fundraising and Shared Goals",
+        "text": "Set up a shared savings goal or charity collection and share a link so others can donate or contribute easily."
+      },
+      {
+        "title": "Business Operations",
+        "text": "Sole proprietors can use the app to issue invoices, pay taxes, and manage their business income and expenses."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Clean and intuitive user interface.",
+      "Includes helpful tools for business owners.",
+      "Wide range of financial services in one place."
+    ],
+    "cons": [
+      "Credit limits are subject to bank approval.",
+      "Requires stable internet connection for all features."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is monobank free to use?",
+        "a": "Yes, the app is free to download and use, and opening or maintaining a Black card is free."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "monobank is a product of Universal Bank, which is a member of the Deposit Guarantee Fund and operates under official banking regulations."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for smartphones running Android 8.0 or higher and is not designed for Android TV interfaces."
+      },
+      {
+        "q": "How do I get a physical card?",
+        "a": "After you register and get your virtual card, you can order a physical card to be delivered to you via postal services like Nova Poshta."
+      },
+      {
+        "q": "Can I use this for my business?",
+        "a": "Yes, the app provides specific features for sole proprietors, including tax reporting and digital document signing."
+      },
+      {
+        "q": "What support is available if I have an issue?",
+        "a": "You can reach customer support 24/7 through Telegram, Viber, or WhatsApp directly from the app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "9.21.0",
+    "writtenAt": "2026-12-09T15:27:30.677Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:42:35.160Z"
+  "fetchedAt": "2026-12-09T13:13:11.392Z"
 }

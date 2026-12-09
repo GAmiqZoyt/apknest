@@ -44,8 +44,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "True APK: Official Lifestyle Utility App for Android",
+    "metaDescription": "Manage your True and dtac services easily with the official True app. Check balances, pay bills, and enjoy exclusive rewards all in one place.",
+    "intro": [
+      "True is a comprehensive lifestyle and utility application developed by TRUE CORPORATION specifically for its customers. Designed to consolidate your mobile and home internet management into a single, intuitive interface, it provides a centralized platform for handling your service account needs.",
+      "This application stands out by acting as a hub for both True and dtac users, merging service management with digital convenience. Whether you need to monitor your data usage, pay bills for your family, or access exclusive rewards, the app streamlines these tasks into one easy-to-use digital tool."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Service Management",
+        "text": "Check your service balance, track your internet usage, and view your current billing status with a single login."
+      },
+      {
+        "title": "Easy Bill Payments",
+        "text": "Pay bills for yourself or your family members directly through the app, and update your billing address or language settings as needed."
+      },
+      {
+        "title": "Exclusive Rewards",
+        "text": "Collect True and dtac points to redeem special discounts on various products, services, and 7-Eleven coupons."
+      },
+      {
+        "title": "AI Support Assistant",
+        "text": "Get 24/7 assistance from the intelligent AI assistant, MARI, who is ready to help resolve issues related to your mobile or home internet services."
+      },
+      {
+        "title": "Secure Verification",
+        "text": "The app supports Mobile ID verification, allowing for faster and more secure access to government internet services."
+      },
+      {
+        "title": "Customizable Add-ons",
+        "text": "Tailor your experience by choosing from a variety of add-on services, including gaming, insurance, entertainment, and more."
+      }
+    ],
+    "benefits": [
+      "Manage multiple services in one centralized location.",
+      "Access 24/7 customer support via AI assistant.",
+      "Redeem points for real-world discounts and deals.",
+      "Pay bills for family members effortlessly.",
+      "Receive secure and fast login verification."
+    ],
+    "useCases": [
+      {
+        "title": "Quick Bill Payments",
+        "text": "Quickly pay your home internet or mobile phone bill from your couch without visiting a physical service center."
+      },
+      {
+        "title": "Tracking Usage",
+        "text": "Check how much mobile data you have left before the end of your billing cycle to avoid unexpected overage charges."
+      },
+      {
+        "title": "Shopping Perks",
+        "text": "Use your accumulated points to grab a discounted snack or treat at 7-Eleven while on the go."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Ad-free user experience.",
+      "Combines services for both True and dtac users.",
+      "Helpful AI support is available at any time."
+    ],
+    "cons": [
+      "Requires a stable internet connection for most features.",
+      "Service is primarily optimized for users within the True and dtac network regions."
+    ],
+    "whatsNew": "The latest update improves overall app stability and adds better management tools for bills, addresses, and Mobile ID verification for an all-in-one experience.",
+    "faqs": [
+      {
+        "q": "Is the True app free to download and use?",
+        "a": "Yes, the app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, unmodified application provided by TRUE CORPORATION."
+      },
+      {
+        "q": "Do I need a specific Android version?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the True app does not feature advertisements."
+      },
+      {
+        "q": "Can I use this on a Huawei device?",
+        "a": "As long as your Huawei device runs a compatible version of Android (7.0+), the app should work, provided you have access to the necessary network services."
+      },
+      {
+        "q": "Will this work on an Android TV?",
+        "a": "The app is designed primarily for mobile devices, so it may not be optimized for the Android TV interface."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "11.1102.0",
+    "writtenAt": "2026-12-09T15:40:33.086Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:51:23.299Z"

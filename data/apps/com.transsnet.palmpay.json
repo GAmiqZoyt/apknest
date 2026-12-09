@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/uQY9_oSjf-Y?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 1389699,
+  "ratings": 1389917,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "7.20.0",
+  "version": "7.21.0",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
@@ -40,6 +40,11 @@
   "privacyPolicy": "https://www.palmpay.com/legal/privacyPolicy",
   "versionHistory": [
     {
+      "version": "7.21.0",
+      "date": "2026-12-03",
+      "changes": "- Experience improvement and bug fixes."
+    },
+    {
       "version": "7.20.0",
       "date": "2026-12-03",
       "changes": "- Experience improvement and bug fixes."
@@ -48,9 +53,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download PalmPay APK - Smarter Way to Bank",
+    "metaDescription": "Download PalmPay to manage money, pay bills, buy airtime, and grow savings. A secure and trusted financial app for seamless mobile banking.",
+    "intro": [
+      "PalmPay is a comprehensive mobile banking app designed to simplify your financial life. Whether you need to send money to friends, pay utility bills, or manage your daily expenses, this platform offers a streamlined experience tailored for users who want to handle their banking directly from their Android device.",
+      "What sets PalmPay apart is its commitment to reliability and accessibility. Regulated by the Central Bank of Nigeria and insured by the NDIC, it serves millions of users by combining essential banking services, investment opportunities, and bill payments into one intuitive digital interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Zero-Fee Transfers",
+        "text": "Send money instantly to over 500 different financial institutions without paying any transfer fees."
+      },
+      {
+        "title": "Flexible Savings and Wealth",
+        "text": "Grow your funds with dedicated savings wallets like Cashbox and SmartEarn, which offer competitive annual interest rates."
+      },
+      {
+        "title": "Utility and Airtime Payments",
+        "text": "Recharge your airtime or buy data bundles from all major networks quickly, with options for auto-renewal to stay connected."
+      },
+      {
+        "title": "PalmPay ATM Card",
+        "text": "Obtain a physical ATM card with no maintenance fees that works for online payments, POS terminals, and at ATM machines."
+      },
+      {
+        "title": "Micro-Loans",
+        "text": "Eligible users can access loans ranging from N2000 to N500,000 with flexible repayment terms between 61 days and 6 months."
+      }
+    ],
+    "benefits": [
+      "Manage all your financial transactions from one simple app.",
+      "Protect your hard-earned money with NDIC insurance.",
+      "Save money on fees with free transfers and zero maintenance costs.",
+      "Earn returns on your savings through various investment products.",
+      "Access round-the-clock customer support whenever you need assistance."
+    ],
+    "useCases": [
+      {
+        "title": "Everyday Bill Payments",
+        "text": "Quickly pay for utility bills and top up your mobile phone airtime without leaving your home."
+      },
+      {
+        "title": "Personal Savings",
+        "text": "Use the app to set aside money regularly and earn interest, helping you reach your financial goals faster."
+      },
+      {
+        "title": "Funds Transfers",
+        "text": "Instantly send money to family, friends, or business associates across various banks in Nigeria for free."
+      }
+    ],
+    "pros": [
+      "Easy to set up using just a phone number.",
+      "High level of data encryption and security certifications.",
+      "No in-app purchases or hidden ads.",
+      "Wide support for local mobile networks and banks."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to function.",
+      "Loan services are subject to specific eligibility requirements."
+    ],
+    "whatsNew": "The latest version includes general experience improvements and various bug fixes to ensure smoother performance.",
+    "faqs": [
+      {
+        "q": "Is the PalmPay app free to download and use?",
+        "a": "Yes, PalmPay is a free app, and there are no in-app purchases or subscription costs for using its standard banking features."
+      },
+      {
+        "q": "Is PalmPay safe for my personal data and money?",
+        "a": "Yes, PalmPay is fully licensed and regulated. It uses advanced encryption, is PCI DSS certified, and all deposits are insured by the NDIC."
+      },
+      {
+        "q": "Can I use PalmPay on my Android TV?",
+        "a": "The app is optimized for smartphones and tablets running Android 7.0 or higher, and is not designed for Android TV interfaces."
+      },
+      {
+        "q": "How can I contact customer support?",
+        "a": "You can reach the team 24/7 via the in-app support, the helpline at 018886888, or by emailing support@palmpay.com."
+      },
+      {
+        "q": "Does the app support Huawei devices without Google Play Services?",
+        "a": "The app is provided as an APK and can be installed on Android devices that meet the minimum requirement of Android 7.0."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.21.0",
+    "writtenAt": "2026-12-09T14:58:53.163Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:40:04.586Z"
+  "fetchedAt": "2026-12-09T13:02:00.675Z"
 }

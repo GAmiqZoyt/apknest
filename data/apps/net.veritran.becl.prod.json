@@ -22,7 +22,7 @@
   ],
   "video": "https://www.youtube.com/embed/kitqXgBTRGs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.6,
-  "ratings": 838190,
+  "ratings": 838192,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "7.16.0.52289",
@@ -45,9 +45,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download BancoEstado APK - Official Banking App",
+    "metaDescription": "Manage your finances, pay bills, and make secure transfers directly from your phone with the official BancoEstado Android app. Fast, simple, and reliable.",
+    "intro": [
+      "The BancoEstado mobile app is the official digital banking tool designed for customers of the bank. It provides a convenient way to handle everyday financial tasks, check your account status, and manage your money directly from your smartphone without needing to visit a physical branch.",
+      "The application stands out by integrating a wide range of services into one user-friendly interface. From scanning QR codes for payments to managing your debit cards and tracking savings, it offers a secure and efficient way to stay on top of your financial life while on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Payments",
+        "text": "Easily pay for purchases at stores or online using QR code technology through PagoRUT and Compraquí."
+      },
+      {
+        "title": "Public Transport Access",
+        "text": "Use your phone to pay for bus, metro, and train rides across the RED network, eliminating the need for physical cards."
+      },
+      {
+        "title": "Card Management",
+        "text": "Take full control of your cards by blocking or unblocking them, and managing your PIN for secure ATM and retail transactions."
+      },
+      {
+        "title": "Quick Bill Pay",
+        "text": "Settle your utility bills, credit card balances, mortgage installments, and consumer loans directly within the app."
+      },
+      {
+        "title": "Easy Transfers",
+        "text": "Send money instantly to contacts or new recipients and manage remittances without the hassle of going to a bank office."
+      },
+      {
+        "title": "Savings and Investment",
+        "text": "Access your savings accounts and investment products to monitor and grow your money conveniently."
+      }
+    ],
+    "benefits": [
+      "Perform banking tasks anytime without waiting in line.",
+      "Highly secure authorization using BE Pass or BE Face.",
+      "Comprehensive overview of balances and subscriptions.",
+      "Purchase bus, train, and transfer tickets for travel in Chile.",
+      "No fees or in-app purchases required."
+    ],
+    "useCases": [
+      {
+        "title": "Paying for Groceries",
+        "text": "Simply scan the store's QR code with your phone to complete your payment at checkout."
+      },
+      {
+        "title": "Commuting in the City",
+        "text": "Use the Pasaje QR feature to board public transportation effortlessly using only your device."
+      },
+      {
+        "title": "Managing Monthly Bills",
+        "text": "Schedule and pay your water, electricity, and phone bills from your couch to stay on time with payments."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Includes features for public transit payments.",
+      "Strong security measures with BE Pass and biometric authentication.",
+      "Intuitive design for fast financial management."
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher.",
+      "Certain features like BE Pay have specific hardware or Android version requirements.",
+      "Relies entirely on an active internet connection."
+    ],
+    "whatsNew": "The latest update includes security enhancements and improved compatibility to ensure the app works smoothly on newer mobile devices.",
+    "faqs": [
+      {
+        "q": "Is the BancoEstado app free to use?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is the official application provided by BancoEstado and uses secure verification methods like BE Pass and BE Face to protect your transactions."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 8.0 or higher to function properly on your device."
+      },
+      {
+        "q": "Can I use this for public transport?",
+        "a": "Yes, the app features Pasaje QR RED, which allows you to pay for public bus, metro, and train fares in Santiago."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "This app is designed primarily for mobile devices and is not optimized for use on Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.16.0.52289",
+    "writtenAt": "2026-12-09T15:30:31.435Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T07:44:08.578Z"
+  "fetchedAt": "2026-12-09T13:05:35.949Z"
 }

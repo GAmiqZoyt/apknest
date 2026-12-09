@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 986599,
+  "ratings": 986693,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2026.10.1038",
+  "version": "2026.10.1048",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -38,6 +38,11 @@
   "privacyPolicy": "https://imo.im/privacy",
   "versionHistory": [
     {
+      "version": "2026.10.1048",
+      "date": "2026-11-16",
+      "changes": ""
+    },
+    {
       "version": "2026.10.1038",
       "date": "2026-11-16",
       "changes": ""
@@ -46,9 +51,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "imo HD - Video Calls and Chats APK",
+    "metaDescription": "Download the official imo HD APK for free international video calls, secure messaging, and file sharing on Android 5.0 and above.",
+    "intro": [
+      "imo HD - Video Calls and Chats is a communication application developed by imo.im that helps people connect globally. Designed for users on Android 5.0 and newer, it serves as a reliable platform for sending text messages, sharing files, and talking with loved ones across more than 170 countries and regions.",
+      "The application stands out with high-definition video calling, instant message translation, and cloud storage features that help save device space. Millions of users rely on it daily for stable international communication over various network connections, including 2G, 3G, 4G, 5G, and Wi-Fi."
+    ],
+    "keyFeatures": [
+      {
+        "title": "HD Video and Audio Calls",
+        "text": "Make clear international video and voice calls to friends and family worldwide, including group video chats."
+      },
+      {
+        "title": "Secure Messaging",
+        "text": "Send text messages, voice notes, photos, videos, and various document types like DOC, MP3, ZIP, and PDF."
+      },
+      {
+        "title": "Cloud Syncing",
+        "text": "Securely sync your message history and files to the imo Cloud to free up storage space on your phone."
+      },
+      {
+        "title": "Privacy Protection",
+        "text": "Utilize features like Time Machine, disappearing messages, privacy chat, screen shields, and end-to-end encryption."
+      },
+      {
+        "title": "Instant Translation",
+        "text": "Translate text messages instantly to easily manage cross-language conversations."
+      },
+      {
+        "title": "VoiceClub",
+        "text": "Create or join audio rooms to chat, listen, and participate in events like talent shows, games, and talk shows."
+      }
+    ],
+    "benefits": [
+      "Connect internationally with friends and family without standard phone call charges.",
+      "Maintain stable communication even when connected to a slow or poor network.",
+      "Protect private conversations with built-in screenshot and copy blocks.",
+      "Share original-quality files, photos, and videos effortlessly across borders.",
+      "Keep your phone storage clean by backing up chat history to the cloud."
+    ],
+    "useCases": [
+      {
+        "title": "International Family Catch-ups",
+        "text": "Talk to family members living abroad using free high-definition video calls."
+      },
+      {
+        "title": "Document Sharing",
+        "text": "Send important work or personal files such as PDFs and ZIP folders securely to contacts."
+      },
+      {
+        "title": "Group Socializing",
+        "text": "Join VoiceClub rooms or group video chats to host events or hang out with multiple friends at once."
+      }
+    ],
+    "pros": [
+      "Supports over 60 languages for global accessibility",
+      "Works consistently across 2G, 3G, 4G, 5G, and Wi-Fi networks",
+      "Includes helpful privacy tools like disappearing messages",
+      "Offers cloud storage synchronization for files and chat history"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes in-app purchases"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is imo HD free to download and use?",
+        "a": "Yes, the app is free to download and use, though data charges may apply depending on your carrier."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app offers privacy protection tools including end-to-end encryption, disappearing messages, and privacy chat modes."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 5.0 or later to run properly."
+      },
+      {
+        "q": "Can I send documents through the app?",
+        "a": "Yes, you can send various file types including DOC, MP3, ZIP, and PDF."
+      },
+      {
+        "q": "Does it support instant translation?",
+        "a": "Yes, it provides instant text message translation for cross-language conversations."
+      },
+      {
+        "q": "How can I free up phone storage using the app?",
+        "a": "You can sync your message history and files securely to the imo Cloud to free up storage on your phone."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2026.10.1048",
+    "writtenAt": "2026-12-09T13:55:12.016Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:38:45.797Z"
+  "fetchedAt": "2026-12-09T13:00:47.626Z"
 }

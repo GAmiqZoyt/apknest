@@ -47,8 +47,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyDialog APK: Manage Your Connections Easily",
+    "metaDescription": "Download the official MyDialog APK to manage your Dialog Axiata connections, pay bills, track data usage, and access support services instantly.",
+    "intro": [
+      "MyDialog is the official self-service application developed by Dialog Axiata PLC, designed to help users manage all their Dialog connections from their mobile devices. It provides a convenient way for customers to handle their services, payments, and account details without needing to visit a service center.",
+      "The app serves as a centralized hub for managing various subscriptions, including mobile, television, and digital banking services. With support for multiple languages and round-the-clock availability, it aims to simplify the way Dialog users track their usage and interact with the company's offerings."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Securely link and manage all your Dialog connections under your National Identity Card in one place."
+      },
+      {
+        "title": "Bill Payments and Recharges",
+        "text": "Easily pay bills and reload your account using stored payment cards, saving you a trip to a physical payment center."
+      },
+      {
+        "title": "Usage Tracking",
+        "text": "Keep a close watch on your real-time data, SMS, and voice call consumption to manage your limits effectively."
+      },
+      {
+        "title": "Service Activation",
+        "text": "Manage your internet packages, TV channels, and various value-added services directly through the app interface."
+      },
+      {
+        "title": "Support and Assistance",
+        "text": "Get 24/7 access to customer support and helpful information regarding over 450 Dialog products and services."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "The interface is fully accessible in English, Sinhalese, and Tamil, ensuring it is user-friendly for a wider audience."
+      }
+    ],
+    "benefits": [
+      "Reduces the need to visit physical customer service offices.",
+      "Provides real-time visibility into account balances and data usage.",
+      "Offers a secure platform for mobile payments and banking.",
+      "Includes loyalty program access through Club Vision.",
+      "Allows you to assist friends with data and service activations."
+    ],
+    "useCases": [
+      {
+        "title": "Managing TV Services",
+        "text": "You can pay for your Dialog television packages or perform a rescan of your channels conveniently from home."
+      },
+      {
+        "title": "International Travel",
+        "text": "Before traveling abroad, you can easily activate or manage your IDD and roaming settings directly through the app."
+      },
+      {
+        "title": "Emergency Assistance",
+        "text": "If a friend is in need, you can use the Help a Friend feature to add mobile data or activate specific services for them."
+      }
+    ],
+    "pros": [
+      "Comprehensive management of multiple Dialog services",
+      "Available in three languages",
+      "Secure payment processing",
+      "Constant access to 24/7 support"
+    ],
+    "cons": [
+      "Requires an active internet connection to function",
+      "Contains advertisements within the interface"
+    ],
+    "whatsNew": "The latest update brings a faster, smoother, and more personalized experience to help you navigate your account features with ease.",
+    "faqs": [
+      {
+        "q": "Is the MyDialog app free to download?",
+        "a": "Yes, MyDialog is free to download and use."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is the official application provided by Dialog Axiata PLC, designed with secure payment and account management protocols."
+      },
+      {
+        "q": "Does this app contain in-app purchases?",
+        "a": "The app itself does not have in-app purchases, though it is used to facilitate legitimate bill payments and service reloads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to use this application."
+      },
+      {
+        "q": "Can I use this for my Dialog TV account?",
+        "a": "Yes, the app allows you to manage your Dialog television channels, payments, and rescans."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "18.7.2",
+    "writtenAt": "2026-12-09T15:42:45.139Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T07:49:56.374Z"

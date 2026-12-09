@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 132059,
+  "ratings": 132583,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.5.0",
@@ -46,11 +46,104 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/gogo-blast/com.nebula.arrows",
+    "checkedAt": "2026-12-09T12:52:44.619Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "GOGO! Blast APK for Android - Free Puzzle Game Download",
+    "metaDescription": "Download GOGO! Blast APK to clear maze-like arrow puzzles offline. Enjoy relaxing, simple tap gameplay at your own pace without in-app purchases.",
+    "intro": [
+      "GOGO! Blast is an intuitive puzzle game created by Nebula Studio where your main goal is to clear maze-like boards filled with arrows. Designed for fans of logic and brain-teaser games, it presents players with clear, easy-to-understand challenges that test your spatial reasoning.",
+      "What sets GOGO! Blast apart is its stress-free approach to puzzle solving. With no timers, no internet requirements, and simple one-tap controls, you can carefully plan your moves and clear thousands of levels wherever you are."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Arrow Direction Gameplay",
+        "text": "Tap on an arrow to send it flying off the board in the direction it is facing."
+      },
+      {
+        "title": "Strategic Path Planning",
+        "text": "Figure out the correct order to clear arrows so that none of them block each other's path."
+      },
+      {
+        "title": "Thousands of Puzzles",
+        "text": "Explore thousands of different board layouts that gradually increase in difficulty as you advance."
+      },
+      {
+        "title": "Play Entirely Offline",
+        "text": "Solve every level without needing a Wi-Fi or mobile data connection."
+      },
+      {
+        "title": "No Time Limits",
+        "text": "Take all the time you need to study the board and work out the solution at your own speed."
+      },
+      {
+        "title": "No In-App Purchases",
+        "text": "Enjoy the full game content without spending any real money."
+      }
+    ],
+    "benefits": [
+      "Helps keep your mind active with engaging logic puzzles.",
+      "Provides a calming way to unwind with no countdown clocks or high-pressure mechanics.",
+      "Offers endless entertainment during offline travel or commutes.",
+      "Easy to play for all skill levels thanks to simple tap controls.",
+      "Completely free to download and enjoy."
+    ],
+    "useCases": [
+      {
+        "title": "Relaxing After Work",
+        "text": "Unwind in the evening by clearing a few quiet puzzle boards without stress."
+      },
+      {
+        "title": "Offline Commuting",
+        "text": "Pass the time on subways, flights, or road trips when you do not have internet access."
+      },
+      {
+        "title": "Short Mental Breaks",
+        "text": "Pick up the game for a quick 5-minute brain exercise during study or work breaks."
+      }
+    ],
+    "pros": [
+      "Relaxing puzzle gameplay with no timer pressure.",
+      "Works completely offline without Wi-Fi.",
+      "No in-app purchases required.",
+      "Simple, easy-to-learn touch controls."
+    ],
+    "cons": [
+      "Contains advertisements between levels.",
+      "Complex board layouts in later stages can require extra patience."
+    ],
+    "whatsNew": "Version 1.5.0 offers smoother gameplay and better touch controls, along with general bug fixes.",
+    "faqs": [
+      {
+        "q": "Is GOGO! Blast free to play?",
+        "a": "Yes, GOGO! Blast is completely free to download and play, and it does not offer any in-app purchases."
+      },
+      {
+        "q": "Can I play GOGO! Blast without an internet connection?",
+        "a": "Yes, GOGO! Blast supports full offline play, allowing you to solve puzzles without Wi-Fi or data."
+      },
+      {
+        "q": "What Android version do I need to install GOGO! Blast?",
+        "a": "GOGO! Blast requires Android version 7.1 or higher to run properly on your device."
+      },
+      {
+        "q": "Does GOGO! Blast include ads?",
+        "a": "Yes, the game contains advertisements."
+      },
+      {
+        "q": "Is GOGO! Blast safe to install?",
+        "a": "Yes, downloading the official, unmodified GOGO! Blast APK is safe for your Android device."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "1.5.0",
+    "writtenAt": "2026-12-09T16:34:05.169Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:33:10.983Z"
+  "fetchedAt": "2026-12-09T12:52:44.284Z"
 }

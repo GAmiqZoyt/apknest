@@ -24,7 +24,7 @@
   ],
   "video": "https://www.youtube.com/embed/4XELha9njvk?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 1760507,
+  "ratings": 1760639,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "2.177.2",
@@ -47,9 +47,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Maya – Savings, Loans, & Cards APK | Secure Banking App",
+    "metaDescription": "Download Maya to manage your savings, apply for loans, and use digital cards. A BSP-licensed banking platform for secure, convenient financial management.",
+    "intro": [
+      "Maya is an all-in-one digital banking app designed for users looking to manage their finances, savings, and payments directly from their mobile devices. Developed by Maya Philippines, Inc., this platform combines the utility of a digital wallet with the security and features of a regulated bank.",
+      "What sets Maya apart is its integration of banking, investing, and lending services in one interface. Users can monitor their savings, explore crypto investments, and apply for personal loans, all while benefiting from a platform regulated by the Bangko Sentral ng Pilipinas."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Savings Account",
+        "text": "Open a savings account with just one valid ID and start earning interest that is credited to your balance daily."
+      },
+      {
+        "title": "Credit and Loan Options",
+        "text": "Eligible users can apply for personal loans up to P250,000 or use the Easy Credit feature for smaller financial needs."
+      },
+      {
+        "title": "Integrated Payments",
+        "text": "Use the Maya QR code scanner to pay for transactions at various merchants or manage your bills directly within the app."
+      },
+      {
+        "title": "Investment Tools",
+        "text": "Explore financial growth by trading popular cryptocurrencies or investing in global companies starting with minimal amounts."
+      },
+      {
+        "title": "Physical and Digital Cards",
+        "text": "Request a wallet or credit card for secure shopping, worldwide transaction capabilities, and added rewards."
+      }
+    ],
+    "benefits": [
+      "Earn competitive interest rates on your savings account balance.",
+      "Access fast loan approvals for personal financial upgrades.",
+      "Secure your deposits with PDIC-insured banking protection.",
+      "Manage your spending and investments within a single, unified dashboard."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Transactions",
+        "text": "Use the app to scan QR codes for quick payments at local shops or to pay recurring monthly bills."
+      },
+      {
+        "title": "Financial Growth",
+        "text": "Park your extra cash in a savings account to earn daily interest or start an investment portfolio with as little as P1."
+      },
+      {
+        "title": "Emergency Funding",
+        "text": "Apply for a personal loan or Easy Credit to cover unexpected expenses or major life upgrades when you need additional funds."
+      }
+    ],
+    "pros": [
+      "Licensed and regulated by the Bangko Sentral ng Pilipinas",
+      "User-friendly interface for banking and payments",
+      "Supports crypto and stock investment options",
+      "Provides real-time interest earnings"
+    ],
+    "cons": [
+      "Loan applications are subject to credit evaluation and approval",
+      "Requires a stable internet connection for all banking features"
+    ],
+    "whatsNew": "The latest update introduces Family Cards with customizable spending limits, faster benefit unlocking through boosted Maya XP, and improved integration for adding cards to Google Pay.",
+    "faqs": [
+      {
+        "q": "Is Maya free to use?",
+        "a": "Yes, Maya is free to download and use for your daily banking and payment needs."
+      },
+      {
+        "q": "Is it safe to keep money in Maya?",
+        "a": "Yes, Maya is a BSP-licensed bank, and all deposits are insured by the PDIC up to P1,000,000 per depositor."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 6.0 or higher to use the Maya application."
+      },
+      {
+        "q": "Can I use Maya for international payments?",
+        "a": "Yes, Maya cards are designed for use in both local and international transactions."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "Maya is primarily optimized for mobile devices and is not intended for use on Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.177.2",
+    "writtenAt": "2026-12-09T14:57:15.314Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:38:59.960Z"
+  "fetchedAt": "2026-12-09T13:01:01.619Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 626860,
+  "ratings": 626918,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "2.1.13.01",
@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Nagad APK - Download Official Digital Wallet App",
+    "metaDescription": "Download the Nagad APK for secure mobile financial services in Bangladesh. Manage money, pay bills, and recharge mobile numbers easily.",
+    "intro": [
+      "Nagad is a digital financial service platform developed by Nagad Limited, serving as a comprehensive mobile wallet for users in Bangladesh. It allows individuals to handle everyday financial tasks like sending money, paying bills, and managing mobile recharges directly from their smartphones.",
+      "This app stands out by offering a user-friendly experience that integrates banking, retail payments, and even government allowance disbursements into one interface. With over 50 million installs, it is a trusted tool for people looking to streamline their personal finances and transactions."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Simple Account Setup",
+        "text": "Register for a new account quickly by scanning your NID, taking a selfie, and setting a 4-digit security PIN."
+      },
+      {
+        "title": "Flexible Money Transfers",
+        "text": "Easily send money to other users or transfer funds from your bank account or card directly into your wallet."
+      },
+      {
+        "title": "Utility Bill Payments",
+        "text": "Skip the lines by paying electricity, water, gas, and internet bills instantly from your phone."
+      },
+      {
+        "title": "Quick Mobile Recharge",
+        "text": "Refill prepaid or postpaid mobile balances for any major operator and purchase data or voice bundles."
+      },
+      {
+        "title": "Islamic Financial Services",
+        "text": "Access a dedicated Islamic interface with a Zakat calculator, religious texts, and content focused on Shariah-compliant lifestyles."
+      },
+      {
+        "title": "In-Store Payments",
+        "text": "Make secure payments at local shops and online retailers by scanning QR codes."
+      }
+    ],
+    "benefits": [
+      "Check your account balance with a single tap.",
+      "Access your complete transaction history and instant statements.",
+      "Switch easily between English and Bangla language options.",
+      "Receive government stipends and allowances directly.",
+      "Benefit from secure, PIN-protected login for every session."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Use the QR scanner at checkout counters to pay for groceries or goods without needing physical cash."
+      },
+      {
+        "title": "Managing Household Expenses",
+        "text": "Pay monthly gas, water, and electric bills from your home, avoiding traffic and long queues at payment centers."
+      },
+      {
+        "title": "Travel and Tickets",
+        "text": "Purchase bus, train, or airline tickets and book hotels through the integrated lifestyle services menu."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden charges.",
+      "Fast registration process using a National ID.",
+      "Secure biometric login options like face or touch recognition.",
+      "Wide range of services including remittance and insurance payments."
+    ],
+    "cons": [
+      "Requires a valid Bangladeshi NID to register an account.",
+      "Some features may be limited depending on the user's account type."
+    ],
+    "whatsNew": "The latest version introduces biometric authentication, allowing you to log in faster using your face or fingerprint.",
+    "faqs": [
+      {
+        "q": "Is Nagad free to download and use?",
+        "a": "Yes, the Nagad app is free to download and does not charge for its installation or basic use."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, Nagad implements strict security measures including a required PIN for all transactions and no data sharing with third parties."
+      },
+      {
+        "q": "Does this app work on all Android devices?",
+        "a": "The app requires Android 5.0 or higher to function properly."
+      },
+      {
+        "q": "Can I use Nagad to pay utility bills?",
+        "a": "Yes, you can pay for water, electricity, gas, and internet services directly through the app."
+      },
+      {
+        "q": "Do I need to visit a bank to register?",
+        "a": "No, the registration is digital and can be completed entirely within the app using your NID and a selfie."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.13.01",
+    "writtenAt": "2026-12-09T15:07:21.249Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:38:39.635Z"
+  "fetchedAt": "2026-12-09T13:00:45.386Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/4a9z61QTOZ8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 832596,
+  "ratings": 832699,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "Varies with device",
@@ -48,9 +48,96 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Windy.com - Weather Forecast APK | Download for Android",
+    "metaDescription": "Download the official Windy.com APK. Access detailed global weather maps, live satellite data, and professional-grade forecast models for free.",
+    "intro": [
+      "Windy.com is a highly detailed weather visualization tool designed for anyone who needs precise atmospheric data. It is widely used by professionals like pilots, sailors, and rescue teams, as well as outdoor enthusiasts who want to track storms, wind, or general rain forecasts with professional-level accuracy.",
+      "What sets this app apart is its smooth, interactive interface that displays data from multiple global and local forecasting models simultaneously. It offers a massive collection of weather maps, real-time satellite imagery, and localized information without any intrusive advertisements."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Multiple Forecasting Models",
+        "text": "Access leading global weather models like ECMWF, GFS, and ICON, alongside various regional models tailored for the USA, Europe, and Australia."
+      },
+      {
+        "title": "Extensive Weather Maps",
+        "text": "Choose from 51 different weather maps, including wind, temperature, pressure, and wave height, all displayed on a clear, interactive interface."
+      },
+      {
+        "title": "Live Radar and Satellite",
+        "text": "View global satellite composites and Doppler radar networks that provide real-time updates on storm systems and precipitation types."
+      },
+      {
+        "title": "Detailed Local Insights",
+        "text": "View hyper-local data for any spot, including meteograms, airgrams, dew points, cloud cover, and specific sunrise or sunset times."
+      },
+      {
+        "title": "Point of Interest Database",
+        "text": "Explore over 65,000 weather webcams, 50,000 airports with flight data, and 1,500 paragliding spots directly on your map."
+      }
+    ],
+    "benefits": [
+      "Visualize weather patterns in a smooth, fluid, and intuitive format.",
+      "Compare different forecast models to increase your planning accuracy.",
+      "Monitor specific aviation hazards like turbulence, icing, and thunderstorms.",
+      "Customize your dashboard with your favorite maps and locations.",
+      "Access global data updated frequently throughout the day."
+    ],
+    "useCases": [
+      {
+        "title": "Travel and Outdoor Planning",
+        "text": "Check if it will rain during your weekend trip or find the best conditions for surfing, kiting, or paragliding."
+      },
+      {
+        "title": "Aviation Support",
+        "text": "Pilots can use the app to check flight levels, wind headwinds, and potential atmospheric hazards like icing or turbulence."
+      },
+      {
+        "title": "Emergency Preparation",
+        "text": "Track the path and intensity of tropical storms and hurricanes using high-resolution radar and satellite overlays."
+      }
+    ],
+    "pros": [
+      "Highly professional and detailed data visualization",
+      "Completely free with no ads",
+      "Supports over 40 languages",
+      "Includes a dedicated Wear OS app"
+    ],
+    "cons": [
+      "Some advanced settings require in-app purchases",
+      "Can be overwhelming for casual users who only want a simple daily forecast",
+      "Requires a relatively recent Android version to function"
+    ],
+    "whatsNew": "The latest update introduces a flight danger layer for turbulence and icing, new NOAA models for North America, and expanded radar coverage in Argentina.",
+    "faqs": [
+      {
+        "q": "Is Windy.com free to use?",
+        "a": "Yes, the app is free to download and use with no advertisements, though some optional advanced features may be available via in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is the official, original version of the app provided by Windyty SE."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is primarily designed for smartphones, but it also features a dedicated application for Wear OS devices."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "This application requires Android 8.0 or higher to run."
+      },
+      {
+        "q": "Can I check wind speeds for my specific hobby?",
+        "a": "Yes, the app provides specific forecasts for surfing, kiting, and aviation, including wave power and wind gusts."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-09T15:03:51.256Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:54.891Z"
+  "fetchedAt": "2026-12-09T13:15:42.569Z"
 }

@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 506098,
+  "ratings": 506477,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "5.8.6",
@@ -48,9 +48,99 @@
     "checkedAt": "2026-12-09T07:28:59.083Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Pak Identity APK Download - Official NADRA App",
+    "metaDescription": "Download the official Pak Identity APK to manage your national identity cards, renew documents, and handle ID applications directly from your phone.",
+    "intro": [
+      "Pak Identity is the official mobile application developed by the National Database and Registration Authority (NADRA). It serves as a secure, digital portal for Pakistani citizens to handle their identity documentation needs remotely.",
+      "The application simplifies the process of managing your government ID records by removing the need for physical office visits for many common administrative tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Processing",
+        "text": "Apply for the renewal, modification, or replacement of your CNIC and NICOP cards directly through the app interface."
+      },
+      {
+        "title": "Biometric Integration",
+        "text": "Securely log into your account and verify your identity using your smartphone's camera for facial and fingerprint recognition."
+      },
+      {
+        "title": "Integrated Photo Capture",
+        "text": "The app guides you to take photos that meet ICAO standards, ensuring your documents follow official quality requirements."
+      },
+      {
+        "title": "Digital Signatures",
+        "text": "Sign your forms electronically using your device's touchscreen to complete your application submission."
+      },
+      {
+        "title": "Document Uploading",
+        "text": "Submit necessary supporting files by scanning them with your camera or uploading existing documents from your phone storage."
+      },
+      {
+        "title": "In-App Payments",
+        "text": "Process all required application fees directly within the secure app environment."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to wait in queues at local registration centers.",
+      "Offers a user-friendly interface for checking application statuses.",
+      "Ensures high security through multi-factor biometric authentication.",
+      "Provides a complete end-to-end digital solution for identity records.",
+      "Allows for convenient remote document submission."
+    ],
+    "useCases": [
+      {
+        "title": "Renewing Expiring Cards",
+        "text": "If your CNIC or NICOP is close to expiration, you can submit your renewal application and pay the fee without leaving your home."
+      },
+      {
+        "title": "Updating Information",
+        "text": "Use the application to request modifications to your existing record, such as updating personal details on your identity card."
+      },
+      {
+        "title": "Replacing Lost Cards",
+        "text": "If your identity card is misplaced, you can apply for a reprint or a new card immediately through your phone."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Official application managed by NADRA.",
+      "Clean, advertisement-free interface.",
+      "No hidden in-app purchases."
+    ],
+    "cons": [
+      "Requires a stable internet connection for biometric processing.",
+      "The camera must have sufficient lighting for successful biometric capture."
+    ],
+    "whatsNew": "The latest version includes general bug fixes to improve overall app stability and performance.",
+    "faqs": [
+      {
+        "q": "Is Pak Identity free to use?",
+        "a": "Yes, the app is free to download and use, though official government processing fees for identity documents still apply."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is the official NADRA application, designed with secure encryption to protect your sensitive personal data."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "This app is designed for mobile devices with cameras and touchscreens to handle biometrics and signatures, so it is not optimized for Android TV."
+      },
+      {
+        "q": "Can I use this on a Huawei device?",
+        "a": "The app requires Android 7.0 or higher; as long as your device meets these system requirements, you can install it."
+      },
+      {
+        "q": "What documents can I apply for?",
+        "a": "You can use the app to manage new, renewal, reprint, or modification applications for both CNIC and NICOP."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.8.6",
+    "writtenAt": "2026-12-09T15:39:32.035Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:28:58.710Z"
+  "fetchedAt": "2026-12-09T12:50:00.004Z"
 }
