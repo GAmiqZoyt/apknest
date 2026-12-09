@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import config from '../config.js';
 import { ROOT, DIST, loadAllApps, writeFile, slugify, readJson, trendingCountries } from './lib.js';
+import { templateContent } from './generate-content.js';
 
 // Brand = name + domain ending (e.g. "ApkNest.app") so search results and
 // visitors can tell this site apart from look-alike names on other domains.
@@ -720,7 +721,11 @@ function copyDir(src, dest) {
 
 // ── main ────────────────────────────────────────────────────
 const validCats = new Set(config.categories.map((c) => c.slug));
+// Your own games are always published: until Gemini writes their page, they use
+// the template writer, so they never wait behind the daily AI limit.
+const FEATURED_IDS = new Set((config.featured?.apps || []).filter((f) => typeof f === 'string'));
 const apps = loadAllApps()
+  .map((a) => (!a.content && !a.hidden && FEATURED_IDS.has(a.appId) ? { ...a, content: templateContent(a) } : a))
   .filter((a) => !a.hidden && a.content)
   .map((a) => {
     const categories = a.categories.filter((c) => validCats.has(c));
