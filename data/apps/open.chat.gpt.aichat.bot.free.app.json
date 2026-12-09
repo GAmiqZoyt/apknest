@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 342396,
+  "ratings": 342756,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.4.0",
+  "version": "1.4.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 21, 2023",
-  "updated": "2026-10-22",
+  "updated": "2026-12-08",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=open.chat.gpt.aichat.bot.free.app&hl=en&gl=us",
   "privacyPolicy": "https://chatgpt.rotech.dev/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "1.4.1",
+      "date": "2026-12-08",
+      "changes": ""
+    },
     {
       "version": "1.4.0",
       "date": "2026-10-22",
@@ -46,11 +51,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/open-chat-ai-bot-app/open.chat.gpt.aichat.bot.free.app",
+    "checkedAt": "2026-12-09T07:28:52.807Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:22:28.747Z"
+  "fetchedAt": "2026-12-09T07:28:52.471Z"
 }

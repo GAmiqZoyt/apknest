@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 22257,
+  "ratings": 23687,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.1140",
+  "version": "1.1150",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,17 +40,25 @@
   "privacyPolicy": "https://sites.google.com/view/privacy-policy-blankzonet",
   "versionHistory": [
     {
+      "version": "1.1150",
+      "date": "2026-12-03",
+      "changes": "Fix Bugs"
+    },
+    {
       "version": "1.1140",
       "date": "2026-12-03",
       "changes": "Fix Bugs"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/line-tangle/line.tangle.twist.away.puzzle",
+    "checkedAt": "2026-12-09T07:31:53.174Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:26:06.692Z"
+  "fetchedAt": "2026-12-09T07:31:52.876Z"
 }

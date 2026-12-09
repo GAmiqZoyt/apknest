@@ -22,7 +22,7 @@
   ],
   "video": "https://www.youtube.com/embed/Wb9KJ3iEv1Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.2,
-  "ratings": 98008,
+  "ratings": 98032,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "2.0.36",
@@ -42,12 +42,15 @@
       "changes": "В этой версии:\n- В услуге «Страхование» добавлен раздел «Страхование выезжающих за рубеж».\n- В услуге «Кредитная история» добавлена публичная оферта.\n- Добавлена услуга «Налоговые льготы» для подачи электронных обращений.\n- Добавлена поддержка устройств с размером экрана от 600 пикселей.\n- Исправлены ошибки и повышена стабильность приложения."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "uz.soliq.mobile",
+    "uz.yt.idcard.eimzo"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:43:11.327Z"
+  "fetchedAt": "2026-12-09T07:48:43.236Z"
 }

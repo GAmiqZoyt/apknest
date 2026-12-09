@@ -1,0 +1,54 @@
+{
+  "appId": "com.clockster.manager",
+  "slug": "clockster",
+  "title": "Clockster",
+  "summary": "Staff management app",
+  "description": "Clockster - frontline staff management app for various business.\n\nPayroll: Set hourly, daily or monthly salary for a single or multiple people with a possibility to assign by position, department and location. The adjustment tool allows the flexibility in setting up and managing taxes, additions, deductions and rates (overtime, holiday shifts, etc.) Payslips are generated automatically according to attendance and period. The calculated salary can be edited by adding additions and deductions. Once approved, payslips are sent to people via mobile app.\n\nAttendance Tracking: People are able to clock in/out multiple times a day with geotags. Optional geofencing boundaries can be enabled and prevent clock-ins out of the designated locations. Attach photos or selfies and leave comments for your managers, so they know the status of each record. Clockster compares attendance records with the current schedule of every person to provide precise working hours and to show whether they are on time or late. We know that every person might forget something, so that's why clockster reminds people of clock-ins/outs 5 min prior to start/end time to make sure they make record. For those people who have missing attendance records, the system will offer to send a request to add them automatically.\n\nShift Scheduling: Create work or leave schedules for a single day or a period. It can be assigned to a single or multiple people with start/end time, break time, grace period and more. Clockster offers to create basic schedules that can be automatically assigned to new people to help you save tons of time. At the same time, people can check their actual schedule in their mobile app to know when to start. To save time, people can manage their schedule on their own by simply sending requests to their managers. Upon approval the new schedule will be applied on top of the existing.\n\nTask Manager: Employees working on a common task can be grouped, with each assigned a specific subtask that includes a checklist, time and location tracking, file attachments, and a built-in discussion thread. Real-time photo attachments can also be made mandatory upon task completion.\n\nLeave Management: Sick and maternity leaves, days off, vacations requests and more all in one place. Manage leave balance rules to set limits for automatic calculation of the remaining days for a single person or a group. Increase the transparency of your daily processes by digitizing and controlling advance payments, financial assistance, bonuses, allowances, expense claims, purchase of goods or services. Clockster helps to manage daily routine processes such as overtime, change in working conditions, complaints, requests for missing clock-ins and more.\n\nCommunications: Managers can instantly share news and updates with their team members filtered by person, department and location. Clockster offers one of the most advanced chat tools that is integrated in every single feature. Each request, task, post has its own section for discussions to ensure better communication and access to chat log archives.\nEach company should have corporate rules and policies to keep all the members aware of the do's and don'ts. And clockster provides a tool that allows to manage those policies in one place that will be available for all at any time.",
+  "developer": "Clockster PTE LTD",
+  "developerWebsite": "https://clockster.com",
+  "genre": "Business",
+  "genreId": "BUSINESS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Rzj7Ud0z2iAVHiG1Qb1txrk7WcXwFRQlGvjBq9lnnB8VM9Cei5pbtujosjOj-V2hiNM1rOU38jcqeZSb22Or",
+  "headerImage": "https://play-lh.googleusercontent.com/Kk2lsyokON_AC9X9koSsR6JyWQB1PAYXJRS731mEozamsOYO7kl60zuUNQGP0cL-ghP32hxH1dbCbuEgqF21aw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/YgunYvtt8gjnXWm_VX2B37T2tqd8OYD4CfC6H1rXiUQhhZDwMOSBOq8aSf98mGyG_NIhUIEiXElWqlzHlfs2Ew",
+    "https://play-lh.googleusercontent.com/EwdO6T62IqjsbYK6QFLjB1lsSMD9soqoXkVoQlDJzR1Va8tEfoyofHKnDVE8VNmXwTg5FADdwp2R4EIiAhD3",
+    "https://play-lh.googleusercontent.com/DmqUgeivxNyT3TL8deZvCtQSdnU6BI64SSyYRckopjRaB4NnBenRQC2VSb4hMbKgAJbdLRSZcyOuyMrmvMva",
+    "https://play-lh.googleusercontent.com/QNZjGZ6v7DOJMW2-fTXrxGUtcEeV4RCKWn7e5ujtyBnlL4yhYZcxYYLeyKu_pTtNYnJNgqn9Nq1ABBNpnhYS",
+    "https://play-lh.googleusercontent.com/McMZtEUxw3etf_oGkkQ6tnwAeuxC6WWc5ZNe6Y5ZJ3MjYkqQ2jxRpppBvvlpzSbTMmbtK8ddIYBL5qS8pT__",
+    "https://play-lh.googleusercontent.com/Jgedn5CJVT_v7wu6hPho1ltKEKslwvT1MoqzdeCkv05GzEtzlL7QWESYRpFJvBceaIVjEyd8EEz9cjc87bd9jQ"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "10.11.2",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 6, 2018",
+  "updated": "2026-12-06",
+  "recentChanges": "Bug fixes and stability improvements.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.clockster.manager&hl=en&gl=us",
+  "privacyPolicy": "https://app.clockster.com/privacy",
+  "versionHistory": [
+    {
+      "version": "10.11.2",
+      "date": "2026-12-06",
+      "changes": "Bug fixes and stability improvements."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-09",
+  "fetchedAt": "2026-12-09T07:48:47.021Z"
+}

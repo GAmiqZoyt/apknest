@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/bsOJsvX9U-E?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 7170375,
+  "ratings": 7171792,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "356.11 - Stable",
+  "version": "357.13 - Stable",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://discordapp.com/privacy/",
   "versionHistory": [
     {
+      "version": "357.13 - Stable",
+      "date": "2026-12-05",
+      "changes": "We’ve been hard at work making Discord better for you. This includes bug fixes and performance enhancements. For more detailed information, go to your profile in the app and scroll down to “What’s New”."
+    },
+    {
       "version": "356.11 - Stable",
       "date": "2026-12-05",
       "changes": "We’ve been hard at work making Discord better for you. This includes bug fixes and performance enhancements. For more detailed information, go to your profile in the app and scroll down to “What’s New”."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/discord-talk-chat-hang-out/com.discord",
+    "checkedAt": "2026-12-09T07:27:51.516Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Discord APK for Android - Talk, Play & Hang Out",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:21:01.467Z"
+  "fetchedAt": "2026-12-09T07:27:50.982Z"
 }

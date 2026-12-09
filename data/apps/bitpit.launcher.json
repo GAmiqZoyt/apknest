@@ -26,10 +26,10 @@
   ],
   "video": "https://www.youtube.com/embed/uzQq7ok0NGM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 275904,
+  "ratings": 276309,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.16.39",
+  "version": "1.16.40",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,6 +40,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=bitpit.launcher&hl=en&gl=us",
   "privacyPolicy": "https://niagaralauncher.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.16.40",
+      "date": "2026-12-02",
+      "changes": "✏️️ Create, Share, and Discover Themes With Theme Studio\nCreate your own themes with our new Theme Studio. Customize wallpapers, icons, clock styles, and text with a live preview, save multiple setups, and share them with friends or the community. This update also marks the beginning of our brand refresh and the launch of Mellowdrop Studio, our new independent software studio."
+    },
     {
       "version": "1.16.39",
       "date": "2026-12-02",
@@ -53,5 +58,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:29:54.747Z"
+  "fetchedAt": "2026-12-09T07:35:23.732Z"
 }

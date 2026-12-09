@@ -1,0 +1,54 @@
+{
+  "appId": "com.napsternetlabs.napsternetv",
+  "slug": "npv-tunnel-v2ray-ssh",
+  "title": "Npv Tunnel V2ray/SSH",
+  "summary": "Private V2Ray, SSH, Hysteria2 and WireGuard VPN client",
+  "description": "Npv Tunnel is a configurable VPN client for private, reliable internet access. Import or create V2Ray, SSH, Hysteria2, WireGuard, SOCKS, HTTP and custom configurations, then organize them into smart connection groups.\n\nKey features:\n\n- Connect with VLESS, VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, SSH, DNSTT, SOCKS, HTTP and custom Xray JSON configurations.\n- Manage subscriptions and saved configs in one library with search, sorting, live ping results, usage details, expiry information and automatic refresh.\n- Create smart connection groups that choose the fastest route, ping before connecting or follow a fixed preference order.\n- Import configurations from QR codes, images, files, links and the clipboard.\n- Share protected creator-issued configurations for specific public keys or with a passphrase.\n- Manage custom geo data files and use advanced routing and per-app proxy controls.\n- Recover connections when networks change and inspect clear connection logs and diagnostics.\n- Choose light, dark or automatic appearance.\n\nNpv Tunnel is a client and does not provide VPN servers or subscription credentials. A compatible configuration from your own server or provider is required.\n\nPrivacy policy: https://napsternetv.vonmatrix.com/privacy-policy.html\n\nSupport: https://t.me/napsternetv",
+  "developer": "Vonmatrix Co. Ltd",
+  "developerWebsite": "https://napsternetv.vonmatrix.com",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/rPXiq3qnTHwan_ZXhAMcLkVBjLI0cjFWoRmlBPzTAirr7oeqSwecYkDIOGolPmNjzDuuR27FQazm44NmG9e1uQ",
+  "headerImage": "https://play-lh.googleusercontent.com/L32h_sswUQHihPP2PxHC_e9iZn7toDd9TI7JzYbAt2MJnOvECVrX5I7soXZp2Auo-Sq7JUZ24tm7XcgKVgqM",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/dwiElj-Segx4rX8FKll_Ld_5EiJi3GULcE-MmuD9SbgDpOnuAOp8yN_RI_j2DXdqWBjxnruv0haO8IgNfc9F8Q",
+    "https://play-lh.googleusercontent.com/-hnkVoO0a3lQ14e-TKAPVAZq-L7BRNa9KSJ6TCnkr5e6vwwcN7fL0lngWffxtyCui5qhgl2M9FXKVibcHebUX6s",
+    "https://play-lh.googleusercontent.com/mt260QG4WzJtl0UKdGZ6BJ3KOPKwTmdVBlXhv9T3gK7mVv8sfCvgbe-ymELCF9tJ08A4p0jXApforGqijeGutSM",
+    "https://play-lh.googleusercontent.com/ROV3BVAsGRTXNKEbOkXteGZhOb4nY7sdEypoUnk2kLckhLPIC6080KnUjT8T6QYOGvCYbq2asC9I8kqVhNfS",
+    "https://play-lh.googleusercontent.com/sjizi6RMr7dCqvQI2FcMV6vnCGsxqR-O4ktF9MIyUMTZcH67ILknYRIAudE6cCK_Lc1VyUW7HSPv1ol-dgrRTA",
+    "https://play-lh.googleusercontent.com/_fj9KTK6s4GmhKpmSotJROgc7u1yRr7htzdpYkIC-X2-oPD-bN-alKjtCEmnIWIV68ca4mAM4xDlUARRy4BIWCY"
+  ],
+  "video": "",
+  "score": 3.5,
+  "ratings": 38265,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "124.0.37",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "May 25, 2020",
+  "updated": "2026-09-29",
+  "recentChanges": "Configs security improvements. Locked V2Ray configs whose finalMask splits the TLS handshake now connect on filtered networks. &quot;Anyone with the app&quot; files open on 32-bit phones. Restored configs no longer crash the app, saved configs no longer vanish with &quot;Secure storage is temporarily unavailable&quot;, SSH reconnects after network changes, and Logs say when a locked config expires.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv&hl=en&gl=us",
+  "privacyPolicy": "https://napsternetv.vonmatrix.com/privacy-policy.html",
+  "versionHistory": [
+    {
+      "version": "124.0.37",
+      "date": "2026-09-29",
+      "changes": "Configs security improvements. Locked V2Ray configs whose finalMask splits the TLS handshake now connect on filtered networks. &quot;Anyone with the app&quot; files open on 32-bit phones. Restored configs no longer crash the app, saved configs no longer vanish with &quot;Secure storage is temporarily unavailable&quot;, SSH reconnects after network changes, and Logs say when a locked config expires."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-09",
+  "fetchedAt": "2026-12-09T07:43:57.678Z"
+}

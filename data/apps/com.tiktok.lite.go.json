@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 57349,
+  "ratings": 57408,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "48.0.52",
+  "version": "48.1.51",
   "androidVersion": "5.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.tiktok.lite.go&hl=en&gl=us",
   "privacyPolicy": "https://www.tiktok.com/legal/privacy-policy",
   "versionHistory": [
+    {
+      "version": "48.1.51",
+      "date": "2026-12-03",
+      "changes": "As always, we&#39;ve included improvements to performance for a better app experience. Get the latest update to try it now."
+    },
     {
       "version": "48.0.52",
       "date": "2026-12-03",
@@ -56,11 +61,14 @@
     "com.bytedance.snail",
     "com.tiktokus.localservice.business"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tiktok-lite-faster-tiktok-app/com.tiktok.lite.go",
+    "checkedAt": "2026-12-09T07:27:26.843Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:20:33.336Z"
+  "fetchedAt": "2026-12-09T07:27:26.277Z"
 }

@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 12273,
+  "ratings": 12276,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "2.0.620",
@@ -43,12 +43,15 @@
       "changes": "New in mygov:\n\n• AI-powered Azersu meter reading from a photo\n• AI-powered voice-to-text for official requests\n• Unemployment insurance benefit certificate\n• Previous employment certificate\n• Form 1 certificate and its extension\n• Vehicle equipment installation approval\n• Certificate on real estate in your name\n• Taxi driver special training certificate"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "az.gov.my",
+    "az.idda.documentchecker"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:46:03.452Z"
+  "fetchedAt": "2026-12-09T07:49:18.099Z"
 }

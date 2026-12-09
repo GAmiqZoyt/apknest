@@ -24,7 +24,7 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 33119,
+  "ratings": 33124,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "12.61.0.201.master",
@@ -44,12 +44,20 @@
       "changes": "·  Redemption of percentage and fixed-amount coupons for international travel.\n·  Graphical seat reservation for the Montreux–Bernese Oberland Railway.\n·  General bug fixes."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "ch.sbb.kd.kom.sbbgo",
+    "ch.sbb.inclusive",
+    "ch.sbb.b2p.cintca",
+    "ch.sbb.beacons.freesurf",
+    "ch.sbb.mobile.android.b2p.infra.fzge.partner",
+    "ch.sbb.prail2",
+    "ch.sbb.mobile.android.preview"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:38:08.536Z"
+  "fetchedAt": "2026-12-09T07:50:20.980Z"
 }

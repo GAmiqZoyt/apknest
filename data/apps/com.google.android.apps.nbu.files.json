@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 9147429,
+  "ratings": 9148326,
   "installs": "5,000,000,000+",
   "minInstalls": 5000000000,
-  "version": "1.13298.1022130352.0-release",
+  "version": "1.13458.1032388827.0-release",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files&hl=en&gl=us",
   "privacyPolicy": "http://www.google.com/policies/privacy",
   "versionHistory": [
+    {
+      "version": "1.13458.1032388827.0-release",
+      "date": "2026-12-07",
+      "changes": "- UI enhancements for better user experience\n- Bug fixes"
+    },
     {
       "version": "1.13298.1022130352.0-release",
       "date": "2026-12-07",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:39:22.763Z"
+  "fetchedAt": "2026-12-09T07:51:05.909Z"
 }

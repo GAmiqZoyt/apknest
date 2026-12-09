@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/houyTPeaiNg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 25087841,
+  "ratings": 25097178,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "12.49.0-prod.01",
+  "version": "12.50.0-prod.01",
   "androidVersion": "9",
   "contentRating": "Mature 17+",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "http://twitter.com/privacy",
   "versionHistory": [
     {
+      "version": "12.50.0-prod.01",
+      "date": "2026-12-08",
+      "changes": ""
+    },
+    {
       "version": "12.49.0-prod.01",
       "date": "2026-12-08",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/x-formerly-twitter/com.twitter.android",
+    "checkedAt": "2026-12-09T07:26:56.574Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download X APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:20:07.147Z"
+  "fetchedAt": "2026-12-09T07:26:55.933Z"
 }

@@ -26,10 +26,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 26265180,
+  "ratings": 26281872,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "2.26.47.79",
+  "version": "2.26.48.74",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -41,13 +41,21 @@
   "privacyPolicy": "https://www.whatsapp.com/legal/business-app-privacy-policy",
   "versionHistory": [
     {
+      "version": "2.26.48.74",
+      "date": "2026-12-05",
+      "changes": "We update the app regularly to fix bugs, optimize performance and improve the experience. Thanks for using WhatsApp!"
+    },
+    {
       "version": "2.26.47.79",
       "date": "2026-12-05",
       "changes": "We update the app regularly to fix bugs, optimize performance and improve the experience. Thanks for using WhatsApp!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/whatsapp-business-app/com.whatsapp.w4b",
+    "checkedAt": "2026-12-09T07:28:05.168Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download WhatsApp Business APK",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:21:29.537Z"
+  "fetchedAt": "2026-12-09T07:28:04.386Z"
 }

@@ -3,7 +3,7 @@
   "slug": "google-photos",
   "title": "Google Photos",
   "summary": "The home for your memories. Relive, share, and organize your photos.",
-  "description": "Google Photos is the home for all your photos and videos. Easily store, search, and edit your memories with the help of Google AI.\n\nUP TO 15 GB OF CLOUD STORAGE TO KEEP YOUR MEMORIES SAFE: \nEvery Google account gets up to 15 GB of storage*, 3X more than many other cloud storage services.\nYour photos and videos are protected by Google’s advanced security infrastructure while in storage or when you share them.\nAccess your photos across devices with backup on.\n\nFIND THE PHOTOS YOU’RE LOOKING FOR: \nSearch for the photo you’re looking for in a natural, descriptive way, like Show me the best photo from each national park I’ve visited, What was the first photo I took of Rufus? or Trips with Grace over the years.\n\nEASY TO USE AI-POWERED EDITING TOOLS:\nRemove unwanted distractions with Magic Eraser. \nFix out-of-focus blurry pictures with Unblur. \nImprove lighting and harsh shadows with Portrait Light.\nEdit images in a tap with AI Enhance.\nMake complex edits just by asking with Ask Photos.\nReimagine your photos in new styles with Remix.\n\nKEEP YOUR PHOTOS & VIDEOS ORGANIZED: \nDeclutter your gallery: Google Photos automatically organizes duplicates and similar photos into photo stacks. \nAutomatically group similar faces so you can apply a label to people or pets and easily manage your photos.\nPersonalize your gallery with intuitive folders for screenshots, documents, and custom albums.\nSave sensitive photos and videos to a locked folder protected by your device screen lock.\nWith backup on, you can easily transfer your photos from other apps, galleries and devices, so all of your content is synced in one place.\n\nRELIVE AND SHARE YOUR FAVORITE MEMORIES: \nEasily share photos, videos, and albums with any of your contacts — even if they don't use Google Photos.\nStart a shared album so anyone you invite can upload and view photos you select.\nStroll down memory lane: Your top shots are curated for you as highlights at the top of your gallery so you can easily revisit your favorite moments.\nTurn forgotten photos into custom highlight videos, collages, and cinematic photos in seconds.\n\nGoogle Privacy Policy: https://google.com/intl/en_US/policies/privacy\n\n* Google Account storage is shared across Google Photos, Gmail, and Google Drive. Every account gets 5 GB of storage with the option to unlock an additional 10 GB by adding a valid phone number.",
+  "description": "Google Photos is the home for all your photos and videos. Easily store, search, and edit your memories with the help of Google AI.\n\nUP TO 15 GB OF CLOUD STORAGE TO KEEP YOUR MEMORIES SAFE: \nEvery Google account gets up to 15 GB of storage*, 3X more than many other cloud storage services.\nYour photos and videos are protected by Google’s advanced security infrastructure while in storage or when you share them.\nAccess your photos across devices with backup on.\n\nFIND THE PHOTOS YOU’RE LOOKING FOR: \nSearch for the photo you’re looking for in a natural, descriptive way, like Show me the best photo from each national park I’ve visited, What was the first photo I took of Rufus? or Trips with Grace over the years.\n\nEASY TO USE AI-POWERED EDITING TOOLS:\nRemove unwanted distractions with Magic Eraser. \nFix out-of-focus blurry pictures with Unblur. \nImprove lighting and harsh shadows with Portrait Light.\nEdit images in a tap with AI Enhance.\nMake complex edits just by asking with Ask Photos.\nReimagine your photos in new styles with Remix.\n\nKEEP YOUR PHOTOS & VIDEOS ORGANIZED: \nDeclutter your gallery: Google Photos automatically organizes duplicates and similar photos into photo stacks. \nAutomatically group similar faces so you can apply a label to people or pets and easily manage your photos.\nPersonalize your gallery with intuitive folders for screenshots, documents, and custom albums.\nSave sensitive photos and videos to a locked folder protected by your device screen lock.\nWith backup on, you can easily transfer your photos from other apps, galleries and devices, so all of your content is synced in one place.\n\nRELIVE AND SHARE YOUR FAVORITE MEMORIES: \nEasily share photos, videos, and albums with any of your contacts — even if they don't use Google Photos.\nStart a shared album so anyone you invite can upload and view photos you select.\nStroll down memory lane: Your top shots are curated for you as highlights at the top of your gallery so you can easily revisit your favorite moments.\nTurn forgotten photos into custom highlight videos, collages, and cinematic photos in seconds.\n\nGoogle Privacy Policy: https://google.com/intl/en_US/policies/privacy\n\n* Google Account storage is shared across Google Photos, Gmail, and Google Drive. In some countries, every account gets 5 GB of storage with the option to unlock an additional 10 GB by adding a valid phone number.",
   "developer": "Google LLC",
   "developerWebsite": "https://support.google.com/photos",
   "genre": "Photography",
@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 54321119,
+  "ratings": 54322732,
   "installs": "10,000,000,000+",
   "minInstalls": 10000000000,
   "version": "Varies with device",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "May 28, 2015",
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "recentChanges": "We are introducing a new storage management tool to help you easily manage the photos that count toward your storage quota. This tool will surface photos or videos you might want to delete — like blurry photos, screenshots and large videos.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.photos&hl=en&gl=us",
   "privacyPolicy": "http://www.google.com/policies/privacy",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/google-photos/com.google.android.apps.photos",
+    "checkedAt": "2026-12-09T07:30:46.058Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Google Photos APK Free Download for Android",
@@ -155,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:24:48.279Z"
+  "fetchedAt": "2026-12-09T07:30:45.621Z"
 }

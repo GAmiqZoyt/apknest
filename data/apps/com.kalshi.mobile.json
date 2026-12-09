@@ -22,10 +22,10 @@
   ],
   "video": "https://www.youtube.com/embed/-yloj9Npv6k?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 181272,
+  "ratings": 181736,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "9.10.42",
+  "version": "9.10.47",
   "androidVersion": "7.0",
   "contentRating": "Adults only 18+",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.kalshi.mobile&hl=en&gl=us",
   "privacyPolicy": "https://kalshi.com/docs/kalshi-privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "9.10.47",
+      "date": "2026-12-06",
+      "changes": "Kalshi is America&#39;s #1 prediction market platform. Get in on the action by trading on real-world events like elections, sports, crypto, and weather. This update includes bug fixes and performance upgrades."
+    },
     {
       "version": "9.10.42",
       "date": "2026-12-06",
@@ -56,11 +61,14 @@
     "com.onefinance.one",
     "com.propel.ebenefits"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-09T07:27:15.336Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:20:18.781Z"
+  "fetchedAt": "2026-12-09T07:27:15.013Z"
 }

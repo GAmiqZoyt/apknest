@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/I-odCFnXp_4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 1232888,
+  "ratings": 1233018,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.2026.11.30.1453",
+  "version": "4.2026.12.08.1444",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 31, 2016",
-  "updated": "2026-12-06",
-  "recentChanges": "This update includes the addition of Simplified Chinese translations for users in Singapore, enhancing the app&#39;s accessibility. We&#39;ve also improved the handling of outgoing calls by matching call numbers more accurately. Additionally, we&#39;ve addressed several issues to enhance the app&#39;s performance and stability. If you&#39;re enjoying the app, we&#39;d appreciate a 5-star review.",
+  "updated": "2026-12-08",
+  "recentChanges": "This update includes general performance enhancements to improve your experience. If you&#39;re enjoying the app, we&#39;d appreciate a 5-star review.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.eyecon.global&hl=en&gl=us",
   "privacyPolicy": "http://www.eyecon-app.com/docs/private_policy.html",
   "versionHistory": [
+    {
+      "version": "4.2026.12.08.1444",
+      "date": "2026-12-08",
+      "changes": "This update includes general performance enhancements to improve your experience. If you&#39;re enjoying the app, we&#39;d appreciate a 5-star review."
+    },
     {
       "version": "4.2026.11.30.1453",
       "date": "2026-12-06",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/eyecon-caller-id-spam-block/com.eyecon.global",
+    "checkedAt": "2026-12-09T07:28:41.489Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Eyecon Caller ID & Spam Block APK for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:22:16.749Z"
+  "fetchedAt": "2026-12-09T07:28:41.148Z"
 }

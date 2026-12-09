@@ -1,0 +1,55 @@
+{
+  "appId": "dk.rejsekort.rejsebillet",
+  "slug": "rejsebillet",
+  "title": "Rejsebillet",
+  "summary": "Your app for traveling and tickets across Denmark",
+  "description": "With Rejsebillet you can buy tickets and commuter passes for bus, train, metro, and light rail in all of Denmark.\n\nIf you are travelling one time from A to B, you can buy a ticket by entering your point of departure and arrival and complete a purchase. The ticket is valid for one progressive journey on the route shown on the ticket. If you accept localization, your point of departure will be your current position by default.\n\nYou can also buy a zone ticket. It allows you to travel unlimited with bus, train, metro, and light rail in the selected zones within a certain time period.\n\nIf you buy a Commuter Pass you get unlimited access to journeys by bus, train, and light rail within a specific area and a certain time frame. You can choose to buy access to DSB 1’ as an addition to your Commuter Pass. On Zealand you can buy a Commute20.\n\nIf you travel in the capital area and want to travel by metro with your commuter product, you can buy a metro supplement as a part of your pass. If you chose not to buy metro supplement with your pass and want to travel by metro a given day, you can purchase a supplementary metro ticket to gain access to the metro from day to day.\n\nIt is also possible to buy a ticket for your bicycle if you are travelling with the metro. You can also buy a supplementary ticket for DSB 1’ if you want to travel first-class by train from day to day. Each product requires that you already have a ticket that covers your journey.\n\nRejsebillet is developed by Rejsekort and Rejseplan A/S. Rejsekort og Rejseplan A/S ensures the collaboration between Arriva Tog, DSB, Nordjyllands Trafikselskab, Trafikselskabet Movia, FynBus, Sydtrafik, Midttrafik, Bornholms Amts Trafikselskab, and Metroselskabet to help create a cohesive public transport system in Denmark.\n\nTo start using Rejsebillet you need to enter your phone number, which all your future purchases will be linked to. If you are buying a commuter product, you need to enter further information, including name, email, and date of birth.\n\nPurchases in Rejsebillet is made by using MobilePay or your payment card. You can save your payment card details in Rejsebillet and access them via biometrics or a PIN code chosen by you, so you do not have to enter all card details every time you buy a ticket or renew a commuter product. The following cards are accepted for payment: Visa/Dankort, MasterCard, Visa, Visa Electron, and Maestro. The payment card details are stored with Billwerk+.\n\nRemember always to purchase your ticket before starting your journey.",
+  "developer": "Rejsekort & Rejseplan A/S",
+  "developerWebsite": "https://www.rejsebillet.dk",
+  "genre": "Travel & Local",
+  "genreId": "TRAVEL_AND_LOCAL",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/2z2rrBLEC6MffVR-ZfFsUVGmdPPrGC8HYAKIYzx3ksgeX9cECE53nICXWwa0QhoBhF_VXOAiCc0dyEuvsigqzA",
+  "headerImage": "https://play-lh.googleusercontent.com/IYJrlWAPYNamTxLMHgZGeZwdGlwmNuWz062X9l8hSqYj1RiD52m6V9aUdgmYaNvdNDjxBlhxhXGEIx1ttgVzeg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/7YGlOcFJWPQcxcCn5jkgHsk1wsxlPWXI2HUZles5L1GPy30EJdqQtN8m6Xq2YHuqX649VMvCQwoP_N5ijPUQbtQ",
+    "https://play-lh.googleusercontent.com/1yGdpESAldWFJdGgmuvbRoLnDVzDp0lzZks3nSI9hUN5pLvOD52YUbN1pXlVJuxNFHdRdZdFg-evdlF_6PvPpg",
+    "https://play-lh.googleusercontent.com/kPKyUxp8I3Fd7hDPBdYkTgwfi8DT3KiAZyVIoC6XXQ_00TpXtP8TIfvNXzuNI3ib3-W0UcdBk4Zk6lwO1YMIlXY",
+    "https://play-lh.googleusercontent.com/zCffXX7JRYBkqiVbl4nOpjl5R0FHPqFes5e8YpeBmhnrdcSb6HOPT2Td0rdrQPNiIXIREbNmbxVe53OkWXlg",
+    "https://play-lh.googleusercontent.com/LNJOQUtC6gahmNvAFAnLhUxrHwqIFGPzgu0fFIbRkKmlek2LQWmwoY5-iQhDW5n8HrNEPQ79P7kowpPyGRWU-w",
+    "https://play-lh.googleusercontent.com/3lgxNLPswF7jEoB_NUlqz7Oo6qkoA0heF2okeZJiyNpwdlLTOONRPoEgeQy_Qup5z_3xOGprpjKQltk5_cmb",
+    "https://play-lh.googleusercontent.com/qirUpXb7buL1w_tv19ga8Cw-Xq2ZIzAdaWGOV4t0CK7QKNqAwRYa8K4OtiO-Slnu9VIzlmZFIhAZ1QhF1LCs"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 7086,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.13.9",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jun 20, 2023",
+  "updated": "2026-12-07",
+  "recentChanges": "Bug fixes and improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=dk.rejsekort.rejsebillet&hl=en&gl=us",
+  "privacyPolicy": "https://www.rejsekortrejseplan.dk/da-dk/vilkaar-og-bestemmelser/privatlivs-og-cookiepolitik/privatlivs-og-cookiepolitik",
+  "versionHistory": [
+    {
+      "version": "1.13.9",
+      "date": "2026-12-07",
+      "changes": "Bug fixes and improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-09",
+  "fetchedAt": "2026-12-09T07:45:28.964Z"
+}

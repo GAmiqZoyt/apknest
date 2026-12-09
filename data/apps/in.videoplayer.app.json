@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "2.5.3",
+  "version": "2.5.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 17, 2026",
-  "updated": "2026-11-30",
-  "recentChanges": "• Fixed a crash after choosing VideoPlayer as the default player\n• Fixed a crash when playing a folder with hundreds of videos\n• Fixed a crash when reopening a file picked earlier from Continue watching\n• Fixed a crash when the player opened while the app was in the background\n• Files picked with Open file / Open VPVideo now stay in Continue watching",
+  "updated": "2026-12-09",
+  "recentChanges": "• Updates are easier: when a new version is out, a small bar in the library downloads it in the background, so you can keep watching\n• A box ad when you pause (it goes as soon as you press play) and an occasional full-screen ad after watching keep VideoPlayer free\n• Still never an ad while a video plays, and none in your first day",
   "playUrl": "https://play.google.com/store/apps/details?id=in.videoplayer.app&hl=en&gl=us",
   "privacyPolicy": "https://videoplayer.in/privacy/",
   "versionHistory": [
+    {
+      "version": "2.5.6",
+      "date": "2026-12-09",
+      "changes": "• Updates are easier: when a new version is out, a small bar in the library downloads it in the background, so you can keep watching\n• A box ad when you pause (it goes as soon as you press play) and an occasional full-screen ad after watching keep VideoPlayer free\n• Still never an ad while a video plays, and none in your first day"
+    },
     {
       "version": "2.5.3",
       "date": "2026-11-30",
@@ -46,11 +51,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/videoplayer-ai-video-player/in.videoplayer.app",
+    "checkedAt": "2026-12-09T07:29:44.080Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:23:43.952Z"
+  "fetchedAt": "2026-12-09T07:29:43.798Z"
 }

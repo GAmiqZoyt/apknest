@@ -24,17 +24,22 @@
   "ratings": 1990,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "9.4.4",
+  "version": "9.4.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 25, 2016",
   "updated": "2026-12-04",
-  "recentChanges": "Löser ett problem som gjorde att undertexter inte kunde slås av i Musikhjälpen.",
+  "recentChanges": "Buggfixar och förbättringar",
   "playUrl": "https://play.google.com/store/apps/details?id=se.svt.duo&hl=en&gl=us",
   "privacyPolicy": "https://www.svt.se/duo/anvandarvillkor",
   "versionHistory": [
+    {
+      "version": "9.4.5",
+      "date": "2026-12-04",
+      "changes": "Buggfixar och förbättringar"
+    },
     {
       "version": "9.4.4",
       "date": "2026-12-04",
@@ -48,5 +53,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:37:46.769Z"
+  "fetchedAt": "2026-12-09T07:50:09.399Z"
 }
