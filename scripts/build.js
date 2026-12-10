@@ -57,7 +57,7 @@ function img(url, size, mode = 's') {
 const iconOf = (a, size = 128) => a.localIcon || img(a.icon, size);
 const shotsOf = (a) => (a.localScreenshots?.length ? a.localScreenshots : a.screenshots.map((s) => img(s, 480, 'h')));
 
-const stars = (score) => (score ? `<span class="stars" style="--r:${score}" aria-label="Rated ${score} out of 5"></span><b>${score}</b>` : '');
+const stars = (score) => (score ? `<span class="stars" style="--r:${score}" role="img" aria-label="Rated ${score} out of 5"></span><b>${score}</b>` : '');
 const fmtDate = (d) => (d ? new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '—');
 const fillUrl = (u, a) => u.replace('{id}', encodeURIComponent(a.appId)).replace('{q}', encodeURIComponent(a.title)).replace('{slug}', slugify(a.title));
 // Verified link (from the fetch check) → fallback search if the app isn't there → URL pattern
@@ -105,7 +105,9 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? abs(
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
 ${head}
 </head>
@@ -133,8 +135,8 @@ ${body}
       <a class="logo" href="/">${LOGO}</a>
       <p class="muted">${esc(S.tagline)}. We never host or modify app files — every download link goes to Google Play or a trusted mirror that verifies the developer's original signature.</p>
     </div>
-    <div><h4>Browse</h4>${config.categories.map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join('')}</div>
-    <div><h4>Site</h4><a href="/latest/">Latest updates</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/dmca/">DMCA / Removal</a><a href="/privacy/">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a></div>
+    <div><h2 class="foot-h">Browse</h2>${config.categories.map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join('')}</div>
+    <div><h2 class="foot-h">Site</h2><a href="/latest/">Latest updates</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/dmca/">DMCA / Removal</a><a href="/privacy/">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a></div>
   </div>
   <div class="wrap copy muted">© ${YEAR} ${esc(S.name)}. All app names, logos and trademarks belong to their respective owners.</div>
 </footer>
@@ -397,7 +399,7 @@ ${crumbs(crumbItems)}
 
   <section id="versions"><h2>Version history</h2>
     ${whatsNew ? `<p class="new"><b>What's new in ${esc(a.version)}:</b> ${esc(whatsNew)}</p>` : ''}
-    <table class="tbl ver-tbl"><thead><tr><th>Version</th><th>Released</th><th>Changes</th><th></th></tr></thead><tbody>
+    <table class="tbl ver-tbl"><thead><tr><th>Version</th><th>Released</th><th>Changes</th><th>APK</th></tr></thead><tbody>
     ${a.versionHistory.map((v, i) => `<tr><td><b>${esc(v.version)}</b>${i === 0 ? ' <span class="tag">Latest</span>' : ''}</td><td>${fmtDate(v.date)}</td><td>${esc((v.changes || '—').slice(0, 220))}</td><td><a href="${dlUrl(a)}"${NEWTAB}>Download</a></td></tr>`).join('')}
     </tbody></table>
     <p class="muted small">Older versions are available from ${esc(config.mirrors[0].name)}. Installing an older version may require uninstalling the current one first.</p>
