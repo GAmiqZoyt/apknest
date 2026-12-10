@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1774,
+  "ratings": 1780,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "1.4",
@@ -45,7 +45,13 @@
       "changes": "Welcome to AT4K Launcher v1.4 best Google TV Launcher\n1. Multi language support\n2. Hide app labels\n3. Hide time and date on screensaver\n4  Wide centre widgets (3 column)\n5. Rename apps\n6. Show cards of whatever app you want\n7. Huge performance improvements\n8. New welcome and setup screen\n9. Fixed several bugs"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.overdevs.at4k",
+    "com.overdevs.rdx",
+    "com.overdevs.kyulauncher",
+    "com.offchess",
+    "com.overdevs.miai"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/at4k-launcher/com.overdevs.at4k",
     "checkedAt": "2026-12-09T12:56:37.350Z"
@@ -55,5 +61,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:56:37.020Z"
+  "fetchedAt": "2026-12-10T15:29:48.108Z"
 }

@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.1",
+  "version": "1.1.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 17, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.SansakaStudio.SepedaOnthelSimulatorIndonesia&hl=en&gl=us",
   "privacyPolicy": "https://sansakastudio.biz.id/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.2",
+      "date": "2026-12-10",
+      "changes": ""
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-09",
@@ -54,11 +59,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sepeda-onthel-bmx-simulator/com.SansakaStudio.SepedaOnthelSimulatorIndonesia",
+    "checkedAt": "2026-12-10T15:35:13.161Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:00:22.026Z"
+  "fetchedAt": "2026-12-10T15:35:12.804Z"
 }

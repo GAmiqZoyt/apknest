@@ -1,0 +1,56 @@
+{
+  "appId": "ie.dsp.mygovid",
+  "slug": "mygovid",
+  "title": "MyGovID",
+  "summary": "Verify Your Identity — Ireland",
+  "description": "MyGovID is the Government of Ireland’s digital identity application that allows you to verify your identity, receive a Public Services Card (PSC), and access a range of online Irish government services.\n\nTo verify your identity online, you need to:\n1.\tHave a basic MyGovID account\n2.\tBe 16 years of age or older\n3.\tHave a valid Irish passport\n4.\tHave proof of your address on the island of Ireland\n\nIf you do not have a basic MyGovID account, you can get one by going to www.mygovid.ie and completing the following steps:\n1.\tClick ‘Create an Account Now’ in the top right corner of the page\n2.\tEnter your personal details\n3.\tEnter the one-time passcode that was sent to your email address\n4.\tAgree to the terms and conditions.\n\nWith a basic MyGovID account, you can verify your identity by downloading the MyGovID App and logging in using the details of your basic MyGovID account. You will be guided through the following steps:\n\nStep 1: Identity Document\nYou need to confirm your identity by taking a selfie, taking a photo of your passport and scanning your passport with your phone. These steps match your selfie with your passport photo to help confirm your identity.\n\nStep 2: Additional Details\nYou need to provide your birth surname, your mother’s birth surname, confirm your address, and provide proof of your address on the island of Ireland. Proof of your address must be a recent document that shows your name and address such as a utility bill, insurance policy, or other official document. The document must be dated within the past 6 months.\n\nStep 3: Account Security\nIn order to keep your verified MyGovID account secure, you will be asked to select two  security questions and enter your mobile phone number. Each time you log in to your MyGovID account, you will receive a one-time passcode to the mobile phone number you provide.\n\nYour submitted online application will be reviewed and you will receive an email in approximately 10 working days. If approved, you will be able to access a range of online Irish government services using your new verified MyGovID account and you will receive your Public Services Card, by post, to the address you provided.\n\n\n\nIf your application is not successful, you will need to attend your local Intreo Centre to complete your application.\n\nYour personal information will not be stored in the application or on your mobile phone once you complete your application. Only the minimum personal information required to access online Irish government services is provided. For more information, visit www.MyGovID.ie.",
+  "developer": "MyGovId",
+  "developerWebsite": "https://www.mygovid.ie/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/YLuoKehFvtY7bNK2YlupyUOCyNs96PM0b6UczJRatS-LrrFcjmI5fYtsWZo3cBq5b30tFKDpM78YrJEe_fKTHX8",
+  "headerImage": "https://play-lh.googleusercontent.com/P93X5qrs94t09J757g3PCNGSe9dH3o52NtKVwDa2NqwZsl9L3zqBobA8rkDWoHU4_wjuQaTzrFjmoOosm-F2mQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/aP27Cr65aekfo_fwx4fxmtZBxcBdqp3o811fRMGN4D6Q-gjvB6Xx9g9uB6pwbZdteuy95526VYsZBDpakjLF",
+    "https://play-lh.googleusercontent.com/9DQK2XQJFAf2meWxEiG--AoUqTaHV0LETn6BzdRIuGlT4yqJ21pr1ruBfoqwCpV0aMpexnGb7EJ-jvDy-a91hQ",
+    "https://play-lh.googleusercontent.com/eQO8_Kz-TKF6GFsTAXDV5dRe3ybaqSFBu0UanTj7vJk6QjVRSHQfLA7rt-0pOBbHnwh29p9_UwUyU8J3J4kTDg",
+    "https://play-lh.googleusercontent.com/g9gdfiYBl1V2MhPr0ox9tTTPYe_ZzMmzDZ7yLmQFu0FmiS7ex2L2N8dvsDYMesT-i_xM1020bO3IpZKpvd3gHA",
+    "https://play-lh.googleusercontent.com/gGd_1LuaGqnWsbQN2ZE71UxVeovM9X_a01n18TVsM7JKRuUsoLZViEja0Aps_NZcR7Av0Pi5Ao_hVufRh9aLR2A",
+    "https://play-lh.googleusercontent.com/4TrZvR1MzJUXAvixc68KpSjxSN75IlffjT_xDnkTd-1Xl1BrV6rbBtfHb3Gwn51TLHjLCF0MRF2T2bVMU_TDtg",
+    "https://play-lh.googleusercontent.com/4eC3mzx6269yyUrNCq2lr2sDYEIkA1S4DgD4E7AgGN3qvGyn3YdEvKPvgEHZrXesqnePMJG1twtve5a1M40SCQ",
+    "https://play-lh.googleusercontent.com/ERUHaC73e68is7ZvBo6huyc4NPHdW9l87Aoept2UnMf_73S27L5K3L62PGB2aC9KIfX7JVyvQz54aCXYSVe0OvU"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.7.5",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jan 16, 2024",
+  "updated": "2026-07-22",
+  "recentChanges": "- Fixed issues causing network errors blocking the user journey\n- Adapted to Google Play Store requirements regarding file sharing permissions",
+  "playUrl": "https://play.google.com/store/apps/details?id=ie.dsp.mygovid&hl=en&gl=us",
+  "privacyPolicy": "https://www.mygovid.ie/en-IE/Privacy",
+  "versionHistory": [
+    {
+      "version": "1.7.5",
+      "date": "2026-07-22",
+      "changes": "- Fixed issues causing network errors blocking the user journey\n- Adapted to Google Play Store requirements regarding file sharing permissions"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:39:50.334Z"
+}

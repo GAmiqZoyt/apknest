@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1231720,
+  "ratings": 1232900,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "Varies with device",
+  "version": "493.13",
   "androidVersion": "Varies with device",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 9, 2011",
-  "updated": "2026-12-08",
-  "recentChanges": "Your PR, live on your wrist. Live Segments are now on the Strava app for Wear OS by Google devices: your watch shows how you&#39;re doing against your PR in real time. Subscribers see the exact gap and can load a route to their recording and navigate it from their watch. Update your watch to get it.",
+  "updated": "2026-12-10",
+  "recentChanges": "Switch any activity to Hybrid Racing and give your HYROX training a home on Strava. Tag it as a race, simulation, or training, and your Workout Log will mirror the race format. Follow a guided series built for your goal, like Strength for Runners or Core workout. Available to subscribers.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.strava&hl=en&gl=us",
   "privacyPolicy": "https://www.strava.com/privacy",
   "versionHistory": [
+    {
+      "version": "493.13",
+      "date": "2026-12-10",
+      "changes": "Switch any activity to Hybrid Racing and give your HYROX training a home on Strava. Tag it as a race, simulation, or training, and your Workout Log will mirror the race format. Follow a guided series built for your goal, like Strength for Runners or Core workout. Available to subscribers."
+    },
     {
       "version": "Varies with device",
       "date": "2026-12-08",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:49:13.138Z"
+  "fetchedAt": "2026-12-10T15:47:11.096Z"
 }

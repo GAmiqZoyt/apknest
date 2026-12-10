@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=ljiYJz8esgM",
   "score": 4.4,
-  "ratings": 37145,
+  "ratings": 37146,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.2.49",
+  "version": "5.2.52",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 14, 2023",
-  "updated": "2026-12-03",
-  "recentChanges": "“Apply via” no longer lists One4Wall itself among the apps you can pick.",
+  "updated": "2026-12-09",
+  "recentChanges": "• Faster full-res wallpaper apply on Home &amp; Lock\n• Upgraded Image Editor: Subject FX, Duotone, Tone, OLED Black, 12 fonts, Lock/Home overlays, Split Compare, Smart Extend &amp; direct Apply\n• Shareable Style Recipes via links &amp; codes\n• Animated Gradient Live Wallpaper (Dark Mode &amp; charging reactive)\n• Match My Setup screenshot matcher, custom Auto Wallpaper hours &amp; 1-tap Daily Widget shuffle\n• 2.5D depth fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=one4studio.wallpaper.one4wall&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/walls-privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.2.52",
+      "date": "2026-12-09",
+      "changes": "• Faster full-res wallpaper apply on Home &amp; Lock\n• Upgraded Image Editor: Subject FX, Duotone, Tone, OLED Black, 12 fonts, Lock/Home overlays, Split Compare, Smart Extend &amp; direct Apply\n• Shareable Style Recipes via links &amp; codes\n• Animated Gradient Live Wallpaper (Dark Mode &amp; charging reactive)\n• Match My Setup screenshot matcher, custom Auto Wallpaper hours &amp; 1-tap Daily Widget shuffle\n• 2.5D depth fixes"
+    },
     {
       "version": "5.2.49",
       "date": "2026-12-03",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:49:01.753Z"
+  "fetchedAt": "2026-12-10T15:46:33.329Z"
 }

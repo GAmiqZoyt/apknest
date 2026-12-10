@@ -25,32 +25,43 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 7655,
+  "ratings": 7711,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 3, 2025",
-  "updated": "2026-11-26",
-  "recentChanges": "A simpler way to send parcels is here!\n\nWhat&#39;s new:\n\n- Choose your parcel size and delivery option, and see the estimated price upfront.\n- Send parcels abroad and add customs details directly in the app.\n- Pay securely by card, bank link, Apple Pay or Google Pay.",
+  "updated": "2026-12-09",
+  "recentChanges": "We&#39;ve made improvements to make sending, tracking and managing your parcels even easier.\n\n- Improved shipment tracking and parcel management.\n- Enhanced parcel sending and pickup experience.\n- General performance improvements and bug fixes.\n\nUpdate to the latest version for a smoother Omniva experience!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.omnivagroup.app&hl=en&gl=us",
   "privacyPolicy": "https://www.omniva.ee/data_protection",
   "versionHistory": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-09",
+      "changes": "We&#39;ve made improvements to make sending, tracking and managing your parcels even easier.\n\n- Improved shipment tracking and parcel management.\n- Enhanced parcel sending and pickup experience.\n- General performance improvements and bug fixes.\n\nUpdate to the latest version for a smoother Omniva experience!"
+    },
     {
       "version": "1.2.4",
       "date": "2026-11-26",
       "changes": "A simpler way to send parcels is here!\n\nWhat&#39;s new:\n\n- Choose your parcel size and delivery option, and see the estimated price upfront.\n- Send parcels abroad and add customs details directly in the app.\n- Pay securely by card, bank link, Apple Pay or Google Pay."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "ch.postfinance.android",
+    "com.bluegate.app",
+    "hr.asseco.android.intesa.isbd.ispba",
+    "com.ifast.gb",
+    "dk.danskebank.mobilepay"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:31.045Z"
+  "fetchedAt": "2026-12-10T15:42:00.780Z"
 }

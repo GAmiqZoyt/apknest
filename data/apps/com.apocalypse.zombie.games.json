@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/jOBdykfYx7Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 23473,
+  "ratings": 23570,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.24.1",
+  "version": "1.25.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.apocalypse.zombie.games&hl=en&gl=us",
   "privacyPolicy": "https://deadtarget.com/",
   "versionHistory": [
+    {
+      "version": "1.25.0",
+      "date": "2026-12-08",
+      "changes": ""
+    },
     {
       "version": "1.24.1",
       "date": "2026-12-01",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:56:19.311Z"
+  "fetchedAt": "2026-12-10T15:29:32.453Z"
 }

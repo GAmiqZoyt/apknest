@@ -28,7 +28,7 @@
   "ratings": 0,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.136.0",
+  "version": "1.137.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.action.consumerapp&hl=en&gl=us",
   "privacyPolicy": "https://www.action.com/nl-nl/privacy-statement/",
   "versionHistory": [
+    {
+      "version": "1.137.0",
+      "date": "2026-12-07",
+      "changes": "In deze versie hebben we wederom een aantal verbeteringen doorgevoerd, waarmee we de stabiliteit van de app verder willen verbeteren. Veel plezier! Heb je vragen of feedback? Mail ons dan gerust op consumerapp@action.com"
+    },
     {
       "version": "1.136.0",
       "date": "2026-11-23",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:01:27.934Z"
+  "fetchedAt": "2026-12-10T15:36:11.125Z"
 }

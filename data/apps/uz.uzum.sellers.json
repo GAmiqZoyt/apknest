@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.40.1",
+  "version": "2.41.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 23, 2023",
-  "updated": "2026-11-23",
-  "recentChanges": "Hisobotlar bilan yangi bo’limni qo’shdik — endi ularni ilovada yuklab olish mumkin",
+  "updated": "2026-12-09",
+  "recentChanges": "∙ Qayta aloqa — to’g’ridan-to’g’ri menyudan. Shaxsiy kabinet haqida fikringizni yozing yoki taklifingiz bilan bo’lishing\n ∙ Reklama havolalarida izlash va filtrlar. Kerakli havolalarni tezroq toping\n ∙ FBS va DBS buyurtmalarini izlash. Buyurtmani raqami yoki xaridor ko’radigan ID orqali toping — masalan, xaridor sizga chatda yozgan bo’lsa\n ∙ Do’konlar bo’yicha filtrlar. Pul yechib olish tarixiga do’konlar bo’yicha filtr qo’shdik: har bir do’kondan qancha yechib olinganini ko’rasiz.",
   "playUrl": "https://play.google.com/store/apps/details?id=uz.uzum.sellers&hl=en&gl=us",
   "privacyPolicy": "https://legal.uzum.uz/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "2.41.0",
+      "date": "2026-12-09",
+      "changes": "∙ Qayta aloqa — to’g’ridan-to’g’ri menyudan. Shaxsiy kabinet haqida fikringizni yozing yoki taklifingiz bilan bo’lishing\n ∙ Reklama havolalarida izlash va filtrlar. Kerakli havolalarni tezroq toping\n ∙ FBS va DBS buyurtmalarini izlash. Buyurtmani raqami yoki xaridor ko’radigan ID orqali toping — masalan, xaridor sizga chatda yozgan bo’lsa\n ∙ Do’konlar bo’yicha filtrlar. Pul yechib olish tarixiga do’konlar bo’yicha filtr qo’shdik: har bir do’kondan qancha yechib olinganini ko’rasiz."
+    },
     {
       "version": "2.40.1",
       "date": "2026-11-23",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T07:49:11.379Z"
+  "fetchedAt": "2026-12-10T15:47:44.690Z"
 }

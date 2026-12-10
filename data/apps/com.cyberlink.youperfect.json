@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 2045328,
+  "ratings": 2045139,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "6.23.1",
+  "version": "6.23.2",
   "androidVersion": "10",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.cyberlink.youperfect&hl=en&gl=us",
   "privacyPolicy": "https://www.perfectcorp.com/stat/BeautyCircle/enu/privacy.html?utm_source=ycp&utm_medium=android&utm_campaign=policypage",
   "versionHistory": [
+    {
+      "version": "6.23.2",
+      "date": "2026-12-08",
+      "changes": "We’ve packed this update with powerful editing tools to make every edit faster, smarter, and more fun!\n\n- AI Pose: Strike the perfect pose! Choose from 24 female and 16 male pose templates, upload reference photos, and generate realistic edits.\n- New AI Video Models: Try Kling 4.0 &amp; Vidu Q4 Preview for lifelike detail, stereo sound with accurate lip sync, and more coherent storytelling.\n\nUpdate now and discover a smarter way to create amazing photos!"
+    },
     {
       "version": "6.23.1",
       "date": "2026-11-27",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:50:46.086Z"
+  "fetchedAt": "2026-12-10T15:26:53.494Z"
 }

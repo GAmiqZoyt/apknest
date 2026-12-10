@@ -25,21 +25,26 @@
     "https://play-lh.googleusercontent.com/3aZSUPhiAl5-LDVBj8x4ULGXHjR-2_D2w7CGn1bvpZ1HPzREVBSre4b06AMtIoDUA-0oVC8GkHiWf3P9Q7PqCA"
   ],
   "video": "",
-  "score": 4.7,
-  "ratings": 4395,
+  "score": 4.6,
+  "ratings": 4423,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.6",
+  "version": "1.1.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 19, 2026",
-  "updated": "2026-11-25",
-  "recentChanges": "- NEW Plex, Jellyfin, Emby and Trakt integrations\n- NEW Cupertino design and Glide focus animation\n- NEW Data usage widget and manufacturer settings\n- Improved Faster startup and fewer &quot;not responding&quot; errors\n- Fixed apps opened with a PIN closing after a while\n- Fixed typing with the Google TV phone app keyboard\n- Reddit source removed after Reddit closed its feeds",
+  "updated": "2026-12-08",
+  "recentChanges": "- NEW Nuvio and Stremio integrations\n- NEW Wallpaper plugins and feeds\n- NEW Festive moods for Christmas and more\n- NEW Media keys like Play/Pause as button actions\n- NEW Estonian\n- Improved New clouds and softer weather scenes\n- Improved More natural colours from your wallpaper\n- Fixed the remote not responding after a restart on some TVs\n- Fixed system settings not opening on Fire TV\n- Fixed the screensaver closing on Pause or Next\n- Fixed Apple clips from Aerial Views not playing",
   "playUrl": "https://play.google.com/store/apps/details?id=com.klevico.monet&hl=en&gl=us",
   "privacyPolicy": "https://www.monetlauncher.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.1.8",
+      "date": "2026-12-08",
+      "changes": "- NEW Nuvio and Stremio integrations\n- NEW Wallpaper plugins and feeds\n- NEW Festive moods for Christmas and more\n- NEW Media keys like Play/Pause as button actions\n- NEW Estonian\n- Improved New clouds and softer weather scenes\n- Improved More natural colours from your wallpaper\n- Fixed the remote not responding after a restart on some TVs\n- Fixed system settings not opening on Fire TV\n- Fixed the screensaver closing on Pause or Next\n- Fixed Apple clips from Aerial Views not playing"
+    },
     {
       "version": "1.1.6",
       "date": "2026-11-25",
@@ -56,5 +61,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:56:35.488Z"
+  "fetchedAt": "2026-12-10T15:29:47.391Z"
 }

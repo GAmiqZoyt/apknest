@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 1811610,
+  "ratings": 1811714,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "17.14.23",
+  "version": "17.14.24",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 30, 2026",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lidl.eci.lidlplus&hl=en&gl=us",
   "privacyPolicy": "https://lidlplus.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "17.14.24",
+      "date": "2026-12-09",
+      "changes": ""
+    },
     {
       "version": "17.14.23",
       "date": "2026-12-07",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/lidl-plus/com.lidl.eci.lidlplus",
+    "checkedAt": "2026-12-10T15:33:41.190Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Lidl Plus APK",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:59:31.297Z"
+  "fetchedAt": "2026-12-10T15:33:40.925Z"
 }

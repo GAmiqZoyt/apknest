@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.8",
+  "version": "1.10",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 20, 2026",
-  "updated": "2026-12-06",
-  "recentChanges": "Made UI improvements for a smoother user experience.\nFixed minor bugs and improved game stability.\nOptimized overall gameplay performance.",
+  "updated": "2026-12-09",
+  "recentChanges": "Made UI improvements\nFixed minor bugs and improved game stability.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mm.rope.swing.hero.miami.city&hl=en&gl=us",
   "privacyPolicy": "https://minimobileapps.blogspot.com/p/privacy-and-data-policy.html",
   "versionHistory": [
+    {
+      "version": "1.10",
+      "date": "2026-12-09",
+      "changes": "Made UI improvements\nFixed minor bugs and improved game stability."
+    },
     {
       "version": "1.8",
       "date": "2026-12-06",
@@ -46,11 +51,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sheru-bhai-rich-lion-king-3d/com.mm.rope.swing.hero.miami.city",
+    "checkedAt": "2026-12-10T15:32:50.399Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:59:06.801Z"
+  "fetchedAt": "2026-12-10T15:32:50.135Z"
 }

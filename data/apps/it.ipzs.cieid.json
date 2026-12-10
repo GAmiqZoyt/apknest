@@ -1,0 +1,55 @@
+{
+  "appId": "it.ipzs.cieid",
+  "slug": "cieid",
+  "title": "CieID",
+  "summary": "App to access the services of the PP.AA with the electronic identity card",
+  "description": "With the CieID app, you can access the online services of public administrations and private individuals participating in the \"Enter with CIE\" program.\n\nActivate your CIE credentials (level 1 and 2) at www.cartaidentita.it, open the app, and set up simplified access. You can authorize access from your PC simply by:\n- scanning the QR code on the access request page from the app and entering the CieID app code you created during device certification; if biometrics are enabled, access is even easier because you can use it instead of the CieID app code.\n\nOr\n\n- entering your CieID credentials (username and password) on the access request page will receive a push notification in the app that you must accept using your CieID app code or biometrics.\n\nIf you access the online service from a smartphone, authenticate with your CieID credentials or open the app and enter your CieID app code. Use biometric recognition if enabled.\n\nIf you have a smartphone with Android 6.0 or later, equipped with NFC technology, you can choose to log in with the highest level of security (level 3). After receiving your Electronic Identity Card, open the app and register your card by entering the eight-digit PIN and tapping the card against the back of your smartphone when prompted.\n\nThe CieID app also offers a PUK recovery feature for citizens with an Electronic Identity Card who have associated an email address or mobile number with their digital identity.\n\nAccessibility statement: https://form.agid.gov.it/view/66413cb0-88cd-11f0-beb7-df733bfc235a",
+  "developer": "Istituto Poligrafico e Zecca dello Stato S.p.A.",
+  "developerWebsite": "https://www.cartaidentita.interno.gov.it/cie-id/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/tZLDrN1kNCvEY4DPNHY5jNt81AhS2QHWGHMq7d_GEkVIq0XKbCR0ClSc24aPxZG9uVEyQKUzplCQQd7oZxp4kmY",
+  "headerImage": "https://play-lh.googleusercontent.com/QoX9aTaZHbc9k3CEAL_-Q0eS2R000sIxG6r1_FV86WUkL24Bj3S8vX1eH4FqGhBUSSSMWjTEsoMLx-XnUfo8bw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/7JPuDEz2biwR1Zi7oE8-i-2OTmes0RBTo_wrzde4h9mZ7gwvqux9Sx1usUK2QHwzZnFyEH_0XB2xatZDg3FmXg",
+    "https://play-lh.googleusercontent.com/uRiKXPoUmnl3DAsn-26K5oz9I_3Wp5Ohnjp42N14SkW0eqcOvz293Y4Jo69lwJrUEMR4of4NpUs15oH899p4H-c",
+    "https://play-lh.googleusercontent.com/qRMG-9NrrtyHaIKG1y8qKobuRO5jIsGNv9hNrGcCQ6xRW1d6y0ylUGj6fJH6uVV_f5Xq2831sWcvgsih6XEqYow",
+    "https://play-lh.googleusercontent.com/BVYW26w53mRAvwzC41Tw1MCXE36aLvmjTVZMAZTHcHSl7Ef6bnNPoPdAphUXMOcpJeRIcMpDg0Sd8pYfw0E6",
+    "https://play-lh.googleusercontent.com/weAFcfuVGoXs8S8XHQQU4JcpZwaD8J3qBjbZHPTAHXO2aRy25H_NjMGgCwAk5xP8MZFAbtie6uGmDMpYvciSDXI",
+    "https://play-lh.googleusercontent.com/qhaJKH41ycjLFyf2DxobZrvTYyXD0mAlFfRnUgRLG0BscMWMbQflOJFvsYj9070BPVYwqHZJAh-eh9nsWaaW",
+    "https://play-lh.googleusercontent.com/D0-n_S0xjGrnbyxc2UfJJXzGw0nOfiTG-J1sQDPMWCkdp0LRzxtN0Wub2j0531kfvPDkZhXRSVOOzGMU5SFOgw"
+  ],
+  "video": "",
+  "score": 4.6,
+  "ratings": 771658,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "1.7.31",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jan 19, 2019",
+  "updated": "2026-12-09",
+  "recentChanges": "In questo aggiornamento abbiamo risolto alcuni bug e inserito dei miglioramenti sulla base dei vostri suggerimenti.",
+  "playUrl": "https://play.google.com/store/apps/details?id=it.ipzs.cieid&hl=en&gl=us",
+  "privacyPolicy": "https://idserver.servizicie.interno.gov.it/idp/privacy_android.jsp",
+  "versionHistory": [
+    {
+      "version": "1.7.31",
+      "date": "2026-12-09",
+      "changes": "In questo aggiornamento abbiamo risolto alcuni bug e inserito dei miglioramenti sulla base dei vostri suggerimenti."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:40:06.552Z"
+}

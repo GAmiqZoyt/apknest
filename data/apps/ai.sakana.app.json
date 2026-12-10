@@ -1,0 +1,56 @@
+{
+  "appId": "ai.sakana.app",
+  "slug": "sakana-ai-app",
+  "title": "Sakana AI App",
+  "summary": "AI chat in your language. Ask, write, work with files. From Sakana AI in Tokyo.",
+  "description": "Ask in your language. Get answers in your language.\n\nThe official Sakana AI app. From everyday questions to brainstorming, just ask. Chat in English, Japanese, or other languages, and it answers in the language you write in.\n\nWHAT YOU CAN DO\n• Ask and research\nGet clear answers on a wide range of topics. Web search brings in the latest news and trends.\n\n• Write and polish\nDraft emails, reports, and social media posts just by describing what you want. Then refine the tone to your liking.\n\n• Files and images\nAttach PDF, Word, Excel, CSV, and images to summarize and analyze.\n\n• Code and data\nWrite and run Python, analyze data, and create charts on the spot.\n\n• Create documents\nProduce reports and slides as HTML, PDF, or PowerPoint.\n\nCHOOSE YOUR MODEL AND STYLE\n• Sakana Fugu Max\nCombines AIs with different strengths into one answer. Built by Sakana AI to handle complex, multi-step work.\n\n• Sakana Namazu\nSakana AI's model for a wide range of everyday tasks. At home in Japanese, from polite speech to everyday phrasing. When you need Japanese, for work, study, or travel, Namazu is the one to turn to.\n\n• Response styles\nChoose from Standard, Polite, and Osaka. Osaka replies in Osaka-dialect Japanese, no matter what language you write in.\n\nMADE FOR EVERYDAY USE\n• Memory: Remembers what matters to you across chats. Turn it on or off anytime.\n• Chat history: Rename, pin, delete, and search your past chats.\n• Edit and regenerate: Edit a sent message, regenerate an answer, switch between versions, or stop a response.\n• File management: View generated files in the app, then save or share them with ease.\n\nON YOUR OWN TERMS\nYou decide whether your chats are used to train Sakana AI's models. Change it anytime in settings. You can also turn memory on or off, and delete your account and chats from inside the app.\n\nGOOD TO KNOW\nFree to download, and the current features are free to use. Sign in to use the app. We plan to add paid plans in the future.\nThe app's screens are available in Japanese and English.\nGenerated content may be inaccurate or contain errors.\n\nSakana AI, an AI research lab in Tokyo. From Japan.",
+  "developer": "Sakana AI",
+  "developerWebsite": "https://sakana.ai/",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/NwPQfFGAa9WCMj9XEXuDvdVyPZHj2RXzvD--eXtfuSC7rCqKURVa1Xur3EvVTnSQB8OvcQzfJ5qMezEBawVoTeo",
+  "headerImage": "https://play-lh.googleusercontent.com/5TBtvGi4IsYNbd7dbIS-F2XBMEoc7ef913XaWd-aiFk6QDziMsgYMK3vTexLipuhLXQtKa_gDE-HS60FMEdRVQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaMdedhY1pbaTSz61Ch548CJ1-38tg0M1SIzEkCxyRNx7r1YUFKbSXnRvgOOjhRWou-d63rlcrM1ePUaHxxNIO3q49R_RY",
+    "https://play-lh.googleusercontent.com/NGalRaAOi_RyIwdnrRtSRaveb61Fd8FpBYWXMb97avGmvRkHXm1TG7FwehFIdfsy4kYI33M8ThWk2fjPv-97Lw",
+    "https://play-lh.googleusercontent.com/5SYq6bbauRY7TsLaotSU2BIpZvFJ4rcEXSBJ2oSWQzhovAchlq3-Mcvc1Rksr1k_JnVpW3KzvosEeqRW7AWFSRw",
+    "https://play-lh.googleusercontent.com/JvXGdGEpZoLJXGBsqKgbWewxqwg3iSOFcIqmqUQebM4-0mL5lfbP8Rbn_HtevOcZE0Xvvpiby864h9QSSWyYbw",
+    "https://play-lh.googleusercontent.com/TNElmTAONkhPBz5mReNFq7ZmliShSsatVohDAfcpVa7LMvbqnMFf1sZ8iL38FWU2es-dQeuhZmkL6ljgvMe8bw",
+    "https://play-lh.googleusercontent.com/Xyh8XeL5A6bDDT7BdpLE48zTroDDLjFhudJRXna_xkssR8Q83l0O_Th7T11HRl_kbE0Bbn0cL_NQFV6Yp7H7UDY",
+    "https://play-lh.googleusercontent.com/Yt6eLVC9Kb27xG94BJIlGYsDW5wJwgEe29qdvGWUuHsICtUDAh-3XmnF1qf5Obn7giKv3fZYFkladTcHtJoP",
+    "https://play-lh.googleusercontent.com/VrO9gMpfxBD0mMAjQPbDxoecb51l-yjf7fygbWrOvrjzl5GGQtKxjMkXo35o4OoyoRCxPcqHz1GtxHBB-udhUQ"
+  ],
+  "video": "",
+  "score": 4.2,
+  "ratings": 130,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.32.0",
+  "androidVersion": "8.0",
+  "contentRating": "Teen",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 24, 2026",
+  "updated": "2026-12-09",
+  "recentChanges": "New features\n\n- Edit or delete individual memories in My Fish, with confirmation before deletion.\n- Android 17 memory-limit exits are now detected the next time the app launches.\n\nImprovements\n\n- Updated the colors of composer notices and the New chat button.\n- Completion notifications now open the saved answer instead of a stale generating state.\n- Email sign-in links identify when they came from the app, enabling clearer web fallback guidance.",
+  "playUrl": "https://play.google.com/store/apps/details?id=ai.sakana.app&hl=en&gl=us",
+  "privacyPolicy": "https://chat.sakana.ai/privacy",
+  "versionHistory": [
+    {
+      "version": "1.32.0",
+      "date": "2026-12-09",
+      "changes": "New features\n\n- Edit or delete individual memories in My Fish, with confirmation before deletion.\n- Android 17 memory-limit exits are now detected the next time the app launches.\n\nImprovements\n\n- Updated the colors of composer notices and the New chat button.\n- Completion notifications now open the saved answer instead of a stale generating state.\n- Email sign-in links identify when they came from the app, enabling clearer web fallback guidance."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:40:25.892Z"
+}

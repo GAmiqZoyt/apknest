@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 120004,
+  "ratings": 121358,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.0.48",
+  "version": "1.0.49",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 25, 2026",
-  "updated": "2026-12-02",
-  "recentChanges": "⭐Added a new quick-reaction Emote for Chat: Joy.\nAdded a new Emote: Coin Toss.",
+  "updated": "2026-12-09",
+  "recentChanges": "Added custom group chats, where multiple Lords can chat together.\nYou can now send images in Private Chat.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gamespark.topking.gp&hl=en&gl=us",
   "privacyPolicy": "https://www.slgstudio.net/175fd28b1aafcaaf4a20379e26fa99fa/en/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.49",
+      "date": "2026-12-09",
+      "changes": "Added custom group chats, where multiple Lords can chat together.\nYou can now send images in Private Chat."
+    },
     {
       "version": "1.0.48",
       "date": "2026-12-02",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:01:41.888Z"
+  "fetchedAt": "2026-12-10T15:36:23.229Z"
 }

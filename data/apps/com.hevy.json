@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 299111,
+  "ratings": 300122,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.3.0",
+  "version": "3.4.2",
   "androidVersion": "Varies with device",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 29, 2019",
-  "updated": "2026-11-26",
-  "recentChanges": "What&#39;s new in this update:\n\nYearly PRs: earn a PR badge when you beat your best of the year.\nTrainer: replace an exercise right from the plateau tip.\nSaved accounts now stay after you reinstall Hevy.\nBug fixes and performance improvements!",
+  "updated": "2026-12-09",
+  "recentChanges": "What&#39;s new in this update:\n\nRedesigned Wear OS app, now with yearly PRs.\nAll your integrations now live in one place in Settings.\nTrainer: choose whether a new exercise order sticks for future workouts.\nTapping a comment notification now takes you straight to that comment.\nBug fixes and performance improvements!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hevy&hl=en&gl=us",
   "privacyPolicy": "https://www.iubenda.com/privacy-policy/75379905",
   "versionHistory": [
+    {
+      "version": "3.4.2",
+      "date": "2026-12-09",
+      "changes": "What&#39;s new in this update:\n\nRedesigned Wear OS app, now with yearly PRs.\nAll your integrations now live in one place in Settings.\nTrainer: choose whether a new exercise order sticks for future workouts.\nTapping a comment notification now takes you straight to that comment.\nBug fixes and performance improvements!"
+    },
     {
       "version": "3.3.0",
       "date": "2026-11-26",
@@ -53,5 +58,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:49:14.159Z"
+  "fetchedAt": "2026-12-10T15:47:11.794Z"
 }

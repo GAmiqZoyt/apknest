@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 2055061,
+  "ratings": 2055223,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "Varies with device",
+  "version": "1.0.373",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 8, 2023",
-  "updated": "2026-12-08",
-  "recentChanges": "What’s New:\nYou can now link a passkey to your account, and view or manage it anytime under Account.",
+  "updated": "2026-12-09",
+  "recentChanges": "Bug Fixes:\nFixed an issue where the description of Murphy&#39;s skill [Hold the Line] was inaccurate, clarifying that it applies to the ally front row (including Overlord). The actual effect remains unchanged.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=en&gl=us",
   "privacyPolicy": "https://lastwar-h5.lastwargame.com/app/privacy_20260114.html",
   "versionHistory": [
+    {
+      "version": "1.0.373",
+      "date": "2026-12-09",
+      "changes": "Bug Fixes:\nFixed an issue where the description of Murphy&#39;s skill [Hold the Line] was inaccurate, clarifying that it applies to the ally front row (including Overlord). The actual effect remains unchanged."
+    },
     {
       "version": "Varies with device",
       "date": "2026-12-02",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:51:47.473Z"
+  "fetchedAt": "2026-12-10T15:27:46.075Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 515336,
+  "ratings": 516797,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.5.2",
+  "version": "2.5.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=en&gl=us",
   "privacyPolicy": "https://www.hungrystudio.com/privacyus.html",
   "versionHistory": [
+    {
+      "version": "2.5.3",
+      "date": "2026-12-09",
+      "changes": "Performance and stability improvements"
+    },
     {
       "version": "2.5.2",
       "date": "2026-12-04",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:53:03.824Z"
+  "fetchedAt": "2026-12-10T15:28:16.577Z"
 }

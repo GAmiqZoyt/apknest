@@ -25,32 +25,47 @@
   ],
   "video": "https://www.youtube.com/embed/v3OpoS5rd_w?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 2322,
+  "ratings": 2347,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.5.272",
+  "version": "0.5.282",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 14, 2026",
-  "updated": "2026-12-07",
-  "recentChanges": "• Icon, folder &amp; widget rotation: Rotate individual icons, folders, and widgets from -180° to 180° with quick presets and instant reset directly on Home.\n• Liquid Glass motion polish: Enjoy subtle press shimmer and smoother open animations across folders, the app drawer, and search pods.\n• Widgets, Rooms &amp; gesture fixes: Fixed custom widget text color on chromatic highlight pills, deduplicated converted Rooms, and raised the bottom Recents gesture floor.",
+  "updated": "2026-12-09",
+  "recentChanges": "• Search: Direct call &amp; WhatsApp actions on contacts, cached WhatsApp chat search, optional &quot;Open the only match&quot;\n• Depth &amp; Drawer: Per-widget foreground toggle for Depth, transparent &quot;None&quot; search surface, Freeform Dock fine grid\n• Fixes: Pull-to-search first flicker, clearer Touch Ripple, Tiles scroll/swipe-up, Freeform drop alignment, Community previews &amp; lower background alarms",
   "playUrl": "https://play.google.com/store/apps/details?id=com.one4studio.one4home&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/one4home/privacy",
   "versionHistory": [
+    {
+      "version": "0.5.282",
+      "date": "2026-12-09",
+      "changes": "• Search: Direct call &amp; WhatsApp actions on contacts, cached WhatsApp chat search, optional &quot;Open the only match&quot;\n• Depth &amp; Drawer: Per-widget foreground toggle for Depth, transparent &quot;None&quot; search surface, Freeform Dock fine grid\n• Fixes: Pull-to-search first flicker, clearer Touch Ripple, Tiles scroll/swipe-up, Freeform drop alignment, Community previews &amp; lower background alarms"
+    },
     {
       "version": "0.5.272",
       "date": "2026-12-07",
       "changes": "• Icon, folder &amp; widget rotation: Rotate individual icons, folders, and widgets from -180° to 180° with quick presets and instant reset directly on Home.\n• Liquid Glass motion polish: Enjoy subtle press shimmer and smoother open animations across folders, the app drawer, and search pods.\n• Widgets, Rooms &amp; gesture fixes: Fixed custom widget text color on chromatic highlight pills, deduplicated converted Rooms, and raised the bottom Recents gesture floor."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.one4studio.one4home",
+    "com.one4studio.one4icons",
+    "com.one4studio.one4widgets",
+    "one4studio.wallpaper.one4wall",
+    "com.one4studio.one4glow",
+    "com.one4studio.iconpack.mallow",
+    "cs14.pixelperfect.kwgtwidget.one4kwgtultimate",
+    "studio14.application.auraicons",
+    "net.thematica.app"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:48:20.193Z"
+  "fetchedAt": "2026-12-10T15:46:32.535Z"
 }

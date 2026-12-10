@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 1200,
+  "ratings": 1203,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "3.0.4",
@@ -45,7 +45,20 @@
       "changes": "- Fixed Emby library and subtitle issues.\n- Improved playback stability.\n- Fixed external subtitle sync.\n- Added network buffering progress.\n- Improved file source and player info.\n- Use the current position to set intro/outro skips.\n- Fixed some Jellyfin download failures."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.mxtech.videoplayer.ad",
+    "ar.tvplayer.tv",
+    "com.youtubesubscriptionmanager",
+    "com.rz.night.player",
+    "com.softway.allinvideodownloder",
+    "com.balaji.alt",
+    "tv.kweli.android",
+    "org.courville.nova",
+    "com.kmplayer",
+    "com.curiosity.curiositystream",
+    "com.transsion.magicshow",
+    "tv.standard.nebula"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/vidhub-video-player-library/com.oumi.utility.media.hub",
     "checkedAt": "2026-12-09T07:29:34.532Z"
@@ -55,5 +68,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:50:16.848Z"
+  "fetchedAt": "2026-12-10T15:26:27.644Z"
 }

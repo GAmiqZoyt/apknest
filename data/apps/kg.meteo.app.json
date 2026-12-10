@@ -1,0 +1,53 @@
+{
+  "appId": "kg.meteo.app",
+  "slug": "meteokg",
+  "title": "MeteoKG Кыргызгидромет",
+  "summary": "Kyrgyzstan weather forecast from Kyrgyzhydromet: maps and warnings",
+  "description": "MeteoKG is an app from Kyrgyzhydromet (the Hydrometeorological Service under the Ministry of Emergency Situations of the Kyrgyz Republic) with up-to-date weather information across the country.\n\nWhat's in the app:\n• Current weather and forecasts for the coming days for cities and towns in Kyrgyzstan\n• Weather by your location - or select a city manually\n• Weather maps: precipitation, temperature, and other weather data\n• Storm warnings and alerts about hazardous weather\n• A homescreen widget to view the weather without opening the app\n• The ability to share the forecast with friends and family\n\nData is provided by Kyrgyzhydromet based on observations from the meteorological network of the Kyrgyz Republic.\n\nThe app is free, ad-free, and requires no registration.\n\nQuestions and suggestions: mobileapp@meteo.kg\nThe official data source is the Kyrgyzhydromet website: https://www.meteo.kg\nA link to the website is also available in the app itself: at the bottom of the list of cities.",
+  "developer": "Meteo KG",
+  "developerWebsite": "https://meteo.kg",
+  "genre": "Weather",
+  "genreId": "WEATHER",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/R9l0MfGbqpBdTXR_BnG_IIVvROlwwJp-5Hi6uk2FH_UADKeYtxaIcjXPtTo-4Z2EthRdAi4SSzAN-RnE4C88NA",
+  "headerImage": "https://play-lh.googleusercontent.com/qj2acRbK6SUkRYwhx73ShXwutd5nbx7vOieZJJnire0n3EXcfzRv0PJK4X78l8YuxUYrzvrbE1bER_K5L-9O",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/90VuuJ0TiVMER306g8L7MGknLcHAU3OVkt40OR_IyxEmEAhCMxDtWu8NEnd1I8w72hfPFk0eGGT2hIKjR3bMuA",
+    "https://play-lh.googleusercontent.com/3YBlueaLbg_ReYewKXWWtJ8XcgHfyZJT3JSGmhb-BpgPJ4XKNqZ8NUEBtuuY0eLzH4E0wTqVi27zLvHKh7-GxQ",
+    "https://play-lh.googleusercontent.com/QWK9aZFqYzyFpal72Gy52QA9PsOtw96wZONBGcAEbg17oxDzT87GA6UfaeANNzoet4QqDzBrnIrPvGBaH0xQjnI",
+    "https://play-lh.googleusercontent.com/GQdDn3GmiefkpUK4NsNXlxNBWIkzfRqKpqvC-WiN9HrBOJzUSaRWLNvZ6jddMtPmc0-HUkK8BVkDt8aQzQ_6VQ",
+    "https://play-lh.googleusercontent.com/Ol6DYIGkud7lop4MQpEg4AYlwU9Um5Gyrsi5ibwI2DTOPdhd9nGnrLAaEtA1Nx-0KmwLfBSBkgJSqDLQppcBnA"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.0.8",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 8, 2026",
+  "updated": "2026-12-02",
+  "recentChanges": "Штормовые предупреждения теперь приходят напрямую от Кыргызгидромета: предупреждение появляется на главном экране и снимается, когда его отменяют.",
+  "playUrl": "https://play.google.com/store/apps/details?id=kg.meteo.app&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/meteokg-privacy",
+  "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-02",
+      "changes": "Штормовые предупреждения теперь приходят напрямую от Кыргызгидромета: предупреждение появляется на главном экране и снимается, когда его отменяют."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:41:36.804Z"
+}

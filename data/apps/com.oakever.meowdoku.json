@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/1vD3Jl37OTth18x__EkbpMZRAmDlGB5mlqKvveWumothf52-1HZXhAy5HGkGLzW_HYoz-rj2q0HBaxu5_8kyVQ",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaCiWzdLdFa7Icz5moPgYXwkHJiOzmUO8UKMYBDApltGtlv-fCRIzH7wxKm_kug1RmSBHv7T93bHLrZ5IAI_JX_IAMPZR4",
   "headerImage": "https://play-lh.googleusercontent.com/uwuSfBapAL6D7WhOM0dwIiO_icvIIQ8us7JQJiKk0mVyKhNHfgfvVbOtXe8W_L30lINIs0kamyJPg2BZb_qxYA",
   "screenshots": [
     "https://play-lh.googleusercontent.com/qsGiOZrr0qmnA9hPmwRv79Qq_xnta6onx8aaf_RGat7b-8sQK269EyS4CIkFbisjEQpfIxmfBXnPYOm5t87uSA",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 738276,
+  "ratings": 740510,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.27.0",
+  "version": "1.28.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 24, 2026",
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "recentChanges": "-Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.oakever.meowdoku&hl=en&gl=us",
   "privacyPolicy": "https://oakevergames.com/pp.html",
   "versionHistory": [
+    {
+      "version": "1.28.0",
+      "date": "2026-12-10",
+      "changes": "-Bug fixes and performance improvements."
+    },
     {
       "version": "1.27.0",
       "date": "2026-12-03",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:50:54.125Z"
+  "fetchedAt": "2026-12-10T15:27:03.626Z"
 }

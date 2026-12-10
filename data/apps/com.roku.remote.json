@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 4814361,
+  "ratings": 4816000,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "14.3.0.12101700",
-  "androidVersion": "9",
+  "version": "14.3.1.12429348",
+  "androidVersion": "11",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": false,
   "released": "Mar 2, 2012",
   "updated": "2026-12-04",
-  "recentChanges": "-  Fixed a Remote Settings page refresh issue, happening on some certain devices.\n-  Other minor bug fixes and performance improvements.",
+  "recentChanges": "- Minor bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.roku.remote&hl=en&gl=us",
   "privacyPolicy": "https://www.roku.com/about/privacy",
   "versionHistory": [
+    {
+      "version": "14.3.1.12429348",
+      "date": "2026-12-04",
+      "changes": "- Minor bug fixes and performance improvements."
+    },
     {
       "version": "14.3.0.12101700",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/the-roku-app-official-app/com.roku.remote",
+    "checkedAt": "2026-12-10T15:30:51.958Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Roku Remote (Official) APK - Download for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:58:06.319Z"
+  "fetchedAt": "2026-12-10T15:30:51.475Z"
 }

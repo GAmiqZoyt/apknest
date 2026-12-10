@@ -1,0 +1,53 @@
+{
+  "appId": "mo.gov.dsmg.weather",
+  "slug": "macao-weather",
+  "title": "Macao Weather",
+  "summary": "&quot;Macao Weather&quot; App: upgraded interface, reorganized layout &amp; optimized info",
+  "description": "\"Macao Weather\" is the official mobile application of the Macao Meteorological and Geophysical Bureau (DSMG). It provides Macao citizens and tourists with the most timely, rich, and comprehensive meteorological information. The app integrates extensive meteorological services into five core pages: \"Weather,\" \"Monitor,\" \"Forecast,\" \"Warnings,\" and \"News.\" By introducing interactive GIS maps and charts, it delivers weather services that are more intuitive, clear, and relevant to daily life.\n\nThe all-new \"Macao Weather\" app features a redesigned layout and categorization of various meteorological services. The presentation methods and options for various products have been optimized. New features and products include real-time weather based on smart location positioning, real-time apparent temperature information, and “All-sky image” products. Additionally, multiple new desktop widgets have been added, allowing you to easily access information without opening the app. The app also features a dedicated page for consolidating various weather warnings and alerts, as well as a specialized Zhuhai-Macao weather warning page to safeguard cross-border travel. These features help you understand the latest weather news at a glance, providing a more convenient, considerate, and diversified meteorological service experience.\n\n· Home - Weather: Based on smart positioning or the selected weather station, this page provides real-time weather and related data. It offers more lifestyle-oriented meteorological products, such as real-time \"feels like\" temperature information, combined with a weather overview, a 7-day weather forecast and outlook, and prominent special alerts and warnings, helping you fully understand current and future weather conditions.\n· Monitoring Page: Combining data from monitoring stations across various districts, weather radar, meteorological satellites, weather photos, tide monitoring, earthquake monitoring, and the newly added all-sky images, this page helps you dynamically master weather changes.\n· Forecast Page: Includes various forecast products such as automated hourly weather forecasts, weather forecast charts, marine weather forecasts, and sunrise/sunset times, meeting user needs for different types of weather forecast information.\n· Warning Page: This page centralizes the presentation of various weather warnings and alerts. It also features a dedicated Zhuhai-Macao weather warning section, allowing you to understand the latest weather warning information for both places at a glance, making cross-border life and travel safer.\n· News Page: Provides the Bureau's latest news, special push notifications, event promotions, and popular science information. This allows the public to stay informed about the Meteorological Bureau's latest developments and significant weather changes, while continuously enhancing public meteorological knowledge and disaster prevention awareness.\n\nNotes:\n· Ensure your mobile device has a network connection while using the app to obtain the latest meteorological data in real-time.\n· It is recommended to enable notification permissions to receive timely pushes for important information such as weather warnings and special weather alerts.\n· If you encounter functional abnormalities or have suggestions/feedback during use, please contact the official channels of the Macao Meteorological and Geophysical Bureau for assistance.",
+  "developer": "DSMG - 澳門特別行政區政府地球物理氣象局",
+  "developerWebsite": "https://www.dsmg.gov.mo",
+  "genre": "Weather",
+  "genreId": "WEATHER",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/AIMXb4wQYB846Kqo6-uPhJrtpkupvoId432n1t0aQLxCTv8uAwAEe6RLYpjVRXNsNQZFJOGu2DgRrTSHxdSe",
+  "headerImage": "https://play-lh.googleusercontent.com/Z2mjHiMfniGSZS5Ni9E4ViZqqEsQFDkZmDduiqP6vXurInRUoIJbPkd9qtTSnMGDOpnKNjrqE3RyB1vk1zH_Og",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/la95CMJlnZVrr5-bjjDViAaDxz9Ra52vC2U0DO0bIYEU9hmSQJ2s5IjefH1gkrGNA9xFlGnkBWx0xDR6QUhQNQ",
+    "https://play-lh.googleusercontent.com/pKfBegXSqV0gj5P_V2n9FHhAG-kA9rd95oSPkZRLMrxhOC8fW8z7nd3xaSeFOnl3wec8sAsMMoX_MMvoUfW7UtM",
+    "https://play-lh.googleusercontent.com/SBSWKaOdCvtL80Y6t80rCR_P7sDIJ1d9Nm8-LAmz1mT-4Xmsij4edBFhXIWSj6V1B6Fm5aWAZNVsDqh2vw1oULg",
+    "https://play-lh.googleusercontent.com/CKV45iAEwuMCwXo-njA6utYNgSejJGkGgPS69tK3mRytDkEz-Zl7hZxaqMQknihN0_5xfIPV4EYyEWMALlrg2ME",
+    "https://play-lh.googleusercontent.com/a-jkyY3CHHnnnQysT-awQQZGegdzfbGWsok9PlXNCh1pbI0dkoe4k4d6G0DR8_kvq55SP2KZQc70znI8JKpYjbQ"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.0.4",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 24, 2025",
+  "updated": "2026-11-04",
+  "recentChanges": "Optimized underlying systems to enhance app fluency and stability.",
+  "playUrl": "https://play.google.com/store/apps/details?id=mo.gov.dsmg.weather&hl=en&gl=us",
+  "privacyPolicy": "https://www.dsmg.gov.mo/zh-hant/statement-of-privacy",
+  "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-11-04",
+      "changes": "Optimized underlying systems to enhance app fluency and stability."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:42:37.216Z"
+}

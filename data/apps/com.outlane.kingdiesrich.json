@@ -12,7 +12,7 @@
     "games"
   ],
   "icon": "https://play-lh.googleusercontent.com/nDKrHivdmL180ZTWt38CVE7tCklIacfvca9pV4hH9-FmNi1QMHcqJjsJjGHSicZNJvmI_i-osZpFZf3IZg9bbw",
-  "headerImage": "https://play-lh.googleusercontent.com/1C0RrSfo1hx7_rwBgIEDRD2pyHFc_6n63XysJ9vCW6nQlQNrC-WRtpf8kT5wOAX46yymWpsubKWIqiPzNLBGrw",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphbof9JsffiVyMO5aOsSLXGgWCdVID-l4snAQQ4_aCelKxAVqVKVurPVpRnP8wrBv-gv4Ru-ascPOXqFStKvfGUacJQ0mfc",
   "screenshots": [
     "https://play-lh.googleusercontent.com/5KrJR_W36a-pl57je9v9IhXIiq4Xxt5X2s8lX383gZTLy_NQ_AN_pPB-JoU9l2rKsL4qEicg2bgOWmzEgP_H",
     "https://play-lh.googleusercontent.com/Af_yAdS-A5jr30mqVTFY44WdAYiKEiSRqNwMgchOhA4EAK7dH9UR6_36lsdjRJc_8Li8qene5j_QoOWAxlyLJQ",
@@ -23,29 +23,39 @@
     "https://play-lh.googleusercontent.com/1w2wtd-QToZJIo3t-0mmYT2kOfKye6Jm66810iLaOa4W7d65AtzLHQJLjcvSSpB6127h5D9lUBKclHSZ6VCiZg",
     "https://play-lh.googleusercontent.com/fYtcrPeWOkRBj6sVTweb6XuPOUI8ZWH4VWUEZu3xKzvsoT6ApW4Iz7tdT2Bar4jSHMZdwDkSJOoHC6pzIGVWpZk"
   ],
-  "video": "https://www.youtube.com/embed/Fp3A7XZipJ4?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.3,
-  "ratings": 8081,
+  "video": "",
+  "score": 4.2,
+  "ratings": 8477,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 12, 2026",
-  "updated": "2026-12-06",
-  "recentChanges": "• A final boss fight with an ending and a trophy\n• 3 new halls with new enemies and bosses: the Quarry, the Shore, the Foundry\n• Equipment builds: up to 5 sets of gear, one tap to switch\n• Halls you have passed now rush by at your king&#39;s pace\n• All 7 schools re-tuned, Frost reworked\n• Legendary gems reworked\n• Living thrones, Glory for legendaries\n• A steadier late game\n• New combat effects, many fixes",
+  "updated": "2026-12-10",
+  "recentChanges": "• All 5 sets reworked\n• Bosses in halls you have passed give shards again\n• The Hall of Fame fits every screen\n• New sounds and effects, many fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.outlane.kingdiesrich&hl=en&gl=us",
   "privacyPolicy": "https://kingdiesrich.com/privacy-android",
   "versionHistory": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-10",
+      "changes": "• All 5 sets reworked\n• Bosses in halls you have passed give shards again\n• The Hall of Fame fits every screen\n• New sounds and effects, many fixes"
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-06",
       "changes": "• A final boss fight with an ending and a trophy\n• 3 new halls with new enemies and bosses: the Quarry, the Shore, the Foundry\n• Equipment builds: up to 5 sets of gear, one tap to switch\n• Halls you have passed now rush by at your king&#39;s pace\n• All 7 schools re-tuned, Frost reworked\n• Legendary gems reworked\n• Living thrones, Glory for legendaries\n• A steadier late game\n• New combat effects, many fixes"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.outlane.kingdiesrich",
+    "com.outlane.snapfood",
+    "com.outlane.drawup",
+    "com.outlanegames.perfectspell"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/king-dies-rich/com.outlane.kingdiesrich",
     "checkedAt": "2026-12-09T12:55:43.736Z"
@@ -55,5 +65,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:55:43.227Z"
+  "fetchedAt": "2026-12-10T15:29:27.293Z"
 }

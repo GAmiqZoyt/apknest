@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/YgtuoxwjT5E?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 102552,
+  "ratings": 102942,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "14.0.0",
+  "version": "14.1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.fanatee.keep&hl=en&gl=us",
   "privacyPolicy": "https://fanatee.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "14.1.0",
+      "date": "2026-12-07",
+      "changes": "Hello there!\nThis update includes various bug fixes and performance improvements to enhance your experience across all game modes.\nTeam Fanatee"
+    },
     {
       "version": "14.0.0",
       "date": "2026-12-07",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:03:29.159Z"
+  "fetchedAt": "2026-12-10T15:42:36.490Z"
 }

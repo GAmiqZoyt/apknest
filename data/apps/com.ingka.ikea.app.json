@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 267342,
+  "ratings": 267430,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "5.15.1",
+  "version": "5.16.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ingka.ikea.app&hl=en&gl=us",
   "privacyPolicy": "https://www.ikea.com/global/en/legal/apps-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "5.16.0",
+      "date": "2026-12-07",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "5.15.1",
       "date": "2026-12-07",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:49:13.507Z"
+  "fetchedAt": "2026-12-10T15:47:46.904Z"
 }

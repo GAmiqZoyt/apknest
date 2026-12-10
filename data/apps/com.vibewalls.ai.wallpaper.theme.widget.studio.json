@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 4884,
+  "ratings": 4922,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.04",
+  "version": "1.1.08",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 24, 2025",
-  "updated": "2026-12-03",
-  "recentChanges": "Discover a huge collection of new 24H live wallpapers that shift from sunrise to starlight. We’ve also fixed bugs and improved performance for a smoother experience.",
+  "updated": "2026-12-08",
+  "recentChanges": "fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vibewalls.ai.wallpaper.theme.widget.studio&hl=en&gl=us",
   "privacyPolicy": "https://api-wallpaper.imstool.com/client/h5/privacy?api_key=20002000&is_new=true&client-lang=en",
   "versionHistory": [
+    {
+      "version": "1.1.08",
+      "date": "2026-12-08",
+      "changes": "fix bugs"
+    },
     {
       "version": "1.1.04",
       "date": "2026-12-03",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:49:00.769Z"
+  "fetchedAt": "2026-12-10T15:47:03.100Z"
 }

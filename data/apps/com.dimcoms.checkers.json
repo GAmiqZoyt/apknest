@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/jsyfY_HWEJE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 737769,
+  "ratings": 738020,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.5.0",
+  "version": "4.5.1",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 18, 2015",
   "updated": "2026-12-07",
-  "recentChanges": "• GAME CURRENCY: Introducing GP! Earn points for victories and daily visits.\n• GET PREMIUM: Now you can unlock Premium features using your earned GP.\n• SKILL BONUS: Get more GP for &quot;clean&quot; wins without using hints or undos.\n• DAILY GIFTS: Check in every day to claim your bonus GP pack!",
+  "recentChanges": "- Unique Victory Screens for Each Level: Every level now features its own custom win screen - don&#39;t rush to hit &quot;Next&quot;! Win the game and enjoy the moment!\n- Game Points (GP) &amp; Daily Rewards: Earn GP for clean victories and daily check-ins - redeem your points for 30 days of Premium access!\n- New Tournament mode for Premium players: 4 knockout stages with rewards.\n- Full Tablet &amp; Multi-Window Support.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dimcoms.checkers&hl=en&gl=us",
   "privacyPolicy": "https://checkers-prince.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "4.5.1",
+      "date": "2026-12-07",
+      "changes": "- Unique Victory Screens for Each Level: Every level now features its own custom win screen - don&#39;t rush to hit &quot;Next&quot;! Win the game and enjoy the moment!\n- Game Points (GP) &amp; Daily Rewards: Earn GP for clean victories and daily check-ins - redeem your points for 30 days of Premium access!\n- New Tournament mode for Premium players: 4 knockout stages with rewards.\n- Full Tablet &amp; Multi-Window Support."
+    },
     {
       "version": "4.5.0",
       "date": "2026-12-07",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:05:32.151Z"
+  "fetchedAt": "2026-12-10T15:37:50.273Z"
 }

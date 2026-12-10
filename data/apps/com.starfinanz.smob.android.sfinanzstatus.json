@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 768240,
+  "ratings": 768331,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "9.0.1",
+  "version": "9.0.2",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-02",
-  "recentChanges": "+ Viel Neues kommt mit der Version 9.0.1 +\n\n- Die Startseite und das Profil wurden überarbeitet.\n- Kontofunktionen sind jetzt per Longpress direkt erreichbar.\n- Die Finanzübersicht lässt sich individueller gestalten.\n- Neu: Mehr Services im Bereich Immobilie und der neue Bereich Vorteilswelt mit Reisen und Tickets (bei teilnehmenden Sparkassen).\n\n- Außerdem hält Google Pay Einzug in die App.",
+  "recentChanges": "+ Viel Neues kommt mit der Version 9.0.1 +\n\n- Die Startseite und das Profil wurden überarbeitet.\n- Kontofunktionen sind jetzt per Longpress direkt erreichbar.\n- Die Finanzübersicht lässt sich individueller gestalten.\n- Außerdem hält Google Pay Einzug in die App.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.starfinanz.smob.android.sfinanzstatus&hl=en&gl=us",
   "privacyPolicy": "https://cdn.starfinanz.de/index.php?id=datenschutz_android_sparkasse_de",
   "versionHistory": [
+    {
+      "version": "9.0.2",
+      "date": "2026-12-02",
+      "changes": "+ Viel Neues kommt mit der Version 9.0.1 +\n\n- Die Startseite und das Profil wurden überarbeitet.\n- Kontofunktionen sind jetzt per Longpress direkt erreichbar.\n- Die Finanzübersicht lässt sich individueller gestalten.\n- Außerdem hält Google Pay Einzug in die App."
+    },
     {
       "version": "9.0.1",
       "date": "2026-12-02",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:01:27.224Z"
+  "fetchedAt": "2026-12-10T15:36:09.659Z"
 }

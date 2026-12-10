@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/KPIzHsStC0Y?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 738470,
+  "ratings": 738734,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.82.48",
+  "version": "1.82.90",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=net.peakgames.match&hl=en&gl=us",
   "privacyPolicy": "https://www.peak.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.82.90",
+      "date": "2026-12-04",
+      "changes": "• NEW PACK: London Days\n\nNew items are coming every 2 weeks! Be sure to update your game to get the latest content!"
+    },
     {
       "version": "1.82.48",
       "date": "2026-12-04",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:52:09.828Z"
+  "fetchedAt": "2026-12-10T15:27:55.602Z"
 }

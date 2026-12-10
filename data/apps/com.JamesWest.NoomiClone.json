@@ -1,0 +1,56 @@
+{
+  "appId": "com.JamesWest.NoomiClone",
+  "slug": "noomiclone",
+  "title": "NoomiClone",
+  "summary": "Ragdoll physics flips: gymnastics, parkour and diving tricks with friends",
+  "description": "Flip, twist and swing through a ragdoll physics playground built for gymnastics, calisthenics, parkour and diving tricks, now with your friends.\n\nNoomi is a ragdoll gymnast you control one move at a time. Swing on the bars, let go, tuck or lay out in mid-air and catch the next bar, tumble across the floor, or dive off a springboard into the pool. It's all real physics: momentum and spin carry through every move, so no two runs play out the same.\n\nPLAY TOGETHER\n• Play live with up to 7 friends in a room you share by code or link, or Quick Join a public room\n• The host picks the map, even one they made\n• Bump into or grab each other, send Quick Chat and watch a friend play\n\n21 MAPS, AND MORE MADE BY PLAYERS\n• Bars: 13 maps, from Classic and Trampoline to City, Workout Park and Egon's Dream\n• Tumbling: 6 maps with boxes, ramps, platforms and moving blocks\n• Water: 2 maps with diving towers, springboards and bars over the pool\n• Featured maps: the best maps made by players, picked by us\n\nMAP MAKER\nBuild your own maps piece by piece, test them as you go and share them with a code or link.\n\nMOVES\nTuck, pike, arch, layout, squat, twists in both directions, flash kicks, stuck landings, bar regrabs and many more shapes. Chain them into your own combos.\n\nFEATURES\n• Slow motion to nail your timing\n• Replays: scrub through your best runs and save them to your gallery as videos\n• Three cameras: side, first person and chase\n• Daily challenges\n• Dress Noomi up with hats, capes, shoes and body paint, and pick from 32 skies\n• Make the controls yours: move and resize every button\n• Back up your progress with an optional sign-in\n• Play in 23 languages\n\nMade by a solo developer in Unity. Feedback shapes every update, so please leave a review!",
+  "developer": "NoomiClone Dev",
+  "developerWebsite": "https://noomiclone.dev",
+  "genre": "Simulation",
+  "genreId": "GAME_SIMULATION",
+  "categories": [
+    "games"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/IeQZ-k3JDindqW6iBdr3nqrmQXDc3UnjgG18pvs0-k5bq4r8Mf4KnBdujtB8sWEB-23WLpxGgEhp-L0QAGHn0Q",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaVr4rONmbrw2vZIWOW3FkzAuwt8Wjt9ltUnBAZXdGkTAlpBbKhfZo9m0C5HCFnT6V-QOkjd7QXlceoMblcqHTEIkWbn5w",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYWO9QXU4O7qfDMDNX-Ap-zCJJA4sOeqDDBnTPgj2hfnLz62Nufdw_PL3mt-6hCEIQTLsiNgDSR5gDAVFt25bcI8L0kM5U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbo9CqKdxvhXZu40ZR8y4u0bS_aJ1IOjWp8ZgX00oxtGb8BxG3YTtx_6m3ZGZQ1FeWfrWoDD9u8OfzsKPlJICfSX1wC1TU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYhtE-AujzvrekfmPF6guruE8us6f8kovFY7zuIZbDYsZpy4cVxE9d1RQ13KylbojDTursN0Gem3PX4tblWrcL_VL0Ka0g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZkF0JqV5i3zkghKh5YRRp_f4iDDEJTxdq-zfMOdKx-3nfi_JvulxwkvZ7Q3Krqx66YLFnzMcrSCN3Zp--ZTfRm4LNLYRw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaCocFyMeZ6ZXCqV4iOvSnOLeB-NjBrSv5HSmZmXSub-wMjF-pDXLr1ODCvd513Izz8tf6wRG6viB-zbzkVXbNjvOsJeFs",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha8H_jS51DGyWctjWqcNYribRRiAbSipThsXEQuTomQmcxAlwDyyMZLqRmyohW6tX2W-yw-M0QfSA_01mBbGJdzyRFwcfM",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbMegrnnfYQjjVwfWa7Gk7kMWwYCJB7tjPsYyTp-4DD5x0aA7w8SSBxpv_q3hxlIFusaa7EdkxE3MQdotqELfBNBGn3u_U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha1ANhxiLUB2zOkW6Qt-6lkqywS2oTgqpcGjyK3GHeLgzrsVgYVIMZJ4pTrVp-nlZ1l3UOW4RGQdd8PO2kg8NABBqQBjg"
+  ],
+  "video": "https://www.youtube.com/embed/kKXai2Congg?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.4,
+  "ratings": 27504,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "2.6.1",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Dec 9, 2020",
+  "updated": "2026-12-10",
+  "recentChanges": "• TWISTING: You&#39;re on the new twisting from 2.6.0. It fixes a lot of twisting bugs, but we know those bugs let you do some moves and fast twisting, so if you liked how twisting was in 2.5.8, go to Settings &gt; Gameplay &gt; Twisting Physics and pick Old. The Pike and Døds from 2.5.8 are now Old Pike.\n• PLAY TOGETHER · THINNER PIECES",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.JamesWest.NoomiClone&hl=en&gl=us",
+  "privacyPolicy": "https://noomiclone.dev/privacy/",
+  "versionHistory": [
+    {
+      "version": "2.6.1",
+      "date": "2026-12-10",
+      "changes": "• TWISTING: You&#39;re on the new twisting from 2.6.0. It fixes a lot of twisting bugs, but we know those bugs let you do some moves and fast twisting, so if you liked how twisting was in 2.5.8, go to Settings &gt; Gameplay &gt; Twisting Physics and pick Old. The Pike and Døds from 2.5.8 are now Old Pike.\n• PLAY TOGETHER · THINNER PIECES"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:41:06.066Z"
+}

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/hzHrQSGXPVds6_yQcYSUP99v0a4Tqmg8DneRF9fkd915y-4kbUt707Quc0DJ6Xz2XZaUDRrD9CpWDv-qUYAqXXI"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 19447,
+  "score": 4.5,
+  "ratings": 19505,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.14.33",
+  "version": "3.14.35",
   "androidVersion": "11",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 10, 2022",
-  "updated": "2026-11-27",
-  "recentChanges": "We’ve added Lockscreen Memo and Animated Island!\n\nPin your to-dos, notes, and upcoming events to your lock screen so you can check them at a glance. Give it a try!\n\nThanks for using WidgetClub!",
+  "updated": "2026-12-09",
+  "recentChanges": "Thank you for using WidgetClub!\n\nFixed an issue where tapping some older customized app icons opened WEAR instead of the app you selected.\n\nIf the issue persists after updating, please contact us through the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.widgetclub&hl=en&gl=us",
   "privacyPolicy": "https://widget-club.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.14.35",
+      "date": "2026-12-09",
+      "changes": "Thank you for using WidgetClub!\n\nFixed an issue where tapping some older customized app icons opened WEAR instead of the app you selected.\n\nIf the issue persists after updating, please contact us through the app."
+    },
     {
       "version": "3.14.33",
       "date": "2026-11-27",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:49:02.785Z"
+  "fetchedAt": "2026-12-10T15:47:03.866Z"
 }

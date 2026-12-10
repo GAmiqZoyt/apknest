@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/kyHnv52L17o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 450,
+  "ratings": 461,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "2.10.0",
+  "version": "2.12.0",
   "androidVersion": "12",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 6, 2026",
-  "updated": "2026-12-07",
-  "recentChanges": "New in 2.10.0:\n• Smart rings: your circles can show the music playing, the battery and the apps with notifications waiting\n• Paper: a new fold animation that turns the screen like a book page (Pro)\n• Waves: a new edge lighting style for notifications (Pro)\n• Widget opacity, Lock layout, and circles on the first screen only\n• Mechanica fits phones, the cover screen and landscape better\n• Smoother animations, less battery, fewer freezes",
+  "updated": "2026-12-10",
+  "recentChanges": "New in 2.12.0:\n• Circle setups: keep several sets of apps on your circles, such as Work and Home, and switch between them with a swipe on the centre button. Each home screen can show its own setup.\n• Swipes on the centre button: give a swipe up, down, left or right its own action.\n• Page dots: show them always, only while swiping or never, and pick their shape, colour, size and opacity.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ringside.launcher&hl=en&gl=us",
   "privacyPolicy": "https://shumsoftware.com/#/products/ringside/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.12.0",
+      "date": "2026-12-10",
+      "changes": "New in 2.12.0:\n• Circle setups: keep several sets of apps on your circles, such as Work and Home, and switch between them with a swipe on the centre button. Each home screen can show its own setup.\n• Swipes on the centre button: give a swipe up, down, left or right its own action.\n• Page dots: show them always, only while swiping or never, and pick their shape, colour, size and opacity."
+    },
     {
       "version": "2.10.0",
       "date": "2026-12-07",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-08T09:48:19.036Z"
+  "fetchedAt": "2026-12-10T15:46:39.062Z"
 }

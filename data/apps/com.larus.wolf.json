@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/SJ_fxAD83ZvU8RIdWXaq2K1GbVRSyvtyk9CKoApZdMVOpFClBjqodpbeTjFXGCiFT4ikjAszMj8iKxpeqOk5AA",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaQes48pVapv-T9KT6YfBe-5afsapRgVrqT98N_suIkQwIQkdIRoHGLw4Sxc_TNotQfQcHYjSJEjUC2vsDSuaCxcmob3Q",
   "headerImage": "https://play-lh.googleusercontent.com/nv2a1dE9rkkIrZjeJd9F0Rw8JsbGQQWzEu83XUSuaMcbGnvJgOTVmSr2Djjh4h3l16MOGzsZv8qCEhp3jEcQNA",
   "screenshots": [
     "https://play-lh.googleusercontent.com/ZALS_68DZEg5oRa7mTu_CZvKaqd_oFrSaFcCcbus0oNhANIbm20MtZaXED0OXZYcSi9slj5ybIyCY1UBmkHBYw",
@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 2495045,
+  "ratings": 2502759,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "16.0.0",
+  "version": "16.1.0",
   "androidVersion": "6.0",
   "contentRating": "Rated 12+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 22, 2023",
-  "updated": "2026-12-04",
-  "recentChanges": "Bug fixes and performance improvements.",
+  "updated": "2026-12-10",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.larus.wolf&hl=en&gl=br",
   "privacyPolicy": "https://www.dola.com/legal/privacy/en",
   "versionHistory": [
+    {
+      "version": "16.1.0",
+      "date": "2026-12-10",
+      "changes": ""
+    },
     {
       "version": "16.0.0",
       "date": "2026-12-04",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/cici-your-helpful-friend/com.larus.wolf",
+    "checkedAt": "2026-12-10T15:34:21.439Z"
+  },
   "region": "br",
   "content": {
     "seoTitle": "Download Dola: Smart AI Assistant APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:59:54.763Z"
+  "fetchedAt": "2026-12-10T15:34:20.353Z"
 }

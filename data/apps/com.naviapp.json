@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/embed/tNIEMUh-KtY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 7662639,
+  "ratings": 7678339,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.31.2",
+  "version": "7.31.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 17, 2021",
-  "updated": "2026-12-09",
-  "recentChanges": "We have added Quick Recharge Widget. Payments and bill payments are more reliable, and we have improved app stability and speed.",
+  "updated": "2026-12-10",
+  "recentChanges": "Mutual Fund payments now support a UPI ID option, and we have improved Motor Insurance purchase. We have also made payments and bill payments more reliable and improved app stability and speed.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.naviapp&hl=en&gl=us",
   "privacyPolicy": "https://navi.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.31.4",
+      "date": "2026-12-10",
+      "changes": "Mutual Fund payments now support a UPI ID option, and we have improved Motor Insurance purchase. We have also made payments and bill payments more reliable and improved app stability and speed."
+    },
     {
       "version": "7.31.2",
       "date": "2026-12-08",
@@ -48,7 +53,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-10T15:32:12.815Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Navi: UPI, Payments, Insurance APK Download",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:58:50.757Z"
+  "fetchedAt": "2026-12-10T15:32:12.366Z"
 }

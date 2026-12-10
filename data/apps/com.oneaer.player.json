@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 1657,
+  "ratings": 1658,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "6.0.0",
@@ -45,12 +45,19 @@
       "changes": "• Now on Android TV &amp; Google TV — browse, search and watch live channels, movies and series with your remote.\n• Fixed several crashes for a smoother, more stable experience.\n• Performance and UI improvements."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.ubecast.video",
+    "com.vpnip.androidvpn",
+    "com.oneaer.player"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/aer-iptv-smarters-player/com.oneaer.player",
+    "checkedAt": "2026-12-10T15:30:42.364Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:57:53.813Z"
+  "fetchedAt": "2026-12-10T15:30:41.588Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Ri3gB946B7U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 221,
+  "ratings": 241,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "0.1.39",
+  "version": "0.1.49",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 21, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "*NEW CITY: DETROIT! Snowy streets, the auto factory, the rail yard and 30 new jobs. Watch out, the cops are tougher here.\n*JACKRABBIT PACK: get the &#39;69 Jackrabbit fully upgraded, with blower, chrome bars and rear wing.\n*NITRO: new button, and the boost now burns only while you hold the gas, so none goes to waste.\n*NEW BUTTON LOOKS: pick Classic, Modern or Neon in Settings.\n*Plus fixes: smarter escort vans, no parked cars in the passengers&#39; way, and more.",
+  "updated": "2026-12-09",
+  "recentChanges": "*Repairs now fully fix your car&#39;s hood and trunk.\n*Race opponents now show on the minimap.\n*Sound fixes and other improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hyperkani.getaway&hl=en&gl=us",
   "privacyPolicy": "https://hyperkani.com/Hyperkani_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "0.1.49",
+      "date": "2026-12-09",
+      "changes": "*Repairs now fully fix your car&#39;s hood and trunk.\n*Race opponents now show on the minimap.\n*Sound fixes and other improvements."
+    },
     {
       "version": "0.1.39",
       "date": "2026-12-08",
@@ -51,11 +56,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/stunt-car-getaway-cop-chase/com.hyperkani.getaway",
+    "checkedAt": "2026-12-10T15:29:02.343Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:52:35.008Z"
+  "fetchedAt": "2026-12-10T15:29:00.880Z"
 }

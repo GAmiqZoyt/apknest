@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/HoZEAZ079BkQ1Aoog3_Lb7sca-XQHtS6ooYfj8gTKJmV2Q-GnWuQ2Y0Qo-IC0zn6VhxNijeC9pYjiWe6znVr6GQ",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYXxj3vj1XGQDAJaEs_A63SNC74YYZGcoLT6pGGB-4qg9ODK3cMf8GjC41M_eSoU-NFF9AoBgg0rXsdQkGO4AzHAF82xGw",
   "headerImage": "https://play-lh.googleusercontent.com/VJIndXEc4cnRhqz7wXSpkjyngXDcTdZcSJmjsbEjMAL2CHkJdj7xO38BHob5y0VWikQTsqp5WJNcyAfXSBDK",
   "screenshots": [
     "https://play-lh.googleusercontent.com/Hs6nIcAQYYGGjFiqYPhpQ_NqPaXfUKSEITV_S95Y-PS056Fy5-Dz3KLO5N_RYmCazwiSy2mqpcG8ttkCpm0nraE",
@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/MGWM-yn94b8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.3,
-  "ratings": 235874,
+  "ratings": 236054,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.23.0",
+  "version": "1.24.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.epicoro.castleclashers&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.24.0",
+      "date": "2026-12-04",
+      "changes": "• Bug fixes and improvements"
+    },
     {
       "version": "1.23.0",
       "date": "2026-12-04",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:55:10.035Z"
+  "fetchedAt": "2026-12-10T15:29:13.558Z"
 }

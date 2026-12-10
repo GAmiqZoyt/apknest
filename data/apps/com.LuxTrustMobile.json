@@ -1,0 +1,52 @@
+{
+  "appId": "com.LuxTrustMobile",
+  "slug": "luxtrust-mobile",
+  "title": "LuxTrust Mobile",
+  "summary": "LuxTrust Mobile is an application used to generate OTP based on contextual data.",
+  "description": "LuxTrust Mobile – carry out your most sensitive online operations directly from your smartphone and without using any hard devices (such as the classic Token or a Scan).\n\nWHAT DOES LUXTRUST MOBILE DO?\nLuxTrust Mobile allows you to:\n- Securely access our partner websites (banks, e-government, …)\n- Confirm and validate online financial transactions\n- Sign documents electronically directly \n- Perform various operations on guichet.lu\n\nHOW TO ACTIVATE IT?\nIf you already are a LuxTrust customer and have your Token or Scan at hand, simply install it and follow the steps indicated in the app. \nIf you are not a LuxTrust client and you want to use the app, order your LuxTrust electronic identity on www.luxtrust.lu. \n\nHOW TO USE IT?\nLuxTrust has three main modes:\n- App2App: Once set-up in your banking app, LuxTrust Mobile can automatically exchange with it so that you do not need to enter an OTP (one-time password). You just have to confirm or cancel the operation. Please check with your bank how to enable this feature.\n\n- Scan the QR code (mosaic image) when connecting to a website using a desktop or tablet:  You will select LuxTrust mobile instead of the Token for instance. You can then scan the QR code displayed after entering your User ID and Password. The app decrypts the image and generates the OTP (one-time password) you need to insert on the website.\n\n- Receive a Push Notification when accessing to our partners’ website from a desktop, tablet or smartphone. Partners’ websites having this feature enabled will automatically send you a notification asking you to confirm or cancel the specific operation. You can also find it under “Pending transactions”.\n\nOTHER FEATURES\nYou can activate your LuxTrust Mobile app on a second device (like a tablet) and enable TouchID or FaceID to unlock it, for more convenience.\n\nDO YOU NEED HELP?\nIf you have any questions or need help, feel free to contact our Helpdesk at +352 24 550 550 or by email at: helpdesk@luxtrust.lu.\n\nSECURITY NOTICE\nBefore installation and as well as during utilisation, please ensure that your devices (smartphone, tablet, etc.) are appropriately secured and protected. For security reasons, LuxTrust do not accept rooted or jailbroken devices and cannot be held liable in case such devices are used.\nTo remain protect at all times, do not disclose your security codes, PINs, and passwords to anyone. \nIf you suspect that your device or credentials have been compromised, stop using the app and immediately notify LuxTrust by telephone at +352 24 550 550. Our colleagues from Helpdesk will offer you support and guidance. \n\nABOUT LUXTRUST\nLuxTrust is leading European electronic identity and trust services provider. Certified and acting in compliance with the latest European regulations (eIDAS, PSD2, GDPR, ETSI), LuxTrust delivers digital services related to the identification and authentication (required to equip individuals with a valid electronic identity and to secure access to websites and applications) and the creation and validation of electronic signatures.",
+  "developer": "LuxTrust S.A.",
+  "developerWebsite": "https://www.luxtrust.com/",
+  "genre": "Business",
+  "genreId": "BUSINESS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/cs8kJsgQxgahRQn6o2yfgb3WzmAcpBpuKIlD_VbD1e5atiDC2mYpMiOeEXrEKMlshue4gvAsTK3VCCwVbKnX",
+  "headerImage": "https://play-lh.googleusercontent.com/a33pFQYbY88MZ1Rdd4aMnTt6SOBBjWJv3GrrZ3Z6VJMC3RmYqcQYxxJY7ARhqlXOkn81DJpROZusDmTKmFBoew",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/ppL2P29sT5L5SB3VVHujNhHU76Ra50WIRwtn4-px8hX85iRIN1kqAuMHFWE5oWlHU5Wnjq2FHRPw4va1p0-QCcc",
+    "https://play-lh.googleusercontent.com/AdROX_327HO9By9Lmi6FbZ04eekmgMKWLcZ5uH-iby6VgNdZvXcgmwW3IcCwzXweDgP0Hk86zxWixb_FRLeZig",
+    "https://play-lh.googleusercontent.com/bUCxo_BUb_RfymjH910nJ5MVErQSrTUJIeCaenglsnRBPFirKMcV3Th8JHf2jcD-QUP2PEFV1nd8hU2HTog3oaY",
+    "https://play-lh.googleusercontent.com/Xo4CiTaGOO9VE8On3HMB77rZ6NV4RXrh_myE_U6UZahPb6toKr7hlrD2XwxjqqaAIFAOo2sVak9IjHQoH2XSbg"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 37816,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "4.28.0",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Oct 26, 2015",
+  "updated": "2026-10-14",
+  "recentChanges": "Thank you for using LuxTrust Mobile. This update strengthens the protection of your account and transactions, fixes minor issues, and improves overall stability. To ensure the best and safest experience, please keep your app up to date.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.LuxTrustMobile&hl=en&gl=us",
+  "privacyPolicy": "https://www.luxtrust.com/en/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "4.28.0",
+      "date": "2026-10-14",
+      "changes": "Thank you for using LuxTrust Mobile. This update strengthens the protection of your account and transactions, fixes minor issues, and improves overall stability. To ensure the best and safest experience, please keep your app up to date."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:42:35.779Z"
+}

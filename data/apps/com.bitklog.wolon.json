@@ -1,0 +1,59 @@
+{
+  "appId": "com.bitklog.wolon",
+  "slug": "wolon-wake-on-lan-ssh-widget",
+  "title": "WolOn: Wake on LAN, SSH Widget",
+  "summary": "Wake on LAN (WoL): turn on your PC or NAS remotely, shut down via SSH. Widgets.",
+  "description": "Wake on LAN (WoL) from your phone: turn on your PC, NAS or media server remotely, at home over Wi-Fi or from anywhere over the Internet. When you're done, shut it down remotely with an SSH command. One tap from the app or straight from a home screen widget.\n\n✨ Trusted by 100,000+ users in 170 countries, and available on Google Play for more than 10 years.\n\n🚀 WAKE ON LAN (WoL)\n• Send the WoL magic packet over LAN (Wi-Fi) or WAN (Internet, through your router)\n• Wake devices through a VPN tunnel\n• SecureOn password support\n• Choose how many packets each wake sends, for devices that need a nudge\n• See whether each device came online after the wake\n\n📱 HOME SCREEN WIDGETS\n• One-tap WoL widgets with a live online/offline status\n• SSH widgets that run a command in one tap\n\n💻 REMOTE SSH COMMANDS\n• Shut down, restart or run any command on your Windows, Linux or macOS computer, server or NAS\n• Password or SSH key login; generate or import RSA, ECDSA 256/384/521 and Ed25519 keys\n• Credentials are encrypted on your device\n\n⏰ SCHEDULES AND MONITORING\n• Schedule Wake on LAN once, every few minutes, hourly, daily, on chosen weekdays or monthly, with several schedules per device\n• Device monitor: get an alert when a device goes offline, and wake it up automatically\n\n🤖 AUTOMATION\n• Tasker, MacroDroid, Locale and Automate plug-in to wake devices and run SSH commands\n• Wake your PC when you get home, at a set time, on an SMS or call, or from Google Home or Alexa through your automation app\n\n🔍 NETWORK SCAN\n• Find the devices on your local network and add them with their IP and MAC address in one tap\n\n🔒 PRIVACY AND SECURITY\n• App lock with a 6-digit PIN, fingerprint or face unlock\n• Cloud backup and sync of your devices, SSH keys, schedules and settings, encrypted on your phone before upload\n\n♻️ SAVE ENERGY\nKeep your computers off until you need them: wake them up remotely, then shut them down with SSH when you're done.\n\n💎 PLANS\n• Free: up to 5 devices, Wake on LAN/WAN, WoL widgets and network scan\n• PRO: a one-time purchase for unlimited devices, SSH commands, schedules, device monitor, automation\n• MAX: everything in PRO, plus encrypted cloud backup and sync across your devices\nCompare the plans: https://wolon.app/#plans\n\nℹ️ Wake on LAN is a networking standard that turns on a computer with a network message. It has to be enabled in your computer's BIOS/UEFI and network adapter settings. The step-by-step guides at https://wolon.app/help walk you through it.\n\n🌐 Website, guides and contact: https://wolon.app",
+  "developer": "Darkside Dev",
+  "developerWebsite": "https://wolon.app",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/8TDZG44A5BX1YC5Jsg4xxZ_4MFG4dqCC4afkCJmSzL4nqPmy9QQxy2TrPPRFTAaNkIgBhJpRnXErBIyjv53rDQ",
+  "headerImage": "https://play-lh.googleusercontent.com/YBSazMry0sznUHGGEIa_W5uuu6ZyvnjN0d9_QsqTYzd7goBKFSVyk8tS70nUskpaBnokD6U50219wo6jCHqr",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/_PmwtHtFUH9Evduindp_XDz-gPCuLqSHrGdIj6IwZ8S_5tPVqXgefZPvqmZD8AISFy4R-DJy95M08TsjG-cQaw",
+    "https://play-lh.googleusercontent.com/3k-UG0mgOlvV7qCuERLTVAOamFIm3rwVCHyjbIk92a51Hx_J4vxOVOHBCXdYskXQMJValZWjU8aEw9F1Iy9Q",
+    "https://play-lh.googleusercontent.com/hMHsFMqvjh8OmHV-Y_v0GL9H6aufw8sa_JQVyzMr5-JPYQD1JDegwE5Ur5pqeaYUgZEyAd2BHHpIekpqTetyty4",
+    "https://play-lh.googleusercontent.com/d2yBXbzIFGzdIqbjKDwSSO13MYQ2wqMY9ZGO1ExrpWDfkzi79G-1CA07xsxbjK8kXUEol5fUGKyFY9j8oWZgGQ",
+    "https://play-lh.googleusercontent.com/hhEy-pKU5s5W6lw705Fgmo9k8sCmDY9i18Tif11FtsiLC06vkfcz-rCnhZQdDG3DaNUmgNE2wXgkvi6bzkO0HTU",
+    "https://play-lh.googleusercontent.com/SOForFW7fcA3KT0bXvDFSgRuz4Jxa97-O9ZuL6tHfSHm5ghHEe8WOdsAIYDmOGl04wU96s-QaP3zr3PSIWLG",
+    "https://play-lh.googleusercontent.com/H14kLBWAX7zsPr5Y56mso1k3xafDcthx8ZULQsvM0f_dIdd8Zb0ZkqJo3QF6ZZ2kGB2WkqpRzOuDIQ2R108bAg",
+    "https://play-lh.googleusercontent.com/xBrHa556LlBeYCSkW23ympn8ETatfTA_jkNNqUwnrPKDedTauCthQrvOorlsgnwdb2qn-ckLWlN6xaEi3B52-rk"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 7492,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "4.2.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jan 15, 2015",
+  "updated": "2026-11-21",
+  "recentChanges": "Even better localization support\nFixes and improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.bitklog.wolon&hl=en&gl=us",
+  "privacyPolicy": "http://bitklog.com/privacy/privacy_policy.txt",
+  "versionHistory": [
+    {
+      "version": "4.2.0",
+      "date": "2026-11-21",
+      "changes": "Even better localization support\nFixes and improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/wolon-wake-on-lan-ssh-widget/com.bitklog.wolon",
+    "checkedAt": "2026-12-10T15:31:34.224Z"
+  },
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T15:31:33.964Z"
+}

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 10297691,
+  "ratings": 10298211,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "4.4.1",
+  "version": "4.4.0.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 21, 2016",
-  "updated": "2026-12-03",
+  "updated": "2026-11-27",
   "recentChanges": "- Optimized network performance to deliver faster, more stable connections.\n- Fixed a few minor bugs to keep your VPN running flawlessly.",
   "playUrl": "https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.turbovpn&hl=en&gl=us",
   "privacyPolicy": "https://turbovpn.com/policy",
   "versionHistory": [
+    {
+      "version": "4.4.0.3",
+      "date": "2026-11-27",
+      "changes": "- Optimized network performance to deliver faster, more stable connections.\n- Fixed a few minor bugs to keep your VPN running flawlessly."
+    },
     {
       "version": "4.4.1",
       "date": "2026-12-03",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:01:48.364Z"
+  "fetchedAt": "2026-12-10T15:36:30.397Z"
 }

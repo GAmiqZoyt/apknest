@@ -12,7 +12,7 @@
     "games"
   ],
   "icon": "https://play-lh.googleusercontent.com/8i3EhDvUZZunHNWNkdofQEM22APhZ6EMSMJ-6DTbaE2EWVs81tl76D3MXnzswxVO3RlaE8w6AU9JTt3N0LNNq00",
-  "headerImage": "https://play-lh.googleusercontent.com/uyVE8dX9DcIg8pySGn7P6slvxLZk3blydi17xD5aw0uLmyq709vVMVDWA-vD0lJ8YZrrNdraGJzrH114Xzo5ekE",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphagsSZj7FTuxXXdk59tAck_1jiIOjI2bU3wH3ZduxLjsadh7ZV1RdwpzyeTCf_zxR9nvHM6gmGE_kRJZ2zGA4qmax0c_to",
   "screenshots": [
     "https://play-lh.googleusercontent.com/HmqcrYtZjSi_LFsZrHwu_LE5yIXzFo7q5pSYzDOEXG-WuFd4D9vg3OBNyn9GBx3QyH-7Psq9UJ5krTLKQPGV",
     "https://play-lh.googleusercontent.com/TczZwtGPYqbv-IW1pKZ0P1Vl-EiHsS5OqMyqm-3sfsyUSERseJcLiy0ebYkqEtaOLiTokkFQ9X4O0o5SboRTRQ",
@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 19146,
+  "ratings": 19853,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.0.130",
+  "version": "0.0.132",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 23, 2026",
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC80.fidget.dumpling.master&hl=en&gl=us",
   "privacyPolicy": "https://isandares.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.0.132",
+      "date": "2026-12-10",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.0.130",
       "date": "2026-12-07",
@@ -62,5 +67,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:06:21.247Z"
+  "fetchedAt": "2026-12-10T15:39:35.817Z"
 }

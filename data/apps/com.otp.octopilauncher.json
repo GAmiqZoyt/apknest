@@ -26,32 +26,44 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 2071,
+  "ratings": 2080,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.955",
+  "version": "1.972",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 27, 2025",
-  "updated": "2026-12-06",
-  "recentChanges": "v1.955:\n▸ Icon masks, overlays and backgrounds for supported icon packs\n▸ New Material Expressive icon shapes\n▸ More font options for non-Pro users\n▸ Add custom fonts [Pro]\n▸ Easier widget resizing\n▸ Easily add more apps to a home screen folder\n▸ Sort folders alongside apps inside the app drawer\n▸ Inside cube page transition effect, Pixelate screen-off effect; Leaf wallpaper style [Pro]",
+  "updated": "2026-12-10",
+  "recentChanges": "v1.972:\n▸ Fixed app launching\n\nv1.97:\n▸ Open apps in app bubbles\n▸ Assign a color to a drawer tag\n▸ Capture current wallpaper to enable widget glass effects\n▸ Grid folders reflow when resized\n▸ Preview folders in 3x3 grid\n▸ Change panel folder background colors\n▸ Option to disable wallpaper zoom\n▸ Improved notification counts\n▸ Icon packs load faster\n▸ Widget related fixes\n▸ Allow sharper widget corners\n▸ Fixed slow preview positioning, custom icon picker, assistant action, search results",
   "playUrl": "https://play.google.com/store/apps/details?id=com.otp.octopilauncher&hl=en&gl=us",
   "privacyPolicy": "https://octopiappfactory.wordpress.com/privacy-policy-for-octopi-launcher/",
   "versionHistory": [
+    {
+      "version": "1.972",
+      "date": "2026-12-10",
+      "changes": "v1.972:\n▸ Fixed app launching\n\nv1.97:\n▸ Open apps in app bubbles\n▸ Assign a color to a drawer tag\n▸ Capture current wallpaper to enable widget glass effects\n▸ Grid folders reflow when resized\n▸ Preview folders in 3x3 grid\n▸ Change panel folder background colors\n▸ Option to disable wallpaper zoom\n▸ Improved notification counts\n▸ Icon packs load faster\n▸ Widget related fixes\n▸ Allow sharper widget corners\n▸ Fixed slow preview positioning, custom icon picker, assistant action, search results"
+    },
     {
       "version": "1.955",
       "date": "2026-12-06",
       "changes": "v1.955:\n▸ Icon masks, overlays and backgrounds for supported icon packs\n▸ New Material Expressive icon shapes\n▸ More font options for non-Pro users\n▸ Add custom fonts [Pro]\n▸ Easier widget resizing\n▸ Easily add more apps to a home screen folder\n▸ Sort folders alongside apps inside the app drawer\n▸ Inside cube page transition effect, Pixelate screen-off effect; Leaf wallpaper style [Pro]"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.otp.octopilauncher",
+    "com.otp.gowidget",
+    "com.otp.scrollingiconslwp"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/octopi-launcher-home-screens/com.otp.octopilauncher",
+    "checkedAt": "2026-12-10T15:30:11.344Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:49:32.990Z"
+  "fetchedAt": "2026-12-10T15:30:10.980Z"
 }

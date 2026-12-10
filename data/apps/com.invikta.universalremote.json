@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/lQVrqDBBNgbLtVCS23SAbUPK-xw6MnJbqg2QutOlfvjKo4LLcqEc0ccqV_4sOm2BATsjTCKEK7ueYiJjiDzp"
   ],
   "video": "https://www.youtube.com/embed/koXMJ9OzA-E?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.8,
-  "ratings": 298,
+  "score": 4.9,
+  "ratings": 309,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.3.11",
+  "version": "1.3.12",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 27, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "Some TVs no longer ask you to allow this phone again after being turned off and on.\nOn some TVs, All Apps now shows more of the TV&#39;s apps, including local and regional ones.\nFixes and improvements.",
+  "updated": "2026-12-09",
+  "recentChanges": "You can now move apps in All Apps: touch and hold an app, or drag it by its handle, then tap the checkmark to save.\nFixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.invikta.universalremote&hl=en&gl=us",
   "privacyPolicy": "https://universal-remote-for-tv.web.app/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.3.12",
+      "date": "2026-12-09",
+      "changes": "You can now move apps in All Apps: touch and hold an app, or drag it by its handle, then tap the checkmark to save.\nFixes and improvements."
+    },
     {
       "version": "1.3.11",
       "date": "2026-12-04",
@@ -46,11 +51,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/universal-tv-remote-control/com.invikta.universalremote",
+    "checkedAt": "2026-12-10T15:31:12.017Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:58:15.911Z"
+  "fetchedAt": "2026-12-10T15:31:11.738Z"
 }

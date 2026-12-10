@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphY9WtPPjDxDcegbqlGCUiIK2AVGaONDFOG086Gl6DCVQfMgiFZoIh6Yy6soxLXc18W9mu-tCglfILmUPeTjuxgDrQLZRpdt"
   ],
   "video": "",
-  "score": 4.5,
-  "ratings": 140,
+  "score": 4.3,
+  "ratings": 149,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "1.0.0",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 29, 2026",
-  "updated": "2026-11-28",
+  "updated": "2026-12-09",
   "recentChanges": "Mahjong Lite keeps things light from the start. With a small download and quick startup, you can get right to smooth, satisfying tile matching.\n\nThis update includes a few behind-the-scenes improvements to keep the game running reliably.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nebula.mahjonglite&hl=en&gl=us",
   "privacyPolicy": "https://www.hurelax.com/privacy-policy",
@@ -45,7 +45,18 @@
       "changes": "Mahjong Lite keeps things light from the start. With a small download and quick startup, you can get right to smooth, satisfying tile matching.\n\nThis update includes a few behind-the-scenes improvements to keep the game running reliably."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.nebula.mahjongtile",
+    "com.nebula.rotaterings",
+    "com.nebula.ropesort",
+    "com.nebula.arrows",
+    "com.nebula.mahjonglite",
+    "com.nebula.tiles",
+    "com.nebula.splashbuster",
+    "com.nebula.zoodoku",
+    "com.nebula.blockbloom",
+    "com.nebula.wordsolitaire"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/mahjong-lite/com.nebula.mahjonglite",
     "checkedAt": "2026-12-09T12:52:47.625Z"
@@ -55,5 +66,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T12:52:47.296Z"
+  "fetchedAt": "2026-12-10T15:28:15.874Z"
 }

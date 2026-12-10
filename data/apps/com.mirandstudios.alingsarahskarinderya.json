@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.27.8",
+  "version": "1.27.9",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "Puerto Princesa&#39;s kitchen gets a counter stove: cook Lauya, Lamayo, Tamilok and Alimango three at a time, each in its own pan or pot. Upgrades are now sorted by city, Puerto shows its own kitchen tools, and you can tap a Puerto upgrade to see what it improves. Pasko Sale from Dec 16 to Jan 6: everything in the shop 40% off. Salamat po for playing!",
+  "updated": "2026-12-10",
+  "recentChanges": "Pasko na! Parol lanterns and garlands now hang in the karinderya, and a Pasko Sale pop-up tells you when everything in the shop is 40% off (Dec 16 to Jan 6). New: Karinderya Stories. Share the story of a real karinderya you know from Settings &gt; More, and the best ones may appear in the game. We also updated our Terms and Privacy, so you&#39;ll be asked to agree once. Salamat po for playing!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mirandstudios.alingsarahskarinderya&hl=en&gl=us",
   "privacyPolicy": "https://mirandstudios.com/legal/aling-sarahs-karinderya/privacy/",
   "versionHistory": [
+    {
+      "version": "1.27.9",
+      "date": "2026-12-10",
+      "changes": "Pasko na! Parol lanterns and garlands now hang in the karinderya, and a Pasko Sale pop-up tells you when everything in the shop is 40% off (Dec 16 to Jan 6). New: Karinderya Stories. Share the story of a real karinderya you know from Settings &gt; More, and the best ones may appear in the game. We also updated our Terms and Privacy, so you&#39;ll be asked to agree once. Salamat po for playing!"
+    },
     {
       "version": "1.27.8",
       "date": "2026-12-09",
@@ -50,12 +55,16 @@
       "changes": "Pasko Sale! From Dec 16 to Jan 6 everything in the shop is 40% off, No Ads too. New in the shop: the Fiesta Bundle, 25,000 coins and 2,500 XP. The opening animation plays at every start, and cloud saves are more reliable. Maligayang Pasko and salamat po for playing!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.mirandstudios.alingsarahskarinderya",
+    "com.mirandstudios.mindthetracks",
+    "com.Quest_for_Elira.app"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:01:10.933Z"
+  "fetchedAt": "2026-12-10T15:35:54.502Z"
 }
