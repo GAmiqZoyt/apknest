@@ -23,19 +23,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.4",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.5",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "recentChanges": "Fix known bugs, optimize user experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tetrisgo.game&hl=en&gl=us",
   "privacyPolicy": "https://whale-soul.com/tetrisgo/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-11",
+      "changes": "Fix known bugs, optimize user experience."
+    },
     {
       "version": "1.0.4",
       "date": "2026-12-10",
@@ -43,11 +48,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/gemtris-go/com.tetrisgo.game",
+    "checkedAt": "2026-12-11T16:33:27.523Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:35:55.952Z"
+  "fetchedAt": "2026-12-11T16:33:27.208Z"
 }

@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 123,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.0.7",
+  "ratings": 128,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.0.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 26, 2026",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "recentChanges": "- Fixed launcher, icon, work profile, widget, and shortcut crashes.\n - Improved voice assistant and home screen navigation error handling.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ptaltrontechnology.gunrunnerlauncher&hl=en&gl=us",
   "privacyPolicy": "https://www.altron-tech.com/GunRunnerLauncher_PrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-11",
+      "changes": "- Fixed launcher, icon, work profile, widget, and shortcut crashes.\n - Improved voice assistant and home screen navigation error handling."
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-04",
@@ -53,5 +58,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:33:15.335Z"
+  "fetchedAt": "2026-12-11T16:31:01.468Z"
 }

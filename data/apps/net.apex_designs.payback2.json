@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 2292733,
+  "ratings": 2293235,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.106.19",
@@ -50,8 +50,13 @@
       "changes": "• Added chat report button\n• Now resizes properly on foldables and in split-screen\n• New options: effects volume, and a compact weapon selector\n• Google Play Games Sidekick support\n• Now requires Android 7.0 or later\n• Bug fixes"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "net.apex_designs.payback2"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/payback-2-the-battle-sandbox-app/net.apex_designs.payback2",
+    "checkedAt": "2026-12-11T16:35:45.759Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Payback 2 - The Battle Sandbox APK Download",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:52.534Z"
+  "fetchedAt": "2026-12-11T16:35:44.685Z"
 }

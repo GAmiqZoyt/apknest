@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.13.4",
+  "version": "0.13.5",
   "androidVersion": "12",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-11-26",
+  "updated": "2026-12-09",
   "recentChanges": "Bug Fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mattel.wild&hl=en&gl=us",
   "privacyPolicy": "https://mattelsupport.com/mobile-games-apps-privacy-notice/",
   "versionHistory": [
+    {
+      "version": "0.13.5",
+      "date": "2026-12-09",
+      "changes": "Bug Fixes"
+    },
     {
       "version": "0.13.4",
       "date": "2026-11-26",
@@ -65,5 +70,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:03:29.898Z"
+  "fetchedAt": "2026-12-11T16:47:15.367Z"
 }

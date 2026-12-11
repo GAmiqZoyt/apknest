@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 86008,
+  "ratings": 86144,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "1.34.0",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-10T15:33:33.419Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "GOV.UK One Login APK for Android - Official App",
+    "metaDescription": "Download the official GOV.UK One Login APK to prove your identity and store official government documents on your Android phone.",
+    "intro": [
+      "GOV.UK One Login is an official application created by the UK Government Digital Service. Designed for people using UK government services online, this app provides a secure way to confirm your identity right from your mobile device.",
+      "The app streamlines online security by matching your facial scan against your physical photo identification. In addition to identity checks, it allows you to store digital documents directly on your phone, such as your HM Armed Forces Veteran Card."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Passport Verification",
+        "text": "Capture a photo of your UK passport or biometric non-UK passport and read its built-in chip using your device."
+      },
+      {
+        "title": "Driving Licence Support",
+        "text": "Use a UK photocard driving licence for identification, including licences that expired within the last 90 days."
+      },
+      {
+        "title": "Facial Matching",
+        "text": "Scan your face using your phone camera to verify that you match the photograph on your physical document."
+      },
+      {
+        "title": "Digital Veteran Card",
+        "text": "Store a digital version of your HM Armed Forces Veteran Card on your phone for easy access whenever you need it."
+      },
+      {
+        "title": "Seamless Website Connection",
+        "text": "Link the app directly to your GOV.UK web session to complete identity checks and return to your task."
+      }
+    ],
+    "benefits": [
+      "Confirm your identity online without needing to post documents or travel in person.",
+      "Carry your official military veteran card digitally on your smartphone.",
+      "Protect your privacy with automated data deletion after identity checks complete.",
+      "Follow clear on-screen instructions that guide you through every scan step.",
+      "Enjoy a completely free tool with zero advertisements or subscription fees."
+    ],
+    "useCases": [
+      {
+        "title": "Accessing Public Services",
+        "text": "Open the app when directed by a GOV.UK website service to quickly confirm who you are."
+      },
+      {
+        "title": "Storing Military Identification",
+        "text": "Keep your official HM Armed Forces Veteran Card saved locally on your mobile phone."
+      },
+      {
+        "title": "Scanning Passport Chips",
+        "text": "Read the embedded biometric chip inside your valid passport to finish identity verification online."
+      }
+    ],
+    "pros": [
+      "100% free with no ads or paid upgrades",
+      "Personal identity verification data is not saved on your phone",
+      "Accepts DVLA driving licences expired within 90 days",
+      "Clear guidance throughout the scanning process"
+    ],
+    "cons": [
+      "Requires Android version 10 or newer",
+      "Cannot process paper photocopies or digital image files",
+      "Requires a phone camera and good ambient lighting to complete scans"
+    ],
+    "whatsNew": "This update includes general technical improvements and resolves background software bugs.",
+    "faqs": [
+      {
+        "q": "Is GOV.UK One Login free?",
+        "a": "Yes, the app is entirely free to download and use, with no in-app purchases or commercial ads."
+      },
+      {
+        "q": "Is GOV.UK One Login safe to use?",
+        "a": "Yes, it is developed by the Government Digital Service. Your identification details are handled securely and deleted once your identity check is finished."
+      },
+      {
+        "q": "Is your identity data saved on your phone?",
+        "a": "The information provided during an identity verification check is not saved on your phone. However, saved digital documents like the Veteran Card remain stored locally on your device."
+      },
+      {
+        "q": "What identification documents can I use?",
+        "a": "You can use a UK passport, a non-UK passport with a biometric chip, or a UK photocard driving licence issued by the DVLA."
+      },
+      {
+        "q": "Does GOV.UK One Login work on Android TV?",
+        "a": "No, the app requires a smartphone camera and NFC reader to scan physical documents and face features, so it is not built for Android TV."
+      },
+      {
+        "q": "Which Android version is required?",
+        "a": "Your phone must be running Android 10 or higher to install and use this app."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "1.34.0",
+    "writtenAt": "2026-12-11T18:26:18.923Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:33:33.118Z"
+  "fetchedAt": "2026-12-11T16:31:10.413Z"
 }

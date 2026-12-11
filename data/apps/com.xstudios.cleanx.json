@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 238594,
+  "ratings": 242532,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "1.0.11",
@@ -53,9 +53,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Clean Up Phone Storage: CleanX APK - Free Storage Tool",
+    "metaDescription": "Easily organize your device with Clean Up Phone Storage: CleanX. Remove duplicates, manage emails, and free up space with this simple Android tool.",
+    "intro": [
+      "Clean Up Phone Storage: CleanX is a comprehensive utility app designed for users who want to declutter their Android devices. It provides a straightforward way to manage storage by identifying duplicate media, large files, and unwanted data that often slow down a phone.",
+      "What sets this app apart is its all-in-one approach to digital organization. Beyond just cleaning photos, it helps you manage your email inbox, compress video files, and organize your contact list, all within a user-friendly interface that does not require an internet connection."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Photo and Video Cleanup",
+        "text": "Automatically scan your gallery to identify and remove duplicate photos, similar images, and repeated videos."
+      },
+      {
+        "title": "Email Management",
+        "text": "Connect your Gmail account to delete unwanted messages and manage your active subscriptions."
+      },
+      {
+        "title": "Storage Optimization",
+        "text": "Easily find and remove large files or compress your videos to save space without sacrificing quality."
+      },
+      {
+        "title": "Contact Organizer",
+        "text": "Merge duplicate contacts and create secure backups to ensure your address book stays clean and protected."
+      },
+      {
+        "title": "App Cleaning",
+        "text": "Identify apps you rarely use to clear out unnecessary space on your device."
+      },
+      {
+        "title": "Speaker Maintenance",
+        "text": "Includes a specialized tool to help clean your phone speaker and headphones."
+      }
+    ],
+    "benefits": [
+      "Instantly regain valuable storage space.",
+      "Keep your photo gallery organized effortlessly.",
+      "Maintain a clean and manageable email inbox.",
+      "Protect your sensitive files in a private space.",
+      "Keep your contact list up to date."
+    ],
+    "useCases": [
+      {
+        "title": "Freeing up Space",
+        "text": "When your phone shows a low storage warning, use the app to find and remove large, hidden files."
+      },
+      {
+        "title": "Gallery Management",
+        "text": "Quickly declutter your camera roll by letting the app find bursts and near-identical photos to delete."
+      },
+      {
+        "title": "Inbox Organization",
+        "text": "Clean up your cluttered Gmail inbox and unsubscribe from unwanted emails efficiently."
+      }
+    ],
+    "pros": [
+      "Works entirely offline without needing an internet connection.",
+      "Offers a wide variety of cleaning tools in one single app.",
+      "Supports multiple languages including Czech, Danish, and Norwegian.",
+      "Helps protect privacy by offering a secure space for personal files."
+    ],
+    "cons": [
+      "Some advanced features require in-app purchases.",
+      "Requires Android 11 or higher to function properly."
+    ],
+    "whatsNew": "The latest version introduces an email cleaner for Gmail, app management tools, a speaker cleaner, and added support for more languages like Malay and Danish.",
+    "faqs": [
+      {
+        "q": "Is Clean Up Phone Storage: CleanX free to use?",
+        "a": "Yes, the app is free to download, though it does include optional in-app purchases for additional features."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "CleanX is designed with privacy in mind and works locally on your device, ensuring your data remains under your control."
+      },
+      {
+        "q": "Does this app need internet access?",
+        "a": "No, the core cleanup features work offline, although you will need a connection to sync your Gmail account."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "This app requires Android 11 or higher."
+      },
+      {
+        "q": "Can I use this to organize my contacts?",
+        "a": "Yes, you can merge duplicates, remove unwanted contacts, and back up your list directly through the app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.11",
+    "writtenAt": "2026-12-11T18:07:27.529Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:39:58.287Z"
+  "fetchedAt": "2026-12-11T16:42:18.332Z"
 }

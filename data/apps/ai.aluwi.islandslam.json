@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/R01YGKI6h2c?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 590,
+  "ratings": 602,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "3.0.4",
+  "version": "3.0.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 13, 2026",
-  "updated": "2026-12-02",
-  "recentChanges": "Try it on in the Store and the Slam Locker now shows your look on the real table.\nFixed &quot;Room closed&quot; showing by mistake just after a park table deals.\nA sticker or emoji sent from the table chat now closes the chat, so you see it land.\nThe no-internet sign now clears as soon as you are back online.\nFixes and improvements.",
+  "updated": "2026-12-11",
+  "recentChanges": "Smoother play on iPhone between matches.\nFixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=ai.aluwi.islandslam&hl=en&gl=us",
   "privacyPolicy": "https://play.aluwi.ai/privacy.html",
   "versionHistory": [
+    {
+      "version": "3.0.5",
+      "date": "2026-12-11",
+      "changes": "Smoother play on iPhone between matches.\nFixes and improvements."
+    },
     {
       "version": "3.0.4",
       "date": "2026-12-02",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:02:55.769Z"
+  "fetchedAt": "2026-12-11T16:46:54.052Z"
 }

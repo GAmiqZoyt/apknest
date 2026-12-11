@@ -45,8 +45,104 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "eGov Mobile APK - Official Government Services App",
+    "metaDescription": "Download the official eGov Mobile APK for secure and easy access to Kazakhstan government services directly from your Android device.",
+    "intro": [
+      "eGov Mobile is the official digital portal for Kazakhstan's electronic government services. It is designed for citizens who need a quick and secure way to manage official tasks and access government tools right from their smartphones.",
+      "This application transforms how you interact with public agencies by moving services into a unified, mobile-first environment. It focuses on efficiency, allowing you to handle paperwork and official inquiries without visiting physical government offices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Identity Management",
+        "text": "Link your electronic digital signature to a simple 4-digit PIN or your phone's biometric security for instant, secure access."
+      },
+      {
+        "title": "eGov AI Assistant",
+        "text": "Utilize the built-in intelligent virtual assistant to perform searches and navigate government service requests more effectively."
+      },
+      {
+        "title": "Document Storage",
+        "text": "Access your official digital documents instantly through the app, keeping your important files organized and available when you need them."
+      },
+      {
+        "title": "Simplified Navigation",
+        "text": "The app features a categorized catalog based on life situations, making it easier to find the specific service relevant to your current needs."
+      },
+      {
+        "title": "Smart Messaging",
+        "text": "Stay updated with government alerts and information through the streamlined messages section."
+      },
+      {
+        "title": "eGov QR",
+        "text": "Use the improved QR code functionality to quickly verify or access services across different platforms."
+      }
+    ],
+    "benefits": [
+      "Saves time by reducing the need for in-person government office visits.",
+      "Eliminates the need for manual data entry as information pulls from your profile.",
+      "Highly secure sign-in process using biometrics.",
+      "User-friendly interface designed for mobile accessibility.",
+      "Completely free to use with no hidden charges or advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Official Documents",
+        "text": "Quickly retrieve digital versions of your essential certificates and personal documents during daily transactions."
+      },
+      {
+        "title": "Accessing Public Services",
+        "text": "Request and manage various government services through the mobile catalog without needing a computer."
+      },
+      {
+        "title": "Secure Authentication",
+        "text": "Use the app to authenticate your identity across various platforms using your linked electronic signature and biometrics."
+      }
+    ],
+    "pros": [
+      "No ads or in-app purchases.",
+      "Clean and modern user interface.",
+      "Secure biometric login support.",
+      "Fast and responsive service catalog.",
+      "Automatic pre-filling of personal data."
+    ],
+    "cons": [
+      "Requires an existing electronic signature to function fully.",
+      "Services are specifically tailored for Kazakhstan residents.",
+      "Requires a stable internet connection for real-time data access."
+    ],
+    "whatsNew": "The latest version introduces an AI virtual assistant, improved QR scanning capabilities, a better messaging system, and a more intuitive catalog for navigating government services.",
+    "faqs": [
+      {
+        "q": "Is eGov Mobile free to use?",
+        "a": "Yes, the app is completely free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it is an official government-developed application that uses advanced encryption and your phone's biometric security to protect your data."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 5.0 or higher to run properly on your device."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, eGov Mobile does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on a Huawei device?",
+        "a": "Yes, the app is compatible with Android devices that support the required system version."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for mobile phones and is not intended for use on Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.3.3",
+    "writtenAt": "2026-12-11T17:20:23.004Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:40:57.789Z"

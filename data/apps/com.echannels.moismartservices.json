@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 101829,
+  "ratings": 102041,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "6.37",
@@ -53,11 +53,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/uaeicp/com.echannels.moismartservices",
+    "checkedAt": "2026-12-11T16:34:55.713Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "UAEICP APK - Official Identity and Visa Services",
+    "metaDescription": "Download the official UAEICP APK to manage your visa, residency, and immigration services for the UAE. Safe, free, and easy to use.",
+    "intro": [
+      "UAEICP is the official mobile platform provided by the Federal Authority for Identity, Citizenship, Customs & Port Security. Designed for locals, residents, and visitors of the United Arab Emirates, this productivity tool brings essential government services directly to your smartphone.",
+      "This application serves as a comprehensive hub for managing your legal status and documents in the UAE. By centralizing services like visa processing and identity updates, it simplifies administrative tasks that would otherwise require an in-person visit to an office."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Visa Management",
+        "text": "Apply for, track, and manage your visa status directly through the app."
+      },
+      {
+        "title": "Residency Services",
+        "text": "Access tools and information related to residency permits for yourself and your family."
+      },
+      {
+        "title": "Fine Payments",
+        "text": "Check and pay any applicable government fines securely through the mobile platform."
+      },
+      {
+        "title": "Passport Renewal",
+        "text": "UAE citizens can easily submit requests and handle the renewal process for their passports."
+      },
+      {
+        "title": "Family Book Services",
+        "text": "Manage documentation and printing services related to the family book for eligible citizens."
+      },
+      {
+        "title": "Customs and Port Security",
+        "text": "Access various official services overseen by the Federal Authority for identity and port security."
+      }
+    ],
+    "benefits": [
+      "Saves time by reducing the need for in-person office visits.",
+      "Completely free to download and use with no hidden costs.",
+      "Offers a safe and direct connection to official government services.",
+      "Provides a clean interface that is simple for any user to navigate.",
+      "Regularly updated to improve performance and stability."
+    ],
+    "useCases": [
+      {
+        "title": "Applying for a Visa",
+        "text": "Tourists or residents can initiate visa applications conveniently from their mobile device."
+      },
+      {
+        "title": "Managing Residency",
+        "text": "Residents can monitor their status or update their residency details as needed."
+      },
+      {
+        "title": "Handling Fines",
+        "text": "Users can quickly check for any outstanding fines and settle payments to maintain compliance."
+      },
+      {
+        "title": "Passport Renewals",
+        "text": "Citizens can initiate their passport renewal paperwork without standing in long queues."
+      }
+    ],
+    "pros": [
+      "Official application directly from the government authority.",
+      "Zero advertisements or in-app purchase requirements.",
+      "Very high user rating and extensive download history.",
+      "Reliable updates for bug fixes and performance."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to function.",
+      "Limited to services provided by the Federal Authority in the UAE."
+    ],
+    "whatsNew": "The latest update includes various performance improvements and bug fixes to ensure a smoother experience for all users.",
+    "faqs": [
+      {
+        "q": "Is the UAEICP app free to use?",
+        "a": "Yes, the app is completely free to download and contains no in-app purchases or advertisements."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, it is the official application developed by the Federal Authority for Identity, Citizenship, Customs & Port Security."
+      },
+      {
+        "q": "Does it work on older Android phones?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Can I use this for non-UAE related services?",
+        "a": "No, this app is specifically designed for services under the jurisdiction of the UAE Federal Authority."
+      },
+      {
+        "q": "Will this work on my Huawei device?",
+        "a": "Yes, as long as your Huawei device runs Android 7.0 or higher, the app should be compatible."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "6.37",
+    "writtenAt": "2026-12-11T18:18:01.103Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:34.224Z"
+  "fetchedAt": "2026-12-11T16:34:55.352Z"
 }

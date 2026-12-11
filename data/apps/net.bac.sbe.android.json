@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Banca Móvil BAC APK for Android - Download Free",
+    "metaDescription": "Manage your finances with the official Banca Móvil BAC app. Check balances, transfer money, pay services, and manage cards securely on your mobile device.",
+    "intro": [
+      "Banca Móvil BAC is the official financial management application from BAC Credomatic, designed to help clients handle their banking tasks entirely from their smartphones. It provides a centralized hub for monitoring personal accounts, savings, and loans at any time.",
+      "The app simplifies banking by allowing users to complete essential transactions without visiting a branch. With a clear interface and robust features, it is a convenient tool for anyone looking to stay updated on their financial status and manage payments on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Account Monitoring",
+        "text": "View balances for bank accounts, credit cards, savings, loans, and investment funds all on one screen."
+      },
+      {
+        "title": "Flexible Money Transfers",
+        "text": "Send money between your own accounts, to other BAC clients, or to external banks using SINPE, ACH, and Kash services."
+      },
+      {
+        "title": "Card Management",
+        "text": "Easily view transactions, manage loyalty points, check payment deadlines, and temporarily block or unblock your cards for security."
+      },
+      {
+        "title": "Cardless Withdrawals",
+        "text": "Withdraw cash from ATMs or Rapibac locations by generating a unique withdrawal code directly within the application."
+      },
+      {
+        "title": "Service and Loan Payments",
+        "text": "Pay your utility services and loan balances directly from your connected bank accounts with ease."
+      },
+      {
+        "title": "Personal Finance Tools",
+        "text": "Track your monthly income and expenses while recategorizing payments to better understand your spending habits."
+      }
+    ],
+    "benefits": [
+      "Manage all your banking products in one single app.",
+      "Access your account securely using fingerprint authentication.",
+      "Handle routine banking tasks without visiting a physical office.",
+      "Easily share receipts and account details with others.",
+      "Stay informed with real-time updates on your financial movements."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Quickly settle your service payments and manage your favorite billers to ensure your obligations are met on time."
+      },
+      {
+        "title": "Emergency Cash Access",
+        "text": "If you forgot your debit card, use the cardless withdrawal feature to access your funds at an ATM using a generated code."
+      },
+      {
+        "title": "Tracking Daily Spending",
+        "text": "Monitor your transaction history to keep a close eye on where your money goes every month."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or hidden costs.",
+      "Clean interface with no advertisements.",
+      "Highly rated by millions of users.",
+      "Includes helpful security features like card blocking."
+    ],
+    "cons": [
+      "Requires Android 9 or higher for best performance.",
+      "Needs a stable internet connection to function.",
+      "Some features may have regional restrictions based on your country."
+    ],
+    "whatsNew": "The latest update adds support for Marchamos 2027 payments, specifically for users in Costa Rica.",
+    "faqs": [
+      {
+        "q": "Is Banca Móvil BAC free to use?",
+        "a": "Yes, the app is free to download and use for all BAC Credomatic clients."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is the official, unmodified application provided by BAC Credomatic with secure login options like fingerprint authentication."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, Banca Móvil BAC does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile devices and is not intended for use on Android TV."
+      },
+      {
+        "q": "What happens if my phone has an older Android version?",
+        "a": "The app requires Android 9 or higher. If your device is incompatible, the bank recommends using their website, sucursalelectronica.com, via your mobile browser."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.54.2",
+    "writtenAt": "2026-12-11T17:32:30.010Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:38:32.818Z"

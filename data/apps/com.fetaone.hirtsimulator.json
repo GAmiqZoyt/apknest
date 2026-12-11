@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.4",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.5",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 3, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "- Pigeons: build a roof coop, feed and fly your birds, watch them tumble\n- Coop panel, nest boxes, feed and water storage\n- 7 houses for sale on Yasar&#39;s street: empty, buy furniture one by one or as a set\n- Save your game to the cloud with Google\n- Shop: cash and motorbike bundles\n- Unique engine sounds for the 5 new motorbikes\n- Knock down street lamps with your bike\n- Smoother gameplay, fewer crashes and freezes\n- Fixed getting stuck after sleeping, police issues and many other bugs",
+  "updated": "2026-12-10",
+  "recentChanges": "🛡️ Protect your progress: the game reminds you to link your Google account and shows your save status in settings.\n👊 Smoother fights: fast punches all count, and you can punch while walking.\n🏠 No more trading hits between the roof and the street.\n🛒 Safer shop, and your purchases can be restored.\n📺 The ad button is now harder to tap by accident.\n🐛 Fixed the Google sign-in page opening again and again.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fetaone.hirtsimulator&hl=en&gl=us",
   "privacyPolicy": "https://legal.feta-one.com/games/hirt-simulator/privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-10",
+      "changes": "🛡️ Protect your progress: the game reminds you to link your Google account and shows your save status in settings.\n👊 Smoother fights: fast punches all count, and you can punch while walking.\n🏠 No more trading hits between the roof and the street.\n🛒 Safer shop, and your purchases can be restored.\n📺 The ad button is now harder to tap by accident.\n🐛 Fixed the Google sign-in page opening again and again."
+    },
     {
       "version": "1.0.4",
       "date": "2026-12-08",
@@ -57,5 +62,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:52:12.274Z"
+  "fetchedAt": "2026-12-11T16:45:54.484Z"
 }

@@ -25,28 +25,49 @@
   ],
   "video": "https://www.youtube.com/embed/10_i9cQdQA0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 1794861,
+  "ratings": 1795026,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "v1.20.4",
+  "version": "v2.0",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 10, 2012",
   "updated": "2026-12-09",
-  "recentChanges": "Lots of performance and compatibility fixes! See the website for details.",
+  "recentChanges": "PPSSPP 2.0:\n- PSP firmware support: the XMB, UMD Video and PS1 games\n- Rebuilt video playback, more accurate graphics, audio and CPU\n- Reworked ad hoc multiplayer, more games connect\n- Refreshed UI with reorganized, searchable settings\n- TV mode: game on a second display, controls on the phone\n- Smoother save states\n- Many game fixes and crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp&hl=en&gl=us",
   "privacyPolicy": "http://www.ppsspp.org/privacy.html",
   "versionHistory": [
+    {
+      "version": "v2.0",
+      "date": "2026-12-09",
+      "changes": "PPSSPP 2.0:\n- PSP firmware support: the XMB, UMD Video and PS1 games\n- Rebuilt video playback, more accurate graphics, audio and CPU\n- Reworked ad hoc multiplayer, more games connect\n- Refreshed UI with reorganized, searchable settings\n- TV mode: game on a second display, controls on the phone\n- Smoother save states\n- Many game fixes and crash fixes"
+    },
     {
       "version": "v1.20.4",
       "date": "2026-05-16",
       "changes": "Lots of performance and compatibility fixes! See the website for details."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.roofstacks.goart",
+    "com.kongsoftware.soccerdynasty",
+    "com.perfect.eleven.football.manager.top",
+    "com.rasugames.pls",
+    "com.kanoapps.lcn",
+    "com.gamegou.football",
+    "com.invinciblesstudioltd.soccermanager2025",
+    "com.distinctivegames.rugbynations26",
+    "com.gamevil.bb2012.global",
+    "com.football.soccer.league",
+    "com.vectorunit.purple.googleplay",
+    "com.markspace.retro"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ppsspp-psp-emulator-app/org.ppsspp.ppsspp",
+    "checkedAt": "2026-12-11T16:35:41.644Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "PPSSPP - PSP emulator APK for Android",
@@ -143,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:50.289Z"
+  "fetchedAt": "2026-12-11T16:35:40.794Z"
 }

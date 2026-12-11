@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 96239,
+  "ratings": 96266,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.1.5",
@@ -48,9 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyMTN APK: Manage Your Mobile Services Easily",
+    "metaDescription": "Download the official MyMTN APK to manage your airtime, data bundles, and mobile bills in one convenient place. Access services 24/7 with ease.",
+    "intro": [
+      "MyMTN is an official productivity app designed for MTN subscribers who want a centralized way to handle their mobile accounts. It simplifies everyday tasks like checking balances and managing your services directly from your smartphone.",
+      "The app serves as a personal management hub, allowing you to take charge of your mobile connectivity without needing to visit a store or contact customer support."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Airtime Top-ups",
+        "text": "Quickly add credit to your mobile account whenever you need it."
+      },
+      {
+        "title": "Bundle Purchases",
+        "text": "Browse and buy data or voice bundles that match your usage needs."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Keep track of and pay your mobile bills directly through the interface."
+      },
+      {
+        "title": "24/7 Account Access",
+        "text": "Manage your mobile world at any time of the day or night."
+      },
+      {
+        "title": "Self-Service Support",
+        "text": "Resolve common service issues independently without speaking to a representative."
+      },
+      {
+        "title": "Product Information",
+        "text": "Get instant access to details about the latest MTN products and service offerings."
+      }
+    ],
+    "benefits": [
+      "Save time by managing your mobile account remotely.",
+      "Gain full control over your airtime and data consumption.",
+      "Access help and information 24 hours a day.",
+      "Avoid the need for customer service calls by solving issues yourself."
+    ],
+    "useCases": [
+      {
+        "title": "Buying Data on the Go",
+        "text": "Purchase additional data bundles instantly when you run out while traveling."
+      },
+      {
+        "title": "Bill Management",
+        "text": "Check your current usage and pay monthly bills conveniently from home."
+      },
+      {
+        "title": "Staying Informed",
+        "text": "Quickly look up new service packages or deals available from MTN."
+      }
+    ],
+    "pros": [
+      "Intuitive and easy-to-navigate interface",
+      "Centralizes all mobile account functions in one app",
+      "Eliminates the need to contact support representatives",
+      "Available for use at your convenience around the clock"
+    ],
+    "cons": [
+      "Contains advertisements within the interface",
+      "Requires Android 10 or higher to function"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the MyMTN app free to download?",
+        "a": "Yes, MyMTN is a free app available for your mobile device."
+      },
+      {
+        "q": "Is it safe to use this app?",
+        "a": "Yes, this is the official application developed by MTN to help subscribers manage their accounts securely."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is optimized for mobile phones and may not be compatible with Android TV interfaces."
+      },
+      {
+        "q": "Can I use this app without an internet connection?",
+        "a": "An active data or Wi-Fi connection is required to sync your account information and perform transactions."
+      },
+      {
+        "q": "Does the app have in-app purchases?",
+        "a": "The app itself does not have in-app purchases, but it facilitates the purchase of airtime and bundles."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.1.5",
+    "writtenAt": "2026-12-11T17:36:48.794Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:52:40.106Z"
+  "fetchedAt": "2026-12-11T16:46:14.150Z"
 }

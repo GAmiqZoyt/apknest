@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 167673,
+  "ratings": 167618,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2026.27.01",
+  "version": "2026.28.01",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 22, 2025",
-  "updated": "2026-11-27",
-  "recentChanges": "Bug Fixes &amp; Enhancements",
+  "updated": "2026-12-11",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=in.mohalla.quicktv&hl=en&gl=us",
   "privacyPolicy": "https://quicktv.co.in/privacy",
   "versionHistory": [
+    {
+      "version": "2026.28.01",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "2026.27.01",
       "date": "2026-11-27",
@@ -51,9 +56,99 @@
     "checkedAt": "2026-12-10T15:32:37.582Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "QuickTV - Short Drama & Movies APK | Free Download",
+    "metaDescription": "Discover QuickTV, an entertainment app for HD short dramas, romance, and mini-series. Enjoy fast-paced stories on your Android device today.",
+    "intro": [
+      "QuickTV is an entertainment platform designed for viewers who love fast-paced storytelling. It offers a large collection of mini-series, short films, and emotional dramas that are specifically crafted for mobile users looking for quick and engaging video content.",
+      "The app distinguishes itself by focusing on vertical, high-definition viewing experiences that fit easily into a busy lifestyle. Whether you are interested in romance, fantasy, or family dramas, the platform provides a streamlined way to explore various genres in multiple Indian languages."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Short-Form Content",
+        "text": "Access a library of mini-series and short dramas that are designed for quick viewing sessions."
+      },
+      {
+        "title": "Multi-Language Support",
+        "text": "Enjoy a wide selection of content available in Hindi, Tamil, and Telugu."
+      },
+      {
+        "title": "Global Variety",
+        "text": "Explore a range of dubbed Chinese dramas and Asian-style stories alongside local content."
+      },
+      {
+        "title": "HD Streaming",
+        "text": "Watch your favorite episodes in clear, high-definition video quality."
+      },
+      {
+        "title": "Mobile-Optimized Interface",
+        "text": "Navigate through shows easily with a vertical, swipe-based design built for phone screens."
+      },
+      {
+        "title": "Weekly Updates",
+        "text": "Discover new shows and fresh episodes added to the library every single week."
+      }
+    ],
+    "benefits": [
+      "Perfect for short entertainment breaks throughout the day.",
+      "Simple interface makes finding new shows effortless.",
+      "Fast loading times ensure smooth playback.",
+      "Wide variety of emotional and dramatic storytelling.",
+      "Convenient mobile-first viewing format."
+    ],
+    "useCases": [
+      {
+        "title": "During Daily Commutes",
+        "text": "Catch up on a few quick episodes while traveling on public transport."
+      },
+      {
+        "title": "Short Work Breaks",
+        "text": "Enjoy a brief romantic or dramatic story while taking a quick break from your busy schedule."
+      },
+      {
+        "title": "Relaxing at Home",
+        "text": "Binge-watch multiple short episodes in the evening to unwind and de-stress."
+      }
+    ],
+    "pros": [
+      "Large library of diverse short-form content",
+      "Intuitive swipe-based navigation",
+      "Support for multiple regional languages",
+      "High-definition video playback"
+    ],
+    "cons": [
+      "Includes advertisements",
+      "Contains in-app purchase options"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is QuickTV free to download?",
+        "a": "Yes, QuickTV is free to install, though it contains advertisements and offers in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is an original app distributed by the official developer."
+      },
+      {
+        "q": "What are the system requirements?",
+        "a": "You need a device running Android 7.0 or higher to use this application."
+      },
+      {
+        "q": "Can I watch offline?",
+        "a": "The app is designed for streaming, so an active internet connection is required for viewing."
+      },
+      {
+        "q": "Is my language available?",
+        "a": "QuickTV currently supports Hindi, Tamil, and Telugu, along with various dubbed international shows."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2026.28.01",
+    "writtenAt": "2026-12-11T17:11:02.898Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:32:37.322Z"
+  "fetchedAt": "2026-12-11T16:30:37.036Z"
 }

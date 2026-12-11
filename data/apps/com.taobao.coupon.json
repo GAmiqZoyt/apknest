@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 2437,
+  "ratings": 2439,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "6.0.9",
@@ -32,7 +32,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 27, 2019",
-  "updated": "2026-12-05",
+  "updated": "2026-12-11",
   "recentChanges": "1.优化速卖通逻辑\n2.修复已知的问题",
   "playUrl": "https://play.google.com/store/apps/details?id=com.taobao.coupon&hl=en&gl=us",
   "privacyPolicy": "https://github.com/worldlsj/helloWorld/issues/31",
@@ -44,11 +44,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-11T16:33:17.720Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:35:50.072Z"
+  "fetchedAt": "2026-12-11T16:33:17.332Z"
 }

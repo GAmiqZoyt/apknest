@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 13, 2026",
-  "updated": "2026-12-01",
-  "recentChanges": "- Bugs fixed.",
+  "updated": "2026-12-09",
+  "recentChanges": "- Bug fixes and performance improvements.\n- Improved gameplay experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.clapgames.ambulancesimulator3d&hl=en&gl=us",
   "privacyPolicy": "https://clapgames.app/policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-09",
+      "changes": "- Bug fixes and performance improvements.\n- Improved gameplay experience."
+    },
     {
       "version": "1.0.3",
       "date": "2026-12-01",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:52:13.717Z"
+  "fetchedAt": "2026-12-11T16:45:55.947Z"
 }

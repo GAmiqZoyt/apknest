@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My OneApp APK Download for Android",
+    "metaDescription": "Download the official My OneApp for Android. Manage your Safaricom services, M-PESA, bundles, and Bonga points from one convenient, free application.",
+    "intro": [
+      "My OneApp is a comprehensive financial and utility tool developed by Safaricom PLC. It serves as a central hub for users to manage their digital life, combining various account services into a single, easy-to-use interface for Android users.",
+      "This application stands out by removing the need to juggle multiple apps or menus. Whether you are checking your account balances or paying for services, everything you need is organized neatly on your home screen for quick and efficient access."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Overview",
+        "text": "View your M-PESA, airtime, data, and Bonga point balances directly from the home screen."
+      },
+      {
+        "title": "Transaction Services",
+        "text": "Perform M-PESA transactions, borrow funds, or manage insurance and investments."
+      },
+      {
+        "title": "Quick Connectivity",
+        "text": "Purchase airtime, data bundles, and pay for home fibre services with ease."
+      },
+      {
+        "title": "Modern Payment Options",
+        "text": "Complete transactions securely using Scan to Pay QR codes, AI Pay, or NFC technology."
+      },
+      {
+        "title": "Simplified Navigation",
+        "text": "Access your most frequent tasks and shortcuts without navigating through complex menus."
+      },
+      {
+        "title": "Customer Support",
+        "text": "Submit and handle essential service requests directly through the application."
+      }
+    ],
+    "benefits": [
+      "Consolidate all your Safaricom services in one location.",
+      "Get immediate visibility of your account balances.",
+      "Make faster payments with built-in QR and NFC support.",
+      "Streamline your recurring transactions for better efficiency.",
+      "Access support services without needing to call or visit a shop."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Daily Finances",
+        "text": "Use the app to check your M-PESA balance and send money to friends or family quickly."
+      },
+      {
+        "title": "Top-up Services",
+        "text": "Buy data bundles or airtime for yourself or others whenever you run low."
+      },
+      {
+        "title": "Retail Payments",
+        "text": "Use the Scan to Pay feature at local shops to complete payments without handling cash."
+      }
+    ],
+    "pros": [
+      "All-in-one platform for Safaricom services",
+      "Clean and intuitive user interface",
+      "No advertisements or in-app purchases",
+      "Fast access to frequent transactions"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Dependent on stable internet connectivity to function"
+    ],
+    "whatsNew": "The latest version introduces My OneApp, a unified platform that brings together M-PESA, bundles, Bonga points, fibre accounts, and more into one convenient location.",
+    "faqs": [
+      {
+        "q": "Is My OneApp free to download and use?",
+        "a": "Yes, the app is completely free to install and there are no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, My OneApp is the official application provided by Safaricom PLC."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need Android 7.0 or higher to run this application."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, My OneApp does not contain any advertisements."
+      },
+      {
+        "q": "Can I manage my home fibre account here?",
+        "a": "Yes, the app allows you to access and manage your home fibre account directly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.3.1",
+    "writtenAt": "2026-12-11T17:15:35.208Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:06.839Z"

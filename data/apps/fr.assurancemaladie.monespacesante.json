@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Mon espace santé APK - Secure Health Management",
+    "metaDescription": "Download the official Mon espace santé APK to securely store your medical records, track vaccinations, and manage health information for your family.",
+    "intro": [
+      "Mon espace santé is the official application provided by the French National Health Insurance Fund. It serves as a personal digital hub for residents to securely store and organize medical documentation, treatment history, and health reports for themselves and their children.",
+      "This app stands out by acting as a centralized vault for sensitive health data, replacing physical paperwork with a digital archive. It is designed for proactive health management, offering personalized reminders and reliable preventative health guidance."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Storage",
+        "text": "Keep all your prescriptions, lab reports, X-rays, and medical summaries in one accessible digital location."
+      },
+      {
+        "title": "Healthcare History",
+        "text": "View a clear log of your previous medical appointments and medications reimbursed over the last two years."
+      },
+      {
+        "title": "Privacy Controls",
+        "text": "You maintain total authority over your data, with the option to hide specific documents or restrict access for healthcare professionals."
+      },
+      {
+        "title": "Health Calendar",
+        "text": "Receive timely notifications for recommended vaccinations, health screenings, and routine check-ups."
+      },
+      {
+        "title": "Personal Health Profile",
+        "text": "Maintain an updated profile containing your allergies and regular measurements like blood pressure and weight for emergency situations."
+      },
+      {
+        "title": "Family Management",
+        "text": "Easily link and oversee the health profiles and vaccination records of your children within the same interface."
+      }
+    ],
+    "benefits": [
+      "Never misplace important medical documents again.",
+      "Easily share accurate medical history with your doctors.",
+      "Stay on top of preventative care with personalized alerts.",
+      "Keep your family's health records organized in one place.",
+      "Data is stored securely within France under official protection."
+    ],
+    "useCases": [
+      {
+        "title": "Visiting a New Doctor",
+        "text": "Quickly pull up your medical summary and current prescriptions during a consultation to ensure your doctor is fully informed."
+      },
+      {
+        "title": "Tracking Child Vaccinations",
+        "text": "Access your children's vaccination history instantly to confirm requirements for school or sports activities."
+      },
+      {
+        "title": "Emergency Preparation",
+        "text": "Keep your vital information, such as severe allergies and current health measurements, accessible for emergency responders."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or hidden costs.",
+      "Official application managed by the National Health Insurance Fund.",
+      "User-friendly interface for managing family records.",
+      "Provides reliable, professional health advice."
+    ],
+    "cons": [
+      "Requires Android 8.1 or higher.",
+      "Primarily designed for use within the French healthcare system."
+    ],
+    "whatsNew": "The latest update brings improved navigation throughout the app and fixes for various technical bugs to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Mon espace santé free to download?",
+        "a": "Yes, this is an official, free application with no in-app purchases or ads."
+      },
+      {
+        "q": "Is my health data safe?",
+        "a": "The data is hosted in a highly secure environment in France, protected by the National Health Insurance Fund."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is optimized for mobile devices and is not intended for use on Android TV."
+      },
+      {
+        "q": "Can I hide information from my doctor?",
+        "a": "Yes, you have full control over your privacy settings and can choose which documents or professionals have access to your data."
+      },
+      {
+        "q": "Does it work on all Android versions?",
+        "a": "The app requires a device running Android 8.1 or a newer version."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.46.0",
+    "writtenAt": "2026-12-11T18:07:58.109Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:08:13.157Z"

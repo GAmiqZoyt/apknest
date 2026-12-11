@@ -60,8 +60,99 @@
   ],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Müller App APK: Official Shopping & Loyalty Card",
+    "metaDescription": "Download the official Müller app for a digital loyalty card, exclusive coupons, and easy store navigation. Experience a better way to shop.",
+    "intro": [
+      "The Müller app is the official companion for shoppers who frequent Müller stores. Designed to make your shopping trips more rewarding, it provides a seamless digital experience for tracking your loyalty points and accessing various store services directly from your smartphone.",
+      "This app stands out by consolidating your shopping needs into one place. Whether you are looking to save money through coupons, browse the latest store magazines, or keep track of your digital receipts, the app offers a convenient and sustainable way to manage your interactions with Müller stores."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Loyalty Card",
+        "text": "Keep your loyalty card on your phone at all times. Collect points, known as Müller Blossoms, with every purchase and check your balance instantly."
+      },
+      {
+        "title": "Coupons and Savings",
+        "text": "Browse a variety of current coupons directly in the app. Activate them and scan your loyalty card at the register to secure your savings."
+      },
+      {
+        "title": "Store Finder",
+        "text": "Locate the nearest Müller store quickly. The app provides information on store locations and current opening hours."
+      },
+      {
+        "title": "Digital Receipts",
+        "text": "View your receipts digitally after shopping. This feature helps you stay organized and promotes sustainability by reducing paper waste."
+      },
+      {
+        "title": "Brochures and Magazines",
+        "text": "Access the latest brochures, drugstore offers, and customer magazines to stay informed about current deals and inspiration."
+      },
+      {
+        "title": "Multi-Country Support",
+        "text": "The app can be used across various countries, including Germany, Austria, Switzerland, and more, with language settings that adjust accordingly."
+      }
+    ],
+    "benefits": [
+      "Earn a welcome bonus on your first purchase.",
+      "Save money easily with activated digital coupons.",
+      "Never lose a paper receipt again.",
+      "Automatic Wi-Fi login when visiting Müller stores.",
+      "Participate in exclusive sweepstakes."
+    ],
+    "useCases": [
+      {
+        "title": "In-Store Shopping",
+        "text": "Use the app at the checkout to scan your loyalty card for points and apply activated coupons to reduce your total."
+      },
+      {
+        "title": "Planning Your Visit",
+        "text": "Check the latest digital brochures before leaving home to see which products are currently on sale."
+      },
+      {
+        "title": "Account Management",
+        "text": "Review your previous purchases and track your Blossom balance to see how close you are to your next reward."
+      }
+    ],
+    "pros": [
+      "User-friendly interface",
+      "Completely free to use",
+      "No in-app purchases or ads",
+      "Supports multiple languages and regions"
+    ],
+    "cons": [
+      "Requires registration to use most features",
+      "Needs an active internet connection for some features",
+      "Collects personal information to provide full benefits"
+    ],
+    "whatsNew": "The latest updates focus on improving the speed and overall reliability of the application to ensure a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is the Müller app free?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Are there advertisements in the app?",
+        "a": "No, the application does not contain advertisements."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is the official Müller Handels GmbH & Co. KG application designed for customer convenience."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need Android 8.0 or higher to run this application."
+      },
+      {
+        "q": "Does this work on all devices?",
+        "a": "The app is optimized for Android smartphones meeting the minimum system requirements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.22.1",
+    "writtenAt": "2026-12-11T18:08:54.852Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:06:09.721Z"

@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "البطاقة التموينية APK - Download Official Ration App",
+    "metaDescription": "Download the official البطاقة التموينية APK for Android. Manage your Iraqi ration card details, update family information, and track food items online.",
+    "intro": [
+      "البطاقة التموينية is the official application provided by the Prime Minister Office in Iraq to help citizens manage their food ration card services directly from their smartphones. It is designed for residents who need to keep their family records updated without having to visit government offices in person.",
+      "This tool simplifies the process of interacting with the national ration system. By providing a digital interface, it allows users to perform essential tasks like self-auditing family data and receiving important status notifications, making it an essential utility for Iraqi households."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Easily create and access your personal ration account using your mobile number and specific governorate details."
+      },
+      {
+        "title": "Family Audit",
+        "text": "Perform a self-audit on all family member information directly from your home, ensuring your records are accurate and complete."
+      },
+      {
+        "title": "Supply Tracking",
+        "text": "Stay informed about when your food items will arrive and check the specific details regarding the quantities of items provided."
+      },
+      {
+        "title": "Information Updates",
+        "text": "Modify and update your family's personal information seamlessly through the application interface."
+      },
+      {
+        "title": "Complaint Reporting",
+        "text": "Submit official reports if you encounter any difficulties or issues while receiving your ration supplies."
+      },
+      {
+        "title": "Instant Notifications",
+        "text": "Receive direct updates and notices sent from the ration office to keep you informed of any changes."
+      }
+    ],
+    "benefits": [
+      "Save time by avoiding trips to physical ration centers.",
+      "Easily review your request details before final submission.",
+      "Stay updated on delivery schedules for your family's supplies.",
+      "Manage all family records from a single, secure application.",
+      "Communicate directly with the office regarding delivery issues."
+    ],
+    "useCases": [
+      {
+        "title": "Updating Family Details",
+        "text": "Use the app to quickly correct or change family information whenever there is a change in your household composition."
+      },
+      {
+        "title": "Monitoring Food Arrivals",
+        "text": "Check the app to verify when your specific food items are scheduled for arrival at your local distribution point."
+      },
+      {
+        "title": "Submitting Feedback",
+        "text": "If a discrepancy occurs with your ration items, you can use the complaint feature to notify the authorities immediately."
+      }
+    ],
+    "pros": [
+      "No advertisements displayed",
+      "Completely free to use",
+      "Official government-issued tool",
+      "Simplifies administrative tasks for families"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Limited to specific Iraqi services"
+    ],
+    "whatsNew": "The latest version introduces a preview interface for services, allowing users to review and verify their application data before formally submitting it.",
+    "faqs": [
+      {
+        "q": "Is the البطاقة التموينية app free?",
+        "a": "Yes, this application is completely free to download and use."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is the official application provided by the Prime Minister Office for managing government ration data."
+      },
+      {
+        "q": "Does it have in-app purchases?",
+        "a": "No, there are no in-app purchases or hidden costs within the application."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "Your device must be running Android 7.0 or higher to install and run the application."
+      },
+      {
+        "q": "Will this work on my phone?",
+        "a": "The app is compatible with standard Android smartphones running the required version of the operating system."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.9.0",
+    "writtenAt": "2026-12-11T17:55:13.443Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:27.613Z"

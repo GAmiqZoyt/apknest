@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 571023,
+  "ratings": 571060,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "13.0.83",
+  "version": "13.0.95",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 21, 2017",
-  "updated": "2026-11-22",
-  "recentChanges": "Live alerts: &quot;Stop live&quot; now ends only the current live story; the next live alerts still reach you. Live alerts are switched back on after this update. A faster, smarter feed that learns from what you read. Notification improvements. Crash fixes.",
+  "updated": "2026-12-10",
+  "recentChanges": "Reading history, smoother animations, story pages and stability fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=ma.safe.bn&hl=en&gl=us",
   "privacyPolicy": "http://bng.areclipse.com/privacy/",
   "versionHistory": [
+    {
+      "version": "13.0.95",
+      "date": "2026-12-10",
+      "changes": "Reading history, smoother animations, story pages and stability fixes."
+    },
     {
       "version": "13.0.83",
       "date": "2026-11-22",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:26.934Z"
+  "fetchedAt": "2026-12-11T16:40:05.441Z"
 }

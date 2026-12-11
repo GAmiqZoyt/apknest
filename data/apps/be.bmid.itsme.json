@@ -22,7 +22,7 @@
   ],
   "video": "https://www.youtube.com/embed/hcQHvqiKEAo?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 426503,
+  "ratings": 426953,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "4.32.1",
@@ -45,9 +45,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "itsme APK: Secure Digital Identity App for Android",
+    "metaDescription": "Download the original itsme app for secure digital identification. Manage logins, share data, and sign documents safely on your Android device.",
+    "intro": [
+      "itsme is a secure digital identity application designed to simplify how you verify your identity, sign documents, and log into various services online. Developed by Belgian Mobile ID, it serves as a central hub for European citizens to manage their digital interactions without needing a physical card reader or managing multiple complex passwords.",
+      "The app stands out by offering a highly secure yet user-friendly interface that puts you in full control of your personal data. By connecting with thousands of different platforms, it streamlines daily digital tasks while adhering to strict European security standards to keep your information protected at every step."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Universal Digital Login",
+        "text": "Access thousands of online services using a single, secure application instead of remembering numerous passwords."
+      },
+      {
+        "title": "Document Signing",
+        "text": "Digitally sign important documents directly within the app, providing a convenient alternative to physical paperwork."
+      },
+      {
+        "title": "Controlled Data Sharing",
+        "text": "Choose exactly which data you share, who you share it with, and when you share it, ensuring you remain informed."
+      },
+      {
+        "title": "Strict Security Standards",
+        "text": "The app is built to comply with high-level European security protocols to keep your identity and information safe."
+      },
+      {
+        "title": "Explicit Approval",
+        "text": "Every action performed through the app requires your direct authorization, giving you complete oversight of your digital activity."
+      },
+      {
+        "title": "Quick Enrollment",
+        "text": "Once you have completed the initial setup process, you can enjoy unlimited use of the app's features."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for physical card readers.",
+      "Saves time by consolidating multiple login methods.",
+      "Protects your privacy through user-controlled data sharing.",
+      "Compatible with a vast network of over 3,000 service platforms.",
+      "Available for citizens across Europe."
+    ],
+    "useCases": [
+      {
+        "title": "Banking and Finance",
+        "text": "Securely access your bank accounts and manage financial services without extra hardware tokens."
+      },
+      {
+        "title": "Government Services",
+        "text": "Easily log into public administration portals to handle official government paperwork or identification needs."
+      },
+      {
+        "title": "Insurance Management",
+        "text": "Verify your identity quickly when interacting with insurance providers to update policies or file claims."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to clutter the user experience.",
+      "Very high user rating and widespread trust.",
+      "Clear transparency regarding data sharing."
+    ],
+    "cons": [
+      "Requires Android 10 or higher.",
+      "Functionality is primarily limited to European citizens.",
+      "Initial setup requires a specific verification process."
+    ],
+    "whatsNew": "The latest update introduces minor improvements to the app's performance and stability to further enhance your experience with digital identification.",
+    "faqs": [
+      {
+        "q": "Is itsme free to use?",
+        "a": "Yes, the app is free to download and use with no in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is the app safe?",
+        "a": "Yes, it is built to the highest European security standards to ensure your digital identity and personal data remain protected."
+      },
+      {
+        "q": "Does itsme contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile devices and is not designed for use on Android TV systems."
+      },
+      {
+        "q": "Do I need a special device to use it?",
+        "a": "You simply need a smartphone running Android 10 or newer."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.32.1",
+    "writtenAt": "2026-12-11T18:03:53.340Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:03:21.659Z"
+  "fetchedAt": "2026-12-11T16:47:08.354Z"
 }

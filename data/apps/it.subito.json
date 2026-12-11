@@ -48,8 +48,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Subito: compra e vendi usato APK - Download for Android",
+    "metaDescription": "Download the official Subito APK for Android. Easily buy and sell cars, homes, furniture, and find job offers across Italy safely and quickly.",
+    "intro": [
+      "Subito is a popular Italian marketplace app designed to help users buy and sell a wide variety of items locally and nationwide. Whether you are looking for a new vehicle, a place to live, or pre-owned goods like electronics and furniture, this platform connects millions of buyers and sellers every day.",
+      "The app distinguishes itself with a dedicated section for automotive trading, known as Subito Motori, alongside a broad general marketplace. With over 10 million installs and a high user rating, it offers a reliable space to manage listings, communicate with others, and handle transactions securely."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Integrated Marketplace",
+        "text": "Browse and post ads for cars, motorcycles, houses, electronics, home decor, and job opportunities all in one place."
+      },
+      {
+        "title": "Subito Motori",
+        "text": "A specialized section for vehicle trading that allows you to search for cars using advanced filters or sell your own by simply entering a license plate number."
+      },
+      {
+        "title": "TuttoSubito Service",
+        "text": "An integrated system that manages secure payments and shipping, giving you the choice between home delivery, pickup points, or in-person meetings."
+      },
+      {
+        "title": "Real-time Messaging",
+        "text": "Use the built-in chat function to ask questions, negotiate prices, or coordinate logistics with sellers and buyers without leaving the app."
+      },
+      {
+        "title": "Smart Notifications",
+        "text": "Receive personalized alerts regarding your saved searches, the status of your orders, and updates on your active listings."
+      }
+    ],
+    "benefits": [
+      "Fast and intuitive listing creation process.",
+      "Safe environment with verified dealer and user options.",
+      "Nationwide reach to find exactly what you need.",
+      "Easy management of ongoing orders and personal ads.",
+      "Direct communication with traders via in-app chat."
+    ],
+    "useCases": [
+      {
+        "title": "Finding a vehicle",
+        "text": "Use advanced filters to find a car that fits your specific needs and contact private owners or verified dealers directly."
+      },
+      {
+        "title": "Decluttering your home",
+        "text": "Quickly sell items you no longer use, like furniture or sports gear, by uploading photos and reaching thousands of local buyers."
+      },
+      {
+        "title": "Hunting for jobs or housing",
+        "text": "Search through categories dedicated to real estate listings and employment offers across Italy."
+      }
+    ],
+    "pros": [
+      "Large, active community of millions of users.",
+      "Includes a dedicated, professional automotive interface.",
+      "Secure payment and shipping options integrated.",
+      "Highly rated by over half a million users."
+    ],
+    "cons": [
+      "The app includes advertisements.",
+      "Requires Android 8.0 or higher to function.",
+      "The experience is primarily focused on the Italian market."
+    ],
+    "whatsNew": "The development team has implemented general performance improvements and stability updates to keep the app fast and secure.",
+    "faqs": [
+      {
+        "q": "Is the Subito app free to use?",
+        "a": "Yes, the app is free to download and use for browsing and posting listings."
+      },
+      {
+        "q": "Is it safe to buy items on Subito?",
+        "a": "The app provides secure payment and shipping services through TuttoSubito to ensure protected transactions."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or higher to run the latest version of the app."
+      },
+      {
+        "q": "Does this app allow in-app purchases?",
+        "a": "No, there are no in-app purchases available within the application."
+      },
+      {
+        "q": "Can I use Subito on all Android devices?",
+        "a": "The app is designed for Android phones. While it may work on other Android-based devices, functionality is optimized for mobile standards."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "10.45.0",
+    "writtenAt": "2026-12-11T17:19:35.917Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:40:14.146Z"

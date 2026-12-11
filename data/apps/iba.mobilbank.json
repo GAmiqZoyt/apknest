@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ABB - Mobile APK Download - Official Banking App",
+    "metaDescription": "Download the official ABB - Mobile APK for secure banking. Manage your accounts, transfer funds, pay bills, and track cashback all from your Android device.",
+    "intro": [
+      "ABB - Mobile is the official banking application for the International Bank of Azerbaijan, designed to help customers manage their financial life directly from their Android smartphone. It is an all-in-one platform for personal banking, making it easier than ever to handle your money without needing to visit a physical branch.",
+      "This app stands out by offering a comprehensive suite of tools that go beyond simple balance checks. From making utility payments and transfers to applying for loans and even trading securities on US stock markets, the app provides a secure and user-friendly interface for your daily financial needs."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Bill Payments",
+        "text": "Easily pay for utility services like electricity, water, and gas, as well as top up your mobile phone balance with various service providers."
+      },
+      {
+        "title": "Seamless Money Transfers",
+        "text": "Send money to mobile numbers, other domestic bank cards, or international cards with ease. You can even use AI to read card numbers from photos for faster processing."
+      },
+      {
+        "title": "Account and Loan Management",
+        "text": "View detailed information about your loans, deposits, and accounts. You can apply for cash loans entirely online or manage your DigiDeposit options."
+      },
+      {
+        "title": "Integrated Cashback Tracking",
+        "text": "Keep track of your cashback earnings and choose from various packages to maximize your rewards when shopping at partner stores."
+      },
+      {
+        "title": "Stock Market Trading",
+        "text": "Access the US stock market directly through the app to invest in securities, manage your portfolio, and track your trading history."
+      },
+      {
+        "title": "Advanced Security Controls",
+        "text": "If you lose your card or suspect suspicious activity, you can instantly block it, reset your PIN attempts, and manage your funds securely."
+      }
+    ],
+    "benefits": [
+      "Perform banking tasks 24/7 without visiting a branch.",
+      "Easily pay utility bills and mobile top-ups in one place.",
+      "Track your spending habits with categorized expense reports.",
+      "Receive cashback rewards from various partner retailers.",
+      "Manage investments and stocks directly from your phone."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Utility Payments",
+        "text": "Instead of waiting in lines, use the app to settle your monthly water, gas, and electricity bills in just a few taps."
+      },
+      {
+        "title": "Managing Travel Finances",
+        "text": "Quickly obtain travel and transportation insurance through the app before your next trip, ensuring you have peace of mind while away."
+      },
+      {
+        "title": "Safe Peer-to-Peer Transfers",
+        "text": "Request money from friends or send funds to others without needing to share your specific card details, keeping your account info private."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden subscription costs.",
+      "Includes helpful AI features to simplify data entry.",
+      "Wide range of financial services including investment tools.",
+      "Excellent security features for card management and loss prevention."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher, excluding older devices.",
+      "Some features are specific to customers of the International Bank of Azerbaijan."
+    ],
+    "whatsNew": "The latest update introduces AI-powered card scanning, new DigiDeposit options, UPT transfers to Alipay, and expanded access for younger users and foreign nationals.",
+    "faqs": [
+      {
+        "q": "Is ABB - Mobile free to use?",
+        "a": "Yes, the app is free to download and use for all your banking needs."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is the official, unmodified application from the International Bank of Azerbaijan and includes security features like instant card blocking."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, there are no advertisements or in-app purchases within the application."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile phones and is not intended for use on Android TV devices."
+      },
+      {
+        "q": "Do I need an account to use the app?",
+        "a": "Yes, you generally need to be a customer of the International Bank of Azerbaijan to utilize the full range of banking features."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "10.13.0",
+    "writtenAt": "2026-12-11T18:05:58.761Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:15.517Z"

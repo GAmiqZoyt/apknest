@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yr APK - Accurate Global Weather Forecasts",
+    "metaDescription": "Download the official Yr APK for reliable, detailed weather forecasts for over 10 million locations worldwide. Get hourly updates and live data.",
+    "intro": [
+      "Yr is a comprehensive weather application developed by NRK and the Norwegian Meteorological Institute. Designed for anyone who needs reliable climate information, this app provides detailed forecasts for over 10 million locations across the globe.",
+      "What sets this app apart is its engaging, animated interface that makes checking the forecast an enjoyable experience. Whether you need an hour-by-hour breakdown or a long-term look at the week ahead, the app presents complex weather data in a clean and easy-to-read format."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Global Coverage",
+        "text": "Access precise weather forecasts for more than 10 million distinct places around the world."
+      },
+      {
+        "title": "Interactive Visuals",
+        "text": "The app features an animated sky view that allows you to scroll through and visualize how weather conditions shift throughout the day."
+      },
+      {
+        "title": "Immediate Rainfall Alerts",
+        "text": "Receive timely notifications if rain is expected in your current location within the next 90 minutes."
+      },
+      {
+        "title": "Local Environment Data",
+        "text": "The Around You feature provides data on air pollution, UV levels, pollen counts, and access to local weather webcams."
+      },
+      {
+        "title": "Detailed Long-term Forecasts",
+        "text": "View day-by-day and hour-by-hour predictions using easy-to-read graphs and tables."
+      },
+      {
+        "title": "Wear OS Support",
+        "text": "A specialized, streamlined version of the app is available for Wear OS devices, providing essential weather updates on your wrist."
+      }
+    ],
+    "benefits": [
+      "Plan your day better with accurate hourly updates.",
+      "Stay prepared for sudden changes in weather with real-time alerts.",
+      "Easily monitor pollen and air quality in your immediate area.",
+      "Enjoy a clutter-free experience with no ads or in-app purchases.",
+      "Trust in data provided by official meteorological experts."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Check if you need an umbrella before heading out to work or school."
+      },
+      {
+        "title": "Outdoor Planning",
+        "text": "Monitor the long-term forecast to decide the best day for a hike or picnic."
+      },
+      {
+        "title": "Health Management",
+        "text": "Use the pollen and air quality information to better manage your outdoor activities if you are sensitive to environmental conditions."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden fees or premium versions.",
+      "No advertisements to interrupt your user experience.",
+      "Beautiful, user-friendly interface.",
+      "High-quality data sourced directly from meteorological institutes."
+    ],
+    "cons": [
+      "Some local features like webcams are more comprehensive in Norway.",
+      "Requires an internet connection for the most up-to-date data."
+    ],
+    "whatsNew": "The latest update includes various bug fixes and general improvements to keep the application running smoothly.",
+    "faqs": [
+      {
+        "q": "Is the Yr app free to use?",
+        "a": "Yes, the app is completely free. There are no in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is it safe to download this APK?",
+        "a": "Yes, this is the official, unmodified app provided by the original developer, NRK."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, Yr does not contain any advertisements."
+      },
+      {
+        "q": "Will this work on my device?",
+        "a": "The app requirements vary by device, so please check your specific Android settings on the installation screen."
+      },
+      {
+        "q": "Can I use this on Android TV or Huawei devices?",
+        "a": "As it is a standard Android app, it generally functions on devices that support the required Android version, though it is optimized primarily for mobile and Wear OS."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-11T17:47:02.206Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:44.087Z"

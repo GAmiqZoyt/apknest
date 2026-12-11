@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1680979,
+  "ratings": 1681416,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "26.46.0.1",
+  "version": "26.49.0.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.enflick.android.TextNow&hl=en&gl=us",
   "privacyPolicy": "https://www.textnow.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "26.49.0.0",
+      "date": "2026-12-07",
+      "changes": "This one&#39;s the kind of update you feel more than you see. Calls, chats, and eSIM activation each got some quiet attention, and TextNow runs a little smoother for it.\n\nEnjoying TextNow? Drop us a quick review, it helps us keep things nice and shiny for you."
+    },
     {
       "version": "26.46.0.1",
       "date": "2026-12-07",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:25:30.203Z"
+  "fetchedAt": "2026-12-11T16:43:19.912Z"
 }

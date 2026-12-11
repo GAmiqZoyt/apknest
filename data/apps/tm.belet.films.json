@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 24983,
+  "ratings": 25061,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.3.3",
+  "version": "4.3.4",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 23, 2021",
   "updated": "2026-12-01",
-  "recentChanges": "- Предпросмотр фильмов — знакомьтесь с контентом ещё до просмотра! Теперь короткие видео доступны на главной странице и в карточке фильма.\n\n- Трейлеры — смотрите трейлеры в отдельной вкладке на странице фильма или сериала.",
+  "recentChanges": "В новой версии:\n• Обновлён поиск: новый дизайн, удобные фильтры и история поиска\n• Улучшено воспроизведение в фоне\n• Исправлены ошибки, приложение стало стабильнее",
   "playUrl": "https://play.google.com/store/apps/details?id=tm.belet.films&hl=en&gl=us",
   "privacyPolicy": "https://help.belet.me/legal/privacy-policy/belet-film",
   "versionHistory": [
+    {
+      "version": "4.3.4",
+      "date": "2026-12-01",
+      "changes": "В новой версии:\n• Обновлён поиск: новый дизайн, удобные фильтры и история поиска\n• Улучшено воспроизведение в фоне\n• Исправлены ошибки, приложение стало стабильнее"
+    },
     {
       "version": "4.3.3",
       "date": "2026-12-01",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:52:23.920Z"
+  "fetchedAt": "2026-12-11T16:46:00.286Z"
 }

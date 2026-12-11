@@ -48,8 +48,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Clean Manager: Storage Cleaner APK | Manage Your Android Space",
+    "metaDescription": "Free up space on your phone with Clean Manager. Scan for duplicates, clear screenshots, and compress large media files easily. Download the latest APK here.",
+    "intro": [
+      "Clean Manager: Storage Cleaner is a utility app designed for users who want to regain control over their device storage. If you frequently see notifications about your phone being full, this application helps you identify and remove digital clutter like duplicate photos, old screenshots, and bulky files that consume valuable space.",
+      "Developed by Shlag, this tool focuses on providing a user-friendly experience for managing phone memory. It stands out by offering a preview feature that lets you review your media before deletion, ensuring you only remove what you no longer need. It also includes handy tools to compress files to keep your media collection manageable."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Duplicate File Removal",
+        "text": "Automatically detects and groups similar photos and videos so you can remove redundant copies."
+      },
+      {
+        "title": "Screenshot Management",
+        "text": "Easily find and clear out your old screenshots and blurry images that take up unnecessary space."
+      },
+      {
+        "title": "Large File Identification",
+        "text": "Quickly scan your phone to locate and remove large files based on their size."
+      },
+      {
+        "title": "Media Compression",
+        "text": "Shrink the size of your photos and videos while maintaining their quality to save more room."
+      },
+      {
+        "title": "Storage Monitoring",
+        "text": "Includes optional widgets that allow you to keep an eye on your battery status and remaining storage directly from your home screen."
+      },
+      {
+        "title": "Safe Review System",
+        "text": "The app provides clear explanations and previews, giving you full control over exactly what gets deleted from your device."
+      }
+    ],
+    "benefits": [
+      "Reclaim significant storage space quickly.",
+      "Organize your photo gallery by removing duplicates.",
+      "Improve device performance by clearing unwanted files.",
+      "Easily shrink heavy files without losing quality.",
+      "Monitor essential phone metrics with home screen widgets."
+    ],
+    "useCases": [
+      {
+        "title": "Spring Cleaning Your Gallery",
+        "text": "Use the scan feature to identify and delete dozens of identical photos or accidental screenshots taken over the months."
+      },
+      {
+        "title": "Making Room for New Apps",
+        "text": "If you are struggling to download a new game, use the large file scanner to find and delete videos or files you no longer need."
+      },
+      {
+        "title": "Optimizing Media Storage",
+        "text": "Compress your photo library to fit more memories on your phone without needing a cloud subscription or an SD card."
+      }
+    ],
+    "pros": [
+      "Easy-to-use interface for all skill levels.",
+      "Preview features prevent accidental deletion.",
+      "Helpful tools for compressing media files.",
+      "Includes useful home screen widgets.",
+      "Fast scanning performance."
+    ],
+    "cons": [
+      "The app contains advertisements.",
+      "Access to some advanced features may require in-app purchases or subscriptions.",
+      "Requires Android 8.0 or higher."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Clean Manager free to use?",
+        "a": "Yes, it is free to download and use. It offers optional in-app purchases and subscription services for additional features."
+      },
+      {
+        "q": "Is it safe to use this cleaner?",
+        "a": "Yes, the app is designed with a privacy-focused approach. It ensures you have full control over what is deleted by requiring you to review items before any action is taken."
+      },
+      {
+        "q": "Does this app work on all Android devices?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Does this app delete my original files automatically?",
+        "a": "No, the app groups items for your review, allowing you to choose exactly what to keep and what to discard."
+      },
+      {
+        "q": "Can I cancel a subscription if I choose to buy one?",
+        "a": "Yes, you can manage or cancel your auto-renewable subscriptions through your Google Play account settings at any time."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.34.0",
+    "writtenAt": "2026-12-11T17:33:32.040Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:16:17.849Z"

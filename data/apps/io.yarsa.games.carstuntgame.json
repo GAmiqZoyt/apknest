@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/92VN6wkbVIQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.6,
-  "ratings": 802,
+  "ratings": 879,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.2",
+  "version": "3.0.3",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=io.yarsa.games.carstuntgame&hl=en&gl=us",
   "privacyPolicy": "https://www.yarsalabs.com/policies/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "3.0.3",
+      "date": "2026-12-10",
+      "changes": "Sapwa bhai character added\nSheru bhai can go to clubs\nSheru bhai can go underwater for fishing and treasure hunting\nSheru bhai can go gym\nFarms and crops added\nNew cars and decals added\nNew race mode added\nApp performance improved for lower end devices\nNew city map"
+    },
     {
       "version": "3.0.2",
       "date": "2026-12-07",
@@ -60,5 +65,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:32:51.623Z"
+  "fetchedAt": "2026-12-11T16:30:46.504Z"
 }

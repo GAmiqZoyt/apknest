@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 2500,
+  "ratings": 2505,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.77",
+  "version": "1.0.79",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 4, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "recentChanges": "bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=io.klebo.tvremote&hl=en&gl=us",
   "privacyPolicy": "https://klebo.io/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.79",
+      "date": "2026-12-11",
+      "changes": "bug fixes and improvements"
+    },
     {
       "version": "1.0.77",
       "date": "2026-12-09",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:30:57.876Z"
+  "fetchedAt": "2026-12-11T16:29:50.690Z"
 }

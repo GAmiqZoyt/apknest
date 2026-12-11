@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MBANK — Mobile Banking APK for Android",
+    "metaDescription": "Download MBANK to manage your finances easily. Enjoy a complete digital banking ecosystem in Kyrgyzstan, including payments, loans, and government services.",
+    "intro": [
+      "MBANK is the most popular mobile banking application in Kyrgyzstan, designed to help users manage their finances directly from their smartphones. It serves as a comprehensive digital ecosystem for individuals looking to handle banking tasks without needing to visit a physical branch.",
+      "The app stands out by offering a wide array of tools beyond traditional banking, including government service integrations, shopping features, and specialized tools for children. It is built to be a one-stop shop for daily financial needs, providing a secure and convenient experience for all users."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Banking Essentials",
+        "text": "Easily manage your accounts, transfer funds, check transaction history, and perform currency exchanges between your own accounts."
+      },
+      {
+        "title": "Convenient Payments",
+        "text": "Pay for utility bills, taxes, mobile services, and fines instantly using QR codes, templates, or saved auto-payment settings."
+      },
+      {
+        "title": "Loan and Deposit Management",
+        "text": "Apply for online loans, manage credit lines, and open savings deposits with competitive rates directly inside the app."
+      },
+      {
+        "title": "Integrated Government Services",
+        "text": "Access important official documents, check for tax or court debts, register businesses, and manage car-related services like insurance."
+      },
+      {
+        "title": "MJunior for Kids",
+        "text": "Help children learn financial literacy with special accounts, custom card designs, and tools for setting spending limits and tasks."
+      },
+      {
+        "title": "Lifestyle Ecosystem",
+        "text": "Book travel tickets, shop online via MMarket, find professionals through MProfi, and enjoy Sharia-compliant banking options."
+      }
+    ],
+    "benefits": [
+      "Complete banking services without visiting branches.",
+      "Fast registration using video identification.",
+      "Access to a wide range of official government portals.",
+      "Secure management of cards, including virtual options.",
+      "Zero-fee internal transfers within the app."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Financial Tasks",
+        "text": "Quickly pay your utility bills, internet services, and government fines from anywhere."
+      },
+      {
+        "title": "International Money Transfers",
+        "text": "Send money to over 160 countries or use specialized transfer options for Turkey and Uzbekistan."
+      },
+      {
+        "title": "Teaching Kids About Money",
+        "text": "Use the MJunior feature to give your children their own cards and track their spending habits."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or hidden fees.",
+      "Wide selection of government services.",
+      "User-friendly interface for all ages.",
+      "Instant card issuance and delivery options."
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher.",
+      "Some features are specific to residents of Kyrgyzstan."
+    ],
+    "whatsNew": "The latest update adds new transfer destinations, support for police clearance certificates, free parking exit via QR codes, and spending alerts for MJunior accounts.",
+    "faqs": [
+      {
+        "q": "Is MBANK free to download?",
+        "a": "Yes, MBANK is a free app with no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official banking application from MBANK, featuring personalized security settings and secure authentication."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Can I use this app for government services?",
+        "a": "Yes, the app integrates several government services, including tax checks, school enrollment, and public service center bookings."
+      },
+      {
+        "q": "Do I need to visit a branch to open an account?",
+        "a": "No, you can complete the registration process through the app using video identification."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.11.1",
+    "writtenAt": "2026-12-11T18:08:47.276Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:31.820Z"

@@ -23,20 +23,25 @@
   ],
   "video": "https://www.youtube.com/embed/6664mpKmccA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 42206,
+  "ratings": 42286,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.33.9",
+  "version": "1.33.10",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 4, 2020",
-  "updated": "2026-11-18",
-  "recentChanges": "• Fixed an issue where notifications might not show if you hadn&#39;t opened the app for a while\n• Fixed an issue where a sent message could stay on &quot;Failed to sync&quot;, and syncing to your other devices is now retried\n• Fixed an issue where deleting a message for everyone failed for one-to-one messages older than 14 days\n• Fixed several crashes and freezes, including with Screen Lock enabled and during calls\n• Fixed group invite options not showing in landscape",
+  "updated": "2026-12-11",
+  "recentChanges": "• Added a setting to show high-resolution system emoji in chats\n• Your account and group settings are now restored automatically if they expire from the network\n• The reminder to save your Recovery Password now appears once you&#39;ve sent 5 messages\n• Fixed an issue where you could be removed from a group after being invited back\n• Fixed several crashes and freezes, including when sending media and viewing animated images",
   "playUrl": "https://play.google.com/store/apps/details?id=network.loki.messenger&hl=en&gl=us",
   "privacyPolicy": "https://getsession.org/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.33.10",
+      "date": "2026-12-11",
+      "changes": "• Added a setting to show high-resolution system emoji in chats\n• Your account and group settings are now restored automatically if they expire from the network\n• The reminder to save your Recovery Password now appears once you&#39;ve sent 5 messages\n• Fixed an issue where you could be removed from a group after being invited back\n• Fixed several crashes and freezes, including when sending media and viewing animated images"
+    },
     {
       "version": "1.33.9",
       "date": "2026-11-18",
@@ -53,5 +58,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:31:54.248Z"
+  "fetchedAt": "2026-12-11T16:30:15.545Z"
 }

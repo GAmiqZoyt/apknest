@@ -47,8 +47,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ThaID APK: Download Official Digital Identity App",
+    "metaDescription": "Download the official ThaID APK for secure digital identity verification in Thailand. Manage your civil registration documents quickly and safely.",
+    "intro": [
+      "ThaID is the official digital identity verification application developed by the Department of Provincial Administration, Ministry of Interior. It is designed to provide Thai citizens with a secure way to confirm their identity and interact with government services in the digital space.",
+      "This app serves as a central hub for your official documents, replacing the need for physical paperwork in many scenarios. By using this system, you can verify your identity for government processes and electronic transactions with increased convenience and security."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital ID Card",
+        "text": "Access an electronic version of your national identification card directly through your mobile device."
+      },
+      {
+        "title": "Civil Registration Services",
+        "text": "Manage basic civil registration tasks, including checking your registration data and obtaining official certification items."
+      },
+      {
+        "title": "Address Management",
+        "text": "Submit requests for moving destinations, house numbers, or transferring your address to a new house registration online."
+      },
+      {
+        "title": "Voting Services",
+        "text": "Check your voting rights for House of Representatives elections and handle the electronic reporting process for missing a vote."
+      },
+      {
+        "title": "Digital House Registration",
+        "text": "View and manage your house registration information digitally for quick and secure access whenever you need it."
+      }
+    ],
+    "benefits": [
+      "Reduces the risk of using fake physical documents.",
+      "Streamlines government service interactions for citizens.",
+      "Provides a fast and secure method for identity verification.",
+      "Allows for paperless management of civil registration documents.",
+      "Offers a convenient alternative to visiting local administrative offices."
+    ],
+    "useCases": [
+      {
+        "title": "Identity Verification",
+        "text": "Use the application to prove your identity when dealing with government agencies or during electronic transactions."
+      },
+      {
+        "title": "Election Participation",
+        "text": "Confirm your identity and exercise your voting rights electronically during national elections."
+      },
+      {
+        "title": "Administrative Tasks",
+        "text": "Request updates to your house registration or change your registered address without needing to print physical forms."
+      }
+    ],
+    "pros": [
+      "Official government-backed application",
+      "Completely free to use",
+      "Contains no advertisements or in-app purchases",
+      "Improves security compared to traditional paperwork"
+    ],
+    "cons": [
+      "Requires a compatible Android device",
+      "Service functionality is primarily limited to Thai citizens"
+    ],
+    "whatsNew": "The latest version brings performance enhancements to ensure a smoother and more reliable user experience.",
+    "faqs": [
+      {
+        "q": "Is the ThaID app free?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is developed by the Department of Provincial Administration and uses secure methods for identity verification."
+      },
+      {
+        "q": "Does it have ads?",
+        "a": "No, the application is completely free of advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or higher to install the app."
+      },
+      {
+        "q": "Will it work on my tablet or TV?",
+        "a": "The app is optimized for standard Android mobile devices; functionality on Android TV is not officially supported."
+      },
+      {
+        "q": "Can I use this on Huawei phones?",
+        "a": "The app will run on any device meeting the Android 7.0 requirement, provided it has access to the necessary installation files."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.2.2",
+    "writtenAt": "2026-12-11T17:44:10.441Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:49:16.118Z"

@@ -1,0 +1,56 @@
+{
+  "appId": "com.maupassauthenticator",
+  "slug": "korek",
+  "title": "KOREK",
+  "summary": "KOREK provides access to MauPass services and Mauritius Driving Licence details",
+  "description": "Full App Description\nKOREK is the mobile application of the Mauritius National Authentication Framework, developed under the aegis of the Ministry of Information Technology, Communication and Innovation (MITCI).  KOREK is the rebranded version of the MauPass mobile application and continues to provide citizens with secure access to existing MauPass services, while introducing new features related to driving licence information.\n\nKey Features\n•\tSecure access to MauPass services using the national authentication framework\n•\tViewing of personal information retrieved from authorised government systems\n•\tAccess to driving licence details for eligible users (18 years and above)\n•\tViewing of driving licence penalty points and history of infractions\n•\tReal-time data retrieval via government interoperability platforms\n\nDriving Licence Information\nDriving licence details and penalty points displayed in the KOREK mobile application are retrieved in real time from the Integrated Driver’s Licence Management System (IDLMS) through approved government interfaces.\n\nImportant:\nInformation displayed in the application is for informational purposes only and does not constitute a digital driving licence at this stage.\n\nData Security & Privacy\nAll data is accessed through approved government systems and interoperability standards\nPersonal information is displayed securely and is not stored unnecessarily on the device\nThe application complies with applicable data protection, security, and auditing requirements\n\nApp Update Notice\nThe MauPass mobile application has been renamed to KOREK.\nAll existing functionalities remain available, with additional features introduced as part of this update.",
+  "developer": "Government of Mauritius",
+  "developerWebsite": "https://www.maupass.govmu.org",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Bjw-DfXf26QgO9GL7d3Ya7CVNwrvsZeZoAin1rzLD28BjsQqDhR259mMff1ywFBq0uS_6W4NcwSCjTdBFntO",
+  "headerImage": "https://play-lh.googleusercontent.com/GIcsKFrTFCP06mkwZCbGbTffzunOzRdHdumLOmbu675bG6dFJv-d_wMUcNv44EVFv7T6-OJGiCMy2moaN__2bw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/oSckcyKtfLI4_CY9TyBcHKoEFAwjz33WYAeNEK7DXcPjZfKc_6McmN7RpBHXiC1YY-BqZuQO_WrWTqmC8RX6_qY",
+    "https://play-lh.googleusercontent.com/RPwzmaf4gx51JnbTpScZr9_M5EPBI9D15SzytPc4-wW-RHbF2JsomPRYb1t64RhqEFnaMGKxYp7FnGzghsKQWQk",
+    "https://play-lh.googleusercontent.com/uQqaE_Qv5cPGfBsLgYnerdlNjFdIqW7jrD690lk8YWMAFFP3Dbw8GdHAM2Lx23opxhAAwY_EJGQqJo4714_Ehg",
+    "https://play-lh.googleusercontent.com/HTfsxMUX8ixwI2vhB3K0zTB7dNSFvv32798T0TG-_HQWTqDnKXP9s2fQx3nJlBSevBYj81Nw2D8HMfv5Jay4AA",
+    "https://play-lh.googleusercontent.com/SoMiaxn478t1e29IozAYmTigz5urqNqzAxoeIAJtInWLwITZC1Vxo-wZALFNFfKjcQGYuFAyz1XeUPnYO5al",
+    "https://play-lh.googleusercontent.com/PNTkcZzztHE-PXQwEI8kjfsF304e1iLeiNALnjGgfw4GlyQdRSN8Rdup-A1NFGsD_OoM5pL4oIPHyrPzAfNCag",
+    "https://play-lh.googleusercontent.com/S2Rr4Ye0CiJrRCag2kjvpK4P_nNkZnSNWXROuMLP2oJlm8oU-YrjhK85IHHkCdopOh8zGrHT4YfvPrGvZ6x0",
+    "https://play-lh.googleusercontent.com/A9pNbbmZ3bA-NwHWPjXZfGcDM6Kj1Ziv9oL70A7286x92xqg5zqFaBNDn6AbVlolM1OObiU8umTXBgJSxqFiPI8"
+  ],
+  "video": "https://www.youtube.com/embed/ChDlXc-816c?vq=large&rel=0&autohide=1&showinfo=0&start=4",
+  "score": null,
+  "ratings": 0,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "5.3.1",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Oct 15, 2021",
+  "updated": "2026-11-18",
+  "recentChanges": "Bug Fixes and Improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.maupassauthenticator&hl=en&gl=us",
+  "privacyPolicy": "https://maupass.govmu.org/LandingPage/privacypolicy",
+  "versionHistory": [
+    {
+      "version": "5.3.1",
+      "date": "2026-11-18",
+      "changes": "Bug Fixes and Improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-11",
+  "fetchedAt": "2026-12-11T16:37:43.159Z"
+}

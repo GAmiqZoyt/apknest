@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/tedm6b0Cc1s?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 39556,
+  "ratings": 39989,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "2026.11.27",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "recentChanges": "Performance improvements and behind-the-scenes updates to make Equal AI smoother and more reliable.",
   "playUrl": "https://play.google.com/store/apps/details?id=in.equal.ai.assistant&hl=en&gl=us",
   "privacyPolicy": "https://www.myequal.ai/privacy-policy",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-10T15:32:22.572Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Equal AI - Call Assistant APK Download for Android",
+    "metaDescription": "Download Equal AI - Call Assistant to manage your phone calls with an intelligent AI that handles, screens, and summarizes your incoming conversations.",
+    "intro": [
+      "Equal AI - Call Assistant is a smart communication tool designed to manage your incoming phone calls so you can focus on your day without constant interruptions. Developed by Equal Identity, this application acts as your personal assistant, interacting with callers to determine their purpose and providing you with the necessary details immediately.",
+      "This app is an excellent solution for anyone who receives frequent unwanted calls or finds themselves in situations where they cannot immediately answer the phone. With a high user rating and millions of installs, it has become a reliable choice for managing calls from both known contacts and unknown numbers with ease."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Automated Call Handling",
+        "text": "When you decline a call, the AI steps in to speak with the caller, finding out why they are reaching out."
+      },
+      {
+        "title": "Live Transcription",
+        "text": "The app provides a real-time transcript as the conversation is happening, allowing you to follow along."
+      },
+      {
+        "title": "Instant Call Summaries",
+        "text": "Once a conversation concludes, the app gives you a clear summary of what was discussed."
+      },
+      {
+        "title": "Conversation Recordings",
+        "text": "You can access recordings of any call the AI handles on your behalf for future reference."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "The service understands several Indian languages including Hindi, Tamil, Telugu, Kannada, Marathi, and Gujarati."
+      },
+      {
+        "title": "Seamless Intervention",
+        "text": "If you decide you need to take over, you can join the call manually with a single tap."
+      }
+    ],
+    "benefits": [
+      "Spend time only on the calls that actually matter.",
+      "Avoid the stress of answering unknown or sales numbers.",
+      "Easily make decisions after reading clear call summaries.",
+      "Stay productive while the app handles background communications.",
+      "Enjoy a completely free experience without in-app purchases or ads."
+    ],
+    "useCases": [
+      {
+        "title": "Business Meetings",
+        "text": "Use the assistant to handle incoming calls while you are busy in a meeting you cannot leave."
+      },
+      {
+        "title": "Safe Driving",
+        "text": "Let the AI screen your calls while you are behind the wheel so you can keep your focus on the road."
+      },
+      {
+        "title": "Managing Deliveries",
+        "text": "Ensure you never miss a courier or delivery update by having the AI gather the necessary information for you."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden fees or advertisements.",
+      "Provides helpful summaries and full call transcripts.",
+      "Supports a wide range of Indian languages.",
+      "Gives you full control to jump into any call manually."
+    ],
+    "cons": [
+      "Requires Android 10 or higher to function.",
+      "The AI responses may not always capture nuance in the same way a human would.",
+      "Not intended for emergency or highly sensitive private communications."
+    ],
+    "whatsNew": "The latest version includes performance improvements and behind-the-scenes updates to ensure the application runs more smoothly and reliably.",
+    "faqs": [
+      {
+        "q": "Is Equal AI free to use?",
+        "a": "Yes, the app is completely free, contains no advertisements, and has no in-app purchases."
+      },
+      {
+        "q": "Does this app work with all phone numbers?",
+        "a": "The app works for both saved contacts and unknown numbers, and you can choose which calls you want the AI to screen."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Equal AI is a communication tool built to manage your calls; ensure you grant it the necessary permissions for it to function as intended."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "No, this application is designed for Android mobile devices and is not compatible with Android TV."
+      },
+      {
+        "q": "Which languages does it support?",
+        "a": "It supports many Indian languages, including Hindi, Tamil, Telugu, Kannada, Marathi, and Gujarati."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2026.11.27",
+    "writtenAt": "2026-12-11T17:49:48.328Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:32:21.890Z"
+  "fetchedAt": "2026-12-11T16:30:30.455Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 87332,
+  "ratings": 87382,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "19.7.0",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-10T15:33:49.208Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "HMRC App for Android - Download Official Finance APK",
+    "metaDescription": "Download the official HMRC app for Android. Securely manage your taxes, state pension, and benefits directly from your mobile device.",
+    "intro": [
+      "The HMRC app is the official mobile tool provided by HM Revenue & Customs for individuals to manage their tax affairs, benefits, and personal savings in one convenient location.",
+      "Designed for simplicity and security, it allows millions of users to monitor their financial information without needing to visit a tax office or handle physical paperwork."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Secure Access",
+        "text": "Get into the app quickly and safely using your fingerprint, face recognition, or a simple six-digit PIN."
+      },
+      {
+        "title": "Tax Management",
+        "text": "View your current tax code and confirm your expected pay amounts before they arrive in your bank account."
+      },
+      {
+        "title": "Refund Requests",
+        "text": "Easily check if you are eligible for a tax refund and submit your claim directly through the interface."
+      },
+      {
+        "title": "Pension Overview",
+        "text": "Track your State Pension details, including estimated amounts, timing, and tips on how to potentially increase your future payments."
+      },
+      {
+        "title": "Child Benefit Tools",
+        "text": "Manage, update, and submit your Child Benefit information from your phone."
+      },
+      {
+        "title": "Digital Records",
+        "text": "Keep your National Insurance number saved within the app for quick reference whenever it is required."
+      }
+    ],
+    "benefits": [
+      "Manage your tax affairs anywhere at any time.",
+      "Choose to go paperless for faster digital communication.",
+      "Quickly check your financial records without waiting for mail.",
+      "Handle Self Assessment payments securely.",
+      "Clear overview of tax codes and pay estimations."
+    ],
+    "useCases": [
+      {
+        "title": "Verifying Income",
+        "text": "Use the app before payday to check your tax code and ensure the right amount of tax is being deducted."
+      },
+      {
+        "title": "Managing Benefits",
+        "text": "Update your Child Benefit details or check the status of your claims without needing to call the helpline."
+      },
+      {
+        "title": "Retirement Planning",
+        "text": "Check your projected State Pension amount to better plan for your future finances."
+      }
+    ],
+    "pros": [
+      "Entirely free to download and use",
+      "No in-app advertisements or hidden costs",
+      "Highly secure authentication methods",
+      "Fast and reliable performance"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Limited to UK tax-related functions",
+      "Not intended for business or complex accounting needs"
+    ],
+    "whatsNew": "The latest update improves messaging regarding paperless settings and enhances overall app performance and reliability, while adding analytics to identify areas for future improvements.",
+    "faqs": [
+      {
+        "q": "Is the HMRC app free?",
+        "a": "Yes, it is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is the official app from HM Revenue & Customs and uses secure login methods like fingerprint or face recognition."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, there are no advertisements within the application."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 8.0 or newer to function correctly."
+      },
+      {
+        "q": "Can I use this for Self Assessment?",
+        "a": "Yes, the app provides a secure way to make your Self Assessment payments and find necessary information."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "19.7.0",
+    "writtenAt": "2026-12-11T18:21:05.964Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:33:48.873Z"
+  "fetchedAt": "2026-12-11T16:31:16.213Z"
 }

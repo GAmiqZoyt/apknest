@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 4907,
+  "ratings": 4908,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.8.0",
+  "version": "4.0.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 6, 2020",
   "updated": "2026-12-04",
-  "recentChanges": "Added subtitle support for offline videos.\nFixed Premium being disabled when offline.\nFixed subtitles not showing on the web receiver.",
+  "recentChanges": "- Meet the new Pro Lifetime plan.\n- Introducing aPlayer Links, now with their own badge.\n- Redesigned upgrade screen and onboarding screen.\n- Fixed purchases with slow payment methods not being activated.\n- Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=team.alpha.aplayer&hl=en&gl=us",
   "privacyPolicy": "https://aplayer.co/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.0.0",
+      "date": "2026-12-04",
+      "changes": "- Meet the new Pro Lifetime plan.\n- Introducing aPlayer Links, now with their own badge.\n- Redesigned upgrade screen and onboarding screen.\n- Fixed purchases with slow payment methods not being activated.\n- Bug fixes and stability improvements."
+    },
     {
       "version": "3.8.0",
       "date": "2026-12-04",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:26:28.418Z"
+  "fetchedAt": "2026-12-11T16:26:49.728Z"
 }

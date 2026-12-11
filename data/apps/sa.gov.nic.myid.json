@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 114141,
+  "ratings": 114199,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "13.4.0",
@@ -46,11 +46,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-11T16:34:12.084Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Nafath APK for Secure Digital Identity | ApkNest",
+    "metaDescription": "Download the official Nafath APK to securely verify your identity for government and private digital services in Saudi Arabia. Safe, free, and reliable.",
+    "intro": [
+      "Nafath is the official national digital identity application developed by the National Information Center. It is designed to provide residents and citizens with a secure way to verify their identity when accessing a wide range of digital services across various government and private sector platforms.",
+      "The application stands out by using advanced biometric technology to ensure high levels of security and reliability. By centralizing identity verification, it simplifies how users interact with digital service providers while maintaining strict protection for their personal data."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Identity Verification Requests",
+        "text": "Easily manage and accept authorization requests sent by connected service providers to confirm your identity."
+      },
+      {
+        "title": "Biometric Authentication",
+        "text": "Utilize your unique biometric data to verify your identity, significantly increasing the security of your digital interactions."
+      },
+      {
+        "title": "Digital Account Management",
+        "text": "Keep your account details current by updating your registered mobile number, activating your digital identity, or temporarily suspending your account if needed."
+      },
+      {
+        "title": "Single Authentication",
+        "text": "Verify your identity for specific tasks using biometric checks without needing a full pre-registered digital identity account."
+      },
+      {
+        "title": "Location Verification",
+        "text": "Verify your physical presence at specific event venues or borders quickly and reliably for secure access."
+      }
+    ],
+    "benefits": [
+      "High-security standard for digital identity protection.",
+      "Convenient access to multiple government and private services in one place.",
+      "Reliable biometric technology ensures accurate user identification.",
+      "User-friendly account management tools.",
+      "Enhanced quality of life through streamlined digital processes."
+    ],
+    "useCases": [
+      {
+        "title": "Accessing Government Services",
+        "text": "Use the app to securely log in and verify your identity when using various online government platforms."
+      },
+      {
+        "title": "Verifying Attendance",
+        "text": "Confirm your presence at official event venues or border crossings during identity authentication processes."
+      },
+      {
+        "title": "Private Sector Transactions",
+        "text": "Safely verify your credentials when using digital services offered by private companies."
+      }
+    ],
+    "pros": [
+      "Official application from the National Information Center",
+      "Highly secure biometric verification",
+      "No in-app purchases or hidden costs",
+      "Contains no advertisements"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Dependent on national identity infrastructure",
+      "May require specific biometric data registration"
+    ],
+    "whatsNew": "The latest update includes general system improvements and enhancements designed to provide a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is the Nafath app free to use?",
+        "a": "Yes, Nafath is completely free to download and use."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official, unmodified application provided by the National Information Center."
+      },
+      {
+        "q": "Does the app contain ads or in-app purchases?",
+        "a": "No, the app is free of advertisements and does not include any in-app purchases."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires an Android device running version 8.0 or newer."
+      },
+      {
+        "q": "Can I use this on my Huawei device?",
+        "a": "Nafath is compatible with Android devices; please ensure your device meets the minimum system requirements."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "The app is primarily designed for mobile devices to utilize biometric and location services effectively."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "13.4.0",
+    "writtenAt": "2026-12-11T17:32:37.262Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:13.487Z"
+  "fetchedAt": "2026-12-11T16:34:11.689Z"
 }

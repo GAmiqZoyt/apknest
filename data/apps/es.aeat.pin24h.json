@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Cl@ve APK - Official Government Identification App",
+    "metaDescription": "Download the official Cl@ve app to verify your identity and access public administration services securely and quickly on your Android device.",
+    "intro": [
+      "Cl@ve is an official productivity tool developed by the Spanish State Tax Administration Agency designed to help citizens verify their identity when interacting with public administrations online. It serves as a digital bridge between you and government services.",
+      "This application simplifies how you handle official paperwork by moving your identification process to your smartphone. With over 10 million installs, it has become a standard resource for anyone needing to access government procedures electronically."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Identity Verification",
+        "text": "Provides a secure way to confirm your identity for various public administration portals."
+      },
+      {
+        "title": "Remote Registration",
+        "text": "New users can register for the service directly through the app using video identification without needing to travel."
+      },
+      {
+        "title": "Cl@ve Móvil Integration",
+        "text": "Existing users can activate their devices to quickly confirm authentication requests."
+      },
+      {
+        "title": "PIN Access",
+        "text": "The app generates the necessary PIN codes required for accessing specific administrative procedures."
+      },
+      {
+        "title": "Device Activation",
+        "text": "Securely link your smartphone using your DNI/NIE via SMS or an electronic certificate."
+      },
+      {
+        "title": "Accessibility Options",
+        "text": "Includes dedicated statements and tools to ensure the app is usable by all citizens."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to visit government offices in person for registration.",
+      "Streamlines the login process for government websites.",
+      "Provides a highly secure method for handling sensitive administrative tasks.",
+      "User-friendly interface for managing your digital identity.",
+      "Completely free to use with no hidden charges or subscriptions."
+    ],
+    "useCases": [
+      {
+        "title": "Tax and Financial Procedures",
+        "text": "Use the app to verify your identity when accessing tax documents or portals managed by the tax agency."
+      },
+      {
+        "title": "Administrative Applications",
+        "text": "Authenticate yourself to submit forms or requests to different public bodies."
+      },
+      {
+        "title": "Accessing Public Records",
+        "text": "Quickly identify yourself to view personal records or status updates on government-related inquiries."
+      }
+    ],
+    "pros": [
+      "Official application from the government.",
+      "Simple and immediate registration process.",
+      "Completely free with no advertisements.",
+      "Secure authentication protocols."
+    ],
+    "cons": [
+      "Requires Android 9 or higher to function.",
+      "The interface may feel strictly functional and professional.",
+      "Limited to users interacting with the Spanish public administration system."
+    ],
+    "whatsNew": "The latest version now allows for immediate registration via video identification and improved support for Cl@ve Móvil authentication.",
+    "faqs": [
+      {
+        "q": "Is the Cl@ve app free?",
+        "a": "Yes, this is an official, free application with no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "As it is the official app provided by the Spanish tax agency, it follows strict government security standards for handling your data."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 9 or higher installed on your device."
+      },
+      {
+        "q": "Can I register for the first time using the app?",
+        "a": "Yes, new users can complete the registration process directly within the app using the video identification feature."
+      },
+      {
+        "q": "Does this work on all Android devices?",
+        "a": "The app is designed for Android smartphones meeting the minimum software requirements, though functionality on non-standard devices or modified operating systems is not guaranteed."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "6.2.12",
+    "writtenAt": "2026-12-11T17:52:50.191Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:12.915Z"

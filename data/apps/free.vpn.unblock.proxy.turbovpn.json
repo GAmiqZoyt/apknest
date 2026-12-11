@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 10298211,
+  "ratings": 10299075,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
   "version": "4.4.0.3",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 21, 2016",
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "recentChanges": "- Optimized network performance to deliver faster, more stable connections.\n- Fixed a few minor bugs to keep your VPN running flawlessly.",
   "playUrl": "https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.turbovpn&hl=en&gl=us",
   "privacyPolicy": "https://turbovpn.com/policy",
@@ -51,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-11T16:34:30.670Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Turbo VPN APK - Fast and Secure Proxy for Android",
@@ -147,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:30.397Z"
+  "fetchedAt": "2026-12-11T16:34:30.244Z"
 }

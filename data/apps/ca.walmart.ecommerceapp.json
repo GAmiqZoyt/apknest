@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "ca",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Walmart: Grocery & Shopping APK - Download for Android",
+    "metaDescription": "Download the official Walmart: Grocery & Shopping APK. Easily order groceries, home essentials, and electronics with convenient pickup or delivery options.",
+    "intro": [
+      "The Walmart: Grocery & Shopping app is designed for anyone looking to simplify their routine by shopping for groceries, clothing, and household items directly from their mobile device. It acts as a comprehensive digital storefront that brings the entire Walmart inventory to your fingertips, allowing you to manage your shopping needs anytime and anywhere.",
+      "What makes this app stand out is its ability to bridge the gap between digital convenience and physical store services. Whether you prefer to pick up your orders at a local store or have them delivered directly to your home, the app provides a seamless interface to track your items, check local availability, and browse current savings flyers."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Fulfillment",
+        "text": "Choose between convenient in-store pickup, where staff loads your car, or fast home delivery services."
+      },
+      {
+        "title": "Local Store Integration",
+        "text": "Select your preferred Walmart location to view specific pricing, product stock, and local weekly savings flyers."
+      },
+      {
+        "title": "Order Tracking",
+        "text": "Monitor your delivery or pickup status in real-time directly through the app interface."
+      },
+      {
+        "title": "Smart Tools",
+        "text": "Use the built-in barcode scanner to check prices and stock levels or create shareable shopping lists for your next trip."
+      },
+      {
+        "title": "Quick Reordering",
+        "text": "Save time by easily adding frequently purchased groceries and essentials to your cart from your history."
+      },
+      {
+        "title": "Membership Management",
+        "text": "Walmart+ members can manage their account, track benefits, and shop exclusively through the application."
+      }
+    ],
+    "benefits": [
+      "Save time by avoiding long checkout lines in-store.",
+      "Access the same everyday low prices found at physical locations.",
+      "Simplify your grocery planning with digital lists.",
+      "Get your items faster with efficient pickup or home delivery options.",
+      "Stay informed about local deals through digital weekly flyers."
+    ],
+    "useCases": [
+      {
+        "title": "Weekly Grocery Run",
+        "text": "Create a list of your family's weekly staples and schedule a convenient store pickup on your way home from work."
+      },
+      {
+        "title": "Tech Shopping",
+        "text": "Compare specs and customer reviews for electronics like TVs and laptops before making a purchase from your home."
+      },
+      {
+        "title": "Stocking Up",
+        "text": "Quickly reorder household cleaners and pantry items to ensure you never run out of the essentials."
+      }
+    ],
+    "pros": [
+      "User-friendly interface for browsing diverse product categories.",
+      "Helpful barcode scanner for in-store price checks.",
+      "Convenient integration for local store pickup.",
+      "Comprehensive order tracking features."
+    ],
+    "cons": [
+      "Requires a minimum order value for delivery and pickup services.",
+      "Delivery is not available in every geographic location."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Walmart app free to download?",
+        "a": "Yes, the app is free to download and use for all your shopping needs."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is the official Walmart application, providing a secure way to manage your shopping and account information."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 9 or higher to function properly."
+      },
+      {
+        "q": "Does the app have ads or in-app purchases?",
+        "a": "No, the app does not contain advertisements or in-app purchases."
+      },
+      {
+        "q": "Can I use this app to see local deals?",
+        "a": "Yes, once you select your local store, the app provides access to that specific location's weekly flyer."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.41.2",
+    "writtenAt": "2026-12-11T18:07:49.843Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:05:35.210Z"

@@ -1,0 +1,140 @@
+{
+  "appId": "in.gov.uidai.facerd",
+  "slug": "aadhaarfacerd",
+  "title": "AadhaarFaceRD",
+  "summary": "UIDAI Face Authentication App",
+  "description": "This application is designed to function as a headless app, meaning it cannot be opened directly from the Play Store or your device's app drawer, nor will you find an application icon in your app drawer. It works in collaboration with the Aadhaar Authentication User Agency (AUA), the KYC User Agency (KUA), and other entities.\n\nHow the Application Works:\nSince the application is headless, there is no option to open it directly from your device. Instead, it is invoked by an AUA or KUA that you are interacting with. When you need to authenticate your identity, the AUA/KUA will trigger the FaceRD application to perform the necessary operations. This design ensures that your interactions with the app are seamless and secure, without requiring you to manually open or interact with the app itself.\n\nSecurity and Privacy:\nThis design choice prioritizes your security by minimizing the points of direct interaction and potential vulnerabilities. By being triggered only by authorized agencies, the application reduces the risk of unauthorized access.",
+  "developer": "Unique Identification Authority of India",
+  "developerWebsite": "https://www.uidai.gov.in",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/K2GX9R6lVllXGm-ekCF_jugzlMVkf-B9YtJosZ5piQ_fpxqKTqN5IkcSIUib93XePEXZr63YMynby_PndKGKlw",
+  "headerImage": "https://play-lh.googleusercontent.com/cZMq8aLqayGfg4e3y8TAg3IKiT-17J47PNsZ5Fa4PKkVZabJfC1_PCVpVBPaVaLKHN_KTwyk65BuF6i-22zl0A",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/vdzheHCX_DmBsM1K37T9huKbW0iGXy6h6OqFbXEHBjz4qzhdyP128A_bPPRwMaKyMPTCBfJsDUdqhueyO-rkug",
+    "https://play-lh.googleusercontent.com/I_8cNnU4JToOcSH0gxGeCAzhKNTQWwJUwv4McE9Yd8PR3AbGiolbiYvSfjKHJNEW93nu3v3gABffQJ5XmByl",
+    "https://play-lh.googleusercontent.com/H7B9LGEX30cjmIN4tB4D-EqYEKixl1iIYxsE_ERckHJ2ZbtswObdpwHWyoGP2QVEdPkMPFcz_Rz6dc71JHsA"
+  ],
+  "video": "",
+  "score": 3.8,
+  "ratings": 758731,
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "version": "1.3.9",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-10-22",
+  "recentChanges": "Security update to keep your connection to UIDAI servers safe.",
+  "playUrl": "https://play.google.com/store/apps/details?id=in.gov.uidai.facerd&hl=en&gl=us",
+  "privacyPolicy": "https://uidai.gov.in/en/website-policies#privacy-policy",
+  "versionHistory": [
+    {
+      "version": "1.3.9",
+      "date": "2026-10-22",
+      "changes": "Security update to keep your connection to UIDAI servers safe."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/aadhaarfacerd/in.gov.uidai.facerd",
+    "checkedAt": "2026-12-11T16:30:38.859Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download AadhaarFaceRD APK - Official UIDAI App",
+    "metaDescription": "Get the official AadhaarFaceRD app for secure identity verification. Designed by UIDAI for seamless face authentication with authorized service agencies.",
+    "intro": [
+      "AadhaarFaceRD is a specialized productivity tool developed by the Unique Identification Authority of India (UIDAI). It is designed to assist users in performing face authentication as part of official identity verification processes.",
+      "This application operates in a unique way by functioning as a background service. It works alongside authorized agencies to verify your identity securely, ensuring your sensitive data remains protected throughout the process."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Official Identity Verification",
+        "text": "Developed by the UIDAI to provide a reliable method for face authentication."
+      },
+      {
+        "title": "Headless Operation",
+        "text": "The app runs in the background and does not feature an icon in your app drawer, preventing manual interference."
+      },
+      {
+        "title": "Seamless Integration",
+        "text": "It is designed to trigger automatically when required by an authorized Authentication User Agency or KYC User Agency."
+      },
+      {
+        "title": "Enhanced Security",
+        "text": "By limiting direct user interaction, the app reduces potential security vulnerabilities during the authentication process."
+      },
+      {
+        "title": "Lightweight Utility",
+        "text": "It functions specifically as a background service, keeping your device clutter-free while maintaining its core purpose."
+      }
+    ],
+    "benefits": [
+      "Provides a secure and standard way to verify identity.",
+      "Works automatically when prompted by authorized services.",
+      "Protects user data through limited access points.",
+      "Maintains high security standards for Aadhaar interactions."
+    ],
+    "useCases": [
+      {
+        "title": "Identity Verification",
+        "text": "Used during transactions or services that require official Aadhaar face authentication."
+      },
+      {
+        "title": "KYC Processes",
+        "text": "Helps authorized agencies confirm your identity quickly through face scanning."
+      },
+      {
+        "title": "Secure Service Access",
+        "text": "Functions in the background to ensure you remain verified when interacting with government or authorized partner portals."
+      }
+    ],
+    "pros": [
+      "Completely free to use",
+      "No in-app purchases or advertisements",
+      "Developed by the official UIDAI authority",
+      "Highly secure background-only operation"
+    ],
+    "cons": [
+      "Cannot be opened or managed like a standard app",
+      "Requires Android 9 or higher",
+      "Not intended for standalone manual use"
+    ],
+    "whatsNew": "The latest version includes important security updates to ensure your connection with UIDAI servers remains protected.",
+    "faqs": [
+      {
+        "q": "Is AadhaarFaceRD free to use?",
+        "a": "Yes, this app is completely free and contains no in-app purchases or advertisements."
+      },
+      {
+        "q": "Is the app safe?",
+        "a": "Yes, it is developed by the UIDAI and designed with security in mind by limiting direct interaction."
+      },
+      {
+        "q": "Why can I not find an icon for this app?",
+        "a": "The app is designed to be 'headless,' meaning it runs in the background and does not appear in your app drawer."
+      },
+      {
+        "q": "Can I open the app manually?",
+        "a": "No, it is designed to be triggered only by authorized authentication agencies when needed."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 9 or newer installed on your device to use this application."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.3.9",
+    "writtenAt": "2026-12-11T16:58:48.695Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-11",
+  "fetchedAt": "2026-12-11T16:30:38.570Z"
+}

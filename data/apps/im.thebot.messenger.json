@@ -24,7 +24,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 1215532,
+  "ratings": 1215610,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "4.22.1",
@@ -44,8 +44,24 @@
       "changes": "Send faster, Call clearer. This update tidies up a few things behind the scenes so your calls connect better and your money moves without a hitch."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.cipherchat.bonchat",
+    "com.is.core.app",
+    "com.google.android.apps.messaging",
+    "org.thoughtcrime.securesms",
+    "org.jitsi.meet",
+    "com.whatsapp.w4b",
+    "com.yahoo.mobile.client.android.mail",
+    "com.tawasul.messenger",
+    "com.viber.voip",
+    "com.iMe.android",
+    "com.google.android.apps.dynamite",
+    "com.beint.zangi"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/botim-video-and-voice-call/im.thebot.messenger",
+    "checkedAt": "2026-12-11T16:34:52.447Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "botim APK for Android - Download Official App",
@@ -138,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:29.693Z"
+  "fetchedAt": "2026-12-11T16:34:51.773Z"
 }

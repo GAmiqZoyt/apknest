@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 84490,
+  "ratings": 84970,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.5.0",
@@ -42,11 +42,100 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-11T16:35:29.809Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MovieBox: Movies & Series APK Download - Official App",
+    "metaDescription": "Download the official MovieBox APK for Android. Explore a wide library of movies, series, and short dramas with a smooth, user-friendly interface.",
+    "intro": [
+      "MovieBox: Movies & Series is an entertainment application developed by YC.TECH that provides a centralized platform for streaming various digital content. It is designed for Android users who enjoy watching trending television shows, films, and bite-sized dramas directly on their mobile devices.",
+      "This app distinguishes itself through a focus on stable streaming performance and an intuitive design. Whether you are looking to browse through different genres or manage your watch list, the application offers a streamlined navigation experience to help you find your next favorite title quickly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Wide Content Variety",
+        "text": "Access a broad collection of movies, TV series, and short-form dramas that span multiple genres."
+      },
+      {
+        "title": "Optimized Streaming",
+        "text": "The platform is built to provide a stable and consistent viewing experience for all users."
+      },
+      {
+        "title": "Smart Discovery",
+        "text": "Use built-in search filters and categories to locate specific content or discover new recommendations."
+      },
+      {
+        "title": "Offline Access",
+        "text": "Download your preferred content within the app to watch later without needing an active internet connection."
+      },
+      {
+        "title": "Clean Interface",
+        "text": "A straightforward layout ensures that users of all experience levels can navigate the library with ease."
+      }
+    ],
+    "benefits": [
+      "Enjoy a diverse library of entertainment in one place.",
+      "Watch your favorite shows while traveling without using data.",
+      "Find content quickly using organized tags and search tools.",
+      "Experience stable playback optimized for mobile devices.",
+      "Simple design makes browsing feel effortless."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commute",
+        "text": "Download episodes or movies before heading out to stay entertained while on public transit."
+      },
+      {
+        "title": "Relaxing at Home",
+        "text": "Easily find and stream trending series when you have some downtime."
+      },
+      {
+        "title": "Discovering New Shows",
+        "text": "Use the category filters to explore genres you have not watched before."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive user interface.",
+      "Useful offline viewing capability.",
+      "Wide selection of entertainment categories.",
+      "Reliable streaming performance."
+    ],
+    "cons": [
+      "The app contains advertisements.",
+      "Includes optional in-app purchases."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is MovieBox free to use?",
+        "a": "Yes, the app is free to download and use, though it does contain advertisements and offers in-app purchases."
+      },
+      {
+        "q": "Is this the official APK?",
+        "a": "Yes, we provide the original, unmodified APK file directly from the developer."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "This app requires a device running Android 7.0 or higher."
+      },
+      {
+        "q": "Can I watch videos offline?",
+        "a": "Yes, the app allows you to download selected content for offline viewing."
+      },
+      {
+        "q": "How can I find specific content?",
+        "a": "You can use the smart search feature and category filters to browse by tags or titles."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.5.0",
+    "writtenAt": "2026-12-11T17:38:35.216Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:44.113Z"
+  "fetchedAt": "2026-12-11T16:35:29.367Z"
 }

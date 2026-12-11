@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 319073,
+  "ratings": 319542,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "7.0.0",
+  "version": "7.0.3",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 18, 2014",
-  "updated": "2026-12-05",
-  "recentChanges": "★ NEW DESIGN &amp; BETTER EXPERIENCE\nMeet the all-new Zangi design\n\n★ NEW FEATURES\n• Parental Control\n• Tablet-Optimized Layout\n• Custom Stickers\n• Group Invitations\n• Video Messages\n• Wallpaper Set for Friends",
+  "updated": "2026-12-11",
+  "recentChanges": "New Features:\n★ Android device biometrics can now be used to log in to Zangi\n★ Redesigned Gallery\n★ Reaction count indicator\n★ Edit media captions after sending\n★ Forward media without captions\n★ Chat shortcuts on the Home Screen\n\nImprovements:\n★ UI and UX enhancements\n★ Bug and crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.beint.zangi&hl=en&gl=us",
   "privacyPolicy": "https://zangi.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.0.3",
+      "date": "2026-12-11",
+      "changes": "New Features:\n★ Android device biometrics can now be used to log in to Zangi\n★ Redesigned Gallery\n★ Reaction count indicator\n★ Edit media captions after sending\n★ Forward media without captions\n★ Chat shortcuts on the Home Screen\n\nImprovements:\n★ UI and UX enhancements\n★ Bug and crash fixes"
+    },
     {
       "version": "7.0.0",
       "date": "2026-12-05",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:31:42.786Z"
+  "fetchedAt": "2026-12-11T16:30:12.582Z"
 }

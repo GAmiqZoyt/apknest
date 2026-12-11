@@ -21,21 +21,26 @@
     "https://play-lh.googleusercontent.com/sNQbG38B9lM8z9AnvqrTAvi96wWlQ_zdkHnJKTOGo-m2kw25GmF-Nsf7aBa2LPha7xP-Ys52FEXmbF3xm6sEne4"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 19853,
+  "score": 4.5,
+  "ratings": 20471,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.0.132",
+  "version": "0.0.136",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 23, 2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC80.fidget.dumpling.master&hl=en&gl=us",
   "privacyPolicy": "https://isandares.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.0.136",
+      "date": "2026-12-11",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.0.132",
       "date": "2026-12-10",
@@ -67,5 +72,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:39:35.817Z"
+  "fetchedAt": "2026-12-11T16:40:58.440Z"
 }

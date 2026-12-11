@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 214996,
+  "ratings": 220760,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.81.28",
+  "version": "1.81.31",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 4, 2021",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "recentChanges": "Your Secret Santa gift exchange begins with the drawnames app. We&#39;re always improving the app to help you organize your celebration quickly and easily. If you have any questions or suggestions, please email them to help@drawnames.com. Have fun celebrating!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.meetrixonline.drawnames&hl=en&gl=us",
   "privacyPolicy": "https://www.drawnames.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.81.31",
+      "date": "2026-12-11",
+      "changes": "Your Secret Santa gift exchange begins with the drawnames app. We&#39;re always improving the app to help you organize your celebration quickly and easily. If you have any questions or suggestions, please email them to help@drawnames.com. Have fun celebrating!"
+    },
     {
       "version": "1.81.28",
       "date": "2026-12-04",
@@ -45,9 +50,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "drawnames | Secret Santa App APK Download",
+    "metaDescription": "Download the drawnames app to easily organize Secret Santa gift exchanges. Create groups, manage wish lists, and draw names for any occasion.",
+    "intro": [
+      "drawnames is a helpful tool designed to make organizing gift exchanges simple and stress-free. Whether you are planning a Secret Santa event for friends, family, or colleagues, this app handles the logistics so you can focus on the celebration.",
+      "This app stands out because it focuses on a smooth user experience without requiring you to create an account. It works for any type of event throughout the year, allowing you to organize groups, set rules, and browse gift ideas directly from your mobile device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Name Drawing",
+        "text": "Quickly create a group and draw names for your Secret Santa event in just a few simple steps."
+      },
+      {
+        "title": "Custom Exclusions",
+        "text": "Set specific rules to ensure certain people are not paired together, which is perfect for larger groups or office settings."
+      },
+      {
+        "title": "Wish List Integration",
+        "text": "Participants can create and share personalized wish lists to make sure everyone receives a gift they will enjoy."
+      },
+      {
+        "title": "Effortless Invitations",
+        "text": "Send invites to your group members easily via your favorite messaging apps, email, or text."
+      },
+      {
+        "title": "Gift Inspiration",
+        "text": "Explore a wide variety of gift suggestions within the app to help you find the perfect item for any person or budget."
+      },
+      {
+        "title": "Multiple Group Management",
+        "text": "Keep all your different gift exchange events organized and accessible within one convenient dashboard."
+      }
+    ],
+    "benefits": [
+      "No account creation is needed to start organizing.",
+      "Completely free to use for any type of event.",
+      "Compatible with a wide range of mobile devices.",
+      "Works for any occasion, including birthdays and holidays.",
+      "Reduces the stress of manual name drawing."
+    ],
+    "useCases": [
+      {
+        "title": "Holiday Exchanges",
+        "text": "Perfect for organizing Christmas or Hanukkah gift swaps with family members who live far apart."
+      },
+      {
+        "title": "Office Celebrations",
+        "text": "Makes managing workplace gift exchanges simple and fair with built-in exclusion settings."
+      },
+      {
+        "title": "Personal Milestones",
+        "text": "Ideal for planning gift coordination for baby showers, weddings, or birthday parties."
+      }
+    ],
+    "pros": [
+      "Extremely easy to set up and use.",
+      "Does not require a user account.",
+      "Great for managing several groups at once.",
+      "Helpful gift search features."
+    ],
+    "cons": [
+      "Requires an active internet connection to organize groups.",
+      "Relies on external messaging apps for inviting participants."
+    ],
+    "whatsNew": "The developers have updated the app to make organizing your gift exchanges even faster and more reliable.",
+    "faqs": [
+      {
+        "q": "Is the drawnames app free?",
+        "a": "Yes, the app is free to use."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the app does not contain ads."
+      },
+      {
+        "q": "Do I need an account to use it?",
+        "a": "No account is required; you can start organizing immediately after downloading."
+      },
+      {
+        "q": "Can I use this on a device other than a phone?",
+        "a": "Yes, group members can participate using a tablet or a computer web browser."
+      },
+      {
+        "q": "Does it work on Android devices?",
+        "a": "Yes, it is compatible with devices running Android 7.0 and higher."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.81.31",
+    "writtenAt": "2026-12-11T18:08:22.682Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:03:20.933Z"
+  "fetchedAt": "2026-12-11T16:39:53.838Z"
 }

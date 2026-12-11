@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 521215,
+  "ratings": 521263,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.2.7",
@@ -45,7 +45,18 @@
       "changes": "- Added Battle Royale mode in Ludo\n- Many issues fixed\n- Major UI/UX improvements and upgrades"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "io.yarsa.games.carstuntgame",
+    "io.yarsa.games.ludo",
+    "io.yarsa.games.cardgame",
+    "io.yarsa.games.blockpuzzle",
+    "io.yarsa.games.parchisi",
+    "io.yarsa.games.snakenladder",
+    "io.yarsa.games.nepaldrivinglicensetest",
+    "io.yarsa.games.hearts",
+    "io.yarsa.games.ginrummy",
+    "io.yarsa.games.spades"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -143,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:38:23.170Z"
+  "fetchedAt": "2026-12-11T16:39:08.302Z"
 }

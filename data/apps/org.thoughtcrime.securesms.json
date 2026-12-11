@@ -26,27 +26,45 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 2953810,
+  "ratings": 2954146,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "8.37.3",
+  "version": "8.38.5",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 25, 2010",
-  "updated": "2026-12-07",
-  "recentChanges": "★ Your top stickers now have a place to remain stuck. Add any sticker to your list of favorites so it&#39;s easy to stick with the ones you love.",
+  "updated": "2026-12-10",
+  "recentChanges": "★ Now you can add any sticker to your list of favorites so it’s easy to find.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&hl=en&gl=us",
   "privacyPolicy": "https://signal.org/privacy",
   "versionHistory": [
+    {
+      "version": "8.38.5",
+      "date": "2026-12-10",
+      "changes": "★ Now you can add any sticker to your list of favorites so it’s easy to find."
+    },
     {
       "version": "8.37.3",
       "date": "2026-12-07",
       "changes": "★ Your top stickers now have a place to remain stuck. Add any sticker to your list of favorites so it&#39;s easy to stick with the ones you love."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.google.android.apps.messaging",
+    "com.beint.zangi",
+    "com.viber.voip",
+    "com.google.android.apps.googlevoice",
+    "com.google.android.apps.dynamite",
+    "com.cipherchat.bonchat",
+    "com.messenger.sms.messages",
+    "com.gogii.textplus",
+    "com.tencent.mm",
+    "com.sms.messenger",
+    "com.tawasul.messenger",
+    "com.bpmobile.second.phone"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/signal-private-messenger/org.thoughtcrime.securesms",
     "checkedAt": "2026-12-10T15:31:40.093Z"
@@ -142,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:31:39.725Z"
+  "fetchedAt": "2026-12-11T16:30:11.183Z"
 }

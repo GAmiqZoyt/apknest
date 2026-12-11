@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 2.3,
-  "ratings": 5433,
+  "ratings": 5941,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "0.10.4",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-10T15:33:55.502Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Novo App CAIXA APK: Download Official Finance App",
+    "metaDescription": "Manage your CAIXA accounts, social benefits, and payments in one place. Download the Novo App CAIXA APK for a streamlined, secure digital banking experience.",
+    "intro": [
+      "Novo App CAIXA is the official financial application from Caixa Econômica Federal designed to centralize banking services for individual account holders. It allows users to manage their daily financial activities, including checking balances and performing transactions, using a unified login system via their CPF and a single password.",
+      "This application distinguishes itself by consolidating various products into a single interface. Whether you are managing your personal cards, tracking social benefits, or setting up allowances for children, the app provides a digital-first approach to help you organize your financial life efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "View personal accounts, check statements, and monitor your balance directly from the main dashboard."
+      },
+      {
+        "title": "Pix and Payments",
+        "text": "Easily process Pix transfers, pay bills, and manage your payment slips or mobile phone top-ups."
+      },
+      {
+        "title": "Card Services",
+        "text": "Get full control over your credit, debit, and virtual cards, including service management for each."
+      },
+      {
+        "title": "Social Benefits",
+        "text": "Consult important information regarding social programs like Bolsa Família, unemployment insurance, and salary bonuses."
+      },
+      {
+        "title": "Financial Consolidation",
+        "text": "Use the wallet feature to see an overview of your loans, investments, and cards from various institutions in one spot."
+      },
+      {
+        "title": "ON! CAIXA",
+        "text": "A specialized feature for users aged 8 to 17 to start managing their finances with parental supervision."
+      }
+    ],
+    "benefits": [
+      "Log in using only your CPF and one password.",
+      "Access multiple banking services without visiting a branch.",
+      "Easily track your finances and social benefits.",
+      "Securely manage your authorized devices and transaction limits.",
+      "Help minors learn to manage money responsibly."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Daily Expenses",
+        "text": "Quickly pay your utility bills and manage your account balance on the go using your smartphone."
+      },
+      {
+        "title": "Tracking Benefits",
+        "text": "Check your status for programs like the Gas subsidy or Bolsa Família without needing to call the bank."
+      },
+      {
+        "title": "Financial Education",
+        "text": "Use the ON! CAIXA feature to supervise your children's spending habits and provide a monthly allowance."
+      }
+    ],
+    "pros": [
+      "Consolidates many banking services in one interface",
+      "No ads or hidden in-app purchases",
+      "Simple login process with CPF",
+      "Available for both account holders and benefit recipients"
+    ],
+    "cons": [
+      "Currently restricted to individual accounts only",
+      "Business accounts are not supported in this version",
+      "Requires a relatively recent Android version to function"
+    ],
+    "whatsNew": "The latest update introduces a refreshed visual design and expands on core services to provide a more intuitive and seamless banking experience.",
+    "faqs": [
+      {
+        "q": "Is this app free to use?",
+        "a": "Yes, Novo App CAIXA is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "It is an official application developed by Caixa Econômica Federal and follows secure banking standards."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for mobile phones and is not intended for use on Android TV devices."
+      },
+      {
+        "q": "Can I use this for business accounts?",
+        "a": "No, this version of the app is exclusively for individual users; business clients should use specific CAIXA channels."
+      },
+      {
+        "q": "Do I need a CAIXA account to use it?",
+        "a": "Some services, such as consulting social benefits, are available even if you do not have a full bank account."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "0.10.4",
+    "writtenAt": "2026-12-11T18:01:58.651Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:33:55.230Z"
+  "fetchedAt": "2026-12-11T16:31:26.656Z"
 }

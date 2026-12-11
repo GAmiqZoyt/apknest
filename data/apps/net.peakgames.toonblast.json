@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/iWWmM-HWm00?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 4692885,
+  "ratings": 4693341,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "24640",
@@ -45,7 +45,13 @@
       "changes": "PLAY 50 NEW LEVELS!\nToon Blast introduces the Bamboo Master episode with 50 new levels!\nBe sure to update to the current version of Toon Blast for the newest content.\nCome and join the fun!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "net.peakgames.match",
+    "net.peakgames.toonblast",
+    "net.peakgames.amy",
+    "net.peakgames.lostjewels",
+    "net.peakgames.lostbubble"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/toon-blast/net.peakgames.toonblast",
     "checkedAt": "2026-12-09T12:51:42.741Z"
@@ -141,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:27:43.954Z"
+  "fetchedAt": "2026-12-11T16:27:54.850Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 50110,
+  "ratings": 50251,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.5.2",
@@ -51,11 +51,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/video-downloader-vdownloader/com.videodownloader.mks",
+    "checkedAt": "2026-12-11T16:36:45.859Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Video Downloader - VDownloader APK | Download Free Videos",
+    "metaDescription": "Download videos and reels from your favorite sites with Video Downloader - VDownloader. Fast, reliable, and easy to use on your Android device.",
+    "intro": [
+      "Video Downloader - VDownloader by Markhoor Studio is a practical entertainment tool designed for users who want to save videos and music from the internet directly to their Android devices. Whether you are looking to keep your favorite social media reels, stories, or online clips, this application simplifies the process into a few quick steps.",
+      "What sets this downloader apart is its user-friendly approach to media management. With features like automatic link detection and a built-in browser, it takes the complexity out of fetching high-definition content, allowing you to organize your offline library effortlessly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "One-Click Downloads",
+        "text": "Simply copy your link and paste it into the app to begin the saving process immediately."
+      },
+      {
+        "title": "Built-in Browser",
+        "text": "Browse your favorite websites directly within the app and play videos before choosing to download them."
+      },
+      {
+        "title": "Download Management",
+        "text": "Gain full control over your files with options to pause, resume, or delete downloads as needed."
+      },
+      {
+        "title": "High Definition Support",
+        "text": "The app is built to handle high-quality video files, ensuring your saved content remains crisp and clear."
+      },
+      {
+        "title": "Background Processing",
+        "text": "Continue using your phone for other tasks while your videos download quietly in the background."
+      },
+      {
+        "title": "Bookmark System",
+        "text": "Save your preferred websites to your bookmarks for quick and easy access in the future."
+      }
+    ],
+    "benefits": [
+      "Easily save videos from various social media platforms.",
+      "Enjoy high-speed downloads without complicated settings.",
+      "Manage multiple video and music files simultaneously.",
+      "Access your favorite content offline at any time.",
+      "Experience a clean, modern interface for smooth navigation."
+    ],
+    "useCases": [
+      {
+        "title": "Saving Social Media Clips",
+        "text": "Quickly grab reels or stories from your social feeds to watch later when you are away from an internet connection."
+      },
+      {
+        "title": "Building an Offline Library",
+        "text": "Collect music and video files from websites to create a personal gallery on your device storage."
+      },
+      {
+        "title": "Efficient Media Management",
+        "text": "Use the built-in player and download manager to organize and play your media without switching between different apps."
+      }
+    ],
+    "pros": [
+      "Very easy to use with intuitive design",
+      "Supports a wide variety of video formats",
+      "No hard limits on the number of files you can save",
+      "Fast and responsive performance"
+    ],
+    "cons": [
+      "The free version includes advertisements",
+      "In-app purchases are available for extra features"
+    ],
+    "whatsNew": "The latest version offers faster download speeds, a modernized user interface, improved stability, and bug fixes for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Video Downloader - VDownloader free to use?",
+        "a": "Yes, the app is free to download and use for your video saving needs."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "Yes, the app is supported by ads."
+      },
+      {
+        "q": "What are the system requirements?",
+        "a": "You need a device running Android 7.0 or higher to use this application."
+      },
+      {
+        "q": "Can I download multiple files at once?",
+        "a": "Yes, the app supports downloading multiple files simultaneously."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "The app is designed as an entertainment tool; please use it ethically and respect intellectual property rights."
+      },
+      {
+        "q": "Can I pause my downloads?",
+        "a": "Yes, you have full control to pause and resume downloads at your convenience."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.5.2",
+    "writtenAt": "2026-12-11T17:46:38.680Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:38:19.303Z"
+  "fetchedAt": "2026-12-11T16:36:45.420Z"
 }

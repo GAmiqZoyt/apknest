@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.1.1",
+  "version": "2.1.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
-  "offersIAP": false,
+  "offersIAP": true,
   "released": "Sep 5, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "Internal build from feat/impl-sdk-ads.\n- AdLogic partner SDK updated to 5.7.8\n- New ad placements: native resume, inter resume, and a native_all waterfall with reload\n- Onboarding: Done on the first-open language screen, Next on the resume screen (remote-config controlled)\n- Notifications: reminders survive Kill App, fire during onboarding, and a tap resumes the app when it is already running\n- New native resume screen in Document Translator",
+  "updated": "2026-12-11",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nanosolutions.pdfreader&hl=en&gl=us",
   "privacyPolicy": "https://all-pdf-reader-ba0d5.web.app/privacy",
   "versionHistory": [
+    {
+      "version": "2.1.3",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "2.1.1",
       "date": "2026-12-08",
@@ -52,5 +57,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:37:17.148Z"
+  "fetchedAt": "2026-12-11T16:38:33.742Z"
 }

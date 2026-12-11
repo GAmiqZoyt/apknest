@@ -24,7 +24,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 9607,
+  "ratings": 9676,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "2.0.0",
@@ -47,9 +47,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Readdock - PDF Tools APK for Android",
+    "metaDescription": "Download Readdock for Android. Read, scan, edit, sign, and convert PDF documents easily with this all-in-one productivity tool.",
+    "intro": [
+      "Readdock - PDF Tools is a comprehensive productivity application designed for students, office professionals, and anyone who frequently manages digital paperwork. It serves as a central hub for reading, organizing, and modifying PDF files directly from your mobile device.",
+      "This app stands out by consolidating several complex document tasks into a single, user-friendly interface. Instead of switching between multiple programs, you can use Readdock to handle everything from professional document conversion to digital signatures, keeping your workflows efficient and organized."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Reading and Annotation",
+        "text": "Easily open PDFs from your storage, zoom in on text, create bookmarks, and add highlights or underlines to important sections."
+      },
+      {
+        "title": "Built-in Scanning",
+        "text": "Utilize your smartphone camera to capture physical notes, receipts, and forms, instantly turning them into high-quality digital PDF files."
+      },
+      {
+        "title": "Versatile File Conversion",
+        "text": "Transform various document formats, including spreadsheets, slide presentations, and images, into the PDF format to ensure consistent formatting."
+      },
+      {
+        "title": "Digital Signatures",
+        "text": "Securely sign contracts, forms, and agreements directly within the application, eliminating the need to print documents."
+      },
+      {
+        "title": "File Management",
+        "text": "Keep your documents tidy with an integrated file manager that lets you rename, sort, delete, and share your files quickly."
+      },
+      {
+        "title": "Page Manipulation",
+        "text": "Combine several different PDF files into a single document and rearrange the order of pages to suit your specific needs."
+      }
+    ],
+    "benefits": [
+      "Saves time by performing all document tasks in one place.",
+      "Ensures professional-looking documents through easy formatting tools.",
+      "Allows for the secure signing of important digital paperwork.",
+      "Keeps physical records organized by scanning them into digital files.",
+      "Provides a consistent experience across different file types."
+    ],
+    "useCases": [
+      {
+        "title": "Student Studies",
+        "text": "Read academic textbooks on the go and highlight important notes directly on your phone."
+      },
+      {
+        "title": "Business Documentation",
+        "text": "Sign work contracts and process invoices efficiently without needing a desktop computer."
+      },
+      {
+        "title": "Personal Organization",
+        "text": "Scan and store your warranty slips, identification cards, and monthly bills in one accessible folder."
+      }
+    ],
+    "pros": [
+      "Intuitive and easy-to-use interface",
+      "Comprehensive suite of document tools",
+      "Useful scanning and conversion capabilities",
+      "Efficient file management system"
+    ],
+    "cons": [
+      "Includes advertisements within the app",
+      "Some features require in-app purchases",
+      "Requires access to device storage for full functionality"
+    ],
+    "whatsNew": "The latest version enhances the app as a complete PDF toolkit, featuring improvements to the file converter, signing module, and document organization tools.",
+    "faqs": [
+      {
+        "q": "Is Readdock free to download?",
+        "a": "Yes, the app is free to download, though it includes optional in-app purchases and advertisements."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Readdock is a legitimate productivity tool. It requests specific permissions like camera and storage access only to perform its core functions."
+      },
+      {
+        "q": "Does it work on older Android versions?",
+        "a": "The app requires Android 7.0 or higher to function properly."
+      },
+      {
+        "q": "Can I use this to scan physical paper?",
+        "a": "Yes, the app uses your phone's camera to scan physical documents and convert them into clear PDF files."
+      },
+      {
+        "q": "Where are my files stored?",
+        "a": "Files are stored locally on your device, ensuring you have complete control over your private documents."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.0",
+    "writtenAt": "2026-12-11T18:01:01.621Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:37:28.026Z"
+  "fetchedAt": "2026-12-11T16:38:37.548Z"
 }

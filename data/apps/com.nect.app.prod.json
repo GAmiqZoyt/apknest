@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 115336,
+  "ratings": 115477,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "4.15.0",
@@ -46,11 +46,101 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/nect-wallet/com.nect.app.prod",
+    "checkedAt": "2026-12-11T16:33:43.924Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Nect Wallet APK for Secure Digital ID Verification",
+    "metaDescription": "Download the Nect Wallet APK to easily verify your identity using your smartphone. Secure, fast, and fully automated digital ID storage and processing.",
+    "intro": [
+      "Nect Wallet is a productivity app designed to help you verify your identity quickly and securely from your smartphone. It is perfect for users who need to confirm their identity for various services without the hassle of scheduling appointments, waiting on video calls, or managing physical paperwork.",
+      "The app distinguishes itself by providing a fully automated, legally compliant verification process. By storing your ID documents digitally, you can manage your identity information in one secure location and reuse it across a growing network of partner companies with just a simple facial recognition scan."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital ID Storage",
+        "text": "Keep copies of your passport, driver's license, and other personal identification documents securely stored within the app."
+      },
+      {
+        "title": "Automated Verification",
+        "text": "Complete the identity check process in three simple steps using only your ID document and your phone camera."
+      },
+      {
+        "title": "Facial Recognition",
+        "text": "Reuse your verified identity documents for future requests instantly using built-in face recognition technology."
+      },
+      {
+        "title": "Secure Compliance",
+        "text": "The app adheres to high security standards to ensure your sensitive personal information is handled in a legally compliant way."
+      },
+      {
+        "title": "No Waiting Times",
+        "text": "Skip the queues and service agent chats, as the system works entirely through an automated process available at any time."
+      }
+    ],
+    "benefits": [
+      "Verify your identity from anywhere at any time.",
+      "Avoid the need for in-person appointments or phone calls.",
+      "Speed up registrations with partner companies.",
+      "Maintain a portable digital copy of your essential IDs.",
+      "Experience a user-friendly and automated interface."
+    ],
+    "useCases": [
+      {
+        "title": "Online Service Registration",
+        "text": "Quickly verify your identity when signing up for services offered by Nect's partner companies."
+      },
+      {
+        "title": "Signing Documents",
+        "text": "Use your verified digital identity to securely sign confidential documents without needing physical meetings."
+      },
+      {
+        "title": "Recurring Identity Checks",
+        "text": "Use previously verified documents to complete new identification requests in seconds through the app."
+      }
+    ],
+    "pros": [
+      "Entirely free to use with no in-app purchases.",
+      "Contains zero advertisements.",
+      "Fast and automated identity confirmation.",
+      "High security standards for user data."
+    ],
+    "cons": [
+      "Requires Android 11 or higher to function.",
+      "Verification depends on the existing network of partner companies.",
+      "Process requires an active internet connection."
+    ],
+    "whatsNew": "The latest update includes general improvements to keep the application running smoothly.",
+    "faqs": [
+      {
+        "q": "Is Nect Wallet free to download and use?",
+        "a": "Yes, Nect Wallet is completely free and does not contain any in-app purchases or ads."
+      },
+      {
+        "q": "Is it safe to store my ID in this app?",
+        "a": "The app is designed with high security standards to ensure your digital identity and sensitive documents remain protected."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 11 or newer installed on your device to use this application."
+      },
+      {
+        "q": "Does it work on my tablet or other devices?",
+        "a": "The app is designed for smartphones that have a camera, which is required for the document and face verification steps."
+      },
+      {
+        "q": "How does the identity check work?",
+        "a": "You simply take a photo of the front and back of your ID, followed by a short video of your face to verify your identity against your documents."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.15.0",
+    "writtenAt": "2026-12-11T18:17:07.566Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:01.789Z"
+  "fetchedAt": "2026-12-11T16:33:43.548Z"
 }

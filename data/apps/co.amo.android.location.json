@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 114115,
+  "ratings": 114682,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.138.2",
+  "version": "2.139.2",
   "androidVersion": "11",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 19, 2024",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "recentChanges": "Welcome back! In this new version you&#39;ll find bug fixes and stability improvements to keep the app humming along smoothly.",
   "playUrl": "https://play.google.com/store/apps/details?id=co.amo.android.location&hl=en&gl=us",
   "privacyPolicy": "https://amo.co/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.139.2",
+      "date": "2026-12-11",
+      "changes": "Welcome back! In this new version you&#39;ll find bug fixes and stability improvements to keep the app humming along smoothly."
+    },
     {
       "version": "2.138.2",
       "date": "2026-12-09",
@@ -58,9 +63,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Bump - Real Life is Happening APK for Android",
+    "metaDescription": "Stay connected with friends using Bump. Share your location, chat, and build a personal map of places you visit. Download the official app on ApkNest.",
+    "intro": [
+      "Bump is a communication app designed to help you stay connected with your friends and family through real-time location sharing. Created by the team behind Zenly, it offers a visual way to see where your friends are and what they are currently doing throughout the day.",
+      "The app distinguishes itself by focusing on social interaction and mapping. It automatically tracks the places you visit to create a personal map, while allowing you to send messages, photos, and live status updates to ensure you never miss out on hanging out."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Location Sharing",
+        "text": "Keep in touch with friends by seeing their live location, battery level, and current activity in a way that is gentle on your phone battery."
+      },
+      {
+        "title": "Interactive Map",
+        "text": "Build a personalized map of your favorite locations and see where your friends are hanging out, whether they are at home or a local spot."
+      },
+      {
+        "title": "Built-in Messenger",
+        "text": "Use the dedicated chat feature to send text, videos, stickers, and GIFs, or create art directly within the conversation window."
+      },
+      {
+        "title": "Scratch Map",
+        "text": "The app automatically logs the places you visit, letting you compete with friends to see more of your local area."
+      },
+      {
+        "title": "Spotify Integration",
+        "text": "See what music your friends are listening to and save their tracks directly to your own Spotify account."
+      },
+      {
+        "title": "Navigation Tools",
+        "text": "Get directions to your friends' locations, call a ride directly from the app, or share your ETA on their lock screen."
+      }
+    ],
+    "benefits": [
+      "Easily coordinate meetups with your friend group.",
+      "Create a fun digital record of all the places you have visited.",
+      "Stay informed about your friends' travel status across cities and countries.",
+      "Maintain privacy with customizable ghost mode settings.",
+      "Enjoy a highly interactive social experience with unique stickers and media."
+    ],
+    "useCases": [
+      {
+        "title": "Coordinating Meetups",
+        "text": "When meeting a group of friends at a concert or a crowded restaurant, use the live map and ETA features to find each other quickly."
+      },
+      {
+        "title": "Tracking Travel",
+        "text": "Use the scratch map feature to keep a record of your trips and see where your friends have traveled throughout the year."
+      },
+      {
+        "title": "Staying Social",
+        "text": "Check the app to see who is available nearby so you can invite them for a quick coffee or a spontaneous hangout."
+      }
+    ],
+    "pros": [
+      "Highly intuitive and visual user interface.",
+      "Battery-friendly location tracking technology.",
+      "Fun social features like bumping phones to signal you are together.",
+      "Mutual opt-in security ensures only friends you approve can see your location."
+    ],
+    "cons": [
+      "Requires a relatively recent Android version to function.",
+      "Continuous GPS use can impact overall device power consumption over long periods."
+    ],
+    "whatsNew": "The latest update includes general bug fixes and performance improvements to keep the application running smoothly.",
+    "faqs": [
+      {
+        "q": "Is Bump free to use?",
+        "a": "Yes, Bump is a free application that offers core communication and location sharing features to all users."
+      },
+      {
+        "q": "Is it safe to share my location?",
+        "a": "Location sharing is based on mutual consent. You and your friend must both accept each other's friend requests before any location data is visible."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "No, Bump is designed for mobile devices and is not optimized for use on Android TV systems."
+      },
+      {
+        "q": "Can I use this without a data connection?",
+        "a": "The app requires an active internet connection to update locations, send messages, and sync your map data in real-time."
+      },
+      {
+        "q": "What happens if I want privacy?",
+        "a": "You can use the built-in ghost mode at any time to temporarily pause your location sharing from the map."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.139.2",
+    "writtenAt": "2026-12-11T17:30:45.706Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:37:52.549Z"
+  "fetchedAt": "2026-12-11T16:38:33.033Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 11403,
+  "ratings": 11474,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.8.31",
@@ -46,11 +46,104 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/video-downloader-video-player/com.videodownloder.alldownloadvideos",
+    "checkedAt": "2026-12-11T16:32:47.859Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Video Downloader - Player APK Download | Free Android Tool",
+    "metaDescription": "Download the Video Downloader - Player APK. Safely save social media videos and enjoy offline playback with this simple and fast Android tool.",
+    "intro": [
+      "Video Downloader - Player by Mobile Notepad Apps is a straightforward tool designed to help you save online videos directly to your device. It is perfect for users who want to collect content from social media platforms and websites to watch later, even when they do not have an active internet connection.",
+      "This app stands out by combining a quick download manager with a built-in media player. It offers a clean, user-friendly interface that simplifies the process of finding and saving videos, making it an excellent choice for anyone looking for a reliable way to manage their offline video library."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Integrated Web Browser",
+        "text": "Browse your favorite websites directly within the app to automatically detect and initiate video downloads."
+      },
+      {
+        "title": "Flexible Download Management",
+        "text": "Enjoy the ability to pause and resume your downloads at your convenience, or handle multiple files running in the background."
+      },
+      {
+        "title": "Offline Playback",
+        "text": "The app includes a dedicated video player, allowing you to watch all your saved content without needing data or Wi-Fi."
+      },
+      {
+        "title": "Private Storage",
+        "text": "Keep your downloaded files secure by utilizing the app's private folder options."
+      },
+      {
+        "title": "Diverse Format Support",
+        "text": "Choose from various video resolutions and file formats to balance your storage space and viewing quality needs."
+      },
+      {
+        "title": "Social Media Support",
+        "text": "Easily save short-form content, such as reels and stories, with just a few simple taps."
+      }
+    ],
+    "benefits": [
+      "Watch your favorite videos anywhere without using mobile data.",
+      "Easily organize and protect your saved files in a private space.",
+      "Save content quickly with an efficient and lightweight design.",
+      "Enjoy a smooth viewing experience with the built-in media player."
+    ],
+    "useCases": [
+      {
+        "title": "Saving Social Media Clips",
+        "text": "Keep copies of your favorite reels and stories from social platforms to view later."
+      },
+      {
+        "title": "Offline Travel Entertainment",
+        "text": "Download videos before a trip so you can watch them on a plane or in areas with poor reception."
+      },
+      {
+        "title": "Building a Personal Library",
+        "text": "Maintain an organized collection of clips and videos for easy access on your device."
+      }
+    ],
+    "pros": [
+      "Very easy to navigate and use.",
+      "Built-in browser simplifies finding videos.",
+      "Allows for background downloading.",
+      "Includes private storage for privacy."
+    ],
+    "cons": [
+      "The app displays advertisements.",
+      "Contains in-app purchase options.",
+      "Requires Android 7.0 or higher."
+    ],
+    "whatsNew": "The latest version introduces faster download speeds, improved background processing, and minor bug fixes to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Video Downloader - Player free to use?",
+        "a": "Yes, the app is free to download and use, though it does contain advertisements and optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is an original, unmodified application provided for those who want a standard tool to save online videos."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "This app is primarily designed for mobile devices running Android 7.0 and up, so performance on Android TV may not be optimized."
+      },
+      {
+        "q": "Does this app work for all websites?",
+        "a": "While it detects many videos, some websites may restrict downloads due to their own privacy policies or technical limitations."
+      },
+      {
+        "q": "Does it support Huawei devices?",
+        "a": "As long as your Huawei device runs Android 7.0 or higher, the app should be compatible."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.8.31",
+    "writtenAt": "2026-12-11T18:00:39.040Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:00:52.841Z"
+  "fetchedAt": "2026-12-11T16:32:47.308Z"
 }

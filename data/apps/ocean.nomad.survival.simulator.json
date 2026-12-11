@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/oddj2-CR_ts?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 1193158,
+  "ratings": 1193498,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.11.0",
@@ -45,7 +45,16 @@
       "changes": "- Fixed bugs and improved stability"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "ocean.nomad.online.survival.simulator",
+    "lets.survive.apocalypse.survival",
+    "raft.survival.multiplayer.sandbox",
+    "desert.nomad.survival.simulator",
+    "raft.survival.ocean.adventure",
+    "grand.sniper.shooting",
+    "story.survival.novel.simulator",
+    "zombie.survival.shooter.dead.io.games"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -143,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:05:42.243Z"
+  "fetchedAt": "2026-12-11T16:41:48.647Z"
 }

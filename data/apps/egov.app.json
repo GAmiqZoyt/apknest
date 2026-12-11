@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 552029,
+  "ratings": 552514,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.7.9",
+  "version": "2.8.0",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 3, 2023",
-  "updated": "2026-11-03",
-  "recentChanges": "Dear Valued eGovPH Users,\nWhat&#39;s New: Version 2.7.9\n• Smoother and more secure live selfie verification\n• Fresh new look for the verification results screen\n• Access select services even before completing verification\n• Easier sign-up experience\n• Fixed the speaker button not responding on long text\n• Other bug fixes and screen layout improvements\n\nWe&#39;re committed to enhancing your digital government experience. For support, contact support@e.gov.ph.\n\nThe eGovPH Team",
+  "updated": "2026-12-02",
+  "recentChanges": "Dear Valued eGovPH Users,\nWhat&#39;s New: Version 2.8.0\n• Smoother security check before we send your OTP, replacing the old &quot;I&#39;m not a robot&quot; check.\n• QR scan requests from partners now arrive faster and show exactly which details you&#39;re sharing.\n• Security and stability improvements.\n\nWe&#39;re committed to enhancing your digital government experience. For support, contact support@e.gov.ph.\n\nThe eGovPH Team",
   "playUrl": "https://play.google.com/store/apps/details?id=egov.app&hl=en&gl=us",
   "privacyPolicy": "https://core.e.gov.ph/privacy",
   "versionHistory": [
+    {
+      "version": "2.8.0",
+      "date": "2026-12-02",
+      "changes": "Dear Valued eGovPH Users,\nWhat&#39;s New: Version 2.8.0\n• Smoother security check before we send your OTP, replacing the old &quot;I&#39;m not a robot&quot; check.\n• QR scan requests from partners now arrive faster and show exactly which details you&#39;re sharing.\n• Security and stability improvements.\n\nWe&#39;re committed to enhancing your digital government experience. For support, contact support@e.gov.ph.\n\nThe eGovPH Team"
+    },
     {
       "version": "2.7.9",
       "date": "2026-11-03",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/egovph/egov.app",
+    "checkedAt": "2026-12-11T16:33:02.959Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "eGovPH APK for Android: Easy Access to Government Services",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:35:44.307Z"
+  "fetchedAt": "2026-12-11T16:33:02.598Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 49331,
+  "ratings": 49343,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "7.0",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-09T12:57:38.184Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download XCIPTV PLAYER APK for Android TV",
+    "metaDescription": "Download the official XCIPTV PLAYER APK. Stream your own media content easily on Android phones, tablets, and smart TVs with this versatile player.",
+    "intro": [
+      "XCIPTV PLAYER by OTTRUN is a versatile media playback application designed for Android phones, tablets, and smart TVs. It serves as a centralized hub for managing and watching your personal digital media collection.",
+      "This application stands out by integrating both ExoPlayer and VLC Player directly into its interface. It is built to be user-friendly, supporting simple navigation via standard TV remotes and D-pads without needing extra external software."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Built-in Playback Engines",
+        "text": "The app includes two integrated players using ExoPlayer and VLC to ensure smooth media streaming."
+      },
+      {
+        "title": "EPG and Catchup",
+        "text": "View detailed program guides for your content, with additional support for catchup viewing to never miss a show."
+      },
+      {
+        "title": "Integrated VOD and Series Info",
+        "text": "Browse your video libraries and series complete with episode details and information pulled from IMDb."
+      },
+      {
+        "title": "DVR Functionality",
+        "text": "Schedule recordings of your favorite programs directly to your device's internal or external storage."
+      },
+      {
+        "title": "Data Syncing",
+        "text": "Easily back up your settings and restore them across multiple devices to keep your experience consistent."
+      },
+      {
+        "title": "Custom Organization",
+        "text": "Add your preferred live TV channels, movies, and TV series to a favorites list for quick access."
+      }
+    ],
+    "benefits": [
+      "Supports smooth adaptive streaming for high-quality playback.",
+      "Optimized for effortless navigation with standard TV remotes.",
+      "Centralizes all your media needs in one clean interface.",
+      "Provides flexible recording options for live content.",
+      "Allows for easy syncing of preferences across multiple Android devices."
+    ],
+    "useCases": [
+      {
+        "title": "Home Entertainment",
+        "text": "Perfect for users who want to organize and stream their own personal media files on a large living room screen."
+      },
+      {
+        "title": "Portable Media Viewing",
+        "text": "Use the app on your Android tablet or phone to keep your movies and shows accessible while you are on the move."
+      },
+      {
+        "title": "Managing Scheduled Recordings",
+        "text": "Utilize the DVR features to record programs for later viewing if you are busy when they originally air."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive user interface",
+      "Works natively with Android TV remotes",
+      "No third-party media players required",
+      "Useful recording and backup features"
+    ],
+    "cons": [
+      "Does not include any built-in media content",
+      "Requires the user to provide their own streaming sources",
+      "Contains advertisements"
+    ],
+    "whatsNew": "The latest version adds support for 16 KB page sizes and resolves previous crash issues to improve stability.",
+    "faqs": [
+      {
+        "q": "Is XCIPTV PLAYER free to use?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Does this app come with movies or TV channels?",
+        "a": "No, the app is a player only. You must provide your own media content from your own sources."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, this is an official application intended for managing personal media content."
+      },
+      {
+        "q": "Can I use this on my Android TV?",
+        "a": "Absolutely, the app is specifically designed to work with Android TV, phones, and tablets."
+      },
+      {
+        "q": "Does it support external storage for recordings?",
+        "a": "Yes, you can schedule recordings to be saved to either internal or external storage."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.0",
+    "writtenAt": "2026-12-11T17:46:54.909Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:30:25.981Z"
+  "fetchedAt": "2026-12-11T16:29:34.663Z"
 }

@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.27.9",
+  "version": "1.27.11",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "Pasko na! Parol lanterns and garlands now hang in the karinderya, and a Pasko Sale pop-up tells you when everything in the shop is 40% off (Dec 16 to Jan 6). New: Karinderya Stories. Share the story of a real karinderya you know from Settings &gt; More, and the best ones may appear in the game. We also updated our Terms and Privacy, so you&#39;ll be asked to agree once. Salamat po for playing!",
+  "updated": "2026-12-11",
+  "recentChanges": "Fixes: the Ranking and online boards now load on home Wi-Fi that had trouble connecting. Ads also load more reliably, and you can now tap an empty cup to fill it with a drink. Pasko na! Parol lanterns hang in the karinderya and the Pasko Sale (40% off everything) runs Dec 16 to Jan 6. Salamat po for playing!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mirandstudios.alingsarahskarinderya&hl=en&gl=us",
   "privacyPolicy": "https://mirandstudios.com/legal/aling-sarahs-karinderya/privacy/",
   "versionHistory": [
+    {
+      "version": "1.27.11",
+      "date": "2026-12-11",
+      "changes": "Fixes: the Ranking and online boards now load on home Wi-Fi that had trouble connecting. Ads also load more reliably, and you can now tap an empty cup to fill it with a drink. Pasko na! Parol lanterns hang in the karinderya and the Pasko Sale (40% off everything) runs Dec 16 to Jan 6. Salamat po for playing!"
+    },
     {
       "version": "1.27.9",
       "date": "2026-12-10",
@@ -60,11 +65,14 @@
     "com.mirandstudios.mindthetracks",
     "com.Quest_for_Elira.app"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/aling-sarah-s-karinderya/com.mirandstudios.alingsarahskarinderya",
+    "checkedAt": "2026-12-11T16:33:31.309Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:35:54.502Z"
+  "fetchedAt": "2026-12-11T16:33:30.979Z"
 }

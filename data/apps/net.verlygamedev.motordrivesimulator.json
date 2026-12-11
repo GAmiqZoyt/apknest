@@ -23,8 +23,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
+  "installs": "50,000+",
+  "minInstalls": 50000,
   "version": "2.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -48,11 +48,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/motordrive-simulator/net.verlygamedev.motordrivesimulator",
+    "checkedAt": "2026-12-11T16:32:19.355Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:35:25.138Z"
+  "fetchedAt": "2026-12-11T16:32:19.053Z"
 }

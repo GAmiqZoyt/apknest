@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 895646,
+  "ratings": 898899,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.4.2.1",
+  "version": "2.4.3.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -37,13 +37,21 @@
   "privacyPolicy": "https://pages.farsunpteltd.com/Privacy.html?package_id=2",
   "versionHistory": [
     {
+      "version": "2.4.3.0",
+      "date": "2026-12-03",
+      "changes": "Fixed known issues and improved app stability."
+    },
+    {
       "version": "2.4.2.1",
       "date": "2026-12-03",
       "changes": "Fixed known issues and improved app stability."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/flickreels-short-drama/com.zyhwplatform.shortplay",
+    "checkedAt": "2026-12-11T16:33:19.308Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download FlickReels APK - Free Short Drama App",
@@ -134,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:46:31.027Z"
+  "fetchedAt": "2026-12-11T16:33:18.955Z"
 }

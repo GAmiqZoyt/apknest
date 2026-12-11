@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1962521,
+  "ratings": 1962875,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.75.9",
+  "version": "1.76.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 26, 2017",
   "updated": "2026-12-02",
-  "recentChanges": "Overall optimization and bug fixing.",
+  "recentChanges": "Update 1.76.0:\n[New] The loading screen now shows progress, and loading is faster\n[New] Fuel refills faster\n[Fix] The status bar no longer covers the game on Android 15 and 16\n[Fix] Video rewards always arrive, and the game no longer freezes if you close a video early\n[Fix] Purchases no longer wait for Google Play Games sign-in\n[Fix] Leaving the first race mid-tutorial returns you straight to it\n[Fix] Fewer crashes in the shop, sound and controller settings",
   "playUrl": "https://play.google.com/store/apps/details?id=com.CarXTech.highWay&hl=en&gl=us",
   "privacyPolicy": "http://carx-online.com/en/carx-technologies-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.76.0",
+      "date": "2026-12-02",
+      "changes": "Update 1.76.0:\n[New] The loading screen now shows progress, and loading is faster\n[New] Fuel refills faster\n[Fix] The status bar no longer covers the game on Android 15 and 16\n[Fix] Video rewards always arrive, and the game no longer freezes if you close a video early\n[Fix] Purchases no longer wait for Google Play Games sign-in\n[Fix] Leaving the first race mid-tutorial returns you straight to it\n[Fix] Fewer crashes in the shop, sound and controller settings"
+    },
     {
       "version": "1.75.9",
       "date": "2026-12-02",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:09:05.184Z"
+  "fetchedAt": "2026-12-11T16:45:25.980Z"
 }

@@ -45,8 +45,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Skylark App APK - Official Coupons and Dining Rewards",
+    "metaDescription": "Download the official Skylark app to get store coupons, view menus, and manage rewards for Gusto, Bamiyan, and other popular restaurant chains.",
+    "intro": [
+      "The Skylark app is the essential companion for frequent diners at popular Japanese restaurant chains like Gusto, Bamiyan, and Jonathan's. Developed by Skylark CO., LTD., this application streamlines your dining experience by providing quick access to coupons, rewards, and online ordering tools directly from your mobile device.",
+      "Designed for ease of use, this app helps you find nearby locations, browse the latest seasonal menus, and manage your loyalty points. Whether you are planning a takeout order or looking to save money on your next meal, this official tool centralizes everything you need to enjoy your dining experience across the entire Skylark restaurant group."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Exclusive Coupon Access",
+        "text": "Browse and redeem special coupons tailored for various Skylark group restaurants, with notifications available for time-limited offers."
+      },
+      {
+        "title": "Loyalty Point Integration",
+        "text": "Earn and use points at checkout by connecting your Rakuten, V, or d Point accounts directly within the app."
+      },
+      {
+        "title": "Online Ordering Services",
+        "text": "Easily place requests for takeout or delivery, and access mail-order options through the integrated platform."
+      },
+      {
+        "title": "Restaurant Finder",
+        "text": "Use GPS, station names, or addresses to locate the nearest restaurant branch in your area."
+      },
+      {
+        "title": "Full Menu Browsing",
+        "text": "Check out the full range of available dishes, including current seasonal specialties and dessert options."
+      }
+    ],
+    "benefits": [
+      "Access money-saving coupons instantly.",
+      "Manage multiple loyalty point cards in one place.",
+      "View accurate, up-to-date restaurant menus.",
+      "Quickly find the closest restaurant location.",
+      "Conveniently order food for takeout or delivery."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Dining Discounts",
+        "text": "Before you head to Gusto or Bamiyan, check the app for available coupons to apply to your current meal."
+      },
+      {
+        "title": "Managing Loyalty Points",
+        "text": "Use your registered digital point card at the register to ensure you never miss out on earning points during your visit."
+      },
+      {
+        "title": "Ordering Takeout",
+        "text": "Skip the wait by using the app to place your takeout order ahead of time for a specific restaurant."
+      }
+    ],
+    "pros": [
+      "Completely free to use.",
+      "No advertisements or in-app purchases.",
+      "Comprehensive coverage of all Skylark Group brands.",
+      "Simple, intuitive interface."
+    ],
+    "cons": [
+      "Requires Android 9 or higher.",
+      "Some features may vary by specific store locations.",
+      "Requires internet connectivity for most features."
+    ],
+    "whatsNew": "The latest update includes minor bug fixes to improve overall app stability and performance.",
+    "faqs": [
+      {
+        "q": "Is the Skylark app free to use?",
+        "a": "Yes, the app is completely free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official Skylark application, which is safe to use and contains no malicious software or modifications."
+      },
+      {
+        "q": "Does this app include ads?",
+        "a": "No, the Skylark app does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this app on my Android TV?",
+        "a": "The app is optimized for mobile phones; it may not be compatible or function properly on Android TV devices."
+      },
+      {
+        "q": "How do I use my points in the app?",
+        "a": "Simply log in with your Rakuten, V, or d Point account details via the point card button to collect or redeem points at supported stores."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "8.0.15",
+    "writtenAt": "2026-12-11T17:38:04.748Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:40:29.096Z"

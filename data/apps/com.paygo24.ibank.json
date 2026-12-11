@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download ABA Mobile APK - Official Banking App",
+    "metaDescription": "Manage your finances effortlessly with the ABA Mobile APK. View balances, transfer funds, and pay bills securely anytime, anywhere. Get it free today.",
+    "intro": [
+      "ABA Mobile is the official financial application from ABA Bank Ltd. designed for customers who want to manage their money directly from their smartphone. It provides a convenient way to access your bank accounts at any time, allowing you to stay on top of your finances without needing to visit a physical branch.",
+      "The app is built with a focus on both user convenience and high-security standards. It offers a straightforward interface that makes checking balances, sending money, and paying various utility bills simple and fast for all types of users."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Instant Account Management",
+        "text": "Easily check your current account balance and review your complete transaction history whenever you need."
+      },
+      {
+        "title": "Flexible Money Transfers",
+        "text": "Instantly move funds between ABA accounts or send money to others using a simple withdrawal code for cardless ATM access."
+      },
+      {
+        "title": "Simplified Bill Payments",
+        "text": "Pay your internet, mobile, utility, and television bills directly through the app without paying any additional commissions."
+      },
+      {
+        "title": "Savings and Deposits",
+        "text": "Open new savings accounts or set up fixed deposits directly within the app to help you work toward your financial goals."
+      },
+      {
+        "title": "Secure Virtual Cards",
+        "text": "Create virtual cards specifically for your online shopping needs to keep your main account information protected."
+      },
+      {
+        "title": "Smart Search and History",
+        "text": "Use the built-in search tool to quickly find specific transactions within your history or use the Ask Navi feature."
+      }
+    ],
+    "benefits": [
+      "Manage finances 24/7 on the go.",
+      "Pay bills for free without service fees.",
+      "Receive immediate push notifications for every transaction.",
+      "Locate nearby ATMs and bank branches easily.",
+      "Safe and secure data handling."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Utilities",
+        "text": "Avoid lines by settling your electricity, water, and internet bills from the comfort of your home."
+      },
+      {
+        "title": "Emergency Cash Access",
+        "text": "Send money to someone and let them withdraw cash from an ABA ATM using only a code, even if they do not have a bank card."
+      },
+      {
+        "title": "Managing Savings",
+        "text": "Quickly open a new fixed deposit account to earn interest on your idle funds without visiting the bank."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or ads.",
+      "Fast and intuitive user interface.",
+      "High level of account security.",
+      "Convenient cardless ATM withdrawals."
+    ],
+    "cons": [
+      "Not available for corporate or joint accounts.",
+      "May not function properly on rooted or modified devices.",
+      "Requires an existing ABA account to register."
+    ],
+    "whatsNew": "The latest version adds Ask Navi for searching transactions and improves the interface for better usability on foldable devices.",
+    "faqs": [
+      {
+        "q": "Is the ABA Mobile app free to use?",
+        "a": "Yes, the app is free to download and the basic banking features are free of charge. Some specific services may incur fees."
+      },
+      {
+        "q": "Is my information safe if I lose my phone?",
+        "a": "Yes, your personal data and account details are not stored on your device or SIM card, keeping your money safe even if your phone is lost."
+      },
+      {
+        "q": "How do I register for the service?",
+        "a": "If you already have an ABA account and a registered phone number, download the app and follow the on-screen instructions, or visit a branch."
+      },
+      {
+        "q": "Does this app work on rooted devices?",
+        "a": "The bank does not guarantee safe or stable operation on devices that have been rooted or have a modified operating system."
+      },
+      {
+        "q": "Can I use this for my business account?",
+        "a": "No, this specific service is currently not available for corporate or joint accounts."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.0.0.3186",
+    "writtenAt": "2026-12-11T17:37:26.564Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:05:05.062Z"

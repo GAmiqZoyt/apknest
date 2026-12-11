@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/L1BXXG_FD6o6n9KjqvUn6OPvYIoRVYiNXSeQQ45rWFMddp_u6pLI6oJ6deE7253ncYQaKcpSRSr4lhtMkY1rQHk"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 102757,
+  "score": 4.3,
+  "ratings": 105337,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.0.5",
+  "version": "3.0.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 20, 2023",
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.soccer.football.livescores.news&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/football-live-score-privacy/home",
   "versionHistory": [
+    {
+      "version": "3.0.6",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "3.0.5",
       "date": "2026-11-27",
@@ -46,11 +51,104 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/soccer-live-scores-news/com.soccer.football.livescores.news",
+    "checkedAt": "2026-12-11T16:36:53.021Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Soccer Live Scores & News APK Download",
+    "metaDescription": "Stay updated with real-time soccer scores, team stats, and match news. Download the official Soccer Live Scores & News app for Android today.",
+    "intro": [
+      "Soccer Live Scores & News is a comprehensive sports application developed by Messier31 designed for football fans who want to stay connected to the game at all times. Whether you are a casual observer or a dedicated follower of specific leagues, this app provides real-time updates directly on your Android device.",
+      "This platform stands out by offering a detailed look into the world of professional soccer. It provides more than just the final score, giving users access to match timelines, starting lineups, and tactical data to help you understand the flow of every game you follow."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Updates",
+        "text": "Follow scores as they happen with fast, accurate data for matches across hundreds of global leagues."
+      },
+      {
+        "title": "Match Intelligence",
+        "text": "Access deep analytics including head-to-head records, a pressure index, and live predictions for ongoing games."
+      },
+      {
+        "title": "Personalized Notifications",
+        "text": "Set custom reminders and goal alerts so you never miss a match involving your favorite clubs or players."
+      },
+      {
+        "title": "Comprehensive Match Data",
+        "text": "View detailed team lineups, substitution logs, and full match statistics all in one convenient interface."
+      },
+      {
+        "title": "Search and Discovery",
+        "text": "Easily find specific leagues, players, or teams using the built-in search tool to stay focused on what matters to you."
+      },
+      {
+        "title": "Live Commentary",
+        "text": "Stay tuned to the action with text-based match commentary during live fixtures."
+      }
+    ],
+    "benefits": [
+      "Receive instant alerts for goals and key match events.",
+      "Easily access league tables and upcoming fixture schedules.",
+      "Track the performance of your favorite players throughout the season.",
+      "Stay informed with up-to-date football news and analysis.",
+      "Customize your experience by following specific teams."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Match Schedules",
+        "text": "Use the built-in calendar to check upcoming game times and set alarms so you are always ready for kickoff."
+      },
+      {
+        "title": "In-Depth Pre-Match Analysis",
+        "text": "Research team squads, previous head-to-head records, and current standings before the game begins."
+      },
+      {
+        "title": "Tracking Live Games",
+        "text": "Monitor the pressure index and live stats to get a better sense of how a match is playing out even if you cannot watch the broadcast."
+      }
+    ],
+    "pros": [
+      "Covers a massive range of global soccer leagues.",
+      "User-friendly interface that is easy to navigate.",
+      "Detailed statistical breakdowns for every match.",
+      "Reliable and fast live updates."
+    ],
+    "cons": [
+      "Contains advertisements during regular use.",
+      "Some advanced features require in-app purchases."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Soccer Live Scores & News free to download?",
+        "a": "Yes, you can download and use the app for free."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, unmodified version provided for your Android device."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "This app requires Android 7.0 or higher to function properly."
+      },
+      {
+        "q": "Can I follow my favorite teams?",
+        "a": "Absolutely, the app allows you to follow specific teams, players, and leagues to receive relevant updates."
+      },
+      {
+        "q": "Does the app include live game footage?",
+        "a": "No, the app focuses on live scores, match stats, text commentary, and news rather than live video streaming."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.0.6",
+    "writtenAt": "2026-12-11T17:34:43.050Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T07:52:41.525Z"
+  "fetchedAt": "2026-12-11T16:36:52.543Z"
 }

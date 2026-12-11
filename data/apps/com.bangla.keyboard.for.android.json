@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 149539,
+  "ratings": 149624,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "17.7.3",
+  "version": "17.7.6",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "http://clusterdev.com/apps/privacy-policy/",
   "versionHistory": [
     {
+      "version": "17.7.6",
+      "date": "2026-12-04",
+      "changes": "- Get Emoji suggestions while typing 🔥\n- Save WhatsApp status by swiping up 💾\n- Bangla voice typing in English letters 🗣"
+    },
+    {
       "version": "17.7.3",
       "date": "2026-12-04",
       "changes": "- Get Emoji suggestions while typing 🔥\n- Save WhatsApp status by swiping up 💾\n- Bangla voice typing in English letters 🗣"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bangla-keyboard/com.bangla.keyboard.for.android",
+    "checkedAt": "2026-12-11T16:32:42.553Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Desh Bangla Keyboard APK for Android - Fast Bangla Typing",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:35:34.838Z"
+  "fetchedAt": "2026-12-11T16:32:41.911Z"
 }

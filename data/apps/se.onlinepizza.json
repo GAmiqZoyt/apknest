@@ -48,8 +48,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "foodora: Food & Groceries APK Download - Official App",
+    "metaDescription": "Download the official foodora app for quick delivery of your favorite local meals and groceries directly to your home or office.",
+    "intro": [
+      "foodora: Food & Groceries is a convenient mobile service designed for anyone who loves high-quality food from local restaurants and shops. Whether you are at home, at the office, or anywhere else, the app connects you with a wide range of cuisines and essential items with just a few taps on your screen.",
+      "What makes this app special is its focus on local favorites and a seamless user experience. By offering both door-to-door delivery and a convenient pickup option, it removes the stress of meal planning and waiting in long lines, ensuring your food is ready exactly when you want it."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Local Selection",
+        "text": "Browse a variety of your favorite local restaurants and shops to find the exact meal or grocery item you are craving."
+      },
+      {
+        "title": "Delivery or Pickup",
+        "text": "Choose to have your food delivered directly to your doorstep by a courier or opt for the pickup feature to collect your order yourself."
+      },
+      {
+        "title": "Live Tracking",
+        "text": "Follow your courier in real-time as they bring your food, so you know exactly when your meal will arrive."
+      },
+      {
+        "title": "Simple Payments",
+        "text": "The app features a secure and straightforward mobile payment system to make transactions easy and safe."
+      },
+      {
+        "title": "Easy Navigation",
+        "text": "The latest version features an updated interface, making it easier than ever to browse menus and place orders."
+      }
+    ],
+    "benefits": [
+      "Enjoy your favorite restaurant meals without leaving your house.",
+      "Save time by skipping queues with the pickup option.",
+      "Manage your orders easily through a clean, modern interface.",
+      "Support your local neighborhood restaurants and shops.",
+      "Feel confident with secure payment processing."
+    ],
+    "useCases": [
+      {
+        "title": "Busy Work Days",
+        "text": "Order lunch directly to your office when you have a packed schedule and cannot step away for a meal."
+      },
+      {
+        "title": "Group Dinners",
+        "text": "Easily coordinate dinner for friends or family by ordering from local favorites that satisfy everyone's cravings."
+      },
+      {
+        "title": "Grocery Emergencies",
+        "text": "Quickly restock your pantry with essentials from local shops without needing to make a trip to the store."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to interrupt your browsing experience.",
+      "User-friendly and intuitive modern design.",
+      "Real-time tracking of orders."
+    ],
+    "cons": [
+      "Requires Android 10 or higher.",
+      "Availability is limited to specific cities where the service operates.",
+      "Requires an active internet connection to function."
+    ],
+    "whatsNew": "The latest version brings a completely new user interface and design, along with various technical optimizations to improve the overall experience.",
+    "faqs": [
+      {
+        "q": "Is the foodora app free to download?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, the foodora app does not show any advertisements."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is an official app that uses secure payment methods to protect your transactions."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 10 or higher to function correctly."
+      },
+      {
+        "q": "How can I check if foodora is available in my city?",
+        "a": "You can check your local availability by downloading and opening the app to enter your current location."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.48.0",
+    "writtenAt": "2026-12-11T18:18:40.505Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:47:47.616Z"

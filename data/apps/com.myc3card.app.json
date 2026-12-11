@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 182978,
+  "ratings": 182992,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "13.0.16",
@@ -46,11 +46,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-11T16:35:00.367Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "C3Pay APK for Android - Download Official Finance App",
+    "metaDescription": "Download the official C3Pay app to manage your finances, check balances, transfer money, and top up your mobile phone easily and securely.",
+    "intro": [
+      "C3Pay is a financial management application developed by Edenred UAE, designed specifically for C3Pay cardholders. It serves as a digital hub for users to oversee their personal finances, track their spending, and handle daily monetary transactions directly from their Android devices.",
+      "The platform stands out for its streamlined interface, which simplifies complex banking tasks. By consolidating balance tracking, international transfers, and mobile recharges into a single mobile environment, it provides cardholders with a convenient way to manage their salary and expenses on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Monitoring",
+        "text": "Keep a constant eye on your current balance and review your full transaction history whenever you need to."
+      },
+      {
+        "title": "Global Money Transfers",
+        "text": "Send funds to your home country quickly, with the added benefit of your first transfer being free of charge."
+      },
+      {
+        "title": "Mobile Top-ups",
+        "text": "Instantly recharge local and international mobile numbers, with support covering more than 130 countries."
+      },
+      {
+        "title": "Salary Alerts",
+        "text": "Receive automatic SMS notifications whenever your salary is deposited or when you complete a retail purchase."
+      },
+      {
+        "title": "Statement Requests",
+        "text": "Easily request digital copies of your transaction statements to be sent directly to your email."
+      },
+      {
+        "title": "Salary Advance",
+        "text": "UAE residents with a valid Emirates ID can apply for a salary advance, which is repaid from upcoming earnings for a fixed 5% fee."
+      }
+    ],
+    "benefits": [
+      "Manage your daily finances entirely from your smartphone.",
+      "Send money internationally with a fee-free first transfer.",
+      "Top up mobile phones for yourself or family in over 130 countries.",
+      "Stay informed with real-time alerts for all account activity.",
+      "Simple access to financial history through emailed statements."
+    ],
+    "useCases": [
+      {
+        "title": "Tracking Salary Payments",
+        "text": "Use the app to verify immediately that your employer has deposited your salary and to monitor your subsequent spending."
+      },
+      {
+        "title": "Supporting Family Abroad",
+        "text": "Quickly transfer money to your home country without having to visit a physical branch or exchange center."
+      },
+      {
+        "title": "Managing Mobile Credit",
+        "text": "Keep your phone and the phones of family members abroad active by recharging balance instantly within the app."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface.",
+      "Fast and secure transaction processing.",
+      "Useful features for both local and international users.",
+      "Provides real-time notifications for account security."
+    ],
+    "cons": [
+      "Only available to existing C3Pay cardholders.",
+      "Salary advance features are restricted to certain UAE residents.",
+      "Contains advertisements within the application."
+    ],
+    "whatsNew": "The latest update introduces a fresh, polished design alongside performance improvements for a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is the C3Pay app free to use?",
+        "a": "Yes, the C3Pay app is free to download and use for cardholders."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "C3Pay is a legitimate financial tool developed by Edenred UAE, offering a secure environment for your banking needs."
+      },
+      {
+        "q": "Who can use this app?",
+        "a": "This application is intended exclusively for holders of a C3Pay card."
+      },
+      {
+        "q": "Are there in-app purchases?",
+        "a": "No, the app does not contain in-app purchases."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "13.0.16",
+    "writtenAt": "2026-12-11T18:09:03.732Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:36:31.967Z"
+  "fetchedAt": "2026-12-11T16:35:00.043Z"
 }

@@ -48,8 +48,98 @@
   ],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Soliq APK: Official Tax Services App for Android",
+    "metaDescription": "Download the official Soliq APK to manage your tax obligations, check your STIR, and access electronic services directly from your Android device.",
+    "intro": [
+      "Soliq is the official mobile application developed by the Scientific Information Center of New Technologies. It serves as a comprehensive digital platform designed for both individual taxpayers and entrepreneurs to manage their tax-related activities conveniently from their smartphones.",
+      "The app simplifies tax management by moving administrative services into a digital space. With over 10 million installs and a solid user rating, it is a reliable tool for anyone looking to stay up-to-date with tax legislation and handle financial requirements efficiently without visiting a tax office."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Personal Tax Account",
+        "text": "Access your dedicated taxpayer profile to view your data and manage your financial records securely."
+      },
+      {
+        "title": "Payment Management",
+        "text": "Easily view your accrued taxes, track your payment history, and pay mandatory fees directly through the app."
+      },
+      {
+        "title": "Account Statements",
+        "text": "Generate and review official statements from your personal account cards whenever you need them."
+      },
+      {
+        "title": "Tax Legislation Updates",
+        "text": "Stay informed with the latest news on tax regulations, official policies, and answers to common tax questions."
+      },
+      {
+        "title": "Electronic Services",
+        "text": "Utilize a growing list of digital features, including applying for tax benefits and checking your credit history."
+      },
+      {
+        "title": "STIR Verification",
+        "text": "Quickly identify your STIR and check for any outstanding tax arrears to ensure your records remain clear."
+      }
+    ],
+    "benefits": [
+      "Access essential tax services anytime, anywhere.",
+      "Monitor your tax debt in real-time.",
+      "Receive instant updates on changes to tax laws.",
+      "Submit electronic applications for tax benefits easily.",
+      "Keep your financial records organized in one place."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Tax Status",
+        "text": "Entrepreneurs can quickly check their STIR and see if there are any unpaid taxes or arrears on their account."
+      },
+      {
+        "title": "Managing Insurance",
+        "text": "Users can access the insurance section, which now includes options for travelers heading abroad."
+      },
+      {
+        "title": "Requesting Benefits",
+        "text": "Taxpayers can use the new tax benefit service to submit electronic requests for relief directly to the authorities."
+      }
+    ],
+    "pros": [
+      "No ads or in-app purchase requirements.",
+      "Comprehensive source for official tax news.",
+      "Streamlined interface for tracking financial obligations.",
+      "Frequent updates improve stability and functionality."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to function.",
+      "The interface is tailored specifically for tax administration tasks."
+    ],
+    "whatsNew": "The latest version adds sections for international travel insurance and tax benefit applications, along with general stability improvements.",
+    "faqs": [
+      {
+        "q": "Is the Soliq app free to use?",
+        "a": "Yes, Soliq is a completely free application with no in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, Soliq is the official tax application developed by government-affiliated technology centers and is safe to install."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or higher to run correctly."
+      },
+      {
+        "q": "Does this app work on tablets?",
+        "a": "Yes, the latest update includes specific support for screens 600 pixels or wider, making it compatible with larger devices."
+      },
+      {
+        "q": "Can I check my credit history here?",
+        "a": "Yes, the application now includes a credit history service with a public offer for users."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.36",
+    "writtenAt": "2026-12-11T17:36:01.698Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:47:25.232Z"

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/ZyEb3My3GyI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 132956,
+  "ratings": 133010,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.17.0",
+  "version": "1.17.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 6, 2023",
   "updated": "2026-12-09",
-  "recentChanges": "- Paris Tutorial: Start your flying adventure in the City of Light! Learn the basics, upgrade your plane, and unlock powered flight! 🗼✈️\n- Flight Rewards: More ways to multiply your flight earnings and grab extra rewards! 🎁\n- Economy Improvements: A smoother progression experience with more flexibility in how you earn and upgrade! 💰",
+  "recentChanges": "- Bug Fixes: Squashed some bugs for smoother flights! 🐛✈️",
   "playUrl": "https://play.google.com/store/apps/details?id=com.WalkTalk.FlightMaster&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.17.1",
+      "date": "2026-12-09",
+      "changes": "- Bug Fixes: Squashed some bugs for smoother flights! 🐛✈️"
+    },
     {
       "version": "1.17.0",
       "date": "2026-12-03",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:28:31.419Z"
+  "fetchedAt": "2026-12-11T16:28:17.480Z"
 }

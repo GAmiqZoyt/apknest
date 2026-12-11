@@ -26,20 +26,25 @@
   ],
   "video": "https://www.youtube.com/embed/kHdnrPLv6xA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 17189,
+  "ratings": 17193,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "7.6.3",
+  "version": "7.6.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 4, 2017",
-  "updated": "2026-12-02",
-  "recentChanges": "7.6.3:\n- Added the Fluent theme. Removed Quadro from the built-in themes\n- App and shortcut buttons support app colors, pastels, color markers, or no color\n- Today highlights key notifications in the briefing and lists others when expanded\n- Text selection actions now appear in the editor’s dialog header\n- Fixed stale notification badges and duplicate entries in Connected Devices\n- Fixed calculator freezes on complex expressions",
+  "updated": "2026-12-09",
+  "recentChanges": "7.6.4:\n- Android widgets now follow the launcher&#39;s light or dark theme\n- The AI assistant can use the full weather forecast to tell you when rain is expected and how much may fall\n- Updated DuckDuckGo bang suggestions for site-specific searches\n- Improved responsiveness when loading the calendar agenda and opening the expense editor\n- Fixed a freeze that could occur when pausing the Focus timer\n- Blocked two incompatible HONOR Gallery widgets that could crash the launcher",
   "playUrl": "https://play.google.com/store/apps/details?id=ru.execbit.aiolauncher&hl=en&gl=us",
   "privacyPolicy": "https://aiolauncher.app/privacy.html",
   "versionHistory": [
+    {
+      "version": "7.6.4",
+      "date": "2026-12-09",
+      "changes": "7.6.4:\n- Android widgets now follow the launcher&#39;s light or dark theme\n- The AI assistant can use the full weather forecast to tell you when rain is expected and how much may fall\n- Updated DuckDuckGo bang suggestions for site-specific searches\n- Improved responsiveness when loading the calendar agenda and opening the expense editor\n- Fixed a freeze that could occur when pausing the Focus timer\n- Blocked two incompatible HONOR Gallery widgets that could crash the launcher"
+    },
     {
       "version": "7.6.3",
       "date": "2026-12-02",
@@ -56,5 +61,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:30:10.220Z"
+  "fetchedAt": "2026-12-11T16:29:22.352Z"
 }

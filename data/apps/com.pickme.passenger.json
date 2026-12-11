@@ -44,8 +44,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PickMe (Sri Lanka) APK for Ride-Hailing and Delivery",
+    "metaDescription": "Download the official PickMe APK. Manage your travel, food orders, and logistics needs across Sri Lanka with this all-in-one local transportation app.",
+    "intro": [
+      "PickMe is a comprehensive mobile platform designed to simplify daily transportation, food ordering, and logistics for residents and visitors across Sri Lanka. Developed by Digital Mobility Solutions Lanka, it serves as a central hub for various mobility services directly from your Android device.",
+      "The app distinguishes itself by acting as a versatile, multi-purpose tool that handles everything from hailing a local three-wheeler to scheduling heavy-duty truck transport. With millions of installations, it has become a staple for commuters and those seeking efficient delivery solutions within the region."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Ride-Hailing Options",
+        "text": "Choose from a diverse fleet including bikes, three-wheelers, mini-cars, sedans, and vans to suit your specific travel needs."
+      },
+      {
+        "title": "Real-Time Tracking",
+        "text": "Monitor your driver or delivery vehicle live on a map with clear details regarding the driver's identity and vehicle information."
+      },
+      {
+        "title": "Food Delivery",
+        "text": "Browse a wide selection of local restaurants and have your favorite meals brought directly to your location."
+      },
+      {
+        "title": "Logistics and Trucks",
+        "text": "Book transport vehicles specifically for moving goods, with the ability to track the progress of your items during transit."
+      },
+      {
+        "title": "Flash Delivery",
+        "text": "Use the Flash service to send and receive packages reliably and quickly between locations."
+      },
+      {
+        "title": "Advanced Scheduling",
+        "text": "Plan your travel in advance or book vehicles for the entire day, which is particularly useful for airport transfers."
+      }
+    ],
+    "benefits": [
+      "Get instant fare estimates before confirming your ride.",
+      "Share your journey details and ETA with friends or family for added safety.",
+      "Select between multiple payment options including cash or cashless methods.",
+      "Enjoy a consolidated platform that reduces the need for multiple service apps.",
+      "Benefit from consistent updates and bug fixes for a smoother user experience."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Book a quick three-wheeler or car for your morning commute to work or university."
+      },
+      {
+        "title": "Relocation and Moving",
+        "text": "Hire a truck through the app to transport furniture or bulk items without needing to own a large vehicle."
+      },
+      {
+        "title": "Package Delivery",
+        "text": "Use the Flash feature to send documents or gifts to friends across the city securely."
+      }
+    ],
+    "pros": [
+      "Covers multiple essential daily services in one app",
+      "Provides transparent fare estimates before booking",
+      "Easy to use interface with real-time location tracking",
+      "Flexible options for both passengers and cargo"
+    ],
+    "cons": [
+      "Requires a stable internet connection and location services to function",
+      "Service availability depends on your current geographic location in Sri Lanka"
+    ],
+    "whatsNew": "The latest update introduces a refreshed PickMe Cash wallet, improved UI, better support for location links, and various bug fixes for increased reliability.",
+    "faqs": [
+      {
+        "q": "Is the PickMe app free to download?",
+        "a": "Yes, PickMe is a free application to download and install on your Android device."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "PickMe is the official app from Digital Mobility Solutions Lanka and provides secure features like driver tracking and journey sharing."
+      },
+      {
+        "q": "What are the minimum requirements?",
+        "a": "The app requires Android 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Does this app have in-app purchases?",
+        "a": "No, there are no in-app purchases within the application."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain third-party advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile phones and tablets, and is not designed for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.110.1-LkPrd",
+    "writtenAt": "2026-12-11T17:40:29.945Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:16.523Z"

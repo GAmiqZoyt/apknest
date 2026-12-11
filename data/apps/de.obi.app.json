@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "heyOBI: DIY-Projekte mit OBI APK Download",
+    "metaDescription": "Download the original heyOBI app for DIY projects. Manage your shopping, get expert advice, and save money with digital coupons and store tools.",
+    "intro": [
+      "heyOBI: DIY-Projekte mit OBI is a comprehensive digital tool designed for DIY enthusiasts, homeowners, and garden lovers. It serves as an all-in-one assistant for planning projects, managing home renovations, and streamlining the shopping experience at OBI stores.",
+      "The app distinguishes itself by acting as both a shopping companion and a knowledge hub. By integrating store inventory checks, professional planning services, and a digital loyalty card, it helps users organize their tasks from the initial creative concept to the final installation."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Integrated Shopping",
+        "text": "Browse the catalog and order products directly through the app or reserve items for local store pickup."
+      },
+      {
+        "title": "Expert Consultation",
+        "text": "Book appointments for specialized assistance with kitchen, bathroom, or garden planning directly at your preferred store."
+      },
+      {
+        "title": "Smart Store Navigator",
+        "text": "Locate items within your local OBI store easily and check product availability before you head out."
+      },
+      {
+        "title": "Product Scanning",
+        "text": "Use the built-in scanner to instantly view product details, pricing, and specifications while browsing the aisles."
+      },
+      {
+        "title": "Digital Loyalty Program",
+        "text": "Access the heyOBI customer card to receive instant discounts and view special prices reserved for members."
+      },
+      {
+        "title": "Digital Receipt Storage",
+        "text": "Keep all your purchase history in one place, making it easy to manage warranty claims and repeat orders."
+      }
+    ],
+    "benefits": [
+      "Save money on every purchase with an instant 1% discount.",
+      "Access exclusive member-only pricing on popular DIY products.",
+      "Get personalized coupons tailored to your specific interests.",
+      "Avoid losing paper receipts with organized digital records.",
+      "Access professional tips and project instructions via the OBI magazine."
+    ],
+    "useCases": [
+      {
+        "title": "Home Renovation Planning",
+        "text": "Schedule a professional consultation in the app to design your new bathroom or kitchen with expert guidance."
+      },
+      {
+        "title": "Efficient In-Store Shopping",
+        "text": "Scan items as you walk through the store to read product details and ensure you have everything needed for your project."
+      },
+      {
+        "title": "Project Budgeting",
+        "text": "Use your digital loyalty card to track purchases and ensure you benefit from exclusive discounts on your renovation materials."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Includes useful tools like product scanners and store navigators.",
+      "Offers direct access to expert advice for complex projects.",
+      "Clean interface that makes managing digital receipts simple."
+    ],
+    "cons": [
+      "Requires a constant internet connection for real-time inventory checks.",
+      "Some features like store appointments are dependent on your local store's availability.",
+      "Requires Android 7.0 or higher to function."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the heyOBI app free?",
+        "a": "Yes, the app is free to download and use, and it does not contain any in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is the official app from OBI Home and Garden GmbH, providing a secure way to manage your DIY projects and loyalty benefits."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the heyOBI app does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile devices running Android 7.0 or higher and is not designed for Android TV interfaces."
+      },
+      {
+        "q": "Does this app work with Huawei devices?",
+        "a": "As long as your device runs on Android 7.0 or higher, the app can be installed, though full functionality depends on the specific device's Google services support."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.11.10",
+    "writtenAt": "2026-12-11T18:09:27.103Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:38:59.288Z"

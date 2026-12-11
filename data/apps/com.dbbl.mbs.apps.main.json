@@ -47,8 +47,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Rocket APK for Android - Dutch-Bangla Bank App",
+    "metaDescription": "Manage your finances with the official Rocket app by Dutch-Bangla Bank. Secure, easy mobile banking for transfers, bill payments, and account inquiries.",
+    "intro": [
+      "Rocket is the official mobile banking application developed by Dutch-Bangla Bank. It is designed for customers, agents, and merchants who want a convenient way to manage their money directly from their Android smartphones.",
+      "The platform is accessible to anyone with a mobile number from any telecom operator. It offers a user-friendly interface available in both Bangla and English, making it a versatile tool for daily financial management."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Easily register for a new account and monitor your status through balance, account, and statement inquiries."
+      },
+      {
+        "title": "Fund Transfers",
+        "text": "Send money to other Rocket accounts, your linked bank accounts, or even Dutch-Bangla Bank debit cards."
+      },
+      {
+        "title": "Bill and Merchant Payments",
+        "text": "Pay your utility bills or complete purchases at participating merchants directly through the app."
+      },
+      {
+        "title": "Cash Transactions",
+        "text": "Perform cash-in and cash-out operations efficiently to manage your physical and digital funds."
+      },
+      {
+        "title": "Mobile Top-up",
+        "text": "Quickly recharge your mobile balance whenever you need it."
+      },
+      {
+        "title": "Location Services",
+        "text": "Use the integrated map features to locate the nearest bank branches, ATMs, agents, or merchants."
+      }
+    ],
+    "benefits": [
+      "Manage your finances from anywhere at any time.",
+      "Compatible with all major mobile network operators.",
+      "Available in both English and Bangla languages.",
+      "Comprehensive access to transaction history and balances.",
+      "Streamlined navigation for quick payments and transfers."
+    ],
+    "useCases": [
+      {
+        "title": "Personal Banking",
+        "text": "Keep track of your personal spending and check your account balance before making a purchase."
+      },
+      {
+        "title": "Utility Payments",
+        "text": "Pay monthly household bills instantly without waiting in lines at a physical branch."
+      },
+      {
+        "title": "Quick Transfers",
+        "text": "Send funds to friends, family, or business partners directly to their Rocket accounts."
+      }
+    ],
+    "pros": [
+      "Entirely free to use without in-app purchases.",
+      "No advertisements to clutter your banking experience.",
+      "Supports a wide range of essential financial tasks.",
+      "User-friendly interface for all age groups."
+    ],
+    "cons": [
+      "Requires an active internet connection to function.",
+      "Requires Android 5.1 or newer.",
+      "Geographically limited to regions served by Dutch-Bangla Bank."
+    ],
+    "whatsNew": "The latest update adds support for person-to-person transactions using the Bangla QR code and includes minor bug fixes.",
+    "faqs": [
+      {
+        "q": "Is the Rocket app free to use?",
+        "a": "Yes, Rocket is a completely free application with no in-app purchases."
+      },
+      {
+        "q": "Are there any advertisements in the app?",
+        "a": "No, this app does not contain any advertisements."
+      },
+      {
+        "q": "Is it safe to use for banking?",
+        "a": "The app is the official product of Dutch-Bangla Bank, providing a secure environment for your banking transactions."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The application is designed specifically for mobile smartphones and is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "Can I use this on a Huawei device?",
+        "a": "Yes, as long as your Huawei device runs Android 5.1 or higher, you should be able to install and use the app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.1.9",
+    "writtenAt": "2026-12-11T17:33:24.373Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:35:37.107Z"

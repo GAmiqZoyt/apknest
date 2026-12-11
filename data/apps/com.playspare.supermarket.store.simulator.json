@@ -25,11 +25,11 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 643792,
+  "ratings": 644361,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.3.1",
-  "androidVersion": "7.1",
+  "version": "2.5.0",
+  "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.playspare.supermarket.store.simulator&hl=en&gl=us",
   "privacyPolicy": "https://gamedistrict.io/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.5.0",
+      "date": "2026-12-08",
+      "changes": ""
+    },
     {
       "version": "2.3.1",
       "date": "2026-12-08",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:40:52.742Z"
+  "fetchedAt": "2026-12-11T16:41:06.968Z"
 }

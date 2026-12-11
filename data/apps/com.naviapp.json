@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/embed/tNIEMUh-KtY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 7678339,
+  "ratings": 7691286,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.31.4",
+  "version": "7.31.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 17, 2021",
-  "updated": "2026-12-10",
-  "recentChanges": "Mutual Fund payments now support a UPI ID option, and we have improved Motor Insurance purchase. We have also made payments and bill payments more reliable and improved app stability and speed.",
+  "updated": "2026-12-11",
+  "recentChanges": "A Data Plan Widget is now available on the Post Payment Screen, and we have added Smart Notes Suggestions. Payments are more dependable, and we have improved app stability and speed.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.naviapp&hl=en&gl=us",
   "privacyPolicy": "https://navi.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.31.5",
+      "date": "2026-12-11",
+      "changes": "A Data Plan Widget is now available on the Post Payment Screen, and we have added Smart Notes Suggestions. Payments are more dependable, and we have improved app stability and speed."
+    },
     {
       "version": "7.31.4",
       "date": "2026-12-10",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:32:12.366Z"
+  "fetchedAt": "2026-12-11T16:30:26.011Z"
 }

@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Sanad APK for Android - Official Jordan eGov App",
+    "metaDescription": "Download the Sanad APK to access Jordanian digital government services, manage official documents, pay bills, and sign files securely.",
+    "intro": [
+      "Sanad is the official Android application developed by the Jordan eGov Program to provide users with a centralized portal for Jordanian government services. It allows citizens and residents to establish and manage a secure digital identity right from their smartphones.",
+      "The platform simplifies everyday administrative tasks by bringing official paperwork, document signing, personal records, and bill payments into one accessible hub. It focuses on high privacy and safety standards so users can handle government matters efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Identity Activation",
+        "text": "Set up and manage a verified digital identity to unlock access to official online portals and public features."
+      },
+      {
+        "title": "Digital Document Access",
+        "text": "View and store government-issued documents securely on your mobile device for easy reference."
+      },
+      {
+        "title": "Government Service Applications",
+        "text": "Apply for various public services and keep track of your ongoing service requests within the app."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Pay official government bills and related administrative fees directly through the mobile platform."
+      },
+      {
+        "title": "Electronic Signatures",
+        "text": "Digitally sign official documents and forms without needing physical paper copies."
+      },
+      {
+        "title": "Personal Record Review",
+        "text": "Check your registered government records and stay updated on your personal administrative profile."
+      }
+    ],
+    "benefits": [
+      "Saves time by letting you handle official administrative tasks from home.",
+      "Keeps your government-issued digital documents organized in one place.",
+      "Built with high security and privacy standards to protect your data.",
+      "Completely free to use with zero advertisements or hidden costs.",
+      "Allows seamless document signing and bill payments on mobile."
+    ],
+    "useCases": [
+      {
+        "title": "Accessing Official Identification",
+        "text": "Open the app to present verified digital identity documents when official record checks are needed."
+      },
+      {
+        "title": "Paying Administrative Fees",
+        "text": "Settle public service bills and government payments online without waiting in physical queues."
+      },
+      {
+        "title": "Signing Official Paperwork",
+        "text": "Apply digital signatures to government applications and official documents remotely."
+      }
+    ],
+    "pros": [
+      "Official application managed directly by the Jordan eGov Program.",
+      "Entirely free with no in-app purchases or ad banners.",
+      "Strong focus on personal data privacy and security.",
+      "Consolidates many public services into a single tool."
+    ],
+    "cons": [
+      "Requires an Android device running version 7.0 or higher.",
+      "Designed specifically for services related to the Jordanian government."
+    ],
+    "whatsNew": "Version 7.3.8 enhances feature coverage in the My Current Applications section, updates financial services for the Jordanian Armed Forces Department, and includes general bug fixes.",
+    "faqs": [
+      {
+        "q": "Is the Sanad app free to download and use?",
+        "a": "Yes, Sanad is 100% free to install and use. It contains no in-app purchases and no advertisements."
+      },
+      {
+        "q": "Who is the developer of Sanad?",
+        "a": "Sanad is developed and maintained by the Jordan eGov Program as the official government services portal."
+      },
+      {
+        "q": "What Android version do I need to run Sanad?",
+        "a": "Your mobile device must be running Android 7.0 or a newer version to install and run the app."
+      },
+      {
+        "q": "Is my personal information safe on Sanad?",
+        "a": "Yes, Sanad is designed following strict security and data privacy standards to protect your private records and credentials."
+      },
+      {
+        "q": "Can I sign government documents using this app?",
+        "a": "Yes, once you activate your digital identity in the app, you can use the built-in digital signature feature for official paperwork."
+      },
+      {
+        "q": "Does Sanad display any ads?",
+        "a": "No, the application is completely ad-free."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "7.3.8",
+    "writtenAt": "2026-12-11T18:29:55.707Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:40:43.801Z"

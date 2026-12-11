@@ -24,7 +24,7 @@
   ],
   "video": "https://www.youtube.com/embed/lr_mOp8lfyE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 11179743,
+  "ratings": 11185226,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.155.1",
@@ -33,7 +33,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "May 7, 2019",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "recentChanges": "Fast access, secure as always 🚀\n\nUse your fingerprint or face to log in instantly.\nBugs fixed, performance improved.\n\nUpdate your DANA now!",
   "playUrl": "https://play.google.com/store/apps/details?id=id.dana&hl=en&gl=us",
   "privacyPolicy": "https://m.dana.id/m/standalone/policy",
@@ -54,7 +54,16 @@
       "changes": "Fast access, secure as always 🚀\n\nUse your fingerprint or face to log in instantly.\nBugs fixed, performance improved.\n\nUpdate your DANA now!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.lazada.android",
+    "com.grab.merchant",
+    "com.sunfish.mobile",
+    "com.tvtwo.highest.paying.cash.app.make.money.surveys.rewards.free.income",
+    "jp.moneyexpress.dcom",
+    "com.grabtaxi.driver2",
+    "com.sc.lazada",
+    "com.shutterstock.contributor"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/dana-indonesia-digital-wallet/id.dana",
     "checkedAt": "2026-12-10T15:34:47.677Z"
@@ -155,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:34:46.766Z"
+  "fetchedAt": "2026-12-11T16:31:56.431Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 112525,
+  "ratings": 113031,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.14.11",
+  "version": "3.14.12",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 11, 2024",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "recentChanges": "Can you checkmate Air?\nAir introduces a chess course to improve your gameplay with every move. Learn chess, master every move, and compete with Air to test your skills.\nKeep learning Spanish, Japanese, Portuguese, French, and 80+ courses on Airlearn.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.unacademy.antonio&hl=en&gl=us",
   "privacyPolicy": "https://unacademy.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.14.12",
+      "date": "2026-12-11",
+      "changes": "Can you checkmate Air?\nAir introduces a chess course to improve your gameplay with every move. Learn chess, master every move, and compete with Air to test your skills.\nKeep learning Spanish, Japanese, Portuguese, French, and 80+ courses on Airlearn."
+    },
     {
       "version": "3.14.11",
       "date": "2026-12-08",
@@ -48,9 +53,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Airlearn APK for Android | Free Language Learning",
+    "metaDescription": "Learn over 80 languages with Airlearn. Master grammar, vocabulary, and culture through practical, bite-sized lessons. Download the original app today.",
+    "intro": [
+      "Airlearn is a comprehensive education app designed to help users master over 80 different languages. Whether you are a beginner starting from scratch or looking to polish your skills, this platform offers structured courses in languages like Spanish, French, Japanese, Korean, and many others, all taught through your native tongue.",
+      "What sets Airlearn apart is its focus on genuine understanding rather than simple memorization. The app provides cultural context alongside grammar and vocabulary, ensuring you learn how a language is used in real life. With a clean, minimalist interface and progress tracking, it makes daily study sessions simple and effective."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Extensive Course Catalog",
+        "text": "Access over 80 language courses including popular choices like English, Hindi, Italian, and Chinese."
+      },
+      {
+        "title": "Bite-Sized Lessons",
+        "text": "Each module is broken down into clear, concise slides that cover essential grammar and vocabulary."
+      },
+      {
+        "title": "Spaced Repetition",
+        "text": "The app uses smart revision techniques to help move new words and concepts into your long-term memory."
+      },
+      {
+        "title": "Progress Tracking",
+        "text": "Stay motivated by setting daily goals and monitoring your streaks, achievements, and level progress."
+      },
+      {
+        "title": "Weekly Leagues",
+        "text": "Compete with other learners by earning XP in your lessons to climb the global leaderboard."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "Course instructions are available in over 16 languages, ensuring you learn in the language you already know best."
+      }
+    ],
+    "benefits": [
+      "Learn at your own pace during commutes or breaks.",
+      "Gain deep cultural insights alongside language skills.",
+      "Build confidence with practical dialogue practice.",
+      "Stay consistent with daily streaks and goal tracking.",
+      "Master multiple languages within a single, unified interface."
+    ],
+    "useCases": [
+      {
+        "title": "Travel Preparation",
+        "text": "Learn essential phrases and local customs before your next trip to ensure you can communicate effectively."
+      },
+      {
+        "title": "Career Development",
+        "text": "Improve your language fluency to boost your resume and open up new professional opportunities worldwide."
+      },
+      {
+        "title": "Academic Support",
+        "text": "Students can use the app to supplement their school language studies with focused grammar and vocabulary drills."
+      }
+    ],
+    "pros": [
+      "Supports a wide variety of native languages for learners.",
+      "Clean, ad-free design helps you focus on your lessons.",
+      "Includes helpful cultural context for every language.",
+      "Short lessons fit easily into a busy daily schedule."
+    ],
+    "cons": [
+      "Requires Android 11 or higher to function.",
+      "Certain advanced content may require in-app purchases."
+    ],
+    "whatsNew": "The latest version now includes a chess course, allowing users to learn chess tactics and improve their gameplay directly within the app.",
+    "faqs": [
+      {
+        "q": "Is Airlearn free to use?",
+        "a": "Yes, you can start learning with Airlearn for free."
+      },
+      {
+        "q": "Is the app safe to download?",
+        "a": "Yes, Airlearn is an original app provided by Airlearn Tech and is safe for your device."
+      },
+      {
+        "q": "What languages can I learn?",
+        "a": "You can learn over 80 languages, including Spanish, French, Japanese, Korean, German, Chinese, Russian, Italian, and many more."
+      },
+      {
+        "q": "Can I learn if I do not speak English?",
+        "a": "Yes, Airlearn offers course materials in over 16 different languages, including Hindi, Arabic, Spanish, and more."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the Airlearn experience is free from advertisements."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "The app requires Android 11 or higher to run."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.14.12",
+    "writtenAt": "2026-12-11T18:17:15.412Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:08:31.006Z"
+  "fetchedAt": "2026-12-11T16:45:09.894Z"
 }

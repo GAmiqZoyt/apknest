@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/qVZlqbhNh6c?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 354107,
+  "ratings": 355058,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.5.1",
+  "version": "1.6.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 28, 2024",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "recentChanges": "Patched some things. Broke others. (On purpose.)",
   "playUrl": "https://play.google.com/store/apps/details?id=com.unept.leveldevil&hl=en&gl=us",
   "privacyPolicy": "https://webventures.vc/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.6.0",
+      "date": "2026-12-11",
+      "changes": "Patched some things. Broke others. (On purpose.)"
+    },
     {
       "version": "1.5.1",
       "date": "2026-11-24",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:29:24.459Z"
+  "fetchedAt": "2026-12-11T16:28:54.727Z"
 }

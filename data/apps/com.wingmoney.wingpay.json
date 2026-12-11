@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Wing Bank APK - Download for Android",
+    "metaDescription": "Download the official Wing Bank app to manage your finances, pay bills, and send money across Cambodia and internationally from your phone.",
+    "intro": [
+      "Wing Bank is a mobile financial platform designed to act as your digital wallet for all your daily banking needs. Whether you are in Cambodia or abroad, this app allows you to manage your money, pay bills, and perform transactions directly from your smartphone.",
+      "The app simplifies banking by removing the need for physical branch visits or long lines. It offers a convenient, digital-first experience that covers everything from personal money transfers to business payroll solutions, all within a single interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Money Transfers",
+        "text": "Send and receive funds locally via Wing-to-Wing or to non-Wing users, and manage international remittances through partnerships with Western Union and MoneyGram."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Pay your water, electricity, internet, and insurance bills directly through the app at any time, saving you a trip to a payment center."
+      },
+      {
+        "title": "Mobile Top-up",
+        "text": "Easily top up your phone or buy mobile credits for friends and family using a variety of supported network providers."
+      },
+      {
+        "title": "WingPay QR",
+        "text": "Make cashless payments at partner merchant locations by scanning a QR code, eliminating the need to carry physical cash."
+      },
+      {
+        "title": "Virtual Mastercard",
+        "text": "Shop online safely and securely with a virtual Mastercard that is accepted by many local and international brands."
+      },
+      {
+        "title": "Business Solutions",
+        "text": "Manage business payroll, settlements, and fund disbursements efficiently through specialized modules like WingSME and WingBiz+."
+      }
+    ],
+    "benefits": [
+      "Complete your daily transactions entirely without physical cash.",
+      "Monitor your account history and activity in real-time.",
+      "Access banking services 24/7 from the comfort of your home.",
+      "Avoid the stress of waiting in long bank queues.",
+      "Support for both individual and business financial needs."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Use the WingPay QR scanner at participating stores to pay for items without needing your wallet."
+      },
+      {
+        "title": "Sending Support",
+        "text": "Instantly send money to family members or friends, whether they have a Wing account or need to receive it via other methods."
+      },
+      {
+        "title": "Business Payroll",
+        "text": "Employers can use the app to disburse salaries accurately and on time, while employees can withdraw their pay whenever needed."
+      }
+    ],
+    "pros": [
+      "User-friendly interface for quick navigation",
+      "Extensive support for local and international transfers",
+      "No maintenance fees for certain business features",
+      "Secure way to handle daily payments"
+    ],
+    "cons": [
+      "Requires a stable internet connection for transactions",
+      "Features are primarily focused on the Cambodian market"
+    ],
+    "whatsNew": "The latest version introduces Quick Action buttons on account screens for faster payments and transfers, along with general performance improvements.",
+    "faqs": [
+      {
+        "q": "Is the Wing Bank app free to use?",
+        "a": "Yes, the app is free to download and install on your Android device."
+      },
+      {
+        "q": "Is it safe to use Wing Bank for my finances?",
+        "a": "The app is designed for secure, cashless transactions to ensure your money remains protected."
+      },
+      {
+        "q": "What are the Android requirements?",
+        "a": "The app requires a device running Android 7.0 or higher."
+      },
+      {
+        "q": "Can I use the app for international transfers?",
+        "a": "Yes, it supports international remittances through global partners like Western Union and MoneyGram."
+      },
+      {
+        "q": "Does the app contain ads or in-app purchases?",
+        "a": "No, the app does not contain ads or any in-app purchase requirements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.8.1",
+    "writtenAt": "2026-12-11T18:11:27.640Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:05:06.618Z"

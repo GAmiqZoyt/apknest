@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 3616,
+  "ratings": 3654,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 20, 2026",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tm.live.soccer.scores&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/livescore-ai-privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-02",
@@ -44,11 +49,14 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/football-live-scores-ai-stats/com.tm.live.soccer.scores",
+    "checkedAt": "2026-12-11T16:36:44.199Z"
+  },
   "region": "",
   "content": null,
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:04:53.308Z"
+  "fetchedAt": "2026-12-11T16:36:43.884Z"
 }

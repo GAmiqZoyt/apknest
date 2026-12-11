@@ -28,17 +28,22 @@
   "ratings": 8312,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.5.79",
+  "version": "3.5.81",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 18, 2013",
   "updated": "2026-12-09",
-  "recentChanges": "Video playback bug fixes",
+  "recentChanges": "Add smart cover and custom zoom options",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mb.android&hl=en&gl=us",
   "privacyPolicy": "https://emby.media/privacy",
   "versionHistory": [
+    {
+      "version": "3.5.81",
+      "date": "2026-12-09",
+      "changes": "Add smart cover and custom zoom options"
+    },
     {
       "version": "3.5.79",
       "date": "2026-11-25",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:26:32.926Z"
+  "fetchedAt": "2026-12-11T16:26:52.089Z"
 }
