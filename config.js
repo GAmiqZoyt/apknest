@@ -45,13 +45,13 @@ export default {
   subcategoryMinApps: 3,
 
   // Max apps fetched per category source per run (Play allows up to ~200)
-  perSource: 50,
+  perSource: 30,
 
   // APKPure link checks per run (new apps first; each link re-checked every 90 days)
   mirrorCheckPerRun: 200,
 
   // Existing apps re-checked per run for new versions (oldest-checked first)
-  recheckPerRun: 250,
+  recheckPerRun: 150,
   featured: {
     title: '🎮 Our games',
     subtitle: 'Made by the ApkNest — free on Google Play',
@@ -89,7 +89,7 @@ export default {
     // (rotates through your catalogue, most popular first)
     similarFrom: 25,
     // Cap on brand-new apps added per run from discovery
-    maxNewPerRun: 150,
+    maxNewPerRun: 40,
     // How many keywords from the pool below to search per run (rotates daily)
     termsPerRun: 8,
     // Keyword pool → category. Add as many as you like.
