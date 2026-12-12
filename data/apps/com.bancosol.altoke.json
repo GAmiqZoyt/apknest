@@ -45,8 +45,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Altoke APK: Digital Finance App by BancoSol",
+    "metaDescription": "Download the official Altoke APK for secure mobile payments, QR collections, and commission-free withdrawals from BancoSol Bolivia.",
+    "intro": [
+      "Altoke is a mobile financial application developed by BancoSol Bolivia designed to simplify your daily banking needs. It offers a fully digital account experience for individuals, allowing you to manage payments, collections, and withdrawals directly from your smartphone.",
+      "This app stands out by removing common banking barriers, such as maintenance fees or minimum opening amounts. It provides a secure platform to handle your finances in Bolivianos with the flexibility of QR-based transactions and cardless cash access."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Account Access",
+        "text": "Open and manage a fully digital account without needing a minimum opening deposit."
+      },
+      {
+        "title": "QR Payment System",
+        "text": "Make and receive payments easily using QR codes, even in situations where you do not have internet access."
+      },
+      {
+        "title": "Cardless Cash Withdrawals",
+        "text": "Withdraw money without a physical card at various ATMs, BancoSol branches, and authorized agents."
+      },
+      {
+        "title": "Financial Tracking",
+        "text": "Keep an eye on your finances with an integrated report showing your income and expenses."
+      },
+      {
+        "title": "Unlimited Transactions",
+        "text": "Enjoy the freedom of making unlimited transfers and withdrawals without worrying about hidden commission fees."
+      }
+    ],
+    "benefits": [
+      "No monthly maintenance costs applied to your account.",
+      "Completely free to register and use.",
+      "Flexible access to cash without requiring a physical debit card.",
+      "Safe and reliable financial management backed by BancoSol.",
+      "Intuitive interface for quick and easy navigation."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Use the QR payment feature to pay for goods and services at local stores without carrying physical cash."
+      },
+      {
+        "title": "Sending Money",
+        "text": "Easily collect payments from friends, family, or customers directly into your Altoke account."
+      },
+      {
+        "title": "Emergency Cash",
+        "text": "Visit a BancoSol ATM to perform a cardless withdrawal if you have forgotten your wallet at home."
+      }
+    ],
+    "pros": [
+      "No maintenance fees or hidden charges",
+      "Works for QR payments without internet",
+      "Backed by an established bank",
+      "Simple, user-friendly design"
+    ],
+    "cons": [
+      "Limited to National Currency (Bs.)",
+      "Requires Android 7.0 or higher",
+      "Mainly focused on users in Bolivia"
+    ],
+    "whatsNew": "The latest updates focused on refining the user interface to make transactions even more intuitive and straightforward.",
+    "faqs": [
+      {
+        "q": "Is Altoke free to use?",
+        "a": "Yes, the app is free to download and there are no maintenance costs for the account."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Altoke is an official financial tool developed and supported by BancoSol Bolivia."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Can I use it without internet?",
+        "a": "Yes, one of the key features of Altoke is the ability to make QR payments without needing an active internet connection."
+      },
+      {
+        "q": "Is this app available for Android TV?",
+        "a": "The app is optimized for mobile devices, so it is not officially supported or intended for use on Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.15.5",
+    "writtenAt": "2026-12-12T12:46:56.534Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:47:25.114Z"

@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download SAMEDAY Romania APK - Free Android App",
+    "metaDescription": "Get the official SAMEDAY Romania Android app to easily track shipments, manage deliveries, and send packages through easybox lockers.",
+    "intro": [
+      "SAMEDAY Romania is a productivity application designed to help users easily take control of all their incoming and outgoing shipments. Developed by Delivery Solutions, this tool is created for anyone looking to simplify their daily courier interactions on an Android device.",
+      "The application stands out by bringing parcel tracking, payment options, and delivery redirection into a single easy-to-use platform. Users can handle address updates, view estimated delivery times, and even rent lockers directly from their phones."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Tracking",
+        "text": "Follow your package delivery in real time and view an interactive map to see how many stops the courier has left before reaching you."
+      },
+      {
+        "title": "Easybox Locker Management",
+        "text": "Redirect your deliveries to any of the thousands of available easyboxes or use the Rent-a-box service to rent a locker for a chosen duration."
+      },
+      {
+        "title": "Online Card Payments",
+        "text": "Pay for your refund or shipments directly inside the application using saved bank cards without needing physical cash."
+      },
+      {
+        "title": "Delivery Redirection",
+        "text": "Change your package destination to a neighbor, a different address, or a locker after the courier has picked up the shipment."
+      },
+      {
+        "title": "Send Packages Easily",
+        "text": "Generate an AWB quickly and send parcels directly through the easyway service accessible right from your mobile device."
+      },
+      {
+        "title": "Delivery Postponement",
+        "text": "Postpone your address delivery by up to five days in Bucharest or up to two days in other locations when your plans change."
+      }
+    ],
+    "benefits": [
+      "Keep all your past and active parcel statuses organized in one place.",
+      "Receive advance notifications before the courier arrives at your door.",
+      "Access your essential PIN and QR codes quickly for smooth pickups.",
+      "Share locker access easily with friends and family members.",
+      "View up to 90 days of delivery history linked to your registered phone number."
+    ],
+    "useCases": [
+      {
+        "title": "Tracking Incoming Orders",
+        "text": "Monitor when your online purchases will arrive and get a notification up to two hours before the courier reaches your address."
+      },
+      {
+        "title": "Renting a Locker",
+        "text": "Use the Rent-a-box service to secure a storage drawer at an easybox for 24, 48, or 72 hours, with the option to extend up to 28 days."
+      },
+      {
+        "title": "Changing Delivery Details",
+        "text": "Redirect a home delivery to a nearby locker or a different address on the fly if you happen to be away from home."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden in-app purchases",
+      "Contains no advertisements for a clean user experience",
+      "Allows direct card payments for convenience",
+      "Quick registration using eMAG or Google Play accounts"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to operate",
+      "Some features depend heavily on active courier and network availability in Romania"
+    ],
+    "whatsNew": "Discover Rent-a-box, the new service in the SAMEDAY app that lets you rent an easybox drawer for 24, 48, or 72 hours and easily extend the rental period.",
+    "faqs": [
+      {
+        "q": "Is the SAMEDAY app free to download?",
+        "a": "Yes, the application is completely free to install and use without any in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application contains no ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 8.0 or a newer version to run properly."
+      },
+      {
+        "q": "Can I pay for my parcels inside the application?",
+        "a": "Yes, you can pay online using saved bank cards directly in the app."
+      },
+      {
+        "q": "How can I register an account?",
+        "a": "You can sign up directly using your eMAG or Google Play account, or by using your phone number."
+      },
+      {
+        "q": "Can I extend my storage time at an easybox?",
+        "a": "Yes, you can extend the storage period for your packages, or rent a box for a chosen number of hours."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.5.0",
+    "writtenAt": "2026-12-12T11:53:27.543Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:39.089Z"

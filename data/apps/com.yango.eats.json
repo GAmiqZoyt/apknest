@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yango Food: food delivery APK for Android",
+    "metaDescription": "Download Yango Food to get meals from restaurants and groceries delivered to your door. Fast, reliable service available in Lusaka, Kitwe, and Ndola.",
+    "intro": [
+      "Yango Food is a convenient delivery application designed to bring your favorite meals and essential groceries directly to your doorstep. It is built for anyone looking to save time on cooking or grocery runs by connecting local restaurants, cafes, and markets with customers in select cities.",
+      "The platform helps you bridge the gap between hunger and a hearty meal with just a few screen taps. By using your location, the app identifies the closest available shops and eateries to ensure your items arrive promptly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Diverse Food Selection",
+        "text": "Choose from a wide variety of prepared meals, ranging from pizza and burgers to chicken dishes from popular local chains."
+      },
+      {
+        "title": "Grocery Shopping",
+        "text": "Beyond ready-made food, you can order everyday grocery supplies from local stores and markets directly through the interface."
+      },
+      {
+        "title": "Smart Filtering",
+        "text": "Narrow down your search by browsing through specific food categories, international cuisines, or nearby grocery outlets."
+      },
+      {
+        "title": "Location-Based Delivery",
+        "text": "The app detects your exact address to find the nearest partners, which helps optimize delivery speed in your area."
+      },
+      {
+        "title": "Promotional Offers",
+        "text": "New users can benefit from special introductory deals, including discounted delivery and savings on their first order."
+      }
+    ],
+    "benefits": [
+      "Save time by having meals and groceries delivered to your home.",
+      "Access a wide range of popular local restaurants in one place.",
+      "Easily manage your food shopping through a simple interface.",
+      "Benefit from quick logistics based on your local area.",
+      "Enjoy special discounts available for first-time customers."
+    ],
+    "useCases": [
+      {
+        "title": "Quick Weekday Dinners",
+        "text": "When you are too busy to cook after work, use the app to order a hot meal from a restaurant nearby."
+      },
+      {
+        "title": "Grocery Restock",
+        "text": "If you are running low on kitchen essentials, you can order groceries from local markets without leaving your house."
+      },
+      {
+        "title": "Hosting Friends",
+        "text": "Easily cater for guests by ordering a variety of dishes from different restaurants to suit everyone's tastes."
+      }
+    ],
+    "pros": [
+      "Wide selection of local restaurants and stores.",
+      "Easy to navigate for quick ordering.",
+      "Helpful welcome discounts for new users.",
+      "Reliable delivery service in supported cities."
+    ],
+    "cons": [
+      "Service is limited to specific cities like Lusaka, Kitwe, and Ndola.",
+      "Requires Android 8.0 or higher to function."
+    ],
+    "whatsNew": "The latest version includes general performance enhancements and various bug fixes to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is Yango Food free to use?",
+        "a": "Yes, the app is free to download and use to place your orders."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is a standard delivery app provided by the official developer."
+      },
+      {
+        "q": "Does this app contain ads or hidden costs?",
+        "a": "The app does not contain ads and does not feature in-app purchases."
+      },
+      {
+        "q": "Which cities are covered?",
+        "a": "The service currently operates in Lusaka, Kitwe, and Ndola."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or higher to install and run the application."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.46.0",
+    "writtenAt": "2026-12-12T13:27:51.455Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:47:27.462Z"

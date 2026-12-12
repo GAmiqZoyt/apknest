@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "INSNC: Mobile Banking APK | Manage Finances Securely",
+    "metaDescription": "Download the official INSNC app to manage your Alfa-Bank Belarus accounts. Transfer money, pay bills, and handle currency exchange directly from your phone.",
+    "intro": [
+      "INSNC is the official mobile banking application from Alfa-Bank Belarus, designed to help individuals manage their personal finances directly from their smartphones. It serves as a comprehensive digital wallet that allows users to monitor their income, track expenses, and access essential banking services at any time.",
+      "What sets this app apart is its focus on efficiency and accessibility, bringing everything from loan applications to currency exchange into one interface. By centralizing daily financial tasks, the app eliminates the need for frequent bank branch visits and provides a seamless digital experience for Alfa-Bank clients."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Fast Money Transfers",
+        "text": "Send money instantly to others using their phone numbers, complete with the option to attach personalized messages or digital postcards."
+      },
+      {
+        "title": "Digital Card Payments",
+        "text": "Add your Visa or Mastercard to the app to make quick, contactless payments for goods and services directly through your phone."
+      },
+      {
+        "title": "Loan Management",
+        "text": "Apply for loans without leaving your home, calculate monthly payments with an integrated tool, and receive reminders to stay on track with your credit history."
+      },
+      {
+        "title": "Smart Savings",
+        "text": "Utilize the Alfa Moneybox feature to set aside funds, allowing you to grow your savings through a dedicated digital account."
+      },
+      {
+        "title": "Convenient Bill Pay",
+        "text": "Manage all your utility bills, service payments, and account top-ups in one place, with the ability to save payment templates for faster future transactions."
+      },
+      {
+        "title": "Currency Exchange",
+        "text": "Convert your funds between different currencies like RUB, USD, and EUR quickly and easily without waiting in line at a physical location."
+      }
+    ],
+    "benefits": [
+      "Complete control over your finances 24/7 from anywhere.",
+      "Simplified bill payments and utility management.",
+      "Direct access to loan applications and deposit accounts.",
+      "Real-time expense tracking and balance monitoring.",
+      "Easy currency conversion at your fingertips."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Budgeting",
+        "text": "Use the expense tracking features to categorize your spending and see where your money goes each month."
+      },
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Quickly settle your utilities or service debts using saved templates to ensure you never miss a payment."
+      },
+      {
+        "title": "International Travel Prep",
+        "text": "Easily exchange your domestic currency for foreign currencies before you travel, right from the app."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or hidden fees.",
+      "Clean and user-friendly interface.",
+      "Includes helpful built-in calculators for loans.",
+      "Completely ad-free banking experience."
+    ],
+    "cons": [
+      "Requires an existing Alfa-Bank client account to function.",
+      "Android 7.0 or higher is required for installation."
+    ],
+    "whatsNew": "The latest update focuses on improving overall app stability and fixing minor bugs to ensure a smoother experience for all users.",
+    "faqs": [
+      {
+        "q": "Is the INSNC app free to download?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "This is the official, unmodified application provided by Alfa-Bank Belarus, making it a secure choice for managing your bank account."
+      },
+      {
+        "q": "Do I need to be a customer to use the app?",
+        "a": "Yes, you must be an existing Alfa-Bank client to access the banking features within the app."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, INSNC does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this app for currency exchange?",
+        "a": "Yes, the app supports currency exchange for currencies like RUB, USD, and EUR."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "The app requires Android 7.0 or newer to operate correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.91.0",
+    "writtenAt": "2026-12-12T13:37:44.436Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:47:00.772Z"

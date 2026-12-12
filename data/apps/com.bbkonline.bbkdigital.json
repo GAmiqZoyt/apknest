@@ -45,8 +45,106 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "BBK Mobile APK for Android - Free Download",
+    "metaDescription": "Manage your BBK bank accounts, pay bills, transfer funds locally or globally, and control your debit cards securely with the BBK Mobile app.",
+    "intro": [
+      "BBK Mobile is an official finance application created by BBK to help individual customers handle their daily banking directly from their mobile devices. Whether you are looking to open a brand-new account or manage existing accounts, this application provides direct access to your account balances, statements, and financial services wherever you go.",
+      " The app simplifies personal money management by bringing local money transfers, card controls, bill payments, and investment tracking together into a single safe digital platform. With support for biometric sign-ins and open banking features in Bahrain, managing your money on the move is straightforward and convenient."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Opening and Overview",
+        "text": "Open new accounts effortlessly, view a comprehensive breakdown of all your accounts, download statements, and request official IBAN certificates or cheque books."
+      },
+      {
+        "title": "Local and International Transfers",
+        "text": "Transfer money between your own accounts, send funds across Bahrain using Fawri and Fawri+, move money internationally, or top up using BenefitPay."
+      },
+      {
+        "title": "Bill Management and Payments",
+        "text": "Pay bills for BBK, CrediMax, and AMEX credit cards, clear Batelco and Zain service bills, and use Fawateer for quick bill payments."
+      },
+      {
+        "title": "Debit Card Control",
+        "text": "Manage your debit card settings in real time, including the ability to temporarily freeze and unfreeze your BBK debit card whenever necessary."
+      },
+      {
+        "title": "Investment Tracking",
+        "text": "Review your investment portfolio holdings, monitor trading order statuses, access exclusive trading offers, and complete investment profiling."
+      },
+      {
+        "title": "Security and Login Options",
+        "text": "Protect your account with biometric authentication using Touch ID or Face ID, manage registered trusted devices, and safely deactivate your account if needed."
+      },
+      {
+        "title": "Unified Open Banking",
+        "text": "Connect and view account information from multiple supported banks across Bahrain in one convenient location."
+      }
+    ],
+    "benefits": [
+      "Handle daily banking transactions remotely without having to visit a branch.",
+      "Protect your debit card by freezing it instantly if it is misplaced.",
+      "Save time on recurring transfers and bill payments using pre-set templates.",
+      "Keep track of both local and international transfers in real time.",
+      "Enjoy quick navigation with biometric login and built-in dark mode."
+    ],
+    "useCases": [
+      {
+        "title": "Sending Money Locally",
+        "text": "Quickly send funds to family, friends, or local merchants in Bahrain using a mobile number or IBAN."
+      },
+      {
+        "title": "Freezing Misplaced Cards",
+        "text": "Instantly disable your debit card if you misplace it, and reactivate it immediately once you find it."
+      },
+      {
+        "title": "Clearing Monthly Bills",
+        "text": "Settle telecom bills and credit card balances easily using saved payment templates."
+      },
+      {
+        "title": "Checking Investment Portfolios",
+        "text": "Monitor performance details and check active trade order statuses while away from your computer."
+      }
+    ],
+    "pros": [
+      "Free to download with no ads or in-app charges.",
+      "Supports secure Face ID and Touch ID logins.",
+      "Offers open banking integration for banks in Bahrain.",
+      "Includes eye-friendly dark mode for low-light use."
+    ],
+    "cons": [
+      "Designed specifically for BBK individual banking customers.",
+      "Requires devices running Android 9.0 or higher."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is BBK Mobile free to use?",
+        "a": "Yes, BBK Mobile is free to download and use. It contains no ads and no in-app purchases."
+      },
+      {
+        "q": "Is the BBK Mobile app secure?",
+        "a": "Yes, it includes robust security options such as Touch ID, Face ID login, and trusted device management."
+      },
+      {
+        "q": "Does BBK Mobile work on Android TV?",
+        "a": "No, this app is created for mobile devices like smartphones and tablets running Android 9 or higher."
+      },
+      {
+        "q": "Can new customers open an account through the app?",
+        "a": "Yes, new users can open a BBK account directly through the application."
+      },
+      {
+        "q": "How can I contact customer support through the app?",
+        "a": "You can access direct support channels within the app to reach customer care via phone, email, or WhatsApp."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "49.5.2",
+    "writtenAt": "2026-12-12T14:06:53.297Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:46:48.076Z"

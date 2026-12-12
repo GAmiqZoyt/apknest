@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "IKI APK for Android - Download Official Shopping App",
+    "metaDescription": "Download the official IKI APK to manage your loyalty card, view weekly promotions, track purchase history, and find local store information easily.",
+    "intro": [
+      "The IKI app is the official mobile companion for shoppers at IKI stores. Designed for Android users, it serves as a digital hub for managing your loyalty account and staying updated on the latest store deals directly from your smartphone.",
+      "This application simplifies your shopping routine by bringing loyalty benefits, store maps, and promotional brochures into one interface. Whether you are checking opening hours or looking for special discounts, it provides all the necessary tools for a streamlined store visit."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Loyalty Card",
+        "text": "Access your loyalty card directly in the app, eliminating the need to carry a physical card while shopping."
+      },
+      {
+        "title": "Personalized Deals",
+        "text": "Receive custom offers tailored to your shopping habits and access exclusive discounts from the IKI Discounter."
+      },
+      {
+        "title": "Purchase Tracking",
+        "text": "Keep a convenient record of your previous shopping trips by viewing your purchase history within the app."
+      },
+      {
+        "title": "Interactive Promotions",
+        "text": "Stay informed about all current weekly and monthly sales, and browse through digital store publications."
+      },
+      {
+        "title": "Store Locator",
+        "text": "Use the built-in map to locate the nearest IKI store and check specific details like addresses and business hours."
+      },
+      {
+        "title": "Integrated Shopping",
+        "text": "The app provides a direct link to LastMile if you prefer to complete your shopping online."
+      }
+    ],
+    "benefits": [
+      "Access your loyalty benefits instantly upon registration.",
+      "Save money with exclusive promotions and personalized discounts.",
+      "Easily find store locations and operating hours.",
+      "Manage your account details and profile settings in one place.",
+      "Participate in store-run games and events."
+    ],
+    "useCases": [
+      {
+        "title": "Planning Your Grocery Run",
+        "text": "Check the latest digital brochures and weekly promotions before heading to the store to see what is on sale."
+      },
+      {
+        "title": "During Checkout",
+        "text": "Simply scan your digital loyalty card from the app screen to apply discounts and benefits at the register."
+      },
+      {
+        "title": "Finding a Store",
+        "text": "Quickly identify the nearest IKI location and verify if it is open before you travel."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "No advertisements to clutter the user experience.",
+      "Simple and intuitive interface.",
+      "Consolidates loyalty and store information."
+    ],
+    "cons": [
+      "Requires an active internet connection to update deals.",
+      "Some features require registration to function fully."
+    ],
+    "whatsNew": "The application has been updated to ensure smooth performance.",
+    "faqs": [
+      {
+        "q": "Is the IKI app free to download?",
+        "a": "Yes, the app is free to download and does not contain in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, unmodified application provided by IKI Lietuva, UAB."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 6.0 or higher to use this app."
+      },
+      {
+        "q": "Does the app include ads?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this for online shopping?",
+        "a": "The app redirects you to LastMile if you wish to shop online."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "This app is designed primarily for smartphones and tablets, not Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.0.398",
+    "writtenAt": "2026-12-12T13:27:28.268Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:27.467Z"

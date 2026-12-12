@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Min Læge APK: Download Official Health App for Android",
+    "metaDescription": "Manage your health appointments, view test results, and contact your doctor easily with the official Min Læge app. Download the original APK now.",
+    "intro": [
+      "Min Læge is a medical application developed by the Organization of General Practitioners. It is designed to provide patients with a direct digital link to their own doctor, making it easier to manage health-related tasks from a mobile device.",
+      "This official platform stands out by centralizing essential medical information. Instead of calling the office for every detail, users can securely access their personal records, view upcoming appointments, and even participate in virtual consultations directly through the app."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Appointment Management",
+        "text": "Users can view upcoming or past appointments and book new visits or cancel existing ones online."
+      },
+      {
+        "title": "Digital Inbox",
+        "text": "The app features a secure inbox for e-consultations, allowing patients to ask their doctor questions and receive answers digitally."
+      },
+      {
+        "title": "Video Consultations",
+        "text": "Patients can attend appointments from home via video call if the doctor determines it is a suitable alternative to a physical visit."
+      },
+      {
+        "title": "Health Records Access",
+        "text": "View test results, vaccination history, current treatment plans, and diagnoses directly on your phone."
+      },
+      {
+        "title": "Family Access",
+        "text": "Parents can view their children's health data, including vaccination records, and manage appointments on their behalf."
+      },
+      {
+        "title": "Emergency Assistance",
+        "text": "The app provides quick access to contact the emergency doctor in your region outside of standard office hours."
+      }
+    ],
+    "benefits": [
+      "Reduces the need for unnecessary phone calls to the doctor's office.",
+      "Provides immediate access to important health information like test results.",
+      "Saves time by allowing online booking and cancellation of appointments.",
+      "Enables medical consultations from the comfort of your own home.",
+      "Keeps all family medical history in one convenient location."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Lab Results",
+        "text": "Receive a notification as soon as your test results are ready and review them immediately within the app."
+      },
+      {
+        "title": "Consulting During Illness",
+        "text": "Use the video consultation feature to speak with your doctor when visiting the clinic is not possible or necessary."
+      },
+      {
+        "title": "Managing Children's Health",
+        "text": "Keep track of your child's vaccination schedule and book their routine check-ups without manual paperwork."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Contains no advertisements.",
+      "Official app managed by medical professionals.",
+      "Helps keep medical records organized and accessible."
+    ],
+    "cons": [
+      "Requires Android 10 or higher.",
+      "Limited to specific medical services provided by the organization.",
+      "Performance depends on a stable internet connection for video calls."
+    ],
+    "whatsNew": "The latest version includes improvements to video consultations, such as the ability to follow your meeting status from the lock screen or while using other apps.",
+    "faqs": [
+      {
+        "q": "Is Min Læge free to download and use?",
+        "a": "Yes, the app is completely free, contains no advertisements, and has no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official application provided by the Organization of General Practitioners for managing health records."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is designed for mobile devices and is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "Can I use this app on my Huawei device?",
+        "a": "The app is available for Android devices, provided they meet the minimum version requirement of Android 10."
+      },
+      {
+        "q": "How do I see my child's test results?",
+        "a": "Once logged in, you can access your children's profiles within the app to view their vaccination data, test results, and appointments."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.16.1",
+    "writtenAt": "2026-12-12T12:56:05.132Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:52.714Z"

@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download maibank APK",
+    "metaDescription": "Get the official maibank app for Android. Manage your money, pay bills, and handle loans safely from your phone.",
+    "intro": [
+      "Maibank is a complete finance application designed to bring your banking needs straight to your smartphone. Developed by BC Maib SA, this tool acts as a virtual bank for anyone looking to handle their money with ease.",
+      "The app serves as a digital companion that lets you manage your finances without visiting a physical branch. With high user ratings and over one million installs, it provides a straightforward way to stay on top of your daily banking."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account and Card Control",
+        "text": "Keep track of all your bank accounts and payment cards in a single location for effortless management."
+      },
+      {
+        "title": "Digital Cards",
+        "text": "Generate and set up virtual cards in just a few taps so they are ready for immediate use."
+      },
+      {
+        "title": "Quick Bill Payments",
+        "text": "Take care of your utility bills within seconds directly from your mobile device."
+      },
+      {
+        "title": "Loans and Deposits",
+        "text": "Browse and set up financial loans and savings deposits that match your personal requirements."
+      },
+      {
+        "title": "Digital Insurance",
+        "text": "Access important services like travel insurance and RCA insurance fully online."
+      },
+      {
+        "title": "Privacy Controls",
+        "text": "Use privacy tools such as balance hiding to keep your financial details secure from prying eyes."
+      }
+    ],
+    "benefits": [
+      "Manage your daily finances from anywhere at any time.",
+      "Open an account completely digitally without visiting a bank.",
+      "Complete transactions and payments quickly and securely.",
+      "Protect your private information with advanced security features."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Quickly clear your utility payments from home without waiting in lines."
+      },
+      {
+        "title": "Managing Travel Insurance",
+        "text": "Purchase necessary travel policies digitally before heading out on a trip."
+      },
+      {
+        "title": "Monitoring Daily Spending",
+        "text": "Keep a close eye on your card balances and recent transaction history on the go."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface",
+      "No ads or hidden in-app purchases",
+      "Advanced biometric security protection",
+      "Fully digital account registration"
+    ],
+    "cons": [
+      "Requires Android 9 or newer to run",
+      "Internet connection required for all features"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is maibank free to download and use?",
+        "a": "Yes, the app is free to download and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is the app safe and secure?",
+        "a": "Yes, it utilizes modern authentication, biometric technologies, and advanced encryption to protect your data."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 9 or later to install and run the application."
+      },
+      {
+        "q": "Can I open a new account through the app?",
+        "a": "Yes, it offers fully digital onboarding so you can open an account or card directly on your phone."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "No, the application is designed for smartphones rather than Android TV devices."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.730",
+    "writtenAt": "2026-12-12T11:58:24.359Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:38:06.433Z"

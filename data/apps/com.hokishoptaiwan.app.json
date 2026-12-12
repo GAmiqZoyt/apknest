@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "HOKI Shop APK - Convenient Taiwan Services App",
+    "metaDescription": "Download HOKI Shop APK for easy mobile top-ups, food delivery, and taxi bookings in Taiwan. A reliable, all-in-one lifestyle app.",
+    "intro": [
+      "HOKI Shop is a versatile lifestyle application developed by Xinchuan, designed to simplify everyday tasks for users in Taiwan. It combines various essential services into one user-friendly interface, making it an ideal tool for residents and visitors looking to manage their daily needs efficiently.",
+      "The app distinguishes itself by offering a centralized platform where you can switch between purchasing digital vouchers, ordering meals, and arranging transportation. With over one million installs, it has become a go-to solution for those seeking convenience and reliable service in their pocket."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Mobile Top-ups",
+        "text": "Easily purchase recharge vouchers for your mobile phone in Taiwan and various other countries."
+      },
+      {
+        "title": "Food Delivery",
+        "text": "Browse for food and place orders directly through the HOKI Food section with live cart updates."
+      },
+      {
+        "title": "Taxi Services",
+        "text": "Book your rides seamlessly within the HOKI Ride feature whenever you need transport."
+      },
+      {
+        "title": "Travel Essentials",
+        "text": "Purchase international travel SIM cards directly from your mobile device."
+      },
+      {
+        "title": "Real-time Tracking",
+        "text": "Monitor your food delivery progress using the new driver icon tracker."
+      },
+      {
+        "title": "Status Notifications",
+        "text": "Receive clear alerts regarding store availability and taxi service updates."
+      }
+    ],
+    "benefits": [
+      "Consolidates food, transit, and shopping into one app.",
+      "Provides significant fee discounts on food orders.",
+      "Simplifies the process of buying recharge vouchers.",
+      "Easy to monitor your current orders and deliveries."
+    ],
+    "useCases": [
+      {
+        "title": "Emergency Top-up",
+        "text": "Quickly buy a mobile recharge voucher if your data or calling balance runs out unexpectedly."
+      },
+      {
+        "title": "Meal Planning",
+        "text": "Order dinner from local restaurants and track the delivery driver's path until arrival."
+      },
+      {
+        "title": "Getting Around",
+        "text": "Use the integrated taxi service to book a car when you are ready to head out."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Does not contain third-party advertisements.",
+      "No in-app purchases required for core features.",
+      "All-in-one solution for daily convenience."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Some services are specific to Taiwan regions."
+    ],
+    "whatsNew": "The latest update introduces a fresh splash screen, brings back the store menu to the navigation bar, and adds helpful tracking and discount features for food orders.",
+    "faqs": [
+      {
+        "q": "Is HOKI Shop free?",
+        "a": "Yes, the app is free to download and use, with no advertisements or in-app purchases."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "Yes, HOKI Shop is a legitimate utility app available to millions of users, providing original and safe services."
+      },
+      {
+        "q": "What version of Android is needed?",
+        "a": "You need an Android device running version 7.0 or newer to use this application."
+      },
+      {
+        "q": "Can I use this app outside of Taiwan?",
+        "a": "While it offers features like international SIM cards and global vouchers, some services like food delivery and taxi booking are tailored for Taiwan."
+      },
+      {
+        "q": "Does it work on Huawei devices?",
+        "a": "Yes, the app functions on any Android device that meets the software version requirements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.2.5",
+    "writtenAt": "2026-12-12T13:17:07.114Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:48.027Z"

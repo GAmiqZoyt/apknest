@@ -51,8 +51,99 @@
     "checkedAt": "2026-12-09T12:57:35.056Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "IPTV Player: Watch Live TV APK for Android",
+    "metaDescription": "Download IPTV Player: Watch Live TV APK to stream live channels using your own M3U playlists and Xtream Codes API on Android phones and TVs.",
+    "intro": [
+      "IPTV Player: Watch Live TV by FirstOrder.Apps is an entertainment tool designed for users who want to stream live television online. This application works as a reliable media player that requires you to supply your own content sources, such as M3U or M3U8 playlists and Xtream Codes API logins. It runs smoothly on Android phones, tablets, Android TV, and TV Box devices.",
+      "The app makes managing and watching personal streaming sources simple with features like instant channel search, favorite saving, and automatic playlist updates. Whether you enjoy watching sports, movies, or news, the built-in video player delivers stable performance and HD streaming quality for your personal content."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Playlist Import",
+        "text": "Add unlimited M3U and M3U8 playlists from online web URLs or local device storage with ease."
+      },
+      {
+        "title": "Xtream Codes Support",
+        "text": "Log in using Xtream Codes API to load and manage your streaming sources quickly."
+      },
+      {
+        "title": "Category Browsing",
+        "text": "Organize and browse live channels by categories like Sports, Movies, News, Kids, Music, and Entertainment."
+      },
+      {
+        "title": "QR Code Sync",
+        "text": "Seamlessly synchronize your imported playlists between a mobile phone and an Android TV using a QR code."
+      },
+      {
+        "title": "Electronic Program Guide",
+        "text": "Load TV guides and EPG information whenever the data is provided by your playlist source."
+      },
+      {
+        "title": "Favorites and History",
+        "text": "Quickly save your top channels with a single tap and continue watching from your recently viewed history."
+      }
+    ],
+    "benefits": [
+      "Stream live TV channels with stable playback and fast buffering.",
+      "Easily manage multiple personal playlists in one simple interface.",
+      "Enjoy full remote control support when using the app on Android TV.",
+      "Switch between video quality settings and audio tracks for a better viewing experience.",
+      "Keep your channel lists up to date with automatic and manual refresh options."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming on Android TV",
+        "text": "Use the application on your living room Android TV or TV Box with full remote control navigation to watch personal media."
+      },
+      {
+        "title": "Managing Multiple Sources",
+        "text": "Create and organize different M3U playlists for various categories, separating news channels from sports and entertainment."
+      },
+      {
+        "title": "Cross-Device Viewing",
+        "text": "Quickly sync your channel setups between a handheld tablet and a television screen using the built-in QR code feature."
+      }
+    ],
+    "pros": [
+      "Clean and user-friendly interface suitable for everyone",
+      "Supports both local storage files and online playlist links",
+      "Allows manual and automatic playlist refreshing",
+      "Includes video quality and audio track switching"
+    ],
+    "cons": [
+      "Does not provide any built-in TV channels or media content",
+      "Requires users to supply their own valid M3U playlists or subscriptions",
+      "Contains advertisements and in-app purchases"
+    ],
+    "whatsNew": "The latest version adds options to switch video quality and audio tracks, improves automatic and manual playlist refreshing, and fixes bugs for better overall stability.",
+    "faqs": [
+      {
+        "q": "Is IPTV Player: Watch Live TV free to download?",
+        "a": "Yes, the application is free to download and use, though it contains advertisements and in-app purchases."
+      },
+      {
+        "q": "Does this app include built-in TV channels?",
+        "a": "No, the app does not provide or include any TV channels, playlists, or media content. You must supply your own M3U or M3U8 playlists."
+      },
+      {
+        "q": "Can I use this app on my Android TV?",
+        "a": "Yes, it fully supports Android phones, tablets, Android TV, and TV Box devices with full remote control compatibility."
+      },
+      {
+        "q": "How do I add my playlists?",
+        "a": "Tap the Add Playlist button on the home screen, then choose to add an M3U URL, use Xtream Codes API, or import a local file."
+      },
+      {
+        "q": "What should I do if a channel stops working?",
+        "a": "Some streaming links may fail if they expire or the server is down. You can refresh your playlist manually or contact your provider for an updated link."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.3.1",
+    "writtenAt": "2026-12-12T11:55:48.538Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-11T16:29:23.154Z"

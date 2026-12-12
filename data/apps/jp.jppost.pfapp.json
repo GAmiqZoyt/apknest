@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Japan Post Official App APK | Download for Android",
+    "metaDescription": "Manage your shipments with the official Japan Post app. Easily track packages, request redeliveries, and create shipping labels directly from your phone.",
+    "intro": [
+      "The Japan Post Official App is the dedicated service tool provided by Japan Post Co., Ltd. Designed for anyone who uses postal services in Japan, this app brings essential mailing and shipping features directly to your Android device.",
+      "This app simplifies your logistics by allowing you to manage everything from finding the nearest post office or ATM to scheduling redeliveries for missed packages, all without the need for paperwork."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Label Creation",
+        "text": "Generate shipping labels for Yu-Pack and Yu-Packet digitally, eliminating the need for handwriting and saving recipient details for future use."
+      },
+      {
+        "title": "Shipment Tracking",
+        "text": "Monitor the status of your packages in real-time using inquiry numbers and receive push notifications regarding delivery schedules."
+      },
+      {
+        "title": "Redelivery Requests",
+        "text": "Quickly request a redelivery or change your delivery preferences directly through the app if you miss a package arrival."
+      },
+      {
+        "title": "Post Office and ATM Finder",
+        "text": "Locate nearby Japan Post facilities and ATMs using map integration, including details on operating hours and collection times for postboxes."
+      },
+      {
+        "title": "Service and Rate Search",
+        "text": "Calculate shipping costs and delivery times by entering size, origin, and destination, ensuring you choose the most cost-effective service."
+      },
+      {
+        "title": "Smart Delivery Options",
+        "text": "Set up convenient delivery configurations, including options for leaving packages in designated outdoor locations."
+      }
+    ],
+    "benefits": [
+      "Save 180 yen on basic shipping fees by paying via the app.",
+      "Skip counter payments and handwriting forms for a faster experience.",
+      "Conveniently save frequent recipient addresses to speed up future shipments.",
+      "Always find the nearest postal resources using your current location.",
+      "Stay informed with timely push notifications about your incoming mail."
+    ],
+    "useCases": [
+      {
+        "title": "Sending Items",
+        "text": "Prepare your shipping labels at home and simply use the printer at the post office when you drop off your parcel."
+      },
+      {
+        "title": "Managing Deliveries",
+        "text": "If you are away during a delivery, use the app to request a new delivery time that fits your schedule."
+      },
+      {
+        "title": "Travel Logistics",
+        "text": "Easily look up services for airport pickup or shipping larger items like golf bags while on the go."
+      }
+    ],
+    "pros": [
+      "Official and reliable service from Japan Post.",
+      "Completely free to use with no hidden in-app purchases.",
+      "Integrated discount system for mobile payments.",
+      "Ad-free interface for a clean user experience."
+    ],
+    "cons": [
+      "Requires Android 9 or higher.",
+      "Primarily designed for services within Japan.",
+      "Account registration may be required for full feature access."
+    ],
+    "whatsNew": "The latest update includes a campaign to increase shipping discounts, improvements to label creation for bulk shipping, and a new option to request designated location deliveries.",
+    "faqs": [
+      {
+        "q": "Is this app free to use?",
+        "a": "Yes, the Japan Post app is free to download and use."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, this is the official application provided by Japan Post Co., Ltd."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "This app is designed for smartphone use and is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "Do I need an account to track packages?",
+        "a": "Basic tracking can often be done via inquiry numbers, but creating an account provides a better experience and access to all features."
+      },
+      {
+        "q": "Does it have ads?",
+        "a": "No, there are no advertisements within this official app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.9.1",
+    "writtenAt": "2026-12-12T13:19:41.034Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:40:25.195Z"

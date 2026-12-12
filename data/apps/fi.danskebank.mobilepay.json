@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download MobilePay APK",
+    "metaDescription": "Get the official MobilePay APK to send money, pay stores, and split group costs easily on Android. Safe, free, and straightforward finance app.",
+    "intro": [
+      "MobilePay is a helpful finance application designed to make moving money between individuals and paying businesses simple and quick. Created by Vipps MobilePay AS, the app requires Android 9 or newer and is suitable for users who meet the specific regional eligibility rules.",
+      "The application stands out by offering a straightforward way to handle everyday finances, whether you are sending funds to a friend, paying at a store, or setting up recurring payments without dealing with ads or hidden charges."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Send and Request Funds",
+        "text": "Transfer money to other people or ask for what you are owed in just a few moments."
+      },
+      {
+        "title": "Flexible Payments",
+        "text": "Pay online, inside physical stores, or donate to various organizations directly from your phone."
+      },
+      {
+        "title": "Scheduled Gifts and Recurring Bills",
+        "text": "Set up automatic recurring payments or schedule money gifts ahead of time."
+      },
+      {
+        "title": "Group Settlements",
+        "text": "Create shared group settlements to easily figure out who owes what."
+      },
+      {
+        "title": "Money Collection Boxes",
+        "text": "Collect funds together with others using a dedicated collection box feature."
+      },
+      {
+        "title": "Multiple Language Options",
+        "text": "Choose to use the application in English, Finnish, Swedish, Norwegian, or Danish."
+      }
+    ],
+    "benefits": [
+      "Quick and secure money transfers",
+      "Completely free to use with no advertisements",
+      "No in-app purchases required",
+      "Easily manage group expenses and shared costs",
+      "Support for both online and in-store shopping"
+    ],
+    "useCases": [
+      {
+        "title": "Splitting Restaurant Bills",
+        "text": "Use group settlements to divide the cost of a meal evenly among friends after dining out."
+      },
+      {
+        "title": "Sending Gifts",
+        "text": "Schedule a monetary gift to arrive on a friend or family member's birthday automatically."
+      },
+      {
+        "title": "Shopping and Donations",
+        "text": "Pay for goods at participating online and physical stores or send support to organizations."
+      }
+    ],
+    "pros": [
+      "Very easy to navigate and use",
+      "Contains zero ads",
+      "No unexpected in-app purchases",
+      "Secure transactions for peace of mind"
+    ],
+    "cons": [
+      "Requires a Finnish personal identity number, bank card, and bank account",
+      "Users must be at least 15 years old to sign up",
+      "Requires Android 9 or higher"
+    ],
+    "whatsNew": "The app features a fresh smiley face icon and hints at future updates where friends can ask to vippsi money to you.",
+    "faqs": [
+      {
+        "q": "Is MobilePay free to download and use?",
+        "a": "Yes, the app is free to use and contains no ads or in-app purchases."
+      },
+      {
+        "q": "Is it safe to transfer money through MobilePay?",
+        "a": "Yes, sending money through the application is designed to be safe and secure."
+      },
+      {
+        "q": "What do I need to be able to use this app?",
+        "a": "You must be at least 15 years old, have a Finnish personal identity number, a Finnish phone number, a Finnish bank card, a Finnish bank account, and an email address."
+      },
+      {
+        "q": "Does MobilePay work on Android TV?",
+        "a": "The provided data does not mention Android TV compatibility, as the app is built for mobile phone usage."
+      },
+      {
+        "q": "What languages are supported?",
+        "a": "The app is available in English, Finnish, Swedish, Norwegian, and Danish."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 9 or newer to install the current version of the app."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "10.49.0",
+    "writtenAt": "2026-12-12T11:58:31.746Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:08:02.679Z"

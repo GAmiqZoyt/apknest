@@ -53,8 +53,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PDF Editor Offline APK for Android",
+    "metaDescription": "Manage, edit, and sign documents securely with PDF Editor Offline. A private, account-free app that keeps your files safe on your device.",
+    "intro": [
+      "PDF Editor Offline by NANO SOLUTIONS is a versatile productivity tool designed for users who need to read, edit, sign, and convert documents on the go. It is perfect for anyone looking for a comprehensive way to manage paperwork directly on their mobile device without needing complex desktop software.",
+      "What sets this app apart is its commitment to privacy and independence from cloud services. Every task, from scanning physical pages to converting file formats, happens entirely on your phone. Because it does not require an account or internet access to process files, your sensitive information never leaves your device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Reading",
+        "text": "Enjoy a smooth reading experience with pinch-to-zoom, continuous scrolling, night mode for low light, and adjustable auto-scroll."
+      },
+      {
+        "title": "Document Editing",
+        "text": "Make your mark by highlighting, underlining, or adding handwritten notes. You can sign documents directly using your finger."
+      },
+      {
+        "title": "Built-in Scanner",
+        "text": "Turn your physical papers into digital files using your camera. The app automatically detects edges and straightens pages."
+      },
+      {
+        "title": "Smart Conversion",
+        "text": "Easily convert files between PDF, Word, and image formats. All conversions are processed locally for maximum security."
+      },
+      {
+        "title": "Advanced Management",
+        "text": "Merge or split PDF files, password-protect sensitive documents, and organize all your files by name, date, or size."
+      },
+      {
+        "title": "Translation and Summarization",
+        "text": "Get quick summaries of long documents or translate text into several languages using downloadable, offline-ready language packs."
+      }
+    ],
+    "benefits": [
+      "Complete privacy as no files are uploaded to servers.",
+      "Fully functional without an internet connection.",
+      "No account registration or sign-up required.",
+      "Creates a new copy for edits to keep your original file untouched.",
+      "Efficient organization for all your office documents."
+    ],
+    "useCases": [
+      {
+        "title": "Signing Contracts",
+        "text": "Quickly sign and return important agreements directly from your phone while traveling or away from an office."
+      },
+      {
+        "title": "Digitizing Records",
+        "text": "Scan medical letters or receipts into searchable PDF files while maintaining complete control over your private data."
+      },
+      {
+        "title": "Studying Documents",
+        "text": "Use bookmarking, text search, and highlighting features to organize and review academic papers effectively."
+      }
+    ],
+    "pros": [
+      "Works entirely offline.",
+      "Protects user privacy by design.",
+      "Intuitive interface for editing and signing.",
+      "Does not require user accounts."
+    ],
+    "cons": [
+      "Text recognition and scanning are limited to Latin script.",
+      "Conversion of PDFs to Word preserves text but not original complex layouts."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is PDF Editor Offline free to use?",
+        "a": "Yes, the app is available as a free download, though it includes optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe for private documents?",
+        "a": "Yes, it is designed for privacy. No files are uploaded to servers, and all processing happens locally on your phone."
+      },
+      {
+        "q": "Do I need an internet connection to use it?",
+        "a": "No, all core functions work offline, though you may need a connection once to download specific language packs for translation."
+      },
+      {
+        "q": "Does the app require a sign-up?",
+        "a": "No, you can start using all features immediately without creating an account."
+      },
+      {
+        "q": "What happens to my original file when I edit it?",
+        "a": "Your original file remains unchanged; the app saves your edits as a new, separate copy."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.3",
+    "writtenAt": "2026-12-12T13:18:00.366Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:38:33.742Z"

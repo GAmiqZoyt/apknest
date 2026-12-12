@@ -44,8 +44,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "debiX+ APK: Manage Your Debit Card Payments Securely",
+    "metaDescription": "Download debiX+ to manage your Swiss or Liechtenstein debit cards, verify online payments, and handle TWINT transactions securely on your Android device.",
+    "intro": [
+      "debiX+ is a financial application developed by SIX Group designed for users with Visa Debit or Debit Mastercard issued by select banks in Switzerland and Liechtenstein. It serves as a digital companion for managing card settings, tracking transaction history, and approving online purchases through a secure interface.",
+      "The app distinguishes itself by providing a centralized hub for both debit card management and TWINT security confirmations. By utilizing biometric authentication and hardened app frameworks, it ensures that your digital payments and card information remain protected while offering quick access to your financial details."
+    ],
+    "keyFeatures": [
+      {
+        "title": "3D Secure Authorization",
+        "text": "Approve your online purchases directly within the app using biometric authentication for a faster, safer checkout experience."
+      },
+      {
+        "title": "Transaction Oversight",
+        "text": "Easily keep track of your recent debit card activity by viewing up to 200 transactions from the last 100 days."
+      },
+      {
+        "title": "Digital Card Management",
+        "text": "View where your cards are digitally stored, and choose to block, unblock, or remove digital cards from online providers or wallets."
+      },
+      {
+        "title": "Custom Card Settings",
+        "text": "Adjust your preferences for online shopping, ATM withdrawals, and contactless payments, or rename your cards for easier identification."
+      },
+      {
+        "title": "PIN Management",
+        "text": "Update the PIN for your debit card directly through the app without needing to visit a bank branch."
+      },
+      {
+        "title": "TWINT Integration",
+        "text": "Link your TWINT account to the app to verify security-critical processes and specific payments when required."
+      }
+    ],
+    "benefits": [
+      "Quick and simple registration process.",
+      "High-security standards with biometric protection.",
+      "Convenient access to card details when the physical card is missing.",
+      "Clear control over digital card usage and permissions.",
+      "Seamless approval for online shopping transactions."
+    ],
+    "useCases": [
+      {
+        "title": "Online Shopping",
+        "text": "Use the app to verify your identity when making payments on websites that require the 3D Secure procedure."
+      },
+      {
+        "title": "Card Security",
+        "text": "If you suspect unauthorized digital use, you can instantly block a card from within the app to prevent further charges."
+      },
+      {
+        "title": "Managing Multiple Cards",
+        "text": "Assign custom names to your different debit cards within the app to keep your finances organized and clearly identifiable."
+      }
+    ],
+    "pros": [
+      "Completely free with no in-app purchases.",
+      "No advertisements.",
+      "User-friendly biometric login.",
+      "Direct control over card spending limits and types."
+    ],
+    "cons": [
+      "Requires a registration code (OTRC) from your bank to function.",
+      "Limited to users in Switzerland and Liechtenstein.",
+      "Support is handled solely by your bank, not the app developers."
+    ],
+    "whatsNew": "The sign-up flow has been streamlined for a faster start, and users can now link their TWINT account to confirm specific transactions if their bank permits.",
+    "faqs": [
+      {
+        "q": "Is debiX+ free to use?",
+        "a": "Yes, the app is free to download and use with no in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "The app uses hardened native frameworks and 2-factor biometric authentication to maintain a high level of security for your financial data."
+      },
+      {
+        "q": "Do I need a special code to register?",
+        "a": "Yes, you must obtain a registration code (OTRC) from your participating bank to link your account."
+      },
+      {
+        "q": "Who do I contact if I have problems?",
+        "a": "You should contact your bank directly. They are your primary point of contact for all support, account, and app-related inquiries."
+      },
+      {
+        "q": "Does this work on all Android devices?",
+        "a": "The app requires Android 11 or higher and is intended for specific bank customers in Switzerland and Liechtenstein."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.4.0-prod",
+    "writtenAt": "2026-12-12T13:22:28.563Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:35.960Z"

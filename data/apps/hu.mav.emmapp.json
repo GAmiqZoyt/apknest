@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download MÁVPlusz APK for Android",
+    "metaDescription": "Download the official MÁVPlusz APK for Android to easily buy tickets, passes, and plan your trips across Hungary.",
+    "intro": [
+      "Welcome to MÁVPlusz, your go-to mobile travel companion for getting around Hungary. Created by MÁV Szolgáltató Központ Zrt., this application helps travelers easily plan journeys and purchase tickets for buses, trains, and local transit systems, including services in Budapest and over 60 other cities.",
+      "This app stands out by bringing your interurban tickets, county passes, and international travel planning together into a single, clean interface. With features like interactive seat selection and smart route planning, managing your daily commute or holiday travel becomes completely hassle-free."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Interurban Tickets",
+        "text": "Quickly purchase train and bus tickets for MÁV, VOLÁN, HÉV, GYSEV, and select European railway companies using a fast checkout process."
+      },
+      {
+        "title": "Interactive Seat Mapping",
+        "text": "Choose your preferred seating directly from an interactive seat map for vehicles that require seat reservations."
+      },
+      {
+        "title": "Passes and Daily Tickets",
+        "text": "Easily manage your Hungary Pass, county passes, Hungary24, and County24 daily tickets directly from your mobile device."
+      },
+      {
+        "title": "Local Transport Access",
+        "text": "Purchase local city passes and daily tickets for more than 60 cities across Hungary, including Budapest."
+      },
+      {
+        "title": "Smart Route Planning",
+        "text": "Plan door-to-door trips using any combination of interurban and local transport services, complete with detailed train information."
+      },
+      {
+        "title": "Modern Payment Options",
+        "text": "Complete your transactions securely and quickly using mobile wallet options, qvik, Google Pay, and Apple Pay."
+      }
+    ],
+    "benefits": [
+      "Plan domestic and international journeys in 21 European countries easily.",
+      "Access local transport tickets for over 60 Hungarian cities in one place.",
+      "Enjoy fast checkouts directly from your cart using mobile wallets.",
+      "View your tickets and passes quickly, even when you have a low mobile signal.",
+      "Receive helpful push notifications with key trip details and seat change alerts."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Easily pull up your local transit passes or county passes on your phone to board buses, trams, or trains during your daily travel."
+      },
+      {
+        "title": "Cross-Country Journey Planning",
+        "text": "Use the intelligent door-to-door route planner to map out multi-leg trips involving different transport companies across Hungary."
+      },
+      {
+        "title": "International Travel",
+        "text": "Plan travel beyond Hungary's borders and purchase tickets for European trains that require seat reservations."
+      }
+    ],
+    "pros": [
+      "Free to download and use with no hidden costs",
+      "Contains no advertisements",
+      "Supports modern payment methods like Google Pay and Apple Pay",
+      "Works offline to show your existing tickets in low-signal areas"
+    ],
+    "cons": [
+      "Requires a relatively modern device running Android 10 or higher",
+      "Will not run on modified or rooted operating systems for security reasons",
+      "Full feature set is still rolling out through 2026"
+    ],
+    "whatsNew": "Recent updates bring faster ticket access in low-signal areas, quick checkout options from your cart, a more flexible refund experience, and helpful seat change alerts.",
+    "faqs": [
+      {
+        "q": "Is MÁVPlusz free to download and use?",
+        "a": "Yes, the app is free to download and does not contain advertisements or in-app purchases."
+      },
+      {
+        "q": "Is this app safe and official?",
+        "a": "Yes, it is the official application from MÁV Szolgáltató Központ Zrt. For security, it requires installation from an official app store on a secure operating system."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device must be running Android 10 or a newer version to install and run the application."
+      },
+      {
+        "q": "Can I buy local transport tickets for Budapest?",
+        "a": "Yes, local daily tickets and passes for Budapest (BKK) and over 60 other cities are available under the passes menu."
+      },
+      {
+        "q": "Does the app support international travel?",
+        "a": "Yes, you can plan journeys for a total of 21 European countries and purchase tickets for trains requiring seating."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "No, the app is designed for mobile phones and local travel management on Android devices."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.8.6-prod",
+    "writtenAt": "2026-12-12T12:28:14.235Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:06.401Z"

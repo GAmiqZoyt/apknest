@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Toke - App de pagos APK Download | Secure Mobile Transfers",
+    "metaDescription": "Download the Toke APK for easy mobile payments. Send money, scan QR codes, and manage your finances securely with this official app from Banco Popular.",
+    "intro": [
+      "Toke is a digital finance application developed by Banco Popular Dominicano that simplifies how you handle money on a daily basis. Designed for personal and business use, it transforms your smartphone into a convenient tool for instant transactions without the need for physical cash.",
+      "The app distinguishes itself by focusing on speed and accessibility. Whether you are splitting a bill with a friend or collecting payments for your small business, Toke provides a reliable platform backed by established banking institutions to ensure your transactions are handled safely and efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Instant Transfers",
+        "text": "Send and receive money immediately by using just a phone number."
+      },
+      {
+        "title": "QR Code Payments",
+        "text": "Make quick, contactless payments at businesses or to other individuals by scanning QR codes."
+      },
+      {
+        "title": "Business Tools",
+        "text": "Entrepreneurs can easily collect payments and share specific payment requests with customers."
+      },
+      {
+        "title": "Mobile Top-ups",
+        "text": "Conveniently recharge your mobile phone balance directly through the application."
+      },
+      {
+        "title": "Reliable Banking Support",
+        "text": "The service is backed by Banco Popular Dominicano and Qik, ensuring institutional reliability."
+      },
+      {
+        "title": "Full Account Control",
+        "text": "Manage all your financial movements and settings entirely from your mobile device."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to carry physical cash.",
+      "Available for use 24 hours a day, 7 days a week.",
+      "Streamlines the payment collection process for small businesses.",
+      "Allows for 100 percent digital account activation.",
+      "Provides a fast and secure method for personal money transfers."
+    ],
+    "useCases": [
+      {
+        "title": "Personal Transfers",
+        "text": "Send money to family members or friends instantly using only their phone numbers."
+      },
+      {
+        "title": "Retail Shopping",
+        "text": "Pay for goods and services at participating businesses by simply scanning a QR code."
+      },
+      {
+        "title": "Small Business Management",
+        "text": "Collect customer payments easily and generate specific requests for exact amounts due."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive interface",
+      "Reliable backing from major banks",
+      "No in-app purchases or hidden fees",
+      "Completely ad-free experience"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Integrated directly into specific banking apps for existing customers",
+      "Regional focus may limit usage outside the Dominican Republic"
+    ],
+    "whatsNew": "The latest update includes improvements to overall security and tracking for a safer user experience.",
+    "faqs": [
+      {
+        "q": "Is Toke free to use?",
+        "a": "Yes, Toke is a free application to download and use for your financial transactions."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Toke is a regulated service backed by Banco Popular Dominicano and Qik, and it is supervised by the Superintendency of Banks of the Dominican Republic."
+      },
+      {
+        "q": "Does Toke contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 10 or later to install and use Toke."
+      },
+      {
+        "q": "I am already a Banco Popular customer, do I need to download this?",
+        "a": "If you already use the Banco Popular or Qik digital banking apps, the Toke functionality is likely already integrated into your existing bank app."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "No, Toke is designed for mobile phones and is not optimized for Android TV or other large-screen interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.261002",
+    "writtenAt": "2026-12-12T13:05:34.348Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:07:03.326Z"

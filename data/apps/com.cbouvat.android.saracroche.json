@@ -44,8 +44,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Saracroche APK for Android - Free Download",
+    "metaDescription": "Download the original Saracroche APK for free. A simple, lightweight communication app designed to block unwanted spam and telemarketing calls.",
+    "intro": [
+      "Saracroche is a simple and effective communication tool designed to help Android users put an end to unwanted telephone canvassing and spam calls. Created by a developer in France who was tired of constant sales calls, this application offers an easy way to screen incoming calls and regain peace and quiet throughout your day.",
+      "Built with user privacy in mind, the app relies on a massive database of over 15 million numbers from official ARCEP lists and community reports. It is completely lightweight, meaning it runs smoothly without slowing down your mobile device or requiring complicated setup steps."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Automatic Blocking",
+        "text": "The app automatically stops unwanted spam calls right away without requiring you to go through complex configuration steps."
+      },
+      {
+        "title": "Massive Number Database",
+        "text": "Protects you by recognizing and blocking over 15 million telephone numbers using official ARCEP data and in-app user reports."
+      },
+      {
+        "title": "Open Source Design",
+        "text": "You can view the full source code of the application to see exactly how it functions and operates on your device."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "Along with its original French design, the app is now available in Portuguese to serve more users effectively."
+      },
+      {
+        "title": "Lightweight Performance",
+        "text": "The compact application size ensures that your phone stays fast and responsive while running in the background."
+      },
+      {
+        "title": "Automatic List Refresh",
+        "text": "Number lists update automatically the moment you enable them to ensure you have the most up-to-date protection."
+      }
+    ],
+    "benefits": [
+      "Stops annoying sales and telemarketing calls automatically.",
+      "Keeps your personal information private with zero data sharing.",
+      "Runs smoothly on your phone without draining performance.",
+      "Requires no complicated settings or expert knowledge to use."
+    ],
+    "useCases": [
+      {
+        "title": "Stopping Daily Sales Calls",
+        "text": "Use the app to automatically block persistent telemarketers who interrupt your work or relaxation time."
+      },
+      {
+        "title": "Protecting Personal Privacy",
+        "text": "Keep your phone number screened against automated spam numbers without worrying about your personal data being shared."
+      },
+      {
+        "title": "Maintaining Phone Speed",
+        "text": "Run a protective screening tool on your device without dealing with heavy software that causes lag or slowdowns."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases",
+      "Contains no advertisements",
+      "Open source code for full transparency",
+      "Simple and clean user interface"
+    ],
+    "cons": [
+      "Requires Android 10 or higher to install and run",
+      "Limited to communication features focusing strictly on call blocking"
+    ],
+    "whatsNew": "The latest version adds support for the Portuguese language, automatically refreshes number lists when enabled, and includes various stability fixes and translation improvements.",
+    "faqs": [
+      {
+        "q": "Is Saracroche free to download and use?",
+        "a": "Yes, the app is completely free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application contains zero advertisements."
+      },
+      {
+        "q": "Is my data kept private?",
+        "a": "Yes, no personal data is shared by the application."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android version 10 or higher."
+      },
+      {
+        "q": "How many numbers does it block?",
+        "a": "It blocks over 15 million phone numbers based on the ARCEP list and user reports."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.6.0",
+    "writtenAt": "2026-12-12T12:30:08.929Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:08:10.190Z"

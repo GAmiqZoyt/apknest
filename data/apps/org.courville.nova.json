@@ -52,8 +52,102 @@
     "checkedAt": "2026-12-09T07:29:22.870Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download NOVA Video Player APK Free",
+    "metaDescription": "Get the official NOVA Video Player APK for Android and Android TV. Enjoy local and network media playback with automatic metadata and subtitles.",
+    "intro": [
+      "NOVA Video Player by Courville Software is an open-source video playback application built for Android phones, tablets, and Android TV devices. If you have a large library of local video files or media stored on network shares, this app helps you organize and watch everything in one convenient place.",
+      "The application stands out by bringing together files from computers, servers, NAS drives, and USB storage into a single unified multimedia collection. It automatically downloads movie and TV show artwork, descriptions, and subtitles, making it a great companion for your media library."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Universal Media Sources",
+        "text": "Play videos from your computer, network shares via FTP, SFTP, WebDAV, SMB, UPnP, or directly from external USB storage."
+      },
+      {
+        "title": "Automatic Information Scraper",
+        "text": "The app automatically retrieves online descriptions, posters, and backdrops for your movies and television shows."
+      },
+      {
+        "title": "Wide Format Support",
+        "text": "Enjoy hardware-accelerated decoding for popular video formats like MKV, MP4, AVI, WMV, and FLV, along with various subtitle types."
+      },
+      {
+        "title": "Android TV Ready",
+        "text": "Features a dedicated leanback user interface designed specifically for Android TV and Fire TV devices, complete with AC3 and DTS passthrough."
+      },
+      {
+        "title": "Flexible Browsing",
+        "text": "Browse your collection by folders, or sort movies by name, genre, year, duration, and rating while keeping track of recently played content."
+      },
+      {
+        "title": "Audio Controls",
+        "text": "Use Audio Boost mode to increase volume levels or turn on Night Mode to dynamically adjust sound during playback."
+      }
+    ],
+    "benefits": [
+      "Enjoy all your local and network videos inside a single organized library.",
+      "Never worry about manual subtitle downloads with built-in online fetching.",
+      "Navigate your media easily on big screens using the dedicated TV interface.",
+      "Keep track of what you have watched across multiple devices with Trakt integration.",
+      "Protect your privacy by temporarily disabling playback history recording."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming from Home Network",
+        "text": "Connect the app to your home server or NAS using SMB or UPnP to stream movies directly to your tablet or TV without copying files."
+      },
+      {
+        "title": "Watching Media on Android TV",
+        "text": "Use the dedicated leanback interface on your living room television for a seamless viewing experience with surround sound passthrough."
+      },
+      {
+        "title": "Offline Travel Viewing",
+        "text": "Plug in external USB storage loaded with your favorite shows and movies to watch them offline while on the go."
+      }
+    ],
+    "pros": [
+      "Completely free with no ads or in-app purchases",
+      "Supports a wide variety of video and subtitle formats",
+      "Automatic metadata downloading for posters and descriptions",
+      "Optimized leanback interface for Android TV"
+    ],
+    "cons": [
+      "Requires you to have your own local video files or network shares",
+      "Some video hardware decoding issues may require switching to software mode"
+    ],
+    "whatsNew": "The latest version updates the ffmpeg library, improves SMB server and protocol compatibility, adds provisional video end times, and introduces an intro and outro auto-skip feature.",
+    "faqs": [
+      {
+        "q": "Is NOVA Video Player free?",
+        "a": "Yes, the application is completely free to download and use with no advertisements or in-app purchases."
+      },
+      {
+        "q": "Is this original APK safe to install?",
+        "a": "Yes, this is the official, unmodified open-source application provided directly from the developers."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, the app features a dedicated leanback user interface designed specifically for Android TV and Fire TV devices."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 6.0 or higher to run properly."
+      },
+      {
+        "q": "Does the app come with pre-loaded videos?",
+        "a": "No, you need to have local video files on your device or add them by indexing your network shares for the app to display content."
+      },
+      {
+        "q": "What should I do if a video fails to play?",
+        "a": "If you experience any issues with video hardware decoding, you can easily force software decoding in the application preferences."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.4.72-20260924.2228",
+    "writtenAt": "2026-12-12T12:32:34.355Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-11T16:26:42.058Z"

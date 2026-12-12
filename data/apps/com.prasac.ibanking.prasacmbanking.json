@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "KB PRASAC Mobile APK: Manage Your Finances Easily",
+    "metaDescription": "Download KB PRASAC Mobile APK for secure, convenient banking on your Android device. Manage accounts, pay bills, and transfer funds with ease.",
+    "intro": [
+      "KB PRASAC Mobile is an official banking application designed for customers of KB PRASAC Bank Plc. It serves as a portable financial hub, allowing users to handle their banking needs directly from their Android smartphones at any time and from any location.",
+      "This app simplifies complex financial tasks into an intuitive interface. Whether you are at home or on the go, it provides a secure way to oversee your money without needing to visit a physical bank branch."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Account Opening",
+        "text": "Start your banking journey by opening a new digital account directly through the application."
+      },
+      {
+        "title": "Seamless Fund Transfers",
+        "text": "Send money quickly to other accounts within the bank or transfer funds to other financial institutions."
+      },
+      {
+        "title": "Bill Payments and Top-ups",
+        "text": "Easily pay your monthly bills and add credit to your mobile phone balance with just a few taps."
+      },
+      {
+        "title": "ATM QR Services",
+        "text": "Perform cash deposits and withdrawals using convenient QR code technology at supported ATMs."
+      },
+      {
+        "title": "Term Deposit Management",
+        "text": "Open new term deposit accounts and monitor your existing investments conveniently within the app."
+      },
+      {
+        "title": "Balance Monitoring",
+        "text": "Keep a close watch on your available funds with real-time access to your account balances."
+      }
+    ],
+    "benefits": [
+      "Complete banking tasks from the comfort of your home.",
+      "Enjoy a secure environment for all your financial transactions.",
+      "Avoid the need for physical paperwork by using digital services.",
+      "Save time with instant bill payments and fund transfers.",
+      "Access your account details 24/7 without visiting a branch."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Bill Settlement",
+        "text": "Use the app to pay utility and service bills immediately, preventing late fees."
+      },
+      {
+        "title": "Emergency Cash Withdrawal",
+        "text": "Withdraw cash from ATMs using the QR code feature if you do not have your physical card with you."
+      },
+      {
+        "title": "Managing Savings",
+        "text": "Track your term deposits and watch your interest grow by checking the app regularly."
+      }
+    ],
+    "pros": [
+      "No advertisements displayed in the app.",
+      "Completely free to download and use.",
+      "Simple and user-friendly interface for all ages.",
+      "Reliable security measures for personal financial data."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to function.",
+      "An active internet connection is required at all times."
+    ],
+    "whatsNew": "The latest update includes various bug fixes and general improvements to enhance overall performance.",
+    "faqs": [
+      {
+        "q": "Is KB PRASAC Mobile free to use?",
+        "a": "Yes, the app is free to download and does not feature any in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, KB PRASAC Mobile is the official app from KB PRASAC Bank Plc. and is built with secure protocols for financial transactions."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The application is designed specifically for mobile devices and is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "Does it work on Huawei devices?",
+        "a": "The app is compatible with Android 7.0 and up, though its functionality depends on the Google Mobile Services support on your specific device."
+      },
+      {
+        "q": "How can I contact the bank for help?",
+        "a": "You can reach them via phone at +855 (0) 86 999 911 or +855 (0) 23 999 911, or via email at info@kbprasacbank.com.kh."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.4.6",
+    "writtenAt": "2026-12-12T12:56:19.387Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:05:12.587Z"

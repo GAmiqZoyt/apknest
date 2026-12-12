@@ -45,8 +45,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Gov.gr Wallet APK for Android - Free Download",
+    "metaDescription": "Download the official Gov.gr Wallet app for Android to store your digital ID and driving license securely. Free and easy to use.",
+    "intro": [
+      "Gov.gr Wallet is the official application created by the Hellenic Republic to help people in Greece store and manage their digital documents on Android devices.",
+      "The app makes it simple to handle everyday identification needs by keeping digital versions of your identity card and driver's license right on your phone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Identity Cards",
+        "text": "Create and store your new digital identity card directly on your mobile device."
+      },
+      {
+        "title": "Digital Driving Licenses",
+        "text": "Keep your official driver's license accessible in digital format at all times."
+      },
+      {
+        "title": "Official Documents",
+        "text": "All documents are issued directly through gov.gr and carry the same legal weight as paper versions within Greece."
+      },
+      {
+        "title": "Easy Verification",
+        "text": "Control and present your digital documents quickly when needed."
+      },
+      {
+        "title": "TaxisNet Integration",
+        "text": "Set up your profile easily using your personal TaxisNet credentials."
+      }
+    ],
+    "benefits": [
+      "Leave your paper ID and driver's license at home.",
+      "Access official documents instantly on your smartphone.",
+      "Enjoy a completely free app with no hidden costs.",
+      "Experience a clean interface with no advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Everyday Identification",
+        "text": "Use your digital identity card for legal purposes within Greek territory where identification is required."
+      },
+      {
+        "title": "Driving Verification",
+        "text": "Show your digital driver's license conveniently when asked for documentation while on the road."
+      }
+    ],
+    "pros": [
+      "Official app from the Hellenic Republic",
+      "Completely free with no ads",
+      "Replaces paper documents legally in Greece",
+      "Simple setup using TaxisNet codes"
+    ],
+    "cons": [
+      "Not valid as an international travel document",
+      "Requires a confirmed mobile phone number in EMEp",
+      "Lower average user rating on the store"
+    ],
+    "whatsNew": "This version includes an upgrade to the messenger functionality.",
+    "faqs": [
+      {
+        "q": "Is Gov.gr Wallet free?",
+        "a": "Yes, the application is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is the official application provided by the Hellenic Republic for managing your digital documents."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "No, this app requires Android 9 or higher and is designed for mobile phones, not Android TV."
+      },
+      {
+        "q": "Can I use it outside of Greece?",
+        "a": "No, the digital documents are only for legal use within the Greek territory and are not international travel documents."
+      },
+      {
+        "q": "What do I need to create my digital ID?",
+        "a": "You need your personal TaxisNet codes and a confirmed mobile phone number in EMEp."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.6.4",
+    "writtenAt": "2026-12-12T12:39:49.824Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:37:55.492Z"

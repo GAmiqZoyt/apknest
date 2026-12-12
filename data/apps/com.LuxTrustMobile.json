@@ -44,8 +44,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "LuxTrust Mobile APK: Secure Digital Authentication Tool",
+    "metaDescription": "Download LuxTrust Mobile for easy, secure verification of your online banking and government services. A reliable tool for managing digital identities.",
+    "intro": [
+      "LuxTrust Mobile is a secure application designed for individuals who need a reliable way to verify their identity and authorize transactions online. Developed by LuxTrust S.A., this tool acts as a digital companion that replaces the need for physical tokens or scan devices, allowing you to handle sensitive operations directly from your Android phone.",
+      "The app is built to provide a seamless experience when accessing banking portals or government services. By utilizing your smartphone, it streamlines the authentication process through push notifications, QR code scanning, or app-to-app integration, ensuring you have a modern and secure way to manage your digital life."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Secure Authentication",
+        "text": "Safely log into partner websites such as banks and government portals without needing external hardware."
+      },
+      {
+        "title": "Transaction Validation",
+        "text": "Review and confirm financial transactions directly within the application for added security."
+      },
+      {
+        "title": "Electronic Signing",
+        "text": "Sign documents digitally with confidence, ensuring they are valid and authorized by your secure ID."
+      },
+      {
+        "title": "QR Code Scanning",
+        "text": "Simply scan the mosaic code displayed on your computer screen to generate a one-time password for quick login."
+      },
+      {
+        "title": "Push Notifications",
+        "text": "Receive direct alerts to your phone to approve or deny login attempts and pending transactions in real time."
+      },
+      {
+        "title": "Biometric Support",
+        "text": "Enhance the convenience of unlocking your app by enabling face or fingerprint recognition."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for physical security tokens.",
+      "Provides a highly secure environment for your digital identity.",
+      "Enables quick, one-tap validation for online banking.",
+      "Supports multiple device activations for flexible access.",
+      "Adheres to strict European regulatory standards."
+    ],
+    "useCases": [
+      {
+        "title": "Online Banking",
+        "text": "Use the app to securely log in to your bank account or confirm wire transfers and payments."
+      },
+      {
+        "title": "Government Services",
+        "text": "Easily access portals like guichet.lu to manage your administrative tasks and official documents."
+      },
+      {
+        "title": "Digital Documentation",
+        "text": "Use the built-in signing feature to authenticate official documents remotely."
+      }
+    ],
+    "pros": [
+      "Highly secure for financial tasks.",
+      "User-friendly interface for authentication.",
+      "No ads or in-app purchases.",
+      "Supports convenient biometric unlocking."
+    ],
+    "cons": [
+      "Does not support rooted or jailbroken devices.",
+      "Requires an existing LuxTrust account setup.",
+      "Android 9 or higher is required for compatibility."
+    ],
+    "whatsNew": "This update focuses on stability improvements, minor bug fixes, and enhanced security protocols to keep your account protected.",
+    "faqs": [
+      {
+        "q": "Is LuxTrust Mobile free to use?",
+        "a": "Yes, the app is free to download and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is designed with high security standards for electronic identity and is fully compliant with European regulations."
+      },
+      {
+        "q": "Can I use this on a rooted device?",
+        "a": "No, for security reasons, the app will not function on rooted or jailbroken devices."
+      },
+      {
+        "q": "What if I lose my phone?",
+        "a": "If you suspect your device is compromised, stop using the app and immediately call the LuxTrust helpdesk to secure your account."
+      },
+      {
+        "q": "Do I need a physical token to start?",
+        "a": "If you are already a customer, you can use your existing token to set up the app. Otherwise, you must order an electronic identity via the LuxTrust website."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.28.0",
+    "writtenAt": "2026-12-12T13:43:49.181Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:35.779Z"

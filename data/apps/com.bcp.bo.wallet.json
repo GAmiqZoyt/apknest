@@ -53,8 +53,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yape Bolivia APK - Free Mobile Wallet",
+    "metaDescription": "Download the official Yape Bolivia APK to send money, pay bills, and manage your finances easily with this free mobile wallet app.",
+    "intro": [
+      "Yape Bolivia is a digital mobile wallet created by Banco de Credito de Bolivia S.A. designed to help everyday users handle their money straight from their mobile devices. It is built for anyone in Bolivia looking for a convenient way to manage funds without needing a traditional bank account.",
+      "Backed by BCP Bolivia, the application lets you handle daily financial tasks like sending funds, paying utility bills, and topping up mobile credit entirely through your smartphone. It is completely free to use and operates with zero commissions."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Phone Number Transfers",
+        "text": "Send money to your contacts easily by using just their mobile phone numbers."
+      },
+      {
+        "title": "QR Code Payments",
+        "text": "Make quick payments or receive funds by scanning QR codes."
+      },
+      {
+        "title": "Utility Bill Payments",
+        "text": "Take care of basic services such as water, electricity, phone bills, and taxes directly from the app."
+      },
+      {
+        "title": "Mobile Top-ups",
+        "text": "Add credit or purchase data packages for Entel and Tigo networks from anywhere."
+      },
+      {
+        "title": "Interbank Transfers",
+        "text": "Send payments to other financial institutions using their account numbers."
+      },
+      {
+        "title": "Business Tools",
+        "text": "Manage assistants and run your business operations smoothly with dedicated business features."
+      }
+    ],
+    "benefits": [
+      "No bank account is required to get started.",
+      "Enjoy zero fees and 100% free transactions.",
+      "Receive money from abroad easily.",
+      "Simple registration using your mobile number and national ID.",
+      "Identity verification keeps your funds secure."
+    ],
+    "useCases": [
+      {
+        "title": "Splitting Expenses",
+        "text": "Send your share of a meal or shared cost to a friend instantly using only their phone number."
+      },
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Settle your electricity, water, and tax obligations on time without waiting in line."
+      },
+      {
+        "title": "Running Small Businesses",
+        "text": "Accept QR code payments from customers and manage sales assistants efficiently."
+      }
+    ],
+    "pros": [
+      "Completely free with no commissions",
+      "Does not require a traditional bank account",
+      "Easy registration with a phone number and ID",
+      "Includes support for international money reception"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to run",
+      "Dependent on a stable internet connection"
+    ],
+    "whatsNew": "The latest update brings performance optimizations, improved stability, and an enhanced overall user experience.",
+    "faqs": [
+      {
+        "q": "Is Yape Bolivia free to use?",
+        "a": "Yes, the service is 100% free with zero commissions on transactions."
+      },
+      {
+        "q": "Is the app safe and secure?",
+        "a": "Yes, it verifies your identity to protect your security in compliance with ASFI regulations and is backed by BCP Bolivia."
+      },
+      {
+        "q": "Do I need a bank account to use it?",
+        "a": "No, you do not need a bank account. You can register using just your mobile number and national ID card."
+      },
+      {
+        "q": "How can I add money to my wallet?",
+        "a": "You can add money via transfers, ask a friend to send you funds, or use BCP agents and ATMs."
+      },
+      {
+        "q": "Can I use Yape for mobile top-ups?",
+        "a": "Yes, you can top up mobile credit and buy data packages for both Entel and Tigo networks."
+      },
+      {
+        "q": "Does it contain ads or in-app purchases?",
+        "a": "No, the app contains no ads and no in-app purchases."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "8.20.0",
+    "writtenAt": "2026-12-12T11:33:49.157Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:47:24.335Z"

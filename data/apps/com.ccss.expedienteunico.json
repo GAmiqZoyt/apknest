@@ -48,8 +48,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download EDUS APK",
+    "metaDescription": "Get the official EDUS health app for Android to manage medical appointments, prescriptions, and health records securely.",
+    "intro": [
+      "EDUS is the official mobile application created by the Costa Rican Social Security Fund to help you manage your personal health information directly from your smartphone. Designed for patients and contributors, this tool brings your medical records, appointments, and pension details into one convenient place.",
+      "The application stands out by offering a complete view of your healthcare journey, allowing you to check your medical history, view prescribed medications, and even track health measurements that can be shared with medical professionals."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Medical Appointments",
+        "text": "Check and manage your personal medical appointments as well as those for your dependents at your assigned health facility."
+      },
+      {
+        "title": "Health Records",
+        "text": "Access your unique digital health record to view diagnoses, allergies, and currently prescribed medications."
+      },
+      {
+        "title": "Pension Information",
+        "text": "View your IVM pension scheme contribution status, pension projections, or important details if you are already a pensioner."
+      },
+      {
+        "title": "Vital Signs and Measurements",
+        "text": "Manually record your body measurements and vital signs, or integrate with Google Fit to sync compatible health data."
+      },
+      {
+        "title": "Healthcare Rights",
+        "text": "Easily validate your right to health care services directly through the mobile platform."
+      },
+      {
+        "title": "Credit Line Details",
+        "text": "Review information regarding the operation of any credit lines you may have with the IVM regime."
+      }
+    ],
+    "benefits": [
+      "Keep track of all your medical appointments without visiting a facility.",
+      "Have your prescriptions and health history available at all times.",
+      "Easily monitor and share your vital health measurements.",
+      "Manage healthcare details for both yourself and your dependents.",
+      "Stay informed about your pension status and contributions."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Upcoming Visits",
+        "text": "Patients can open the app to quickly review the dates and details of their scheduled medical appointments."
+      },
+      {
+        "title": "Reviewing Prescriptions",
+        "text": "Users can check their active medication lists and medical diagnoses while talking to a doctor or pharmacist."
+      },
+      {
+        "title": "Tracking Vital Signs",
+        "text": "Individuals can log their health measurements and sync them so healthcare professionals can view the data."
+      },
+      {
+        "title": "Managing Dependent Care",
+        "text": "Family members can oversee and manage healthcare appointments for their authorized dependents in one place."
+      }
+    ],
+    "pros": [
+      "Official app backed by the Costa Rican Social Security Fund",
+      "Completely free with no ads or in-app purchases",
+      "Integrates smoothly with Google Fit for health tracking",
+      "Allows management of dependent appointments"
+    ],
+    "cons": [
+      "Requires an email address registered with the institution to create an account",
+      "Requires a trip to a health facility if your email is not already updated in their system",
+      "Requires Android 8.1 or higher"
+    ],
+    "whatsNew": "This update includes bug fixes to improve overall performance.",
+    "faqs": [
+      {
+        "q": "Is EDUS free to download and use?",
+        "a": "Yes, the application is completely free to download and use, with no ads or in-app purchases."
+      },
+      {
+        "q": "Is it safe and secure?",
+        "a": "Yes, your data is protected behind your personal user account and password. You should keep your password private to ensure your information remains secure."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.1 or a newer version to run properly."
+      },
+      {
+        "q": "How do I create an account?",
+        "a": "You can create an account directly inside the app using the Register button on the initial screen, or through the online appointment request page on the institutional website. You must have an email registered with the health institution."
+      },
+      {
+        "q": "What should I do if my email is not registered?",
+        "a": "If you do not have an email registered with the institution, you will need to visit a health establishment in person to update your contact data."
+      },
+      {
+        "q": "Can I use this app on Android TV?",
+        "a": "The application is designed for smart mobile devices and is not optimized for Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "8.7.1",
+    "writtenAt": "2026-12-12T11:45:12.181Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:05:52.012Z"

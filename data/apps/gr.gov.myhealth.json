@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyHealth APK: Official Health Records App for Android",
+    "metaDescription": "Download MyHealth APK to securely access your prescriptions, medical certificates, and health history directly from your Android device.",
+    "intro": [
+      "MyHealth is an official application developed by the Hellenic Republic designed to help citizens manage their personal health data. It serves as a digital hub for your medical records, making it easier than ever to keep track of your information and interact with the electronic health system.",
+      "This application stands out by integrating directly with the National Electronic Health Record. It provides a clean, user-friendly way to view your medical history, manage appointments, and organize electronic documents issued by healthcare professionals, all in one central location."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Prescription Management",
+        "text": "View your electronic prescriptions and diagnostic test referrals conveniently on your phone."
+      },
+      {
+        "title": "Medical Documentation",
+        "text": "Access your electronic medical certificates issued by your doctors whenever you need them."
+      },
+      {
+        "title": "Health Records Archive",
+        "text": "Keep track of your vaccination history, test results, allergies, and past diagnoses in your personal patient file."
+      },
+      {
+        "title": "Appointment Scheduling",
+        "text": "Use the integrated tools to book and manage visits with healthcare professionals."
+      },
+      {
+        "title": "Activity Monitoring",
+        "text": "View a history of which doctors have accessed your medical data to ensure your file remains transparent."
+      },
+      {
+        "title": "Health Connect Integration",
+        "text": "Import health measurements from your device to your personal electronic health record with your consent."
+      }
+    ],
+    "benefits": [
+      "Keep your health records organized in one digital place.",
+      "Easily retrieve medical documents without paperwork.",
+      "Book your doctor appointments directly through the app.",
+      "Monitor who views your sensitive health information.",
+      "Stay updated with your full medical and vaccination history."
+    ],
+    "useCases": [
+      {
+        "title": "Visiting a Specialist",
+        "text": "Show your doctor your past diagnostic test results and history directly from your phone."
+      },
+      {
+        "title": "Managing Prescriptions",
+        "text": "Quickly access your active prescriptions when visiting a pharmacy."
+      },
+      {
+        "title": "Scheduling Appointments",
+        "text": "Use the appointment feature to find time slots for your next health check-up."
+      }
+    ],
+    "pros": [
+      "Official government-backed application",
+      "Completely free to use with no hidden fees",
+      "Contains no advertisements",
+      "Centralizes various health services into one interface"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Limited to users within the Hellenic Republic electronic system",
+      "Requires stable internet connectivity to sync records"
+    ],
+    "whatsNew": "The latest update brings improvements to the interface and fixes internal bugs for a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is the MyHealth app free to use?",
+        "a": "Yes, MyHealth is completely free and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is the official application provided by the Hellenic Republic for managing sensitive health data."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, MyHealth does not show any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires Android 8.0 or later to function properly."
+      },
+      {
+        "q": "Can I use this on Huawei devices?",
+        "a": "It can be installed on most Android devices, but please ensure your device meets the software requirements."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "This app is designed primarily for smartphones; it is not optimized for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.12.42",
+    "writtenAt": "2026-12-12T12:45:38.208Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:38:00.063Z"

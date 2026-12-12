@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Digital Post APK - Download Official App for Android",
+    "metaDescription": "Manage all your official communication from Danish public authorities securely with the Digital Post app. Download the original APK for free.",
+    "intro": [
+      "Digital Post is the official application developed by the Danish Agency for Digital Governance. It is designed to provide residents with a secure and convenient way to receive, read, and manage official messages sent by public authorities and government institutions in Denmark.",
+      "The app serves as a centralized mailbox, helping you stay organized by keeping all your government correspondence in one place. It is perfect for anyone who needs quick access to their digital post, important deadlines, and communication with public offices on their mobile device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Centralized Mailbox",
+        "text": "Access all messages from various public authorities in a single, organized interface."
+      },
+      {
+        "title": "Direct Communication",
+        "text": "You can write messages directly to the specific authorities you need to contact."
+      },
+      {
+        "title": "Folder Management",
+        "text": "Sort your messages into folders and utilize the search function to quickly locate specific information."
+      },
+      {
+        "title": "Multiple Account Access",
+        "text": "Easily switch between your personal, business, or association mailboxes if you have the necessary access."
+      },
+      {
+        "title": "Calendar Integration",
+        "text": "Save important appointments and deadlines found in your messages directly to your personal calendar."
+      },
+      {
+        "title": "Forwarding Tools",
+        "text": "Easily forward messages to other individuals, institutions, or relevant government authorities."
+      }
+    ],
+    "benefits": [
+      "Keeps all government communication in one secure location.",
+      "Saves time by letting you manage business and personal mail in one app.",
+      "Helps you stay on top of deadlines with calendar synchronization.",
+      "Provides a simple, clean interface for official correspondence.",
+      "Completely free to use with no advertisements or hidden costs."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Appointments",
+        "text": "Receive notification of a doctor's visit or public meeting and add it to your calendar immediately."
+      },
+      {
+        "title": "Business Correspondence",
+        "text": "Access official digital mail regarding your business or organization using your MitID."
+      },
+      {
+        "title": "Family Access",
+        "text": "View and manage digital post for others if you have been granted formal read access to their mailboxes."
+      }
+    ],
+    "pros": [
+      "Official app developed by the Danish government",
+      "No ads or in-app purchases",
+      "Supports multiple mailboxes including business accounts",
+      "Built-in search and folder management features"
+    ],
+    "cons": [
+      "Exclusively for government and public authority messages",
+      "Does not support mail from private banks or insurance companies",
+      "Requires Android 7.0 or higher"
+    ],
+    "whatsNew": "The latest update includes improved text formatting, the ability to forward messages to multiple authorities, and a warning system for empty messages.",
+    "faqs": [
+      {
+        "q": "Is Digital Post free to use?",
+        "a": "Yes, the app is completely free to download and use."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it is the official, unmodified app developed by the Danish Agency for Digital Governance."
+      },
+      {
+        "q": "Can I see messages from my bank here?",
+        "a": "No, the app is strictly for government and public authority communication."
+      },
+      {
+        "q": "What happens if I lose my device?",
+        "a": "You can block the application's access through the borger.dk website."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "It requires Android 7.0 or higher to function properly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "15.0.0",
+    "writtenAt": "2026-12-12T13:33:07.095Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:07:00.186Z"

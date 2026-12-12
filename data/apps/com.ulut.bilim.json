@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Күндөлүк APK for Android - Official School Diary App",
+    "metaDescription": "Download the official Күндөлүк APK to easily track school grades and academic progress directly from your Android device. Simple and reliable.",
+    "intro": [
+      "Күндөлүк is an official digital diary application developed by the Ministry of Education of Kyrgyzstan. It serves as a convenient tool for students and their families to keep track of academic performance in a modern, paperless format.",
+      "This application bridges the gap between schools and homes by providing a direct window into the grading system. It is designed to be a straightforward, helpful resource for anyone participating in the local educational system."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Official Integration",
+        "text": "Developed directly by the Ministry of Education, ensuring the information you see is connected to official school records."
+      },
+      {
+        "title": "Grade Tracking",
+        "text": "View academic progress and marks received in various subjects throughout the school year."
+      },
+      {
+        "title": "Digital Convenience",
+        "text": "Replaces the traditional paper diary, allowing you to check your status anywhere with an internet connection."
+      },
+      {
+        "title": "Ad-Free Experience",
+        "text": "The app provides a clean interface without any advertisements or commercial interruptions."
+      },
+      {
+        "title": "No Hidden Costs",
+        "text": "The service is completely free to use, with no in-app purchases or subscription requirements."
+      }
+    ],
+    "benefits": [
+      "Access your grades instantly from your mobile phone.",
+      "Eliminates the risk of losing or damaging a paper diary.",
+      "Provides a clear and reliable overview of academic performance.",
+      "Easy to navigate for students, parents, and guardians."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Daily Marks",
+        "text": "Students can quickly verify the grades they earned during the school day."
+      },
+      {
+        "title": "Monitoring Progress",
+        "text": "Parents can keep an eye on their child's academic development and identify areas needing improvement."
+      },
+      {
+        "title": "Reviewing Academic History",
+        "text": "Users can look back at past grading periods to see how performance has changed over time."
+      }
+    ],
+    "pros": [
+      "Official government-backed software",
+      "Completely free with no hidden fees",
+      "Clean interface free of ads",
+      "Lightweight and simple to use"
+    ],
+    "cons": [
+      "Requires a stable internet connection",
+      "Functionality is limited to grade viewing",
+      "Requires Android 7.0 or higher"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Күндөлүк app free to download and use?",
+        "a": "Yes, it is completely free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Is it safe to install this app?",
+        "a": "Yes, the app is developed by the Ministry of Education and is intended for school use."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is optimized for mobile phones running Android 7.0 or higher and may not work as intended on Android TV."
+      },
+      {
+        "q": "Will this work on my Huawei device?",
+        "a": "Yes, as long as your Huawei device runs a compatible version of the Android operating system (7.0 or higher)."
+      },
+      {
+        "q": "Can I use this app without an internet connection?",
+        "a": "No, you need an active internet connection to retrieve the latest grades from the server."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.84.0",
+    "writtenAt": "2026-12-12T12:53:22.385Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:35.408Z"

@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Apteka Podorozhnyk APK for Android - Free Download",
+    "metaDescription": "Download the Apteka Podorozhnyk app to order medicine, vitamins, and health supplies across Ukraine from over 2,700 pharmacy locations.",
+    "intro": [
+      "Apteka Podorozhnyk is a comprehensive medical application designed for residents of Ukraine to manage their health needs conveniently. It provides direct access to the products and services offered by one of the country's largest pharmacy networks, allowing you to browse and purchase medications, supplements, and personal care items directly from your mobile device.",
+      "What sets this app apart is its integration with thousands of physical pharmacy locations, including Podorozhnyk, BAM, and Oschad pharmacies. It offers a seamless experience that syncs between your web browser and phone, ensuring you can manage orders, find local inventory, and even locate pharmacies equipped to function during power outages."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Extensive Pharmacy Network",
+        "text": "Access over 2,700 locations across Ukraine to pick up your health supplies."
+      },
+      {
+        "title": "Smart Product Search",
+        "text": "Find specific medications easily using a search function designed to recognize typos and trade names."
+      },
+      {
+        "title": "Professional Consultations",
+        "text": "Connect with experienced pharmacists to receive advice and guidance on your medical choices."
+      },
+      {
+        "title": "Bonus Loyalty System",
+        "text": "Save on your healthcare expenses by collecting and applying bonuses with your purchases."
+      },
+      {
+        "title": "Accessible Pharmacy Locator",
+        "text": "Use the app to find pharmacies that remain operational during blackouts, where you can also charge devices."
+      },
+      {
+        "title": "Flexible Ordering",
+        "text": "Place orders for friends or family members by simply designating a different recipient during checkout."
+      }
+    ],
+    "benefits": [
+      "Manage health orders from anywhere in Ukraine.",
+      "Pay for medications securely online using your card.",
+      "Cross-platform syncing between website and mobile app.",
+      "Contribute to the Armed Forces through your pharmacy purchases.",
+      "Quickly find affordable alternatives for specific drugs."
+    ],
+    "useCases": [
+      {
+        "title": "Emergency Pharmacy Access",
+        "text": "Use the locator feature to find a nearby pharmacy that is still providing services during power interruptions."
+      },
+      {
+        "title": "Care for Family",
+        "text": "Easily purchase necessary medical supplies and have them set for pickup by a relative or friend."
+      },
+      {
+        "title": "Health Maintenance",
+        "text": "Shop for vitamins, cosmetics, and routine medications without needing to visit a physical store multiple times."
+      }
+    ],
+    "pros": [
+      "Huge network of over 2,700 locations",
+      "No ads or in-app purchases",
+      "Seamless synchronization with the web version",
+      "Helpful tools for locating active pharmacies during blackouts"
+    ],
+    "cons": [
+      "Service is limited to locations within Ukraine",
+      "Requires Android 8.0 or higher",
+      "Not intended for international use"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Apteka Podorozhnyk app free?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application from the legitimate pharmacy chain and contains no malicious code or hidden costs."
+      },
+      {
+        "q": "Can I pay for orders inside the app?",
+        "a": "Yes, you can pay for your order online using your bank card."
+      },
+      {
+        "q": "Will this work on my Huawei device?",
+        "a": "The app requires Android 8.0 or higher; if your Huawei device supports Google Play services or meets the version requirements, it should function normally."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "This app is designed for mobile phones and tablets, and it is not optimized for use on Android TV devices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.9",
+    "writtenAt": "2026-12-12T13:43:41.352Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:13:09.924Z"

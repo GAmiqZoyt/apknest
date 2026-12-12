@@ -47,8 +47,106 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Mój DHL APK Download - Official App",
+    "metaDescription": "Download Mój DHL APK to easily manage, track, and send parcels. Get the official, free Android app for hassle-free shipping.",
+    "intro": [
+      "Moj DHL is a handy shopping app developed by DHL eCommerce Poland designed to help users conveniently manage their domestic and international parcels. It is built for anyone who frequently sends, receives, or returns packages and wants a simple way to keep track of everything in one place.",
+      "With a strong rating of 4.6 and over a million installs, this application stands out by giving you full control over your deliveries. You can follow your package status in real time, watch the courier's location on a map, and handle everything from shipping without a label to opening lockers remotely."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Tracking",
+        "text": "Keep an eye on the status of your domestic and international shipments with live notifications."
+      },
+      {
+        "title": "Send Without Labels",
+        "text": "Send shipments to domestic or selected European destinations without needing to print a physical label."
+      },
+      {
+        "title": "Remote Locker Opening",
+        "text": "Open a DHL BOX 24/7 machine locker automatically and contactlessly straight from your phone."
+      },
+      {
+        "title": "Flexible Redirection",
+        "text": "Change your delivery address to a nearby DHL POP point or parcel machine if you cannot be home."
+      },
+      {
+        "title": "Pickup Extension",
+        "text": "Need more time to collect your parcel? Extend your pickup time by up to 24 hours at a locker."
+      },
+      {
+        "title": "Easy Returns",
+        "text": "Fill out your return information and drop off your package at any partner store or locker without paperwork."
+      },
+      {
+        "title": "Location Finder",
+        "text": "Use the integrated map to quickly locate the nearest pickup and drop-off points."
+      }
+    ],
+    "benefits": [
+      "Manage all your incoming and outgoing parcels directly from your smartphone.",
+      "Avoid printing labels and filling out unnecessary paperwork.",
+      "Save time by opening lockers remotely with a single tap.",
+      "Change your delivery locations easily to fit your personal schedule.",
+      "Find nearby collection points quickly using the built-in map."
+    ],
+    "useCases": [
+      {
+        "title": "Tracking a Delivery",
+        "text": "You are expecting an online order and want to check when the courier will arrive, watching their location on the map and receiving real-time status updates."
+      },
+      {
+        "title": "Returning an Online Purchase",
+        "text": "You bought an item that does not fit and need to send it back easily by filling out return details in the app and dropping it off at a partner store."
+      },
+      {
+        "title": "Redirecting a Package",
+        "text": "You realize you will not be home to receive a delivery, so you quickly change the destination to a nearby 24/7 locker using your phone."
+      }
+    ],
+    "pros": [
+      "Clean and friendly interface for easy parcel management",
+      "Real-time shipment tracking with map view",
+      "Contactless remote locker opening",
+      "No in-app purchases required"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires Android 7.0 or newer to run"
+    ],
+    "whatsNew": "Recent updates introduced improvements for a better user experience and stabilized the overall performance of the application.",
+    "faqs": [
+      {
+        "q": "Is Mój DHL free to download and use?",
+        "a": "Yes, the app is completely free to download and does not feature any in-app purchases."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, the APK provided here is the original, unmodified application straight from the developer."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or later to function properly."
+      },
+      {
+        "q": "Can I track international shipments?",
+        "a": "Yes, the app supports monitoring both domestic and international DHL Parcel shipments."
+      },
+      {
+        "q": "Does the app let me contact the courier?",
+        "a": "Yes, you can contact the courier by phone directly through the app if necessary."
+      },
+      {
+        "q": "Can I extend my parcel pickup time?",
+        "a": "Yes, you can extend your pickup time by up to 24 hours at DHL BOX 24/7 machines by using the app."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.4.7",
+    "writtenAt": "2026-12-12T11:55:03.422Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:00.205Z"

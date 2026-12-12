@@ -48,8 +48,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "eParaksts mobile APK - Secure E-Signature Tool",
+    "metaDescription": "Download the official eParaksts mobile APK for secure electronic document signing and identity verification for Latvian and EU services.",
+    "intro": [
+      "eParaksts mobile is an official productivity tool developed by VAS Latvijas Valsts radio un televīzijas centrs. It serves as a secure digital identity solution for individuals needing to verify their identity and sign documents electronically within Latvia and the broader European Union.",
+      "This application simplifies your digital life by removing the need to visit physical offices. By providing a secure way to confirm your identity, it acts as a digital bridge between citizens and various government, medical, and banking information systems."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Electronic Signing",
+        "text": "Sign contracts, invoices, and various applications digitally with the same legal weight as a handwritten signature."
+      },
+      {
+        "title": "Identity Verification",
+        "text": "Confirm your identity securely across multiple state, municipal, and private service platforms."
+      },
+      {
+        "title": "E-Service Access",
+        "text": "Use the app to authenticate yourself for e-Adrese, e-Health, and other official information systems."
+      },
+      {
+        "title": "Transaction Approval",
+        "text": "Authorized banking users can use the tool to securely confirm payments and various financial transactions."
+      },
+      {
+        "title": "TEE Support",
+        "text": "The app utilizes a Trusted Execution Environment to meet strict European Union security standards for digital identity."
+      }
+    ],
+    "benefits": [
+      "Manage official documents from anywhere in the world.",
+      "Eliminate the need to visit government institutions in person.",
+      "Access multiple EU services through a single secure identity tool.",
+      "Enjoy a completely free experience without in-app purchases.",
+      "Maintain high security standards for all digital interactions."
+    ],
+    "useCases": [
+      {
+        "title": "Signing Legal Documents",
+        "text": "Electronically sign contracts and invoices from your phone instead of needing a printer or physical travel."
+      },
+      {
+        "title": "Accessing Health Services",
+        "text": "Quickly verify your identity to access your personal information within e-Health portals."
+      },
+      {
+        "title": "Company Formation",
+        "text": "Start your business venture by signing necessary documents electronically via the mobile application."
+      }
+    ],
+    "pros": [
+      "Completely free to use",
+      "No advertisements or paid tiers",
+      "Legally recognized in the EU",
+      "Secure authentication"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Hardware must support Trusted Execution Environment (TEE)",
+      "Currently holds a low user rating"
+    ],
+    "whatsNew": "The latest version includes general usability improvements to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is eParaksts mobile free?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it is an official application that complies with EU eIDAS regulations and uses a secure Trusted Execution Environment."
+      },
+      {
+        "q": "Does this app have ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What are the system requirements?",
+        "a": "You need an Android device running version 10 or higher that supports a Trusted Execution Environment (TEE)."
+      },
+      {
+        "q": "Can I use it outside of Latvia?",
+        "a": "Yes, the app works for accessing supported e-services regardless of your physical location, including outside of Latvia."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.40.3",
+    "writtenAt": "2026-12-12T13:31:55.142Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:57.080Z"

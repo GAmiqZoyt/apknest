@@ -44,8 +44,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download eKey 2.0 APK for Secure Access - Official App",
+    "metaDescription": "Get the official eKey 2.0 APK to access Bahrain's eServices securely. Manage your digital identity with facial recognition and simple, password-free login.",
+    "intro": [
+      "eKey 2.0 is an official productivity tool developed by the Information & eGovernment Authority designed for residents and citizens of Bahrain. It serves as a unified digital identity solution, allowing users to log into various public and private sector eServices through the national portal without needing to input personal details repeatedly.",
+      "What sets this app apart is its focus on modern, secure authentication. By utilizing artificial intelligence and facial recognition technology, it ensures that your identity is verified accurately, offering a seamless experience while keeping your sensitive personal data protected and under your direct control."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Streamlined Registration",
+        "text": "The app allows you to create an account and validate your national ID easily to unlock access to a broad suite of government and private digital services."
+      },
+      {
+        "title": "Password-Free Access",
+        "text": "Eliminate the need to remember complex passwords. The app provides a secure, password-less login method to keep your account safe and accessible."
+      },
+      {
+        "title": "Advanced Facial Verification",
+        "text": "Built-in facial recognition technology enhances security by ensuring that only you can access your verified digital identity."
+      },
+      {
+        "title": "Data Privacy Controls",
+        "text": "Your information is encrypted and stored locally on your device, providing you with full oversight and control over how your data is accessed."
+      },
+      {
+        "title": "Service Authorization",
+        "text": "You can securely manage and grant permissions for others to handle specific services on your behalf when necessary."
+      }
+    ],
+    "benefits": [
+      "Reduces the need to repeatedly enter personal information.",
+      "Enhances account security using biometric technology.",
+      "Provides a single gateway for multiple national eServices.",
+      "Gives users total control over their personal data privacy.",
+      "Simplifies the login process for a better user experience."
+    ],
+    "useCases": [
+      {
+        "title": "Accessing Government Portals",
+        "text": "Use the app to quickly log into the national portal (bahrain.bh) to manage various official documents and government affairs."
+      },
+      {
+        "title": "Verifying Identity Online",
+        "text": "Perform quick identity checks using the eKYC service when prompted by participating service providers."
+      },
+      {
+        "title": "Managing Delegated Tasks",
+        "text": "Formally authorize a trusted person to complete specific transactions for you through the secure app interface."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "No ads or in-app purchase distractions.",
+      "High level of security through local encryption.",
+      "Facilitates efficient access to public services."
+    ],
+    "cons": [
+      "Requires Android 7.1 or higher to function.",
+      "Functionality is specific to residents and citizens of Bahrain.",
+      "New users may find the initial ID validation process thorough."
+    ],
+    "whatsNew": "This update includes various minor technical fixes and system enhancements to improve overall app performance.",
+    "faqs": [
+      {
+        "q": "Is eKey 2.0 free to download?",
+        "a": "Yes, this app is completely free to install and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app is developed by the official Information & eGovernment Authority and uses advanced encryption and facial recognition to protect your data."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, eKey 2.0 is a government tool and does not display any advertisements."
+      },
+      {
+        "q": "What are the minimum device requirements?",
+        "a": "You need a device running Android 7.1 or higher to use this application."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile smartphones. It is not designed for or supported on Android TV devices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.19.730",
+    "writtenAt": "2026-12-12T13:34:10.477Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:46:41.874Z"

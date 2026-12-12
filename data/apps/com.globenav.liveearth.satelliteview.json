@@ -44,8 +44,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "GlobeNav: Satellite & Live Map APK Download",
+    "metaDescription": "Explore the world with GlobeNav. Access 3D maps, live camera feeds, and real-time GPS tools for your travels. Download the latest version for Android today.",
+    "intro": [
+      "GlobeNav: Satellite & Live Map is a versatile navigation tool designed for travelers, geography buffs, and daily commuters. Developed by Lovo Software, this app brings a comprehensive suite of mapping and utility features directly to your Android device, making it easier to visualize the planet from your palm.",
+      "What sets this app apart is its ability to combine global exploration with practical daily utilities. Whether you are checking out a famous landmark through a live stream or monitoring your current speed on the road, GlobeNav provides a user-friendly interface for all your navigation and curiosity needs."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Interactive 3D Globe",
+        "text": "Spin, zoom, and explore a detailed 3D representation of Earth, allowing you to switch between street, satellite, and terrain views."
+      },
+      {
+        "title": "Global Live Cameras",
+        "text": "Access publicly available live streams from iconic locations worldwide, featuring real-time data overlays like time and local temperature."
+      },
+      {
+        "title": "Real-time Speedometer",
+        "text": "Keep track of your movement during road trips or cycling with a dedicated dashboard that displays current, average, and peak speeds."
+      },
+      {
+        "title": "Landmark Explorer",
+        "text": "Discover and learn about famous architectural wonders and historical sites across every continent."
+      },
+      {
+        "title": "Navigation Utilities",
+        "text": "Utilize built-in distance calculation tools, a digital compass for orientation, and a currency converter for your international travels."
+      },
+      {
+        "title": "GPS Tracking",
+        "text": "View your precise location on a multi-layer map to navigate routes and measure areas with accuracy."
+      }
+    ],
+    "benefits": [
+      "Visualize remote locations in 3D without leaving your home.",
+      "Monitor trip performance with an integrated speed dashboard.",
+      "Plan travel logistics using the built-in distance tools.",
+      "Stay oriented in unknown areas with a digital compass.",
+      "Quickly calculate foreign currency during your trips."
+    ],
+    "useCases": [
+      {
+        "title": "Travel Planning",
+        "text": "Use the satellite and street maps to scout destinations and measure distances before you book your trip."
+      },
+      {
+        "title": "Road Trips",
+        "text": "Mount your phone to view a live speed dashboard and track your total distance and trip duration."
+      },
+      {
+        "title": "Virtual Tourism",
+        "text": "Watch live public camera feeds to experience landmarks and city views from around the world in real time."
+      }
+    ],
+    "pros": [
+      "High level of interactivity with 3D maps",
+      "Useful combination of travel and utility tools",
+      "Clean and intuitive user interface",
+      "No in-app purchases required"
+    ],
+    "cons": [
+      "The app contains advertisements",
+      "Live camera streams depend on third-party availability",
+      "Requires Android 7.0 or newer"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is GlobeNav free to use?",
+        "a": "Yes, the app is free to download and use without any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is an original, unmodified version of the app from the developer."
+      },
+      {
+        "q": "Does it require a constant internet connection?",
+        "a": "Yes, as it relies on live map data and streaming camera feeds, an active data connection is necessary."
+      },
+      {
+        "q": "Will it work on my device?",
+        "a": "The app requires a device running Android 7.0 or later to function properly."
+      },
+      {
+        "q": "Does it track my location?",
+        "a": "The app uses your location data locally to provide navigation and speed dashboard features, but it does not share this information with third parties for tracking."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.4",
+    "writtenAt": "2026-12-12T13:39:12.031Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:42:51.256Z"

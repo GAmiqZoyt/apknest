@@ -47,8 +47,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Scapp APK - Official Finance App",
+    "metaDescription": "Manage your finances easily with the official Scapp app. Apply for loans, check rates, and view your documents securely from your Android device.",
+    "intro": [
+      "Scapp is the official mobile application from the Microfinance Organization Scapp JSC, designed to provide users with a complete digital branch right on their smartphones. It is intended for existing and new customers who want to manage their financial obligations and services with ease.",
+      "The app serves as a centralized hub for all your interactions with the organization, eliminating the need for physical branch visits. By providing a streamlined interface, it allows users to handle routine tasks quickly and securely while keeping up to date with the latest financial news and offers."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Remote Loan Applications",
+        "text": "Apply for loans with special terms directly through your phone and receive approvals in a fast, efficient manner."
+      },
+      {
+        "title": "Account Management",
+        "text": "Keep track of your active loans and view detailed information regarding your financial obligations whenever you need to."
+      },
+      {
+        "title": "Document Requests",
+        "text": "Easily request and receive important loan-related documents directly through the app without leaving your home."
+      },
+      {
+        "title": "Live Currency Rates",
+        "text": "Stay informed by checking the latest currency exchange rates provided by Scapp at any time."
+      },
+      {
+        "title": "Service Updates",
+        "text": "Receive notifications about current special offers, company news, and other relevant financial updates."
+      }
+    ],
+    "benefits": [
+      "Manage your loans entirely from your mobile device.",
+      "Save time by avoiding trips to a physical office.",
+      "Access your loan documents digitally and quickly.",
+      "Stay informed with real-time exchange rates and company news."
+    ],
+    "useCases": [
+      {
+        "title": "Applying for a Loan",
+        "text": "You can request a new loan with custom conditions and get approved without having to step out of your house."
+      },
+      {
+        "title": "Checking Financial Status",
+        "text": "Log in to see your current loan details, repayment schedules, and obligations in one clear view."
+      },
+      {
+        "title": "Monitoring Exchange Rates",
+        "text": "Use the app as a quick reference tool to see the current currency exchange rates offered by the organization."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or hidden fees.",
+      "User-friendly interface for managing finances.",
+      "Completely ad-free experience.",
+      "Saves time by digitizing branch services."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Service is specific to the Scapp financial ecosystem."
+    ],
+    "whatsNew": "The latest update includes various functional improvements and general optimizations to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is the Scapp app free to use?",
+        "a": "Yes, the app is free to download and use with no in-app purchases required."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Scapp is the official application provided by the Microfinance Organization Scapp JSC."
+      },
+      {
+        "q": "Do I need to visit a branch to get a loan?",
+        "a": "No, one of the primary features of the app is the ability to apply for loans and get approval remotely."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is designed primarily for mobile devices and may not be optimized for Android TV interfaces."
+      },
+      {
+        "q": "Will it work on Huawei devices?",
+        "a": "If your Huawei device supports Android 7.0 or higher and has access to standard app installation, you should be able to run it."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.2.270",
+    "writtenAt": "2026-12-12T13:42:03.637Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:37:19.279Z"

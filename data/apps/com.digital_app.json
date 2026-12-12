@@ -47,8 +47,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "הפניקס (The Phoenix) APK - Official Finance App",
+    "metaDescription": "Manage your insurance, investments, and credit with The Phoenix. Download the official APK for easy access to your financial accounts and reports.",
+    "intro": [
+      "The Phoenix is a financial management application developed by THE PHOENIX INSURANCE COMPANY. It is designed for individuals who have insurance, investment, or credit products with the firm and want a centralized way to monitor their information.",
+      "This tool simplifies your financial life by putting all your essential account details in one place. With a user-friendly interface, it allows customers to stay updated on their savings and policies directly from their mobile devices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Investment Overview",
+        "text": "View your current balances, deposits, investment routes, management fees, and performance returns."
+      },
+      {
+        "title": "Insurance Policy Details",
+        "text": "Easily access and review all your insurance policies, ranging from health and car to life and home coverage."
+      },
+      {
+        "title": "Loan Management",
+        "text": "Keep track of your active loans and view specific details about your current financial obligations."
+      },
+      {
+        "title": "Claims Processing",
+        "text": "Submit new insurance claims directly through the application and monitor the status of your ongoing requests."
+      },
+      {
+        "title": "Document Access",
+        "text": "View various official reports and documentation related to your financial products whenever you need them."
+      },
+      {
+        "title": "Direct Communication",
+        "text": "Receive personalized updates, important messages, and contact the company directly through the app."
+      }
+    ],
+    "benefits": [
+      "Monitor all your financial products in one centralized dashboard.",
+      "Submit and track claims without needing to call support.",
+      "Access your investment performance and savings data anytime.",
+      "Receive tailored updates and relevant information about your accounts.",
+      "Perform various account-related tasks quickly and digitally."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Savings Performance",
+        "text": "Quickly log in to see the latest returns on your provident or training funds."
+      },
+      {
+        "title": "Travel and Car Insurance Review",
+        "text": "Verify the status or details of your existing insurance policies before your next trip or commute."
+      },
+      {
+        "title": "Managing Loan Payments",
+        "text": "Check the progress and balance of your loans to stay on top of your financial planning."
+      }
+    ],
+    "pros": [
+      "Clear and organized display of financial data",
+      "Easy submission of claims",
+      "No ads or in-app purchases",
+      "Frequent app updates and improvements"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Only useful for existing customers of The Phoenix",
+      "Limited to specific financial products"
+    ],
+    "whatsNew": "The app now features a redesigned home screen to provide a more intuitive and personalized user experience.",
+    "faqs": [
+      {
+        "q": "Is the app free to use?",
+        "a": "Yes, The Phoenix is a free application with no in-app purchases or hidden costs."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official, unmodified application provided directly by the company."
+      },
+      {
+        "q": "What are the system requirements?",
+        "a": "The app requires a device running Android 10 or later."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is optimized for mobile devices and is not intended for use on Android TV."
+      },
+      {
+        "q": "Can I use this if I am not a customer?",
+        "a": "The app is designed specifically for customers who already hold insurance, investment, or credit products with The Phoenix."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.11.3",
+    "writtenAt": "2026-12-12T13:31:31.701Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:59.069Z"

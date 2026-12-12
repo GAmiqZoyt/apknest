@@ -47,8 +47,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download m10 — Digital Wallet APK",
+    "metaDescription": "Get the official m10 — Digital Wallet APK for Android. Manage money transfers, pay bills, scan QR codes, and apply for loans securely.",
+    "intro": [
+      "m10 — Digital Wallet is a finance application developed by PashaPay designed to help users handle everyday money matters directly from their mobile devices. Whether you need to settle utility bills, send funds to friends, or shop using QR codes, this software brings various financial tools together in one place. It requires Android 7.0 or higher and has been downloaded over one million times by users looking for a convenient way to manage their money.",
+      "This official application stands out by offering a completely free experience without any hidden in-app purchases or ads. Users can enjoy smooth operations with recent updates bringing bug fixes and overall stability improvements. From handling transport cards and mobile operator payments to earning bonuses and requesting VAT refunds, the tool provides a comprehensive platform for daily financial tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Bill Payments",
+        "text": "Settle charges for over 400 services, including public transport, mobile operators, utilities, internet providers, parking, and entertainment."
+      },
+      {
+        "title": "Money Transfers",
+        "text": "Send funds securely to any bank card or enjoy commission-free transfers between m10 users up to a monthly limit of 5,000 ₼."
+      },
+      {
+        "title": "QR Payments and VAT",
+        "text": "Scan QR codes at thousands of partner locations such as supermarkets and cafes, and scan receipts to receive value-added tax refunds."
+      },
+      {
+        "title": "Bonus Programs",
+        "text": "Collect bonuses and lemons through regular payments, which can then be spent on purchases, transferred to your balance, or exchanged for money."
+      },
+      {
+        "title": "Garage and Vehicle Management",
+        "text": "Add your car details to the app to easily check and pay parking fees and official traffic fines in just a few taps."
+      },
+      {
+        "title": "Online Loans",
+        "text": "Apply for financing ranging from 300 to 25,000 AZN directly through your mobile device without needing to visit a traditional bank branch."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no advertisements or in-app purchases.",
+      "Top up your balance with zero commission using terminals or bank cards.",
+      "Withdraw cash easily at participating bank ATMs.",
+      "Set up auto-payments and reminders so you never miss an important bill.",
+      "Register quickly using just your phone number or sign in instantly with Bir ID."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping and Dining",
+        "text": "Pay for groceries at major supermarkets, enjoy meals at restaurants, and collect VAT refunds by scanning your receipts straight through the app."
+      },
+      {
+        "title": "Managing Household Expenses",
+        "text": "Quickly handle utility bills for gas, electricity, and water, manage your Azəriqaz cabinet, and set up templates for fast recurring payments."
+      },
+      {
+        "title": "Transport and Travel",
+        "text": "Top up your BakıKart, pay for metro and bus rides, and handle parking fees or traffic fines without needing cash."
+      }
+    ],
+    "pros": [
+      "Supports over 400 different payment services in one place",
+      "No ads or hidden fees inside the application",
+      "Commission-free transfers between users and zero-fee balance top-ups",
+      "Includes helpful features like vehicle management and VAT refunds"
+    ],
+    "cons": [
+      "Requires an active internet connection and Android 7.0 or higher",
+      "Loan services and certain features are tailored primarily for citizens of the Republic of Azerbaijan",
+      "Cash withdrawals and specific top-up methods depend on supported local bank partners and ATMs"
+    ],
+    "whatsNew": "The latest version brings bug fixes, improved application stability, and optimized processes to ensure a smoother and faster operation.",
+    "faqs": [
+      {
+        "q": "Is m10 — Digital Wallet free to download and use?",
+        "a": "Yes, the app is completely free with no in-app purchases or advertisements."
+      },
+      {
+        "q": "What Android version is required to run this app?",
+        "a": "You need Android 7.0 or a newer version installed on your device."
+      },
+      {
+        "q": "Can I transfer money without paying a commission?",
+        "a": "Yes, transfers between m10 users are commission-free up to 5,000 ₼ per month, and you can also send funds to any bank card."
+      },
+      {
+        "q": "How can I top up my balance?",
+        "a": "You can top up your balance with zero commission using Milliön terminals as well as cards from supported local banks."
+      },
+      {
+        "q": "Can I apply for a loan using the application?",
+        "a": "Yes, eligible citizens of the Republic of Azerbaijan aged 18 to 70 can apply for online loans ranging from 300 to 25,000 AZN directly within the software."
+      },
+      {
+        "q": "How do I sign up for an account?",
+        "a": "Registration is quick and simple; you can sign up using your phone number or log in instantly via Bir ID."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.474.0",
+    "writtenAt": "2026-12-12T11:45:20.244Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:18.203Z"

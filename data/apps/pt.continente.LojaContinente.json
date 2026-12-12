@@ -48,8 +48,101 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Continente Online APK for Android",
+    "metaDescription": "Download Continente Online APK to shop groceries and household items easily on your Android device. Fast delivery across mainland Portugal.",
+    "intro": [
+      "Continente Online is a shopping application developed by Modelo Continente Hipermercados, SA, designed to help users browse and buy items easily from their mobile devices. It is intended for anyone looking to handle their household shopping conveniently without visiting a physical supermarket.",
+      "The app brings the full supermarket experience to your phone, letting you build shopping lists, check current promotional brochures, and manage your loyalty card all in one place. With flexible delivery options and secure payment methods, it provides a straightforward way to order groceries in mainland Portugal."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Convenient Shopping Lists",
+        "text": "Search for items using categories and filters, save your favorite products for later, and keep your shopping cart synced across all your devices."
+      },
+      {
+        "title": "Digital Brochures and Deals",
+        "text": "Browse all active campaigns and promotional leaflets directly inside the app to find savings on the products you need."
+      },
+      {
+        "title": "Loyalty Card Integration",
+        "text": "Link your Continente Card to your account to apply your accumulated balance and available coupons directly to your digital purchases."
+      },
+      {
+        "title": "Flexible Delivery Options",
+        "text": "Choose your preferred delivery date and time for mainland Portugal, or opt to pick up your order at a nearby store using the Click and Go service."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Complete your transactions safely using various payment methods, including MB Way and the Dá Card."
+      },
+      {
+        "title": "Order Tracking",
+        "text": "Keep an eye on the status of your purchases right from your mobile device until they arrive."
+      }
+    ],
+    "benefits": [
+      "Shop for groceries and household goods anytime and anywhere.",
+      "Access exclusive campaigns and advance news through the DeliveryZero service.",
+      "Easily apply your loyalty card balance and coupons online.",
+      "Save time by picking up orders at a store close to you."
+    ],
+    "useCases": [
+      {
+        "title": "Weekly Grocery Restock",
+        "text": "Compile your weekly shopping list, find items using filters, and schedule a convenient home delivery time for all your heavy or bulky items."
+      },
+      {
+        "title": "Checking Promotions On the Go",
+        "text": "Open the application while commuting to quickly review current brochures and plan your purchases around active discounts."
+      },
+      {
+        "title": "Quick Store Pickup",
+        "text": "Order your items online during a busy workday and collect them using Click and Go at your nearest store on your way home."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden in-app purchases.",
+      "Contains no advertisements for an uninterrupted shopping experience.",
+      "Synchronizes your cart automatically across multiple devices.",
+      "Offers multiple secure payment options like MB Way."
+    ],
+    "cons": [
+      "Home delivery services are limited to mainland Portugal.",
+      "Requires Android 7.0 or higher, which may not support older devices."
+    ],
+    "whatsNew": "The shopping experience has been improved. Update your application to access the new version.",
+    "faqs": [
+      {
+        "q": "Is Continente Online free to download?",
+        "a": "Yes, the application is completely free to download and use, with no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app is official and secure, offering safe payment methods such as MB Way and the Dá Card."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Where are deliveries available?",
+        "a": "Deliveries are available throughout mainland Portugal, and you can also choose to collect your items at a nearby store using Click and Go."
+      },
+      {
+        "q": "Can I use my Continente Card with the app?",
+        "a": "Yes, you can easily link your loyalty card to use your balance and coupons for online purchases."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "7.2.6",
+    "writtenAt": "2026-12-12T12:33:12.135Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:06.427Z"

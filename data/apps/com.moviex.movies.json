@@ -65,8 +65,93 @@
   ],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Movie5X: Discover Movie & Show APK Download",
+    "metaDescription": "Explore movies and TV shows, check streaming platforms, watch trailers, and get AI recommendations with Movie5X.",
+    "intro": [
+      "Movie5X: Discover Movie & Show is a free entertainment guide developed by Infinity Softech for Android users who want a convenient way to find films and TV series. It brings together detailed information about various titles so you do not have to search across multiple websites.",
+      "What makes this app useful is its smart recommendation system and streaming locator. Powered by TMDb metadata and JustWatch availability info, Movie5X helps you check where titles are streaming, view ratings, watch trailers, and sync your favorite lists across devices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Platform Availability",
+        "text": "Instantly check which streaming services currently offer the movies or TV shows you want to watch."
+      },
+      {
+        "title": "AI Recommendation Tool",
+        "text": "Get personalized suggestions tailored to your mood, preferred genre, language, or top-rated lists."
+      },
+      {
+        "title": "Comprehensive Title Info",
+        "text": "Access official trailers, user ratings, release details, cast biographies, and full filmographies."
+      },
+      {
+        "title": "Cloud Watchlist Sync",
+        "text": "Sign in with your Google account to save titles and synchronize your watchlist across multiple devices."
+      },
+      {
+        "title": "Smart Filtering",
+        "text": "Narrow down choices quickly by filtering content according to specific moods, languages, or genres."
+      }
+    ],
+    "benefits": [
+      "Saves time by showing where movies are streaming without opening multiple apps.",
+      "Helps you decide what to watch quickly based on your current mood.",
+      "Keeps your saved lists synchronized across devices with secure Google Sign-In.",
+      "Provides full cast details and official trailers in one convenient app."
+    ],
+    "useCases": [
+      {
+        "title": "Finding Where to Stream",
+        "text": "Search for a specific film to see which online platform currently has it in its catalog."
+      },
+      {
+        "title": "Selecting a Title by Mood",
+        "text": "Use the recommendation filters when you want to discover funny, thrilling, or romantic shows."
+      },
+      {
+        "title": "Organizing Your Watchlist",
+        "text": "Save upcoming shows to your account so you remember what to view later on any of your devices."
+      }
+    ],
+    "pros": [
+      "Free to download and use with no in-app purchases.",
+      "Useful streaming lookup powered by JustWatch data.",
+      "Easy list syncing via Google account integration.",
+      "Clean overview of ratings, trailers, and cast details."
+    ],
+    "cons": [
+      "Contains advertisements.",
+      "Does not stream or download video content directly."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Movie5X free to use?",
+        "a": "Yes, Movie5X is completely free to install and use, though it contains in-app advertisements."
+      },
+      {
+        "q": "Can I watch or download movies inside Movie5X?",
+        "a": "No, Movie5X is strictly an informational catalog and discovery app. It does not host, stream, or allow downloading of any copyrighted content."
+      },
+      {
+        "q": "Is Movie5X safe to install?",
+        "a": "Yes, downloading the original app is safe. It integrates Google Sign-In for securely syncing your user preferences."
+      },
+      {
+        "q": "What Android version do I need for Movie5X?",
+        "a": "Movie5X requires a device running Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Where does Movie5X get its movie information?",
+        "a": "The app uses metadata provided by The Movie Database (TMDb) and platform availability details from JustWatch."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "2.0.3",
+    "writtenAt": "2026-12-12T14:02:14.110Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:49:31.849Z"

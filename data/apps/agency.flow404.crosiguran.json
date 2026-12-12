@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Moja Croatia APK: Manage Your Insurance Easily",
+    "metaDescription": "Download the official Moja Croatia app to manage your insurance policies, report damages, and access health cards directly from your Android device.",
+    "intro": [
+      "Moja Croatia is the official mobile application developed by Croatia osiguranje d.d. designed to help users manage their insurance needs efficiently. This tool is perfect for existing policyholders who want a centralized and paperless way to handle their insurance documentation and services directly from their smartphone.",
+      "The application stands out by offering a comprehensive digital suite that simplifies interactions with your insurance provider. It eliminates the need for physical paperwork by providing instant access to digital health cards, payment processing, and direct communication channels for reporting claims."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Policy Management",
+        "text": "Keep a clear overview of all your active insurance policies in one place."
+      },
+      {
+        "title": "Digital Health Cards",
+        "text": "Access your health insurance information digitally whenever you need it."
+      },
+      {
+        "title": "Claims Processing",
+        "text": "Easily report property or vehicle damage and monitor the status of your claims."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Pay your insurance bills securely and without any extra fees directly within the app."
+      },
+      {
+        "title": "Policy Renewals",
+        "text": "Quickly renew your current coverage or purchase new insurance policies through the interface."
+      },
+      {
+        "title": "Member Benefits",
+        "text": "Take advantage of discounts and special offers provided through the Spektar program."
+      }
+    ],
+    "benefits": [
+      "Manage all your insurance documents in one secure digital location.",
+      "Pay premiums without incurring additional service fees.",
+      "Access vital health insurance documentation instantly.",
+      "Track the progress of your insurance claims in real-time.",
+      "Access exclusive member discounts through the Spektar program."
+    ],
+    "useCases": [
+      {
+        "title": "During a medical visit",
+        "text": "Quickly pull up your digital health card to verify your insurance coverage at the doctor's office."
+      },
+      {
+        "title": "Reporting an accident",
+        "text": "Use your phone to report damage immediately after an incident to begin the claim process faster."
+      },
+      {
+        "title": "Handling renewals",
+        "text": "Avoid late payments or lapses in coverage by renewing your policies directly from your home."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases",
+      "Clean interface free from advertisements",
+      "Simplifies the claims reporting process",
+      "Secure management of personal insurance data"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Designed primarily for clients of Croatia osiguranje"
+    ],
+    "whatsNew": "The app now features an Advent calendar running from December 1st to 24th, offering users the chance to win prizes like shopping vouchers, fuel, and technology.",
+    "faqs": [
+      {
+        "q": "Is the Moja Croatia app free?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Are there any advertisements in the app?",
+        "a": "No, Moja Croatia does not include any ads."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application provided by Croatia osiguranje d.d."
+      },
+      {
+        "q": "Does this app work on all Android devices?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Can I report damages using this app?",
+        "a": "Yes, the app provides a specific feature to report damages and track your request status."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.50.3.40",
+    "writtenAt": "2026-12-12T13:20:59.378Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:11.174Z"

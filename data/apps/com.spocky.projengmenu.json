@@ -52,8 +52,97 @@
     "checkedAt": "2026-12-09T12:56:32.707Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Projectivy Launcher APK for Android TV",
+    "metaDescription": "Transform your TV screen with Projectivy Launcher. A highly customizable, ad-free home screen replacement for Android TV and Fire TV devices.",
+    "intro": [
+      "Projectivy Launcher is a personalization tool designed for users who want to take control of their Android TV, projector, or set-top box interface. Created by Spocky, this app acts as a replacement for your default home screen, allowing you to organize your entertainment environment more effectively.",
+      "The launcher stands out by prioritizing a clean, efficient, and highly adjustable experience. With over one million installs and a strong community following, it provides users with the tools to change how their device looks and behaves, ensuring that your most important apps and settings are always just a click away."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Clean Interface",
+        "text": "Replace your standard stock launcher with a streamlined version that is free of intrusive advertisements."
+      },
+      {
+        "title": "Dynamic Wallpapers",
+        "text": "Bring your screen to life with animated video or GIF backgrounds and adjust visuals like brightness and blur to suit your style."
+      },
+      {
+        "title": "Custom Organization",
+        "text": "Sort your apps into custom categories and channels, and rename shortcuts for easier access."
+      },
+      {
+        "title": "Advanced Calibration",
+        "text": "Access professional test patterns for 4K and Dolby Vision to fine-tune your display quality."
+      },
+      {
+        "title": "System Integration",
+        "text": "Quickly jump to specific HDMI inputs or hidden device engineering menus directly from the launcher."
+      },
+      {
+        "title": "Parental Controls",
+        "text": "Manage your content easily with built-in safety settings to protect your family's viewing experience."
+      }
+    ],
+    "benefits": [
+      "Enjoy a faster, more responsive navigation speed on your TV.",
+      "Tailor the look of your home screen with custom icon packs.",
+      "Automatically back up your preferred settings and layout.",
+      "Start your favorite app or input source as soon as the device boots."
+    ],
+    "useCases": [
+      {
+        "title": "Decluttering the Home Screen",
+        "text": "Perfect for users who want to remove stock suggestions and ads, leaving only the apps they actually use."
+      },
+      {
+        "title": "Display Calibration",
+        "text": "Ideal for home theater enthusiasts who need to test their screen for judder or color accuracy using built-in patterns."
+      },
+      {
+        "title": "Enhanced Parental Management",
+        "text": "Helps parents keep TV time safe by utilizing the built-in content control features."
+      }
+    ],
+    "pros": [
+      "Completely removes stock ads",
+      "High level of personalization",
+      "Optimized for smooth performance on older hardware",
+      "Provides access to hidden device settings"
+    ],
+    "cons": [
+      "Some advanced visual customization features require an in-app purchase",
+      "Requires manual setup to fully replace the system default launcher"
+    ],
+    "whatsNew": "The latest version includes better loading times for video wallpapers with a fade-in effect, a new default wallpaper source, and various general stability optimizations.",
+    "faqs": [
+      {
+        "q": "Is Projectivy Launcher free to use?",
+        "a": "Yes, it is a free app, though some advanced personalization features are available through in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Projectivy Launcher is a widely used, reputable app that does not collect or share user data."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, it is specifically designed for Android TV and Fire TV devices."
+      },
+      {
+        "q": "Can I remove ads with this app?",
+        "a": "Yes, the launcher is designed to provide an ad-free interface compared to standard stock launchers."
+      },
+      {
+        "q": "Does it require special permissions?",
+        "a": "It uses an optional accessibility service only to allow for custom remote control shortcuts, which you can choose to enable or disable."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.74",
+    "writtenAt": "2026-12-12T13:03:19.800Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-11T16:28:59.130Z"

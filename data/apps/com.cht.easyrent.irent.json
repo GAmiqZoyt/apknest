@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "和雲iRent共享車平台 APK",
+    "metaDescription": "Download 和雲iRent共享車平台 APK to easily rent cars and motorcycles 24 hours a day in Taiwan. Safe, free, and official.",
+    "intro": [
+      "和雲iRent共享車平台 is a travel and navigation application developed by Heyun Mobile Service Corporation. It is designed for users in Taiwan who need a convenient way to rent vehicles at any time of the day or night.",
+      "As Taiwan's pioneer in round-the-clock self-service rentals, this platform lets you handle booking, vehicle pickup, payments, and drop-offs completely through your mobile device for both cars and motorcycles."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Around-the-Clock Booking",
+        "text": "Reserve or cancel your vehicle appointments at any time, 24 hours a day."
+      },
+      {
+        "title": "Multiple Vehicle Types",
+        "text": "Choose freely between renting cars or motorcycles depending on your travel needs."
+      },
+      {
+        "title": "Simple Vehicle Pickup",
+        "text": "Quickly locate and access your assigned vehicle by checking the car number in your order."
+      },
+      {
+        "title": "Easy Rental Extensions",
+        "text": "Apply to extend your vehicle usage ahead of time as long as it does not conflict with subsequent bookings."
+      },
+      {
+        "title": "Wear OS Integration",
+        "text": "Use supported wearable devices to perform basic vehicle functions like locking and unlocking doors."
+      },
+      {
+        "title": "Digital Certificate Wallet",
+        "text": "Update and verify your driver's license information easily using the digital driver's license feature."
+      }
+    ],
+    "benefits": [
+      "Access rental vehicles 24 hours a day without waiting in lines",
+      "Manage the entire rental process from booking to payment inside the app",
+      "Enjoy the flexibility of choosing between motorcycles and cars",
+      "Control basic car functions conveniently from your wrist using Wear OS",
+      "Completely free to download with no hidden in-app purchase costs"
+    ],
+    "useCases": [
+      {
+        "title": "Quick City Errands",
+        "text": "Rent a motorcycle through the platform to quickly navigate through busy city streets and complete daily tasks."
+      },
+      {
+        "title": "Weekend Road Trips",
+        "text": "Book a car ahead of time for day trips or weekend getaways with friends and family."
+      },
+      {
+        "title": "Spontaneous Travel Plans",
+        "text": "Secure a vehicle late at night or early in the morning thanks to round-the-clock reservation availability."
+      }
+    ],
+    "pros": [
+      "Available 24 hours a day for ultimate scheduling flexibility",
+      "Supports both cars and motorcycles",
+      "Wear OS support for convenient door control",
+      "No ads or in-app purchases required"
+    ],
+    "cons": [
+      "Requires user membership registration before use",
+      "Vehicle return is restricted to specified project locations",
+      "Device compatibility varies"
+    ],
+    "whatsNew": "The latest update introduces a digital certificate wallet for updating driver's license details, alongside general bug fixes and performance improvements.",
+    "faqs": [
+      {
+        "q": "Is的和雲iRent共享車平台 free to download?",
+        "a": "Yes, the app is free to download and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application from Heyun Mobile Service Corporation, though the developers recommend installing protective software on your mobile device for added data security."
+      },
+      {
+        "q": "Do I need to be a member to use the service?",
+        "a": "Yes, you must first complete the membership registration process before you can use the self-service rental features."
+      },
+      {
+        "q": "Can I extend my rental time?",
+        "a": "Yes, you can apply for a rental extension in advance as long as it does not affect subsequent customer reservations."
+      },
+      {
+        "q": "Does the app support wearable devices?",
+        "a": "Yes, you can use Wear OS wearable devices to perform basic functions such as opening and closing the vehicle doors."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is designed for mobile phones and compatible Wear OS wearable devices, rather than Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-12T12:09:22.801Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:47.272Z"

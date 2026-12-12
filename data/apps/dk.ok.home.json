@@ -47,8 +47,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OK Hjem: Dit elpris-overblik APK Download",
+    "metaDescription": "Manage your electricity usage with OK Hjem. View real-time prices, track your consumption, and optimize your energy spending on Android.",
+    "intro": [
+      "OK Hjem: Dit elpris-overblik is an official application designed to help users track their electricity usage and costs. It is perfect for those who want to stay informed about fluctuating energy prices and make smarter decisions about when to use their home appliances.",
+      "The app distinguishes itself by providing detailed insights into your local electricity rates, including taxes and grid fees. By visualizing hourly price trends, it gives you the tools needed to potentially shift your energy consumption to the most affordable times of the day."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-time Price Tracking",
+        "text": "Monitor current electricity prices and view forecasts for up to 35 hours into the future."
+      },
+      {
+        "title": "Comprehensive Cost Breakdown",
+        "text": "View total electricity prices based on your address, incorporating surcharges, taxes, and distribution costs."
+      },
+      {
+        "title": "Consumption Monitoring",
+        "text": "Track how much power you use on an hourly, daily, monthly, or yearly basis."
+      },
+      {
+        "title": "Home Screen Widgets",
+        "text": "Keep an eye on current prices and trends directly from your phone's home screen without launching the app."
+      },
+      {
+        "title": "Customizable Visuals",
+        "text": "Adjust graph colors and price range settings to match your personal preferences and energy goals."
+      },
+      {
+        "title": "Detailed Comparisons",
+        "text": "Easily compare your current electricity usage patterns against previous time periods."
+      }
+    ],
+    "benefits": [
+      "Save money by identifying the cheapest hours for electricity usage.",
+      "Get full transparency on your local electricity rates and fees.",
+      "Understand your energy habits with detailed consumption reports.",
+      "Conveniently access data via customizable home screen widgets.",
+      "Receive automatic updates for OK electricity customers."
+    ],
+    "useCases": [
+      {
+        "title": "Planning Daily Chores",
+        "text": "Check the app to find the three cheapest hours of the day before starting your laundry or running the dishwasher."
+      },
+      {
+        "title": "Budget Management",
+        "text": "Monitor your yearly or monthly energy spending to avoid unexpected costs at the end of the billing period."
+      },
+      {
+        "title": "Electric Vehicle Charging",
+        "text": "Use the consumption tracker to monitor power distribution between your general household appliances and your EV charging box."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Clean, advertisement-free user experience.",
+      "Excellent user rating of 4.8 stars.",
+      "Clear, intuitive graphical representation of price data."
+    ],
+    "cons": [
+      "Primarily designed for users in Denmark.",
+      "Requires Android 9 or newer to function.",
+      "Requires an address to calculate localized electricity pricing."
+    ],
+    "whatsNew": "The app now includes an El-Dyst feature where you can complete smart energy challenges to compete for prizes.",
+    "faqs": [
+      {
+        "q": "Is the OK Hjem app free to download and use?",
+        "a": "Yes, the app is free and contains no in-app purchases or advertisements."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the original and official app developed by OK."
+      },
+      {
+        "q": "Does this app work on older Android versions?",
+        "a": "The app requires Android 9.0 or higher to run correctly."
+      },
+      {
+        "q": "Can I see future electricity prices?",
+        "a": "Yes, the app provides forecasts for electricity prices up to 35 hours in advance."
+      },
+      {
+        "q": "Does the app show taxes and fees?",
+        "a": "Yes, it shows your total electricity price including surcharges, distribution fees, and taxes, excluding fixed grid company payments."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.10.1",
+    "writtenAt": "2026-12-12T13:45:13.456Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:56.447Z"

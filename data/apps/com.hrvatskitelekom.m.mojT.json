@@ -48,8 +48,101 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Moj Telekom HR APK for Android",
+    "metaDescription": "Download Moj Telekom HR APK to easily monitor your consumption, pay bills, and manage your Hrvatski Telekom services anytime.",
+    "intro": [
+      "Moj Telekom HR is a productivity application created by Hrvatski Telekom to help users keep track of their mobile and fixed services. It brings together all essential details about your account, current consumption, and monthly bills in one convenient place.",
+      "Designed for both regular and business users, the app allows you to handle account management directly from your mobile device. With a current rating of 4.1 from over 46,000 ratings and more than one million installs, it provides a reliable digital experience for managing telecommunication services."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Consumption Monitoring",
+        "text": "Keep an eye on your remaining data, minutes, account balance, and standing orders in real time."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Settle your monthly bills securely using credit or debit cards and Google Pay without any extra fees."
+      },
+      {
+        "title": "Home Wi-Fi Control",
+        "text": "Manage your home network remotely by changing network names, pausing internet access, or controlling connected devices."
+      },
+      {
+        "title": "Tariff Management",
+        "text": "Switch your mobile tariffs easily once a month without any contractual obligations to better fit your needs."
+      },
+      {
+        "title": "Magenta Moments",
+        "text": "Join the benefit program, collect hearts, and exchange them for special events, experiences, and sweepstakes."
+      },
+      {
+        "title": "Voucher Top-Ups",
+        "text": "Top up your own number or any other voucher number using a payment card or your monthly bill."
+      }
+    ],
+    "benefits": [
+      "Check your current account balance and data usage instantly on the go.",
+      "Access an archive of past paid and unpaid invoices to track expenses.",
+      "Chat with customer service or a helpful chatbot for quick answers.",
+      "Receive notifications about special discounts on devices and tariffs."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Quickly review your latest invoices and pay them securely with Google Pay or a card without visiting a store."
+      },
+      {
+        "title": "Managing Home Internet",
+        "text": "Pause the internet for the household or control device access remotely while away from home."
+      },
+      {
+        "title": "Top-Ups and Tariffs",
+        "text": "Add credit to a voucher number or change your mobile tariff in just a few clicks."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases",
+      "Contains no advertisements",
+      "Real-time tracking of data and minutes consumption",
+      "Easy management of home Wi-Fi networks"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to run",
+      "Primarily tailored for Hrvatski Telekom customers"
+    ],
+    "whatsNew": "The latest version brings holiday Advent treats through Magenta Moments and provides an overall improved app experience.",
+    "faqs": [
+      {
+        "q": "Is Moj Telekom HR free to download and use?",
+        "a": "Yes, the app is free to download and use, with no hidden in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires a device running Android 8.0 or later."
+      },
+      {
+        "q": "Can I pay my bills through the app?",
+        "a": "Yes, you can pay your bills without fees using a credit or debit card and Google Pay."
+      },
+      {
+        "q": "Can I manage my home Wi-Fi with this app?",
+        "a": "Yes, you can change your home network name, pause household internet, and manage connected devices remotely."
+      },
+      {
+        "q": "How can I contact support through the app?",
+        "a": "You can chat with live customer service agents or use the available chatbot for quick answers regarding your consumption."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.2623.81",
+    "writtenAt": "2026-12-12T12:02:56.240Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:15.715Z"

@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Millennium bim Smart IZI APK | Manage Finances Securely",
+    "metaDescription": "Download the Millennium bim Smart IZI APK to manage your banking on the go. View accounts, make payments, and transfer funds safely from your Android device.",
+    "intro": [
+      "Millennium bim Smart IZI is an official banking application designed to help customers manage their finances directly from their Android smartphones. It acts as a mobile branch, allowing users to keep track of their money, pay bills, and perform essential banking tasks whenever and wherever they need to.",
+      "This app stands out by offering a user-friendly navigation system that groups products like accounts, cards, and loans into an easy-to-use carousel. With a focus on both convenience and privacy, the application provides a modern interface that adapts to the user's banking segment while keeping sensitive financial data secure."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Product Carousel",
+        "text": "Easily view all your financial products, including savings, loans, and credit cards, by swiping left or right through an intuitive product carousel."
+      },
+      {
+        "title": "Privacy Mode",
+        "text": "Protect your financial information by toggling the privacy mode, which allows you to hide your account balances on the screen after you log in."
+      },
+      {
+        "title": "Flexible Payment Options",
+        "text": "The app simplifies bill payments, covering services like Credelec, TV packages, INSS payments, and phone vouchers through a dedicated payment menu."
+      },
+      {
+        "title": "Transfer Capabilities",
+        "text": "Perform various types of transfers, including intrabank and interbank transactions, as well as mobile wallet transfers like M-Pesa and E-Mola."
+      },
+      {
+        "title": "Quick Settings and Alerts",
+        "text": "Manage your banking experience by updating your email, resetting your password, or toggling biometric authentication and push notifications directly in the app."
+      },
+      {
+        "title": "Graphic Patrimony View",
+        "text": "Understand your financial health at a glance by viewing your assets and liabilities displayed in clear, intuitive charts."
+      }
+    ],
+    "benefits": [
+      "Manage your accounts 24/7 without visiting a physical branch.",
+      "Save time by setting up and reusing your favorite transactions.",
+      "Access your banking services securely using your mobile PIN.",
+      "Easily scan or generate QR codes for quick transactions.",
+      "Stay informed with real-time push notifications about your assets."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Quickly pay for electricity, TV subscriptions, or government services like INSS without leaving your home."
+      },
+      {
+        "title": "Sending Money on the Go",
+        "text": "Send funds to other bank accounts or mobile wallets like E-Mola or M-Pesa instantly from your phone."
+      },
+      {
+        "title": "Tracking Daily Expenses",
+        "text": "Review your account movements and check your balances securely while protecting your privacy with the built-in hide balance feature."
+      }
+    ],
+    "pros": [
+      "Intuitive and modernized user interface",
+      "Comprehensive suite of financial tools",
+      "Enhanced privacy controls for sensitive data",
+      "Frequent updates with new banking features"
+    ],
+    "cons": [
+      "Requires stable internet connection",
+      "May be complex for users unfamiliar with digital banking",
+      "Some features may be restricted based on customer account type"
+    ],
+    "whatsNew": "The latest update introduces Kapulana Credit for women entrepreneurs, enables the consolidation of long-term loans, and allows users to view prepaid card statements.",
+    "faqs": [
+      {
+        "q": "Is the Smart IZI app free to use?",
+        "a": "Yes, the app is free to download and use for Millennium bim customers."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "The app is the official banking solution from Millennium bim and includes security features like biometric authentication and a privacy mode for your balances."
+      },
+      {
+        "q": "What are the Android requirements?",
+        "a": "The app requires a device running Android 5.0 or higher."
+      },
+      {
+        "q": "Can I reset my password through the app?",
+        "a": "Yes, the app now allows you to reset your Internet Banking password directly within the settings area."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "The application contains ads related to bank services."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.23.0",
+    "writtenAt": "2026-12-12T12:46:00.711Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:39:02.872Z"

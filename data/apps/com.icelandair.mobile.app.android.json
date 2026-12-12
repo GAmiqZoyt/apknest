@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Icelandair App - Download Official Android APK",
+    "metaDescription": "Manage your travel easily with the Icelandair Android app. Book flights, check in, and access your boarding pass in one place. Download the official APK.",
+    "intro": [
+      "The Icelandair app is an essential travel companion designed for passengers who want to manage their flight details directly from their Android device. Whether you are planning a trip or heading to the airport, this application provides a central hub for all your travel needs.",
+      "This official app stands out by offering a seamless way to handle your bookings and Saga Club membership without any extra clutter. It keeps you updated with timely notifications and provides easy access to your digital boarding passes, ensuring you stay organized from start to finish."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Flight Booking",
+        "text": "Search for your next travel destination and book flights directly through the interface with your information automatically filled in."
+      },
+      {
+        "title": "Complete Journey Management",
+        "text": "Customize your trip before you fly by selecting your seats, adding extra baggage, or preordering meals."
+      },
+      {
+        "title": "Digital Boarding Passes",
+        "text": "Check in online through the app and save your boarding pass to your device or share it with travel companions."
+      },
+      {
+        "title": "Saga Club Integration",
+        "text": "View your Saga Club status, track your tier credits, and manage your points, including adding points from previous flights."
+      },
+      {
+        "title": "Real-time Updates",
+        "text": "Stay informed throughout your journey with helpful notifications that keep you updated on your flight status."
+      },
+      {
+        "title": "Virtual Membership Card",
+        "text": "Access your virtual Saga Club card easily or add it to your digital wallet for quick use while traveling."
+      }
+    ],
+    "benefits": [
+      "All your flight information is stored in one convenient location.",
+      "Saves time by allowing online check-in and seat selection.",
+      "Keeps you updated on flight changes with automatic alerts.",
+      "Easily manage and track your loyalty points."
+    ],
+    "useCases": [
+      {
+        "title": "Before You Travel",
+        "text": "Use the app to book your tickets and customize your journey by adding baggage and picking your preferred seat."
+      },
+      {
+        "title": "At the Airport",
+        "text": "Skip the paperwork by checking in via the app and using your digital boarding pass to get through security."
+      },
+      {
+        "title": "Loyalty Management",
+        "text": "Check your Saga Club points balance or register points for flights you have recently completed."
+      }
+    ],
+    "pros": [
+      "Clean and easy-to-use interface.",
+      "No advertisements or in-app purchases.",
+      "Simple access to loyalty program details.",
+      "Helpful notifications for your flight journey."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Features are limited to Icelandair specific services."
+    ],
+    "whatsNew": "The latest update improves the check-in navigation process and resolves an issue where boarding passes were expiring too early.",
+    "faqs": [
+      {
+        "q": "Is the Icelandair app free to use?",
+        "a": "Yes, the app is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official Icelandair application and does not contain any unauthorized modifications."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app is free from advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or higher to function properly."
+      },
+      {
+        "q": "Can I manage my Saga Club membership here?",
+        "a": "Absolutely, you can view your status, tier credits, and manage your Saga Points directly in the app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.5.4",
+    "writtenAt": "2026-12-12T13:30:48.398Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:23.984Z"

@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Astrocade: Play & Make Games APK for Android",
+    "metaDescription": "Download Astrocade APK to play endless free games and create your own using AI. Discover a new feed of short games every day.",
+    "intro": [
+      "Astrocade is a casual Android platform designed for players and creators alike. It provides an endless stream of short, free games while also letting you build your own games just by typing out your ideas. It is built for anyone who wants a constant supply of fresh games, enjoys competing with friends, or wants to make their own games without needing any coding skills.",
+      "What makes Astrocade stand out is how it combines a massive library of player-made titles with a built-in AI game maker. With over a thousand new games published daily and zero ads or in-app purchases required, it offers a safe and seamless experience for its growing community of players."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Endless Game Feed",
+        "text": "Swipe through a continuous stream of free games across genres like puzzles, action, racing, survival challenges, and role-playing games."
+      },
+      {
+        "title": "AI Game Creator",
+        "text": "Build your own playable game in just minutes by simply describing your idea in words, with art, sound, and gameplay generated automatically."
+      },
+      {
+        "title": "Personalized Recommendations",
+        "text": "The app learns what you enjoy to highlight trending titles, hidden gems, and content from your favorite creators."
+      },
+      {
+        "title": "Play With Friends",
+        "text": "Share game links with friends to challenge them, compare scores, and enjoy quick multiplayer competition anytime."
+      },
+      {
+        "title": "Safe Community",
+        "text": "Enjoy a welcoming environment protected by built-in content moderation, privacy safeguards, and clear community guidelines."
+      },
+      {
+        "title": "Monetization for Creators",
+        "text": "Publish your creations to the public feed and have the opportunity to earn money based on how many plays your games receive."
+      }
+    ],
+    "benefits": [
+      "Discover fresh free games every single day without running out of options.",
+      "Turn your imagination into a playable game in minutes without any design or coding experience.",
+      "Easily share games with friends through simple links to compete and compare scores.",
+      "Enjoy a completely free app experience with no ads or in-app purchases.",
+      "Find trending games and hidden gems tailored specifically to your personal gaming preferences."
+    ],
+    "useCases": [
+      {
+        "title": "Beating Boredom",
+        "text": "Open up the app whenever you have a few free moments to instantly play quick, fun short games that never repeat."
+      },
+      {
+        "title": "Sharing With Friends",
+        "text": "Challenge your friends to beat your scores or try out weird new game genres together by sending a quick link."
+      },
+      {
+        "title": "Prototyping Game Ideas",
+        "text": "Quickly turn a text description into a fully functioning game to share with a real audience and potentially earn money."
+      }
+    ],
+    "pros": [
+      "Thousands of free games with new titles published every day",
+      "Easy-to-use AI tool lets anyone build games without writing code",
+      "Completely free with no advertisements or in-app purchases",
+      "Simple sharing options to compete with friends"
+    ],
+    "cons": [
+      "Requires an internet connection to load new games and AI features",
+      "More complex game concepts may require extra time and adjustments to build properly",
+      "Relies entirely on user-generated and AI-generated content"
+    ],
+    "whatsNew": "General app experience improvements to help you play and create games more smoothly.",
+    "faqs": [
+      {
+        "q": "Is Astrocade free to use?",
+        "a": "Yes, both playing games and creating your own games on Astrocade are completely free with no hidden purchases."
+      },
+      {
+        "q": "Do I need coding experience to make a game?",
+        "a": "No. Astrocade features a no-code game maker where you simply describe what you want and the AI builds it for you in minutes."
+      },
+      {
+        "q": "Can I play these games with my friends?",
+        "a": "Yes, you can share any game using a link, challenge your friends, and compete against them on leaderboards."
+      },
+      {
+        "q": "How long does it take to create a game?",
+        "a": "Most games take just a few minutes to generate, though more complicated gameplay ideas may require a bit more time."
+      },
+      {
+        "q": "Can I earn money from the games I make?",
+        "a": "Yes, game creators on Astrocade can earn money based on the total number of plays their published games receive."
+      },
+      {
+        "q": "Is Astrocade safe for users?",
+        "a": "Yes, the app features built-in content moderation, privacy protections, and community guidelines to keep the platform safe and welcoming."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.4.10",
+    "writtenAt": "2026-12-12T11:35:53.404Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:14:46.342Z"

@@ -45,8 +45,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyGov.be APK - Official Belgian Government App",
+    "metaDescription": "Manage your administrative records and official documents securely with the MyGov.be app. Download the official Belgian government tool for your phone.",
+    "intro": [
+      "MyGov.be is the official mobile application developed by the Belgian government to help citizens manage their administrative tasks and personal data from their smartphones. It serves as a central hub for interacting with various public services, removing the need for physical paperwork.",
+      "This application simplifies your interactions with government authorities by providing mobile access to your documents and certificates. It is designed to be a secure and efficient way to handle official business, allowing you to access information and request forms at your own convenience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Personal Document Storage",
+        "text": "Keep your important administrative files and certificates organized in one place directly on your device."
+      },
+      {
+        "title": "Integrated My eBox",
+        "text": "Access your official electronic mailbox to stay updated with digital messages sent by the government."
+      },
+      {
+        "title": "Direct Communication",
+        "text": "Reach out to government authorities easily through the app, saving you from having to visit offices in person."
+      },
+      {
+        "title": "Document Requests",
+        "text": "Submit requests for official certificates and documents without waiting in line at the town hall."
+      },
+      {
+        "title": "Mobile Wallet Functionality",
+        "text": "Store and carry important digital versions of your documents safely in your pocket at all times."
+      }
+    ],
+    "benefits": [
+      "Manage government tasks from anywhere at any time.",
+      "Reduce reliance on physical paperwork and long queues.",
+      "Access official government data securely through one app.",
+      "Receive and store digital messages efficiently.",
+      "Enjoy a simplified, modern administrative experience."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Official Mail",
+        "text": "Use the My eBox feature to instantly read important notifications sent by various government departments."
+      },
+      {
+        "title": "Requesting Documents",
+        "text": "Apply for required certificates or records directly through your phone instead of visiting a local office."
+      },
+      {
+        "title": "Managing Personal Records",
+        "text": "Keep a organized digital library of your official government-issued files for quick reference."
+      }
+    ],
+    "pros": [
+      "Official government-backed application",
+      "Completely free to use with no advertisements",
+      "Streamlines administrative tasks",
+      "Secure and official interface"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Limited to users with Belgian government-related accounts"
+    ],
+    "whatsNew": "The latest version includes general improvements to app security, user interface design, and overall functionality for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is MyGov.be free to use?",
+        "a": "Yes, this app is completely free and contains no in-app purchases or advertisements."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it is an official application developed by the Belgian government with a strong focus on secure data handling."
+      },
+      {
+        "q": "Does this app work on Huawei devices?",
+        "a": "As long as your Huawei device runs Android 10 or higher and has access to the necessary app services, it should function correctly."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is designed primarily for mobile use, so it is not optimized for Android TV screens."
+      },
+      {
+        "q": "How do I get help if I have issues?",
+        "a": "You can contact support directly through their official contact page at www.mygov.be/contact."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.12.2 (13259)",
+    "writtenAt": "2026-12-12T13:37:36.888Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:47:12.927Z"

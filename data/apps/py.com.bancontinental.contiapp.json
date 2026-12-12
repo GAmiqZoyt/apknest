@@ -47,8 +47,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Conti Móvil APK - Download Free Android App",
+    "metaDescription": "Download Conti Móvil APK for Android. Manage your Banco Continental bank accounts, make transfers, and check balances safely and easily.",
+    "intro": [
+      "Conti Móvil is the official mobile banking application developed by Banco Continental SAECA, created specifically for bank customers who want to manage their finances directly from their smartphones. Requiring Android 8.0 or higher, this finance app brings a wide variety of banking services right to your fingertips in a simple and straightforward format.",
+      "The application stands out with its user-friendly design that lets you arrange your home screen to suit your personal preferences. With over one million installations and a strong 4.3 rating from more than 25,000 user reviews, it provides a reliable and secure way to handle everyday banking tasks without needing to visit a physical branch."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Custom Home Page",
+        "text": "Personalize the main screen of the application to easily view the features and information you use the most."
+      },
+      {
+        "title": "Secure Transactions",
+        "text": "Complete your financial transfers and payments securely using a dynamic password and optional biometric login data."
+      },
+      {
+        "title": "Account Management",
+        "text": "Check your available balances, review past account movements, and handle credit card payments online."
+      },
+      {
+        "title": "Bank and Interbank Transfers",
+        "text": "Send money quickly to accounts within the same bank or to other financial institutions."
+      },
+      {
+        "title": "Loan and Savings Tools",
+        "text": "Consult your active loans, make loan payments, and request or check on programmed savings plans."
+      },
+      {
+        "title": "Product Requests",
+        "text": "Apply for new banking products directly through the mobile platform without extra hassle."
+      },
+      {
+        "title": "Help Center Support",
+        "text": "Connect easily with a customer service operator whenever you need assistance."
+      }
+    ],
+    "benefits": [
+      "Manage your bank accounts anytime from your Android phone",
+      "Save time with shortcuts to your most frequent operations",
+      "Keep track of special promotions and bank communications",
+      "Access secure authentication options like biometrics",
+      "Handle loans and savings without visiting a branch"
+    ],
+    "useCases": [
+      {
+        "title": "Checking Daily Balances",
+        "text": "Quickly open the app to verify your available funds and recent transactions before making a purchase."
+      },
+      {
+        "title": "Transferring Funds",
+        "text": "Send money to friends or family members at other banks safely using the interbank transfer feature."
+      },
+      {
+        "title": "Paying Bills and Loans",
+        "text": "Check your current loan status and make your scheduled payments on time right from your mobile device."
+      }
+    ],
+    "pros": [
+      "Official application from Banco Continental SAECA",
+      "Free to download and use with no hidden in-app purchases",
+      "Clean interface free from advertisements",
+      "Biometric data support for quick and secure logins"
+    ],
+    "cons": [
+      "Requires an active Banco Continental account to use most features",
+      "Only compatible with Android 8.0 and newer versions",
+      "Requires an active internet connection to perform transactions"
+    ],
+    "whatsNew": "The latest version includes performance optimizations to improve overall speed and provide a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is Conti Móvil free to download?",
+        "a": "Yes, the application is completely free to download and use."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, Conti Móvil does not contain any advertisements."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, there are no hidden fees or in-app purchases required to use the app."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or a newer version to install and run this application."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it is the official unmodified application from Banco Continental SAECA and includes secure login features like dynamic passwords and biometrics."
+      },
+      {
+        "q": "Can I open a new bank account with this app?",
+        "a": "The app allows you to request new products, but it is primarily designed for existing bank customers to manage their accounts."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.8.7",
+    "writtenAt": "2026-12-12T12:19:32.153Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:41:34.226Z"

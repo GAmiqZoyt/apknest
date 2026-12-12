@@ -47,8 +47,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Bank Muscat Mobile Banking APK for Android",
+    "metaDescription": "Download Bank Muscat Mobile Banking APK to manage your bank accounts, pay bills, and transfer money securely on your Android device.",
+    "intro": [
+      "Bank Muscat Mobile Banking is a finance application developed by Bank Muscat designed to help you access and manage your bank account directly from your mobile device. Trusted by millions of users with over 5,000,000 installs, this app is built for individuals in Oman who want to handle their money digitally without needing to visit a physical branch.",
+      "The application brings around-the-clock financial management to your fingertips with a user-friendly and secure design. Whether you need to pay bills, transfer funds domestically or internationally, or update your personal details, the app provides a straightforward way to keep track of your finances in both Arabic and English."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Access",
+        "text": "Enjoy secure, around-the-clock access to your bank accounts whenever you need it."
+      },
+      {
+        "title": "Bill Payments and Top-ups",
+        "text": "Conveniently pay your bills and instantly add credit to your mobile phone numbers."
+      },
+      {
+        "title": "Money Transfers",
+        "text": "Send funds both within Oman and internationally, including the new Transfer to Wallet feature for Speed Transfer Egypt."
+      },
+      {
+        "title": "Card Management",
+        "text": "Apply or renew your cards, create or update your card PIN instantly, and quickly block lost cards."
+      },
+      {
+        "title": "Account Linking",
+        "text": "Link multiple accounts to a single debit card, and guardians can now instantly link debit cards to minor accounts."
+      }
+    ],
+    "benefits": [
+      "Manage your money 24 hours a day, 7 days a week from anywhere.",
+      "Skip trips to the branch by handling your banking tasks digitally.",
+      "Protect your financial data with built-in security and encryption features.",
+      "Navigate the app comfortably in either Arabic or English.",
+      "Keep your personal information updated with simplified address entry fields."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Bills on the Go",
+        "text": "Quickly settle your regular bills and top up mobile numbers directly from your phone while away from home."
+      },
+      {
+        "title": "Emergency Card Blocking",
+        "text": "Instantly report and block a lost debit or credit card to prevent unauthorized use."
+      },
+      {
+        "title": "Managing Minor Accounts",
+        "text": "Guardians can instantly link their debit cards to accounts held by minors."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden in-app purchases",
+      "Contains no advertisements for an uninterrupted experience",
+      "Supports both Arabic and English languages",
+      "Includes essential security features and data encryption"
+    ],
+    "cons": [
+      "Requires Android 9 or higher to run properly",
+      "Primarily designed for customers of Bank Muscat in Oman"
+    ],
+    "whatsNew": "Guardians can now instantly link debit cards to minor accounts, and a new Transfer to Wallet feature has been added for Speed Transfer Egypt alongside general bug fixes and security improvements.",
+    "faqs": [
+      {
+        "q": "Is Bank Muscat Mobile banking free to download?",
+        "a": "Yes, the app is free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it features built-in security and encryption to help keep your account information secure."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android version 9 or higher to function on your device."
+      },
+      {
+        "q": "Can I use the app in Arabic?",
+        "a": "Yes, the application is available in both Arabic and English."
+      },
+      {
+        "q": "Do I need to visit a bank branch to manage my account?",
+        "a": "No, you can manage your finances, check accounts, and handle transfers directly through the mobile app."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.56",
+    "writtenAt": "2026-12-12T11:33:04.688Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:54.674Z"

@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "METRO Companion APK for Android",
+    "metaDescription": "Download METRO Companion APK to plan shopping trips, view store promotions, check item availability, and manage digital invoices easily.",
+    "intro": [
+      "METRO Companion is a business utility application developed by METRO Digital GmbH designed to help users organize their shopping trips at METRO stores efficiently. With over 5,000,000 installs, this application brings helpful store tools directly to your Android device, requiring Android version 9 or higher to run smoothly.",
+      "This application stands out by offering a digital version of your METRO card so you can leave your physical card at home. It also gives you quick access to current promotions, item searches, store information, and digital invoices right after checkout."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Card",
+        "text": "Keep your METRO card inside the app to use easily at store entrances and cash registers."
+      },
+      {
+        "title": "Current Promotions",
+        "text": "Browse up-to-date promotional offers and seasonal categories tailored to your needs right on your home screen."
+      },
+      {
+        "title": "Article Search",
+        "text": "Look through the METRO product assortment to find items and check their availability."
+      },
+      {
+        "title": "Digital Invoices",
+        "text": "Access all your shopping invoices online anytime and anywhere immediately after checkout."
+      },
+      {
+        "title": "Store Information",
+        "text": "Find useful details and general information about different METRO store locations."
+      }
+    ],
+    "benefits": [
+      "Leave your physical card at home and use your phone at checkout.",
+      "Find out what is on promotion before you visit the store.",
+      "Check product availability quickly before heading out.",
+      "Keep track of past purchases with easily accessible online invoices.",
+      "Enjoy a smooth and reliable shopping experience with regular design updates."
+    ],
+    "useCases": [
+      {
+        "title": "Entering the Store",
+        "text": "Show your digital card from the app screen to gain entry into the METRO store without needing your physical wallet."
+      },
+      {
+        "title": "Planning Purchases",
+        "text": "Search the product catalog and look over current promotions at your local store to plan your shopping list ahead of time."
+      },
+      {
+        "title": "Managing Receipts",
+        "text": "Retrieve your store invoices digitally right after paying so you never have to worry about losing paper receipts."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Does not contain any advertisements.",
+      "Replaces physical loyalty cards and paper receipts.",
+      "Provides quick access to store promotions and product availability."
+    ],
+    "cons": [
+      "Feature availability may vary depending on your specific METRO country.",
+      "Requires Android 9 or newer, meaning it will not work on older devices."
+    ],
+    "whatsNew": "The latest update brings fresh design improvements and bug fixes for a smoother and more reliable shopping experience.",
+    "faqs": [
+      {
+        "q": "Is METRO Companion free to download?",
+        "a": "Yes, the app is completely free to install and use."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, there are no purchases required or available inside the app."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 9 or a newer version to run this app."
+      },
+      {
+        "q": "Can I use the app instead of my physical METRO card?",
+        "a": "Yes, you can use the digital card feature within the app at both the entrance and the cash register."
+      },
+      {
+        "q": "Where can I view my purchase invoices?",
+        "a": "You can access your invoices online through the app directly after checkout, anytime and anywhere."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.88",
+    "writtenAt": "2026-12-12T11:44:43.276Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:07.870Z"

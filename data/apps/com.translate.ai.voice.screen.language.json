@@ -46,8 +46,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "AI Translator: Voice & Screen APK Download",
+    "metaDescription": "Download the official AI Translator APK to break language barriers with real-time voice, text, and screen translations in over 100 languages.",
+    "intro": [
+      "AI Translator: Voice & Screen is a productivity tool created by HKL Game Studio designed to help users overcome language differences. It is an ideal companion for travelers, business professionals, and language learners who need to communicate quickly and accurately in foreign languages.",
+      "This application distinguishes itself by offering a versatile toolkit that includes voice recognition, screen translation, and a built-in dictionary. With support for over 100 languages, it serves as a reliable assistant that fits directly into your mobile device for immediate help whenever you need it."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Voice Translation",
+        "text": "Speak naturally into your device and receive immediate translations, making face-to-face conversations with locals easier."
+      },
+      {
+        "title": "Screen Translation",
+        "text": "Translate text directly over other apps, allowing you to read social media posts or websites in foreign languages without switching screens."
+      },
+      {
+        "title": "Curated Phrasebook",
+        "text": "Access a selection of essential phrases for common situations like travel, dining, or handling emergencies."
+      },
+      {
+        "title": "Integrated Dictionary",
+        "text": "Enhance your language skills by looking up specific word meanings, synonyms, and examples to better understand the context."
+      },
+      {
+        "title": "Wide Language Support",
+        "text": "Communicate effectively with global options covering more than 100 different languages."
+      }
+    ],
+    "benefits": [
+      "Breaks down language barriers instantly.",
+      "Works directly on top of other apps for convenience.",
+      "Helps improve your personal vocabulary.",
+      "Perfect for navigating travel and business abroad.",
+      "Provides high-speed, natural-sounding results."
+    ],
+    "useCases": [
+      {
+        "title": "International Travel",
+        "text": "Use the voice feature to order meals, ask for directions, or speak with drivers while abroad."
+      },
+      {
+        "title": "Reading Foreign Media",
+        "text": "Translate articles, social media posts, or websites instantly using the screen overlay functionality."
+      },
+      {
+        "title": "Language Learning",
+        "text": "Use the dictionary and phrasebook tools to study new words and practice common conversational phrases."
+      }
+    ],
+    "pros": [
+      "Simple and clean user interface.",
+      "Versatile tool for both text and voice.",
+      "Supports over 100 languages.",
+      "Does not store personal or sensitive user data."
+    ],
+    "cons": [
+      "The free version contains advertisements.",
+      "Includes in-app purchases for certain features.",
+      "Requires access to accessibility services to function on your screen."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is AI Translator free to use?",
+        "a": "Yes, the app is free to download and use, though it does contain ads and optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "The developer states they do not collect, store, or share personal or sensitive data, using information only to process translations."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "This app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Does it need special permissions?",
+        "a": "Yes, it requires access to the Accessibility Service API to capture and translate text displayed on your screen."
+      },
+      {
+        "q": "Can I use this for offline translation?",
+        "a": "The app is designed for high-speed translation, though specific offline capabilities depend on the current version features."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "110_20260907",
+    "writtenAt": "2026-12-12T13:01:32.615Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:40:31.658Z"

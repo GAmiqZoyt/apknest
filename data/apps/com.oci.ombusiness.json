@@ -46,8 +46,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OM Business APK for Merchants: Manage Payments Easily",
+    "metaDescription": "Download the official OM Business app to collect payments, track transactions, and manage your merchant funds securely from your Android device.",
+    "intro": [
+      "OM Business is a specialized mobile application developed by Orange Côte d'Ivoire S.A. designed to help merchants manage their daily commercial operations. Whether you run a formal business or an informal shop, this tool simplifies the way you interact with your customers and handle your money.",
+      "The platform stands out by offering a completely digital setup process and a transparent fee structure. It is built to be accessible to a wide range of users, ensuring that business owners have the tools they need to collect payments, move funds, and monitor their financial history without complex bureaucracy."
+    ],
+    "keyFeatures": [
+      {
+        "title": "QR Code Payments",
+        "text": "Merchants can generate a unique QR code that customers scan to make instant payments in person."
+      },
+      {
+        "title": "Remote Sales",
+        "text": "Share secure payment links through WhatsApp, social media, or SMS to collect money from customers at a distance."
+      },
+      {
+        "title": "Transaction Tracking",
+        "text": "Keep a close eye on your business health with a real-time history of all incoming and outgoing payments."
+      },
+      {
+        "title": "Easy Fund Transfers",
+        "text": "Move your money between accounts or to your own personal number without incurring any fees."
+      },
+      {
+        "title": "Free Cash Withdrawals",
+        "text": "Access your earnings at points of sale without paying any extra withdrawal charges."
+      },
+      {
+        "title": "Simplified Refunds",
+        "text": "If a transaction needs to be reversed, you can issue customer refunds quickly with just a single click."
+      }
+    ],
+    "benefits": [
+      "Enjoy fee-free payments on daily transactions up to 50,000 FCFA.",
+      "Set up your merchant account entirely through your phone in minutes.",
+      "Receive direct support and training via the app menu.",
+      "Compatible with a wide range of devices running Android 7.0 or higher."
+    ],
+    "useCases": [
+      {
+        "title": "In-Store Checkout",
+        "text": "Display your QR code at the counter for customers to quickly pay for their goods during busy hours."
+      },
+      {
+        "title": "E-commerce and Social Selling",
+        "text": "Send a digital payment link to a client on social media to close a sale remotely."
+      },
+      {
+        "title": "Cash Flow Management",
+        "text": "Use the transaction history feature to reconcile your daily sales and manage refunds as needed."
+      }
+    ],
+    "pros": [
+      "Zero fees on small daily transactions.",
+      "Fast and paperless account creation.",
+      "Integrated tools for remote and in-person payments.",
+      "Includes dedicated customer service and training resources."
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer to function.",
+      "Fees apply to transactions exceeding 50,000 FCFA per day."
+    ],
+    "whatsNew": "The latest update introduces QR code payment capabilities and faster fund transfers to help merchants operate more efficiently.",
+    "faqs": [
+      {
+        "q": "Is the OM Business app free to download?",
+        "a": "Yes, you can download and install the app for free on your Android device."
+      },
+      {
+        "q": "Are there any hidden costs in the app?",
+        "a": "The app contains no in-app purchases or hidden subscription fees, though certain transaction thresholds may trigger a 1% fee."
+      },
+      {
+        "q": "Is this app secure?",
+        "a": "OM Business is an official tool from Orange Côte d'Ivoire S.A., built with secure payment protocols for your business transactions."
+      },
+      {
+        "q": "Do I need to be an Orange Money customer to use this?",
+        "a": "No, the app is designed to be accessible to everyone, and you do not need to be an existing Orange Money customer or have an Orange SIM to use it."
+      },
+      {
+        "q": "Does it work on Android TV or Huawei devices?",
+        "a": "The app is optimized for standard Android smartphones running version 7.0 or higher. It is not designed for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.10.5",
+    "writtenAt": "2026-12-12T13:40:21.220Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:01.683Z"

@@ -44,8 +44,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Koro Loan App APK for Android",
+    "metaDescription": "Manage your finances easily with Koro Loan App. Get fast, flexible personal loans in Kenya sent directly to your M-Pesa account.",
+    "intro": [
+      "Koro Loan App is a financial service platform developed by Zenka Digital Limited designed for users in Kenya. It provides a straightforward way to access personal loans ranging from KSh 500 to KSh 200,000, which are disbursed directly to your M-Pesa account.",
+      "This app stands out by offering a quick registration process and flexible management features. Users can choose to extend their repayment deadlines or request additional funding on their current loans, giving them more control over their financial needs."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Loan Limits",
+        "text": "Start with smaller amounts and grow your credit limit up to KSh 200,000 by consistently making timely repayments."
+      },
+      {
+        "title": "Quick Disbursement",
+        "text": "Once your application is approved, the requested funds are sent to your M-Pesa account, sometimes in as little as five minutes."
+      },
+      {
+        "title": "Loan Extensions",
+        "text": "If you need more time, the app allows you to postpone your due date by 7, 14, or 30 days."
+      },
+      {
+        "title": "Top-Up Option",
+        "text": "Users can take advantage of additional financing by topping up their existing loans up to their current approved limit."
+      },
+      {
+        "title": "Accessibility Support",
+        "text": "The app includes accessibility features to assist users with disabilities in navigating the USSD-based credit assessment process."
+      }
+    ],
+    "benefits": [
+      "Simple and fast application process",
+      "Direct transfers to M-Pesa",
+      "Option to extend payment dates",
+      "Build credit history through timely payments"
+    ],
+    "useCases": [
+      {
+        "title": "Handling Unexpected Expenses",
+        "text": "When sudden costs arise, you can apply for a loan quickly to cover immediate needs."
+      },
+      {
+        "title": "Flexible Repayment Planning",
+        "text": "If your financial situation changes, you can use the extension feature to adjust your payment schedule."
+      },
+      {
+        "title": "Expanding Credit Capacity",
+        "text": "By repaying loans on time, you can gradually increase the amount you are eligible to borrow for future requirements."
+      }
+    ],
+    "pros": [
+      "No processing fees",
+      "Completely free to download and use",
+      "Easy to use interface",
+      "Available in Kenya"
+    ],
+    "cons": [
+      "Requires access to M-Pesa SMS and transaction data for credit verification",
+      "High effective annual percentage rates apply"
+    ],
+    "whatsNew": "The latest version includes improvements to the user interface for viewing pending loan applications.",
+    "faqs": [
+      {
+        "q": "Is the Koro Loan App free?",
+        "a": "Yes, the app is free to download and install on your Android device."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "The developer states that they do not store sensitive information like your M-PESA PIN, and they follow a formal privacy policy regarding your data."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The Koro Loan App is designed for mobile phones and is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "How is my creditworthiness determined?",
+        "a": "The app assesses your creditworthiness based on your transaction history, which you authorize the app to access."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "KMP.516",
+    "writtenAt": "2026-12-12T13:17:36.733Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:11.470Z"

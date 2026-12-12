@@ -45,8 +45,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download MobilisCare APK for Android - Manage Your Account",
+    "metaDescription": "Download the official MobilisCare APK to manage your account, pay bills, and track usage easily. A free, ad-free app for ATM Mobilis customers.",
+    "intro": [
+      "MobilisCare is an official mobile application designed for ATM Mobilis customers who want to take control of their telecommunications account. This tool allows users to manage their services, monitor data usage, and handle payments directly from their smartphones.",
+      "This app is built to provide an independent experience, allowing users to handle common account tasks without needing to visit a physical store or contact customer support. It is a straightforward utility designed to streamline how you interact with your mobile service provider."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Keep track of your balance, available units, and current billing status in one centralized location."
+      },
+      {
+        "title": "Usage Tracking",
+        "text": "Monitor your data, call, and SMS consumption in real-time to stay informed about your remaining allowances."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Easily top up your credit or pay your monthly bills electronically directly within the application."
+      },
+      {
+        "title": "5G Activation",
+        "text": "Eligible users can quickly activate 5G services on their lines with just a few taps."
+      },
+      {
+        "title": "Support Requests",
+        "text": "Use the MobilisCare 360 feature to report service issues and monitor the progress of your requests until completion."
+      },
+      {
+        "title": "Plan Exploration",
+        "text": "Browse through available offers and detailed service plans to find the options that best suit your needs."
+      }
+    ],
+    "benefits": [
+      "Manage your account entirely on your own schedule.",
+      "View consumption details in real-time to avoid surprises.",
+      "Make bill payments securely without leaving your home.",
+      "Access the app without incurring data costs on the ATM Mobilis network.",
+      "Stay updated on new and exclusive services as they launch."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Your Balance",
+        "text": "Quickly verify your remaining credit or units before making an important call."
+      },
+      {
+        "title": "Paying Bills",
+        "text": "Clear your monthly mobile bills using electronic payment options while on the go."
+      },
+      {
+        "title": "Top-up for Others",
+        "text": "Use the app to conveniently add credit to a friend or family member's account."
+      },
+      {
+        "title": "Reporting Issues",
+        "text": "Submit a report via the 360 section if you experience service interruptions and track the resolution status."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Does not contain any advertisements.",
+      "No in-app purchases required.",
+      "Data usage is free when connected to the ATM Mobilis network."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Functionality is limited to ATM Mobilis network users."
+    ],
+    "whatsNew": "The latest update introduces a welcome bonus for users, new migration offers, and general stability improvements to fix existing bugs.",
+    "faqs": [
+      {
+        "q": "Is MobilisCare free to use?",
+        "a": "Yes, the app is free to download, contains no ads, and has no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, unmodified application provided by ATM Mobilis."
+      },
+      {
+        "q": "Does the app consume my mobile data?",
+        "a": "Access to the app is free of charge when you are connected to the ATM Mobilis network."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "You need Android 7.0 or a newer version to run this application."
+      },
+      {
+        "q": "Can I use this app if I am not a Mobilis customer?",
+        "a": "The app is specifically designed for ATM Mobilis subscribers to manage their accounts."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-12T13:07:54.375Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:14:41.840Z"

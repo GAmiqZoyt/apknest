@@ -48,8 +48,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Alza APK for Android",
+    "metaDescription": "Shop a huge variety of products from your phone with the official Alza shopping app for Android. Completely free and safe to install.",
+    "intro": [
+      "Welcome to the Alza shopping app, created by Alza.cz a.s. to bring a massive selection of goods straight to your mobile device. If you are tired of browsing multiple websites to find what you need, this shopping tool puts everything in one handy place right in your pocket.",
+      "Designed for everyday shoppers who value convenience, this application helps you browse, purchase, and track your orders seamlessly. With over one million installs and a solid 4.2 rating from more than 105,000 user reviews, it is a trusted choice for online shopping."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Convenient Mobile Shopping",
+        "text": "Browse and buy a wide range of products directly from Alzashop.com using your smartphone."
+      },
+      {
+        "title": "Helpful Location Alerts",
+        "text": "Allows the app to use background location to remind you when you are passing by a branch where your order is waiting for collection."
+      },
+      {
+        "title": "Faster Pickups",
+        "text": "Start the collection process right inside the application so you can head straight to the counter and get your items quicker."
+      },
+      {
+        "title": "Bank Payment Preferences",
+        "text": "Set your preferred application for handling bank payments to make checkouts smoother."
+      },
+      {
+        "title": "Regular Improvements",
+        "text": "Benefit from continuous bug fixes and minor enhancements based directly on user feedback."
+      }
+    ],
+    "benefits": [
+      "Access a massive variety of goods in one single app",
+      "Never forget to pick up an order when passing a branch",
+      "Enjoy a shopping experience completely free of advertisements",
+      "Make purchases with zero in-app purchases required",
+      "Get timely notifications when your items are ready"
+    ],
+    "useCases": [
+      {
+        "title": "Quick Everyday Shopping",
+        "text": "Search for and purchase items you need throughout the day without having to sit at a computer."
+      },
+      {
+        "title": "Hassle-Free Store Pickups",
+        "text": "Receive a friendly reminder while commuting home from work if you happen to walk or drive past your designated pickup branch."
+      },
+      {
+        "title": "Streamlined Checkouts",
+        "text": "Set your favorite banking app as the default payment method for faster and easier transactions."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use",
+      "Contains zero advertisements",
+      "No hidden in-app purchases",
+      "Useful location-based pickup reminders",
+      "Developed by a trusted retailer"
+    ],
+    "cons": [
+      "Requires Android 6.0 or newer",
+      "Background location features require permission to function properly",
+      "Internet connection is required to browse and buy"
+    ],
+    "whatsNew": "This release includes bug fixes and minor enhancements based on user feedback, along with a new option to set a preferred application for bank payments.",
+    "faqs": [
+      {
+        "q": "Is the Alza app free to download?",
+        "a": "Yes, the application is entirely free to download and use."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "Yes, the app is safe, official, and unmodified, with no ads or in-app purchases."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 6.0 or higher to run this application."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, there are no advertisements included in this application."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, the app does not feature any in-app purchases."
+      },
+      {
+        "q": "How do pickup reminders work?",
+        "a": "The app uses background location to notify you if you are passing by a branch where an order is waiting for you to collect."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2026.24.0",
+    "writtenAt": "2026-12-12T11:49:41.527Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:39:10.807Z"

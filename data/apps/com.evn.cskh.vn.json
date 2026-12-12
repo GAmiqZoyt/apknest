@@ -46,8 +46,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "EVN CSKH APK - Official Vietnam Electricity App",
+    "metaDescription": "Manage your electricity services, view bills, and stay updated on power schedules with the official EVN CSKH app for Android.",
+    "intro": [
+      "EVN CSKH is the official customer service mobile application developed by Vietnam Electricity. It is designed to help electricity users across the country manage their accounts and access essential utility information directly from their smartphones.",
+      "This app simplifies how customers interact with the electricity provider. By bringing service management to a digital platform, it helps users stay informed about their power consumption and service status without needing to visit an office."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Bill Management",
+        "text": "Easily look up your current and past electricity bills and handle payments through the application."
+      },
+      {
+        "title": "Outage Notifications",
+        "text": "Stay updated with scheduled power outage information in your local area to plan your activities accordingly."
+      },
+      {
+        "title": "Usage Tracking",
+        "text": "Monitor your electricity usage patterns to stay informed about your household consumption."
+      },
+      {
+        "title": "Safety Guidelines",
+        "text": "Access important information regarding electrical safety to keep your home and family protected."
+      },
+      {
+        "title": "Enhanced Security",
+        "text": "The app includes smartOTP integration for secure linking of customer accounts and services."
+      }
+    ],
+    "benefits": [
+      "Quickly check your electricity bills anytime.",
+      "Receive notifications about local power maintenance schedules.",
+      "Access energy safety tips directly on your phone.",
+      "Secure account management with modern authentication features.",
+      "Reduced need for in-person visits to electricity service centers."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Monthly Bills",
+        "text": "Use the app at the end of each month to view your electricity charges and ensure your account is up to date."
+      },
+      {
+        "title": "Planning Around Maintenance",
+        "text": "Before starting a power-intensive project, check the app to see if there are any scheduled outages in your neighborhood."
+      },
+      {
+        "title": "Securing Your Account",
+        "text": "Link your services using the smartOTP feature to ensure your personal data and account details remain protected."
+      }
+    ],
+    "pros": [
+      "Official application from Vietnam Electricity",
+      "Completely free to download and use",
+      "Contains no advertisements",
+      "No in-app purchases required",
+      "Frequent performance improvements"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "App security measures may block devices deemed unsafe"
+    ],
+    "whatsNew": "The latest update introduces smartOTP for account linking, improved security measures for detecting unsafe devices, and general performance enhancements.",
+    "faqs": [
+      {
+        "q": "Is the EVN CSKH app free?",
+        "a": "Yes, this app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official application provided by Vietnam Electricity, designed with built-in security measures like smartOTP."
+      },
+      {
+        "q": "Does this app have advertisements?",
+        "a": "No, the application is ad-free."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires a device running Android 7.0 or higher."
+      },
+      {
+        "q": "Can I use this app on my TV?",
+        "a": "The application is designed specifically for mobile phones and may not be optimized for Android TV interfaces."
+      },
+      {
+        "q": "Does it work on Huawei devices?",
+        "a": "The app works on standard Android devices; as long as your device supports Android 7.0 and Google Play services, it should function correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.261109",
+    "writtenAt": "2026-12-12T13:16:52.268Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:14:03.351Z"

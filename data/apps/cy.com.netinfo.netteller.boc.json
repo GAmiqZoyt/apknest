@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Bank of Cyprus APK - Manage Your Finances Securely",
+    "metaDescription": "Download the Bank of Cyprus app to manage your accounts, make transfers, and pay bills securely from your mobile device. Simple and free banking.",
+    "intro": [
+      "The Bank of Cyprus app is the official mobile banking solution designed for customers of the Bank of Cyprus. It provides a convenient way to handle your daily financial tasks, such as checking balances and moving money, directly from your Android device.",
+      "This application simplifies banking by providing a secure interface that allows you to manage everything from savings and loans to cards and credit products. With an emphasis on user experience, it ensures you stay connected to your finances whenever you need it."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Overview",
+        "text": "Access a consolidated view of your current accounts, savings, cards, and loans in one place."
+      },
+      {
+        "title": "Easy Transfers",
+        "text": "Send funds between your own accounts or to other Bank of Cyprus customers, as well as local or international banks."
+      },
+      {
+        "title": "QuickPay Services",
+        "text": "Make fast mobile payments to other bank customers using their phone or account numbers."
+      },
+      {
+        "title": "Biometric Login",
+        "text": "Securely access your accounts using your fingerprint or face recognition on supported devices."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Conveniently settle your utility bills and manage direct debits directly through the app."
+      },
+      {
+        "title": "Manage Finances",
+        "text": "Open new eFixed deposit accounts, apply for credit cards, and review detailed transaction histories."
+      }
+    ],
+    "benefits": [
+      "Manage your money on the go without visiting a branch.",
+      "Fast, secure, and user-friendly banking interface.",
+      "Full control over your accounts, cards, and loans.",
+      "Easy payment options for bills and transfers.",
+      "Personalize your experience with account aliases."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Money Management",
+        "text": "Quickly check your available balance and recent transaction history before making a purchase."
+      },
+      {
+        "title": "Splitting Expenses",
+        "text": "Use the QuickPay feature to send money to friends or family who are also customers of the bank."
+      },
+      {
+        "title": "Paying Bills",
+        "text": "Stay on top of your monthly expenses by paying utility bills directly from your phone."
+      }
+    ],
+    "pros": [
+      "User-friendly and intuitive interface.",
+      "No ads or in-app purchases.",
+      "Supports secure biometric authentication.",
+      "Wide range of banking features available."
+    ],
+    "cons": [
+      "Requires active 1bank credentials to use.",
+      "Does not support all banking institutions for account aggregation."
+    ],
+    "whatsNew": "The latest update focuses on improving the overall banking experience through routine maintenance and bug fixes.",
+    "faqs": [
+      {
+        "q": "Is the Bank of Cyprus app free?",
+        "a": "Yes, the app is free to download and use, though standard bank commissions and charges for specific transactions may apply."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is a secure banking tool. The bank will never ask for your personal details via email or pop-ups."
+      },
+      {
+        "q": "What version of Android is required?",
+        "a": "The app requires Android version 9 or higher to function properly."
+      },
+      {
+        "q": "Can I use this on any phone?",
+        "a": "It is designed for Android smartphones that meet the minimum operating system requirements."
+      },
+      {
+        "q": "Do I need to sign up for something?",
+        "a": "Yes, you need to have 1bank credentials to use the application. You can apply for these online or by contacting the bank."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "26.12.1",
+    "writtenAt": "2026-12-12T13:20:44.193Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:23.442Z"

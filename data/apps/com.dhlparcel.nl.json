@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My DHL APK for Android",
+    "metaDescription": "Download the official My DHL app to track, send, and manage your parcels easily on your Android device.",
+    "intro": [
+      "My DHL is a lifestyle application developed by DHL ECOMMERCE NETHERLANDS BV designed to help users easily handle their package deliveries. It is a great tool for anyone who frequently sends or receives parcels and wants to keep all their shipping information organized in one convenient place.",
+      "The application stands out by letting you effortlessly monitor inbound and outbound shipments. By simply linking the email addresses you use for online shopping, your incoming orders automatically show up in the main dashboard so you never miss a delivery."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Parcel Tracking",
+        "text": "Keep a close eye on shipments coming to you and packages you have sent out."
+      },
+      {
+        "title": "Automatic Updates",
+        "text": "Add your online shopping email addresses to automatically populate your parcel overview."
+      },
+      {
+        "title": "Delivery Management",
+        "text": "Choose different delivery options if you will not be home to receive your package."
+      },
+      {
+        "title": "Language Support",
+        "text": "The application can be used in both Dutch and English depending on your preference."
+      },
+      {
+        "title": "Feedback Option",
+        "text": "Easily share your suggestions and comments with the developers to help improve the service."
+      }
+    ],
+    "benefits": [
+      "Never lose track of your online orders again.",
+      "Easily adjust delivery choices to fit your daily schedule.",
+      "View all your sent and incoming shipments in a single overview.",
+      "Enjoy a faster and more stable experience with the latest updates.",
+      "Browse links smoothly without leaving the application window."
+    ],
+    "useCases": [
+      {
+        "title": "Tracking Online Shopping",
+        "text": "Link your shopping email to automatically see every new purchase heading to your address."
+      },
+      {
+        "title": "Managing Absences",
+        "text": "Change your delivery preferences when you know you will not be home to accept a package."
+      },
+      {
+        "title": "Sending Packages",
+        "text": "Keep a clear record of any outbound shipments you have dropped off with DHL."
+      }
+    ],
+    "pros": [
+      "Simple and clean overview of all DHL parcels",
+      "Automatic parcel loading using your email address",
+      "Allows custom management of delivery options",
+      "Available in multiple languages like Dutch and English"
+    ],
+    "cons": [
+      "Includes advertisements",
+      "Requires Android 10 or newer to install"
+    ],
+    "whatsNew": "Links opened from inside the app now stay within the application, and overall performance has been improved for greater speed and stability.",
+    "faqs": [
+      {
+        "q": "Is My DHL free to download?",
+        "a": "Yes, the app is free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Is downloading the original APK safe?",
+        "a": "Yes, downloading the original and unmodified APK from ApkNest ensures you get the authentic application provided by DHL ECOMMERCE NETHERLANDS BV."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires Android 10 or a newer version to run properly."
+      },
+      {
+        "q": "Can I track parcels automatically?",
+        "a": "Yes, by adding the email addresses you use for online shopping, your parcels will appear in the overview automatically."
+      },
+      {
+        "q": "Can I change how my package is delivered if I am not home?",
+        "a": "Yes, you can manage your DHL delivery options to suit your personal schedule."
+      },
+      {
+        "q": "What languages does the app support?",
+        "a": "My DHL is available in both Dutch and English."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.10.0",
+    "writtenAt": "2026-12-12T11:47:04.446Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:39:58.420Z"

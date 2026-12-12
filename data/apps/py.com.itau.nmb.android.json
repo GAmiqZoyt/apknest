@@ -46,8 +46,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Itaú Paraguay APK for Android - Free Download",
+    "metaDescription": "Download the official Itaú Paraguay app for Android. Manage your bank account, pay bills, and transfer money safely from your phone.",
+    "intro": [
+      "Itaú Paraguay is the official mobile banking application developed by Banco Itaú Paraguay S.A. Designed specifically for bank customers, this tool lets you handle your everyday finances directly from your smartphone without needing to visit a branch or make phone calls.",
+      "The application brings your bank account to your fingertips, letting you check balances, make digital payments, and transfer funds at any time. With strong security measures like an iToken and transaction PINs, it ensures your banking activities remain protected while offering a comfortable, user-friendly experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Balance and Movement Tracking",
+        "text": "Check your available funds and review recent account activity instantly whenever you need to."
+      },
+      {
+        "title": "Money Transfers",
+        "text": "Send funds securely to other Itaú accounts, different banks, financial institutions, and cooperatives without extra transfer fees."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Skip the physical lines by paying public and private services, credit cards, and loans directly through your phone."
+      },
+      {
+        "title": "QR Code Purchases",
+        "text": "Buy goods and services quickly and easily by scanning QR codes using the mobile application."
+      },
+      {
+        "title": "Customizable Home Screen",
+        "text": "Organize your products in your preferred order, choose which items stay visible, and set up your favorite shortcuts."
+      },
+      {
+        "title": "Built-in Search Engine",
+        "text": "Quickly find the specific service you need to pay for using the integrated search tool and save your favorites for later."
+      }
+    ],
+    "benefits": [
+      "Manage your money 24 hours a day from any location.",
+      "Avoid waiting in long lines at physical bank branches.",
+      "Save on transfer costs when sending money to various institutions.",
+      "Keep your financial information secure with personal access and transaction PINs."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Save time by settling your public and private utility bills, loans, and credit cards from the comfort of your home."
+      },
+      {
+        "title": "Sending Money to Friends",
+        "text": "Transfer funds instantly to other people's bank accounts or cooperatives without incurring any service fees."
+      },
+      {
+        "title": "Checking Funds on the Go",
+        "text": "Instantly review your available balance before making a purchase or checking your recent transaction history."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden in-app purchases.",
+      "Clean interface with no annoying advertisements.",
+      "Customizable home layout to match your viewing preferences.",
+      "Free transfers to Itaú and other participating financial networks."
+    ],
+    "cons": [
+      "Requires an active account with Banco Itaú Paraguay S.A. to function.",
+      "Needs an active internet connection to access banking features.",
+      "Requires Android 8.0 or higher to install and run properly."
+    ],
+    "whatsNew": "You can now personalize your home screen by organizing your products in your preferred order, choosing what stays visible, and setting up your favorite shortcuts.",
+    "faqs": [
+      {
+        "q": "Is the Itaú Paraguay app free to download?",
+        "a": "Yes, the application is completely free to download and contains no ads or in-app purchases."
+      },
+      {
+        "q": "Is this mobile banking app safe to use?",
+        "a": "Yes, it uses an access PIN, a transaction PIN, and an active iToken generated within the security section to protect your transactions."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or higher to install the current version of this app."
+      },
+      {
+        "q": "Can I transfer money to other banks for free?",
+        "a": "Yes, you can make money transfers at no cost to Itaú accounts, other banks, financial institutions, and cooperatives."
+      },
+      {
+        "q": "Do I need to be an Itaú client to use this app?",
+        "a": "Yes, the application is designed for Itaú clients who need to access their accounts and manage their products."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "No, this application is designed for mobile phones and requires touch or standard phone navigation rather than Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.10.1",
+    "writtenAt": "2026-12-12T11:58:05.209Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:41:35.091Z"

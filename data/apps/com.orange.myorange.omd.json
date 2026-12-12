@@ -48,8 +48,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My Orange Moldova APK for Android",
+    "metaDescription": "Download the official My Orange Moldova APK to manage your account balance, minutes, internet traffic, and block spam calls easily.",
+    "intro": [
+      "Welcome to My Orange Moldova, a handy tool designed for Orange Abonament, PrePay, and Internet Acum PrePay customers. This official application allows you to easily keep track of your mobile services directly from your Android device.",
+      "The app brings your essential account management tools together in one place, letting you handle everything from checking remaining data to recharging balances on the go with just a few taps."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Monitoring",
+        "text": "Instantly check your current account balance, available minutes, and remaining internet traffic."
+      },
+      {
+        "title": "Online Recharges",
+        "text": "Top up any Orange account securely using a bank card whenever you need to."
+      },
+      {
+        "title": "Service Management",
+        "text": "Add new options and services, manage your favorite numbers, and change your tariff plan directly from your phone."
+      },
+      {
+        "title": "Anti-Spam Protection",
+        "text": "Identify unwanted, telemarketing, or spam calls before answering, and choose to block them automatically."
+      },
+      {
+        "title": "Flexible Authentication",
+        "text": "Log in initially using an active Orange 3G or 4G mobile data connection, after which you can also use Wi-Fi or your Orange Account."
+      }
+    ],
+    "benefits": [
+      "Quickly view your remaining data and minutes without dialing codes.",
+      "Avoid annoying telemarketing calls with built-in spam protection.",
+      "Top up accounts instantly using a bank card.",
+      "Manage multiple services and favorite numbers in one convenient location.",
+      "Enjoy free data usage within most sections of the application."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Data on the Go",
+        "text": "Quickly look up how many internet megabytes you have left before streaming a video outdoors."
+      },
+      {
+        "title": "Blocking Unwanted Callers",
+        "text": "Activate anti-Spam protection to automatically stop telemarketers from disturbing your day."
+      },
+      {
+        "title": "Quick Account Top-ups",
+        "text": "Recharge an Orange PrePay account using a bank card directly through the app without visiting a physical store."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden in-app purchases.",
+      "Contains no advertisements.",
+      "Data usage inside the app is generally free of charge.",
+      "Simplifies account and plan management for Orange customers."
+    ],
+    "cons": [
+      "Requires a 3G or 4G connection for initial authentication.",
+      "Data traffic used in roaming is charged according to standard roaming rates.",
+      "Some specific sections like Orange Stores and Orange Chat use regular data traffic."
+    ],
+    "whatsNew": "The latest update brings performance improvements to provide a smoother, faster, and more intuitive customer experience.",
+    "faqs": [
+      {
+        "q": "Is My Orange Moldova free to download?",
+        "a": "Yes, the app is entirely free to download and use."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, unmodified application provided directly by Orange Moldova."
+      },
+      {
+        "q": "Do I need an Orange connection to log in?",
+        "a": "You need an active Orange 3G or 4G internet connection for your initial authentication, which stays valid for 14 days."
+      },
+      {
+        "q": "Does using the app consume my mobile data?",
+        "a": "Data traffic used within the app is free, except for the Orange Stores and Orange Chat sections."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android version 8.0 or higher to run properly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "8.9.0",
+    "writtenAt": "2026-12-12T12:08:59.973Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:38:10.518Z"

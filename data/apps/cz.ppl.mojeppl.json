@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "mojePPL APK: Manage Shipments & Rewards Easily",
+    "metaDescription": "Download the official mojePPL app to track shipments, earn loyalty rewards, and manage deliveries directly from your Android device.",
+    "intro": [
+      "The mojePPL app by PPL CZ s.r.o. is a comprehensive business tool designed to help users track, manage, and send parcels with ease. It is perfect for anyone who frequently uses PPL services and wants to keep all their shipment details organized in one convenient place.",
+      "What makes this app stand out is its integrated loyalty program, which allows users to earn points, complete challenges, and unlock special discounts on future shipments. It combines practical logistics management with rewarding incentives, all inside a user-friendly interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Tracking",
+        "text": "Keep an eye on your parcels 24/7 with a map view that shows the route, delivery progress, and the number of stops before your driver arrives."
+      },
+      {
+        "title": "Loyalty Program",
+        "text": "Earn points and level up by using PPL services, giving you the chance to send parcels at a discount or even for just 1 CZK."
+      },
+      {
+        "title": "Easy Shipment Dispatch",
+        "text": "Send a package in just four simple steps with an in-app guide that assists you through the process, payment, and final dispatch."
+      },
+      {
+        "title": "Interactive Map",
+        "text": "Easily locate the nearest PPL Parcelbox or Parcelshop using the interactive map, which includes updated information about holiday and vacation availability."
+      },
+      {
+        "title": "Shipment Measurement",
+        "text": "Not sure about package sizes? Use your phone camera with the built-in measurement tool to quickly determine the size of your shipment."
+      },
+      {
+        "title": "Personalized Notifications",
+        "text": "Stay informed about your parcel status and PPL updates by enabling push notifications so you never miss an important alert."
+      }
+    ],
+    "benefits": [
+      "Manage all your incoming and outgoing shipments from a single account.",
+      "Save money on shipping through the integrated loyalty program.",
+      "Quickly find drop-off and pick-up locations near you.",
+      "Receive real-time updates on the progress of your deliveries.",
+      "Easily reroute or return parcels without stress."
+    ],
+    "useCases": [
+      {
+        "title": "Regular Online Shoppers",
+        "text": "Track multiple orders from various email addresses under one account to ensure you are ready for delivery."
+      },
+      {
+        "title": "Sending Gifts or Goods",
+        "text": "Use the guided four-step process to prepare and ship items comfortably from home starting at 76 CZK."
+      },
+      {
+        "title": "Frequent PPL Users",
+        "text": "Collect points through every shipment to reach higher loyalty levels and access exclusive shipping discounts."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive user interface",
+      "Completely free to use with no hidden in-app purchases",
+      "Clean experience with no advertisements",
+      "Useful tools like parcel measurement and driver rating"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Features are primarily focused on the Czech logistics market"
+    ],
+    "whatsNew": "The latest version introduces live map tracking for your parcel, the ability to rate your driver, improved accuracy for holiday opening hours, and general bug fixes for better performance.",
+    "faqs": [
+      {
+        "q": "Is the mojePPL app free?",
+        "a": "Yes, the app is free to download and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is the official application developed by PPL CZ s.r.o. and it is safe to use."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is designed for mobile devices and is not optimized for Android TV or other large screen systems."
+      },
+      {
+        "q": "Can I use it on Huawei devices?",
+        "a": "The app works on Android devices running version 8.0 or higher; please check your device's compatibility with Google Play services."
+      },
+      {
+        "q": "Can I track shipments from different emails?",
+        "a": "Yes, the app allows you to track shipments associated with different email addresses under one single account."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.19.0005",
+    "writtenAt": "2026-12-12T13:19:25.025Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:43.879Z"

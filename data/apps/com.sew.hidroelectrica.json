@@ -45,8 +45,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download iHidro APK for Android - Manage Electricity Easily",
+    "metaDescription": "Download the official iHidro APK to manage your Hidroelectrica account. Track usage, view bills, and submit meter readings directly from your Android phone.",
+    "intro": [
+      "iHidro is the official mobile application from Hidroelectrica designed for customers to manage their electricity accounts with ease. Available for Android devices, this app provides a straightforward way to monitor your energy services directly from your smartphone at any time.",
+      "This application stands out by bringing essential account management tools into one accessible space. With features like usage tracking and self-service meter reporting, it helps users stay informed about their energy habits without needing to visit a physical office or contact support."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Access and handle your primary electricity account details whenever and wherever you are."
+      },
+      {
+        "title": "Consumption Tracking",
+        "text": "Review your electric consumption through simple, easy-to-read charts that help you understand your energy habits."
+      },
+      {
+        "title": "Billing History",
+        "text": "Keep track of all your past bills and payment records with detailed information available in the app."
+      },
+      {
+        "title": "Usage Comparison",
+        "text": "Analyze your monthly patterns to see how your electricity usage changes over time."
+      },
+      {
+        "title": "Self Meter Reading",
+        "text": "Update your current meter reading quickly and conveniently with just a single tap."
+      },
+      {
+        "title": "Smart Notifications",
+        "text": "Opt-in to receive important alerts regarding your service through your chosen contact channels."
+      }
+    ],
+    "benefits": [
+      "Keep your energy usage data in one place.",
+      "Easily review payment history and billing status.",
+      "Report meter readings without phone calls.",
+      "Understand usage trends through visual graphs.",
+      "Receive timely service updates."
+    ],
+    "useCases": [
+      {
+        "title": "Monthly Budgeting",
+        "text": "Use the consumption graphs to understand your monthly energy costs and plan your household expenses accordingly."
+      },
+      {
+        "title": "Quick Reporting",
+        "text": "Submit your self-meter reading quickly during the designated period to ensure your bills reflect your actual usage."
+      },
+      {
+        "title": "Account Monitoring",
+        "text": "Quickly check your payment history or account status while on the go to ensure everything is up to date."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive user interface",
+      "Contains no advertisements",
+      "No in-app purchases required",
+      "Official application from Hidroelectrica"
+    ],
+    "cons": [
+      "Requires Android 9 or newer",
+      "Designed specifically for Hidroelectrica customers"
+    ],
+    "whatsNew": "The latest version brings performance and stability enhancements to make the app run smoother.",
+    "faqs": [
+      {
+        "q": "Is the iHidro app free to use?",
+        "a": "Yes, iHidro is free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official customer application from Hidroelectrica and is safe to install."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 9 or a higher version installed on your device to use this app."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the iHidro app does not display any advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV or Huawei devices?",
+        "a": "The app is designed primarily for smartphones running Android 9+. While it may install on some Huawei devices that support Google services, it is not optimized for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.20",
+    "writtenAt": "2026-12-12T13:20:04.637Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:36.196Z"

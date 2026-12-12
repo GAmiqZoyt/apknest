@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Diagnostyka - więcej niż wynik APK Download",
+    "metaDescription": "Manage your medical lab results and monitor your health easily with the official Diagnostyka app. Download the original Android app for free.",
+    "intro": [
+      "Diagnostyka - więcej niż wynik is a medical application designed to help users track their health records and laboratory test results directly on their Android devices. It serves as a personal health management tool for anyone looking to stay organized with their medical data.",
+      "This application simplifies how you manage your health information by providing instant access to your test history, preventive care tools, and a convenient way to purchase health tests. It is built to keep your sensitive data secure while ensuring you stay informed about your well-being."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Test History",
+        "text": "Verified users can access a full archive of their laboratory test results covering the last ten years."
+      },
+      {
+        "title": "Prophylactometer",
+        "text": "An integrated tool that tracks your preventive care level and alerts you when it is time to repeat specific tests."
+      },
+      {
+        "title": "Secure Access",
+        "text": "Keep your health information safe with biometric login or a secure PIN, supported by mObywatel or mojeID verification."
+      },
+      {
+        "title": "LiDia Assistant",
+        "text": "An interactive chat feature that helps you identify which medical tests you might consider based on your reported symptoms."
+      },
+      {
+        "title": "PDF Management",
+        "text": "Easily save your laboratory reports as PDF files to share them with your doctors or keep for your own personal records."
+      },
+      {
+        "title": "Integrated Store",
+        "text": "Browse and purchase a wide variety of individual medical tests or complete health packages directly through the interface."
+      }
+    ],
+    "benefits": [
+      "Stay organized with a decade of test data in one place.",
+      "Get instant notifications as soon as your results are ready.",
+      "Keep your private health information secure with biometric protection.",
+      "Easily find nearby collection points using the built-in search tool.",
+      "Understand your health status better with professional result interpretations."
+    ],
+    "useCases": [
+      {
+        "title": "Routine Health Tracking",
+        "text": "Use the app to keep a consistent log of your blood work and other tests over several years to monitor long-term health trends."
+      },
+      {
+        "title": "Preparing for Doctor Visits",
+        "text": "Quickly export your latest results into a PDF format to present them clearly to your physician during an appointment."
+      },
+      {
+        "title": "Scheduling Preventive Care",
+        "text": "Use the Prophylactometer to ensure you never miss a recurring check-up that is necessary for maintaining your health."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to clutter the user experience.",
+      "Strong focus on data security and identity verification.",
+      "Includes helpful tools like a BMI calculator and symptom-based test suggestions."
+    ],
+    "cons": [
+      "The app does not provide actual medical diagnoses.",
+      "Requires a verified account to access the full 10-year result history.",
+      "Limited to users who use the specific services provided by Diagnostyka."
+    ],
+    "whatsNew": "The latest version introduces reminders in the Prophylactometer based on your test results and includes general performance improvements for better stability and speed.",
+    "faqs": [
+      {
+        "q": "Is the Diagnostyka app free to use?",
+        "a": "Yes, the app is free and does not contain any in-app purchases or subscription fees."
+      },
+      {
+        "q": "Is this app safe for my private data?",
+        "a": "The app uses secure login methods like biometrics and PINs, and supports official verification services like mObywatel to protect your privacy."
+      },
+      {
+        "q": "Does the app provide medical advice?",
+        "a": "No, the app is for information purposes only and does not replace the professional services or diagnosis of a doctor."
+      },
+      {
+        "q": "Will this work on my Android device?",
+        "a": "The app requires Android 7.0 or higher to function properly."
+      },
+      {
+        "q": "Can I use this app on my Android TV?",
+        "a": "The app is designed primarily for mobile use on smartphones and may not be optimized for Android TV interfaces."
+      },
+      {
+        "q": "Is this app available for Huawei devices?",
+        "a": "Yes, as long as your Huawei device runs Android 7.0 or higher and supports the necessary Google services or platform requirements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.5.0",
+    "writtenAt": "2026-12-12T13:43:09.676Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:41:57.396Z"

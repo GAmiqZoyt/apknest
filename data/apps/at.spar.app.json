@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download SPAR APK",
+    "metaDescription": "Download the official SPAR app for Android to access exclusive coupons, digital receipts, and easy ways to save on your grocery shopping.",
+    "intro": [
+      "The official SPAR application helps shoppers in Austria make the most of their grocery trips. Designed for anyone who regularly shops at SPAR, EUROSPAR, and INTERSPAR, this shopping assistant puts digital savings tools directly on your mobile device.",
+      "Brought to you by SPAR Österreich, this free shopping tool brings together digital customer cards, promotional flyers, and product details in one convenient place. With over one million installs and a high user rating, it is a popular companion for everyday supermarket visits."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Personal Barcode",
+        "text": "Access your unique SPAR code inside the app and have it scanned at the register during checkout to automatically apply your benefits."
+      },
+      {
+        "title": "Joker Discounts",
+        "text": "Use Jokers during your purchases to reduce the price of eligible items by twenty-five percent."
+      },
+      {
+        "title": "Product Catalog",
+        "text": "Browse over thirty thousand items, checking real-time details such as ingredients, nutritional values, prices, and availability."
+      },
+      {
+        "title": "Exclusive Coupons",
+        "text": "Discover special digital coupons regularly to lower your grocery bill even further with every store visit."
+      },
+      {
+        "title": "Digital Receipts",
+        "text": "Keep track of past purchases digitally, helping you save paper and speed up your time at the checkout counter."
+      },
+      {
+        "title": "Store Finder",
+        "text": "Locate nearby SPAR locations quickly, check opening hours, view additional services, and find region-specific offers."
+      }
+    ],
+    "benefits": [
+      "Save money automatically by scanning your personal barcode at checkout.",
+      "View current flyers and news from SPAR, EUROSPAR, and INTERSPAR anywhere.",
+      "Access ingredient lists and allergen information for thousands of products.",
+      "Reduce paper clutter by keeping all your store receipts stored digitally.",
+      "Find local store hours and services easily using the built-in map locator."
+    ],
+    "useCases": [
+      {
+        "title": "Planning Weekly Groceries",
+        "text": "Browse the product world beforehand to check prices, active promotions, and item availability across food and household categories."
+      },
+      {
+        "title": "Checking Out at the Register",
+        "text": "Open your personal barcode on your phone screen for the cashier to scan, applying your savings and collecting benefits instantly."
+      },
+      {
+        "title": "Finding Local Store Information",
+        "text": "Use the store locator when traveling to find the closest branch, check if it is currently open, and view regional discounts."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden costs.",
+      "Contains no advertisements to interrupt your browsing.",
+      "Includes digital receipts for better purchase tracking.",
+      "Provides quick access to regional coupons and store flyers."
+    ],
+    "cons": [
+      "Requires Android 10 or higher to install and run properly.",
+      "Mainly designed for shoppers located in Austria.",
+      "Requires an active internet connection to load real-time product data and coupons."
+    ],
+    "whatsNew": "The latest update brings improved search, filters, and categories for easier product discovery, alongside a better layout for banners, store teasers, and coupons.",
+    "faqs": [
+      {
+        "q": "Is the SPAR app free to download?",
+        "a": "Yes, the app is completely free to install and use."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official unmodified application provided directly by SPAR Österreich."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, there are no in-app purchases required or offered within the app."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 10 or newer to use this application."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "27.0.0",
+    "writtenAt": "2026-12-12T11:47:53.330Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:06.498Z"

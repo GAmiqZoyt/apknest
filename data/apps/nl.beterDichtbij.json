@@ -46,8 +46,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "BeterDichtbij APK for Android",
+    "metaDescription": "Download the official BeterDichtbij APK to securely message, share photos, and video call with your trusted healthcare providers in the Netherlands.",
+    "intro": [
+      "BeterDichtbij is a medical application created by Dutch hospitals and healthcare organizations to help patients maintain secure digital contact with their care providers. It is designed for anyone receiving care from participating organizations such as hospitals, rehabilitation centers, mental health care, or home care.",
+      "The app allows you to ask questions, read treatment details at your own pace, and stay connected safely. Over a million people have installed the app to communicate with their doctors and nurses from anywhere."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Direct Messaging",
+        "text": "Exchange messages, photos, and files securely with your own healthcare provider whenever you need."
+      },
+      {
+        "title": "Video Calling",
+        "text": "Connect face-to-face with your doctor or care professional through integrated video calls."
+      },
+      {
+        "title": "Self-Measurements",
+        "text": "Easily share your self-measurements with your healthcare providers to keep them updated on your health."
+      },
+      {
+        "title": "Reliable Health Info",
+        "text": "Access trusted information about health and illness, including resources from Thuisarts.nl."
+      },
+      {
+        "title": "Flexible Notifications",
+        "text": "Easily turn notifications on or off for individual conversations depending on your preference."
+      },
+      {
+        "title": "Conversation Banners",
+        "text": "View practical information about digital contact directly inside your chat if your care organization enables it."
+      }
+    ],
+    "benefits": [
+      "Communicate safely with trusted Dutch healthcare organizations.",
+      "Read care and treatment information calmly whenever you want.",
+      "Manage contact with multiple healthcare providers in a single app.",
+      "Protect your privacy with a secure personal PIN code.",
+      "Completely free to use with no advertisements or in-app purchases."
+    ],
+    "useCases": [
+      {
+        "title": "Asking Post-Treatment Questions",
+        "text": "Send a quick message or photo to your nurse or doctor at home if you have questions about your recent care or recovery."
+      },
+      {
+        "title": "Remote Video Consultations",
+        "text": "Attend scheduled video appointments with your healthcare provider directly through the app without needing to travel."
+      },
+      {
+        "title": "Sharing Health Data",
+        "text": "Send your routine health measurements straight to your medical team for review between appointments."
+      }
+    ],
+    "pros": [
+      "Official and original app backed by Dutch healthcare organizations",
+      "High security standards with medical confidentiality",
+      "Completely free with no ads or hidden purchases",
+      "Over one million downloads with a strong user rating"
+    ],
+    "cons": [
+      "Requires an invitation from your healthcare provider to get started",
+      "Only works with participating healthcare organizations in the Netherlands",
+      "Requires Android 8.0 or higher"
+    ],
+    "whatsNew": "You can now easily turn notifications on or off for each conversation individually. Additionally, a new banner provides practical information about digital contact if your healthcare organization has enabled it.",
+    "faqs": [
+      {
+        "q": "Is BeterDichtbij free to download and use?",
+        "a": "Yes, the app is completely free, contains no advertisements, and has no in-app purchases."
+      },
+      {
+        "q": "Is my medical data safe and private?",
+        "a": "Yes, conversations take place in a highly secured environment where medical confidentiality applies, and your data remains with your healthcare organization."
+      },
+      {
+        "q": "How do I start using the app?",
+        "a": "Your healthcare provider must first invite you via email. Once you receive it, you can download the app, activate it once, and set up your secure PIN code."
+      },
+      {
+        "q": "Can I contact multiple healthcare providers?",
+        "a": "Yes, you can use BeterDichtbij to stay in touch with multiple different healthcare organizations that offer the service."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or a newer version to run properly."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "No, BeterDichtbij is designed for mobile Android phones and tablets, not Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "4.66.0",
+    "writtenAt": "2026-12-12T12:32:11.612Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:01.043Z"

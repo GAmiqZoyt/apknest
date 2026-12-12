@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Bank of Palestine APK",
+    "metaDescription": "Download Bank of Palestine APK for free to manage your bank accounts, pay bills, and transfer money securely right from your Android device.",
+    "intro": [
+      "Bank of Palestine is an official finance app designed for customers of the Bank Of Palestine. It lets you handle your banking needs directly from your Android smartphone or tablet without needing to visit a physical branch.",
+      "This app stands out by offering a complete suite of mobile banking tools, from simple balance checks and card management to international transfers, bill payments, and instant money movement using iBURAQ."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Easily check your account balances, view details, and manage your accounts by adding, closing, or activating them."
+      },
+      {
+        "title": "Card Services",
+        "text": "Inquire about card balances, settle credit card accounts, add balance to credit cards, change your debit card main account, or instantly stop a card if it gets stolen."
+      },
+      {
+        "title": "Money Transfers",
+        "text": "Transfer funds between your own accounts, to other accounts within the bank, internationally, or use the iBURAQ service for instant money transfers across Palestine."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Conveniently pay for various services such as mobile phones, electricity, and university fees directly through your mobile device."
+      },
+      {
+        "title": "Wallet and Merchant Payments",
+        "text": "Top up your PalPay wallet, make payments to merchants, and send small payments to friends using their registered mobile phone numbers."
+      },
+      {
+        "title": "Loyalty Programs and Campaigns",
+        "text": "Manage the PointCom loyalty program, convert loyalty points to cash, check your AlWasata Portfolio, and join saving campaigns like Tawfeerkom."
+      }
+    ],
+    "benefits": [
+      "Manage your finances entirely from your phone or tablet",
+      "Save time by skipping visits to physical bank branches",
+      "Register yourself easily using just your debit card information",
+      "Keep your cards secure with quick blocking features if lost or stolen",
+      "Handle daily bill payments and money transfers in one place"
+    ],
+    "useCases": [
+      {
+        "title": "Checking Balances on the Go",
+        "text": "Quickly look up your current account and credit card balances before making a purchase."
+      },
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Settle utility bills and mobile phone top-ups from home without waiting in lines."
+      },
+      {
+        "title": "Sending Money to Friends",
+        "text": "Transfer small amounts instantly to acquaintances using their mobile numbers within the Bank of Palestine Group."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases",
+      "Contains no advertisements for a clean user experience",
+      "Allows self-registration using debit card details",
+      "Includes instant transfer options via iBURAQ"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to run",
+      "International transfer destinations must be pre-defined through Online Banking",
+      "Requires an active internet connection to perform transactions"
+    ],
+    "whatsNew": "The latest update includes general bug fixes and performance improvements to ensure a smoother banking experience.",
+    "faqs": [
+      {
+        "q": "Is the Bank of Palestine app free to download?",
+        "a": "Yes, the app is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain any ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Can I register for the app myself?",
+        "a": "Yes, you can easily complete self-registration using only your debit card information."
+      },
+      {
+        "q": "Can I transfer money internationally?",
+        "a": "Yes, you can transfer to other accounts internationally, provided you pre-define the recipient accounts through the Online Banking service."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "4.0.43",
+    "writtenAt": "2026-12-12T12:19:08.919Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:41:03.169Z"

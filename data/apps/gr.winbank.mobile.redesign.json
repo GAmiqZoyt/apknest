@@ -47,8 +47,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Piraeus App APK - Free Download for Android",
+    "metaDescription": "Download the official Piraeus app to manage your bank accounts, cards, and loans securely. Enjoy simple navigation and everyday financial tools.",
+    "intro": [
+      "The Piraeus app is an official finance tool developed by Piraeus Bank S.A. designed to give users a secure and convenient banking experience right from their Android devices. It is built for everyday people who want a simpler way to handle their finances, check account balances, and complete daily transactions without needing to visit a physical branch.",
+      "With over one million installs and a high rating of 4.5 out of 5 stars from nearly 200,000 user ratings, this application stands out for its user-friendly design and simplified navigation. It offers quick access to your most frequently used features through smart shortcuts, a central menu, and handy search functions so you can find accounts, cards, ATMs, and branches in just a few steps."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Quick Actions and Central Menu",
+        "text": "Browse all app sections easily and use smart shortcuts on the home screen to quickly reach your most common tasks."
+      },
+      {
+        "title": "Account and Time Deposit Management",
+        "text": "View account balances, check detailed transaction history, open new accounts, create time deposits, or add beneficiaries directly."
+      },
+      {
+        "title": "Comprehensive Card Control",
+        "text": "Manage your debit, credit, and prepaid cards by viewing balances, making payments, setting spending limits, or temporarily blocking cards."
+      },
+      {
+        "title": "Loans, Insurance, and Investments",
+        "text": "Check details on your existing loans, insurance policies, and investments, or apply for new e-loans and purchase new products."
+      },
+      {
+        "title": "Secure Quick Login",
+        "text": "Set up a 4-digit PIN or use biometric authentication on compatible devices for fast and safe access to your account."
+      },
+      {
+        "title": "Automatic extraPIN Support",
+        "text": "Enable notifications to automatically receive and submit extraPIN codes, allowing you to confirm mobile transactions securely with your quick login."
+      },
+      {
+        "title": "Personalization Options",
+        "text": "Customize your home screen layout, choose between light and dark modes, and pick a theme that suits your preferences."
+      }
+    ],
+    "benefits": [
+      "Handle daily banking transactions in fewer steps.",
+      "Keep all your accounts, cards, and investments organized in a single view.",
+      "Save time with automated extraPIN codes for mobile transactions.",
+      "Personalize your display with light and dark mode options.",
+      "Easily locate nearby ATMs and branches using the built-in search tool."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Daily Balances",
+        "text": "Quickly view your customized balance overview and check recent transaction history before making a purchase."
+      },
+      {
+        "title": "Managing Cards on the Go",
+        "text": "Temporarily block a misplaced debit card instantly through the app, and unblock it just as easily if you find it."
+      },
+      {
+        "title": "Making Transfers and Payments",
+        "text": "Use the fast action button to complete bill payments, transfer funds, and schedule future transactions."
+      },
+      {
+        "title": "Applying for Financial Products",
+        "text": "Review and apply for new e-loans, insurance products, or investment options directly from your mobile device."
+      }
+    ],
+    "pros": [
+      "Clean, modern everyday banking interface",
+      "Secure biometric login and automatic extraPIN handling",
+      "Comprehensive management of accounts, cards, loans, and investments",
+      "Customizable home screen and theme options including dark mode"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to run",
+      "Services are subject to current capital transfer restrictions",
+      "Requires an active internet connection and a Piraeus Bank account"
+    ],
+    "whatsNew": "The latest version brings general improvements and fixes to enhance your everyday banking experience.",
+    "faqs": [
+      {
+        "q": "Is the Piraeus app free to download and use?",
+        "a": "Yes, the app is free to download and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is this mobile banking application safe to use?",
+        "a": "Yes, it includes secure features such as a 4-digit PIN, biometric authentication, and automatic extraPIN delivery through app notifications."
+      },
+      {
+        "q": "What Android version is required to install the app?",
+        "a": "Your device needs to run Android 8.0 or higher to install and run the current version of the app."
+      },
+      {
+        "q": "Can I manage my credit and debit cards through the app?",
+        "a": "Yes, you can view balances, make card payments, temporarily block cards, issue new cards, and manage spending limits."
+      },
+      {
+        "q": "How can I contact support if I need assistance?",
+        "a": "You can contact support by emailing supportebanking@piraeusbank.gr or by using the contact form found in your profile."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.80.0-rc2_5cfb67d2e_LIVE",
+    "writtenAt": "2026-12-12T11:45:57.418Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:38:04.580Z"

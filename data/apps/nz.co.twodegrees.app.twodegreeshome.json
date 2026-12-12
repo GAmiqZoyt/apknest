@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "2degrees NZ APK for Android | Free Official App",
+    "metaDescription": "Manage your 2degrees mobile and internet account easily. Track data usage, pay bills, and troubleshoot your connection with the official 2degrees NZ app.",
+    "intro": [
+      "The 2degrees NZ app is the official mobile tool designed for 2degrees customers to oversee their telecommunications services directly from their Android device. It provides a centralized hub to monitor accounts and handle administrative tasks without needing to visit a store or call support.",
+      "What sets this app apart is its straightforward approach to managing complex account details. It combines data monitoring, billing history, and connection diagnostics into a clean, easy-to-navigate interface that helps you stay on top of your usage and expenses effortlessly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Data Usage Tracking",
+        "text": "View detailed graphs and daily breakdowns to understand exactly when and how much data you are consuming."
+      },
+      {
+        "title": "Billing Dashboard",
+        "text": "Access your billing statements in an easy-to-read format to stay informed about your account costs."
+      },
+      {
+        "title": "Payment Reminders",
+        "text": "Receive timely notifications so you never miss an upcoming payment deadline."
+      },
+      {
+        "title": "Payment History",
+        "text": "Review your past payment records to keep track of your financial activity with 2degrees."
+      },
+      {
+        "title": "Troubleshooting Tools",
+        "text": "Use built-in diagnostic features to identify and resolve common WiFi connectivity issues quickly."
+      }
+    ],
+    "benefits": [
+      "Monitor your data habits to avoid unexpected overages.",
+      "Keep your finances organized with simple billing summaries.",
+      "Resolve minor connectivity problems independently.",
+      "Stay organized with automated payment alerts."
+    ],
+    "useCases": [
+      {
+        "title": "Monthly Budgeting",
+        "text": "Check your billing summary at the end of the month to confirm your spending matches your expectations."
+      },
+      {
+        "title": "WiFi Troubleshooting",
+        "text": "Run the diagnostic tools if your internet connection feels slow or unstable before calling customer service."
+      },
+      {
+        "title": "Data Usage Review",
+        "text": "Check your daily spikes to see which activities or times of day consume the most of your data allowance."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to clutter your experience.",
+      "Clean and intuitive user interface.",
+      "Helpful for quick account administration."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Mainly useful for current 2degrees customers.",
+      "Some users may find the feature set limited for advanced network management."
+    ],
+    "whatsNew": "The latest version includes general stability improvements to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is the 2degrees NZ app free?",
+        "a": "Yes, the app is free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official, unmodified app from Two Degrees Mobile Limited."
+      },
+      {
+        "q": "Can I use this app if I am not a 2degrees customer?",
+        "a": "The app is designed specifically for 2degrees customers to manage their own service accounts."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, the application is entirely free of advertisements."
+      },
+      {
+        "q": "Will it work on my Android phone?",
+        "a": "It requires Android 7.0 or higher to function correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.47.99",
+    "writtenAt": "2026-12-12T13:32:02.496Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:07.638Z"

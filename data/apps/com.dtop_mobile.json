@@ -46,8 +46,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "CESCO Digital APK",
+    "metaDescription": "Download CESCO Digital to manage your Puerto Rico DTOP profile, driver's license, vehicle records, and fines easily from your phone.",
+    "intro": [
+      "CESCO Digital is a helpful lifestyle app created by the Government of Puerto Rico. It serves as your personal digital Department of Motor Vehicles, allowing residents to manage important driving documents and records directly from their Android devices.",
+      "The application makes handling routine motor vehicle tasks much simpler by bringing essential government services straight to your mobile screen. Over one million users have installed the program to conveniently check their status without needing to visit an office in person."
+    ],
+    "keyFeatures": [
+      {
+        "title": "DTOP Profile Access",
+        "text": "View your official Department of Transportation and Public Works profile directly within the application."
+      },
+      {
+        "title": "License and Vehicle Details",
+        "text": "Check the specific information connected to your driver's license and registered vehicles at any time."
+      },
+      {
+        "title": "Fine Review",
+        "text": "Look up any active fines associated with your personal profile or your registered automobiles."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Pay off your driver's license fees and vehicle fines securely and conveniently through your phone."
+      },
+      {
+        "title": "Registration Renewal Letter",
+        "text": "Download your vehicle registration renewal letter directly to your device when needed."
+      },
+      {
+        "title": "Official Certificates",
+        "text": "Generate and download official fines certificates for both your driver's license and your vehicles."
+      }
+    ],
+    "benefits": [
+      "Save time by avoiding trips to physical DMV offices.",
+      "Keep track of vehicle details and driver records in one place.",
+      "Pay fines quickly and easily from your mobile device.",
+      "Access official documents like renewal letters and certificates on the go."
+    ],
+    "useCases": [
+      {
+        "title": "Checking for Fines",
+        "text": "Review your account before traveling to ensure there are no unexpected tickets or penalties listed on your record."
+      },
+      {
+        "title": "Paying Penalties",
+        "text": "Settle vehicle or license fines immediately from your phone rather than waiting in line."
+      },
+      {
+        "title": "Obtaining Certificates",
+        "text": "Download fines certificates digitally for administrative tasks or personal records."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use",
+      "Contains no advertisements",
+      "No in-app purchases required",
+      "Official app from the Government of Puerto Rico"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to operate",
+      "Limited to Puerto Rico DTOP services and records"
+    ],
+    "whatsNew": "The latest update includes various bug fixes and performance improvements to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is CESCO Digital free to download?",
+        "a": "Yes, the app is entirely free to download and use with no hidden charges."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, CESCO Digital does not contain any advertisements."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, all features within the app are accessible without making any purchases."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or a newer version to install and run this app."
+      },
+      {
+        "q": "Who developed this app?",
+        "a": "The application was officially developed and released by the Government of Puerto Rico."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2612.0.0",
+    "writtenAt": "2026-12-12T12:37:35.015Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:23.553Z"

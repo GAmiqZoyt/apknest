@@ -48,8 +48,95 @@
     "checkedAt": "2026-12-11T16:36:22.772Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyGOV Malaysia APK - Official Government Services App",
+    "metaDescription": "Download the official MyGOV Malaysia APK to access government services, passport renewals, and public information easily on your Android device.",
+    "intro": [
+      "MyGOV Malaysia is the official digital gateway designed to connect Malaysian citizens and stakeholders with a variety of government agencies and services. This app serves as a central hub for accessing essential public administrative tools directly from your mobile device.",
+      "This platform supports the national shift toward integrated digital services, bringing official information and public agency resources into one convenient location. It is designed to simplify how users interact with government systems through a unified, accessible interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Integrated Service Access",
+        "text": "Provides a single point of access to various government agencies, consolidating official resources and administrative services."
+      },
+      {
+        "title": "Passport Renewals",
+        "text": "Users can handle the passport renewal process directly within the app, saving time and simplifying documentation."
+      },
+      {
+        "title": "MyNotifikasi Updates",
+        "text": "Keep track of important official communications and alerts through the integrated notification system."
+      },
+      {
+        "title": "Location Services",
+        "text": "Easily check the locations for MCMC NADI centers using the built-in map and search features."
+      },
+      {
+        "title": "User Experience Improvements",
+        "text": "The app receives regular performance updates and bug fixes to ensure a smooth and stable browsing experience."
+      }
+    ],
+    "benefits": [
+      "Manage government interactions without visiting physical offices.",
+      "Access essential public services from any location.",
+      "Stay informed with reliable government notifications.",
+      "Enjoy a completely free experience with no hidden costs.",
+      "Clean interface free from disruptive third-party advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Renewing Travel Documents",
+        "text": "Citizens can use the app to initiate and manage their passport renewal applications from home."
+      },
+      {
+        "title": "Finding Public Facilities",
+        "text": "Locate nearby MCMC NADI centers quickly whenever you need assistance with digital access."
+      },
+      {
+        "title": "Staying Updated",
+        "text": "Receive timely information and official updates from government departments directly to your phone."
+      }
+    ],
+    "pros": [
+      "Official and trustworthy government platform",
+      "Completely free to use",
+      "No ads or in-app purchases",
+      "Consolidates multiple agency services"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Limited to services currently supported by the platform",
+      "Requires an active internet connection to function"
+    ],
+    "whatsNew": "Version 2.1.4 introduces the ability to renew passports directly through the app, updates to MyNotifikasi, and adds a MCMC NADI location finder alongside general stability improvements.",
+    "faqs": [
+      {
+        "q": "Is MyGOV Malaysia free to use?",
+        "a": "Yes, this app is completely free and contains no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official government application provided for citizens."
+      },
+      {
+        "q": "Does this work on my phone?",
+        "a": "The app requires Android version 10 or higher to function correctly."
+      },
+      {
+        "q": "Can I use this for non-government tasks?",
+        "a": "No, the application is strictly designed for government integrated digital services."
+      },
+      {
+        "q": "Are there advertisements in the app?",
+        "a": "No, the application is ad-free."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.4",
+    "writtenAt": "2026-12-12T13:19:47.895Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:36:22.429Z"

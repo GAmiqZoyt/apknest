@@ -46,8 +46,101 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Certificado digital FNMT APK",
+    "metaDescription": "Download Certificado digital FNMT APK to easily get your official electronic certificate straight from your mobile device.",
+    "intro": [
+      "Certificado digital FNMT is an official application developed by Fábrica Nacional de Moneda y Timbre - CERES to help people acquire their electronic certificates directly through a mobile device. It is designed for users who need to handle administrative procedures quickly and without complicated steps.",
+      "The application stands out by offering a secure and straightforward way to complete the entire certificate process from your phone. Whether you choose to scan your ID card using NFC technology or use the video-identification system, the app helps you avoid unnecessary travel while keeping your information protected."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Certificate Request",
+        "text": "Easily start and complete your electronic certificate request directly from your mobile phone in just a few clicks."
+      },
+      {
+        "title": "DNIe Reading via NFC",
+        "text": "Obtain your certificate quickly by using NFC technology to read your electronic identity document."
+      },
+      {
+        "title": "Video-Identification System",
+        "text": "Apply for your certificate completely online from anywhere without needing to visit a registry office in person."
+      },
+      {
+        "title": "Four-Year Validity",
+        "text": "Once issued, your digital certificate remains valid for four years to support your electronic procedures."
+      },
+      {
+        "title": "In-Person Office Finder",
+        "text": "If you prefer to prove your identity traditionally, the app includes updated office information to schedule prior appointments."
+      },
+      {
+        "title": "Dedicated Support Team",
+        "text": "Get help with any questions or issues you encounter by reaching out directly to the support contact provided."
+      }
+    ],
+    "benefits": [
+      "Complete administrative paperwork without leaving your home.",
+      "Save time by requesting your certificate instantly on your mobile.",
+      "Enjoy a secure process with guaranteed data protection.",
+      "Access help from a support team whenever you have questions."
+    ],
+    "useCases": [
+      {
+        "title": "Online Administrative Tasks",
+        "text": "Handle official government and administrative procedures electronically right from your smartphone."
+      },
+      {
+        "title": "Remote Identity Verification",
+        "text": "Verify your identity online using the video-identification feature without traveling to an office."
+      },
+      {
+        "title": "Quick ID Scanning",
+        "text": "Use your phone's NFC reader along with your electronic ID to process your credentials immediately."
+      }
+    ],
+    "pros": [
+      "Official app from the Fábrica Nacional de Moneda y Timbre",
+      "Completely free to use with no advertisements or in-app purchases",
+      "Offers multiple ways to verify identity, including NFC and video",
+      "Keeps your data, images, and videos guarded with strong security"
+    ],
+    "cons": [
+      "Requires a mobile device compatible with NFC technology for ID reading features",
+      "Requires an updated electronic identity document with active certificates and a known PIN"
+    ],
+    "whatsNew": "The latest update includes updated office listings for prior appointments, navigation improvements, minor bug fixes, and enhanced security and data protection.",
+    "faqs": [
+      {
+        "q": "Is Certificado digital FNMT free to download and use?",
+        "a": "Yes, the app is completely free to download and use, and obtaining your certificate through the app has no cost."
+      },
+      {
+        "q": "Is it safe to use my personal data in the app?",
+        "a": "Yes, your data, images, and videos are guarded with full security guarantees."
+      },
+      {
+        "q": "How long does the digital certificate last?",
+        "a": "Electronic certificates issued through the app have a duration of 4 years."
+      },
+      {
+        "q": "Do I need an NFC-compatible phone?",
+        "a": "Yes, you need a mobile device compatible with NFC technology if you want to use the ID reading functionality."
+      },
+      {
+        "q": "What do I need to read my ID with the app?",
+        "a": "You need an electronic identity document with an updated version and active certificates, along with its associated PIN code."
+      },
+      {
+        "q": "Can I avoid going to a registry office?",
+        "a": "Yes, you can use the video-identification system to apply for the certificate completely online without traveling."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2.21",
+    "writtenAt": "2026-12-12T11:35:38.413Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:14.330Z"

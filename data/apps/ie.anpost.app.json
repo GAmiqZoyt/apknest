@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "An Post: Track & Manage APK Download",
+    "metaDescription": "Manage your deliveries, buy postage, and handle returns with the official An Post app. Download the official APK for easy mail management.",
+    "intro": [
+      "An Post: Track & Manage is the official mobile application designed to help users in Ireland handle their mailing and parcel needs directly from their smartphones. Whether you are a frequent online shopper or a business owner, this app centralizes essential postal services into one user-friendly interface.",
+      "This application streamlines the postal experience by offering digital stamps, parcel tracking, and an integrated shop. It removes the need for multiple trips to the post office by allowing you to calculate postage, book returns, and manage customs payments from anywhere."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Delivery Tracking",
+        "text": "Monitor the progress of your items from the moment they are sent until they arrive at your door, with the ability to save tracking numbers for easy access."
+      },
+      {
+        "title": "Digital Stamps",
+        "text": "Purchase digital stamps for domestic or international mail within the app and receive notifications once your item has been delivered."
+      },
+      {
+        "title": "Click & Post",
+        "text": "Buy shipping labels or arrange returns conveniently online. You can choose to print the label yourself or have it printed at the post office."
+      },
+      {
+        "title": "Postbox Drop Off",
+        "text": "Easily send prepaid tracked items by scanning your barcode and leaving your package at a participating postbox location."
+      },
+      {
+        "title": "Customs Payments",
+        "text": "Quickly pay required customs charges for items arriving from outside the EU to ensure your delivery proceeds without delay."
+      },
+      {
+        "title": "Location Finder",
+        "text": "Find the nearest post office, parcel locker, or post point using the integrated map or list view feature."
+      }
+    ],
+    "benefits": [
+      "Manage all your mail and parcel activity from a single account.",
+      "Save time by printing labels or booking returns from your home.",
+      "Avoid unnecessary trips to the post office with digital services.",
+      "Receive automatic status updates on your inbound and outbound mail.",
+      "Quickly find nearby postal facilities whenever you are on the go."
+    ],
+    "useCases": [
+      {
+        "title": "Returning Online Purchases",
+        "text": "Book a return through the app and choose to have it collected or drop it off at a local location."
+      },
+      {
+        "title": "International Mailing",
+        "text": "Purchase digital stamps to send items globally and keep track of your mail as it travels internationally."
+      },
+      {
+        "title": "Paying Customs Fees",
+        "text": "Enter your reference details in the app to securely pay any fees due on packages coming from outside the European Union."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "No ads or in-app purchases.",
+      "Official, secure application from An Post.",
+      "Integrated shop for stamps and packaging."
+    ],
+    "cons": [
+      "Requires Android 10 or higher.",
+      "Focuses specifically on Irish postal services, limiting utility for international users."
+    ],
+    "whatsNew": "The latest update introduces a new postbox drop-off service for prepaid tracked items and includes general bug fixes for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is this app free to use?",
+        "a": "Yes, the app is free to download and there are no in-app purchases."
+      },
+      {
+        "q": "Is the app safe to download?",
+        "a": "Yes, this is the official application developed by An Post."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the application is completely free of advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 10 or higher to run this application."
+      },
+      {
+        "q": "Can I use this for international shipping?",
+        "a": "Yes, the app supports international digital stamps for sending mail worldwide."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.11.800",
+    "writtenAt": "2026-12-12T13:42:28.429Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:48.141Z"

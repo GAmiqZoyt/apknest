@@ -45,8 +45,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Neste APK: Manage Fueling, EV Charging and Washing",
+    "metaDescription": "Download the Neste app to easily pay for fuel, electric vehicle charging, and car washes. Manage your vehicle needs efficiently with this official tool.",
+    "intro": [
+      "The Neste app is a navigation and utility tool designed for drivers who frequent Neste stations. It simplifies your visit by allowing you to handle payments for essential services directly from your mobile device.",
+      "This application stands out by consolidating fueling, electric vehicle charging, and car wash services into one platform. It provides a convenient, cashless way to manage your vehicle maintenance needs while on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Payments",
+        "text": "Pay for your fuel, electric vehicle charging, and car wash sessions directly through the app using a debit or credit card, or your Neste business card."
+      },
+      {
+        "title": "Easy Wash Subscription",
+        "text": "Sign up for a monthly Easy Wash subscription to enjoy unlimited car washes at participating locations."
+      },
+      {
+        "title": "Easy Fill Service",
+        "text": "Use the application to conveniently manage your windshield washer fluid refills."
+      },
+      {
+        "title": "Station Locator",
+        "text": "Easily find nearby Neste stations to check for available services and current offers."
+      },
+      {
+        "title": "Emission Tracking",
+        "text": "Keep an eye on your driving habits by monitoring your fuel consumption and carbon emissions over time."
+      },
+      {
+        "title": "Loyalty Integration",
+        "text": "Link your Plussa card to the app to automatically collect benefits and rewards when using station services."
+      }
+    ],
+    "benefits": [
+      "Contactless payment for faster station visits.",
+      "Access to exclusive offers and personalized discounts.",
+      "Convenient management of car wash subscriptions.",
+      "Detailed tracking of your fuel usage and emissions.",
+      "Wide availability across Finland, Estonia, Latvia, and Lithuania."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commute",
+        "text": "Quickly pay for your morning fuel fill-up or EV charge without needing to stand in line at the counter."
+      },
+      {
+        "title": "Car Maintenance",
+        "text": "Use the Easy Wash subscription for regular vehicle cleaning to keep your car looking its best."
+      },
+      {
+        "title": "Business Travel",
+        "text": "Lease car drivers can coordinate with their fleet management company to enable corporate payment options for work-related travel."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or hidden fees.",
+      "Clean interface with no advertisements.",
+      "Supports multiple payment methods.",
+      "Includes helpful tools for tracking environmental impact."
+    ],
+    "cons": [
+      "Requires Android 9 or higher.",
+      "Easy Wash subscription is not available in all supported countries.",
+      "Requires active marketing permissions for personalized offers."
+    ],
+    "whatsNew": "New users can now complete registration without adding a payment method immediately. Additionally, enhanced security ensures that your loyalty and payment cards remain saved even after logging out.",
+    "faqs": [
+      {
+        "q": "Is the Neste app free to download?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is an official application from Neste Markkinointi Oy with built-in security measures to protect your payment details."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile phones and is not intended for use on Android TV devices."
+      },
+      {
+        "q": "Does this work in all countries?",
+        "a": "The app works in Finland, Estonia, Latvia, and Lithuania, though some features like Easy Wash subscriptions may vary by location."
+      },
+      {
+        "q": "What should I do if I am a lease car driver?",
+        "a": "You should contact your specific leasing company to verify if your corporate payment account can be linked to the app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.90.0",
+    "writtenAt": "2026-12-12T12:47:30.317Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:08:04.584Z"

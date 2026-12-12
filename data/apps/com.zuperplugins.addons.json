@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Zuper TV: Plugins, Tv, Pelis APK - Official Download",
+    "metaDescription": "Download Zuper TV for Android. Organize your media, IPTV lists, and video content in one simple, powerful multimedia center for your phone or TV.",
+    "intro": [
+      "Zuper TV is a comprehensive multimedia center designed for users who want to organize their personal and legal video content in one place. Whether you are using an Android phone, a tablet, or an Android TV box, this tool provides a centralized hub to manage your movies, series, and live television streams efficiently.",
+      "The application stands out by using a plugin-based system, allowing you to build a personalized media experience. It is built to support a wide range of legal sources, including your own personal media server files, public domain content, and official IPTV provider lists, all within a clean and modern interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Plugin System",
+        "text": "Easily install, update, and manage various plugins to expand your media library sources through a simple dashboard."
+      },
+      {
+        "title": "Unified Media Library",
+        "text": "Keep your content organized with cover art, synopses, and categorized lists, with the ability to resume playback right where you left off."
+      },
+      {
+        "title": "IPTV Compatibility",
+        "text": "Load your own M3U or M3U8 playlists and utilize the EPG program guide to stay updated on live channel schedules."
+      },
+      {
+        "title": "Versatile Video Player",
+        "text": "Enjoy high-quality streaming up to 4K resolution with support for multiple audio tracks, subtitle files, and network-shared folders."
+      },
+      {
+        "title": "Optimized for Big Screens",
+        "text": "The interface is specially designed for remote control navigation, making it a perfect fit for Android TV and TV boxes."
+      },
+      {
+        "title": "Advanced Controls",
+        "text": "Manage your viewing experience with features like parental controls using PINs, playback speed adjustments, and casting options."
+      }
+    ],
+    "benefits": [
+      "Consolidates your scattered media files into one single interface.",
+      "Provides a fast and lightweight performance even with large libraries.",
+      "Offers full support for local, network-based, and remote content sources.",
+      "Includes helpful parental controls to keep content safe for families.",
+      "Gives you complete control over which plugins you want to enable."
+    ],
+    "useCases": [
+      {
+        "title": "Personal Home Theater",
+        "text": "Organize your collection of personal movies and home videos stored on your local network or USB devices."
+      },
+      {
+        "title": "Live Broadcast Hub",
+        "text": "Use the application as a primary viewer for your subscription-based IPTV provider lists and free-to-air online channels."
+      },
+      {
+        "title": "Educational Content",
+        "text": "Manage series of video lectures, online tutorials, and educational documentaries with easy-to-use playlists."
+      }
+    ],
+    "pros": [
+      "Clean and modern user interface",
+      "Excellent support for Android TV devices",
+      "Highly customizable through the plugin system",
+      "Wide range of format and network protocol compatibility"
+    ],
+    "cons": [
+      "Requires manual configuration of plugins and sources",
+      "The app does not provide any pre-installed video content",
+      "Contains advertisements within the interface"
+    ],
+    "whatsNew": "This is the initial version release of the Zuper TV application.",
+    "faqs": [
+      {
+        "q": "Is Zuper TV free to download?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Does it come with pre-loaded movies?",
+        "a": "No, the app does not host or provide any content. You must connect your own legal sources and plugins."
+      },
+      {
+        "q": "Can I use this on my Android TV?",
+        "a": "Yes, the app is specifically optimized for Android TV and TV box remote controls."
+      },
+      {
+        "q": "Does the app require an internet connection?",
+        "a": "An internet connection is required to stream online content and update your plugins."
+      },
+      {
+        "q": "Is the app safe to install?",
+        "a": "Yes, this is an original application that focuses on being a media player and plugin manager."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-12T13:06:58.522Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:05:51.306Z"

@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Kuli Kuli: Travel Translator APK for Android",
+    "metaDescription": "Download Kuli Kuli: Travel Translator to translate voice, text, and photos. A helpful travel companion for understanding languages and local context.",
+    "intro": [
+      "Kuli Kuli: Travel Translator is a versatile tool designed to help travelers navigate foreign environments with ease. Whether you are ordering a meal or reading street signs, this app provides real-time translation for voice, text, and photos, making it a reliable partner for your trips abroad.",
+      "What sets this app apart is its focus on context. It does not just provide literal translations; it offers extra details like ingredient lists, potential allergens, and cultural explanations, ensuring you have a better understanding of the things you see and interact with during your travels."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Two-Way Voice Translation",
+        "text": "Speak naturally into your device to facilitate smooth, two-way conversations with locals, perfect for asking directions or ordering food."
+      },
+      {
+        "title": "Camera-Based Translation",
+        "text": "Simply snap a photo or select an image from your gallery to translate printed or handwritten text instantly."
+      },
+      {
+        "title": "Instant Text Translation",
+        "text": "Type any text into the app to get a quick and accurate translation whenever you need to understand or communicate something."
+      },
+      {
+        "title": "Comprehensive Menu Support",
+        "text": "Identify dish ingredients and potential allergens easily, helping you make informed dining choices in foreign restaurants."
+      },
+      {
+        "title": "Shopping Assistance",
+        "text": "Use the camera feature to decode labels on beauty products, snacks, and pharmacy items so you know exactly what you are purchasing."
+      },
+      {
+        "title": "Broad Language Support",
+        "text": "The app is equipped to handle over 120 different languages, providing assistance for a wide variety of travel destinations."
+      }
+    ],
+    "benefits": [
+      "Speak and connect with locals more confidently.",
+      "Easily understand labels, receipts, and signs.",
+      "Avoid allergens when ordering at restaurants.",
+      "Gain deeper cultural insight while exploring new places.",
+      "Save time spent trying to interpret foreign languages."
+    ],
+    "useCases": [
+      {
+        "title": "Dining Out",
+        "text": "Translate a local menu to learn about daily specials and check for ingredients that might trigger an allergy."
+      },
+      {
+        "title": "Shopping for Essentials",
+        "text": "Read the labels on pharmacy or skincare products to ensure you are buying the correct items."
+      },
+      {
+        "title": "Cultural Exploration",
+        "text": "Decipher historical plaques, art descriptions, or local signs to fully appreciate the landmarks you visit."
+      }
+    ],
+    "pros": [
+      "Supports over 120 languages.",
+      "Provides helpful cultural context beyond simple words.",
+      "Includes a camera tool for reading signs and labels.",
+      "Simple interface for quick translations on the go."
+    ],
+    "cons": [
+      "Feature availability can change depending on the language chosen.",
+      "Requires Android 7.0 or higher to function.",
+      "Contains optional in-app purchases."
+    ],
+    "whatsNew": "The latest version improves overall translation quality and addresses various minor performance issues.",
+    "faqs": [
+      {
+        "q": "Is Kuli Kuli free to download?",
+        "a": "Yes, the app is free to download, though it includes optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Kuli Kuli is a standard travel utility app from a known developer and does not contain any malicious software."
+      },
+      {
+        "q": "What are the minimum system requirements?",
+        "a": "The app requires a device running Android 7.0 or higher."
+      },
+      {
+        "q": "Does it work without an internet connection?",
+        "a": "Translation features typically require a data connection to function accurately for most language pairs."
+      },
+      {
+        "q": "Can I use this on my Huawei device?",
+        "a": "Yes, as long as your Huawei device meets the Android 7.0 requirement and supports standard app installations."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.1",
+    "writtenAt": "2026-12-12T13:33:28.832Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:16:06.765Z"

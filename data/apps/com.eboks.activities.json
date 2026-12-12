@@ -43,8 +43,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download e-Boks.dk APK",
+    "metaDescription": "Get the official e-Boks.dk APK for Android. Access secure digital mail, sign documents, and pay bills easily.",
+    "intro": [
+      "e-Boks.dk is a productivity application created by e-Boks A/S for Android users who want a reliable digital mailbox. It allows you to safely receive and handle electronic mail from both public authorities and private companies wherever you happen to be.",
+      "This app goes beyond standard mail delivery by offering built-in tools to sign documents, pay bills, and store important files securely. It is designed to keep your personal correspondence organized while giving you complete control over your daily administrative tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Mailbox",
+        "text": "Access messages from companies and public authorities securely at any time."
+      },
+      {
+        "title": "Digital Signing",
+        "text": "Sign important paperwork easily using NemID and save the files directly in the app."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Settle your bills right inside the application using a credit card or Betalingsservice."
+      },
+      {
+        "title": "Folder Organization",
+        "text": "Sort your messages using a flexible multi-level folder tree structure."
+      },
+      {
+        "title": "Simple Gestures",
+        "text": "Swipe right to mark messages as read or swipe left to archive them quickly."
+      },
+      {
+        "title": "Secure Vault Storage",
+        "text": "Upload and keep personal papers, certificates, and photos safely stored online."
+      },
+      {
+        "title": "Delegated Access",
+        "text": "Read and manage mail that other people have granted you permission to view."
+      }
+    ],
+    "benefits": [
+      "Keep all your official mail and documents in one secure place",
+      "Organize files neatly using a detailed folder structure",
+      "Handle payments and document signing without needing extra tools",
+      "Access additional helpful services through e-Boks Plus",
+      "Manage your messages easily with simple swipe gestures"
+    ],
+    "useCases": [
+      {
+        "title": "Handling Official Letters",
+        "text": "Receive, read, and archive important notifications from public authorities and businesses."
+      },
+      {
+        "title": "Signing Documents",
+        "text": "Review paperwork and sign it digitally on your mobile device using NemID."
+      },
+      {
+        "title": "Storing Personal Records",
+        "text": "Upload birth certificates, mortgage deeds, and insurance photos like a digital vault."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases",
+      "Contains no advertisements",
+      "Offers a secure digital vault for personal documents",
+      "Allows multi-level folder organization"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to run",
+      "Requires NemID for full feature access",
+      "Mainly tailored for users interacting with specific regional services"
+    ],
+    "whatsNew": "The latest update introduces e-Boks ID and Age Credential to the new e-Wallet for secure digital identification and age verification.",
+    "faqs": [
+      {
+        "q": "Is e-Boks.dk free to download and use?",
+        "a": "Yes, the app is free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or higher to install and run this app."
+      },
+      {
+        "q": "Can I pay my bills inside the app?",
+        "a": "Yes, you can pay bills directly using a credit card or Betalingsservice."
+      },
+      {
+        "q": "Is my stored data safe?",
+        "a": "The app provides a secure digital vault environment for your documents and mail."
+      },
+      {
+        "q": "How do I get access to all features if I am new?",
+        "a": "We recommend creating a user profile with your NemID to unlock the full feature set."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.5.10",
+    "writtenAt": "2026-12-12T11:56:48.184Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:07:00.908Z"

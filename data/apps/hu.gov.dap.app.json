@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Digitális Állampolgár APK for Android",
+    "metaDescription": "Download the official Digitális Állampolgár app for Android to easily manage public administration and official matters from your phone.",
+    "intro": [
+      "Digitális Állampolgár is a handy tools app developed by IdomSoft Zrt. designed to give citizens quick and convenient access to their personal data and various services directly from their smartphones.",
+      "This official application serves as a gateway to the Digital Citizenship Program, helping users over the age of 14 handle official matters smoothly while aiming to bring most public administration online."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Quick Identification",
+        "text": "Provides built-in components that allow for fast and simple user verification."
+      },
+      {
+        "title": "Data Storage and Sharing",
+        "text": "Safely store and share your necessary information as you navigate digital public services."
+      },
+      {
+        "title": "Official Matters",
+        "text": "Handle your official paperwork and government tasks comfortably from your mobile device."
+      },
+      {
+        "title": "Simple Registration",
+        "text": "Allows individuals over 14 years old to register for the program using a personal identification document."
+      },
+      {
+        "title": "Growing Services",
+        "text": "Access an increasing number of features and public administration tasks as the program expands."
+      }
+    ],
+    "benefits": [
+      "Manage official matters quickly from your phone",
+      "Avoid long lines by handling administration online",
+      "Easily access your personal data on the go",
+      "Simple registration process for eligible users"
+    ],
+    "useCases": [
+      {
+        "title": "Handling Public Administration",
+        "text": "Use your phone to take care of important administrative matters without visiting physical offices."
+      },
+      {
+        "title": "Verifying Identity",
+        "text": "Quickly identify yourself when accessing supported digital public services."
+      },
+      {
+        "title": "Managing Personal Information",
+        "text": "Store and share necessary data securely through the application components."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs",
+      "No advertisements to interrupt your experience",
+      "No in-app purchases required",
+      "Official tool for the Digital Citizenship Program"
+    ],
+    "cons": [
+      "Requires Android 10 or newer to run",
+      "Currently holds a low user rating of 2.3 based on feedback",
+      "Limited features in the initial version"
+    ],
+    "whatsNew": "The developer fixed several bugs that were present in the previous version to improve performance.",
+    "faqs": [
+      {
+        "q": "Is Digitális Állampolgár free to download and use?",
+        "a": "Yes, the app is completely free to download and use without any in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, there are no ads included in this application."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 10 or higher to install and use this application."
+      },
+      {
+        "q": "Who can register in the application?",
+        "a": "Registration is available for individuals over 14 years of age using a personal identification document."
+      },
+      {
+        "q": "Is this an official app?",
+        "a": "Yes, it is developed by IdomSoft Zrt. as the official key to the Digital Citizenship Program."
+      },
+      {
+        "q": "Does it work on Android TV or Huawei devices without Google Play?",
+        "a": "The app requires Android 10 and is primarily designed for mobile phones, but availability depends on standard device compatibility."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.28.263300458",
+    "writtenAt": "2026-12-12T12:20:37.778Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:04.806Z"

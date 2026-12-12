@@ -51,8 +51,105 @@
     "checkedAt": "2026-12-11T16:34:54.113Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "TAMM - Abu Dhabi Government APK",
+    "metaDescription": "Download TAMM - Abu Dhabi Government APK to access over 1,200 official public services, pay bills, manage vehicles, and handle paperwork securely.",
+    "intro": [
+      "TAMM - Abu Dhabi Government is the official digital platform created by the Department of Government Enablement. It serves residents, visitors, citizens, and business owners as a single digital home for all public interactions in Abu Dhabi, bringing over 1,200 services directly to your mobile device.",
+      "This business app stands out by centralizing everyday tasks into one organized space, featuring a smart assistant powered by GovIQ to guide you through applications, secure login options, and flexible digital payment methods for your convenience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Extensive Service Catalog",
+        "text": "Access more than 1,200 official government services from various public departments and entities in a single location."
+      },
+      {
+        "title": "TAMM Assistant with GovIQ",
+        "text": "Use the smart assistant to ask questions in your own words, receive personalized guidance, and track your ongoing requests."
+      },
+      {
+        "title": "Bill Payments and Fines",
+        "text": "Conveniently settle your utility bills, telecom charges, traffic fines, parking fees, and toll payments."
+      },
+      {
+        "title": "TAMM Marketplace",
+        "text": "Buy and sell vehicles or newly issued vehicle plates directly within the application."
+      },
+      {
+        "title": "Flexible Payment Methods",
+        "text": "Complete your transactions using debit cards, credit cards, digital wallets like TAMM Wallet, Apple Pay, Google Pay, or Samsung Pay."
+      },
+      {
+        "title": "Secure Authentication",
+        "text": "Log in safely and quickly using your UAE PASS credentials or by registering directly within the software."
+      }
+    ],
+    "benefits": [
+      "Manage all Abu Dhabi government tasks without visiting physical offices.",
+      "Easily book medical appointments and access healthcare services.",
+      "Handle business permits, work licenses, and employment paperwork digitally.",
+      "Discover local entertainment, tourism experiences, and events in the region."
+    ],
+    "useCases": [
+      {
+        "title": "Handling Daily Payments",
+        "text": "Quickly pay off utility bills, telecom services, and traffic fines from your phone using your preferred digital wallet or card."
+      },
+      {
+        "title": "Vehicle Transactions",
+        "text": "Browse the marketplace to buy or sell cars and official vehicle plates without needing third-party platforms."
+      },
+      {
+        "title": "Business and Employment",
+        "text": "Apply for business licenses, open new business ventures, and manage work permits efficiently as an investor or owner."
+      },
+      {
+        "title": "Family and Health Services",
+        "text": "Organize medical appointments, explore maternity journeys, and access community responder programs for your household."
+      }
+    ],
+    "pros": [
+      "Brings over 1,200 official services together in one place",
+      "Contains no advertisements or in-app purchases",
+      "Supports secure and fast login through UAE PASS",
+      "Offers a smart conversational assistant for personalized guidance"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to run properly",
+      "Primarily tailored for services specific to Abu Dhabi"
+    ],
+    "whatsNew": "The latest update introduces GovIQ for a smarter TAMM Assistant, the TAMM Marketplace for vehicle trading, new family journeys, and expanded opportunities for health, business, and investing.",
+    "faqs": [
+      {
+        "q": "Is the TAMM app free to download?",
+        "a": "Yes, downloading and using the application is completely free with no hidden in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is the official government platform for Abu Dhabi and utilizes secure authentication methods like UAE PASS to protect your data."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the application contains no ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device must run Android 8.0 or a newer version to install and use this application."
+      },
+      {
+        "q": "Can I use it to pay traffic fines?",
+        "a": "Yes, you can pay traffic fines, parking fees, tolls, and utility bills directly inside the app."
+      },
+      {
+        "q": "Do I need a UAE PASS to log in?",
+        "a": "You can log in securely using your UAE PASS, or you can choose to register directly within the app."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "8.0.0",
+    "writtenAt": "2026-12-12T12:25:46.716Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-11T16:34:53.662Z"

@@ -48,8 +48,108 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Moje O2 APK - Download Official Android App",
+    "metaDescription": "Download the official Moje O2 APK for Android. Easily manage your O2 services, track mobile data, calls, and bills in one free, ad-free app.",
+    "intro": [
+      "Moje O2 is a productivity app developed by O2 Czech Republic a.s. designed to help you keep all your O2 services under full control in one convenient place. It is intended for all O2 customers, including corporate users and O2 Family members, allowing you to manage your account easily and free of charge.",
+      "The application stands out by offering a clear and simple interface that supports dark mode and is available in multiple languages including English and Ukrainian. With secure login options like your fingerprint or Face ID, you can quickly check your data usage, pay bills, and handle your mobile account on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Service and Billing Overview",
+        "text": "Get quick access to all your connected O2 services and billing details so you always know your current status."
+      },
+      {
+        "title": "Data and Credit Management",
+        "text": "Purchase extra mobile data or recharge credit for prepaid tariffs with just a few simple taps."
+      },
+      {
+        "title": "Roaming and Add-ons",
+        "text": "Easily adjust your roaming settings and activate additional services, such as smart travel insurance."
+      },
+      {
+        "title": "Tariff Changes",
+        "text": "Review your current setup and handle changes to your tariff directly inside the application."
+      },
+      {
+        "title": "Secure Payments",
+        "text": "Make fast and secure card payments for your bills and purchases without hassle."
+      },
+      {
+        "title": "Special Offers and Contests",
+        "text": "Participate in regular competitions and take advantage of special discount offers available to users."
+      },
+      {
+        "title": "Store Finder",
+        "text": "Locate the nearest O2 stores quickly whenever you need in-person assistance."
+      }
+    ],
+    "benefits": [
+      "Completely free to download and use with no hidden in-app purchases.",
+      "Contains no annoying advertisements for a clean user experience.",
+      "Supports convenient biometric sign-in using your fingerprint or Face ID.",
+      "Keeps you informed about important news through mobile announcements.",
+      "Provides a comfortable viewing experience with built-in dark mode."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Data Usage",
+        "text": "Quickly monitor how much internet data, call minutes, and SMS messages you have left during the month."
+      },
+      {
+        "title": "Adding Travel Insurance",
+        "text": "Automatically activate smart travel insurance whenever you enter a roaming zone outside the country."
+      },
+      {
+        "title": "Refilling Prepaid Credit",
+        "text": "Top up your prepaid tariff credit on the go using a secure card payment."
+      },
+      {
+        "title": "Updating Tariffs",
+        "text": "Browse available options and modify your current tariff plan directly from your phone."
+      }
+    ],
+    "pros": [
+      "Clear and simple user interface",
+      "Completely free with no ads",
+      "Supports fingerprint and Face ID login",
+      "Available in English and Ukrainian",
+      "Includes dark mode support"
+    ],
+    "cons": [
+      "Requires Android 9 or newer to run",
+      "Primarily useful only for O2 customers",
+      "Internet connection is required to manage services"
+    ],
+    "whatsNew": "The latest version introduces the purchase of the Oneplay service using digital verification, along with minor adjustments and optimizations.",
+    "faqs": [
+      {
+        "q": "Is Moje O2 free to download and use?",
+        "a": "Yes, the application is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is the official Moje O2 APK safe to install?",
+        "a": "Yes, this is the original, unmodified application provided directly by O2 Czech Republic a.s."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 9 or a newer version to run properly."
+      },
+      {
+        "q": "Can I log in using my fingerprint?",
+        "a": "Yes, you can log in securely using your fingerprint, Face ID, a one-time login, or your standard username and password."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.40.0",
+    "writtenAt": "2026-12-12T11:54:55.756Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:37.158Z"

@@ -47,8 +47,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "mHPB APK - Download Official Mobile Banking App",
+    "metaDescription": "Manage your finances with the official mHPB mobile banking app. Securely check balances, pay bills, and handle banking tasks on your Android device.",
+    "intro": [
+      "mHPB is the official mobile banking application developed by Hrvatska poštanska banka. It is designed to provide both individual and business clients with a convenient way to manage their banking needs directly from their smartphone.",
+      "The app serves as a comprehensive financial hub that includes mobile token services and direct tools for account management. By prioritizing security and user accessibility, it allows customers to stay connected to their financial status at all times."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Easily view your account balances, transaction history, and detailed financial summaries."
+      },
+      {
+        "title": "Payment Processing",
+        "text": "Execute various types of payment orders directly through the application interface."
+      },
+      {
+        "title": "Card Services",
+        "text": "Keep track of your bank cards, monitor recent transactions, and create codes for cardless cash withdrawals."
+      },
+      {
+        "title": "ePoslovnica",
+        "text": "Communicate directly with a bank representative through the built-in digital branch feature."
+      },
+      {
+        "title": "Investment Tools",
+        "text": "Manage your shares in HPB Invest with options for issuance, exchange, and redemption."
+      },
+      {
+        "title": "Additional Services",
+        "text": "Conveniently purchase GSM and ENC vouchers and set up eInvoices within the app."
+      }
+    ],
+    "benefits": [
+      "Full control over personal and business accounts.",
+      "Secure authentication using PIN or biometrics.",
+      "Paperless management of statements and fee reviews.",
+      "Fast and reliable digital banking experience.",
+      "Direct support access via the app."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Personal Banking",
+        "text": "Pay your utility bills and check your current balance while on the go."
+      },
+      {
+        "title": "Business Administration",
+        "text": "Download transaction statements and review business fees for your company account."
+      },
+      {
+        "title": "Emergency Cash Needs",
+        "text": "Generate a code for withdrawing cash from an ATM without needing your physical bank card."
+      }
+    ],
+    "pros": [
+      "High security standards with biometric login",
+      "Tailored features for both individuals and companies",
+      "Reliable and official banking platform",
+      "Frequent updates for stability and optimization"
+    ],
+    "cons": [
+      "Requires a relatively modern Android version",
+      "Contains advertisements",
+      "App locks automatically after periods of inactivity"
+    ],
+    "whatsNew": "The latest version of the app includes general optimizations and bug fixes for a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is mHPB free to download?",
+        "a": "Yes, the mHPB application is free to download and use."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it uses high-security software and requires a PIN or biometrics to access your account."
+      },
+      {
+        "q": "What is the minimum Android version required?",
+        "a": "The application requires Android 8.0 or higher to function."
+      },
+      {
+        "q": "Can I use it for business banking?",
+        "a": "Yes, mHPB provides specific features for both individual and business entities."
+      },
+      {
+        "q": "Does it include in-app purchases?",
+        "a": "No, there are no in-app purchases within this application."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.33.3+13359.a0cb5a9",
+    "writtenAt": "2026-12-12T13:44:25.398Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:18.143Z"

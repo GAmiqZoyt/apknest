@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "i-Kfz APK Download - Official Vehicle Registration App",
+    "metaDescription": "Manage your vehicle registration document digitally with the official i-Kfz app. Access, share, and track your car data securely on your Android device.",
+    "intro": [
+      "The i-Kfz app, developed by the Kraftfahrt-Bundesamt, provides a digital solution for vehicle owners to manage their registration certificates. Designed for those looking to move away from paper documents, it allows you to store your registration information directly on your Android phone.",
+      "This official tool stands out by offering a secure, centralized platform to handle your vehicle data. It simplifies administrative tasks by allowing users to instantly verify registration status, share document details with others, and stay updated on important technical inspection deadlines."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Issuance",
+        "text": "Add your vehicle registration document to the app by using your eID function or by scanning a provided QR code."
+      },
+      {
+        "title": "Automatic Status Checks",
+        "text": "The app automatically verifies the validity of your document every time you open it and provides updates on upcoming inspections."
+      },
+      {
+        "title": "Flexible Sharing",
+        "text": "Easily generate and share digital versions of your registration with others via a link or QR code for temporary or permanent needs."
+      },
+      {
+        "title": "Offline Access",
+        "text": "View your vehicle and owner details at any time, even without an active internet connection, for quick presentation during inspections."
+      },
+      {
+        "title": "Full Management",
+        "text": "Maintain complete control over your digital documents with the ability to delete your registration entry and any shared links at any time."
+      }
+    ],
+    "benefits": [
+      "Reduces reliance on physical paper documents.",
+      "Provides quick access to vital vehicle information.",
+      "Simplifies the sharing of registration data.",
+      "Keeps you informed about important service deadlines.",
+      "Offers a secure and official way to manage vehicle certificates."
+    ],
+    "useCases": [
+      {
+        "title": "Roadside Checks",
+        "text": "Quickly display your digital registration information to authorities during a traffic stop."
+      },
+      {
+        "title": "Periodic Inspections",
+        "text": "Present your official vehicle data efficiently during your mandatory technical safety checks."
+      },
+      {
+        "title": "Sharing Vehicle Access",
+        "text": "Grant temporary or permanent digital access to your vehicle documentation for other drivers or service providers."
+      }
+    ],
+    "pros": [
+      "Official app from the Kraftfahrt-Bundesamt",
+      "Completely free with no in-app purchases",
+      "No intrusive advertisements",
+      "Secure handling of personal vehicle data",
+      "Convenient offline viewing mode"
+    ],
+    "cons": [
+      "Requires Android 12 or higher",
+      "Limited to users within the specific registration jurisdiction"
+    ],
+    "whatsNew": "The latest version includes updated D-Trust certificates to ensure secure document management.",
+    "faqs": [
+      {
+        "q": "Is the i-Kfz app free?",
+        "a": "Yes, the app is completely free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application provided by the Kraftfahrt-Bundesamt and uses secure digital certificate standards."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "Will this work on my older Android device?",
+        "a": "The app requires Android 12 or higher to function properly."
+      },
+      {
+        "q": "Can I use this app on Android TV?",
+        "a": "This app is designed for smartphone use; it is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "Who can I contact for support?",
+        "a": "For any questions or technical issues, you can reach the support team at i-Kfz@support.bdr.de."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.3.3",
+    "writtenAt": "2026-12-12T13:41:26.993Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:07.590Z"

@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Cleaner AI Phone Clean up APK Download",
+    "metaDescription": "Free up storage, clear junk files, and organize your apps easily with Cleaner AI Phone Clean up for Android.",
+    "intro": [
+      "Cleaner AI - Phone Clean up is a practical tool designed for Android devices running version 8.0 and higher. It assists users in removing unneeded storage clutter, organizing internal files, and managing installed applications from one central location.",
+      "The application emphasizes safety and user control by allowing you to inspect scanned results before anything is deleted. By combining cache cleaning, duplicate detection, and file management, it helps you recover device space straightforwardly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Junk and Cache Removal",
+        "text": "Quickly locate and delete temporary junk files as well as app cache created in the background to free up space."
+      },
+      {
+        "title": "Duplicate and Large File Detection",
+        "text": "Identify duplicate photos, oversized files, old screenshots, and unused download packages that take up unnecessary room."
+      },
+      {
+        "title": "App Management and Uninstaller",
+        "text": "View all installed applications, check their storage sizes, and uninstall unused apps individually or in batches."
+      },
+      {
+        "title": "Background App Stopping",
+        "text": "Halt selected active apps to reduce background processing and assist in managing overall battery usage."
+      },
+      {
+        "title": "Built-in File Organizer",
+        "text": "Browse, copy, move, rename, or remove documents, photos, and videos to keep your storage organized."
+      },
+      {
+        "title": "Detailed Storage Insights",
+        "text": "Examine comprehensive metrics for each application, including data sizes, cache allocation, and network usage."
+      }
+    ],
+    "benefits": [
+      "Provides complete visibility by letting you review items before confirming deletion.",
+      "Helps reclaim valuable internal storage without losing important personal files.",
+      "Simplifies app maintenance through multi-app batch uninstallation.",
+      "Reduces background system activity under your direct control."
+    ],
+    "useCases": [
+      {
+        "title": "Freeing Up Storage Space",
+        "text": "Scan your device to quickly identify and remove large videos, unused APK installers, and duplicate files when your phone memory is low."
+      },
+      {
+        "title": "Cleaning Social Media App Data",
+        "text": "Review photos, videos, and avatars saved by messaging tools and social networks to clear out unnecessary cached content."
+      },
+      {
+        "title": "Uninstalling Unused Apps",
+        "text": "Filter through forgotten applications and safely remove multiple programs at once to clean up your home screen and storage."
+      }
+    ],
+    "pros": [
+      "Displays full details of files before any deletion takes place.",
+      "Offers both manual and automated options for clearing cache.",
+      "Combines file managing, app uninstalling, and storage cleaning in one tool.",
+      "Supports batch operations to save time when removing apps."
+    ],
+    "cons": [
+      "Includes advertisements and optional in-app purchases.",
+      "Requires specific system permissions to scan all installed applications."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Cleaner AI - Phone Clean up free to use?",
+        "a": "Yes, the app is free to download and use, though it includes ads and offers optional in-app purchases."
+      },
+      {
+        "q": "Is it safe to delete files with this application?",
+        "a": "Yes. The app allows you to review all items found during scans before you choose what to keep or delete."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Cleaner AI - Phone Clean up requires Android version 8.0 or higher."
+      },
+      {
+        "q": "Why does the app request specific permissions?",
+        "a": "It uses app permissions to read installed package details, calculate storage usage, display app sizes, and manage files properly."
+      },
+      {
+        "q": "How does the automated cache cleaning feature work?",
+        "a": "The app includes an optional automated helper feature using Accessibility Service that clears cache and stops running apps when you trigger it."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "1.0.4",
+    "writtenAt": "2026-12-12T13:56:44.872Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:47:52.070Z"

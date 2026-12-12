@@ -45,8 +45,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Entur - Travel and tickets APK Download",
+    "metaDescription": "Download the official Entur APK to plan your public transport journeys across Norway. Find departure times, routes, and tickets in one simple app.",
+    "intro": [
+      "Entur is the official travel companion for navigating public transportation throughout Norway. Designed for commuters and travelers alike, this app streamlines the process of getting from one location to another using various modes of public transit.",
+      "The platform distinguishes itself by offering a unified experience that combines bus, train, metro, boat, and flight information into a single interface. Whether you are navigating a city or traveling between distant regions, the app helps you plan your route from start to finish."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Route Planning",
+        "text": "Plan journeys from door to door using multiple forms of public transportation across the country."
+      },
+      {
+        "title": "Location-Based Search",
+        "text": "The app automatically detects your location to help you find the nearest stops and relevant travel options quickly."
+      },
+      {
+        "title": "Live Travel Updates",
+        "text": "Monitor your journey with real-time information, including departure and arrival times and delay notifications."
+      },
+      {
+        "title": "Customizable Filters",
+        "text": "Tailor your search results by selecting or excluding specific types of transport based on your personal preferences."
+      },
+      {
+        "title": "Detailed Transit Data",
+        "text": "View essential trip details such as line numbers, operator names, and arrival times for every stop on your route."
+      },
+      {
+        "title": "Integrated Ticketing",
+        "text": "The app is actively developing its ticketing services to allow you to purchase travel passes for multiple providers in one transaction."
+      }
+    ],
+    "benefits": [
+      "Navigate all of Norway using a single unified application.",
+      "Receive automatic updates regarding traffic delays.",
+      "Save time by seeing all transport options in one view.",
+      "Access travel information tailored to your specific location.",
+      "Enjoy a cleaner travel planning experience without advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Quickly check the next bus or train departure from your nearest stop to ensure you arrive at work on time."
+      },
+      {
+        "title": "Intercity Travel",
+        "text": "Plan long-distance trips between different Norwegian cities, including transfers between trains, buses, and ferries."
+      },
+      {
+        "title": "Vacation Planning",
+        "text": "Easily organize complex holiday itineraries by checking total travel times and stop-by-stop details for your entire journey."
+      }
+    ],
+    "pros": [
+      "Covers all major public transport modes in Norway",
+      "Provides real-time traffic and delay information",
+      "User-friendly interface that adapts to your needs",
+      "Completely free to use with no hidden in-app purchases",
+      "No intrusive advertisements"
+    ],
+    "cons": [
+      "Ticketing features are still in development for some providers",
+      "Requires Android 10 or higher for installation",
+      "Performance depends on the availability of real-time data from local operators"
+    ],
+    "whatsNew": "The latest update includes technical fixes to improve stability for users running the GrapheneOS operating system.",
+    "faqs": [
+      {
+        "q": "Is Entur free to use?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, Entur is the official application provided by Entur AS and is safe to use for travel planning."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "This app is designed specifically for mobile devices and is not optimized for Android TV interfaces."
+      },
+      {
+        "q": "Can I use this app on my Huawei phone?",
+        "a": "The app is available for Android devices, provided they meet the minimum software requirement of Android 10."
+      },
+      {
+        "q": "Does the app require an internet connection?",
+        "a": "Yes, an active internet connection is required to fetch real-time transit data and travel updates."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "22.3.0",
+    "writtenAt": "2026-12-12T13:32:59.966Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:48.822Z"

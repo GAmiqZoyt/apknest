@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Yacine TV APK: Live Football Scores & News Tracker",
+    "metaDescription": "Download Yacine TV APK to track live football scores, league standings, match fixtures, and news for your favorite teams in one simple app.",
+    "intro": [
+      "Yacine TV is a dedicated sports application designed for football fans who want to keep up with the latest happenings in the football world. It provides a straightforward platform for checking live scores, match schedules, league rankings, and the latest sports news.",
+      "This app stands out because it offers a clean, user-friendly interface that prioritizes essential match data without unnecessary clutter. It allows users to track their favorite teams and leagues, offering quick access to important game statistics, lineups, and post-match results."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Match Updates",
+        "text": "Keep track of active football games with real-time score updates as they happen on the pitch."
+      },
+      {
+        "title": "Comprehensive Schedules",
+        "text": "View upcoming fixtures and results from finished matches to stay informed about your favorite competitions."
+      },
+      {
+        "title": "League Rankings",
+        "text": "Access up-to-date league tables to see team positions, points, and overall performance stats."
+      },
+      {
+        "title": "Match Details",
+        "text": "Dive into specific match information including team lineups, historical events, and general statistics."
+      },
+      {
+        "title": "Predictive Games",
+        "text": "Participate in score prediction challenges and earn coins for a more interactive experience."
+      },
+      {
+        "title": "Highlights Section",
+        "text": "Watch the most exciting moments and key highlights from matches you may have missed."
+      }
+    ],
+    "benefits": [
+      "Stay informed with instant match score notifications.",
+      "Easily bookmark your favorite teams for quick reference.",
+      "Test your football expertise with built-in quizzes.",
+      "Read curated news articles about the latest developments in football.",
+      "Enjoy a lightweight app that runs efficiently on your device."
+    ],
+    "useCases": [
+      {
+        "title": "Tracking Match Day Scores",
+        "text": "Use the app during live games to follow the score without needing to be in front of a television."
+      },
+      {
+        "title": "Checking League Standings",
+        "text": "Quickly look up where your favorite team ranks in their league to gauge their standing for the season."
+      },
+      {
+        "title": "Planning Weekly Viewing",
+        "text": "Browse the fixtures list to see when your favorite teams are playing next."
+      }
+    ],
+    "pros": [
+      "Clean and modern design",
+      "Easy navigation for all user levels",
+      "Frequent performance improvements and bug fixes",
+      "Detailed, factual match information"
+    ],
+    "cons": [
+      "The application contains advertisements",
+      "Requires Android 7.0 or higher to function"
+    ],
+    "whatsNew": "The latest version introduces a new highlights section, a coin-based prediction game, and improved design with better support for Arabic.",
+    "faqs": [
+      {
+        "q": "Is Yacine TV free to use?",
+        "a": "Yes, the app is free to download and use for accessing football scores, news, and statistics."
+      },
+      {
+        "q": "Does Yacine TV stream live TV channels?",
+        "a": "No, Yacine TV is strictly a sports information and scores application and does not provide live TV streaming."
+      },
+      {
+        "q": "Can I use this on my Android device?",
+        "a": "The app is compatible with devices running Android 7.0 or higher."
+      },
+      {
+        "q": "Are the predictions accurate?",
+        "a": "Predictions are intended for entertainment and informational purposes only and do not guarantee actual match results."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yacine TV is a standard information app that focuses on sports data and follows typical Android app security practices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.0.4",
+    "writtenAt": "2026-12-12T12:48:49.303Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:23.534Z"

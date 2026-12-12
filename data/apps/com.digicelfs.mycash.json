@@ -47,8 +47,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyCash APK - Secure Digital Wallet for Pacific Regions",
+    "metaDescription": "Manage your money securely with the MyCash mobile wallet. Send funds, pay bills, and top up credit easily in Fiji, Samoa, Tonga, and Vanuatu.",
+    "intro": [
+      "MyCash is a finance application developed by Digicel (Pacific) Financial Services that turns your Android device into a convenient digital wallet. It is designed for residents of Fiji, Samoa, Tonga, and Vanuatu who want to manage their money and perform financial transactions directly from their phones.",
+      "This application stands out by providing a centralized hub for all your daily financial needs. It simplifies how you handle cash, allowing you to move money between users and settle payments without carrying physical currency."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Wallet Management",
+        "text": "Keep your funds in one secure place on your smartphone for easy access at any time."
+      },
+      {
+        "title": "Direct Money Transfers",
+        "text": "Send money quickly and securely from your wallet to another MyCash user."
+      },
+      {
+        "title": "International Remittances",
+        "text": "Receive money sent from abroad directly into your digital wallet via WorldRemit or digicelinternal.com."
+      },
+      {
+        "title": "Bill and Merchant Payments",
+        "text": "Pay your utility bills on time and complete purchases at local stores by scanning QR codes."
+      },
+      {
+        "title": "Mobile Top Ups",
+        "text": "Reload Digicel prepaid phone credit instantly from anywhere using your stored balance."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to carry physical cash.",
+      "Fast and simple registration process.",
+      "Easily accessible for daily bill payments.",
+      "Allows for instant peer-to-peer transfers.",
+      "Supports convenient international money receiving."
+    ],
+    "useCases": [
+      {
+        "title": "Shopping Locally",
+        "text": "Use your phone to pay for goods at participating merchants by simply scanning their QR codes."
+      },
+      {
+        "title": "Supporting Family",
+        "text": "Receive financial support from relatives living overseas directly into your wallet balance."
+      },
+      {
+        "title": "Managing Expenses",
+        "text": "Use the app to stay organized by paying all your recurring utility bills from one interface."
+      }
+    ],
+    "pros": [
+      "User-friendly and intuitive interface",
+      "No ads within the application",
+      "No in-app purchases required",
+      "Efficient way to handle local transactions"
+    ],
+    "cons": [
+      "Geographically limited to specific Pacific nations",
+      "Requires a compatible Android 7.0 or higher device",
+      "Services may be subject to specific terms and monthly charges"
+    ],
+    "whatsNew": "The latest version includes updated security certificates to keep your transactions protected.",
+    "faqs": [
+      {
+        "q": "Is MyCash free to download?",
+        "a": "Yes, the app is free to download and use, though terms, conditions, and potential monthly charges may apply according to the developer."
+      },
+      {
+        "q": "Is it safe to store money in MyCash?",
+        "a": "MyCash is designed as a secure way to manage your cash, allowing you to hold and move money safely through your mobile device."
+      },
+      {
+        "q": "What do I need to start using MyCash?",
+        "a": "You need an Android device running version 7.0 or higher and a valid account registration."
+      },
+      {
+        "q": "Can I use this app outside of the Pacific?",
+        "a": "The app is currently available and intended for use in Fiji, Samoa, Tonga, and Vanuatu."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "This app is designed for mobile phones and is not optimized for use on Android TV devices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.5.1",
+    "writtenAt": "2026-12-12T13:33:55.816Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:07:40.111Z"

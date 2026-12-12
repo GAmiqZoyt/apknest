@@ -48,8 +48,108 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download S-mobiili APK for Android",
+    "metaDescription": "Download the official S-mobiili APK to manage your banking, retail, and member benefits in one simple app. Safe, free, and easy to use.",
+    "intro": [
+      "S-mobiili is a versatile finance application developed by S-Pankki Oyj that brings retail, banking, and asset management services together into a single platform. Designed for co-op members and their households, the app helps you handle everyday money matters and member perks directly from your smartphone.",
+      "The application stands out by combining financial tools with daily shopping benefits. To get started, you can easily activate the app using a mobile certificate or any bank's credentials. It requires Android 10 or higher and contains no ads or in-app purchases."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Bonus and Purchase Tracking",
+        "text": "Keep track of your household's Bonus status, view purchase breakdowns by product groups, and check the Finnish origin of your shopping basket."
+      },
+      {
+        "title": "Digital S-Etukortti",
+        "text": "Use the barcode on your phone to earn bonuses and take advantage of co-op member benefits without carrying a physical card."
+      },
+      {
+        "title": "Secure Authentication",
+        "text": "Log in and make payments using your personal PIN code or fingerprint, which also works for online stores and public services."
+      },
+      {
+        "title": "Account and Card Management",
+        "text": "View account balances and transactions, apply for new cards, check your PIN code, adjust security limits, and manage credit transactions."
+      },
+      {
+        "title": "Bills and Payments",
+        "text": "Pay bills, transfer money between your accounts, handle e-invoices, and connect your payment card to Google Pay for mobile payments."
+      },
+      {
+        "title": "Savings and Investments",
+        "text": "Save money automatically through everyday spending, check your funds, and make additional investments directly within the application."
+      },
+      {
+        "title": "Electronic Receipts",
+        "text": "Store your purchase receipts in a digital archive so you can stop receiving unnecessary paper receipts."
+      }
+    ],
+    "benefits": [
+      "Combines shopping benefits and banking into one convenient place",
+      "Completely free to use with no advertisements or in-app purchases",
+      "Replaces paper receipts with an organized digital receipt archive",
+      "Enables quick log-ins and payments with your fingerprint or PIN code",
+      "Allows you to track your savings and investment portfolios easily"
+    ],
+    "useCases": [
+      {
+        "title": "Shopping and Earning Bonuses",
+        "text": "Scan your digital S-Etukortti barcode at the register to collect bonuses and review your household shopping habits afterwards."
+      },
+      {
+        "title": "Managing Daily Finances",
+        "text": "Check your account balances, pay utility bills, transfer funds between accounts, and view electronic payslips on the go."
+      },
+      {
+        "title": "Saving and Investing",
+        "text": "Set up automatic savings from everyday card payments or put your S Group bonuses directly into investment funds."
+      }
+    ],
+    "pros": [
+      "Free to download and use with no hidden costs",
+      "No ads or promotional interruptions",
+      "Brings banking and retail member perks into a single app",
+      "Fingerprint login support for quick and secure access",
+      "Reduces paper clutter with digital receipts and e-invoices"
+    ],
+    "cons": [
+      "Requires you to be a co-op member or belong to a co-op member household",
+      "Requires Android 10 or higher, which may not support older devices",
+      "Certain specialized services like S-Bank Private are limited to specific customers"
+    ],
+    "whatsNew": "The developers continuously work to improve your experience. Keep automatic updates enabled to ensure you always have access to the latest features and improvements.",
+    "faqs": [
+      {
+        "q": "Is S-mobiili free to download and use?",
+        "a": "Yes, the app is completely free with no in-app purchases or ads."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application from S-Pankki Oyj and utilizes secure authentication methods like personal PIN codes and fingerprint verification."
+      },
+      {
+        "q": "Who can use S-mobiili?",
+        "a": "To use the app, you must be a co-op member or belong to a co-op member household."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 10 or a newer version to run properly."
+      },
+      {
+        "q": "Can I use the app to pay bills?",
+        "a": "Yes, you can pay bills, manage e-invoices, and use your device camera to scan barcodes for convenient bill payments."
+      },
+      {
+        "q": "How do I activate the app?",
+        "a": "You can activate S-mobiili using any bank's credentials or a mobile certificate."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.43.1",
+    "writtenAt": "2026-12-12T11:54:28.604Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:08:05.351Z"

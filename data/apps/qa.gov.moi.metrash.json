@@ -45,8 +45,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "METRASH APK Download for Qatar Ministry of Interior Services",
+    "metaDescription": "Download the official METRASH app to manage your Qatar Ministry of Interior services, including visas, traffic, and residency documents securely.",
+    "intro": [
+      "METRASH is an official mobile application developed by the Ministry of Interior in Qatar. Designed specifically for citizens and residents, it serves as a digital gateway to handle government-related administrative tasks directly from your smartphone.",
+      "This tool simplifies your interactions with the Ministry by bringing over 400 services into one place. It is designed for anyone living in Qatar who needs a secure, encrypted way to manage official documentation without visiting an office in person."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Extensive Service Library",
+        "text": "Access more than 400 different services provided by the Ministry of Interior, ranging from traffic matters to residency status updates."
+      },
+      {
+        "title": "Digital E-Wallet",
+        "text": "Store and access your important official documents securely through the built-in digital wallet feature."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "The interface is available in several languages, including English, Arabic, Spanish, French, Hindi, and Urdu, to assist a diverse user base."
+      },
+      {
+        "title": "Secure Encryption",
+        "text": "All user data and transactions are protected by robust encryption to ensure your personal information remains safe."
+      },
+      {
+        "title": "Quick Registration",
+        "text": "The app provides a straightforward registration process that allows you to get started with government services in just a few steps."
+      }
+    ],
+    "benefits": [
+      "Saves time by removing the need for physical office visits.",
+      "Completely free to use for all eligible residents and citizens.",
+      "Highly secure platform for sensitive official documents.",
+      "Provides 24/7 access to important government services.",
+      "Supports multiple languages for greater accessibility."
+    ],
+    "useCases": [
+      {
+        "title": "Visa Management",
+        "text": "Users can easily check the status of their visas or manage visa-related applications through the mobile interface."
+      },
+      {
+        "title": "Traffic Services",
+        "text": "Handle various traffic-related inquiries and administrative tasks conveniently from your phone."
+      },
+      {
+        "title": "Document Access",
+        "text": "Keep your essential identification and residency documents in your digital wallet to have them ready whenever you need them."
+      }
+    ],
+    "pros": [
+      "Official application from the Ministry of Interior",
+      "No ads or in-app purchases",
+      "Large selection of services available",
+      "Easy to navigate for most users"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Limited to users with Qatar-based residency or citizenship",
+      "Requires internet connection for most functions"
+    ],
+    "whatsNew": "The latest version includes minor bug fixes and general performance enhancements to keep the application running smoothly.",
+    "faqs": [
+      {
+        "q": "Is METRASH free to download and use?",
+        "a": "Yes, METRASH is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, the app is developed by the official Qatar Ministry of Interior and utilizes encrypted, secure channels for all user data."
+      },
+      {
+        "q": "Can I use this on older Android versions?",
+        "a": "The current version of the application requires Android 10 or higher to function properly."
+      },
+      {
+        "q": "Does it have ads?",
+        "a": "No, METRASH does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this if I am not a resident of Qatar?",
+        "a": "The app is intended specifically for citizens and residents of Qatar who need to access MOI services."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.0.96",
+    "writtenAt": "2026-12-12T12:49:40.251Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:27.987Z"

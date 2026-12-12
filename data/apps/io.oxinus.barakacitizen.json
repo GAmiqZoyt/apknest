@@ -44,8 +44,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Baraka — ijtimoiy karta APK Download for Android",
+    "metaDescription": "Download the official Baraka app to manage social benefits, process payments, and track transactions easily. Secure and free for Android users.",
+    "intro": [
+      "Baraka is an official finance application developed by the National Agency for Social Protection. It serves as a centralized hub designed to help users manage their daily financial activities, handle social benefits, and keep personal documents secure in one accessible digital space.",
+      "The app simplifies essential financial tasks by integrating public services, utility payments, and money transfers into a single, user-friendly interface. It is built to offer a reliable way for citizens to track their account balances and handle government-related transactions directly from their smartphones."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Social Benefit Management",
+        "text": "Users can easily submit applications for various social welfare programs and monitor their status directly within the app."
+      },
+      {
+        "title": "Seamless Money Transfers",
+        "text": "The platform supports fast and secure person-to-person money transfers between cards."
+      },
+      {
+        "title": "Transaction Tracking",
+        "text": "View your current balance and a detailed history of all your financial movements in real-time."
+      },
+      {
+        "title": "Public and Utility Payments",
+        "text": "Pay for government services, utility bills, and traffic fines without needing to visit a physical office."
+      },
+      {
+        "title": "QR Code Payments",
+        "text": "Make quick payments by scanning ATTO, UzQR, Xolis, or Tez QR codes, with vendor logos displayed for verification."
+      },
+      {
+        "title": "Payment Templates",
+        "text": "Save your frequently used payment details as templates to make future recurring bills faster to process."
+      }
+    ],
+    "benefits": [
+      "Centralizes government and utility payments.",
+      "Simplifies the social benefit application process.",
+      "Provides a clear view of transaction history.",
+      "Secure handling of personal financial data.",
+      "Reduces the need for physical paperwork."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Utility Bills",
+        "text": "Quickly settle your monthly household utility costs without leaving your home."
+      },
+      {
+        "title": "Managing Benefits",
+        "text": "Apply for or check the progress of your social assistance and welfare support."
+      },
+      {
+        "title": "Daily Transactions",
+        "text": "Send money to family or friends and scan QR codes for retail purchases."
+      }
+    ],
+    "pros": [
+      "Official application by the National Agency for Social Protection",
+      "Completely free to use with no in-app purchases",
+      "Clean interface without any intrusive advertisements",
+      "Real-time tracking of balances and payments"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Primary focus is on regional financial and social services"
+    ],
+    "whatsNew": "The latest version now displays your entire transaction history in one list and adds support for scanning various QR codes like ATTO, UzQR, and others.",
+    "faqs": [
+      {
+        "q": "Is the Baraka app free to download?",
+        "a": "Yes, Baraka is a completely free application with no hidden in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is an official application released by the National Agency for Social Protection, designed for secure government and financial interactions."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile smartphones; it is not intended for use on Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.5.5",
+    "writtenAt": "2026-12-12T12:55:42.075Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:13:34.182Z"

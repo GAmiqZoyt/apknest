@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download MobilePay APK",
+    "metaDescription": "Get the official MobilePay APK to send money, pay bills, and split expenses safely. Free finance app for Android from Vipps MobilePay AS.",
+    "intro": [
+      "MobilePay is a helpful finance application designed to make everyday money management simple for private users. Created by Vipps MobilePay AS, this tool helps you handle digital transactions easily on your Android device.",
+      "The app connects you with friends, family, and shops to make payments hassle-free. It supports multiple languages including Danish, English, Swedish, Finnish, and two types of Norwegian."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Send and Receive Money",
+        "text": "Easily transfer funds to friends, acquaintances, or anyone else directly through your phone."
+      },
+      {
+        "title": "Shop and Online Payments",
+        "text": "Use the application to pay securely when shopping in physical stores, online, or inside other apps."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Take care of your bills directly within the platform and set up recurring payment agreements."
+      },
+      {
+        "title": "Expense Splitting",
+        "text": "Divide group costs easily among friends or collect funds together using a box feature."
+      },
+      {
+        "title": "Digital Money Gifts",
+        "text": "Send scheduled financial gifts complete with digital wrapping paper for special occasions."
+      },
+      {
+        "title": "Request Funds",
+        "text": "Send payment requests to other users when someone owes you money."
+      }
+    ],
+    "benefits": [
+      "Completely free to download and use with no hidden in-app purchases.",
+      "Contains no advertisements for a clean user experience.",
+      "Simplifies daily financial tasks with a safe and secure environment.",
+      "Supports multiple Nordic and European languages for convenience."
+    ],
+    "useCases": [
+      {
+        "title": "Splitting Dinner Bills",
+        "text": "Divide the cost of a group meal evenly among friends after eating out."
+      },
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Manage your regular household bills and recurring agreements in one place."
+      },
+      {
+        "title": "Sending Gifts",
+        "text": "Schedule money gifts for birthdays or holidays with fun digital wrapping paper."
+      }
+    ],
+    "pros": [
+      "Safe and secure for sending payments",
+      "No ads or in-app purchases",
+      "Supports group expense splitting",
+      "Available in several languages"
+    ],
+    "cons": [
+      "Requires a payment card and account from a Danish bank",
+      "Needs MitID, an email address, and a phone number to use",
+      "Minors under 18 need permission from their parents"
+    ],
+    "whatsNew": "The app continues to function smoothly as your favorite payment tool, bringing minor improvements to your daily experience.",
+    "faqs": [
+      {
+        "q": "Is MobilePay free?",
+        "a": "Yes, the application is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, sending money and making payments through the platform is completely safe."
+      },
+      {
+        "q": "What do I need to use this app?",
+        "a": "You need an account and payment card from a Danish bank, a phone number, an email address, and MitID. If you are under 18, you also need permission from your parents."
+      },
+      {
+        "q": "Does it contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Can businesses use this app?",
+        "a": "The app is primarily made for private use, but businesses can use it by setting up a simple business agreement."
+      },
+      {
+        "q": "What languages are available?",
+        "a": "It is available in Danish, English, Swedish, Finnish, and two kinds of Norwegian."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "10.49.0",
+    "writtenAt": "2026-12-12T11:52:07.211Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:46:31.767Z"

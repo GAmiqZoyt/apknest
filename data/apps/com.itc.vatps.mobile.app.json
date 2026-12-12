@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download E-barimt APK for Android - Latest Version",
+    "metaDescription": "Download the official E-barimt app for easy receipt management and VAT refund tracking. Safe, free, and simple to use on your Android device.",
+    "intro": [
+      "E-barimt is the official mobile application for the Mongolian electronic receipt system. It is designed for citizens to manage their tax receipts, track VAT refunds, and participate in lottery incentive programs directly from their smartphones.",
+      "This app stands out by offering a streamlined and secure interface for processing receipts via QR codes or lottery numbers. It provides a transparent platform where users can monitor their personal bonus accounts and keep their financial documents organized."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Easy Receipt Registration",
+        "text": "Quickly add your receipts using the built-in QR code scanner, DDTD, or by entering the lottery number."
+      },
+      {
+        "title": "Refund and Lottery Tracking",
+        "text": "Check your real-time VAT refund status and stay updated on the latest lottery incentive dates and results."
+      },
+      {
+        "title": "Consumer Price Comparison",
+        "text": "Easily view and compare prices for various consumer goods to help you make informed purchasing decisions."
+      },
+      {
+        "title": "Pharmacy Information",
+        "text": "Access the health menu to compare drug prices across different pharmacies in one convenient location."
+      },
+      {
+        "title": "Enhanced Security",
+        "text": "The app includes additional authentication steps to ensure your personal data remains protected."
+      },
+      {
+        "title": "Inclusive Design",
+        "text": "Customizable color settings are available to assist users with color blindness or other vision differences."
+      }
+    ],
+    "benefits": [
+      "Easily manage all your receipts in one digital place.",
+      "Stay informed about your VAT refund totals instantly.",
+      "Save money by comparing current market prices for goods.",
+      "Quick access to pharmacy pricing for better health budgeting.",
+      "Simple interface ensures a smooth user experience."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Register your purchase receipts immediately after shopping to ensure they count toward your VAT refund."
+      },
+      {
+        "title": "Budget Planning",
+        "text": "Use the price comparison tools to check the cost of items before heading to the store."
+      },
+      {
+        "title": "Lottery Management",
+        "text": "Check the status of your lottery tickets and see if you have won any bonuses without needing to visit a website."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to interrupt your experience.",
+      "Clean and modern user interface.",
+      "Improved performance for faster operation."
+    ],
+    "cons": [
+      "Lower user ratings suggest some stability or feature issues for certain users.",
+      "Requires Android 7.0 or higher."
+    ],
+    "whatsNew": "The latest version features an updated menu for individual entrepreneurs and a new section dedicated to the Open Parliament.",
+    "faqs": [
+      {
+        "q": "Is E-barimt free to download?",
+        "a": "Yes, E-barimt is a free application and does not contain any hidden costs or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official application developed by the Financial Information Technology Center, and it includes extra security measures for your data."
+      },
+      {
+        "q": "Does it work on older Android versions?",
+        "a": "The app requires Android 7.0 or newer to function properly."
+      },
+      {
+        "q": "Can I use this for business purposes?",
+        "a": "Yes, the app has been updated to include specific menus for individual entrepreneurs."
+      },
+      {
+        "q": "Do I need an account to use the app?",
+        "a": "Yes, you can register a new account or sign in directly to manage your personal e-receipt information."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.24",
+    "writtenAt": "2026-12-12T13:34:58.557Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:38:17.909Z"

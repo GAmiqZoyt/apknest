@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "LDB Trust APK Download - Mobile Banking for Android",
+    "metaDescription": "Manage your finances with the LDB Trust app. Secure banking, bill payments, and digital wallet features for your Android device.",
+    "intro": [
+      "LDB Trust is an official financial application designed for users who want a convenient way to manage their money and digital transactions directly from their Android smartphones. It serves as a comprehensive tool for both banking and digital wallet needs.",
+      "This app consolidates secure banking features and fast wallet functions into one user-friendly interface. It is designed to be accessible to everyone, even those who do not currently hold an LDB bank account or card, by allowing them to register for a digital wallet directly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Wallet Registration",
+        "text": "You can sign up for a digital wallet within the app without needing a pre-existing LDB bank account."
+      },
+      {
+        "title": "Interbank Transfers",
+        "text": "Send money to LDB accounts or other banks through the Lao National Payment Network using card or account numbers."
+      },
+      {
+        "title": "Easy Bill Payments",
+        "text": "Pay for electricity, water, mobile top-ups, social security, and leasing services directly from your phone."
+      },
+      {
+        "title": "Card Security",
+        "text": "Maintain control over your finances by locking or unlocking your credit card instantly if an emergency arises."
+      },
+      {
+        "title": "Quick Access Bookmarks",
+        "text": "Pin your most frequently used functions to the home screen for faster navigation."
+      },
+      {
+        "title": "QR Code Integration",
+        "text": "Scan QR codes for both LDB Trust and LDB Wallet to handle transfers, payments, or cash-out transactions at agencies."
+      }
+    ],
+    "benefits": [
+      "Manage all your banking and wallet needs in a single, unified application.",
+      "Easily track your complete financial history and transaction statements.",
+      "Experience faster and more efficient payments with the new design.",
+      "Secure your assets by controlling card access directly from your device."
+    ],
+    "useCases": [
+      {
+        "title": "Monthly Utilities",
+        "text": "Quickly pay your home electricity and water bills without needing to visit a service center."
+      },
+      {
+        "title": "Instant Transfers",
+        "text": "Send funds to friends or businesses using just their card or account information through the integrated payment network."
+      },
+      {
+        "title": "Cash Management",
+        "text": "Use the QR scanning feature to withdraw cash through authorized agencies or pay for purchases at participating merchants."
+      }
+    ],
+    "pros": [
+      "Clean and modern user interface",
+      "No in-app purchases or hidden costs",
+      "Includes essential security features for cards",
+      "Supports a wide range of bill payments"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Some features require registration and validation"
+    ],
+    "whatsNew": "The latest version introduces an improved Easy Pass for faster border payments along with general performance upgrades and bug fixes.",
+    "faqs": [
+      {
+        "q": "Is LDB Trust free to use?",
+        "a": "Yes, the app is free to download and does not contain in-app purchases."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "LDB Trust is an official financial tool that includes security features like card locking to help keep your funds protected."
+      },
+      {
+        "q": "Do I need an LDB bank account to use this?",
+        "a": "No, you can register for the digital wallet features without having an existing LDB account or card."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the application is free of advertisements."
+      },
+      {
+        "q": "What is the minimum Android version required?",
+        "a": "The app requires Android 7.0 or newer to function correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.5.1",
+    "writtenAt": "2026-12-12T12:52:59.877Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:48.051Z"

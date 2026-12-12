@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OneID mobile APK: Access Uzbekistan State Services Safely",
+    "metaDescription": "Download the official OneID mobile app for secure access to Uzbekistan state services, digital documents, and identity management on your Android.",
+    "intro": [
+      "OneID mobile is an essential application developed by EGOV designed for users in Uzbekistan to access various state services through a single, unified account. This platform acts as a digital bridge between citizens and government resources, streamlining how you interact with official systems.",
+      "The app is built to prioritize security and user convenience. Whether you are a local citizen or a foreign national residing in the country, the system provides a centralized hub to manage your personal data, view digital versions of your documents, and utilize modern authentication methods to protect your privacy."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Identity Management",
+        "text": "Keep your personal information organized, updated, and easy to verify all in one location."
+      },
+      {
+        "title": "Digital Document Access",
+        "text": "View and manage digital copies of your official documents directly within the app interface."
+      },
+      {
+        "title": "Advanced Biometric Login",
+        "text": "Access your account quickly and securely using facial recognition or fingerprint scanning technology."
+      },
+      {
+        "title": "Enhanced Security Protocols",
+        "text": "Protect your account with two-factor authentication (2FA) for an extra layer of safety."
+      },
+      {
+        "title": "Multiple Registration Methods",
+        "text": "Register easily using an electronic digital signature, or log in via QR code and other supported methods."
+      },
+      {
+        "title": "Flexible Recovery Options",
+        "text": "Easily recover your profile access if needed by using your phone number or national identification number."
+      }
+    ],
+    "benefits": [
+      "Centralizes access to government services.",
+      "Provides secure, multi-layered identity protection.",
+      "Reduces the need for physical paperwork.",
+      "Supports both citizens and foreign nationals.",
+      "Quick and modern login options like biometrics."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Personal Records",
+        "text": "Use the app to regularly check and update your personal data held by state systems."
+      },
+      {
+        "title": "Accessing Official Services",
+        "text": "Navigate to and utilize various public services without needing separate accounts for each one."
+      },
+      {
+        "title": "Document Verification",
+        "text": "Show digital copies of your documents as needed without carrying paper files."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Clean interface free from advertisements.",
+      "High security standards with 2FA and biometrics.",
+      "Official application supported by EGOV."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Primary focus is specific to Uzbekistan government services."
+    ],
+    "whatsNew": "The latest version improves overall performance, increases system stability, and fixes minor technical errors.",
+    "faqs": [
+      {
+        "q": "Is OneID mobile free to download and use?",
+        "a": "Yes, the app is completely free, contains no advertisements, and has no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use this app?",
+        "a": "Yes, it is the official app from EGOV and uses advanced security measures like two-factor authentication and biometric login."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "You need a device running Android 7.0 or higher to use this application."
+      },
+      {
+        "q": "Can foreign nationals use this app?",
+        "a": "Yes, the system allows foreign nationals to identify themselves using their personal documents."
+      },
+      {
+        "q": "How can I log in if I forget my details?",
+        "a": "You can recover your profile access using your JSHSHIR number or your registered phone number."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.2",
+    "writtenAt": "2026-12-12T12:53:07.749Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:13:27.997Z"

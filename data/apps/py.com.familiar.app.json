@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Banco Familiar APK: Official Mobile Banking for Android",
+    "metaDescription": "Manage your finances anywhere with the official Banco Familiar app. Secure, fast, and easy banking for your accounts, cards, and loans on Android.",
+    "intro": [
+      "Banco Familiar is the official mobile banking application designed for customers of Banco Familiar SAECA. It provides a reliable and secure way to handle your banking needs directly from your Android device at any time of the day.",
+      "This app helps you manage your money, credit cards, and investments without needing to visit a physical branch. With a user-focused interface, it simplifies daily financial tasks like transfers, payments, and checking your balances."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "View your savings account balances in both guaraníes and dollars, check your transaction history, and see your Certificates of Deposit."
+      },
+      {
+        "title": "Card Control",
+        "text": "Monitor your credit card activity, pay your balance, and manage your card settings like purchase limits and security status directly from the screen."
+      },
+      {
+        "title": "Investment Tools",
+        "text": "Open and manage investment funds easily, allowing you to subscribe or request withdrawals with just a few taps."
+      },
+      {
+        "title": "Service Payments",
+        "text": "Pay public and private bills, top up your mobile phone minutes, and conduct both local and international transfers."
+      },
+      {
+        "title": "ATM Access",
+        "text": "Locate the nearest bank branch or ATM and withdraw cash at authorized locations using a convenient QR code."
+      },
+      {
+        "title": "Loan Services",
+        "text": "Qualified customers can access credit lines, apply for new loans, and manage existing installment payments."
+      }
+    ],
+    "benefits": [
+      "Complete banking access 24 hours a day.",
+      "Instantly open new savings accounts online.",
+      "Manage security settings for your cards in real-time.",
+      "Quick access to ATM locations based on your GPS."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Instead of waiting in line, use the app to settle your utility and private service payments from home."
+      },
+      {
+        "title": "Managing Credit Cards",
+        "text": "Quickly deactivate your card if you misplace it or check your available balance before making a purchase."
+      },
+      {
+        "title": "Emergency Cash Needs",
+        "text": "Use the QR code feature to withdraw cash from a nearby ATM without needing your physical bank card."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface.",
+      "No in-app purchases or hidden fees.",
+      "Robust security for all transactions.",
+      "Comprehensive suite of banking tools."
+    ],
+    "cons": [
+      "Requires Android 10 or higher.",
+      "Some features like credit lines are limited to specific customer profiles.",
+      "Requires a previously established web banking PIN to activate."
+    ],
+    "whatsNew": "The app features a redesigned interface, a more efficient login process, and a reorganized dashboard to help you view key information faster.",
+    "faqs": [
+      {
+        "q": "Is the Banco Familiar app free to use?",
+        "a": "Yes, the app is free to download and use for all Banco Familiar customers."
+      },
+      {
+        "q": "Is it safe to use this app for my banking?",
+        "a": "Yes, it is a secure, official application from Banco Familiar that uses your existing web banking credentials."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "You must be using Android 10 or newer to run this application."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application is completely free of ads and in-app purchases."
+      },
+      {
+        "q": "How do I get a login PIN?",
+        "a": "You can request a PIN through the official bank website, by calling their toll-free number, or by visiting a branch."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "6.3.9",
+    "writtenAt": "2026-12-12T12:59:52.438Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:41:36.662Z"

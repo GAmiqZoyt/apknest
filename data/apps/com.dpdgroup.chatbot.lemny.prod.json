@@ -46,8 +46,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "myDPD APK Download for Android",
+    "metaDescription": "Download the official myDPD app to track your packages, redirect deliveries, and find local pickup shops easily on your Android device.",
+    "intro": [
+      "The myDPD app is a official tool from Geopost SA designed to help users manage their package deliveries with ease. It is perfect for anyone who frequently receives shipments and wants a centralized way to monitor their status without any hassle.",
+      "This application simplifies the shipping process by putting delivery control directly in your hands. Whether you are tracking incoming parcels or need to change your delivery preferences, the app provides a straightforward and ad-free experience for Android users."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Automatic Tracking",
+        "text": "Once registered, the app automatically syncs all your incoming parcels so you can see their status in one place."
+      },
+      {
+        "title": "Live Status Updates",
+        "text": "Get real-time information on your shipment as it travels, including a precise hourly window for when the courier will arrive."
+      },
+      {
+        "title": "Delivery Redirection",
+        "text": "If you are not going to be home, you can easily change the delivery date or select an alternative location for your package."
+      },
+      {
+        "title": "Pickup Point Locator",
+        "text": "Find nearby parcel shops using your current location and filter results based on specific needs like parking or opening times."
+      },
+      {
+        "title": "Ad-Free Experience",
+        "text": "Enjoy a clean interface that contains no advertisements or hidden in-app purchase prompts."
+      }
+    ],
+    "benefits": [
+      "Stay informed with exact delivery time estimates.",
+      "Easily reschedule deliveries to fit your personal calendar.",
+      "Find convenient collection points without external map apps.",
+      "No costs associated with using the app features."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Busy Schedules",
+        "text": "Change your delivery to a different day or a pickup shop if you know you won't be home when the courier arrives."
+      },
+      {
+        "title": "Tracking Multiple Orders",
+        "text": "Keep tabs on all your active shipments simultaneously through a single, unified dashboard."
+      },
+      {
+        "title": "Locating Parcel Shops",
+        "text": "Use the built-in search tool to find a shop that is open late or has easy parking for quick package collection."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "User-friendly interface without any ads.",
+      "Provides precise delivery time windows.",
+      "Useful redirection options for flexible deliveries."
+    ],
+    "cons": [
+      "Requires Android 9 or higher to function.",
+      "Features rely on consistent network connectivity.",
+      "Availability depends on local DPD service coverage."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the myDPD app free to use?",
+        "a": "Yes, the app is free and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official application provided by Geopost SA."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must be running Android 9 or a newer version to use this application."
+      },
+      {
+        "q": "Can I use this on a Huawei device?",
+        "a": "Yes, as long as your Huawei device runs Android 9 or higher, the app should be compatible."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the app is free from advertisements and offers an uncluttered user experience."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.83.13",
+    "writtenAt": "2026-12-12T13:16:37.267Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:41:58.561Z"

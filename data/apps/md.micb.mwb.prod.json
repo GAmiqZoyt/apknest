@@ -47,8 +47,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download MICB Mobile Banking APK for Android",
+    "metaDescription": "Manage your finances easily with the MICB Mobile Banking app. Securely check balances, transfer money, and pay bills directly from your phone.",
+    "intro": [
+      "MICB Mobile Banking is the official financial application from Moldindconbank designed for users who want to manage their money, cards, and banking needs entirely from their smartphone. It serves as a comprehensive digital branch, allowing customers to perform daily financial tasks without needing to visit a physical office.",
+      "The app distinguishes itself as a highly reliable and secure platform trusted by over one million users. It offers a wide range of services, including real-time balance tracking, currency exchange, loan management, and international transfers, all wrapped in an intuitive interface that simplifies personal finance management."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Account Management",
+        "text": "Keep a close watch on your finances with real-time access to your account and card balances, along with a complete history of all your transactions."
+      },
+      {
+        "title": "Flexible Money Transfers",
+        "text": "Send funds easily between your own accounts, to other Moldindconbank clients, or to external banks using phone numbers, card numbers, or IBANs."
+      },
+      {
+        "title": "Card Control",
+        "text": "Manage your payment cards by creating virtual versions, adjusting security limits, changing PINs, or blocking your cards instantly if needed."
+      },
+      {
+        "title": "Integrated Payments and Utilities",
+        "text": "Handle your monthly responsibilities by paying utility bills and other services directly through the app, with options to save templates for faster payments."
+      },
+      {
+        "title": "Currency Exchange and Loans",
+        "text": "Monitor live exchange rates to swap currencies between your accounts, or view and manage your existing loan and deposit products."
+      },
+      {
+        "title": "Advanced Security",
+        "text": "Protect your personal and financial data using robust authentication methods and anti-fraud technology designed to keep your money safe."
+      }
+    ],
+    "benefits": [
+      "Save time by avoiding trips to the bank branch.",
+      "Monitor spending patterns with built-in analytical tools.",
+      "Receive instant push notifications for every account activity.",
+      "Access exclusive banking services and cashback offers.",
+      "Perform international transfers via SWIFT or SEPA."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Financial Tracking",
+        "text": "Use the app to check your current balance before making a purchase or review your transaction history to categorize and analyze your monthly spending."
+      },
+      {
+        "title": "Paying Bills on the Go",
+        "text": "Quickly settle your utility bills from anywhere by creating payment templates to ensure you never miss a deadline."
+      },
+      {
+        "title": "Emergency Card Management",
+        "text": "If you misplace your physical card, you can immediately block it through the app to prevent unauthorized usage, or use a digital card for secure payments via Google Wallet."
+      }
+    ],
+    "pros": [
+      "No ads or in-app purchases required.",
+      "Direct integration with Google Wallet for contactless payments.",
+      "Convenient digital KYC process for updating personal info.",
+      "Supports both domestic and international money transfers."
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to function.",
+      "Features are tailored specifically to Moldindconbank services."
+    ],
+    "whatsNew": "Users can now update their personal information directly within the app using the new eKYC feature, removing the need to visit a bank branch.",
+    "faqs": [
+      {
+        "q": "Is the MICB Mobile Banking app free to use?",
+        "a": "Yes, the app is free to download and use for your banking needs."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, MICB Mobile Banking is the official, secure application provided by the bank and includes advanced anti-fraud and authentication protections."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the app does not contain any advertisements or in-app purchases."
+      },
+      {
+        "q": "What are the minimum requirements for this app?",
+        "a": "You need a device running Android 8.0 or higher to install and use the application."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for smartphones and is not designed for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.6.5860.7",
+    "writtenAt": "2026-12-12T12:54:22.733Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:38:07.384Z"

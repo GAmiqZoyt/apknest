@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "SPAR APK: Get Discounts and Offers for Android",
+    "metaDescription": "Download the official SPAR app to access personalized coupons, digital receipts, and store information directly on your Android device.",
+    "intro": [
+      "The SPAR app is the official shopping companion for customers of SPAR Hrvatska. Designed to make your grocery shopping more efficient and budget-friendly, this application provides a convenient way to track discounts and manage your loyalty benefits directly from your smartphone.",
+      "What sets this app apart is its personalized approach to savings. By understanding your shopping preferences, the app curates relevant coupons and offers specifically for you, ensuring that the benefits you receive are actually useful for your weekly trips to the store."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Personalized Barcode",
+        "text": "Access your unique personal code within the app to scan at the checkout, ensuring all your available discounts are applied automatically."
+      },
+      {
+        "title": "Digital Joker",
+        "text": "Utilize the Digital Joker feature to automatically apply a discount to your most expensive eligible item during the checkout process."
+      },
+      {
+        "title": "Tailored Coupons",
+        "text": "Receive a fresh batch of coupons every week that are based on your shopping history and habits, helping you save money on the items you buy most."
+      },
+      {
+        "title": "Store Locator",
+        "text": "Find nearby SPAR or INTERSPAR locations, check their specific opening hours, and keep track of which stores are open on Sundays."
+      },
+      {
+        "title": "Paperless Receipts",
+        "text": "Keep a digital history of all your past purchases within the app, which helps you stay organized and reduces paper waste."
+      },
+      {
+        "title": "Digital Leaflets",
+        "text": "Browse the latest weekly flyers and promotional catalogs directly on your screen to stay updated on current store offers."
+      }
+    ],
+    "benefits": [
+      "Save money with automated discount application.",
+      "Reduce paper clutter with digital receipt storage.",
+      "Get personalized offers suited to your needs.",
+      "Easily locate store hours and details.",
+      "Stay informed with instant access to weekly flyers."
+    ],
+    "useCases": [
+      {
+        "title": "In-Store Checkout",
+        "text": "Scan your personal barcode at the register to ensure you never miss out on applicable discounts or Digital Joker benefits."
+      },
+      {
+        "title": "Weekly Grocery Planning",
+        "text": "Review the digital leaflets before leaving home to plan your shopping list around the current special offers."
+      },
+      {
+        "title": "Expense Tracking",
+        "text": "Use the digital receipt section to review your previous spending and keep track of your grocery budget over time."
+      }
+    ],
+    "pros": [
+      "User-friendly interface",
+      "Tailored shopping discounts",
+      "Access to digital receipts",
+      "Comprehensive store information"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Contains advertisements",
+      "Limited to SPAR Hrvatska locations"
+    ],
+    "whatsNew": "This update includes various minor technical improvements and optimizations to ensure a smoother and more efficient experience while using the app.",
+    "faqs": [
+      {
+        "q": "Is the SPAR app free to use?",
+        "a": "Yes, the app is completely free to download and use, with no in-app purchases required."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official application provided by SPAR Hrvatska and is safe to use."
+      },
+      {
+        "q": "Does this app support multiple languages?",
+        "a": "Yes, the application supports both Croatian and English languages."
+      },
+      {
+        "q": "Can I see my past purchases?",
+        "a": "Yes, the app stores digital receipts for your purchases, allowing you to review your shopping history."
+      },
+      {
+        "q": "Do I need an internet connection?",
+        "a": "An active internet connection is recommended to view the latest leaflets, update your coupons, and check real-time store hours."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.14.0",
+    "writtenAt": "2026-12-12T13:44:58.149Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-09T13:06:12.681Z"

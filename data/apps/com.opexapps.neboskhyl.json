@@ -63,8 +63,98 @@
   ],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Neboskhyl Air Raid Alert Map APK for Android",
+    "metaDescription": "Track live air raid alerts, incoming missiles, and drones in Ukraine with Neboskhyl for Android. Stay informed with localized safety updates.",
+    "intro": [
+      "Neboskhyl is a practical news and monitoring app designed to keep users informed about active air raid alerts and aerial threats across Ukraine. By gathering public updates from monitoring channels and official air defense updates, it translates complex safety data into a visual map.",
+      "The application stands out by offering localized target tracking, allowing you to monitor incoming risks near your specific area. With options to display live timers on your lock screen, home screen widgets, and vehicle dashboards, it provides convenient access to critical safety information."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Target Tracking",
+        "text": "Displays the movement, trajectory, and estimated flight path of incoming drones, cruise missiles, and ballistic threats."
+      },
+      {
+        "title": "Localized Danger Alerts",
+        "text": "Set notifications specifically for your current position, workplace, or home to stay informed about risks heading toward your area."
+      },
+      {
+        "title": "Arrival Timers",
+        "text": "View calculated arrival countdowns and distance measurements directly on your notification shade and lock screen."
+      },
+      {
+        "title": "Interactive Regional Map",
+        "text": "Easily check active air raid alerts broken down by oblasts, districts, and local hromadas throughout the country."
+      },
+      {
+        "title": "Widget and Vehicle Support",
+        "text": "Access instant status updates using convenient home screen widgets or through Android Auto while driving."
+      },
+      {
+        "title": "Privacy-Minded Operations",
+        "text": "Runs without requiring user registration or displaying ads, keeping precise location data strictly on your device."
+      }
+    ],
+    "benefits": [
+      "Receive relevant danger warnings customized to your immediate surroundings.",
+      "Monitor active hazard arrival times directly on your lock screen.",
+      "Stay informed while on the road thanks to Android Auto integration.",
+      "Enjoy a streamlined experience with no advertising interruptions.",
+      "Adjust notification levels between minimal, important, or all alerts."
+    ],
+    "useCases": [
+      {
+        "title": "Nighttime Monitoring",
+        "text": "Keep track of active regional warnings overnight with quiet audio options and automatic lock screen updates."
+      },
+      {
+        "title": "Safe Travel in the Car",
+        "text": "Check regional alert statuses on your car's media display using Android Auto while commuting."
+      },
+      {
+        "title": "Following Local Danger",
+        "text": "Quickly check whether an incoming drone or missile is heading toward your specific city or raion."
+      }
+    ],
+    "pros": [
+      "Essential alert features and local radar tools are free to use.",
+      "Contains zero ads and requires no account registration.",
+      "Informative lock screen timers keep critical data accessible.",
+      "Supports both light and dark display modes on phones and tablets."
+    ],
+    "cons": [
+      "Serves as an informational tool rather than an official government warning system.",
+      "Certain extra features like night replays require an optional paid upgrade."
+    ],
+    "whatsNew": "Version 1.6.3 introduces softer notification sounds, power status tracking, compatibility for phones without Vulkan graphics, updated map details, and stability improvements.",
+    "faqs": [
+      {
+        "q": "Is Neboskhyl free to use?",
+        "a": "Yes, core functionality including live air raid maps, localized alerts for Home and Work, and hazard tracking are available for free. Additional optional features can be unlocked via in-app purchases."
+      },
+      {
+        "q": "Is Neboskhyl an official emergency warning system?",
+        "a": "No, Neboskhyl is an informational service that compiles publicly available safety data. You should always follow official civil protection signals during an emergency."
+      },
+      {
+        "q": "Is my location data safe with Neboskhyl?",
+        "a": "Yes, the app does not use accounts or third-party ads. Specific location data remains on your phone, and servers only receive broad location estimates around 1 km to send alerts."
+      },
+      {
+        "q": "Does Neboskhyl work on Android Auto?",
+        "a": "Yes, the application includes Android Auto support so you can monitor threat levels on your vehicle display."
+      },
+      {
+        "q": "What Android version do I need to run Neboskhyl?",
+        "a": "Neboskhyl requires an Android device running Android 8.0 or higher."
+      }
+    ],
+    "generatedBy": "gemini-3.6-flash",
+    "forVersion": "1.6.3",
+    "writtenAt": "2026-12-12T14:06:00.495Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:13:15.988Z"

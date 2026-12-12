@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download eTax Mobile APK for Android",
+    "metaDescription": "Get the official eTax Mobile APK to easily look up taxpayer details, manage electronic tax returns, and pay taxes directly from your phone.",
+    "intro": [
+      "eTax Mobile is an official digital tax tool created by the General Department of Taxation. It is designed for individuals and business owners who need a straightforward way to handle their tax duties and check tax information right from their mobile devices.",
+      "This application brings official tax services directly to your fingertips, helping you save time by managing everything digitally without visiting a tax office. It includes helpful features like QR code scanning and simple account linking to streamline your tax processes."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Tax Information Lookup",
+        "text": "Easily check your tax registration details and look up taxpayer information whenever needed."
+      },
+      {
+        "title": "Return Tracking",
+        "text": "View and review the electronic tax returns you have previously submitted."
+      },
+      {
+        "title": "Electronic Transactions",
+        "text": "Register for an electronic tax transaction account directly with the tax authority through the app."
+      },
+      {
+        "title": "Payment Tracking",
+        "text": "Look up amounts payable to the state budget, covering personal income tax, value-added tax, vehicle registration fees, and land services."
+      },
+      {
+        "title": "Dependent Management",
+        "text": "Check and review your registered dependent information directly inside the application."
+      },
+      {
+        "title": "QR Code Scanning",
+        "text": "Use the built-in scanner to quickly read QR codes for faster navigation and tasks."
+      }
+    ],
+    "benefits": [
+      "Manage your tax responsibilities entirely from your smartphone",
+      "Avoid unnecessary trips to physical tax offices",
+      "Quickly check outstanding payments for vehicles, property, and income",
+      "Keep track of submitted tax documents with ease"
+    ],
+    "useCases": [
+      {
+        "title": "Checking Personal Tax",
+        "text": "Salaried individuals can look up their personal income tax amounts payable to the state budget."
+      },
+      {
+        "title": "Managing Business Taxes",
+        "text": "Business owners and individuals renting out houses can check their value-added tax and personal income tax details."
+      },
+      {
+        "title": "Vehicle and Property Fees",
+        "text": "Look up registration fees for cars and motorbikes, as well as land transfer financial services."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use",
+      "No annoying third-party advertisements",
+      "Directly provided by the General Department of Taxation",
+      "Simplifies looking up tax returns and dependent data"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to run",
+      "Focused strictly on tax services with no extra entertainment features"
+    ],
+    "whatsNew": "The latest update upgrades the content of the satisfaction survey regarding taxpayers' experiences with tax authorities.",
+    "faqs": [
+      {
+        "q": "Is eTax Mobile free to download?",
+        "a": "Yes, the application is entirely free with no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application provided by the General Department of Taxation."
+      },
+      {
+        "q": "Does it contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "Can I pay taxes through the app?",
+        "a": "Yes, the application allows users to look up tax information and pay taxes."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.9.4",
+    "writtenAt": "2026-12-12T11:38:59.071Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:14:04.110Z"

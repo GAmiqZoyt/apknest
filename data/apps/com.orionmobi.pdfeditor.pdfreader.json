@@ -45,8 +45,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PDF Reader & Editor APK for Android",
+    "metaDescription": "Manage your documents efficiently with PDF Reader & Editor. Read, scan, convert, and organize your files easily with this all-in-one Android tool.",
+    "intro": [
+      "PDF Reader & Editor by OrionMobi Studio is a versatile tool designed to help you manage your digital documents directly on your Android device. It is a helpful solution for students, professionals, and anyone who frequently interacts with forms, eBooks, contracts, or study materials.",
+      "This application simplifies your document workflow by consolidating essential file-handling tasks into one interface. Whether you need to review a file, digitize a physical page, or combine several documents, it provides the necessary features to keep your digital library organized."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Viewing",
+        "text": "Navigate through your files with ease using features like continuous scrolling, zoom controls, and a search function to find specific text."
+      },
+      {
+        "title": "Markup and Annotation",
+        "text": "Review documents by highlighting important text, adding notes, or drawing directly on the pages."
+      },
+      {
+        "title": "Integrated Scanner",
+        "text": "Use your phone camera to scan physical receipts, forms, or notes and save them immediately as PDF files with edge detection."
+      },
+      {
+        "title": "File Conversion",
+        "text": "Transform image files and common office formats like Word or Excel into the PDF format for easier sharing and storage."
+      },
+      {
+        "title": "Document Organization",
+        "text": "Keep your files tidy by sorting them by name, size, or date, or use the rename and delete functions to maintain your library."
+      },
+      {
+        "title": "File Utilities",
+        "text": "Easily manage your documents by merging multiple files into one or splitting a single document into separate parts."
+      }
+    ],
+    "benefits": [
+      "Consolidate multiple document tasks into a single app.",
+      "Easily digitize physical papers using your camera.",
+      "Improve your reading experience with light and dark modes.",
+      "Keep your work and study files organized in one place.",
+      "Quickly share documents with others via email or cloud services."
+    ],
+    "useCases": [
+      {
+        "title": "Student Studies",
+        "text": "Organize lecture notes, eBooks, and study guides in one place while marking up key sections for exams."
+      },
+      {
+        "title": "Business Administration",
+        "text": "Scan paper contracts on the go, convert office documents to PDF, and share them instantly with your team."
+      },
+      {
+        "title": "Personal Filing",
+        "text": "Digitize and store personal receipts and important forms to reduce paper clutter at home."
+      }
+    ],
+    "pros": [
+      "Comprehensive suite of tools in one app.",
+      "Clean and easy-to-navigate interface.",
+      "Includes useful scanning and conversion features.",
+      "Flexible viewing options like dark mode."
+    ],
+    "cons": [
+      "Contains advertisements during use.",
+      "Some features may require in-app purchases.",
+      "Requires Android 8.0 or higher to function."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is PDF Reader & Editor free to use?",
+        "a": "Yes, the app is free to download and use, though it does contain advertisements and offers optional in-app purchases for certain features."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, you can download the original APK file here to ensure you are getting an unmodified version of the application."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "This application requires an Android device running version 8.0 or higher."
+      },
+      {
+        "q": "Can I use this app to merge files?",
+        "a": "Yes, the app includes utility tools that allow you to merge multiple PDF documents into a single file."
+      },
+      {
+        "q": "Does the app support scanning documents?",
+        "a": "Yes, you can use your device's camera to scan physical documents and save them directly as PDFs."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.2.6-Orion",
+    "writtenAt": "2026-12-12T13:01:47.108Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-11T16:41:49.402Z"

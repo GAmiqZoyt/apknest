@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Eplus – Bonuses, Discounts and Savings APK",
+    "metaDescription": "Download the official Eplus app for Euroopt and Hit! shoppers. Manage your bonus card, find discounts, pay for utilities, and track your loyalty points.",
+    "intro": [
+      "Eplus is the official shopping companion app for Euroopt and Hit! retail chains in Belarus. It serves as a digital hub for your bonus card, allowing you to manage your loyalty account, track savings, and stay updated on the latest store promotions directly from your smartphone.",
+      "Designed for frequent shoppers, the app simplifies your store visits by replacing physical loyalty cards and paper receipts with digital alternatives. It also integrates payment tools and special interest clubs to make your everyday shopping experience more organized and efficient."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Bonus Card",
+        "text": "Keep your Eplus loyalty card in your pocket at all times. Scan it directly from the screen at checkout to earn and redeem bonuses without carrying a plastic card."
+      },
+      {
+        "title": "Product Scanner",
+        "text": "Use the built-in barcode scanner to view detailed product information, including current pricing, ingredients, customer ratings, and community reviews."
+      },
+      {
+        "title": "Eplus Pay",
+        "text": "Securely pay for your groceries using your phone and access additional game codes or double bonuses through the Eplus Pay virtual card feature."
+      },
+      {
+        "title": "Store Locator and Planning",
+        "text": "Browse an interactive map to find nearby Euroopt and Hit! locations, check their operating hours, and set a favorite store to receive specific local updates."
+      },
+      {
+        "title": "ERIP Integration",
+        "text": "Manage your monthly finances by paying for utilities, internet, and mobile services via ERIP directly within the application."
+      },
+      {
+        "title": "Pet Lovers' Club",
+        "text": "Join the Eplus Pets community to access exclusive discounts and personalized offers tailored specifically for pet owners."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for physical loyalty cards.",
+      "Provides clear insights into your purchase history and savings.",
+      "Streamlines utility payments alongside grocery shopping.",
+      "Offers early access to special promotions and flyer discounts.",
+      "Supports environmentally friendly digital receipts."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Discounts",
+        "text": "Before you head to the store, browse the current promotional flyers in the app to plan your shopping list around the best prices."
+      },
+      {
+        "title": "Paying Bills",
+        "text": "Instead of using separate banking apps, use the integrated ERIP system to pay for your recurring monthly bills while checking your shopping history."
+      },
+      {
+        "title": "Saving at Checkout",
+        "text": "Use your virtual bonus card at the register to ensure you never miss out on accumulating points or applying your earned bonuses to your total."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Helpful purchase analytics for budget tracking.",
+      "Clean interface with dark mode support.",
+      "Includes a variety of useful tools beyond just shopping."
+    ],
+    "cons": [
+      "Requires a relatively recent Android version (7.0 or higher).",
+      "Account features are tied specifically to Euroopt and Hit! stores."
+    ],
+    "whatsNew": "The latest version introduces a dark mode, improved navigation for coupons and game codes, and various performance optimizations for a faster experience.",
+    "faqs": [
+      {
+        "q": "Is the Eplus app free to use?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Eplus is the official application developed by Euroopt and is safe to use for your personal shopping and payment needs."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for smartphones, so it is not officially supported or intended for use on Android TV devices."
+      },
+      {
+        "q": "Can I use this without a Euroopt account?",
+        "a": "You can browse many features, but you will need to register or link a card to access the full bonus program and payment features."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain third-party advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.27.6",
+    "writtenAt": "2026-12-12T12:54:15.148Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-11T16:46:56.383Z"

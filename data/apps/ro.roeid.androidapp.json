@@ -48,8 +48,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ROeID APK - Download Official Identity App for Romania",
+    "metaDescription": "Download the official ROeID APK to securely access digital services in Romania. Manage your electronic identity directly from your mobile device.",
+    "intro": [
+      "ROeID is an official mobile application developed by the Authority for the Digitization of Romania. It serves as a digital gateway for citizens to verify their identity and interact with various governmental IT systems regardless of where they are located.",
+      "This tool simplifies how you interact with public services by moving your identity verification onto your smartphone. By following the integrated setup guide, you can establish your electronic identity and log in to supported platforms using your registered email and password."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Official Identity Verification",
+        "text": "Provides a secure method to confirm your identity through the Authority for the Digitization of Romania."
+      },
+      {
+        "title": "Step-by-Step Activation",
+        "text": "The app includes a guided onboarding process to help you successfully set up your digital identity profile."
+      },
+      {
+        "title": "Universal Access",
+        "text": "Allows users to log in to various Romanian digital platforms from anywhere in the world."
+      },
+      {
+        "title": "Email-Based Authentication",
+        "text": "Uses your personal email address and a password as the primary credentials for secure login."
+      },
+      {
+        "title": "Centralized Portal",
+        "text": "Acts as a hub to connect your mobile device to multiple national IT systems."
+      }
+    ],
+    "benefits": [
+      "Access government digital services from anywhere.",
+      "Eliminates the need for physical paperwork for identity verification.",
+      "Intuitive setup process for all experience levels.",
+      "Secure authentication for personal digital systems."
+    ],
+    "useCases": [
+      {
+        "title": "Accessing Public Services",
+        "text": "Use the app to authenticate your identity when requesting documents or services from national portals."
+      },
+      {
+        "title": "Managing Personal Data",
+        "text": "Securely log in to platforms that hold your personal information to view or update your details."
+      },
+      {
+        "title": "Remote Interactions",
+        "text": "Interact with Romanian authorities without needing to visit a physical office in person."
+      }
+    ],
+    "pros": [
+      "Official government-backed software",
+      "Completely free to use with no hidden costs",
+      "No in-app advertisements",
+      "Streamlines access to multiple services"
+    ],
+    "cons": [
+      "Requires Android 9 or higher",
+      "Activation process can be strict regarding documentation requirements"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is ROeID free to download and use?",
+        "a": "Yes, the application is provided by the Authority for the Digitization of Romania and is free to use without any in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, ROeID is the official app created by the Romanian government to handle secure digital identity verification."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires Android 9 or a newer version to function correctly."
+      },
+      {
+        "q": "Can I use this on a tablet or alternative device?",
+        "a": "The app is optimized for smartphones running the required version of Android; it is not specifically designed for Android TV or other media devices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.3.358",
+    "writtenAt": "2026-12-12T13:25:46.756Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:42.188Z"

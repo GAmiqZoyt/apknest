@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OBA Plus APK: Official Shopping App for Android",
+    "metaDescription": "Download OBA Plus to enjoy digital shopping convenience, earn bonuses, track your spending, and find the nearest OBA store locations with ease.",
+    "intro": [
+      "OBA Plus is an official digital shopping companion designed by OBA Market LLC to make your everyday grocery trips more efficient. It is a comprehensive tool for frequent shoppers who want to track their expenses, receive notifications about store campaigns, and earn rewards on their purchases.",
+      "This app stands out by integrating a loyalty system with practical store management features. Whether you are looking to find the closest branch, check current discounts, or manage your shopping history, OBA Plus provides a clean, user-friendly interface to streamline your shopping experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Bonus Reward System",
+        "text": "Earn bonus points by scanning your unique barcode at the checkout during eligible purchases, which can later be used for savings."
+      },
+      {
+        "title": "Offline Functionality",
+        "text": "You can use the app at the store even without an internet connection. The app updates your bonus balance automatically once you reconnect."
+      },
+      {
+        "title": "Store Locator",
+        "text": "Browse an interactive map to find the nearest OBA Market, view business hours, and filter for locations that are open 24/7."
+      },
+      {
+        "title": "Shopping History",
+        "text": "Keep track of all your receipts and bonus earnings in one place, with filters to view your spending habits over specific date ranges."
+      },
+      {
+        "title": "Collaborative Shopping",
+        "text": "Create and share shopping lists with friends or family members to coordinate purchases and save time."
+      },
+      {
+        "title": "AI Assistant",
+        "text": "Use the built-in AI chatbot to get immediate answers regarding balance inquiries, current promotions, and store information."
+      }
+    ],
+    "benefits": [
+      "Save money through regular discounts and special weekly campaigns.",
+      "Access your loyalty data without needing a constant internet connection.",
+      "Invite friends to earn additional bonus rewards.",
+      "Manage your household shopping lists easily with others.",
+      "Stay informed with real-time notifications about exclusive deals."
+    ],
+    "useCases": [
+      {
+        "title": "Efficient In-Store Checkout",
+        "text": "Simply open the app at the register to scan your barcode and collect rewards without carrying a physical loyalty card."
+      },
+      {
+        "title": "Strategic Store Planning",
+        "text": "Check the map before you leave home to find the nearest store and confirm if it is currently open for business."
+      },
+      {
+        "title": "Budget Management",
+        "text": "Review your digital receipt history to maintain a clear overview of your monthly grocery spending."
+      }
+    ],
+    "pros": [
+      "Simple and modern user interface",
+      "No ads or in-app purchase requirements",
+      "Works reliably without an active internet connection",
+      "Helpful AI assistant for quick support"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "Earning mechanics are based on specific purchase thresholds"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is OBA Plus free to use?",
+        "a": "Yes, OBA Plus is completely free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the application does not display any third-party advertisements."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "OBA Plus is an official application from OBA Market LLC and is safe to use for managing your shopping activities."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I use this app without internet?",
+        "a": "Yes, you can scan your code at the store while offline, and the data will sync once your device connects to the internet."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.3.0",
+    "writtenAt": "2026-12-12T12:46:41.150Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:16.952Z"
