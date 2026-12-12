@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/DsFQJfwzbqA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 23105,
+  "ratings": 23194,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.2.1.1",
+  "version": "4.2.2.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.millgame.alignit&hl=en&gl=us",
   "privacyPolicy": "http://www.alignitgames.com/policy.html",
   "versionHistory": [
+    {
+      "version": "4.2.2.1",
+      "date": "2026-11-14",
+      "changes": "• Quick Chat redesigned, now with animated emoji reactions\n• Unlock several badges at once with the new badge reveal\n• Full support for Android 16"
+    },
     {
       "version": "4.2.1.1",
       "date": "2026-11-14",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:04:32.487Z"
+  "fetchedAt": "2026-12-12T15:55:17.289Z"
 }

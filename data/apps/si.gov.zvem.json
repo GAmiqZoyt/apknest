@@ -1,0 +1,56 @@
+{
+  "appId": "si.gov.zvem",
+  "slug": "zvem",
+  "title": "zVEM",
+  "summary": "With the zVEM application to all eHealth services in one place",
+  "description": "The zVEM application offers you quick and easy access to results, prescriptions and other documents within the eHealth system. It provides you with the following services:\n - Review of medical documentation (results, authorizations and other documentation)\n- Reviewing issued and used eRecipes\n- Viewing eReferrals and eOrders\n- Reviewing waiting times\n- Issuance and storage of digital covid certificates (DCPs) used for travel within the EU and in some other countries\n\nTo use the application, you need access to the zVEM web portal at https://zvem.ezdrav.si, where you will use the QR code to authorize the use on your mobile phone. To use the portal, you need a SI-PASS account and a qualified digital certificate (SIGEN-CA, PoštarCA or other) or SMS-pass login mechanism. You can read more about the SI-PASS account at https://www.si-trust.gov.si/sl/.\nThe application is intended for users of the Slovenian health care system, both Slovenian citizens and foreign citizens residing in Slovenia and using health services from local providers.",
+  "developer": "NIJZ",
+  "developerWebsite": "",
+  "genre": "Health & Fitness",
+  "genreId": "HEALTH_AND_FITNESS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/nWO5e8lnqv81nVBKqnUm-jIQw0Qqw1dh6UyvkkCYKXSzxWT8NuV6a37_E17mEpFCK6Flxe51LQS-4OFTu1G7QmI",
+  "headerImage": "https://play-lh.googleusercontent.com/Pj-7pb_paQQSBIGj4gYa9wZnzNBcSLzFR-lYOvZhCq9uNrHk1jZN21Nhj3srRxfQ4EjvOldCnFm_X51TLPSgA0E",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/dKDnPhjrJTISII0aUZ7i6Traeg1kAoJA_3QclQUeWU7M8E3Q5kpb8ETPuh8uZap1DKfkYBg9BD6znbHWLMj3",
+    "https://play-lh.googleusercontent.com/AVzAZbrxOLrAyCnIWbppgis-tGp1FPtgK9IYjGmACVStx1MxHGQLSoC5cQLmZmlbbUVIwbdlsH4M5vfkpVonyg",
+    "https://play-lh.googleusercontent.com/p4nmy49YK8LreHwSv1-Sr3e0dhNz-f1oE4dRuj1TwVQh1d5p-Ezl5PWaGGhBMvCv9Oumhq3pw3ov71e6M9Dv0Q",
+    "https://play-lh.googleusercontent.com/qMV649hlwjZedN06aqtMHRn83lHi7PCIW0lsI-k7XTKHQNic0lxKAyjQ1lU22tPGUNFvjGi8aCnHADUtbsID1bs",
+    "https://play-lh.googleusercontent.com/7nsw_X6fOIISq7E9yO5VO8XjM6ZXSxoeuKxZmWTVrWshe48zNytWyzchwCk8pGb-MHEWEDZ8XIMdnk2_0x8VIw",
+    "https://play-lh.googleusercontent.com/XZ67RlEs2v7TqJTCbulEeCCuV5gwD_JkJ6-RIy7R9J5BC830i9u4K6MZKJWJPJhv5YW3djjPporj3qF6bxgaGAE",
+    "https://play-lh.googleusercontent.com/oTHUFfX2nGyLhYBwu-vOKnP9gz8H915k-5_eDDnVnBv7tmBmejOhhiLw88RtG1wmkc-6JvmTZCtkvQDctVfXdw",
+    "https://play-lh.googleusercontent.com/1nIYWacPKK89PmOG3V5n8rsFLsaVfda9krVT8NQe6aU_vNLIalZZLYgHm2DDoymkQniAMvQodWtCFu6IC7akFFM"
+  ],
+  "video": "",
+  "score": 2.7,
+  "ratings": 1295,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "2.3.0",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jul 13, 2021",
+  "updated": "2026-12-07",
+  "recentChanges": "Bug fixes and performance improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=si.gov.zvem&hl=en&gl=us",
+  "privacyPolicy": "https://zvem.ezdrav.si/portal/vsebina/politika-zasebnosti",
+  "versionHistory": [
+    {
+      "version": "2.3.0",
+      "date": "2026-12-07",
+      "changes": "Bug fixes and performance improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:56:23.331Z"
+}

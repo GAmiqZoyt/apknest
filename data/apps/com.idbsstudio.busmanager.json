@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.7",
+  "version": "1.9",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 24, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "- New route picker: profit per day, province filter, search\n- Success targets at 20, 40, 60 and 80 buses with bonuses\n- New charter tourism targets\n- Rename your PO, bus body shows the trade name\n- Custom livery for all buses of one type\n- Smoother menus and lower memory use on low-end phones\n- Fixes for date display and map plates",
+  "updated": "2026-12-12",
+  "recentChanges": "- New head office from garage level 4, walk inside\n- 6 chassis on display in the pool yard\n- Auto service up to 80%, rain Auto/On/Off\n- Fixes for LED/strobe lights and branch pool camera\n- Buy a chassis, then order seats and body from the coachbuilder\n- Realistic front doors, passengers board and alight\n- Rival bus companies on every route\n- All routes open, optional realistic mode\n- Slower 1x game speed",
   "playUrl": "https://play.google.com/store/apps/details?id=com.idbsstudio.busmanager&hl=en&gl=us",
   "privacyPolicy": "https://idbsstudio.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.9",
+      "date": "2026-12-12",
+      "changes": "- New head office from garage level 4, walk inside\n- 6 chassis on display in the pool yard\n- Auto service up to 80%, rain Auto/On/Off\n- Fixes for LED/strobe lights and branch pool camera\n- Buy a chassis, then order seats and body from the coachbuilder\n- Realistic front doors, passengers board and alight\n- Rival bus companies on every route\n- All routes open, optional realistic mode\n- Slower 1x game speed"
+    },
     {
       "version": "1.7",
       "date": "2026-12-08",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:32:13.336Z"
+  "fetchedAt": "2026-12-12T15:44:35.054Z"
 }

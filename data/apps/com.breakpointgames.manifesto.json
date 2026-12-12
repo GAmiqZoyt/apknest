@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/nUiQpd7Q8pFz2dqhb2TuqCEcRGf-TVCvzoOinQ7pOucxqEwIrERdUn_hVjGt3C_PNAs_QGG4pLeCBhoK34oC"
   ],
   "video": "https://www.youtube.com/embed/e4n0KnDKqps?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 3.2,
-  "ratings": 235,
+  "score": 3.5,
+  "ratings": 311,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 4, 2026",
   "updated": "2026-12-11",
-  "recentChanges": "",
+  "recentChanges": "* Start up properly if Play Games Services are disabled\n* Remove a race condition in tutorial\n* Treason time event doesn&#39;t increase number of fired employees any more\n* Improved big number displays\n* Fixed rtpc issue during drag &amp; drop of employees\n* Fixed Kier difficulty + added pause lock during mail\n* Tooltip fixes\n* Safety check on hilight\n* Prevent score going below zero",
   "playUrl": "https://play.google.com/store/apps/details?id=com.breakpointgames.manifesto&hl=en&gl=us",
   "privacyPolicy": "https://nomorerobots.io/manifesto-capitalism-roguelike-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.0.7",
+      "date": "2026-12-11",
+      "changes": "* Start up properly if Play Games Services are disabled\n* Remove a race condition in tutorial\n* Treason time event doesn&#39;t increase number of fired employees any more\n* Improved big number displays\n* Fixed rtpc issue during drag &amp; drop of employees\n* Fixed Kier difficulty + added pause lock during mail\n* Tooltip fixes\n* Safety check on hilight\n* Prevent score going below zero"
+    },
     {
       "version": "1.0.6",
       "date": "2026-12-11",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/manifesto-capitalism-roguelike/com.breakpointgames.manifesto",
+    "checkedAt": "2026-12-12T15:47:11.117Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "MANIFESTO Capitalism Roguelike APK Download",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:37:52.048Z"
+  "fetchedAt": "2026-12-12T15:47:10.830Z"
 }

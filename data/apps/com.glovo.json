@@ -9,7 +9,8 @@
   "genre": "Lifestyle",
   "genreId": "LIFESTYLE",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/3GVYKXAg9x2RiMxhG38CNmCynQUFTvT0vVK2u-Jj8Rrpwh5K6ySiy18aO6J2jHfSkgSBv3JVcv2ISEEWjTUCI2I",
   "headerImage": "https://play-lh.googleusercontent.com/MnKMvwIXe-1KMMi3MA59lr1hR5lTaS4rlaDwZ1aXNQHNAnftVUNXNpWTzJbnrm-5ITypWYAvOOlbDU81utdyWTo",
@@ -25,7 +26,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 2216564,
+  "ratings": 2217146,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2026.50.0",
@@ -50,8 +51,14 @@
       "changes": "Glovo&#39;s mission is to deliver anything you need, fast! And today we&#39;re raising the bar with some new improvements.\nHere&#39;s what you&#39;ll find in our latest release:\n- We’ve modernized the screen where you can track your order and delivery ETA\nLoving our app\\? Remember to leave a review and let everyone know how Glovo is helping you."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.glovo",
+    "com.deliveryhero.glovopartner"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/glovo-food-delivery-and-more/com.glovo",
+    "checkedAt": "2026-12-12T15:52:03.193Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Glovo: Food & Grocery Delivery APK | Fast Delivery App",
@@ -148,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:38:48.729Z"
+  "fetchedAt": "2026-12-12T15:52:02.579Z"
 }

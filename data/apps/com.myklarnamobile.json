@@ -9,7 +9,8 @@
   "genre": "Finance",
   "genreId": "FINANCE",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/B0A7tuj9KZrPM8BwVOIf6uvAMceRFHBQQxD3PYPRUGbJGXC5j9X6Cy6A2oha_Y0seMCnDyXV0r22VrAqsGvGEg",
   "headerImage": "https://play-lh.googleusercontent.com/eaACmLvuLNpc5oSCLhZblKBxEgInZnm7KjVY5W2IxWhgFP1sEtpZSF9UOVEo-Y1Dunnpt6YkqjGkRyMyQQecbg",
@@ -25,7 +26,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 2185385,
+  "ratings": 2187840,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "26.49.327",
@@ -46,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-12T15:47:42.128Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Klarna: Smarter everyday money APK Download",
@@ -142,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:40:50.992Z"
+  "fetchedAt": "2026-12-12T15:47:41.818Z"
 }

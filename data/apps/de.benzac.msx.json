@@ -1,0 +1,55 @@
+{
+  "appId": "de.benzac.msx",
+  "slug": "media-station-x",
+  "title": "Media Station X",
+  "summary": "An application for creating customized media pages.",
+  "description": "Media Station X is a cross-platform web application for creating customized media pages (consisting of videos, audios, images, texts, and links). It does not contain any content and is a so-called White Label Application. You can either create your own content or open existing and shared content from other people. All content is written in JSON (JavaScript Object Notation) format with a simple and easy-to-use structure. The created JSON files can be hosted on any HTTP server that supports CORS (Cross-Origin Resource Sharing).\n\nFeatures:\n- Create simple or complex media pages.\n- Easily navigate through these media pages by using your remote control or pointer device.\n- Play multiple videos/audios in a playlist.\n- Show multiple images in a slideshow.\n- While watching a video or listening to an audio, simultaneously browse further media pages (the video/audio keeps running in the background).\n- Open links in full screen mode.\n\nFor more information, please visit: https://msx.benzac.de/info/.",
+  "developer": "benzac.de",
+  "developerWebsite": "https://msx.benzac.de/info/",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/YejfA-19U68Lmr127JIxArqjlVzi7rdV2-fJ3uxDPmE1rREaRFyzs77G45GiQbqKpBxoeHUco_sAv-GBDnZBIQ",
+  "headerImage": "https://play-lh.googleusercontent.com/sjoI4EvfCohcN9V_nnBUuhQtblkhvTbNnBL6ddenK6wgsEnBlQfpbkmy-IY-L34gSBtCVcu2tcYJgIv_IXA0sXE",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/nXBKHs6fLXxVzTH8OLrv4IYjHmm5nY61a1gLl_iKJrmpAM8jCkqBFhFbceRDZLxzVunMNZKn1tWmdMCpxodOIw",
+    "https://play-lh.googleusercontent.com/ODRJ3PARcrWd8rLqtLHR0HzzVcVPB8n1KyDo84KwovSyybOfNkDvUJKLd6KuIKDDEusfHIqZvYCUt7pI0tGG",
+    "https://play-lh.googleusercontent.com/YDYyiQhSUd0FAIX23tDn-tXhDGrr9SXHeuqmr9IHfRYfvpUqGtzMEUQ5zXYooPzHX2AX6r2dF9dV2_KMoaBJWQ",
+    "https://play-lh.googleusercontent.com/nXBKHs6fLXxVzTH8OLrv4IYjHmm5nY61a1gLl_iKJrmpAM8jCkqBFhFbceRDZLxzVunMNZKn1tWmdMCpxodOIw",
+    "https://play-lh.googleusercontent.com/ODRJ3PARcrWd8rLqtLHR0HzzVcVPB8n1KyDo84KwovSyybOfNkDvUJKLd6KuIKDDEusfHIqZvYCUt7pI0tGG",
+    "https://play-lh.googleusercontent.com/YDYyiQhSUd0FAIX23tDn-tXhDGrr9SXHeuqmr9IHfRYfvpUqGtzMEUQ5zXYooPzHX2AX6r2dF9dV2_KMoaBJWQ",
+    "https://play-lh.googleusercontent.com/Yz6DkC9xxrXflfI46V7niZqIMyrWpwNu0yX59MWuSu0h9ZyBsPICUzrA0tIODdEnbD2tTsrp9oVqkBdzx07rxQ"
+  ],
+  "video": "https://www.youtube.com/embed/9Xapp9Kc1ok?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.3,
+  "ratings": 4503,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "0.1.168",
+  "androidVersion": "4.2",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jan 5, 2018",
+  "updated": "2026-11-16",
+  "recentChanges": "- General API extensions",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.benzac.msx&hl=en&gl=us",
+  "privacyPolicy": "http://msx.benzac.de/info/?tab=DataPrivacy",
+  "versionHistory": [
+    {
+      "version": "0.1.168",
+      "date": "2026-11-16",
+      "changes": "- General API extensions"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:57:13.088Z"
+}

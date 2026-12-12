@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 886460,
+  "ratings": 886440,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "13.4.3.0",
+  "version": "13.4.6.0",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 26, 2015",
-  "updated": "2026-12-03",
-  "recentChanges": "· On-device speech-to-text: dictate messages and transcribe voice messages without sending audio to any server.\n· Dictate while recording: swipe from the mic to the lock icon to turn your voice into text.\n· Live captions in group calls and video player. Automatic captions in story and video editors.\n· &quot;Show Unread&quot; mode for folders: long-press a folder tab to hide read chats.\n· Support for .pkpass wallet passes, shown as cards in chats.\n• Bug fixes and minor improvements.",
+  "updated": "2026-12-11",
+  "recentChanges": "· News settings: topics, auto-translation, archived channels and folders for &quot;Added&quot;.\n· Pinch to zoom posts in News.\n· New: option to expand collapsed quotes automatically (https://t.me/plusmods/autoExpandQuotes).\n· New: Report a problem in Plus Settings (https://t.me/plusmods/bugreport) .\n· New: Option in each section&#39;s ⋮ menu to reset only that section&#39;s settings, optionally saving a backup of the current settings first.\n• Bug fixes and minor improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.telegram.plus&hl=en&gl=us",
   "privacyPolicy": "https://plusmessenger.org/privacy",
   "versionHistory": [
+    {
+      "version": "13.4.6.0",
+      "date": "2026-12-11",
+      "changes": "· News settings: topics, auto-translation, archived channels and folders for &quot;Added&quot;.\n· Pinch to zoom posts in News.\n· New: option to expand collapsed quotes automatically (https://t.me/plusmods/autoExpandQuotes).\n· New: Report a problem in Plus Settings (https://t.me/plusmods/bugreport) .\n· New: Option in each section&#39;s ⋮ menu to reset only that section&#39;s settings, optionally saving a backup of the current settings first.\n• Bug fixes and minor improvements."
+    },
     {
       "version": "13.4.3.0",
       "date": "2026-12-03",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:45:40.210Z"
+  "fetchedAt": "2026-12-12T15:53:49.026Z"
 }

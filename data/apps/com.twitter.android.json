@@ -9,7 +9,9 @@
   "genre": "News & Magazines",
   "genreId": "NEWS_AND_MAGAZINES",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w",
   "headerImage": "https://play-lh.googleusercontent.com/uZiWjUmadvVHSpcj3vd3Ae8ZyVAeYq4c7q6dIobaIrTQT0YIJS4VvZnjB3Y6haAyNIVnHOIyzpHgeuvg6lZjxw",
@@ -25,10 +27,10 @@
   ],
   "video": "https://www.youtube.com/embed/houyTPeaiNg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 25126882,
+  "ratings": 25136653,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "12.50.0-prod.01",
+  "version": "12.51.0-prod.01",
   "androidVersion": "9",
   "contentRating": "Mature 17+",
   "adSupported": true,
@@ -39,6 +41,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en&gl=us",
   "privacyPolicy": "http://twitter.com/privacy",
   "versionHistory": [
+    {
+      "version": "12.51.0-prod.01",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "12.50.0-prod.01",
       "date": "2026-12-08",
@@ -154,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:26:11.352Z"
+  "fetchedAt": "2026-12-12T15:38:24.358Z"
 }

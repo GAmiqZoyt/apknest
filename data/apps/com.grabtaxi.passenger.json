@@ -9,7 +9,8 @@
   "genre": "Travel & Local",
   "genreId": "TRAVEL_AND_LOCAL",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/aJZQVKfrmo-Kl7G3m-_8CrnqEQAsiojdE5yKcUTa8uKUZtcNWagCJJIFrTe1Vl64FvIcAJSZY4ynLsbJG4wa5xg",
   "headerImage": "https://play-lh.googleusercontent.com/Im3IAN0bs_x_2ylK77bUevdsrkgyKs27PBnDoCxzaEg2g4lWgF2J2HglyIwPFy2wltUtnz9V_M2OzYFmzutzKw",
@@ -25,7 +26,7 @@
   ],
   "video": "https://www.youtube.com/embed/vsCWCE8E2eA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 16928634,
+  "ratings": 16931153,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "5.439.0",
@@ -45,7 +46,13 @@
       "changes": "Some say bugs are the future of food: They are rich in protein and can be sustainably produced for mass consumption. In fact, some 2 billion humans on the planet eat bugs as part of their diet. But when the bug is in an app, we won&#39;t want you to eat it. And we certainly won&#39;t try to make more of it. \n\nUpdate your Grab to 5.439.0 to get rid of bugs from your everyday app experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.grabtaxi.driver2",
+    "com.grab.merchant",
+    "com.grab.merchant.lite",
+    "com.grab.dashview",
+    "com.telenav.streetview"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/grab-taxi-food-delivery/com.grabtaxi.passenger",
     "checkedAt": "2026-12-10T15:35:04.707Z"
@@ -146,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:36:10.953Z"
+  "fetchedAt": "2026-12-12T15:56:00.911Z"
 }

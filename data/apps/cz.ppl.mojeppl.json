@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.19.0005",
+  "version": "1.19.0006",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-25",
-  "recentChanges": "The new version of our application has new features and includes a number of improvements and bug fixes. Here is an overview of what you will see when you install the new version:\n•\tFollow your parcel delivery on a map with route overview, delivery progress and the number of stops before arrival.\n•\tYou can now rate your driver and leave a reward for great service.\n•\tPickup point availability now better reflects holiday closures and vacations.\n•\tPerformance improvements and bug fixes.",
+  "updated": "2026-12-10",
+  "recentChanges": "Fix for character validation during shipment submission, along with other minor fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=cz.ppl.mojeppl&hl=en&gl=us",
   "privacyPolicy": "https://www.ppl.cz/osobni-udaje",
   "versionHistory": [
+    {
+      "version": "1.19.0006",
+      "date": "2026-12-10",
+      "changes": "Fix for character validation during shipment submission, along with other minor fixes."
+    },
     {
       "version": "1.19.0005",
       "date": "2026-11-25",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:06:43.879Z"
+  "fetchedAt": "2026-12-12T16:00:57.640Z"
 }

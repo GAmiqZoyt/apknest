@@ -21,10 +21,10 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 3916,
+  "ratings": 3944,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.5.1",
+  "version": "8.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,13 +36,21 @@
   "privacyPolicy": "https://www.bring.se/en/privacy-policy/bring-app",
   "versionHistory": [
     {
+      "version": "8.6",
+      "date": "2026-12-07",
+      "changes": "The Bring app makes it easy to track, collect and return parcels."
+    },
+    {
       "version": "8.5.1",
       "date": "2026-12-07",
       "changes": "The Bring app makes it easy to track, collect and return parcels."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bring/com.bring.sporing.controller",
+    "checkedAt": "2026-12-12T15:47:22.309Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Bring APK: Track and Manage Your Deliveries Easily",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:06:48.961Z"
+  "fetchedAt": "2026-12-12T15:47:21.406Z"
 }

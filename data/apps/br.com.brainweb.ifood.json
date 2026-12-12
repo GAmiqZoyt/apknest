@@ -9,7 +9,8 @@
   "genre": "Food & Drink",
   "genreId": "FOOD_AND_DRINK",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/u4lHkK2PQF0RuCCS_5NFWtmXjZ0UnMrFN13RbiWo8LF4Aw5nlXTw_7berzgkyayOi-PE0lkZhjsqZXaFngFyXw",
   "headerImage": "https://play-lh.googleusercontent.com/9In2qcsPQ4LEjb3u1IqL3VxfASRGZk30BaVhEtFBZHeY5daf88ESGe-CaqIewVXnIMmkQnRZBtkT7GqL1F9dxQ",
@@ -25,10 +26,10 @@
   ],
   "video": "https://www.youtube.com/embed/P7ZGlXbIOio?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 13504472,
+  "ratings": 13504746,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "10.151.0",
+  "version": "10.152.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +40,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=br.com.brainweb.ifood&hl=en&gl=us",
   "privacyPolicy": "https://privacidade.ifood.com.br/",
   "versionHistory": [
+    {
+      "version": "10.152.0",
+      "date": "2026-12-07",
+      "changes": "Nosso menu está cheio de atualizações, e de prato principal temos: Correção de bugs!\nE mais, sabemos que o iFood é TUDO, então no Mercado, Pet e Farmácia, agora você encontra uma área especial, que reune os itens das marcas mais queridas por aqui. \nAssim, você monta seu pedido bem mais rápido e fácil!\nNão deixe de manter seu app atualizado! \nVem com a gente e #PedeiFoodJá #iFoodETudoPraMim"
+    },
     {
       "version": "10.151.0",
       "date": "2026-12-07",
@@ -142,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:03.415Z"
+  "fetchedAt": "2026-12-12T15:57:44.211Z"
 }

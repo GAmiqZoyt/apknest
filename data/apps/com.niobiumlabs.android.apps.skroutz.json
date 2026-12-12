@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 161804,
+  "ratings": 162108,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "7.36.0",
+  "version": "7.37.1",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.niobiumlabs.android.apps.skroutz&hl=en&gl=us",
   "privacyPolicy": "https://www.skroutz.gr/privacy",
   "versionHistory": [
+    {
+      "version": "7.37.1",
+      "date": "2026-12-07",
+      "changes": "Bug fixes and UI/UX improvements."
+    },
     {
       "version": "7.36.0",
       "date": "2026-12-07",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:06:30.150Z"
+  "fetchedAt": "2026-12-12T16:00:49.074Z"
 }

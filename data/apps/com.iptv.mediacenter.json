@@ -1,0 +1,56 @@
+{
+  "appId": "com.iptv.mediacenter",
+  "slug": "iptv-mediacenter",
+  "title": "IPTV Mediacenter",
+  "summary": "Premium IPTV player: Live TV, EPG, Replay, VOD, and cloud synchronization.",
+  "description": "IPTV Mediacenter is a powerful, elegant, and intuitive media player designed to play your own streams and content. Supporting M3U/M3U8 playlists and the Xtream Codes API, it gives you complete control over your media.\n\nDISCLAIMER: IPTV Mediacenter is a completely neutral player. It does not provide, contain, or host any streams or media content. Users must provide their own playlists or credentials to use the application.\n\nKey Features:\n- Interactive Welcome Guide (Onboarding) for an easy start\n- Compatible with M3U/M3U8 playlists and Xtream Codes API\n- Interactive Electronic Program Guide (EPG XMLTV)\n- Replay (Catch-up TV) feature to watch past shows\n- Favorites management and playback history for movies and series (VOD)\n- Optional and secure cloud synchronization to backup your data\n- Built-in FAQ & Support section to answer all your questions\n- Advanced network options: Proxy and secure DNS (DoH) to optimize your connection\n- Fully optimized for remote control navigation on Android TV",
+  "developer": "Loulach",
+  "developerWebsite": "https://iptvmediacenter.github.io/iptvmediacenter/index.html",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/JldKaNyX4qyl4L6lGhhxHYnjl3DAOlu3dpOnuhuTPLOiXWPz5NMrFTllS1rO4L6og44wGo2RlplihtmEpPtsGA",
+  "headerImage": "https://play-lh.googleusercontent.com/8JWUykxXoLTdGd-TFWZs2jvCztXSjJMNCTh-0M1-gASzw4ix-0BzzQemhIjxFMskJg06CP62DR6kTSpyzN_1kA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/__lSnvVDaVUFzVDCXnvFh3kUBlt_bnKoi7MgwQDMnIOa6Q_UyiuKBr3rKwIjpZ6yUopKvH83Nw0T-RZjhzDk",
+    "https://play-lh.googleusercontent.com/Eo3EXv0RlYRvEVftmEVQrv0jdg0Nx43xfmBiwlTTxlux8431e0QDSQ3SURmGvcGY0poBhPYp9JEKu17VxtYBEg",
+    "https://play-lh.googleusercontent.com/ZWG0yr_R4dYPYXVMhpmDWPRP77Rs2-tuIrIDSU9DGuDI4_eHeEVTDxgaVewrDm2xvhhl14ifvYiRFMUG_kktKv0",
+    "https://play-lh.googleusercontent.com/Ccwe13CDVVtkovj9HKu_CwfJgV8klFtgtrccZis1xkp3sh28E66BMRYI-e2kfF_nSOP2xIhAkk7gdmTXR66-",
+    "https://play-lh.googleusercontent.com/V6jTiDuYCS5AKTcGH4jytteTQOWO13JwXjzBE8R0Ujc0ZOGvK95F_sEi_8dLtZHdicHmkw4yJfPZZYT0I50h5Do",
+    "https://play-lh.googleusercontent.com/85MgRYpOhGbtHwCLKcNGJ55Ihq106ImO-Y6I_l4FqVn-yLaokSD1XDTCGA5MuuwQThsHxx4DB6H3X9gttAz_",
+    "https://play-lh.googleusercontent.com/t0ufv4_4gDH2OO7drrEJkVfUs9YLzBlTXHykCpq4UhKm40FsKvJ6oMSVGqNMOQhiRcbKGtzxVTDYvhiocnUwlA",
+    "https://play-lh.googleusercontent.com/T29A6ka9sz5tjCUDHvg_u7vt3VsnTlLTucc5nS1V3dDS_cF4K6YqB-5Rl5TPQhdcB7hE22-qYdL_D-Xx-QuwyQ"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "500+",
+  "minInstalls": 500,
+  "version": "1.3.17",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jul 8, 2026",
+  "updated": "2026-09-13",
+  "recentChanges": "Major improvement , fast on TV and Box\nAdd PIP\nadd video vod and live Upscalling",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.iptv.mediacenter&hl=en&gl=us",
+  "privacyPolicy": "https://iptvmediacenter.github.io/iptvmediacenter/privacy.html",
+  "versionHistory": [
+    {
+      "version": "1.3.17",
+      "date": "2026-09-13",
+      "changes": "Major improvement , fast on TV and Box\nAdd PIP\nadd video vod and live Upscalling"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:57:05.493Z"
+}

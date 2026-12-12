@@ -9,7 +9,8 @@
   "genre": "Tools",
   "genreId": "TOOLS",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/4qyuLCJkVpVfoIeu6b0ld6LkKzPHHby9ZilLbxhUZLK4f64o65oHGW-ZsuVe3LAWDVuIZpkQISmmVvA4-qnofw",
   "headerImage": "https://play-lh.googleusercontent.com/VmhDy5DiZE6meJ3SG2pNABkn5RbF9qupDgi90qrrwZS62a8ZrbaI6r9nyMhWqOsRFmiuWzJHgjAkkUv8yKSbaQ",
@@ -25,7 +26,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 696764,
+  "ratings": 696936,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "Varies with device",
@@ -45,7 +46,18 @@
       "changes": "* Cloud syncing: Your Authenticator codes can now be synced to your Google Account and across your devices, so you can always access them even if you lose your phone.  \n* Privacy Screen: Access to Authenticator can now be protected by your screen lock, PIN or biometric.  \n* Improved UX and visuals: We&#39;ve made the app easier to use and more visually appealing."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.google.android.apps.bard",
+    "com.google.android.apps.authenticator2",
+    "com.google.android.youtube",
+    "com.google.android.apps.docs.editors.docs",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.apps.youtube.kids",
+    "com.google.android.apps.translate",
+    "com.google.android.apps.adm",
+    "com.google.android.apps.nbu.files",
+    "com.google.android.apps.subscriptions.red"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/google-authenticator-app/com.google.android.apps.authenticator2",
     "checkedAt": "2026-12-10T15:34:57.856Z"
@@ -145,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:32:00.434Z"
+  "fetchedAt": "2026-12-12T15:44:21.680Z"
 }

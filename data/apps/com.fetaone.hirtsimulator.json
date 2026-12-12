@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 3, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "🛡️ Protect your progress: the game reminds you to link your Google account and shows your save status in settings.\n👊 Smoother fights: fast punches all count, and you can punch while walking.\n🏠 No more trading hits between the roof and the street.\n🛒 Safer shop, and your purchases can be restored.\n📺 The ad button is now harder to tap by accident.\n🐛 Fixed the Google sign-in page opening again and again.",
+  "updated": "2026-12-11",
+  "recentChanges": "New: Yaşar&#39;s night job! Break into villas with a van, quietly carry out valuables and escape the police.\nNew: Blind Rüstem&#39;s black market and 5 weapons (open at night).\nNew: Traffic lights at junctions.\nPlace furniture anywhere in your house and name your home.\nRun lock: hold the joystick forward, release and keep running.\nYour money and items are now safe on our server. Shopping and job pay need an internet connection.\nMany bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fetaone.hirtsimulator&hl=en&gl=us",
   "privacyPolicy": "https://legal.feta-one.com/games/hirt-simulator/privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.6",
+      "date": "2026-12-11",
+      "changes": "New: Yaşar&#39;s night job! Break into villas with a van, quietly carry out valuables and escape the police.\nNew: Blind Rüstem&#39;s black market and 5 weapons (open at night).\nNew: Traffic lights at junctions.\nPlace furniture anywhere in your house and name your home.\nRun lock: hold the joystick forward, release and keep running.\nYour money and items are now safe on our server. Shopping and job pay need an internet connection.\nMany bug fixes and improvements."
+    },
     {
       "version": "1.0.5",
       "date": "2026-12-10",
@@ -62,5 +67,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:45:54.484Z"
+  "fetchedAt": "2026-12-12T15:52:25.771Z"
 }

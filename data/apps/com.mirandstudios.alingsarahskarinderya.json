@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.27.11",
+  "version": "1.28.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2026",
   "updated": "2026-12-11",
-  "recentChanges": "Fixes: the Ranking and online boards now load on home Wi-Fi that had trouble connecting. Ads also load more reliably, and you can now tap an empty cup to fill it with a drink. Pasko na! Parol lanterns hang in the karinderya and the Pasko Sale (40% off everything) runs Dec 16 to Jan 6. Salamat po for playing!",
+  "recentChanges": "New: cities now open by stars. Every 60 stars opens the next city on the food trip, so you no longer need all 100 days. Puerto Princesa is a special city of its own, and Bohol is coming soon on the map.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mirandstudios.alingsarahskarinderya&hl=en&gl=us",
   "privacyPolicy": "https://mirandstudios.com/legal/aling-sarahs-karinderya/privacy/",
   "versionHistory": [
+    {
+      "version": "1.28.0",
+      "date": "2026-12-11",
+      "changes": "New: cities now open by stars. Every 60 stars opens the next city on the food trip, so you no longer need all 100 days. Puerto Princesa is a special city of its own, and Bohol is coming soon on the map."
+    },
     {
       "version": "1.27.11",
       "date": "2026-12-11",
@@ -74,5 +79,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:33:30.979Z"
+  "fetchedAt": "2026-12-12T15:45:12.283Z"
 }

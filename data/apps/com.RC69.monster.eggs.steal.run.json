@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/km1qVRPxR3-mEDxHi2GY5uijpyJgEgNQP332h6ZNyBSbB1iEP-0O1xE2L9V-FzJqID1Iu9ItO7Ln6qUyEv1ydQ"
   ],
   "video": "",
-  "score": 4.3,
-  "ratings": 1451,
+  "score": 4.4,
+  "ratings": 1563,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.2.7",
+  "version": "0.2.8",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 6, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC69.monster.eggs.steal.run&hl=en&gl=us",
   "privacyPolicy": "https://tappygame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.2.8",
+      "date": "2026-12-11",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.2.7",
       "date": "2026-12-09",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:05:20.209Z"
+  "fetchedAt": "2026-12-12T16:00:10.979Z"
 }

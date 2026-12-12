@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 264,
+  "ratings": 292,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "2.0.6",
+  "version": "2.0.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 27, 2026",
-  "updated": "2026-12-01",
-  "recentChanges": "Basic Player is renewed! ✨\n• Brand-new modern UI design\n• Lifetime license supporting up to 5 devices\n• Basic Player Account for seamless management\n• Major performance boosts &amp; bug fixes\n\nNote: Previous subscriptions were canceled &amp; refunded. Enjoy our new one-time lifetime offer!",
+  "updated": "2026-12-09",
+  "recentChanges": "Integrated &quot;Recently Added&quot; folder in Movies and Series screens (Latest 50 contents). \n• Added direct numeric channel jumping (0-9 remote keys) for numeric remote control users in Live TV &amp; Player. \n• Fixed Live TV category focus and listing issues reported by some users. \n• Enhanced player gesture indicators for touch brightness and volume controls. \n• Various database, memory, and performance optimizations.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.basicplayer.iptv&hl=en&gl=us",
   "privacyPolicy": "https://basicplayeriptv.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.0.7",
+      "date": "2026-12-09",
+      "changes": "Integrated &quot;Recently Added&quot; folder in Movies and Series screens (Latest 50 contents). \n• Added direct numeric channel jumping (0-9 remote keys) for numeric remote control users in Live TV &amp; Player. \n• Fixed Live TV category focus and listing issues reported by some users. \n• Enhanced player gesture indicators for touch brightness and volume controls. \n• Various database, memory, and performance optimizations."
+    },
     {
       "version": "2.0.6",
       "date": "2026-12-01",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:30:46.796Z"
+  "fetchedAt": "2026-12-12T15:42:05.458Z"
 }

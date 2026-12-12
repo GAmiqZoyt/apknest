@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 42054,
+  "ratings": 42065,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.6.0.15933",
+  "version": "3.6.1.15935",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=dk.dsb.nda.android&hl=en&gl=us",
   "privacyPolicy": "https://www.dsb.dk/om-dsb/virksomheden/forretningsbetingelser/persondata/privatlivspolitik/",
   "versionHistory": [
+    {
+      "version": "3.6.1.15935",
+      "date": "2026-12-08",
+      "changes": "- We have fixed some minor things that you probably won&#39;t notice, but hopefully still will give you a better experience in the app."
+    },
     {
       "version": "3.6.0.15933",
       "date": "2026-12-08",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:06:54.973Z"
+  "fetchedAt": "2026-12-12T16:01:05.778Z"
 }

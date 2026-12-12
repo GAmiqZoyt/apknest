@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 521263,
+  "ratings": 521301,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.2.7",
+  "version": "2.2.8",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 11, 2019",
   "updated": "2026-12-09",
-  "recentChanges": "- Added Battle Royale mode in Ludo\n- Many issues fixed\n- Major UI/UX improvements and upgrades",
+  "recentChanges": "- Fixed Carrom game-over screen issues\n- Invite friends using shareable links or join private rooms with room codes\n- Fixed Fire power-up issues\n- Improved reconnection in Snake &amp; Ladder and Carrom\n- Other bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=io.yarsa.games.ludo&hl=en&gl=us",
   "privacyPolicy": "https://www.yarsagames.com/games/ludo/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.2.8",
+      "date": "2026-12-09",
+      "changes": "- Fixed Carrom game-over screen issues\n- Invite friends using shareable links or join private rooms with room codes\n- Fixed Fire power-up issues\n- Improved reconnection in Snake &amp; Ladder and Carrom\n- Other bug fixes and improvements"
+    },
     {
       "version": "2.2.7",
       "date": "2026-12-04",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:39:08.302Z"
+  "fetchedAt": "2026-12-12T15:53:02.023Z"
 }

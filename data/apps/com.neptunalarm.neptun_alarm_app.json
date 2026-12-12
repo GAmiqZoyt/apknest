@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 36667,
+  "ratings": 37086,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.3.8",
+  "version": "3.3.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 22, 2026",
-  "updated": "2026-12-05",
-  "recentChanges": "• Minor fixes.",
+  "updated": "2026-12-10",
+  "recentChanges": "• The power-cut schedule on your lock screen: turn it on in “Power cuts” → the bell → “Power on the lock screen”.\n• Minor fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.neptunalarm.neptun_alarm_app&hl=en&gl=us",
   "privacyPolicy": "https://neptun.in.ua/privacy",
   "versionHistory": [
+    {
+      "version": "3.3.9",
+      "date": "2026-12-10",
+      "changes": "• The power-cut schedule on your lock screen: turn it on in “Power cuts” → the bell → “Power on the lock screen”.\n• Minor fixes."
+    },
     {
       "version": "3.3.8",
       "date": "2026-12-05",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:13:06.844Z"
+  "fetchedAt": "2026-12-12T15:53:09.334Z"
 }

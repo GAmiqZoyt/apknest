@@ -9,7 +9,8 @@
   "genre": "Lifestyle",
   "genreId": "LIFESTYLE",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/ZJ9BekAbmjR-Ic49QsonD7L6eUOYnGUBqrPs_pvNKjAsGK1o7e5hN9j-ofvZWDWJ6pye1R2GCQ7tBPwqrshy",
   "headerImage": "https://play-lh.googleusercontent.com/Ryr_gk9t9IzaJ6ILvJFuipYn10-0r23d5J6SSsuIBEEYv3RTZMMAUebOV_YXN7twaTu6lhQwAPFPwZ8C4qjs",
@@ -25,20 +26,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 618704,
+  "ratings": 620980,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.9.69",
+  "version": "1.9.70",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 28, 2025",
-  "updated": "2026-12-07",
-  "recentChanges": "- new invite and referral system\n- reminder notifications for draft arcs\n- report stories, arcs, worlds, and comments for improved moderation\n- other bug fixes",
+  "updated": "2026-12-11",
+  "recentChanges": "- Group chats\n- Minor bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=link.socialai.app&hl=en&gl=us",
   "privacyPolicy": "https://wishroll.notion.site/Status-Privacy-Policy-f1bc0338439f485fb0ed2de2c3df2cb0?pvs=4",
   "versionHistory": [
+    {
+      "version": "1.9.70",
+      "date": "2026-12-11",
+      "changes": "- Group chats\n- Minor bug fixes"
+    },
     {
       "version": "1.9.69",
       "date": "2026-12-07",
@@ -150,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:40:06.159Z"
+  "fetchedAt": "2026-12-12T15:57:36.003Z"
 }

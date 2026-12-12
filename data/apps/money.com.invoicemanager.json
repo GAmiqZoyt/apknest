@@ -14,30 +14,36 @@
   "icon": "https://play-lh.googleusercontent.com/RFfz9jCy74LAmb4ebryzzsFiDh7EGRycmBSZ5KGPyCuBBU51BLSnXgq0HNgonD9UvuEu9qC4fAtmuP3Tsocm3OA",
   "headerImage": "https://play-lh.googleusercontent.com/ymruicqLoS6-mnZANJIcrSyp_9MkvQ4iGnPEBDlyaHuyqu9tT_SvwSzJ8Jq-QA9ilsDWQzmTxzzpRlbEmw1va60",
   "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbSkZlPAmLNJtIaxUiOljeaQ_ShcxGGaE7mnXo4DDKpMDtGWe7Li6aVnzbPJYbmOM0m7aARFnyec3TA-YlKI3AxzqIi8yM",
     "https://play-lh.googleusercontent.com/S3wv9DKrCyvCO8Foyl-oqGUo95gWnCabeqTKec3utCxVGMyFCZE2EOp12RjNAqWyFkG1db4pOCCKxDiPh5mWP_g",
     "https://play-lh.googleusercontent.com/feTeqWFyPqbkSc1lRFYgKk1_-FXptTjcpwTBt0K8LMrDsUVy-E3HJbTXUWtQaAvdgtc3ZJnzWiuG6Dmur7zT",
     "https://play-lh.googleusercontent.com/mB1JzxOzPgtSMU4a6Iagp5ij4QzHF2xQx8SACch5QKPaHC9hfYQuLcZrKKN9eYb4hL1WUcHtZsS4HxW6k3C4Zw",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYVJ2RC6qYflMkfS4nocfffz7IcKMO3RXygO5wuEqyuYVVz0U2VXvWsCami28gfpET5uNhc3MyRy-k0W4fQZaPfUtNin6Xd",
     "https://play-lh.googleusercontent.com/gWmWUoZTCyXS_bIk6CUAuZBGWqga5dfHflCAGPODv3SQYrXYckV8EtqZd3XJ-kCY1FnOglhWn5U0NU-I2Qmz",
     "https://play-lh.googleusercontent.com/pcsb/AEecphZ1BLXxju0ScHiGNFnQljY1bv1Uu32OJ2YG5E9fgozeD8faUIAMWMy_eZYG5bwC7ExN9HfP_VO6sI_GWKWQKxFxLh1jAFU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYW0SlXmGmtuQi_iO33eHQSUbfCtSMj5UDtaccJzvN2Zw2wMBxUwngGjdEigLgkuSwqcGH97nT3mMjY0qu3XHfNS3p4dSQ",
     "https://play-lh.googleusercontent.com/hbJ_7ORcsSlXRHQVI1kidgDbtk0BVTvHOR9u8t0vlU6xJig0HSmK1bhN2qQOBvchLJuR6CZTYplLZC9b-OybsQ"
   ],
   "video": "https://www.youtube.com/embed/oRdcFqDq6x4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 61353,
+  "ratings": 61367,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.128.1",
+  "version": "2.129.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 30, 2021",
-  "updated": "2026-12-04",
-  "recentChanges": "1125 發票開獎，不論有沒有中發票\n發票載具都保證讓你 100% 中獎\n快下載更新，體驗看看吧！",
+  "updated": "2026-12-11",
+  "recentChanges": "掃碼功能全面升級！發票、各式條碼免切換，直接掃更方便！",
   "playUrl": "https://play.google.com/store/apps/details?id=money.com.invoicemanager&hl=en&gl=us",
   "privacyPolicy": "https://www.money.com.tw/policy",
   "versionHistory": [
+    {
+      "version": "2.129.0",
+      "date": "2026-12-11",
+      "changes": "掃碼功能全面升級！發票、各式條碼免切換，直接掃更方便！"
+    },
     {
       "version": "2.128.1",
       "date": "2026-12-04",
@@ -45,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-12T15:48:32.290Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "發票載具：統一發票救星 APK",
@@ -145,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:44.021Z"
+  "fetchedAt": "2026-12-12T15:48:31.947Z"
 }

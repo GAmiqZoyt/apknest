@@ -1,0 +1,56 @@
+{
+  "appId": "com.castify",
+  "slug": "cast-to-tv-chromecast-roku-tv",
+  "title": "Cast to TV+ Chromecast Roku TV",
+  "summary": "Cast Videos from Web Browser, IPTV to Roku, Chromecast, DLNA, Smart TV +more",
+  "description": "Castify Official app\nCast videos, music, photos...or watch on phone.\n\nAll features are completely free. Pro version only removes app's ads.\n\nStreaming Devices:\nChromecast 1, 2, and Ultra HD 4K\nRoku Premiere, Express, Streaming Stick, or Roku TV\nFire TV or Fire Stick\nDLNA receivers\nXbox One, Xbox 360\nGoogle Cast receivers\nSmart TVs with DLNA built-in including: LG TV, TCL, Phillips, Sony Bravia, Samsung, Sharp, Panasonic, and many others. Please check your TV's user manual.\nAny Web Browser: can send videos to a web browser such as Chrome, Firefox, Amazon Silk, a browser on TV or PlayStation 4.\n\nPlay From Sources: \n- Phone Files\n- Browser Websites\n- IPTV\n- Podcasts\n- DLNA Servers\n- SMB, Samba, NAS, LAN\n\nCastify Features:\n- AI Subtitle Generate: create subtitles for any given video\n- AI Subtitle Translation: translate SRT subtitles\n- Cast to TV, video, movie, music, or photos\n- Cast web videos found online from websites\n- Universal Remote Controls for Roku, Android TV, Samsung, LGTV, FireTV\n- Popup Blocker\n- Screen Mirroring \n- IPTV supporting m3u playlists\n- Stream to TV from local files on phone to Chromecast, Roku, Xbox, DLNA\n- Website Bookmarks\n- Searching of videos on any websites \n- Picture in Picture(PiP)\n- Roku Channel TV App\n- Subtitles for Chromecast & Roku\n- Podcasts\n- Cast to any Web Browser, Chrome, etc\n\nThis app works best with Roku & Google Chromecast. Users may experience limited functionalities with other casting receivers.\n\nCast & Stream movies, videos, or music from web browser to TV, or from your IPTV providers.\n\nCast phone's movie, music, or photos found on your phone/tablet to TV with compatible streaming devices.\n\nUsage Steps:\n1. Use the app's browser to navigate to a website.\n2. The browser will try to find any playable video, movies, or music on that site.\n3. Then play it locally on the Phone/Tablet, or cast to TV with Chromecast or one of the compatible streaming receivers.\n\nSupported Formats:\nMP4 movie\nMKV files\nMP3 music & podcast\nJPG, PNG images\nHTML5 video\nHLS Live Streaming\nIPTV m3u file or urls \n4K and HD where available\n\nFeatures & Limitations of Some Streaming Receivers\nScreen Mirroring:\n- The screen mirror feature is available only on newer Android devices.\n\nRoku Streaming devices & TV: \n- Screen Mirroring can be enabled in settings\n- Remote control\n\nApple TV AirPlay: \n- AirPlay must be enabled in settings\n- Battery Optimization must be disabled for Android 6.0 Marshmallow and up,  local cast of audio and photo not supported. MKV files not supported. Some urls formats not supported.\n\nXbox One & Xbox 360:\n- DLNA must be enabled in settings\n\nFire TV: some video movie formats not supported.\n\nThe following streaming devices and Smart TVs are also supported: DLNA devices, Android TV, Xbox One & Xbox 360, WebOS, Netcast\n\nSome Smart TVs have Google Chromecast app (or DLNA) built-in.\nIf you have any of those models, please check if it has one of the streaming receivers to see if it's compatible to cast to TV.\n\nCastify does not modify the video sources. It only sends the original source to your streaming receivers. The app does not hosts any content. Therefore the compatibility and availability of the videos are dependent on the source websites themselves.\n\n-This app only casts from websites that uses public format. Proprietary video & movie formats will not cast to TV.\n\n-If a video is not playing or a disconnection occurs, it could be several reasons:\n1. The ISP(Internet Service Provider) \n2. The source website itself\n3. Insufficient WIFI signal strength\n\nTroubleshooting:\n-Ensure your WIFI connection is stable and on the same network. Streaming online movies to TV requires a good internet connection.\n-Most connection problems can be resolved by restarting the casting receivers or phone.\n-Flash movie websites are not supported by stream device manufacturers.",
+  "developer": "Castify",
+  "developerWebsite": "https://castify.tv",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/rg75Ltr3eH3T95Ub6GVtcZIEJLn7m98o9kLQwWrAS8aDqQOkQpVO-p4RLaDS0gFZPo0XF8RYldd-MkPywDqEqlo",
+  "headerImage": "https://play-lh.googleusercontent.com/tGkRlyZ2LQrx4ibNZxkYlL6DGXY4yEUY9W1N2eVl8KLcMCEumEw2oRt3xiD0OKGXvKEJVaKT7agSqTFCh6o-FQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/iPUFVSHecL3cqy9byp9otaOFXgee9ggr-pPuTRSKZUIpK4rt-l2BBB5zA8o64i6ycL-8y9RyZxJf78koRt19MQ",
+    "https://play-lh.googleusercontent.com/_e0RfhFaLY09KYOZN6KpRQqzpWoX7mnO38F6EqRUJvVWg8omBcuZRPxA2FqRfhW0t08pm9BuB5GrhdvEJP7u",
+    "https://play-lh.googleusercontent.com/WclnOJkXJpNquiKLPCSAi2412eUoipVgPsZFaYMkmUyFivXDPmOTilcQWoxaHmIlzoklTzrJjt58YipnHfqSjg",
+    "https://play-lh.googleusercontent.com/79VN6V_v69KNap5XKKnf9SKwZEz70uy6XgmzjvKs1AfQHtaMssXaDS_y7TRoL2NeiLy1Mshi5u91AbIxdpl3",
+    "https://play-lh.googleusercontent.com/UbobGbYu6k8Uac3hrZWWpcmxxFOP4XYuX0BptHYOzl044bF2G_Dq3xeiDA106pasqoX9AF66Q9lSzp2kzZ4s6w",
+    "https://play-lh.googleusercontent.com/jjXe7NwpAaj81aX8nvi-r1vSD6jtwSjyXCVpq11r9NkcgTkm2hPxD2EmM88EaMYIO1wm-PFXuGJz4vaTHwnuUA",
+    "https://play-lh.googleusercontent.com/Dx80yRa0NF78bJbiFbs--AswHZooal1a4Ml413mxe1NsOYU_ZLeOpSxzcTReZXve-n3ydoQ0lgxpbBeIu1RCj6o",
+    "https://play-lh.googleusercontent.com/iPUFVSHecL3cqy9byp9otaOFXgee9ggr-pPuTRSKZUIpK4rt-l2BBB5zA8o64i6ycL-8y9RyZxJf78koRt19MQ"
+  ],
+  "video": "",
+  "score": 4.6,
+  "ratings": 87518,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "12.323",
+  "androidVersion": "7.1",
+  "contentRating": "Teen",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Aug 24, 2017",
+  "updated": "2026-12-10",
+  "recentChanges": "🚀 Enhanced Android TV\n🚀 Improve discovery, playback \n🚀 New Browser Tabs\n🚀 Subtitle Styles\n🚀 Light Theme",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.castify&hl=en&gl=us",
+  "privacyPolicy": "http://castify.tv/privacy.htm",
+  "versionHistory": [
+    {
+      "version": "12.323",
+      "date": "2026-12-10",
+      "changes": "🚀 Enhanced Android TV\n🚀 Improve discovery, playback \n🚀 New Browser Tabs\n🚀 Subtitle Styles\n🚀 Light Theme"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:57:26.939Z"
+}

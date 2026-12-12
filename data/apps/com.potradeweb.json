@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Jqw0L6iP4pM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 160949,
+  "ratings": 161110,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.450",
+  "version": "1.452",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 1, 2022",
-  "updated": "2026-11-09",
+  "updated": "2026-12-10",
   "recentChanges": "Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.potradeweb&hl=en&gl=us",
   "privacyPolicy": "https://pocket-broker.com/en/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.452",
+      "date": "2026-12-10",
+      "changes": "Bug fixes"
+    },
     {
       "version": "1.450",
       "date": "2026-11-09",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pocket-option-broker/com.potradeweb",
+    "checkedAt": "2026-12-12T15:51:05.024Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Pocket Broker APK - Download Official Finance App",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:05:24.929Z"
+  "fetchedAt": "2026-12-12T15:51:04.367Z"
 }

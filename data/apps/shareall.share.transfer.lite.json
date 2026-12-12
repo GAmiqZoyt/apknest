@@ -25,7 +25,7 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.12",
+  "version": "1.0.16",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -37,13 +37,21 @@
   "privacyPolicy": "https://www.xshareall.com/privacy.html",
   "versionHistory": [
     {
+      "version": "1.0.16",
+      "date": "2026-12-08",
+      "changes": ""
+    },
+    {
       "version": "1.0.12",
       "date": "2026-12-08",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-12T15:49:12.506Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ShareAll Lite: Share it Go APK Download | ApkNest",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:37:50.596Z"
+  "fetchedAt": "2026-12-12T15:49:12.183Z"
 }

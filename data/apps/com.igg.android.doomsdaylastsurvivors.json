@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/hRyl3k-6Sck?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 2795324,
+  "ratings": 2796721,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "1.63.0",
@@ -45,7 +45,18 @@
       "changes": "Updates:\n1. Dune: Part Three collaboration event begins 11/18 UTC.\n2. Added Thanksgiving-themed reunion event.\n3. Added Alliance Entrustment Squad feature (preview period). Can be accessed from Alliance settings.\n4. New Rustwaste Conquest event begins 11/18 UTC. Extreme Showdown will be temporarily unavailable.\n5. Added Hospital Auto-Heal: Automatically uses resources and Speedups to heal wounded troops.\n6. Optimized Quick Training in Barracks.\n7. Other bug fixes and optimizations."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.igg.android.doomsdaylastsurvivors",
+    "com.igg.android.lordsmobile",
+    "com.igg.android.vikingriseglobal",
+    "com.igg.castleclash",
+    "com.igg.android.fatewar",
+    "com.igg.android.dressuptimeprincess",
+    "com.igg.android.mythicheroes",
+    "com.igg.android.mobileroyale",
+    "com.epicage.android",
+    "com.igg.android.mafiamobile"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -148,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:43:16.610Z"
+  "fetchedAt": "2026-12-12T15:59:32.614Z"
 }

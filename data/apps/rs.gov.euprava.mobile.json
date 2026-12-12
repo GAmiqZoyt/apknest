@@ -1,0 +1,56 @@
+{
+  "appId": "rs.gov.euprava.mobile",
+  "slug": "euprava",
+  "title": "eUprava",
+  "summary": "Brzo i jednostavno koristi eUpravu na svom telefonu.",
+  "description": "eUprava je zvanična mobilna aplikacija Republike Srbije koja građanima omogućava brz i jednostavan pristup brojnim elektronskim uslugama javne uprave – sve na jednom mestu, bez potrebe za čekanjem u redovima ili posetama šalterima.\n\nRazvijena od strane Kancelarije za informacione tehnologije i elektronsku upravu, aplikacija pruža mogućnost podnošenja elektronskih zahteva za različite usluge, kao što su izdavanje izvoda iz matičnih knjiga, zakazivanje termina za lična dokumenta, prijava deteta u osnovnu školu i mnoge druge.\n\nKorisnici mogu u svakom trenutku pristupiti svojim ličnim podacima, uključujući informacije o ličnoj karti, pasošu, vozačkoj dozvoli i registrovanim vozilima. Aplikacija takođe omogućava prijem obaveštenja o novim i unapređenim digitalnim uslugama, kao i važnim vestima iz javne uprave.\n\nKljučne funkcionalnosti:\n\nJedinstvena prijava: Omogućava povezivanje sa drugim aplikacijama i portalima javne uprave bez potrebe za višestrukim prijavljivanjem, čime se unapređuje korisničko iskustvo.\nObaveštenja u realnom vremenu: Primajte informacije o novim elektronskim uslugama, izmenama postojećih i značajnim događajima u javnom sektoru.\nPristup ličnim podacima: Pregledajte informacije o svojim dokumentima i vozilima na jednom mestu.\nPodnošenje zahteva i praćenje statusa: Podnesite zahteve za različite usluge i pratite njihov status direktno iz aplikacije.\nBezbednost i privatnost: Aplikacija eUprava pruža sve neophodne mehanizme za zaštitu podataka, a informacije o načinu prikupljanja i obrade podataka dostupne su u Politici privatnosti.\n\nKako započeti:\nRegistracija: Ukoliko nemate nalog na Portalu eUprava i Portalu za elektronsku identifikaciju eid.gov.rs., registrujte se direktno, putem mobile aplikacije.\nPreuzimanje ConsentID aplikacije: Instalirajte aplikaciju ConsentID na svoj mobilni uređaj ukoliko želite da pristupite uslugama koje zahtevaju visok nivou pouzdanosti prilikom autentifikacije.\nPrijava: Koristite korisničko ime i lozinku ili ConsentID za sigurnu prijavu na aplikaciju eUprava. \nSa aplikacijom eUprava, sve elektronske usluge državne uprave su vam na dohvat ruke – brzo, sigurno i jednostavno.",
+  "developer": "Kancelarija za IT i eUpravu",
+  "developerWebsite": "https://euprava.gov.rs",
+  "genre": "Lifestyle",
+  "genreId": "LIFESTYLE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/7U_uoTwVyIayzhm3y23MzraF_WfojdkYG9PVesENPzoXUCsMm435LglxTLa_0EK4L8s_ABWoTHvfXYZ5K5WzKg",
+  "headerImage": "https://play-lh.googleusercontent.com/4M3giBNj_Lxwd-WDpuksUbiTGEIAjxxAzbwSiGH5p1ecvJecMnMsGLmElo0_wDzeJzoWCBQ7r83YNCMbQp5YUSY",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/3xw9y0tXFXMMm_2LAbpJJQindYP5BnBNF_WSr7z7b6h5UlJF4wdDmzWlKwRAGKO8BEC9s4bXbZPm8HM3Eg-SmQ",
+    "https://play-lh.googleusercontent.com/gqDuDwRWVHqLzMtaNw3LYdpij62Q4qwuifYJNAoPZqMmtGPPlSSdanqMjPO6HJYcCmDjtY8cG76cZKLwre5r",
+    "https://play-lh.googleusercontent.com/1T0axvqDrVUSP4fLsb62njbvyqHZ4odONa2jj4ARsQNlVVV9ZqoEranQSvhpZgNE-C3GbvgCFhKsIUsYS5a2",
+    "https://play-lh.googleusercontent.com/OBVDHG2VeX_48E52GtUSxrK7Xfn_OKRh6p_eUnVCDb1mZFtu-OzI0-iMJVNE-3LQXxxkYFb3HGB2KYjQXXhUffk",
+    "https://play-lh.googleusercontent.com/iTC20NsM7dF6hqvXdwqRh0y9YV30m1TJhv43BtcINbV-E0NY93wIZpqYkCTCTUbwYwmlwC6bQQ_oWRO2bCiC",
+    "https://play-lh.googleusercontent.com/WbpyzYk9u5C6O9FOqiwZaooj3KK2SOZQUEM4BQQbzoXZmL15wkQQ8vsIXAUwzM74b4r81QJO0nnFgxNDzOmuKQ",
+    "https://play-lh.googleusercontent.com/xDAvAgWFYEj5BWgMazo8pnacETTIpdxC7us193aGGLG4aOMNrThjTYZBSidWQW8SlDSAUeqev89eTbQ_HRGxqQ",
+    "https://play-lh.googleusercontent.com/e1Zl00W_Ki1SAXFyGdBshikI_7oz2AvzVcbDKPZ8OWQnFmvMsfELHBVZmtTF1LNq76UgmLtdcNtk7C1IKJk1"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "2.2.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jul 15, 2025",
+  "updated": "2026-12-04",
+  "recentChanges": "- Dodate nove usluge\n- Ispravke prijavljenih i uočenih grešaka",
+  "playUrl": "https://play.google.com/store/apps/details?id=rs.gov.euprava.mobile&hl=en&gl=us",
+  "privacyPolicy": "https://euprava.gov.rs/uslovi_koriscenja",
+  "versionHistory": [
+    {
+      "version": "2.2.0",
+      "date": "2026-12-04",
+      "changes": "- Dodate nove usluge\n- Ispravke prijavljenih i uočenih grešaka"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:55:50.235Z"
+}

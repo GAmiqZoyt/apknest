@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.6.0",
+  "version": "2.7.1",
   "androidVersion": "9",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 11, 2025",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "recentChanges": "This version contains various technical refinements and bug fixes to improve the overall performance and quality of our trading platform.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.equiti.app&hl=en&gl=us",
   "privacyPolicy": "https://www1.equiti.com/legal-documentation/#terms-and-conditions",
   "versionHistory": [
+    {
+      "version": "2.7.1",
+      "date": "2026-12-12",
+      "changes": "This version contains various technical refinements and bug fixes to improve the overall performance and quality of our trading platform."
+    },
     {
       "version": "2.6.0",
       "date": "2026-11-25",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:34:56.956Z"
+  "fetchedAt": "2026-12-12T15:45:55.052Z"
 }

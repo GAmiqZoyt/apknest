@@ -26,17 +26,22 @@
   "ratings": 90,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "18.0",
+  "version": "20.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 15, 2026",
-  "updated": "2026-12-06",
-  "recentChanges": "• Continue Watching: Resume unfinished videos in 1 tap from Home\n• 5-Band Audio Equalizer: Cinema, Bass Boost, Voice Clarity &amp; Custom presets\n• Video Compressor &amp; MP4 Converter: Shrink videos or convert to MP4 easily\n• Wi-Fi File Transfer: Upload &amp; download videos from your PC/Mac browser\n• Smart Intro Skip &amp; Scrub Preview: Skip intros faster with live seekbar previews\n• Kids Lock &amp; App Shortcuts: Hold-to-unlock mode + quick launcher shortcuts",
+  "updated": "2026-12-12",
+  "recentChanges": "• WhatsApp Status Saver: View, play &amp; save photo/video statuses\n• 30-Day Recycle Bin: Recover deleted videos anytime\n• Smart TV &amp; DLNA Discovery: Browse &amp; cast to nearby TVs\n• Interactive Kids Lock &amp; Subtitle Swipe/Pinch Gestures\n• Visual Scene Grid, Watch Insights &amp; Batch Filename Cleaner\n• Bluetooth Lip-Sync Fix, Custom App Icons",
   "playUrl": "https://play.google.com/store/apps/details?id=com.appsease.videofy_videoplayer&hl=en&gl=us",
   "privacyPolicy": "https://videofywebsite-tzok.vercel.app/privacy",
   "versionHistory": [
+    {
+      "version": "20.0",
+      "date": "2026-12-12",
+      "changes": "• WhatsApp Status Saver: View, play &amp; save photo/video statuses\n• 30-Day Recycle Bin: Recover deleted videos anytime\n• Smart TV &amp; DLNA Discovery: Browse &amp; cast to nearby TVs\n• Interactive Kids Lock &amp; Subtitle Swipe/Pinch Gestures\n• Visual Scene Grid, Watch Insights &amp; Batch Filename Cleaner\n• Bluetooth Lip-Sync Fix, Custom App Icons"
+    },
     {
       "version": "18.0",
       "date": "2026-12-06",
@@ -53,5 +58,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:26:48.193Z"
+  "fetchedAt": "2026-12-12T15:39:05.299Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 7458,
+  "ratings": 7501,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.22.1",
+  "version": "3.23.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jun 1, 2023",
-  "updated": "2026-12-02",
-  "recentChanges": "The latest version of the My Vodafone+ mobile app brings you:\n\n• Bug fixes and improvements.",
+  "updated": "2026-12-10",
+  "recentChanges": "The latest version of the My Vodafone+ mobile app brings you:\n\n• Improved handling of requests already in progress.\n• Bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vodafone.core.digiopcocz.react&hl=en&gl=us",
   "privacyPolicy": "https://www.vodafone.cz/o-vodafonu/ke-stazeni/ochrana-soukromi/doplnujici-informace-konkretni-sluzby-a-produkty/zpracovani-osobnich-udaju-muj-vodafone/",
   "versionHistory": [
+    {
+      "version": "3.23.0",
+      "date": "2026-12-10",
+      "changes": "The latest version of the My Vodafone+ mobile app brings you:\n\n• Improved handling of requests already in progress.\n• Bug fixes and improvements."
+    },
     {
       "version": "3.22.1",
       "date": "2026-12-02",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:06:43.166Z"
+  "fetchedAt": "2026-12-12T16:00:56.793Z"
 }

@@ -9,7 +9,8 @@
   "genre": "Communication",
   "genreId": "COMMUNICATION",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
   "headerImage": "https://play-lh.googleusercontent.com/avwF7aQx0LaWoVB0_ME6f_GpatbaVjyJUKy0kL7HYmDUEq4j7PehACao9Q1rfNpDUCOHtzpMWJWCHo2ZnPLuGQ",
@@ -25,20 +26,25 @@
   ],
   "video": "https://www.youtube.com/embed/bsOJsvX9U-E?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 7174462,
+  "ratings": 7178207,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "357.13 - Stable",
+  "version": "357.17 - Stable",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 7, 2015",
-  "updated": "2026-12-05",
+  "updated": "2026-12-10",
   "recentChanges": "We’ve been hard at work making Discord better for you. This includes bug fixes and performance enhancements. For more detailed information, go to your profile in the app and scroll down to “What’s New”.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.discord&hl=en&gl=us",
   "privacyPolicy": "https://discordapp.com/privacy/",
   "versionHistory": [
+    {
+      "version": "357.17 - Stable",
+      "date": "2026-12-10",
+      "changes": "We’ve been hard at work making Discord better for you. This includes bug fixes and performance enhancements. For more detailed information, go to your profile in the app and scroll down to “What’s New”."
+    },
     {
       "version": "357.13 - Stable",
       "date": "2026-12-05",
@@ -151,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:25:47.299Z"
+  "fetchedAt": "2026-12-12T15:48:26.352Z"
 }

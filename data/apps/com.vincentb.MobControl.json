@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1022784,
+  "ratings": 1022965,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.26.1",
+  "version": "3.26.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 29, 2021",
-  "updated": "2026-11-30",
-  "recentChanges": "- Galactic Alarm Season Prep: Collect Challenge, World Clash teams &amp; Galactic Hunt Event\n- Fix: King Blob auto-explodes in Piñata levels.\n- Several fixes and improvements.",
+  "updated": "2026-12-11",
+  "recentChanges": "- Fixes and technical improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vincentb.MobControl&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "3.26.2",
+      "date": "2026-12-11",
+      "changes": "- Fixes and technical improvements."
+    },
     {
       "version": "3.26.1",
       "date": "2026-11-30",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mob-control/com.vincentb.MobControl",
+    "checkedAt": "2026-12-12T15:43:14.529Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Mob Control APK for Android Free",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:38:03.417Z"
+  "fetchedAt": "2026-12-12T15:43:14.111Z"
 }

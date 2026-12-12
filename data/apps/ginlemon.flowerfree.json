@@ -9,7 +9,8 @@
   "genre": "Personalization",
   "genreId": "PERSONALIZATION",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/AM7MidChVOk5Uj7Vf7xM0ZaOYnGBea4PZBH5O5wlllmksRKCdMgRzPnPSgg-K7bQ0DXv2Bb7F9-kfyCVyG3JNtQ",
   "headerImage": "https://play-lh.googleusercontent.com/OXFiO7OV5Zgzla6T-b1MQ5nXSuPRXEetk9HyLIgCSmFEYiY6L-EHOsULWKbt4MS0Qwj6xZEC7igKiTYlnspRuQ",
@@ -25,7 +26,7 @@
   ],
   "video": "https://www.youtube.com/embed/edJm0731K3o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 693023,
+  "ratings": 692989,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "6.6 build 030",
@@ -46,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/smart-launcher-6/ginlemon.flowerfree",
+    "checkedAt": "2026-12-12T15:41:43.882Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Smart Launcher 6 APK for Android",
@@ -142,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:12:58.580Z"
+  "fetchedAt": "2026-12-12T15:41:43.232Z"
 }

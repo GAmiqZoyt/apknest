@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/kKXai2Congg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 27504,
+  "ratings": 27860,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 9, 2020",
-  "updated": "2026-12-10",
-  "recentChanges": "• TWISTING: You&#39;re on the new twisting from 2.6.0. It fixes a lot of twisting bugs, but we know those bugs let you do some moves and fast twisting, so if you liked how twisting was in 2.5.8, go to Settings &gt; Gameplay &gt; Twisting Physics and pick Old. The Pike and Døds from 2.5.8 are now Old Pike.\n• PLAY TOGETHER · THINNER PIECES",
+  "updated": "2026-12-11",
+  "recentChanges": "• FIXES: The public room list shows how many players are really in each room.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.JamesWest.NoomiClone&hl=en&gl=us",
   "privacyPolicy": "https://noomiclone.dev/privacy/",
   "versionHistory": [
+    {
+      "version": "2.6.2",
+      "date": "2026-12-11",
+      "changes": "• FIXES: The public room list shows how many players are really in each room."
+    },
     {
       "version": "2.6.1",
       "date": "2026-12-10",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:41:06.066Z"
+  "fetchedAt": "2026-12-12T15:53:25.302Z"
 }

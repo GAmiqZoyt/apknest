@@ -1,0 +1,54 @@
+{
+  "appId": "com.baxtiyorov.security",
+  "slug": "apk-qo-riqchi",
+  "title": "Apk Qo'riqchi",
+  "summary": "\"APK and file security analysis: Qo‘riqchi (Qoriqchi). No data collection.\"",
+  "description": "APK Qoriqchi helps you manage the security of your Android device. The app analyzes installed programs, installation sources, potentially risky permissions, and APK files in the device's memory.\n\nOur goal is to give users clear and transparent control over all installations. Our app (also known as Apk Qoriqchi, Apk Qoriqchi, or APK Kurivchi) provides real-time protection.\n\nIMPORTANT - ACCESS TO ALL FILES (MANAGE_EXTERNAL_STORAGE)\nThe app requires access to all files for its primary threat scanner function.\n- Why is this necessary? The app scans your downloads folder and messenger directories to detect suspicious APK files before installing them.\n- Security: We only analyze installation packages. Your personal photos and documents remain completely confidential.\n\nIMPORTANT - ACCESSIBILITY SERVICE (AccessibilityService API)\nThe app includes a single-task security feature:\n- Installation Blocker: When the system installation screen opens, the app can automatically prompt you to click \"Cancel,\" preventing unwanted installations.\n- Monitoring: This feature is disabled by default. We don't use it to read messages or collect passwords.\n\nKEY FEATURES:\n- Overview of installed apps and their sources.\n- Analysis of dangerous permissions and risk signals.\n- Scan and remove APK files (Quruvchi / Qo'rikchi APKs).\n- Notifications about security events.\n\nOur app is often searched for: Qoriqchi APK, Qoriqchi APK, Kurivchi APK, Quruvchi APK, Qo'rikchi APK, and Apk Guard.\n\nPRIVACY:\n- Data processing is performed locally on the device.\n- We do not sell user data.\n- Privacy Policy: [https://sites.google.com/view/baxtiyorovdevsec/]\n\nDISCLAIMER:\nThe Qo'riqchi APK is a security tool. The final decision to install or uninstall the software remains with the user.",
+  "developer": "O'zbekiston Respublikasi IIV",
+  "developerWebsite": "https://sites.google.com/view/baxtiyorovdevsec/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/xQgwXgsvF_7Q0Y7j_0kqMVGMOXzPbiHOK6M6YihI49h-gDaTOfx5M6Nayr0Jz8C39vOBkPltAmG4cJ3Ge3M_hQ",
+  "headerImage": "https://play-lh.googleusercontent.com/NC_XPiVc37zWCZ74nwBz1WU0WRs5xeR9EFC807nhiGgPTwAnFMlTwrAAMv41ZaibKbgA5k9Q7dotTnEuOlsAFAM",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/t1v_wk6eXD1F6ZRLjhlzjbTSyCJP3DXatiaKMqxBjd3TnB4-55QEH8agRpjaB6ep2RrEYbCcAx2J5GdPG7a1",
+    "https://play-lh.googleusercontent.com/e1-EEHWkFHd0_41mEM-7aEXlauR4w7fNoqGoevPTxR9qGOiScAY5_2Gn5sLPM7GUousdd9_UcvIpj7c2PB8e",
+    "https://play-lh.googleusercontent.com/dM4qELsChCnIspuVY6iOLDDVDiWGP3f7yIVOMSIURA7aGnTh28vzEAiZOZbM-hLN98BOoxsSXDZs3hspR9QmPdY",
+    "https://play-lh.googleusercontent.com/pUTx0ass0JUu03S-4uCS8h04UmqQK3lwCBEtDA9n9_2lnGyO0tmtOjkPOenfDlxvwJUfnd3zXdjWVKCxDJEHfbo",
+    "https://play-lh.googleusercontent.com/spbkoMGI0wOL5xk0rUyXlULFlle0V48gCN8wUecAxMHOMeCLt2NPIrZP3FzhOU_BOd3CCTbLDo2miJsED8_HUw",
+    "https://play-lh.googleusercontent.com/VczEe3m2eWT-KZ7CQT1rT2KEi1ksHNFK9QIN81D94Wh2zokZ-P5A0TTPKqSrUrmPMA9VdZE01Fp8U3Cmrisn4Q"
+  ],
+  "video": "https://www.youtube.com/watch?v=xze7nyH9sKA",
+  "score": 3.4,
+  "ratings": 10117,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "1.2.15",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "May 6, 2026",
+  "updated": "2026-10-14",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.baxtiyorov.security&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/baxtiyorovdevsec/",
+  "versionHistory": [
+    {
+      "version": "1.2.15",
+      "date": "2026-10-14",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:53:53.618Z"
+}

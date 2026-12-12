@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/VAi9Hciz-kU?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 156,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "7.0.16",
+  "ratings": 192,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "7.0.17",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone 10+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 12, 2024",
-  "updated": "2026-12-08",
-  "recentChanges": "Optics Physics Engine Improvements",
+  "updated": "2026-12-12",
+  "recentChanges": "• Redesigned weapon models, upgrades, and optics.\n• Improved first-person arms and hand positioning.\n• More detailed weapon textures and finishes.\n• Improved multiplayer connectivity and loading times.\n• Improved camera stability and purchase restoration.\n• Performance improvements and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lasertag.lightwars&hl=en&gl=us",
   "privacyPolicy": "https://lightwarsar.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "7.0.17",
+      "date": "2026-12-12",
+      "changes": "• Redesigned weapon models, upgrades, and optics.\n• Improved first-person arms and hand positioning.\n• More detailed weapon textures and finishes.\n• Improved multiplayer connectivity and loading times.\n• Improved camera stability and purchase restoration.\n• Performance improvements and bug fixes."
+    },
     {
       "version": "7.0.16",
       "date": "2026-12-08",
@@ -55,5 +60,5 @@
   "contentStale": true,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:36:25.970Z"
+  "fetchedAt": "2026-12-12T15:56:03.243Z"
 }

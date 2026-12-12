@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/QT5dHvWImso?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 2238524,
+  "ratings": 2245919,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "458.0.0.57.162",
+  "version": "458.1.0.59.162",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 21, 2025",
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "recentChanges": "We’re working fast to regularly update Edits and we’ve introduced some new features. Download the latest version of the app to try them.\n• Improved overall stability and performance",
   "playUrl": "https://play.google.com/store/apps/details?id=com.instagram.basel&hl=en&gl=us",
   "privacyPolicy": "https://privacycenter.instagram.com/policy",
   "versionHistory": [
+    {
+      "version": "458.1.0.59.162",
+      "date": "2026-12-11",
+      "changes": "We’re working fast to regularly update Edits and we’ve introduced some new features. Download the latest version of the app to try them.\n• Improved overall stability and performance"
+    },
     {
       "version": "458.0.0.57.162",
       "date": "2026-12-07",
@@ -50,7 +55,12 @@
       "changes": "More motion for your text. More control over your sound.\n• Beat-synced video effects. Colors and motion match to your sound.\n• Text animations. 13 new ways to move your text.\n• Clip volume. Boost clips up to 150%.\n• Better stability and performance across the board. Fewer crashes and smoother exports."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.instagram.android",
+    "com.instagram.barcelona",
+    "com.instagram.moonshot",
+    "com.instagram.airwave"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-10T15:32:11.072Z"
@@ -150,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:30:25.275Z"
+  "fetchedAt": "2026-12-12T15:42:44.671Z"
 }

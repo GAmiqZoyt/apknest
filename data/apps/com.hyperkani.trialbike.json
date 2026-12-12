@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/flSBJzpcisLrKtx5dlyHb3zYgXuJj0dIzyl5qXiZ-2sIT7_Y6LcPi5-C0v81G24QK063EbzQQP6EJ62spik1"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 169480,
+  "score": 4.7,
+  "ratings": 169675,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "0.585",
+  "version": "0.586",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 27, 2023",
-  "updated": "2026-12-08",
-  "recentChanges": "* Added levels 251, 252, 253 and 254, plus bonus level 253B\n* Added two new bikes: Drago and Havoc\n* Save your progress to Google Play Games\n* Made some of the hardest levels easier\n* Improved bike dust and exhaust effects\n* General UI bug fixes",
+  "updated": "2026-12-11",
+  "recentChanges": "* Fixed rotating obstacles behaving incorrectly in several levels",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hyperkani.trialbike&hl=en&gl=us",
   "privacyPolicy": "http://hyperkani.com/Hyperkani_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "0.586",
+      "date": "2026-12-11",
+      "changes": "* Fixed rotating obstacles behaving incorrectly in several levels"
+    },
     {
       "version": "0.585",
       "date": "2026-12-08",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:29:07.014Z"
+  "fetchedAt": "2026-12-12T15:59:24.192Z"
 }

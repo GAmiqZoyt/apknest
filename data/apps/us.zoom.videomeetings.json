@@ -9,7 +9,9 @@
   "genre": "Business",
   "genreId": "BUSINESS",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/-Ajlo-aDBHtpCez_yILc8Kepv_kNhbTJPw1WyvXgkh4O-hvUN-YD_v_0FlJmgRbZ2vn1OmZCmCBOY23h4kJYEA",
   "headerImage": "https://play-lh.googleusercontent.com/lvXSYVxKsm4kLuZL9CbLUrvu5qGN_kE7EsRSM2c_IEgw0Zp0F-stk4jI8W-VkLptbeiSraiMisaynWg1H1LQnzw",
@@ -25,7 +27,7 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 4605158,
+  "ratings": 4605299,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
   "version": "Varies with device",
@@ -46,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/zoom-workplace/us.zoom.videomeetings",
+    "checkedAt": "2026-12-12T15:46:57.670Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Zoom Workplace APK Download for Android",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:43:17.729Z"
+  "fetchedAt": "2026-12-12T15:46:57.239Z"
 }

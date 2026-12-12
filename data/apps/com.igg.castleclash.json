@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/I15lo_8E7_Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 4999722,
+  "ratings": 4999119,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "4.5.1",
@@ -45,7 +45,18 @@
       "changes": "[Official Server]\n[Additions]\n1. New Heroes: Princess Snow, Frostfire Golem\n2. New Hero Skins: Princess Snow-Theater Director, Frostfire Golem-Fantasy Painter, Necrofica-Soundweaver\n[Classic Server]\n[Additions]\n1. New Hero: Santa Boom\n2. New Hero Skins: Santa Boom-Santa Burglar, Spirit Mage-Spirit of Giving"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.igg.android.doomsdaylastsurvivors",
+    "com.igg.android.lordsmobile",
+    "com.igg.android.vikingriseglobal",
+    "com.igg.castleclash",
+    "com.igg.android.fatewar",
+    "com.igg.android.dressuptimeprincess",
+    "com.igg.android.mythicheroes",
+    "com.igg.android.mobileroyale",
+    "com.epicage.android",
+    "com.igg.android.mafiamobile"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/castle-clash-world-ruler/com.igg.castleclash",
     "checkedAt": "2026-12-11T16:37:07.332Z"
@@ -145,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:37:06.956Z"
+  "fetchedAt": "2026-12-12T15:59:34.137Z"
 }

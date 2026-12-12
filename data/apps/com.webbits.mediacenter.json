@@ -1,0 +1,56 @@
+{
+  "appId": "com.webbits.mediacenter",
+  "slug": "media-center",
+  "title": "Media Center",
+  "summary": "A player for the Plex or Jellyfin server you already run at home.",
+  "description": "Media Center is a player for the media server you already own.\n\nIf you run Plex or Jellyfin at home, your library is already organized, already matched to artwork and already sitting on your own hardware. What is usually missing is something worth watching it through. Media Center is that: a fast, quiet, cinematic interface, with nothing between you and your own files.\n\nBRING YOUR OWN SERVER\n\nThe app ships with no content and no catalog. Nothing is hosted, nothing is bundled, and there is nothing to browse until you connect a server. Your household's administrator connects the Plex or Jellyfin server you already run, and the library that appears is yours — the same files, the same folders, on the same machine they were on before.\n\nRunning both? Media Center brings them together. Movies can come from one server and series from the other, arriving in a single interface instead of two apps you switch between.\n\nA PROFILE FOR EVERYONE\n\nEach person in the household gets their own profile, with their own Continue Watching row and their own saved list. Nobody's half-finished film turns up in somebody else's home screen.\n\nKids profiles are genuinely separate rather than cosmetic. A kids profile shows only what the household's administrator has allowed, and the rest of the library is not merely hidden from view — it is not there. Any profile, kids or not, can take an optional PIN.\n\nONE APP, EVERY SCREEN\n\nOn a television, every screen is reachable with the D-pad, and nothing needs a long press to be usable. On a phone or tablet the same account gives you the same profiles, so the list you saved on the sofa is the list you find on the train.\n\nPlayback resumes where you left it, whether you stopped mid-film last night or halfway through an episode last week. Subtitles come through on the titles that carry them, and the detail page shows the synopsis, the cast and the artwork your server already matched.\n\nMedia Center is not a streaming service and provides no content. You supply the server; it supplies the way in.",
+  "developer": "Web Bits",
+  "developerWebsite": "https://themediacenter.net/",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/4bnesjWO0HBvgBAKS0_ySZ0jJAShzvh9aNB_MBWAI9X5EgNWxpaW9-fSwAzspT1ghZC-EI-sQ6y12eCCd1y_",
+  "headerImage": "https://play-lh.googleusercontent.com/RgPf-ia_LIhhnR-2LxKZDl-R7Rrx2XPqqzOXCQFUQ33URg4xDQoGUQbjeX34ElxrZc-893o8xdSBJKjGUABk8w",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/37WJWwxirU4tLRfoX05MZn_D2h6Wz8wSRa_WaaTJOHJabrht82Riervv2-Wwdf7jJKCZ8LUFC9zIEiwyIw7hTI0",
+    "https://play-lh.googleusercontent.com/LDrmhY888M0TiPe5P5G7mgcRVhBDXniecK276AM1NBwRZE1AN3OFyfhJLCTAYl865ZuCm0mFPkz2QNaxEjQp4A",
+    "https://play-lh.googleusercontent.com/xoW0O9eCqzte5ftHIPDmnk8MydpxEXus1NDfzD-r9PlWQXCdHtPR63GlTHxtneDUgk7LZr5Otj_V1aTajWoEuw",
+    "https://play-lh.googleusercontent.com/TXa1pAFXQbWhdHkkO_yNRc1asfoEJTsQG7nJGLHCGvyXPbjcdIqHbG9u2x80h2ylMsDBdL8y2HKtfy4zC3dZ",
+    "https://play-lh.googleusercontent.com/vPcpJwB1iLfUayL0iIzuh7sQLfjCseTdsHOQIm94ZI3-UuW0Xl09S5p11sD4kt2dlkrn_-tpyuneQF-NRRwQ",
+    "https://play-lh.googleusercontent.com/QiaSeVFU9J79TP4lAczFUFLFfDmaqyKnrzsGNCWIt029j7ywOKjjG12M6IM2faTpuf-smJBT50Gmxm0L7WPxhg",
+    "https://play-lh.googleusercontent.com/RD75LgDD0qxh8RhIEfaUtW-CopnF3aWOwoee9PIYhI7MeNUj4Z1Urzh7bfXRcX23yjNadCR_cYyt0K0CZ2fr",
+    "https://play-lh.googleusercontent.com/GzV1XpbvIYafmmk53tv4k05Dr8lBKHvPgLdv4BeIUKcxn14D6610-uL3fsD-SKNk5z36hPYH7ddS3lTFEphFQnE"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "500+",
+  "minInstalls": 500,
+  "version": "1.0.2",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Sep 21, 2026",
+  "updated": "2026-10-21",
+  "recentChanges": "My List now shows your newest titles first and can be edited, with undo. Missing posters are filled in automatically across the app, and online subtitles are easier to reach in the player. Browsing is faster and smoother, especially when you have Plex &amp; Jellyfin sources together.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.webbits.mediacenter&hl=en&gl=us",
+  "privacyPolicy": "https://themediacenter.net/privacy",
+  "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-10-21",
+      "changes": "My List now shows your newest titles first and can be edited, with undo. Missing posters are filled in automatically across the app, and online subtitles are easier to reach in the player. Browsing is faster and smoother, especially when you have Plex &amp; Jellyfin sources together."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": null,
+  "contentStale": true,
+  "hidden": false,
+  "addedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T15:57:03.226Z"
+}

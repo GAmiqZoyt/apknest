@@ -9,7 +9,8 @@
   "genre": "Food & Drink",
   "genreId": "FOOD_AND_DRINK",
   "categories": [
-    "apps"
+    "apps",
+    "no-play-store"
   ],
   "icon": "https://play-lh.googleusercontent.com/dY1ryTjOaVsnslxvNamNvSBulmDUkvW5f5FJ_HDApMfecSOIxjCafpNAv4LTG8TJVyp0XR9tAAaRI4K77Eiqfg",
   "headerImage": "https://play-lh.googleusercontent.com/xg9RAnf5OYe1Hn-EIz0V4hkWNbeTMMuEsLYyIBI4sOo1T30Q6r4uiaSvPXW-OTbHEXOdMlBfWJcBV2MtBW6Efw",
@@ -24,10 +25,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 10976494,
+  "ratings": 10995034,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "18.43.0",
+  "version": "18.45.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,12 +40,20 @@
   "privacyPolicy": "https://blinkit.com/privacy",
   "versionHistory": [
     {
+      "version": "18.45.1",
+      "date": "2026-12-04",
+      "changes": "Our latest update comes with bug fixes and performance enhancements to ensure a seamless experience across our app.\nUpdate your app now and give it a spin!"
+    },
+    {
       "version": "18.43.0",
       "date": "2026-12-04",
       "changes": "Our latest update comes with bug fixes and performance enhancements to ensure a seamless experience across our app.\nUpdate your app now and give it a spin!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.grofers.customerapp",
+    "com.blinkit.bistro"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-10T15:32:17.428Z"
@@ -148,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:30:28.193Z"
+  "fetchedAt": "2026-12-12T15:42:48.425Z"
 }
