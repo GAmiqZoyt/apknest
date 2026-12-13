@@ -43,11 +43,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-13T14:42:10.303Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Belize Bank Mobile Banking APK",
+    "metaDescription": "Download Belize Bank Mobile Banking app to manage your accounts, transfer funds, and pay bills safely from your Android device.",
+    "intro": [
+      "Belize Bank Mobile Banking is a finance application developed by The Belize Bank Limited for Android users. It lets you handle your banking needs directly from your phone, whether you are at home, at work, or traveling.",
+      "The application brings essential banking services right to your fingertips without any advertisements or in-app purchases. It currently holds a 3.9-star rating from 589 ratings and has surpassed 100,000 installs on devices running Android 10 or newer."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Check your current account balances and review recent account activity whenever you need to."
+      },
+      {
+        "title": "Credit Cards and Loans",
+        "text": "View your credit card transactions and check detailed information regarding your loans."
+      },
+      {
+        "title": "Transfers and Payments",
+        "text": "Move money between your own Belize Bank accounts, send funds to registered accounts, and pay your bills easily."
+      },
+      {
+        "title": "Business Authorizations",
+        "text": "Business users can review pending authorizations and choose to approve or cancel transactions started through Online Banking."
+      },
+      {
+        "title": "Statements and Cheques",
+        "text": "Access your account and credit card statements, and view images of your cheques."
+      },
+      {
+        "title": "Bank Communication",
+        "text": "Get in touch with the bank using the secure messaging system or find nearby branch locations and ATMs."
+      }
+    ],
+    "benefits": [
+      "Manage your finances from anywhere at any time.",
+      "Sign up directly inside the application if you do not have online banking details yet.",
+      "No extra charges from the bank to use the mobile service.",
+      "Keep track of credit cards and loan details in one place."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Bills on the Go",
+        "text": "Settle your utility bills and credit card balances quickly from your phone while away from a computer."
+      },
+      {
+        "title": "Managing Business Approvals",
+        "text": "Business owners can review and approve or cancel transactions that were initiated through Online Banking."
+      },
+      {
+        "title": "Finding Nearby Branches",
+        "text": "Locate the closest Belize Bank ATMs or branches directly through the application when you need in-person assistance."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases",
+      "Contains no advertisements",
+      "Allows direct sign-up from the main screen for new users",
+      "Includes secure messaging to contact the bank"
+    ],
+    "cons": [
+      "Requires Android 10 or newer, which may not support older devices",
+      "Some features, like transaction authorization, are restricted to business customers",
+      "Account activity updates can occasionally experience delays due to network or system issues"
+    ],
+    "whatsNew": "Version 2.2.5 brings the latest updates and improvements to the mobile banking experience.",
+    "faqs": [
+      {
+        "q": "Is Belize Bank Mobile Banking free?",
+        "a": "Yes, there are no charges from the bank for using the application, though mobile data rates from your service provider may apply."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "The app uses your standard Online Banking username and password, and includes a secure messaging system for communicating with the bank."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android version 10 or higher to run properly."
+      },
+      {
+        "q": "Can I sign up for an account directly through the app?",
+        "a": "Yes, if you do not have an Online Banking username and password yet, you can choose 'SIGN UP NOW' on the main screen to enroll."
+      },
+      {
+        "q": "How do business customers enroll?",
+        "a": "Business customers need to contact their relationship manager to enroll in Online Banking if they have not already done so."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the application does not contain any advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.2.5",
+    "writtenAt": "2026-12-13T15:36:20.964Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:47:16.823Z"
+  "fetchedAt": "2026-12-13T14:42:09.934Z"
 }

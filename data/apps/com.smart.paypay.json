@@ -23,11 +23,11 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 12341,
+  "ratings": 12738,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.4.54",
-  "androidVersion": "5.0",
+  "version": "3.5.02",
+  "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
@@ -38,13 +38,21 @@
   "privacyPolicy": "https://hfive.paypayafrica.com/pt/agreement/privacyProtectionAgreement",
   "versionHistory": [
     {
+      "version": "3.5.02",
+      "date": "2026-11-19",
+      "changes": ""
+    },
+    {
       "version": "3.4.54",
       "date": "2026-11-19",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-13T14:37:42.789Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download PayPay AO APK for Android",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:14:48.519Z"
+  "fetchedAt": "2026-12-13T14:37:42.402Z"
 }

@@ -47,8 +47,101 @@
     "checkedAt": "2026-12-12T15:47:29.170Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Avy – Resident App APK for Android",
+    "metaDescription": "Download Avy – Resident App APK to manage rent, maintenance requests, shared spaces, and neighbor communications easily on your Android device.",
+    "intro": [
+      "Avy – Resident App developed by Avy AB is a helpful tool designed for people living in rental apartments or condominiums. It brings essential household management tasks into one convenient place, making daily living simpler for residents.",
+      "This application lets you handle everything from digital rent payments and maintenance tracking to booking shared facilities and connecting with neighbors. It adapts to your specific property to provide a smooth, digital housing experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Rent Payments",
+        "text": "Pay your rent or housing fees smoothly and securely right through your mobile device."
+      },
+      {
+        "title": "Maintenance Requests",
+        "text": "Report issues around your home and easily track the progress of your open cases."
+      },
+      {
+        "title": "Shared Space Bookings",
+        "text": "Reserve common areas such as laundry rooms and guest apartments without hassle."
+      },
+      {
+        "title": "Community Connection",
+        "text": "Read resident information, get the latest news, and communicate with your neighbors."
+      },
+      {
+        "title": "Consumption Data",
+        "text": "Keep track of your household consumption data directly from your phone."
+      },
+      {
+        "title": "Home Services",
+        "text": "Order helpful add-ons and services like broadband, moving assistance, storage, or insurance."
+      }
+    ],
+    "benefits": [
+      "Manage all your home-related tasks in a single application.",
+      "Quickly log in using your email, SMS code, or Mobile BankID.",
+      "Stay updated with important news from your property manager.",
+      "Personalize your living space and choose convenient add-ons."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Rent Online",
+        "text": "Skip paperwork and pay your monthly rent or property fees digitally within seconds."
+      },
+      {
+        "title": "Booking Shared Amenities",
+        "text": "Reserve the laundry room or a guest apartment ahead of time using your phone."
+      },
+      {
+        "title": "Reporting Property Issues",
+        "text": "Submit a maintenance ticket when something breaks and follow its status until it is resolved."
+      }
+    ],
+    "pros": [
+      "Combines multiple property services in one app",
+      "Clean interface that adapts to your specific building",
+      "Contains no ads",
+      "Free to download and use"
+    ],
+    "cons": [
+      "Available features depend heavily on your specific property",
+      "Requires your landlord or property manager to encourage and support its use"
+    ],
+    "whatsNew": "The latest version includes minor bug fixes and general user experience improvements.",
+    "faqs": [
+      {
+        "q": "Is Avy – Resident App free to download?",
+        "a": "Yes, the app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is an original, unmodified application provided safely for your Android device."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "How do I log into the app?",
+        "a": "You can log in easily using Mobile BankID or through an Email or SMS code."
+      },
+      {
+        "q": "Will all features be available to me?",
+        "a": "The available features may vary depending on your specific property and what your landlord supports."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.0.69",
+    "writtenAt": "2026-12-13T15:44:58.798Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:47:28.787Z"

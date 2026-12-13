@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 154,
+  "ratings": 155,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "1.8.5-playstore",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-09T07:29:31.323Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "NeoPlayer: 4K NAS & AI Player APK - Download Free",
+    "metaDescription": "Download NeoPlayer APK for Android. Stream 4K HDR video, connect to NAS servers, and use AI subtitles with this powerful media player app.",
+    "intro": [
+      "NeoPlayer is a versatile media player designed to handle high-quality video playback and network streaming directly on your Android device. It is built for users who want a single app to manage their personal media libraries, whether stored locally or on remote servers like Jellyfin, Emby, and Plex.",
+      "The application stands out by combining dual-engine technology with advanced features like motion interpolation and real-time AI subtitle generation. It is optimized for a wide range of devices, including smartphones, tablets, foldables, and televisions, providing a smooth experience for both casual viewers and media enthusiasts."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dual-Engine Architecture",
+        "text": "Utilizes a combination of MPV and ExoPlayer engines to ensure high-performance playback for various file formats and high-bitrate videos."
+      },
+      {
+        "title": "Network Streaming Support",
+        "text": "Connects seamlessly to SMB, WebDAV, FTP, and M3U playlists, allowing you to stream media directly from your home network or private cloud storage."
+      },
+      {
+        "title": "AI-Powered Subtitles",
+        "text": "Features real-time caption generation and translation using offline ASR models, helping you understand foreign content without needing external subtitle files."
+      },
+      {
+        "title": "Motion Enhancement",
+        "text": "Includes frame rate boosting technology that can transform standard 24fps content into smooth 60fps or 120fps video playback."
+      },
+      {
+        "title": "Audio and Visual Tools",
+        "text": "Comes with a 10-band equalizer for lossless music playback, plus basic video editing tools like trimming and cropping."
+      },
+      {
+        "title": "Privacy Protection",
+        "text": "Allows users to secure specific folders or private media content using biometric locks or a PIN code."
+      }
+    ],
+    "benefits": [
+      "Enjoy high-quality 4K HDR playback without server-side transcoding.",
+      "Access all your media libraries from one central interface.",
+      "Watch foreign language videos easily with live AI-generated captions.",
+      "Experience fluid motion on older videos with frame interpolation.",
+      "Secure your personal video collection with integrated privacy tools."
+    ],
+    "useCases": [
+      {
+        "title": "Home Media Center",
+        "text": "Connect the app to your existing Jellyfin or Plex server to browse your entire movie and TV show collection on your tablet or TV."
+      },
+      {
+        "title": "Network File Playback",
+        "text": "Stream large 4K video files directly from a NAS drive over SMB or WebDAV protocols without moving files to your device storage."
+      },
+      {
+        "title": "Customized Music Listening",
+        "text": "Use the app to stream your personal music collection from Navidrome or Subsonic servers with support for lossless audio formats."
+      }
+    ],
+    "pros": [
+      "Supports a vast range of video and audio file formats.",
+      "Works well across phones, tablets, and Android TV.",
+      "No advertisements in the application.",
+      "Includes advanced options for power users like custom Lua scripts."
+    ],
+    "cons": [
+      "Requires Android 9 or higher to function.",
+      "Some advanced features may be locked behind in-app purchases.",
+      "The interface has many settings which might overwhelm casual users."
+    ],
+    "whatsNew": "The latest version adds improved M3U live mode support, new offline AI subtitle model downloads, better UI elements for TV and tablets, and enhanced stability to fix previous streaming crashes.",
+    "faqs": [
+      {
+        "q": "Is NeoPlayer free to use?",
+        "a": "Yes, NeoPlayer is free to download, though it does include optional in-app purchases for additional features."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is an original, unmodified application provided by the developer, FreedDev."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "Yes, NeoPlayer is designed with a responsive layout that supports Android TV remotes and large screens."
+      },
+      {
+        "q": "Does it work with my NAS?",
+        "a": "Yes, the app is specifically built to stream from NAS setups using SMB, WebDAV, and FTP protocols."
+      },
+      {
+        "q": "Do I need to download subtitle files manually?",
+        "a": "Not necessarily; the app features AI-powered tools that can generate and translate subtitles in real-time."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.8.5-playstore",
+    "writtenAt": "2026-12-13T16:39:20.848Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:39:02.198Z"
+  "fetchedAt": "2026-12-13T14:29:50.952Z"
 }

@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Immersive Translate APK",
+    "metaDescription": "Download original Immersive Translate APK for Android. Explore AI-powered translation tools for web pages, global apps, and videos.",
+    "intro": [
+      "Immersive Translate is a handy tool designed to help you overcome language barriers across the web and in various applications. Developed by Funstory.ai Limited, this app utilizes advanced AI models to bring smooth translations to users reading foreign content, chatting with international friends, or exploring global websites.",
+      "With a user base exceeding 20 million across multiple platforms, the app stands out by offering a unique bilingual side-by-side reading layout and instant on-screen translation features. It connects to multiple top-tier AI models and supports over 100 languages, making it a reliable companion for daily communication and information browsing."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Global Translation",
+        "text": "Translate any text on your screen by dragging a floating bubble without needing to switch between different applications."
+      },
+      {
+        "title": "Input Box Translation",
+        "text": "Easily type messages in your native language inside popular chat applications and translate them with a single tap."
+      },
+      {
+        "title": "Bilingual Web Layout",
+        "text": "Automatically detects the main content area of webpages and displays translations in a dual-column format for comfortable reading."
+      },
+      {
+        "title": "Multiple AI Models",
+        "text": "Integrates top-tier artificial intelligence models like ChatGPT, DeepL, DeepSeek, and Gemini to deliver fluent and accurate results."
+      },
+      {
+        "title": "Video Subtitle Support",
+        "text": "Generates bilingual subtitles for online videos on platforms like YouTube to help you understand foreign media easily."
+      }
+    ],
+    "benefits": [
+      "Read foreign websites comfortably without altering the original page layout.",
+      "Chat seamlessly with people around the world using your native language.",
+      "Access multiple leading AI translation engines within a single application.",
+      "Translate manga and comic chapters to enjoy stories from different languages."
+    ],
+    "useCases": [
+      {
+        "title": "Chatting Internationally",
+        "text": "Send messages in your native language across apps like WhatsApp, Instagram, Telegram, and Discord."
+      },
+      {
+        "title": "Browsing Foreign News",
+        "text": "Read international news websites and research papers displayed in a side-by-side bilingual format."
+      },
+      {
+        "title": "Watching Foreign Videos",
+        "text": "Follow online videos and YouTube content with the help of automatically generated bilingual subtitles."
+      }
+    ],
+    "pros": [
+      "Supports over 100 different languages",
+      "Integrates several well-known AI translation models",
+      "Includes a convenient floating button for instant screen translations",
+      "Offers helpful bilingual layouts for reading web pages"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to run properly",
+      "Contains in-app purchases for additional features",
+      "Some advanced AI subtitle features are currently limited to YouTube"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Immersive Translate free to download?",
+        "a": "Yes, you can download the app for free, though it does offer optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is an original and unmodified application provided by Funstory.ai Limited."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the app does not contain advertisements."
+      },
+      {
+        "q": "How many languages are supported?",
+        "a": "The application supports translation for over 100 languages."
+      },
+      {
+        "q": "Which chat apps are supported for input translation?",
+        "a": "It supports communication apps such as WhatsApp, Instagram, Telegram, Discord, and Slack."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.6.17",
+    "writtenAt": "2026-12-13T15:35:07.342Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:16:00.904Z"

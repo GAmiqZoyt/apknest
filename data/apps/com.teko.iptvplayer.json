@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.23.1",
+  "version": "1.23.3",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 16, 2026",
-  "updated": "2026-11-21",
-  "recentChanges": "🎉 IPTV Player 1.23.1\n\n⭐ Favorites on M3U playlists no longer disappear or change when your provider updates the list\n📺 Android TV sign-in: the remote keeps working after a slow or failed connection, and typed text is no longer ignored\n⚡ Faster start: your last playlist is reused instead of downloading every time, and used as a fallback when the provider can&#39;t be reached\n🔎 Smoother channel and movie search on large playlists",
+  "updated": "2026-12-06",
+  "recentChanges": "🔄 Reopening a screen or tab now starts fresh at the top; Back still returns you to where you were\n🎬 Leaving the player always works, even if saving your progress fails\n🧭 A quick double tap no longer opens the same screen twice\n✨ Smoother screen transitions, and dark mode or a connected keyboard/remote no longer resets the app",
   "playUrl": "https://play.google.com/store/apps/details?id=com.teko.iptvplayer&hl=en&gl=us",
   "privacyPolicy": "https://islammohamady92.github.io/iptv-player-privacy/",
   "versionHistory": [
+    {
+      "version": "1.23.3",
+      "date": "2026-12-06",
+      "changes": "🔄 Reopening a screen or tab now starts fresh at the top; Back still returns you to where you were\n🎬 Leaving the player always works, even if saving your progress fails\n🧭 A quick double tap no longer opens the same screen twice\n✨ Smoother screen transitions, and dark mode or a connected keyboard/remote no longer resets the app"
+    },
     {
       "version": "1.23.1",
       "date": "2026-11-21",
@@ -51,9 +56,103 @@
     "checkedAt": "2026-12-10T15:30:38.809Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "IPTV Player APK - Official App for Android TV",
+    "metaDescription": "Download the official IPTV Player APK for Android. Stream your M3U playlists and Xtream Codes content with an easy-to-use interface on your devices.",
+    "intro": [
+      "IPTV Player by Islam Mohamady is a straightforward tool designed to help you organize and watch your own digital content. If you have an existing subscription to an M3U playlist or Xtream Codes service, this app provides a clean space to access your Live TV, movies, and series on your Android phone, tablet, or television.",
+      "What sets this player apart is its focus on a smooth user experience across different hardware. It features a modern design that works just as well with a touchscreen as it does with a remote control, ensuring that managing your personal media library is simple and efficient."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Playback",
+        "text": "The app offers hardware-accelerated playback with support for subtitles, HLS, and MPEG-TS formats to keep your shows running smoothly."
+      },
+      {
+        "title": "Personalized Library",
+        "text": "Easily manage your content with favorites, personalized recommendations, and a dedicated 'Continue Watching' section for your series."
+      },
+      {
+        "title": "Offline Viewing",
+        "text": "Download your favorite episodes and movies directly to your device so you can keep watching even when you do not have an internet connection."
+      },
+      {
+        "title": "Electronic Program Guide",
+        "text": "Stay updated with a built-in guide that shows you exactly what is playing now and what is coming up next on your live channels."
+      },
+      {
+        "title": "Cross-Device Support",
+        "text": "The interface automatically adapts to your hardware, offering full support for Android TV navigation via D-pad and leanback interfaces."
+      },
+      {
+        "title": "Privacy Focused",
+        "text": "Your login credentials and settings are kept secure on your local device with no external account creation or tracking involved."
+      }
+    ],
+    "benefits": [
+      "Enjoy a consistent viewing experience on mobile and TV.",
+      "Manage multiple playlist profiles in one location.",
+      "Resume watching your movies and shows right where you stopped.",
+      "Watch your media anywhere with built-in offline downloads.",
+      "Navigate your content easily using remote controls or touch."
+    ],
+    "useCases": [
+      {
+        "title": "Home Entertainment",
+        "text": "Connect your home TV service provider to watch live sports, news, and entertainment on your Android TV setup."
+      },
+      {
+        "title": "On-the-Go Watching",
+        "text": "Download content from your personal list to your tablet to keep yourself entertained during long commutes or travel."
+      },
+      {
+        "title": "Managing Multiple Providers",
+        "text": "If you use different services for movies and live sports, you can keep them organized within the app using separate profiles."
+      }
+    ],
+    "pros": [
+      "Clean and modern user interface",
+      "No ads or in-app purchase requirements",
+      "Excellent support for Android TV remotes",
+      "Secure local storage of login information"
+    ],
+    "cons": [
+      "Does not provide any media or channel content itself",
+      "Requires a pre-existing subscription from a third-party provider"
+    ],
+    "whatsNew": "The latest update improves overall stability, fixing issues with screen transitions and ensuring that the app remains responsive when using dark mode or external remotes.",
+    "faqs": [
+      {
+        "q": "Is the IPTV Player app free to use?",
+        "a": "Yes, this application is completely free and contains no ads or in-app purchases."
+      },
+      {
+        "q": "Is it safe to install this APK?",
+        "a": "Yes, this is an original, unmodified version of the app that does not require special permissions or tracking."
+      },
+      {
+        "q": "Does this app include any TV channels or movies?",
+        "a": "No, the app is a player only. You must provide your own M3U playlist or Xtream Codes subscription details."
+      },
+      {
+        "q": "Will this work on my Android TV?",
+        "a": "Yes, the app is fully optimized for Android TV and Fire TV, including support for remote controls."
+      },
+      {
+        "q": "Can I watch my content offline?",
+        "a": "Yes, you can download movies and episodes to your device to watch without an internet connection."
+      },
+      {
+        "q": "Does this app store my credentials online?",
+        "a": "No, the app encrypts your login data and stores it only on your local device."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.23.3",
+    "writtenAt": "2026-12-13T16:47:52.351Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:00.052Z"
+  "fetchedAt": "2026-12-13T14:32:45.841Z"
 }

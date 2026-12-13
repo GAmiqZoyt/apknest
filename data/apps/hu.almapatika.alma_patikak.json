@@ -47,8 +47,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Alma+ — Maradj egészséges! APK for Android",
+    "metaDescription": "Manage your health with the official Alma+ app. Collect loyalty points, access coupons, find local pharmacies, and stay updated on promotions for free.",
+    "intro": [
+      "Alma+ — Maradj egészséges! is the official mobile application from Patika Management Kft. designed to bring the Alma Pharmacy experience directly to your smartphone. It is a helpful tool for anyone looking to manage their health, track loyalty points, and stay informed about health-related promotions across the country.",
+      "This app simplifies your pharmacy visits by putting everything you need in one place. Whether you are looking to save money through digital coupons, track your points, or find the nearest pharmacy location, this app offers a clean and user-friendly interface to support your health journey."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Loyalty Program",
+        "text": "Join the rewards system to earn points with your purchases and redeem them to save on future health product buys."
+      },
+      {
+        "title": "Instant Coupon Access",
+        "text": "Browse and activate available discounts directly within the app to ensure you get the best prices on your favorite items."
+      },
+      {
+        "title": "Pharmacy Finder",
+        "text": "Use the integrated tool to quickly locate Alma Pharmacies in your area and see which shops carry the current promotional items."
+      },
+      {
+        "title": "Personalized Notifications",
+        "text": "Receive timely alerts regarding expiring coupons, new promotional products, and special offers tailored to your health interests."
+      },
+      {
+        "title": "Account Management",
+        "text": "The app automatically tracks your virtual point balance, allowing you to check how much you have earned at any time."
+      }
+    ],
+    "benefits": [
+      "Helps you save money with easy-to-use digital coupons.",
+      "Simplifies shopping by keeping all your loyalty rewards in one digital space.",
+      "Saves time by letting you locate pharmacies and browse deals instantly.",
+      "Provides timely updates so you never miss out on health-related promotions.",
+      "Encourages a more conscious approach to your daily health and wellness."
+    ],
+    "useCases": [
+      {
+        "title": "Planning Your Shopping Trip",
+        "text": "Check the app before heading out to see which coupons you can activate and which local pharmacy has the products you need."
+      },
+      {
+        "title": "Tracking Loyalty Rewards",
+        "text": "Quickly verify your current point balance after a purchase to see how close you are to redeeming your next discount."
+      },
+      {
+        "title": "Staying Informed",
+        "text": "Keep an eye on the notification feed for announcements regarding immune boosters, skin care, and seasonal health essentials."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No advertisements to clutter your experience.",
+      "Clean and intuitive navigation interface.",
+      "Reliable source for official pharmacy information."
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher.",
+      "Features are primarily focused on the Hungarian pharmacy network."
+    ],
+    "whatsNew": "The latest update improves the pharmacy locator, refines coupon updates for your favorite locations, and makes the overall navigation smoother.",
+    "faqs": [
+      {
+        "q": "Is the Alma+ app free to download and use?",
+        "a": "Yes, the app is free and does not contain any in-app purchases."
+      },
+      {
+        "q": "Does the app contain any advertisements?",
+        "a": "No, the application does not include any advertisements."
+      },
+      {
+        "q": "Is it safe to use this application?",
+        "a": "Yes, this is the official, unmodified application provided by Patika Management Kft."
+      },
+      {
+        "q": "What is the minimum Android version required?",
+        "a": "You need a device running Android 8.0 or higher to install and run the app."
+      },
+      {
+        "q": "Can I use this app on Android TV or Huawei devices?",
+        "a": "The app is designed for Android phones. While it may run on some Huawei devices, it is not specifically optimized for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.7",
+    "writtenAt": "2026-12-13T16:19:42.406Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:10.075Z"

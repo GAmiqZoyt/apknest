@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.32",
+  "version": "1.0.33",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "🪁 Atualização 1.0.32!\n\n• Android 15 e 16: o jogo não fecha mais ao abrir\n• Tela de carregamento mais curta\n• O menu mostra quantos jogadores estão online de verdade\n• Bairro Livre: espera no lobby com &quot;PROCURANDO PARTIDA...&quot;\n• Shenlong, Halloween e Olimpo como SKIN na loja do Valdir\n• Loja de skins com as raras, lendárias e ultimates\n• Títulos ganhos aparecem no perfil\n• Sala de amigo com conexão nova\n\nBons voos!",
+  "updated": "2026-12-11",
+  "recentChanges": "🪁 Atualização 1.0.33 — a maior até agora!\n\n• Ranqueado: os pontos só contam no fim da partida\n• Perfil novo: histórico, estatísticas, conquistas e inventário\n• Fim de partida com animação de vitória/derrota\n• Celular: três jeitos de jogar e o botão PULAR de volta\n• Telas ajustadas para tablet\n• Loja e inventário mais claros\n• Relo com linha longa mais justo\n• Corrigido um travamento na abertura (Android 15/16)\n\nBons voos!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.beedrogames.mandabusca&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/mandabusca-privacidade",
   "versionHistory": [
+    {
+      "version": "1.0.33",
+      "date": "2026-12-11",
+      "changes": "🪁 Atualização 1.0.33 — a maior até agora!\n\n• Ranqueado: os pontos só contam no fim da partida\n• Perfil novo: histórico, estatísticas, conquistas e inventário\n• Fim de partida com animação de vitória/derrota\n• Celular: três jeitos de jogar e o botão PULAR de volta\n• Telas ajustadas para tablet\n• Loja e inventário mais claros\n• Relo com linha longa mais justo\n• Corrigido um travamento na abertura (Android 15/16)\n\nBons voos!"
+    },
     {
       "version": "1.0.32",
       "date": "2026-12-08",
@@ -49,9 +54,96 @@
     "checkedAt": "2026-12-10T15:34:33.572Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Manda Busca: Kite Fighting APK",
+    "metaDescription": "Download the official Manda Busca: Kite Fighting APK. Enjoy real kite battles online and offline with authentic line physics.",
+    "intro": [
+      "Manda Busca: Kite Fighting by Beedro Games is an action-packed mobile game built for anyone who loves the traditional art of kite flying and neighborhood battles. In this game, you launch your kite into the sky, manage your line, and try to outmaneuver opponents in thrilling aerial duels.",
+      "What makes this game stand out is its focus on realistic line physics rather than pure luck, meaning every cut depends on your timing and skill. With over 100,000 installs, it offers both online multiplayer action on different servers and offline play so you can enjoy matches anytime."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Skill-Based Cutting",
+        "text": "Pull, give line at the right moment, and deflect opponent strings using realistic physics where skill decides every victory."
+      },
+      {
+        "title": "Multiple Game Modes",
+        "text": "Jump into 1v1 duels to climb the rankings, play team elimination matches, or enjoy offline sessions against neighborhood opponents."
+      },
+      {
+        "title": "Online Servers",
+        "text": "Enter dedicated server rooms to fight real players across unique locations like the Neighborhood, Mountain, and Beach."
+      },
+      {
+        "title": "Kite Collection",
+        "text": "Earn PCoins through gameplay to purchase new kites from the vendor shop, equip reels, and complete weekly challenges."
+      },
+      {
+        "title": "Trimming Fallen Kites",
+        "text": "Successfully cut down a rival kite and race to trim it before other players grab it."
+      }
+    ],
+    "benefits": [
+      "Enjoy authentic kite fighting mechanics driven by physics.",
+      "Play anywhere with full support for offline single-player matches.",
+      "Compete against real players from around the world on online servers.",
+      "Customize your gear by collecting items and new kites from the shop.",
+      "Climb competitive divisions in ranked game modes."
+    ],
+    "useCases": [
+      {
+        "title": "Offline Neighborhood Play",
+        "text": "Practice your kite-cutting skills offline against neighborhood opponents when you do not have an internet connection."
+      },
+      {
+        "title": "Competitive Ranked Matches",
+        "text": "Test your abilities in 1v1 duels and elimination queues to move up the leaderboard divisions."
+      },
+      {
+        "title": "Casual Collection and Customization",
+        "text": "Earn PCoins by playing regularly to expand your personal inventory with new kites and reels."
+      }
+    ],
+    "pros": [
+      "Engaging physics-based cutting mechanics",
+      "Both online and offline gameplay options",
+      "Variety of maps including the Beach, Mountain, and Neighborhood",
+      "Rewarding progression with weekly challenges and passes"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes optional in-app purchases",
+      "Requires Android 8.0 or newer"
+    ],
+    "whatsNew": "The latest version brings a major update featuring a revamped profile system with statistics and inventories, new end-of-match win and loss animations, ranked point adjustments, and various fixes for mobile and tablet screens.",
+    "faqs": [
+      {
+        "q": "Is Manda Busca: Kite Fighting free to download?",
+        "a": "Yes, the game is free to download and play, though it does contain ads and in-app purchases."
+      },
+      {
+        "q": "Is this APK file safe to install?",
+        "a": "Yes, ApkNest provides original, unmodified application files for safe installation on your device."
+      },
+      {
+        "q": "Can I play the game without an internet connection?",
+        "a": "Yes, you can play offline against neighborhood characters whenever you want."
+      },
+      {
+        "q": "What Android version is required to run the game?",
+        "a": "The game requires Android 8.0 or higher to run properly."
+      },
+      {
+        "q": "How do ranked matches work?",
+        "a": "In 1v1 duels, the first player to secure 5 cuts wins the match and climbs the ranking."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.33",
+    "writtenAt": "2026-12-13T15:45:32.554Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-12T15:44:04.184Z"
+  "fetchedAt": "2026-12-13T14:34:51.595Z"
 }

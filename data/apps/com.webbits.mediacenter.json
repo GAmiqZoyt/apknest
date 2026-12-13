@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Media Center APK - Stream Your Own Home Library",
+    "metaDescription": "Media Center is an interface for Plex and Jellyfin servers. Manage your personal media collection seamlessly across all your Android devices.",
+    "intro": [
+      "Media Center acts as a dedicated player for your existing Plex or Jellyfin home media servers. It is designed for users who already store and manage their own digital library on their personal hardware and are looking for a smooth, reliable way to access those files.",
+      "What sets this app apart is its ability to combine media from multiple server sources into one unified, clean interface. It focuses on providing a fast and organized viewing experience that puts your own content front and center."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Server Support",
+        "text": "Easily connect to both Plex and Jellyfin servers simultaneously, allowing you to view your collection in one convenient place."
+      },
+      {
+        "title": "Personalized Profiles",
+        "text": "Every user in your home can have their own profile, ensuring personal watch history and saved lists remain separate."
+      },
+      {
+        "title": "Kids Mode",
+        "text": "Dedicated profiles for children allow administrators to restrict content so that only permitted titles are visible."
+      },
+      {
+        "title": "Cross-Device Sync",
+        "text": "Start a movie on your television and pick up exactly where you left off on your phone or tablet."
+      },
+      {
+        "title": "Easy Navigation",
+        "text": "The interface is optimized for quick control with D-pads on televisions and remains intuitive on touch-screen devices."
+      },
+      {
+        "title": "Subtitle Support",
+        "text": "Access online subtitles easily through the player to enhance your viewing experience."
+      }
+    ],
+    "benefits": [
+      "Aggregates your own media into one simple app.",
+      "Keeps your watch history organized by profile.",
+      "Provides a clean, distraction-free viewing interface.",
+      "Allows for secure access with optional PIN codes.",
+      "Works consistently across different screen sizes."
+    ],
+    "useCases": [
+      {
+        "title": "Unified Home Theater",
+        "text": "If you have movies on a Plex server and TV shows on a Jellyfin server, you can view them both within this single application."
+      },
+      {
+        "title": "On-the-go Viewing",
+        "text": "Use the app on your mobile device to continue watching your home library while traveling or away from your living room."
+      },
+      {
+        "title": "Family Media Management",
+        "text": "Set up individual profiles for every family member so that everyone can track their own progress through different series."
+      }
+    ],
+    "pros": [
+      "No ads or in-app purchases",
+      "Fast and smooth interface",
+      "Supports multiple server types",
+      "Easy to use for the whole family"
+    ],
+    "cons": [
+      "Requires an existing Plex or Jellyfin server",
+      "Does not provide any media content itself"
+    ],
+    "whatsNew": "The app now features an improved My List with editing and undo options, smoother navigation when mixing sources, and easier access to subtitles.",
+    "faqs": [
+      {
+        "q": "Is Media Center free to use?",
+        "a": "Yes, the app is free to install and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, Media Center is an original, unmodified application."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, it is designed to work seamlessly on both Android TV and Fire TV devices."
+      },
+      {
+        "q": "Does this app include movies or shows?",
+        "a": "No, it is strictly a player interface. You must provide your own Plex or Jellyfin server to access content."
+      },
+      {
+        "q": "Can I use it without a server?",
+        "a": "No, the app will not display any content unless it is connected to a configured Plex or Jellyfin server."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.2",
+    "writtenAt": "2026-12-13T17:02:28.876Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:57:03.226Z"

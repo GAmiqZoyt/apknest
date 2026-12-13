@@ -53,8 +53,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Uzum Sellers APK: Manage Your Business on the Go",
+    "metaDescription": "Download Uzum Sellers APK to manage your store, track sales, and communicate with customers directly from your Android device. Simple and secure.",
+    "intro": [
+      "Uzum Sellers is a dedicated business application designed for merchants selling on the Uzum Market platform. It serves as a portable version of your seller dashboard, allowing you to monitor your shop operations directly from your smartphone without needing a computer.",
+      "This application simplifies store management by centralizing essential tools into one interface. Whether you are checking financial reports, managing your inventory, or engaging with customer feedback, the app provides a smooth and efficient experience for business owners."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Financial Oversight",
+        "text": "Keep track of your current account balance and initiate withdrawals from your personal business account."
+      },
+      {
+        "title": "Transaction History",
+        "text": "Review detailed logs of your past payouts and withdrawals to maintain clear financial records."
+      },
+      {
+        "title": "Sales Monitoring",
+        "text": "View a comprehensive list of all your sales to keep an eye on your store's daily performance."
+      },
+      {
+        "title": "Customer Interaction",
+        "text": "Read customer reviews regarding your products and provide direct responses to maintain positive client relations."
+      },
+      {
+        "title": "Inventory Management",
+        "text": "Access and manage your full list of products currently listed on the marketplace."
+      },
+      {
+        "title": "Smart Search and Filters",
+        "text": "Easily find specific orders by ID or use advanced filters to sort through your store data and withdrawal history."
+      }
+    ],
+    "benefits": [
+      "Manage your store anytime and anywhere.",
+      "Quickly respond to customer reviews to improve satisfaction.",
+      "Keep full control over your financial data and withdrawals.",
+      "Find specific orders instantly with built-in search tools.",
+      "Intuitive interface designed for business efficiency."
+    ],
+    "useCases": [
+      {
+        "title": "Responding to Feedback",
+        "text": "Quickly reply to a customer review while on the go to address their concerns immediately."
+      },
+      {
+        "title": "Financial Tracking",
+        "text": "Check your daily balance or verify if a withdrawal has been successfully processed."
+      },
+      {
+        "title": "Order Management",
+        "text": "Locate specific FBS or DBS orders using transaction IDs provided by customers."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use",
+      "Clean, advertisement-free interface",
+      "Direct feedback channel to the developers",
+      "Essential for mobile business management"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Exclusive to Uzum Market partners"
+    ],
+    "whatsNew": "The latest version adds a direct feedback channel for users, improved search and filters for orders and advertising links, and new store-specific withdrawal history filters.",
+    "faqs": [
+      {
+        "q": "Is Uzum Sellers free to use?",
+        "a": "Yes, this app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is it safe to download this APK?",
+        "a": "Yes, this is an official application for merchants on the Uzum Market platform."
+      },
+      {
+        "q": "Does this app have ads?",
+        "a": "No, the application is entirely free of advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 8.0 or a newer version installed on your device to use this app."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for smartphones and tablets; it is not designed for Android TV interfaces."
+      },
+      {
+        "q": "Who is this app for?",
+        "a": "This application is intended strictly for authorized partners and sellers registered on Uzum Market."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.41.0",
+    "writtenAt": "2026-12-13T16:22:46.863Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:44.690Z"

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/kKXai2Congg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 27860,
+  "ratings": 28009,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.6.2",
+  "version": "2.6.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 9, 2020",
-  "updated": "2026-12-11",
-  "recentChanges": "• FIXES: The public room list shows how many players are really in each room.",
+  "updated": "2026-12-12",
+  "recentChanges": "• FIXES: Rooms stay with their host after a trip to another app or a lost connection.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.JamesWest.NoomiClone&hl=en&gl=us",
   "privacyPolicy": "https://noomiclone.dev/privacy/",
   "versionHistory": [
+    {
+      "version": "2.6.3",
+      "date": "2026-12-12",
+      "changes": "• FIXES: Rooms stay with their host after a trip to another app or a lost connection."
+    },
     {
       "version": "2.6.2",
       "date": "2026-12-11",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/noomiclone/com.JamesWest.NoomiClone",
+    "checkedAt": "2026-12-13T14:41:41.479Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "NoomiClone APK - Download Original Android App",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-12T15:53:25.302Z"
+  "fetchedAt": "2026-12-13T14:41:41.135Z"
 }

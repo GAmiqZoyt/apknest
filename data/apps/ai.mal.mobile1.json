@@ -48,9 +48,103 @@
     "checkedAt": "2026-12-11T16:35:07.946Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Mal APK: Manage Finances and Send Money Internationally",
+    "metaDescription": "Download Mal to manage your finances with AI assistance. Send money abroad and track your budget using this straightforward banking app.",
+    "intro": [
+      "Mal is a digital-first financial application designed to simplify how you manage your money. It is perfect for anyone looking for a modern, straightforward way to handle daily banking tasks, hold USD, and organize their personal budget through an intuitive AI assistant.",
+      "What sets Mal apart is its focus on integrating AI directly into the foundation of the banking experience. By following Islamic values, the app provides a unique, user-friendly approach to financial management that helps you track spending and savings goals without needing complex financial knowledge."
+    ],
+    "keyFeatures": [
+      {
+        "title": "AI Financial Assistant",
+        "text": "Ask the built-in assistant questions about your spending patterns or financial goals to get personalized insights."
+      },
+      {
+        "title": "International Transfers",
+        "text": "Easily send money abroad using the app’s streamlined interface, removing the need for traditional paperwork."
+      },
+      {
+        "title": "Budget Tracking",
+        "text": "Get a clear view of your monthly salary and expenses to understand where your money is going."
+      },
+      {
+        "title": "Financial Planning",
+        "text": "Set aside funds for specific personal goals or religious obligations like Hajj or Umrah."
+      },
+      {
+        "title": "Zakat Calculation",
+        "text": "Use the built-in tools to calculate your Zakat accurately based on your financial standing."
+      },
+      {
+        "title": "Digital Banking",
+        "text": "Manage all your financial activities from your phone without needing to visit a physical bank branch."
+      }
+    ],
+    "benefits": [
+      "Manage your money without needing a finance degree.",
+      "Save time with fully digital banking processes.",
+      "Gain better clarity on your spending habits.",
+      "Easily calculate Zakat obligations.",
+      "Access your banking services on the go."
+    ],
+    "useCases": [
+      {
+        "title": "Overseas Remittances",
+        "text": "Quickly send funds to family or business partners in other countries."
+      },
+      {
+        "title": "Expense Monitoring",
+        "text": "Use the AI insights to check if you are overspending on daily or monthly categories."
+      },
+      {
+        "title": "Religious Savings",
+        "text": "Create dedicated plans for specific religious journeys or charitable duties."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs.",
+      "Zero advertisements inside the app.",
+      "User-friendly AI interface simplifies finance.",
+      "Focuses on transparency and ethical values."
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher.",
+      "New platform currently building its user base."
+    ],
+    "whatsNew": "This update includes various bug fixes and general improvements to ensure a smoother banking experience.",
+    "faqs": [
+      {
+        "q": "Is Mal free to use?",
+        "a": "Yes, the app is free to download and use without in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, Mal does not show any advertisements."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Mal is built as a digital banking platform designed for secure and transparent personal finance management."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or later."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "The app is optimized for mobile devices and is not officially supported on Android TV."
+      },
+      {
+        "q": "Can I use this on Huawei phones?",
+        "a": "The app will run on Huawei devices that support Google Play Services and meet the minimum Android 8.0 requirement."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.65",
+    "writtenAt": "2026-12-13T16:41:15.467Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-12T15:45:59.551Z"
+  "fetchedAt": "2026-12-13T14:36:44.653Z"
 }

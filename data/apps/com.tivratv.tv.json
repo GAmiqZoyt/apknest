@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "TIVRA IPTV Player & Sports Hub APK | Download for Android",
+    "metaDescription": "Download TIVRA IPTV Player & Sports Hub for your Android TV or mobile device. Organize your M3U playlists, track sports, and manage recordings easily.",
+    "intro": [
+      "TIVRA IPTV Player & Sports Hub is a versatile video playback application designed for Android TV, Google TV, Fire TV, and mobile devices. It acts as a central hub where users can connect their own IPTV subscriptions via M3U playlists, Xtream Codes, or Stalker portals to enjoy a unified viewing experience.",
+      "The application distinguishes itself by offering a remote-friendly interface that prioritizes fast channel loading, organized EPG grids, and deep integration with sports tracking. With features like Multi-View, DVR recording capabilities, and a web-based dashboard for easy setup, it is built to manage large libraries and multiple streams efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Universal Playback",
+        "text": "Supports M3U playlists, Xtream Codes, and Stalker portals to display your existing IPTV content."
+      },
+      {
+        "title": "Advanced Sports Hub",
+        "text": "Get live scores and schedules for 42 leagues, including cricket, rugby, and major soccer leagues, with game matching to your specific provider."
+      },
+      {
+        "title": "Multi-View Support",
+        "text": "Watch up to four different channels or live games simultaneously on a single screen."
+      },
+      {
+        "title": "Flexible Recording",
+        "text": "Utilize DVR functionality to record live TV directly to a USB drive or NAS for later viewing."
+      },
+      {
+        "title": "Personalized Profiles",
+        "text": "Create individual profiles with unique favorites, history, layout settings, and hidden channel preferences."
+      },
+      {
+        "title": "Web Dashboard Management",
+        "text": "Sync your TV experience by managing providers, categories, and favorites from a web browser instead of using a remote."
+      }
+    ],
+    "benefits": [
+      "Fast and stable channel switching across devices.",
+      "Integrated EPG guide helps you track current and upcoming programs.",
+      "Full compatibility with Jellyfin and Emby servers.",
+      "Built-in parental controls to secure your library.",
+      "Automatic overnight EPG refreshes."
+    ],
+    "useCases": [
+      {
+        "title": "Sports Enthusiasts",
+        "text": "Use the Multi-View feature to keep track of multiple live games, cricket matches, or rugby tournaments at once."
+      },
+      {
+        "title": "Family Households",
+        "text": "Assign custom profiles to each family member, ensuring personalized watch lists and separate histories."
+      },
+      {
+        "title": "Media Server Users",
+        "text": "Connect your existing Jellyfin or Emby libraries alongside live TV channels for a complete entertainment library."
+      }
+    ],
+    "pros": [
+      "Clean, intuitive interface designed specifically for TV remotes",
+      "Comprehensive web dashboard simplifies setup without remote typing",
+      "Excellent sports tracking integration with real-time updates",
+      "Reliable support for external NAS and USB storage for recordings"
+    ],
+    "cons": [
+      "Requires users to provide their own IPTV subscription content",
+      "Advanced features require a paid plan after the initial trial",
+      "Not intended for users who do not have an existing IPTV service"
+    ],
+    "whatsNew": "The Sports Hub now includes more cricket and rugby content, improved game previews in the guide, and faster performance for high-quality movies.",
+    "faqs": [
+      {
+        "q": "Is TIVRA IPTV Player free to use?",
+        "a": "The app offers a 7-day free trial. After that, users can choose from various paid plans to continue using the service."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, TIVRA is a standard media player application available for Android devices."
+      },
+      {
+        "q": "Does this app provide TV channels?",
+        "a": "No, TIVRA is strictly a player. It does not host or provide any channels or content; you must provide your own IPTV subscription."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "Yes, the app is specifically optimized for Android TV, Google TV, and Fire TV, as well as phones and tablets."
+      },
+      {
+        "q": "Does the app support DVR recording?",
+        "a": "Yes, you can record live TV if you have a connected USB drive or an accessible NAS over SMB."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.4.5",
+    "writtenAt": "2026-12-13T16:57:19.829Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:48:01.506Z"

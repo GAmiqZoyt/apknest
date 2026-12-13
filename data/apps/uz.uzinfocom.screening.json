@@ -44,8 +44,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Sog'lom ayol APK - Download Official App",
+    "metaDescription": "Manage your health screenings with Sog'lom ayol. View test results and doctor reports directly on your Android device.",
+    "intro": [
+      "Sog'lom ayol is a medical application developed by UZINFOCOM to help women in Uzbekistan keep track of their health screenings. As part of the national health initiative, this app connects users directly to their diagnostic data for breast and cervical cancer screening programs.",
+      "This platform simplifies communication between the healthcare system and patients by removing the need to visit a clinic just to retrieve paperwork. It provides a centralized digital space to view clinical findings, receive updates, and stay informed about upcoming health check-ups."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Centralized Test Results",
+        "text": "Access your cervical and breast cancer screening results directly through your mobile device."
+      },
+      {
+        "title": "Doctor Reports",
+        "text": "View official medical assessments and physician reports without needing physical copies."
+      },
+      {
+        "title": "Examination Scheduling",
+        "text": "Keep track of your upcoming medical examinations and screening appointments."
+      },
+      {
+        "title": "Status Notifications",
+        "text": "Get notified on your phone as soon as your medical test results are ready to be viewed."
+      },
+      {
+        "title": "Feedback System",
+        "text": "Provide your personal feedback regarding your recent clinic visits directly within the app."
+      }
+    ],
+    "benefits": [
+      "Avoid unnecessary trips to the clinic for test results.",
+      "Stay organized with a digital history of your screening reports.",
+      "Receive timely mobile updates about your health screenings.",
+      "Support for national healthcare screening standards."
+    ],
+    "useCases": [
+      {
+        "title": "Reviewing Results",
+        "text": "Check your latest breast or cervical cancer screening results from the convenience of your home."
+      },
+      {
+        "title": "Managing Appointments",
+        "text": "Check the app to confirm when your next scheduled medical examination is due."
+      },
+      {
+        "title": "Sharing Feedback",
+        "text": "Use the built-in feedback tool to inform authorities about the quality of care received at your clinic."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs.",
+      "No advertisements or distracting content.",
+      "Direct integration with national health programs.",
+      "Simplifies personal medical record keeping."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Functionality is limited to specific national screening programs."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Sog'lom ayol app free to download?",
+        "a": "Yes, this application is completely free and does not contain in-app purchases."
+      },
+      {
+        "q": "Is it safe to use this app?",
+        "a": "Yes, it is an official app developed by UZINFOCOM as part of the Ministry of Health of the Republic of Uzbekistan program."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app is free of advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or higher to install this application."
+      },
+      {
+        "q": "Does this work on Android TV or Huawei devices?",
+        "a": "The app is designed for mobile phones; functionality on Android TV is not guaranteed. Huawei users can use it as long as the device meets the Android 7.0 requirement."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.0",
+    "writtenAt": "2026-12-13T17:05:52.211Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:38.767Z"

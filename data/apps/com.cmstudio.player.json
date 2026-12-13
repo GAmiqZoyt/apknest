@@ -1,0 +1,149 @@
+{
+  "appId": "com.cmstudio.player",
+  "slug": "mpvx-4k-video-media-player",
+  "title": "MPVX: 4K Video & Media Player",
+  "summary": "4K HDR MKV player with libmpv &amp; Media3: AI subtitles, NAS, Torrent, Vault &amp; TV",
+  "description": "MPVX: 4K Video & Media Player combines Media3 ExoPlayer and native libmpv into an ultra-smooth, ad-free HDR video player, MKV player, network streamer, and hi-res music studio for Android phones, tablets, and Android TV.\n\nDUAL-ENGINE 4K UHD & HDR PLAYBACK\n- Dual Video Core: Auto-routing and live switching between AndroidX Media3 ExoPlayer (hardware HDR10, HDR10+, Dolby Vision SurfaceFlinger passthrough, AV1 dav1d, HEVC H.265, VP9, and cached HTTP streaming) and native libmpv (gpu-next, Vulkan, OpenGL ES, 10-bit tone mapping, Anime4K shaders, and validated mpv.conf).\n- Universal Format Support: Play MKV, MP4, MOV, AVI, WebM, FLV, TS, M2TS, FLAC, ALAC, Opus, and hi-res audio effortlessly.\n- Precision Controls: Customizable drag-and-drop Glass & Classic HUD, 9 seekbar styles, gesture brightness/volume/scrubbing, Picture-in-Picture (PiP), A-B loop repeat, frame-by-frame stepping, 0.25x-4.0x speed, zoom/pan, chapters, and Cast/TV handoff.\n\nAI SUBTITLES, WORD LOOKUP & BATCH TRANSLATOR\n- Full Subtitle Stack: Crisp ASS/SSA (libass), SRT, WebVTT, TTML, SAMI, embedded PGS bitmap support, dual simultaneous subtitles, delay sync, and online subtitle lookup.\n- Subtitle Dictionary & Flashcards: Tap any word in a subtitle cue while watching to inspect its meaning and build personal vocabulary flashcards.\n- Live & Batch Subtitle Translation: Translate cues in real time or batch-translate full SRT and VTT subtitle files into your preferred language.\n\nTORRENT STREAMING, NAS, JELLYFIN & WATCH PARTY\n- Magnet & Torrent Video Playback: Stream sequential video directly from user-provided magnet links and .torrent files without waiting for complete downloads.\n- Network & Self-Hosted Media Servers: Browse and stream securely from SMB v2/v3, FTP, SFTP, WebDAV, HTTP directories, Jellyfin, Emby, Navidrome (Subsonic), Audiobookshelf, and M3U/IPTV playlists with Android Keystore encrypted credentials.\n- Syncplay Watch Party: Watch videos in sync with friends using live room chat, floating chat toast, quick party reactions, scannable QR codes, and mpvx://syncplay invite links.\n\nMUSIC STUDIO, CROSSFADE, DRIVE MODE & AUDIOBOOKS\n- Hi-Res Audio Player: Browse songs, albums, artists, playlists, and folders with smooth 0-8s track crossfade, 10-band equalizer, bass boost, loudness enhancer, pitch shift, visualizer, synced LRC lyrics, and fade-out sleep timer.\n- Distraction-Free Drive Mode: High-contrast oversized playback buttons for safe, effortless control in the car.\n- Audiobookshelf Extras: Remember playback speed per book (0.75x-3.0x) and save timestamped bookmarks.\n\nPRIVATE VAULT, DECOY PIN & ENCRYPTED CLOUD BACKUP\n- Stealth Security: Protect personal videos with a PIN/biometric Private Vault plus an optional Decoy Vault PIN for extra privacy.\n- Per-Folder Playback Profiles & Analytics: Auto-apply custom speed, decoder priority, HDR preset, and auto-translate per folder, and inspect Watch Insights & Library Health.\n- Encrypted Cloud & WebDAV Sync: Export and restore settings safely with AES-256-GCM passphrase (.mpvxbackup) files or sync directly via WebDAV.\n- Built for Speed & Comfort: 43 Material 3 themes (Dynamic Material You & AMOLED Black), search across 135+ settings, and 18 languages with zero ads and zero tracking.\n\nIMPORTANT NOTE: MPVX Player is strictly an offline and network media player tool that plays your own local media files, user-configured servers, and user-provided links. It does not host, provide, or bundle any third-party video or audio content.",
+  "developer": "Creative Mind Studios",
+  "developerWebsite": "",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaIyUYWHVXxShDYx3o2HoM1IsEJAPhExgddcPVCYwiPiAR07PfdONcrI4aYu0ZntUei-DnqPpDevgRe3txmDwBQJEQjO5c",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZ53671a5k0uhK0uGkAN7yla17U1_BmVkA6Oz7F9gg6hpFKZuW-ooohQKLx6ViWKOuFFyJbLipb2u8As-7mBKrAe6Z9cQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/9F60iSAjlfcV7XRLVJA2wXYzXeMGueNlqmL1j4us211F17BNpRrr_4Ajad3gG2AAhP9_BXe8jqWgW5CJpyc6",
+    "https://play-lh.googleusercontent.com/IOY6mrnPq6_sbAMptwEtG7DWnskR3XLbKHJ5m6QN6fsDy01GIvnz2tfPA-oid7YZdMx7l_z6gGWqH5ozaeyU2g",
+    "https://play-lh.googleusercontent.com/RuWR9xgfOADvO0GNUJCaP9N-DkgxWn-zYnotjduL7UQQ1dgosuUyOcQNlnlk7hHhYlGfwTc4QU8-vSsC5KdQCw",
+    "https://play-lh.googleusercontent.com/KMxP2JHz7X-fHUosWTozsWoXUHqad32IFRsDlQK6PaZ-DWCRYmvxr1FIOA_R2f9XvqdKcA-dEoYl8fN-wsHhKLo",
+    "https://play-lh.googleusercontent.com/VugKXdsMqi6wgFnYDPZ_qwl6U7x_FYKiVzK1_aiDvubtuA8nheerusfpkpDYRe12jpPJMIVqW9ao_Ry7P1dS",
+    "https://play-lh.googleusercontent.com/4jEUJNkkOzoR0fqW85_tmVmgW1aeqBCeakcLOEKwTwNpMkMx0JHP-DnXD0L9Mn9S40h5qX8_srgqeep_6Omgpw",
+    "https://play-lh.googleusercontent.com/zkGrWMejE7oRhF3GqA_4sHuI1SOydOowN-8lv6U_a6kfEJc5uh1c3UDx87KH45OQcybYylSQnvYSwwSUYSPpow",
+    "https://play-lh.googleusercontent.com/DUaZDbWAb8VJmQmTNBZXs7VPaBTWHaN0O06aDZyZ5iH__jHHhoa73JSRygqc5Bqf0iOY72yJE2OrVGRfeX_SWH4"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.0.1",
+  "androidVersion": "7.1",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 28, 2026",
+  "updated": "2026-11-29",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.cmstudio.player&hl=en&gl=us",
+  "privacyPolicy": "https://creativemindstudios7.blogspot.com/2026/02/privacy-policy.html",
+  "versionHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-11-29",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mpvx-4k-video-media-player/com.cmstudio.player",
+    "checkedAt": "2026-12-13T14:30:01.695Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "MPVX: 4K Video & Media Player APK Download",
+    "metaDescription": "Download MPVX for Android. A powerful, ad-free media player supporting 4K HDR, network streaming, torrents, and high-resolution audio.",
+    "intro": [
+      "MPVX is a versatile media player designed for Android users who want a high-quality experience for both video and audio. Whether you are playing files stored on your device, streaming from a network, or listening to music, this app provides a robust set of tools for your media library.",
+      "The app distinguishes itself by combining two different playback engines to handle a wide range of formats smoothly. It is built to be a comprehensive media center for your phone, tablet, or Android TV, focusing on performance and user customization without any advertisements or tracking."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dual-Engine Playback",
+        "text": "The app utilizes both Media3 ExoPlayer and libmpv engines to ensure high-quality playback for 4K, HDR, and various high-resolution formats."
+      },
+      {
+        "title": "Network and Torrent Support",
+        "text": "Stream content directly from network servers like Jellyfin or Emby, and start watching videos from torrents or magnet links before the full download is finished."
+      },
+      {
+        "title": "Advanced Subtitle Tools",
+        "text": "Enjoy extensive subtitle support including real-time translation, delay syncing, and a built-in dictionary to look up words while you watch."
+      },
+      {
+        "title": "Private Vault",
+        "text": "Keep your private media secure with a PIN or biometric lock, including an option for a decoy pin to maintain your privacy."
+      },
+      {
+        "title": "Hi-Res Audio and Features",
+        "text": "Includes a dedicated music studio with crossfade, an equalizer, and support for audiobooks with bookmarking and speed controls."
+      },
+      {
+        "title": "Watch Party",
+        "text": "Synchronize your video playback with friends using the integrated room chat and invite links."
+      }
+    ],
+    "benefits": [
+      "Completely ad-free and tracking-free experience.",
+      "Supports a vast array of video and audio file formats.",
+      "Flexible playback speeds and frame-by-frame controls.",
+      "Customizable interface with various Material 3 themes.",
+      "Secure local and cloud-based settings backup."
+    ],
+    "useCases": [
+      {
+        "title": "Home Theater Experience",
+        "text": "Connect to your personal media servers to watch your 4K movie collection on your Android TV."
+      },
+      {
+        "title": "Language Learning",
+        "text": "Use the subtitle dictionary and translation features to help understand foreign language films while you view them."
+      },
+      {
+        "title": "Distraction-Free Commutes",
+        "text": "Use the specialized drive mode to easily control your music or audiobooks while you are behind the wheel."
+      }
+    ],
+    "pros": [
+      "Zero ads or in-app purchases.",
+      "Advanced technical controls for power users.",
+      "Supports modern Android TV and tablets.",
+      "Includes privacy features like a protected vault."
+    ],
+    "cons": [
+      "The large number of settings may be overwhelming for basic users.",
+      "Requires Android 7.1 or higher."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is MPVX completely free to use?",
+        "a": "Yes, the app is free and contains no advertisements or in-app purchases."
+      },
+      {
+        "q": "Is the app safe to install?",
+        "a": "MPVX is a standard media player tool that respects user privacy and does not contain tracking."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, the app is optimized for use on Android phones, tablets, and Android TV devices."
+      },
+      {
+        "q": "Does the app provide movies or content?",
+        "a": "No, this is strictly a media player. It only plays files, servers, or links that you provide yourself."
+      },
+      {
+        "q": "Can I use this to listen to audiobooks?",
+        "a": "Yes, it includes features specifically for audiobooks, such as saved playback speeds and bookmarks."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.1",
+    "writtenAt": "2026-12-13T17:03:26.312Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:30:01.274Z"
+}

@@ -46,8 +46,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Apk Qo'riqchi APK - Free Security Tool for Android",
+    "metaDescription": "Download original Apk Qo'riqchi to analyze device security, scan APK files, and monitor app installations safely without data collection.",
+    "intro": [
+      "Apk Qo'riqchi is a practical utility developed by the Ministry of Internal Affairs of the Republic of Uzbekistan to help users manage the security of their Android devices. Designed for anyone wanting better oversight of their phone, the application provides clear control over installed programs and files on your device.",
+      "What makes this tool stand out is its commitment to privacy, processing all data locally on your device without collecting or selling your personal information. It offers real-time protection by checking installation packages, sources, and permissions while keeping your personal photos and documents completely confidential."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Installed Apps Overview",
+        "text": "View a complete overview of the applications currently installed on your device along with their installation sources."
+      },
+      {
+        "title": "Risk and Permission Analysis",
+        "text": "Analyze potentially risky permissions and specific risk signals to understand what your apps can access."
+      },
+      {
+        "title": "APK File Scanning",
+        "text": "Scan and remove APK files stored in your device's memory, including downloads and messenger directories."
+      },
+      {
+        "title": "Installation Blocker",
+        "text": "Utilize an optional accessibility feature to automatically prompt cancellation on system installation screens to prevent unwanted setups."
+      },
+      {
+        "title": "Security Notifications",
+        "text": "Receive timely notifications about important security events detected on your device."
+      },
+      {
+        "title": "Local Processing",
+        "text": "All threat analysis and data processing happen directly on your hardware to ensure your privacy."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no advertisements or in-app purchases.",
+      "Protects privacy by keeping all data processing local to your device.",
+      "Scans downloaded files and messenger directories before you install new software.",
+      "Gives you transparent control over system installations and permissions.",
+      "Helps you easily spot and remove unwanted APK files taking up storage."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Downloaded Files",
+        "text": "Scan files in your downloads folder or messaging apps to inspect installation packages before running them."
+      },
+      {
+        "title": "Reviewing App Permissions",
+        "text": "Examine the permissions granted to your currently installed programs to identify any unusual or high-risk access requests."
+      },
+      {
+        "title": "Blocking Unwanted Installations",
+        "text": "Enable the installation blocker to automatically prompt a cancellation when a system installation screen unexpectedly opens."
+      }
+    ],
+    "pros": [
+      "Completely free with no ads",
+      "No in-app purchases required",
+      "Performs security analysis locally without data collection",
+      "Clear control over installed software and permissions"
+    ],
+    "cons": [
+      "Requires broad file access permission to function as a threat scanner",
+      "Accessibility service feature must be manually configured for the installation blocker",
+      "Final decision on software installation always rests entirely with the user"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Apk Qo'riqchi free to download and use?",
+        "a": "Yes, the application is entirely free and contains no advertisements or in-app purchases."
+      },
+      {
+        "q": "Is this security app safe to use?",
+        "a": "Yes, it is developed by the Ministry of Internal Affairs of the Republic of Uzbekistan and processes your data locally on your device without collecting your personal information."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Does the app collect my personal photos and documents?",
+        "a": "No, personal files remain completely confidential. The app only analyzes installation packages and APK files."
+      },
+      {
+        "q": "Do I have to use the installation blocker feature?",
+        "a": "No, the accessibility service feature is disabled by default and you can choose whether or not to enable it."
+      },
+      {
+        "q": "Does the app automatically remove dangerous files for me?",
+        "a": "The tool scans and helps you remove APK files, but the final decision to install or uninstall software always remains with you."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2.15",
+    "writtenAt": "2026-12-13T15:08:39.926Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:53:53.618Z"

@@ -51,8 +51,104 @@
     "checkedAt": "2026-12-11T16:26:57.992Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Googly Player: Video & Music APK Download",
+    "metaDescription": "Download Googly Player for Android. A versatile media player to manage your videos, music, and photos all in one secure, offline-friendly app.",
+    "intro": [
+      "Googly Player is a comprehensive multimedia application designed for Android users who want a single hub for their videos, music, and photo collections. It serves as a personal media manager that keeps your files stored directly on your device, ensuring privacy and quick access to your favorite content.",
+      "What sets this app apart is its versatility in handling various file types without needing separate tools. Whether you are looking to watch movies, listen to high-quality audio, or touch up your snapshots, this app provides a clean and unified experience that supports nearly 50 different languages."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Versatile Video Playback",
+        "text": "The player supports a wide range of popular formats like MP4, MKV, AVI, and more, allowing for gestures to control brightness, volume, and playback speed."
+      },
+      {
+        "title": "Music Management",
+        "text": "Organize your audio library by artist or album and enjoy features like a built-in equalizer, bass boost, and a sleep timer."
+      },
+      {
+        "title": "Integrated Photo Editor",
+        "text": "Easily crop, rotate, or apply filters and text to your photos, with the app automatically saving your edits as new copies."
+      },
+      {
+        "title": "Subtitle Support",
+        "text": "Enhance your viewing experience by adding your own external .srt subtitle files to any video."
+      },
+      {
+        "title": "Smart Photo Mapping",
+        "text": "View your captured memories on an interactive map and enjoy a structured gallery organized by date and album."
+      },
+      {
+        "title": "Background and PiP Playback",
+        "text": "Keep your music playing while your screen is off or use picture-in-picture mode to watch videos while using other apps."
+      }
+    ],
+    "benefits": [
+      "Manage all your media files in one simple application.",
+      "Edit your photos without losing your original images.",
+      "Listen to your music library with customizable sound settings.",
+      "Watch videos with convenient gesture controls.",
+      "Access your media in your preferred language."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Daily Media",
+        "text": "Use it as your primary media hub to organize your entire collection of music albums and downloaded movies."
+      },
+      {
+        "title": "On-the-Go Editing",
+        "text": "Quickly apply filters or add stickers to photos taken during your travels before sharing them with friends."
+      },
+      {
+        "title": "Background Audio",
+        "text": "Listen to your curated playlists while working or commuting with the screen turned off to save battery."
+      }
+    ],
+    "pros": [
+      "Supports a broad range of video formats.",
+      "Integrated tools for videos, music, and images.",
+      "Multilingual support with 49 available languages.",
+      "Simple, non-intrusive interface.",
+      "Safe storage as all files remain local on your device."
+    ],
+    "cons": [
+      "Does not include cloud storage sync features.",
+      "Requires Android 6.0 or newer to function.",
+      "Photo organization relies heavily on metadata location tags."
+    ],
+    "whatsNew": "The latest version improves stability by fixing freezing issues and crashes, while also updating the photo map view to open as a complete album.",
+    "faqs": [
+      {
+        "q": "Is Googly Player free to use?",
+        "a": "Yes, this app is free to download and use for all your media needs."
+      },
+      {
+        "q": "Is the app safe to install?",
+        "a": "Yes, it is a secure application that keeps your files stored locally on your device."
+      },
+      {
+        "q": "Can I edit photos without losing the originals?",
+        "a": "Yes, the editor creates a copy of your photo when you save changes, leaving your original file untouched."
+      },
+      {
+        "q": "Does this app work offline?",
+        "a": "Absolutely, the app is designed to play your local media files without needing an internet connection."
+      },
+      {
+        "q": "How many languages are supported?",
+        "a": "The app currently supports 49 languages, including various regional languages like Hindi, Marathi, and Tamil."
+      },
+      {
+        "q": "Are there in-app purchases?",
+        "a": "No, the app does not contain any in-app purchases."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "0.0.12",
+    "writtenAt": "2026-12-13T16:26:40.400Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:26:57.714Z"

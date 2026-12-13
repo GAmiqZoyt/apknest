@@ -1,0 +1,151 @@
+{
+  "appId": "com.lonelycatgames.Xplore",
+  "slug": "x-plore-file-manager",
+  "title": "X-plore File Manager",
+  "summary": "X-plore is dual-pane file manager with tree view, LAN/Root/Clouds and more.",
+  "description": "Application manual: www.lonelycatgames.com/docs/xplore\n\nHighlights:\n\n● Dual-pane tree view\n● Root, FTP, SMB, Git, Sqlite, Zip, Rar, 7zip, DLNA/UPnP explorer\n● Disk Map - see which files consume most space on your disk - http://bit.ly/xp-disk-map\n● Cloud storage access: Google Drive, OneDrive, Dropbox, Box, Webdav and others\n● SSH File Transfer (SFTP) and SSH Shell - http://bit.ly/xp-sftp ***\n● Music player ***\n● App manager\n● USB OTG\n● PDF viewer\n● WiFi file sharing *** - http://bit.ly/xp-wifi-share\n● Manage files from a PC web browser *** - http://bit.ly/xp-wifi-web\n● Favorite folders\n● Built-in viewers for images, audio, text\n● Video player with subtitles ***\n● Batch rename\n● Hex viewer\n● Fast Image viewer with zoom and slide to previous/next images\n● Thumbnails for images and video as well as for various file types (depending on associated application)\n● Multi-selection - always available, yet not disturbing\n● View APK files as ZIP\n● Share - send files by Bluetooth, email, or whatever the device supports, from any location\n● Configurable buttons and key shortcuts\n● Seamless work with Zip (as if it was normal folder)\n● Vault for encrypting sensitive files - http://bit.ly/xp-vault *** \n\n*** marked features are paid - they require donation\n\nX-plore allows you to see inside of your Android device. And also outside.\n\nThis is a dual-pane explorer, there are two folders shown at same time, and common operation such as copying files are done from one pane to another.\nAnd X-plore shows folder hierarchy in a tree view for clear orientation and fast switching to other location.\n\nYou may explore internals of the device, and if you're power user and have your device rooted, you can make changes to system data - backup files, remove unwanted applications, etc.\n\nIf you're standard user, you may choose to hide internal memory from view and be sure not to mess with system.\nYou can comfortably see contents of mass memories on your device, or possibly attached USB memory stick.\n\nSimple app manager allows to see, run, copy, share, uninstall and further explore installed applications.\n\nWiFi file sharing\nAccess files on your Android device from other Android devices over WiFi.\n\nAccess from a PC web browser\nManage files on your Android device from your PC.\n\nAccess to FTP and FTPS (secure FTP) servers is supported.\nMultiple servers may be configured.\n\nX-plore can display shared folders on other computers in LAN.\n\nX-plore can access various web storage \"Cloud\" servers, and access their files.\nYou need to have account in supported web service, then you can access your files stored online through X-plore.\n\nSupported is also SSH File Transfer (SFTP) and Terminal shell emulator.\n\nX-plore contains music player that can play music tracks from any available location.\n\nWith Vault function, you can encrypt sensitive files, even by your fingerprint.\n\nMain operations are related to managing files and folders - viewing, copying, moving, deleting, compressing to Zip, extracting, renaming, sharing, and more.\n\nSQLite database viewer\nX-plore can show SQLite database files (those with .db extension) as expandable list of tables, each table containing list of rows and columns with database entries.\n\nMain interaction is done by touch screen, clicking on folders or files to open files, or long-click to open context menu which contains options which can be done on particular clicked item, or multiple selected items.\nMulti-selection allows to do operation on more files at once.\n\nOpening file may mean to use one of built-in viewer for most popular file types: images, audio, video and text.\nOr you may configure X-plore to use system application for opening files, in which case system-predefined application that can open particular file is launched.\n\nArchives (currently supported are Zip, Rar and 7zip) are displayed as other folders.",
+  "developer": "Lonely Cat Games",
+  "developerWebsite": "https://www.lonelycatgames.com",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/ANtuOsdWIW2Z58FWqGfpt9u6Tau7HUox1gVDbtfX2-1pu1MpAyuGszSUq5KqY0iZqQi2GxOcAVdoD0ltW2bSow",
+  "headerImage": "https://play-lh.googleusercontent.com/yUShoGoiy9tt8fyl_hYVNeyYsLEgLdnGfYtvmcLVcbNXHZAoq9AujGsxv9290Emucyyr6Q-I1Zi6Wm6nbAon_Ao",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/FcUWhFM2HyeYSd7eupWyJ5R2AZegJygq1LkMlhZNg_eBhP5xWZcKbpgryxk8kvnhVaFmDOTZnAhlLM12fV0D",
+    "https://play-lh.googleusercontent.com/i2zCA6uhw83UpNt0_bpZw52SFyXhUzZS1Z7_ZDVHyW6doKu3ouC4LIU_Shx2pw5Wy9KSPo-mk3hdnHDOcEHvdg",
+    "https://play-lh.googleusercontent.com/gaKTOAeeCKbUUzJZ9sN0CaOH8DIEM5XJQjwFJCnYXODOfLDuSQmbIRRN_Hzu7InIg2FSXTZaxU4CmbDC7VmBOQ",
+    "https://play-lh.googleusercontent.com/IZ2ynBlbNLu-EhUWhCi90fBjoRg0LqTzhpYXST_IwmQx8tUCdmjd_JnMzsnp2zvU_QmfuBOEMiYg8Me2pdhP",
+    "https://play-lh.googleusercontent.com/V5VYVAk2skppuAFv2438XA45T3rZM8VBXJroSvXLOS3AelsfCf3bUUvykK111DUqwdVoWfYGmlOAkWC9EGmi5w",
+    "https://play-lh.googleusercontent.com/JPPBrGcewcOF_3vbpt22KWYlj0I9unfrmQtMrqhLuJUO30QwhVTmtZ0U6wwkglFVAbCFhAC7F7UPL-5X6H1b",
+    "https://play-lh.googleusercontent.com/IYPYwwmX94Mu5smGMUn9ZGRDay0wWlTHxTLIbGbBMeWfIIfJYIM9rWhVQ5tPCqi0tyCMGZqU95g5jXDrjnFt",
+    "https://play-lh.googleusercontent.com/wIfIos3bSGz83OMi83DVjBjZhFRXz4Vcdt9OMzcmQ49Xkb97MMMZKRCgXx8MFEjX1w4Vwcuf_3F2uOmIiMNS6g"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 256668,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "4.55.02",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jul 21, 2010",
+  "updated": "2026-12-10",
+  "recentChanges": "• New menu: create a folder, text file, photo, video, scanned text or PDF scan right in the current folder (long-click menu or New button)\n• Scan text with the camera, select just the part you need, and save it as a text file – also in the text editor\n• Scan documents to PDF with automatic page detection and perspective correction\n• Fixes and improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore&hl=en&gl=us",
+  "privacyPolicy": "https://www.lonelycatgames.com/docs/xplore/privacy",
+  "versionHistory": [
+    {
+      "version": "4.55.02",
+      "date": "2026-12-10",
+      "changes": "• New menu: create a folder, text file, photo, video, scanned text or PDF scan right in the current folder (long-click menu or New button)\n• Scan text with the camera, select just the part you need, and save it as a text file – also in the text editor\n• Scan documents to PDF with automatic page detection and perspective correction\n• Fixes and improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download X-plore File Manager APK",
+    "metaDescription": "Get the official X-plore File Manager APK for Android. Easily organize files, explore cloud storage, and manage your device with a dual-pane tree view.",
+    "intro": [
+      "X-plore File Manager is a practical utility tool designed by Lonely Cat Games to help users easily navigate and organize files on their Android devices. With over 10 million downloads and a strong user rating, it serves both everyday users looking to manage device storage and advanced users who need deep access to system directories.",
+      "What makes this file manager stand out is its unique dual-pane interface, allowing you to view two folders simultaneously and move items between them effortlessly. It also includes a tree view structure that makes switching locations and exploring internal storage, USB drives, or local networks simple and intuitive."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dual-Pane Tree View",
+        "text": "View two folders at the same time and easily copy or move items from one pane to the other using a clear hierarchical tree structure."
+      },
+      {
+        "title": "Cloud Storage Integration",
+        "text": "Connect and access your files stored on popular online web services like Google Drive, OneDrive, Dropbox, Box, and WebDAV."
+      },
+      {
+        "title": "Built-in Viewers and Players",
+        "text": "Open images, audio files, videos, text, and PDF documents directly inside the app using built-in viewers and a music player."
+      },
+      {
+        "title": "Network and Server Support",
+        "text": "Explore LAN folders, FTP and FTPS servers, SFTP, and DLNA/UPnP devices directly from your Android phone or tablet."
+      },
+      {
+        "title": "Disk Map",
+        "text": "Quickly check which files and folders are taking up the most space on your storage disk."
+      },
+      {
+        "title": "App Manager",
+        "text": "Easily view, run, copy, share, or uninstall your installed applications from one convenient place."
+      },
+      {
+        "title": "Vault Encryption",
+        "text": "Keep your sensitive files secure by encrypting them, with support for fingerprint protection."
+      }
+    ],
+    "benefits": [
+      "Easily manage internal storage and attached USB memory sticks.",
+      "Access online cloud storage accounts from a single app.",
+      "Share files over WiFi with a PC web browser or other Android devices.",
+      "Handle ZIP, RAR, and 7zip archives just like normal folders.",
+      "View SQLite database files as expandable lists of tables."
+    ],
+    "useCases": [
+      {
+        "title": "Cleaning Up Device Storage",
+        "text": "Use the Disk Map feature to identify large files and folders that consume valuable space, then organize or delete them to free up memory."
+      },
+      {
+        "title": "Transferring Files Over WiFi",
+        "text": "Connect to your device from a PC web browser over WiFi to manage and organize your files without needing a USB cable."
+      },
+      {
+        "title": "Managing Cloud Documents",
+        "text": "Browse and edit documents stored across various online web services like Google Drive or OneDrive directly through the app interface."
+      }
+    ],
+    "pros": [
+      "Dual-pane interface makes moving files fast and straightforward.",
+      "Comprehensive support for cloud storage, FTP, and LAN networks.",
+      "Built-in viewers for various media and document formats.",
+      "Includes a helpful Disk Map to visualize storage usage."
+    ],
+    "cons": [
+      "Interface may look cluttered or overwhelming for casual users.",
+      "Certain advanced features require a donation to unlock.",
+      "Contains advertisements and in-app purchases."
+    ],
+    "whatsNew": "The latest version adds a new menu to quickly create folders, text files, photos, videos, or scanned documents, along with text and PDF document scanning features.",
+    "faqs": [
+      {
+        "q": "Is X-plore File Manager free to download?",
+        "a": "Yes, X-plore is a free app available for installation, though it contains ads and offers optional in-app purchases for certain advanced features."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, downloading the original and unmodified APK from ApkNest ensures you get a safe, secure installation file without modifications."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "X-plore requires Android version 9 or higher to run properly on your device."
+      },
+      {
+        "q": "Can I view ZIP and RAR archives?",
+        "a": "Yes, supported archives such as Zip, Rar, and 7zip are displayed just like normal folders, allowing you to browse and extract them easily."
+      },
+      {
+        "q": "Can I access my device from a computer?",
+        "a": "Yes, you can manage files on your Android device from a PC web browser over WiFi."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "4.55.02",
+    "writtenAt": "2026-12-13T15:00:04.311Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:05.472Z"
+}

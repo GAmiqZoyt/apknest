@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 1659,
+  "ratings": 1661,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "6.0.0",
@@ -55,9 +55,102 @@
     "checkedAt": "2026-12-10T15:30:42.364Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Aer IPTV Player APK",
+    "metaDescription": "Download Aer IPTV Player APK to stream live TV, movies, and series easily on your Android devices with support for M3U and Xtream-Codes.",
+    "intro": [
+      "Aer IPTV Player is a handy entertainment application designed to help users stream live television, movies, series, and catch-up TV on their Android devices. Built for anyone who wants a straightforward way to enjoy their personal media and streaming links, this application supports a wide variety of formats including M3U, Xtream, MP4, MKV, and more.",
+      "Developed by AER SOFTWARE CO., LTD, the application has earned a 4.4 rating from over 1,600 ratings and surpassed 100,000 installs. It focuses on user-friendly navigation and high-performance playback, offering support for different video qualities ranging from standard definition up to 4K."
+    ],
+    "keyFeatures": [
+      {
+        "title": "M3U and Xtream Support",
+        "text": "Easily add your M3U links or Xtream-Codes API details to start organizing your personal media lists."
+      },
+      {
+        "title": "Unlimited Playlist Addition",
+        "text": "Add as many lists as you need without restrictions on the quantity you can store."
+      },
+      {
+        "title": "Chromecast Casting",
+        "text": "Cast your favorite shows and movies directly to your smart TV to enjoy content on a larger screen."
+      },
+      {
+        "title": "Playback Customization",
+        "text": "Adjust the playback ratio, volume, and brightness easily to match your viewing preferences."
+      },
+      {
+        "title": "Favorites and History",
+        "text": "Quickly save programs to your favorites or find previously watched content in the recently viewed section."
+      },
+      {
+        "title": "Built-in Search",
+        "text": "Use the search function to quickly locate specific programs or channels within your playlists."
+      }
+    ],
+    "benefits": [
+      "Enjoy your personal media in high definition, 720p, 1080p, or 4K resolution.",
+      "Browse and watch content smoothly using your remote on Android TV and Google TV.",
+      "Automatically update your playlists to keep your channel and video lists current.",
+      "Cast media from your mobile device to a larger TV screen effortlessly."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming on Android TV",
+        "text": "Browse, search, and watch live channels and series on your Android TV or Fire TV using your remote."
+      },
+      {
+        "title": "Organizing Personal Playlists",
+        "text": "Input M3U links or account details to manage and view all your video series and live streams in one place."
+      },
+      {
+        "title": "Big Screen Viewing",
+        "text": "Use Chromecast to move playback from your phone or tablet to your smart television."
+      }
+    ],
+    "pros": [
+      "Supports multiple video formats like M3U, M3U8, MKV, MP4, and TS",
+      "Compatible with Android TV, Google TV, and other Android devices",
+      "Allows unlimited playlist additions",
+      "Includes helpful navigation tools like search, favorites, and recently viewed"
+    ],
+    "cons": [
+      "Does not provide any pre-installed media, content, or subscriptions",
+      "Users must supply their own third-party streaming URLs or playlists"
+    ],
+    "whatsNew": "The latest version brings full support for Android TV and Google TV so you can browse with your remote, alongside important crash fixes and general performance improvements.",
+    "faqs": [
+      {
+        "q": "Is Aer IPTV Player free?",
+        "a": "Yes, the app provides free access to its features, with options available for removing ads."
+      },
+      {
+        "q": "Is it safe to download this APK?",
+        "a": "Yes, ApkNest offers original and unmodified APK files for secure downloading."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, the application is compatible with Android TV and Google TV devices."
+      },
+      {
+        "q": "Does the app come with pre-loaded channels or subscriptions?",
+        "a": "No, the app does not provide any media, content, or subscriptions. You must add your own playlists from valid service providers."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Can I cast content to my TV?",
+        "a": "Yes, you can use Chromecast to cast supported content to your smart TV."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.0.0",
+    "writtenAt": "2026-12-13T15:29:19.861Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:03.097Z"
+  "fetchedAt": "2026-12-13T14:32:52.731Z"
 }

@@ -43,11 +43,110 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-13T14:39:36.165Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Manato.az APK - Download Official App",
+    "metaDescription": "Download the official Manato.az APK to apply for online consumer loans in Azerbaijan. Secure, 24/7 service with clear terms.",
+    "intro": [
+      "Manato.az is a finance mobile application designed for people in the Republic of Azerbaijan who want to submit loan applications and receive consumer loans entirely online. Developed by SF Azerbaijan, the application makes it possible to manage loan requests directly from your mobile device.",
+      "The service stands out by offering round-the-clock availability, letting users apply from anywhere in the country even on weekends and holidays. With over 100,000 installs, the platform provides a structured digital process for applications, credit scoring, and agreement signing through electronic signatures."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Online Loan Applications",
+        "text": "Submit requests for consumer loans directly through your smartphone without needing to visit a physical office."
+      },
+      {
+        "title": "24/7 Availability",
+        "text": "The service is accessible at any time of day, including weekends and public holidays, from anywhere in Azerbaijan."
+      },
+      {
+        "title": "Flexible Amounts and Terms",
+        "text": "Choose loan amounts ranging from 100.0 AZN to 500.0 AZN with repayment terms between 91 and 180 days."
+      },
+      {
+        "title": "SIMA Electronic Signature",
+        "text": "Review and sign your loan agreements securely using the enhanced SIMA electronic signature application."
+      },
+      {
+        "title": "Direct Card Deposits",
+        "text": "Once your application is approved and the agreement is signed, funds are sent directly to your valid bank card."
+      },
+      {
+        "title": "Transparent Conditions",
+        "text": "Review clear loan terms, maximum annual interest rates up to 185.34%, and late fees of up to 0.6% per day."
+      }
+    ],
+    "benefits": [
+      "Apply for consumer loans remotely from anywhere in Azerbaijan.",
+      "Access borrowing services 24 hours a day, 7 days a week.",
+      "Receive funds straight to your active bank card upon approval.",
+      "Sign agreements digitally using the integrated SIMA application.",
+      "Enjoy clear terms with no hidden fees or undisclosed charges."
+    ],
+    "useCases": [
+      {
+        "title": "Urgent Financial Needs",
+        "text": "Quickly apply for a consumer loan during weekends or public holidays when traditional financial offices are closed."
+      },
+      {
+        "title": "Remote Loan Management",
+        "text": "Handle the entire process from registration and profile creation to agreement signing right from your mobile phone."
+      },
+      {
+        "title": "Controlled Borrowing",
+        "text": "Select specific loan amounts between 100.0 AZN and 500.0 AZN with tailored repayment terms to fit your budget."
+      }
+    ],
+    "pros": [
+      "Available 24/7 including holidays and weekends",
+      "Completely digital application and signing process via SIMA",
+      "No hidden fees or undisclosed charges",
+      "Direct deposit of funds to a valid bank card",
+      "Operates legally under official Azerbaijani licensing"
+    ],
+    "cons": [
+      "Requires the separate SIMA application installed on your device",
+      "Limited to citizens of the Republic of Azerbaijan aged 18 to 65",
+      "Maximum loan amount is currently capped at 500.0 AZN"
+    ],
+    "whatsNew": "The latest version brings minor improvements and bug fixes to ensure smoother loan application processing.",
+    "faqs": [
+      {
+        "q": "Is the Manato.az app free to download?",
+        "a": "Yes, downloading and installing the app is completely free, and it contains no ads or in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app is operated by SF Azerbaijan BOKT LLC under official license and complies with local legislation. Personal data is processed securely with user consent solely for scoring and loan servicing."
+      },
+      {
+        "q": "What are the borrower requirements?",
+        "a": "You must be a citizen of the Republic of Azerbaijan aged 18 to 65, have an active mobile phone number, a valid bank card, and the SIMA application installed on your device."
+      },
+      {
+        "q": "How do I receive the money if approved?",
+        "a": "After your application is approved and you sign the agreement via SIMA, the loan amount is sent directly to your bank card."
+      },
+      {
+        "q": "Does the app work on Android TV or Huawei devices?",
+        "a": "The app requires Android 10 or higher. While it is built for smartphones, compatibility depends on your specific device meeting the standard Android requirements and having access to necessary features like SIMA."
+      },
+      {
+        "q": "How can I contact customer support?",
+        "a": "You can reach Manato.az Customer Service by phone at +994 12 311 02 55 between 9:00 and 20:00, or by email at info@manato.az."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.7.0.0",
+    "writtenAt": "2026-12-13T15:42:40.685Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:16.211Z"
+  "fetchedAt": "2026-12-13T14:39:35.849Z"
 }

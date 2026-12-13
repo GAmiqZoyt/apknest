@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Conduce: Buy & Sell Cars APK",
+    "metaDescription": "Download the official Conduce APK to buy and sell new and used cars in Venezuela. Enjoy free listings, direct chat, and helpful vehicle tools.",
+    "intro": [
+      "Conduce: Buy & Sell Cars is a dedicated mobile marketplace designed for users in Venezuela to purchase and list automobiles. Whether you are looking for a brand new vehicle or a dependable used car, SUV, or motorcycle from private owners and local dealerships, this platform connects buyers and sellers across the country.",
+      "The application stands out by providing practical automotive utilities right on your phone. Beyond simple browsing, it includes features to help you determine fair vehicle values, check vehicle history using a VIN scanner, and even connect a Bluetooth OBD2 reader to diagnose engine trouble codes easily."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Vehicle Marketplace",
+        "text": "Browse a wide selection of cars, SUVs, and motorcycles offered by private owners and dealerships throughout Venezuela."
+      },
+      {
+        "title": "Direct Chat",
+        "text": "Communicate instantly and directly with vehicle sellers using the built-in messaging system to ask questions and negotiate."
+      },
+      {
+        "title": "Market Price Evaluation",
+        "text": "Evaluate vehicle prices with indicators that show if a listing is a good deal, fair, or above the current market value."
+      },
+      {
+        "title": "VIN Scanner and History",
+        "text": "Scan the VIN to review available vehicle history, including details from U.S. auctions featuring photos and prior damage records."
+      },
+      {
+        "title": "OBD2 Diagnostic Tool",
+        "text": "Connect a compatible Bluetooth ELM327 reader directly to the app to read and check engine trouble codes."
+      },
+      {
+        "title": "Wishlist Alerts",
+        "text": "Save the specifications of your dream car, and the app will notify you when a matching vehicle is listed."
+      }
+    ],
+    "benefits": [
+      "List your own vehicle for sale completely free of charge.",
+      "Earn rewards by sharing car listings with your network when a referred buyer makes a purchase.",
+      "Calculate import costs and taxes for vehicles coming from U.S. auctions.",
+      "Find local vehicles and partner services nearby using the integrated map."
+    ],
+    "useCases": [
+      {
+        "title": "Finding a Family Car",
+        "text": "Search through listings in cities like Caracas, Maracaibo, and Valencia to find and finance a reliable SUV for your family."
+      },
+      {
+        "title": "Checking Vehicle Condition",
+        "text": "Use the VIN scanning and OBD2 diagnostic tools to inspect a used car before making a purchasing decision."
+      },
+      {
+        "title": "Selling Your Old Vehicle",
+        "text": "Create a free listing, utilize real-time market price comparisons, and even request a direct purchase offer."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden in-app purchases.",
+      "Contains no advertisements for an uninterrupted browsing experience.",
+      "Includes helpful built-in diagnostic tools like the OBD2 scanner.",
+      "Provides helpful market pricing guidance for both buyers and sellers."
+    ],
+    "cons": [
+      "The app interface is entirely in Spanish, which may limit non-Spanish speakers.",
+      "Payment processing for sharing rewards is handled externally and independently by users via Pago Móvil."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Conduce free to download and use?",
+        "a": "Yes, downloading the app and listing cars is completely free with no in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain ads."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Can I check a car's history inside the app?",
+        "a": "Yes, you can scan the VIN to review available history, such as U.S. auction records, photos, and past damage."
+      },
+      {
+        "q": "Does the app process payments between buyers and sellers?",
+        "a": "No, Conduce only connects users and does not process or guarantee financial transactions."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.0.44",
+    "writtenAt": "2026-12-13T15:29:49.812Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:13:46.891Z"

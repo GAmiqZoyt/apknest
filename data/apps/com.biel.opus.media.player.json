@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 325,
+  "ratings": 326,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "Varies with device",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-10T15:30:24.748Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Opus IPTV Player: M3U & Xtream APK Download",
+    "metaDescription": "Download Opus IPTV Player APK to organize and stream your M3U playlists and Xtream codes on your phone, tablet, and Android TV with ease.",
+    "intro": [
+      "Opus IPTV Player is a dedicated media streaming application designed for Android devices, including phones, tablets, and Android TV sets. It acts as a central hub for users to organize and view their live television channels, movies, and series using their own personal content sources.",
+      "What sets this app apart is its seamless synchronization across different screens. By using a quick QR code setup, users can easily manage their playlists on a mobile device and instantly access that same media on their television, maintaining watch progress and settings across all connected platforms."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Playlist Support",
+        "text": "Easily add your own content by inputting M3U or M3U8 links or by signing in using your specific Xtream Codes server details."
+      },
+      {
+        "title": "Integrated TV Guide",
+        "text": "Keep track of programming with an EPG that displays current and upcoming shows, available for live TV channels."
+      },
+      {
+        "title": "Cross-Device Syncing",
+        "text": "Your favorites, watch history, and playlist organization remain consistent whether you are switching from your tablet to your Android TV."
+      },
+      {
+        "title": "On-Demand Library",
+        "text": "Access movies and series organized by season and episode, complete with posters, cast information, and ratings."
+      },
+      {
+        "title": "Advanced Player Engine",
+        "text": "Built with the libVLC engine, the player supports various formats, subtitle switching, and hardware decoding for smooth playback."
+      },
+      {
+        "title": "Smart Organization",
+        "text": "Categorize your content your way with the ability to hide or reorder sections and use the search function to find specific titles quickly."
+      }
+    ],
+    "benefits": [
+      "Manage all your video content in one clean interface.",
+      "Transition easily from mobile viewing to your big screen TV.",
+      "Resume movies and series exactly where you left off.",
+      "Enjoy a stable playback experience with hardware acceleration.",
+      "Organize your favorites for faster access to preferred content."
+    ],
+    "useCases": [
+      {
+        "title": "Living Room Entertainment",
+        "text": "Set up the app on your Android TV and use your phone to sync your favorite playlists, turning your TV into a personalized media center."
+      },
+      {
+        "title": "Binge-Watching Series",
+        "text": "The app automatically prepares the next episode, allowing for an uninterrupted viewing experience on your tablet or TV."
+      },
+      {
+        "title": "Managing Live Sports",
+        "text": "Use the EPG guide to check the schedule for upcoming live games and jump back into recently watched channels with a single tap."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface.",
+      "Fast synchronization between mobile and TV devices.",
+      "Includes helpful features like continue-watching and search.",
+      "Supports a wide range of video formats via the VLC engine."
+    ],
+    "cons": [
+      "Does not provide any pre-loaded content or playlists.",
+      "Free version includes a daily time limit on playback.",
+      "Requires a separate subscription or playlist from an external provider."
+    ],
+    "whatsNew": "The latest version introduces tabbed navigation for searching and favorites, fixes for stability and crashes, and the ability to upgrade device limits.",
+    "faqs": [
+      {
+        "q": "Is Opus IPTV Player free?",
+        "a": "Yes, it is free to download and use with a daily playback limit. You can upgrade to a premium plan to remove these limits."
+      },
+      {
+        "q": "Does this app include TV channels?",
+        "a": "No, this app is a player only. It does not provide, host, or sell any channels or playlists. You must provide your own valid content."
+      },
+      {
+        "q": "Can I use this on my Android TV?",
+        "a": "Yes, it is fully optimized for Android TV and Google TV with a remote-friendly interface."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is a standard media player application available on the Google Play Store."
+      },
+      {
+        "q": "Can I use multiple playlists?",
+        "a": "Yes, the app allows you to add multiple playlists and switch between them whenever you need."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:37:43.755Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:52.833Z"
+  "fetchedAt": "2026-12-13T14:32:42.176Z"
 }

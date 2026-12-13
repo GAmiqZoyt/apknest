@@ -47,8 +47,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Media Station X APK for Android",
+    "metaDescription": "Get the official Media Station X APK to build and organize personalized media pages with videos, images, and texts on your Android device.",
+    "intro": [
+      "Media Station X is a versatile web application designed to help you build your own customized media pages featuring videos, music, pictures, text, and links. Developed by benzac.de, this app is built for users who want a flexible way to organize and display various types of media in one central place on supported devices.",
+      "As a white label application, the software itself does not come with preloaded content. Instead, it lets you design your own pages using straightforward JSON files or open shared content created by others. With over one million installations and a solid 4.3 star rating from thousands of reviews, it has become a popular choice for media organization."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Custom Page Creation",
+        "text": "Build anything from simple layouts to complex media pages using an easy-to-use JSON structure that can be hosted on any standard HTTP server."
+      },
+      {
+        "title": "Remote Control Friendly",
+        "text": "Navigate smoothly through your personalized media pages using a standard remote control or a pointer device."
+      },
+      {
+        "title": "Background Playback",
+        "text": "Continue browsing other media pages while your audio or video keeps playing smoothly in the background."
+      },
+      {
+        "title": "Playlists and Slideshows",
+        "text": "Enjoy continuous entertainment by playing multiple audio and video tracks in a playlist or displaying multiple images as a slideshow."
+      },
+      {
+        "title": "Fullscreen Web Links",
+        "text": "Open external links directly in full screen mode for a clean viewing experience."
+      }
+    ],
+    "benefits": [
+      "Organize your personal videos, music, and images into custom pages.",
+      "Enjoy an ad-free experience with no in-app purchases required.",
+      "Easily access your media layout using a standard TV remote control.",
+      "Keep your audio and video running in the background while exploring other pages.",
+      "Compatible with Android TV and Fire TV devices."
+    ],
+    "useCases": [
+      {
+        "title": "Personal Media Hub",
+        "text": "Organize your family photos, home videos, and favorite music collections into an easy-to-navigate layout on your television."
+      },
+      {
+        "title": "Shared Content Viewer",
+        "text": "Open and view media pages and JSON structures shared by friends, family, or online communities."
+      },
+      {
+        "title": "Background Audio Streaming",
+        "text": "Listen to music playlists or audio files while browsing through text and image galleries simultaneously."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements.",
+      "No hidden in-app purchases.",
+      "Supports background media playback.",
+      "Optimized for TV navigation with a remote control."
+    ],
+    "cons": [
+      "Does not include any built-in content, requiring users to supply their own.",
+      "Requires some basic knowledge of JSON format to create custom pages.",
+      "Needs an HTTP server that supports CORS to host personal content."
+    ],
+    "whatsNew": "The latest version introduces general API extensions to improve overall app performance and functionality.",
+    "faqs": [
+      {
+        "q": "Is Media Station X free?",
+        "a": "Yes, the app is completely free to download and use, and it contains no advertisements or in-app purchases."
+      },
+      {
+        "q": "Is it safe to download this APK from ApkNest?",
+        "a": "Yes, ApkNest only provides original, unmodified, and safe application files for download."
+      },
+      {
+        "q": "Does this app work on Android TV and Fire TV?",
+        "a": "Yes, Media Station X is well-suited for Android TV and Fire TV platforms, and you can navigate it easily with a remote control."
+      },
+      {
+        "q": "Does the app come with preloaded videos or movies?",
+        "a": "No, it is a white label application that contains no content out of the box. You must create your own pages or open shared content from other users."
+      },
+      {
+        "q": "What format is used to create content?",
+        "a": "All content is written in JSON format with a simple and easy-to-use structure."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 4.2 or higher to run."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.1.168",
+    "writtenAt": "2026-12-13T15:14:02.722Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:57:13.088Z"

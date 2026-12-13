@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1673,
+  "ratings": 1713,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "1.0.9",
@@ -43,11 +43,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ocard-sell-gift-cards/www.cardo.store",
+    "checkedAt": "2026-12-13T14:42:19.005Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OCard: Sell Gift Cards APK",
+    "metaDescription": "Download OCard APK to safely sell gift cards for local currency without middlemen. Enjoy fast processing, clear rates, and dedicated support.",
+    "intro": [
+      "OCard is a business app created by Luminar Tech, designed to help users in Nigeria, Ghana, Benin, and Côte d’Ivoire sell their gift cards directly for local currency. Whether you want to exchange unwanted gift cards or manage your earnings, this platform provides a straightforward mobile environment to handle your trades easily.",
+      "Standing out with six years of industry experience, the app connects users straight to direct buyers without any middlemen. This direct approach helps keep rates competitive while ensuring you can track your order progress, view clear rates beforehand, and manage your balance and withdrawals all in one convenient place."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Direct Gift Card Selling",
+        "text": "Trade your gift cards straight with an experienced team, cutting out intermediaries to ensure competitive rates and efficient order handling."
+      },
+      {
+        "title": "Transparent Rate Checking",
+        "text": "Check the available rates for your specific gift card type and value before submitting any order so you can make an informed decision."
+      },
+      {
+        "title": "Order Tracking",
+        "text": "Submit your cards with the required details and images, then follow the live progress of your review directly inside the app."
+      },
+      {
+        "title": "Balance and Withdrawal Management",
+        "text": "Receive approved funds into your in-app balance and conveniently request withdrawals using the methods available for your country."
+      },
+      {
+        "title": "Rewards and Bonuses",
+        "text": "New users can enjoy a registration bonus upon meeting requirements, and you can also earn referral rewards by inviting friends."
+      },
+      {
+        "title": "Dedicated Support",
+        "text": "Reach out to the support team whenever you need assistance with your submissions, order results, account management, or withdrawals."
+      }
+    ],
+    "benefits": [
+      "Trade without middlemen for more direct value on your cards.",
+      "View clear rates before committing to any trade.",
+      "Manage your earnings and request withdrawals in a single app.",
+      "Benefit from six years of industry experience and careful verification.",
+      "Track the live progress of your gift card reviews easily."
+    ],
+    "useCases": [
+      {
+        "title": "Exchanging Unwanted Gift Cards",
+        "text": "Users with supported gift cards like Apple, Steam, Google Play, Razer, Xbox, or PlayStation can sell them to receive local currency."
+      },
+      {
+        "title": "Managing Regional Payouts",
+        "text": "Individuals residing in Nigeria, Ghana, Benin, and Côte d’Ivoire can check available local withdrawal options and manage their funds."
+      },
+      {
+        "title": "Tracking Trade Status",
+        "text": "Traders can monitor their submissions from the moment they upload card details until approval and balance crediting."
+      }
+    ],
+    "pros": [
+      "No ads or in-app purchases required to use the platform",
+      "Direct buyers with six years of industry experience",
+      "Clear rates shown before submitting any order",
+      "Built specifically for users in Nigeria, Ghana, Benin, and Côte d’Ivoire"
+    ],
+    "cons": [
+      "Only supports selected gift card brands and regions",
+      "Requires Android 7.0 or higher to run",
+      "Strict verification means invalid or unreadable cards will be rejected"
+    ],
+    "whatsNew": "The latest version brings bug fixes and performance improvements alongside an improved registration reward display.",
+    "faqs": [
+      {
+        "q": "Is OCard free to use?",
+        "a": "Yes, the app is free to download and use with no hidden in-app purchases or ads."
+      },
+      {
+        "q": "Is it safe to trade gift cards here?",
+        "a": "Yes, OCard relies on a team with six years of industry experience and uses a verification process to review all submitted cards safely."
+      },
+      {
+        "q": "Does this app work on Android devices?",
+        "a": "Yes, the app requires Android 7.0 or higher to function properly on supported smartphones and tablets."
+      },
+      {
+        "q": "Which countries are supported for trading?",
+        "a": "The app currently supports users in Nigeria, Ghana, Benin, and Côte d’Ivoire."
+      },
+      {
+        "q": "Can I use OCard on Android TV?",
+        "a": "No, the app is built for mobile devices and is not optimized for Android TV or Huawei devices that lack standard mobile support."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.9",
+    "writtenAt": "2026-12-13T15:28:57.235Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:47:18.262Z"
+  "fetchedAt": "2026-12-13T14:42:18.690Z"
 }

@@ -44,8 +44,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Magniti: Shop & Win! APK - Official App",
+    "metaDescription": "Download the official Magniti app to start earning tickets with your groceries. Compete for weekly and grand prizes by shopping at Magniti stores.",
+    "intro": [
+      "Magniti: Shop & Win! is an engaging rewards application designed for regular shoppers at Magniti stores. It turns your routine grocery visits into an exciting competition where you can earn chances to win various prizes.",
+      "This application stands out by gamifying the shopping experience. By simply presenting your digital card during checkout, you can accumulate entries for weekly and grand prize draws based on your total spending at physical store locations."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Membership Card",
+        "text": "Access your unique digital card directly within the app to scan during every checkout process."
+      },
+      {
+        "title": "Ticket Accumulation",
+        "text": "Receive one ticket for every 30 GEL spent, with a convenient cap of five tickets per individual receipt."
+      },
+      {
+        "title": "Weekly Prize Draws",
+        "text": "The app tracks the top five ticket collectors each week to determine potential winners for gift vouchers and other goods."
+      },
+      {
+        "title": "Grand Prize Competition",
+        "text": "Every ticket earned throughout the four-week period contributes to your total count for the major grand prize rankings."
+      },
+      {
+        "title": "Prize Variety",
+        "text": "Participate to compete for diverse rewards such as smartphones, kitchen appliances, and store-specific vouchers."
+      }
+    ],
+    "benefits": [
+      "Earn rewards for purchases you were going to make anyway.",
+      "Easily track your progress through the app dashboard.",
+      "Simple entry system using your digital card.",
+      "Opportunities for both weekly and long-term prizes.",
+      "Completely free to download and use without hidden costs."
+    ],
+    "useCases": [
+      {
+        "title": "Grocery Shopping",
+        "text": "Use the app during your weekly grocery run to ensure you collect tickets on your qualifying purchases."
+      },
+      {
+        "title": "Monitoring Rankings",
+        "text": "Check the app regularly to see how many tickets you have collected and how you rank compared to other shoppers."
+      },
+      {
+        "title": "Redeeming Prizes",
+        "text": "Stay active in the competition to qualify for high-value rewards like new technology or home appliances."
+      }
+    ],
+    "pros": [
+      "No in-app purchases required.",
+      "Clean interface without any intrusive advertisements.",
+      "Straightforward reward structure.",
+      "Encourages saving on everyday household expenses."
+    ],
+    "cons": [
+      "Only works for purchases made at physical Magniti stores.",
+      "Online shopping orders do not count toward ticket totals.",
+      "Some specific products are excluded from the rewards program."
+    ],
+    "whatsNew": "The latest version includes technical improvements to keep the app running smoothly even after being closed by the system.",
+    "faqs": [
+      {
+        "q": "Is Magniti: Shop & Win! free to use?",
+        "a": "Yes, the app is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official application provided by the developer for use at their stores."
+      },
+      {
+        "q": "Does the app require a constant internet connection?",
+        "a": "While you can browse the app offline, you need an internet connection to sync your account and update your ticket totals."
+      },
+      {
+        "q": "Can I use this app on my Android tablet?",
+        "a": "The app is designed for Android 7.0 and up, so it will work on most modern tablets as long as they support the Play Store."
+      },
+      {
+        "q": "How many tickets can I get per shopping trip?",
+        "a": "You earn one ticket for every 30 GEL spent, up to a maximum of five tickets per single receipt."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "0.0.5",
+    "writtenAt": "2026-12-13T17:00:12.936Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:37:17.840Z"

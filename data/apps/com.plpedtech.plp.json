@@ -48,9 +48,104 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ថ្នាលបឋម PLP APK",
+    "metaDescription": "Download the official Primary Learning Platform app for Cambodia. Free educational tool for primary students and teachers with no ads.",
+    "intro": [
+      "ថ្នាលបឋម PLP is the official digital education platform created by the Ministry of Education, Youth and Sports in Cambodia. It is designed to support primary school students from grades 1 through 6, as well as teachers and schools across the country, by bringing learning materials directly to mobile devices.",
+      "The application stands out by offering a completely free and ad-free experience fully in the Khmer language. It helps students access lessons, textbooks, and homework while allowing teachers to manage attendance, assignments, and student records in one convenient place."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Subjects and Lessons",
+        "text": "Access structured lessons, exercises, and activities covering Khmer, Math, Science, Social Studies, and English by grade level."
+      },
+      {
+        "title": "Instructional Videos and Textbooks",
+        "text": "Watch step-by-step instructional videos and download official textbooks directly to your device for reading without an internet connection."
+      },
+      {
+        "title": "Exams and Homework",
+        "text": "Take lesson-based tests, monthly exams, and semester assessments while easily viewing scores, submitting homework, and sending answers or photos."
+      },
+      {
+        "title": "Teacher Tools",
+        "text": "Educators can record student and teacher attendance, assign homework, grade submissions, and manage student information and school health records."
+      },
+      {
+        "title": "Question Forum",
+        "text": "Students can use the built-in forum to ask questions and interact with their classmates and teachers."
+      },
+      {
+        "title": "Offline Sharing and Exams",
+        "text": "Teachers can download tests to share with nearby students and collect answers offline, and users can share downloaded lessons between phones without using the internet."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no advertisements or hidden in-app purchases.",
+      "Full support for the Khmer language for easy navigation.",
+      "Enables continuous learning with downloadable offline materials.",
+      "Simplifies communication and homework submission between students and teachers.",
+      "Helps teachers efficiently track attendance, grades, and student health records."
+    ],
+    "useCases": [
+      {
+        "title": "Studying at Home",
+        "text": "Primary students can review subjects like Math and Khmer using downloadable textbooks, instructional videos, and practice exercises."
+      },
+      {
+        "title": "Completing Assignments",
+        "text": "Students can view assigned homework from their teachers, attach photos or documents with their answers, and check their graded scores."
+      },
+      {
+        "title": "Classroom Management",
+        "text": "Teachers can record daily attendance by turn, create assignments, grade student work, and review class test results easily."
+      }
+    ],
+    "pros": [
+      "Official application published by the Ministry of Education, Youth and Sports",
+      "100 percent free with no ads or in-app purchases",
+      "Supports offline lesson sharing and offline testing capabilities",
+      "Easy account login using Telegram or school-provided credentials"
+    ],
+    "cons": [
+      "User accounts must be created by schools rather than registered independently",
+      "Limited to primary school students and teachers in grades 1 through 6",
+      "Requires Android 7.0 or higher"
+    ],
+    "whatsNew": "The latest version brings offline testing capabilities, allows users to share downloaded lessons between nearby phones without internet, and enables quick Telegram logins.",
+    "faqs": [
+      {
+        "q": "Is ថ្នាលបឋម PLP free to download and use?",
+        "a": "Yes, the app is completely free to use with no ads and no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official original primary learning platform published by the Ministry of Education, Youth and Sports of Cambodia."
+      },
+      {
+        "q": "How do I get an account to log in?",
+        "a": "User accounts for this platform are created directly by the schools."
+      },
+      {
+        "q": "Can I use the app without an internet connection?",
+        "a": "Yes, you can download textbooks, share downloaded lessons with nearby phones without internet, and take offline tests provided by your teacher."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device needs to run Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, the application does not contain any advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2.1",
+    "writtenAt": "2026-12-13T15:53:48.371Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T16:00:02.085Z"
+  "fetchedAt": "2026-12-13T14:44:13.278Z"
 }

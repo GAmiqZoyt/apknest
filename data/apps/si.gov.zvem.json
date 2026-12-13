@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download zVEM APK for Android",
+    "metaDescription": "Get the official zVEM app to access your eHealth services, prescriptions, and medical results easily on your mobile device.",
+    "intro": [
+      "zVEM is a health and fitness application developed by NIJZ that brings all important eHealth services together in one convenient location. It is specifically designed for users of the Slovenian health care system, including Slovenian citizens and foreign residents who use local health services.",
+      "This official tool stands out by giving you a direct mobile connection to your health records without needing to visit a clinic just to check documents. With over one million installs, it helps you manage your healthcare information securely on your phone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Medical Documentation",
+        "text": "Quickly review your medical results, authorizations, and other important healthcare documentation right from your mobile device."
+      },
+      {
+        "title": "Electronic Prescriptions",
+        "text": "Easily keep track of all your issued and used eRecipes in one simple list."
+      },
+      {
+        "title": "Referrals and Orders",
+        "text": "View your active eReferrals and eOrders without needing to keep track of paper forms."
+      },
+      {
+        "title": "Waiting Times",
+        "text": "Check current waiting times for medical procedures and services directly through the app."
+      },
+      {
+        "title": "Digital COVID Certificates",
+        "text": "Store and issue your digital covid certificates for easy travel within the EU and select other countries."
+      },
+      {
+        "title": "Simple Portal Setup",
+        "text": "Easily link the app to your phone by scanning a QR code from the zVEM web portal."
+      }
+    ],
+    "benefits": [
+      "Access all your health records and eHealth services in one place.",
+      "Keep track of active prescriptions and referrals on the go.",
+      "Store digital certificates securely for travel purposes.",
+      "Check medical waiting times quickly without phone calls.",
+      "Enjoy an ad-free experience with no in-app purchases."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Test Results",
+        "text": "Quickly view your latest medical results and documentation on your phone after a doctor's visit."
+      },
+      {
+        "title": "Managing Prescriptions",
+        "text": "Review your issued eRecipes to make sure you know what medications are currently available to you."
+      },
+      {
+        "title": "Travel Preparation",
+        "text": "Store your digital covid certificates on your device for smooth travel verification in the EU."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements.",
+      "Brings all major Slovenian eHealth services to your phone.",
+      "Includes digital certificate storage for travel.",
+      "Clean and straightforward official application."
+    ],
+    "cons": [
+      "Requires a SI-PASS account and digital certificate for initial setup.",
+      "Only useful for individuals using the Slovenian healthcare system.",
+      "Currently holds a relatively low user rating of 2.7 stars."
+    ],
+    "whatsNew": "The latest version brings bug fixes and performance improvements for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is zVEM free to download and use?",
+        "a": "Yes, the application is completely free and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the original and official health application developed by NIJZ."
+      },
+      {
+        "q": "What do I need to log into the app?",
+        "a": "You need access to the zVEM web portal to scan a QR code, which requires a SI-PASS account and a qualified digital certificate or SMS-pass login."
+      },
+      {
+        "q": "Who is this app meant for?",
+        "a": "It is intended for users of the Slovenian health care system, including citizens and foreign residents in Slovenia."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device needs to run Android 10 or later to install and run the app."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.3.0",
+    "writtenAt": "2026-12-13T15:15:47.956Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:56:23.331Z"

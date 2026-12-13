@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/s0898bXSrBg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 1307974,
+  "ratings": 1308898,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.34.0",
+  "version": "3.35.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.easybrain.block.puzzle.games&hl=en&gl=us",
   "privacyPolicy": "https://easybrain.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.35.0",
+      "date": "2026-12-03",
+      "changes": "- Performance and stability improvements.\n\nWe hope you enjoy playing Blockudoku®. We read all your reviews carefully to make the game even better for you. Please leave us some feedback to let us know why you love this game and what you&#39;d like us to improve in it. Keep your mind active with Blockudoku®!"
+    },
     {
       "version": "3.34.0",
       "date": "2026-12-03",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:08:54.709Z"
+  "fetchedAt": "2026-12-13T14:49:17.556Z"
 }

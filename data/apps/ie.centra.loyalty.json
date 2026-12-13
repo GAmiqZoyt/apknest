@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "My Centra APK Download - Official Loyalty App",
+    "metaDescription": "Download the My Centra APK to join the loyalty program, track stamp cards, and access exclusive member offers at stores in the Republic of Ireland.",
+    "intro": [
+      "My Centra is the official loyalty app developed by Musgrave Ltd for frequent shoppers at Centra stores across the Republic of Ireland. It is designed to help regular customers manage their rewards and stay updated on exclusive deals right from their smartphones.",
+      "This app simplifies the shopping experience by replacing physical loyalty cards with a digital system. It focuses on rewarding your shopping habits, allowing you to track progress on your favorite products and earn benefits simply by scanning your app during your regular store visits."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Loyalty Program Access",
+        "text": "Join the official My Centra loyalty community to unlock member-exclusive promotions and discounts."
+      },
+      {
+        "title": "Digital Stamp Collection",
+        "text": "Easily collect stamps on your favorite items directly within the app instead of keeping track of paper cards."
+      },
+      {
+        "title": "Reward Tracking",
+        "text": "Monitor your progress and see exactly how close you are to earning your next store reward."
+      },
+      {
+        "title": "Easy In-Store Scanning",
+        "text": "Use the integrated digital scan feature at participating locations to record your purchases instantly."
+      },
+      {
+        "title": "User-Friendly Interface",
+        "text": "Designed with a clean layout, making it simple for any shopper to navigate their offers and rewards."
+      }
+    ],
+    "benefits": [
+      "Receive exclusive offers reserved for loyalty members.",
+      "Eliminate the clutter of paper stamp cards.",
+      "Earn rewards through your everyday grocery shopping.",
+      "Simple, quick scanning process at store checkouts."
+    ],
+    "useCases": [
+      {
+        "title": "Regular Grocery Shopping",
+        "text": "Open the app during your weekly shop to ensure your purchases count toward your digital stamp collection."
+      },
+      {
+        "title": "Redeeming Offers",
+        "text": "Check the app before you enter the store to see which exclusive member deals are currently available."
+      },
+      {
+        "title": "Managing Rewards",
+        "text": "Use the app to check your current stamp status and see when you have earned a new reward for your favorite products."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Contains no advertisements.",
+      "No in-app purchases required.",
+      "Official application from Musgrave Ltd."
+    ],
+    "cons": [
+      "Only functional at Centra stores in the Republic of Ireland.",
+      "Not compatible with stores located in Northern Ireland.",
+      "Requires Android 8.0 or higher."
+    ],
+    "whatsNew": "This is the initial version of the My Centra application.",
+    "faqs": [
+      {
+        "q": "Is the My Centra app free?",
+        "a": "Yes, the app is free to download and use with no hidden costs."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the official app from the developer and does not contain any modifications or harmful content."
+      },
+      {
+        "q": "Can I use this in Northern Ireland?",
+        "a": "No, the My Centra rewards system is currently only available for stores within the Republic of Ireland."
+      },
+      {
+        "q": "Does this app work on Huawei devices?",
+        "a": "The app is designed for Android 8.0 or higher, so it should work on most modern Android devices, including those with Google Play services."
+      },
+      {
+        "q": "Do I need to pay for features inside the app?",
+        "a": "No, there are no in-app purchases or premium upgrades required to access the loyalty features."
+      },
+      {
+        "q": "Is there an Android TV version?",
+        "a": "The app is optimized for mobile phones and is not intended for use on Android TV devices."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.3",
+    "writtenAt": "2026-12-13T16:19:52.028Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:45.197Z"

@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "E-Kengash APK for Android - Download Official App",
+    "metaDescription": "Download E-Kengash APK for seamless management of local representative body activities. Access official documents, voting, and session schedules easily.",
+    "intro": [
+      "E-Kengash is the official mobile application developed by UZINFOCOM, designed to digitize the operations of local government representative bodies. It is specifically tailored for deputies and council members to manage their professional responsibilities efficiently.",
+      "This tool centralizes parliamentary tasks into a single platform. It allows users to stay connected with council activities, access vital documents, and participate in meetings from any location using their Android device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Voting",
+        "text": "Participate in secure and transparent voting on session issues while tracking results in real time."
+      },
+      {
+        "title": "Document Management",
+        "text": "Easily view and download official council decisions, meeting minutes, and signed documentation."
+      },
+      {
+        "title": "Session Planning",
+        "text": "Keep track of upcoming meetings, daily agendas, and receive automatic notifications regarding your schedule."
+      },
+      {
+        "title": "Member Information",
+        "text": "Access a comprehensive directory of deputies, committee lists, and the historical records of the council."
+      },
+      {
+        "title": "Deputy Inquiries",
+        "text": "Create formal requests or inquiries and monitor their status as they are processed."
+      },
+      {
+        "title": "Instant Notifications",
+        "text": "Stay informed about important events, new documents, and urgent voting alerts through push notifications."
+      }
+    ],
+    "benefits": [
+      "Increases efficiency in council workflows.",
+      "Provides real-time access to important documents.",
+      "Promotes transparency in local government operations.",
+      "Eliminates the need for physical paper document storage.",
+      "Allows for remote participation in council duties."
+    ],
+    "useCases": [
+      {
+        "title": "Participating in Remote Sessions",
+        "text": "Deputies can cast their votes on key issues during live sessions directly through the app."
+      },
+      {
+        "title": "Reviewing Council Decisions",
+        "text": "Members can quickly download and review past meeting minutes and signed legislative decisions."
+      },
+      {
+        "title": "Managing Inquiries",
+        "text": "Submit official requests to the council and keep track of the progress of your submissions."
+      }
+    ],
+    "pros": [
+      "Official and reliable platform.",
+      "No in-app purchases required.",
+      "Completely free to use.",
+      "Contains no advertisements.",
+      "Simplifies administrative tasks."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Functionality is limited to authorized members of local government bodies."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is E-Kengash free to download?",
+        "a": "Yes, E-Kengash is a free application with no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, unmodified app from the developer UZINFOCOM."
+      },
+      {
+        "q": "Does this app have ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or newer to use this app."
+      },
+      {
+        "q": "Does it work on Huawei devices?",
+        "a": "The app is compatible with Android 7.0+, so it should function on any Android-based device meeting that requirement."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "This app is designed for productivity and council management, which is best experienced on mobile phone or tablet screens."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.2",
+    "writtenAt": "2026-12-13T17:05:09.467Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:38.049Z"

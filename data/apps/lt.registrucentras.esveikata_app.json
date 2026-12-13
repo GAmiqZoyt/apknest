@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "esveikata APK for Android - Official Health Records App",
+    "metaDescription": "Easily access your medical history and health documents with the official esveikata app. Manage doctor appointments and view your vaccination calendar.",
+    "intro": [
+      "esveikata is an official mobile application developed by Registrų centras, designed to give users easy access to their personal medical records. It is a practical tool for anyone looking to manage their health information directly from their smartphone.",
+      "This app helps simplify healthcare management by digitizing essential documents and appointment tracking. It provides a reliable way to monitor your health history without needing to visit a clinic to request physical paperwork."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Health History Access",
+        "text": "View your comprehensive medical history anytime you need it."
+      },
+      {
+        "title": "Appointment Management",
+        "text": "Easily book appointments with your doctor or cancel them if your plans change."
+      },
+      {
+        "title": "Centralized Calendar",
+        "text": "Track all your upcoming medical visits in one integrated calendar view."
+      },
+      {
+        "title": "Document Downloads",
+        "text": "Retrieve and download important medical documents, including referrals and prescriptions."
+      },
+      {
+        "title": "Representation",
+        "text": "Manage and view health data for individuals you represent."
+      },
+      {
+        "title": "Vaccination Tracking",
+        "text": "Check your personal vaccination calendar to stay updated on your immunization records."
+      }
+    ],
+    "benefits": [
+      "Quickly view important health documents on the go.",
+      "Stay organized with automated reminders for doctor visits.",
+      "Easily manage health data for family members you look after.",
+      "Access your complete vaccination history in one place."
+    ],
+    "useCases": [
+      {
+        "title": "Scheduling Visits",
+        "text": "Use the app to book a check-up with your primary care physician from home."
+      },
+      {
+        "title": "Medical Records",
+        "text": "Quickly access a digital referral or prescription while at the pharmacy or specialist office."
+      },
+      {
+        "title": "Health Monitoring",
+        "text": "Check your past medical history to provide accurate information during new doctor consultations."
+      }
+    ],
+    "pros": [
+      "Official app from a trusted government entity",
+      "Completely free to use with no hidden costs",
+      "Clean interface with no advertisements",
+      "Convenient access to medical records"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Limited to users within the Lithuanian health system"
+    ],
+    "whatsNew": "The app has been updated with a seasonal holiday logo.",
+    "faqs": [
+      {
+        "q": "Is the esveikata app free?",
+        "a": "Yes, the app is free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application provided by the state enterprise Registrų centras."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the application is completely free of advertisements."
+      },
+      {
+        "q": "Will it work on my Android device?",
+        "a": "The app requires Android 8.0 or newer to function correctly."
+      },
+      {
+        "q": "Can I use this to manage a child's health records?",
+        "a": "Yes, the app includes features to view and manage data for people you represent."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.5.2",
+    "writtenAt": "2026-12-13T16:20:22.374Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:25.933Z"

@@ -64,9 +64,100 @@
     "checkedAt": "2026-12-09T07:29:34.532Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download VidHub Video Player APK",
+    "metaDescription": "Get the official VidHub app to play 4K HDR videos, connect your cloud storage, and organize your movie library on Android easily.",
+    "intro": [
+      "VidHub: Video Player & Library is a media manager and player designed for Android users who want to watch movies and TV shows in high definition. Developed by Oumi Software, this application brings together your video files, cloud storage accounts, and home media servers into a single, organized space.",
+      "This application stands out by supporting high-end formats like 4K HDR and Dolby Vision, alongside standard files such as MP4, MKV, and ISO images. With a rating of 3.7 from over a thousand ratings and more than 100,000 installs, it offers a practical way to manage your video collection without switching between multiple apps."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Cloud Storage Integration",
+        "text": "Connect popular cloud services like Google Drive, OneDrive, and Dropbox to browse files, stream videos directly, or download them for offline viewing."
+      },
+      {
+        "title": "Wide Format Support",
+        "text": "Play a variety of video formats including MP4, MKV, AVI, MOV, RMVB, WMV, and even open ISO disc images directly within the player."
+      },
+      {
+        "title": "High Quality Playback",
+        "text": "Enjoy HD and 4K video playback with built-in support for HDR and Dolby Vision on compatible screens and devices."
+      },
+      {
+        "title": "Media Server Access",
+        "text": "Link your personal media servers such as Emby, Jellyfin, Plex, and fnOS to browse and stream your existing libraries."
+      },
+      {
+        "title": "Network Storage Streaming",
+        "text": "Connect to your network-attached storage using SMB/CIFS or WebDAV protocols to stream movies directly from shared folders."
+      },
+      {
+        "title": "Subtitle Management",
+        "text": "Watch your media using embedded subtitles or add external subtitle files in formats like SRT, SSA, and SUB."
+      }
+    ],
+    "benefits": [
+      "Consolidates scattered video files into one organized library with artwork.",
+      "Eliminates the need to download files before watching by streaming straight from the cloud.",
+      "Keeps your media collection tidy with cloud file renaming and deletion tools.",
+      "Simplifies subtitle syncing and custom viewing preferences.",
+      "Organizes movies and shows automatically by type, date, and rating."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming from Cloud Drives",
+        "text": "Access movie collections stored across multiple cloud storage accounts and watch them on your phone without taking up local device storage."
+      },
+      {
+        "title": "Home Media Server Viewing",
+        "text": "Connect to your home Plex, Jellyfin, or Emby server to enjoy your personal library while away from home."
+      },
+      {
+        "title": "Local Network Playback",
+        "text": "Browse and stream video files stored on your home network-attached storage system using SMB or WebDAV connections."
+      }
+    ],
+    "pros": [
+      "Supports a vast range of video formats including ISO and MKV",
+      "Connects smoothly with major cloud storage providers and media servers",
+      "Clean interface with automatic movie and TV artwork organization",
+      "Contains no advertisements"
+    ],
+    "cons": [
+      "Requires device compatibility for 4K HDR and Dolby Vision playback",
+      "In-app purchases are available for certain features",
+      "Overall user rating of 3.7 indicates room for stability improvements"
+    ],
+    "whatsNew": "The latest version improves playback stability, fixes Emby and Jellyfin library issues, and adds network buffering progress alongside better external subtitle syncing.",
+    "faqs": [
+      {
+        "q": "Is VidHub free to download?",
+        "a": "Yes, VidHub is listed as a free app on ApkNest, though it includes in-app purchases."
+      },
+      {
+        "q": "Is this APK file safe to install?",
+        "a": "ApkNest provides original and unmodified APK files, ensuring a secure download directly from the developer."
+      },
+      {
+        "q": "Does VidHub contain advertisements?",
+        "a": "No, this application does not contain ads."
+      },
+      {
+        "q": "What video formats can I play?",
+        "a": "You can play MP4, MKV, AVI, MOV, RMVB, WMV, and ISO disc images."
+      },
+      {
+        "q": "Can I connect my cloud storage?",
+        "a": "Yes, you can connect services like Google Drive, OneDrive, and Dropbox to stream or download files."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.0.4",
+    "writtenAt": "2026-12-13T15:32:12.853Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:39:03.716Z"
+  "fetchedAt": "2026-12-13T14:29:52.458Z"
 }

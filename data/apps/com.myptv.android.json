@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 290,
+  "ratings": 293,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "Varies with device",
@@ -51,9 +51,101 @@
     "checkedAt": "2026-12-10T15:30:31.953Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyPTV Smart IPTV Player APK | Download for Android TV",
+    "metaDescription": "Download the official MyPTV Smart IPTV Player APK. Stream your own M3U, Xtream, and Stalker playlists with this powerful and user-friendly media player.",
+    "intro": [
+      "MyPTV Smart IPTV Player is a dedicated media streaming application developed by TaKo Studios for Android users. This tool is designed for individuals who have their own IPTV sources and need a reliable, high-quality interface to organize and watch their personal content collections.",
+      "What sets this player apart is its versatility across platforms, supporting Android mobile devices, Android TV, and Fire TV. It offers a clean, modern design that makes navigating through large lists of channels and movies straightforward and efficient."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Universal Source Support",
+        "text": "Easily connect to your media using M3U playlists, Xtream Codes API, or MAC Stalker Portal configurations."
+      },
+      {
+        "title": "Flexible Playback Options",
+        "text": "The app includes advanced features like Timeshifting to pause live broadcasts and recording capabilities to save shows for later."
+      },
+      {
+        "title": "Multiview Capability",
+        "text": "Watch multiple streams simultaneously by viewing up to four different channels on a single screen."
+      },
+      {
+        "title": "Organized Experience",
+        "text": "Keep your content tidy by sorting channels, hiding unwanted lists, and creating a personalized favorites section that syncs across your devices."
+      },
+      {
+        "title": "Direct Channel Navigation",
+        "text": "Every channel is assigned a number, allowing you to quickly jump to specific content using your remote control or keyboard."
+      },
+      {
+        "title": "Offline and Subtitle Support",
+        "text": "Download episodes and movies to watch without an internet connection and integrate your OpenSubtitles account for seamless captioning."
+      }
+    ],
+    "benefits": [
+      "Enjoy a smooth and fast streaming experience.",
+      "Easily sync your favorite channels across all your devices.",
+      "Navigate large media libraries with intuitive numbering.",
+      "Record live content to watch whenever you choose.",
+      "Modern, clean interface optimized for TV screens."
+    ],
+    "useCases": [
+      {
+        "title": "Living Room Entertainment",
+        "text": "Use the app on your Android TV or Fire TV to manage and watch all your personal IPTV sources from the comfort of your couch."
+      },
+      {
+        "title": "Watching on the Go",
+        "text": "Install the app on your smartphone to catch up on your saved shows while traveling, utilizing the offline download feature."
+      },
+      {
+        "title": "Simultaneous Monitoring",
+        "text": "Use the Multiview feature to keep an eye on four different live events or sports channels at the same time."
+      }
+    ],
+    "pros": [
+      "Highly compatible with Android TV and Fire TV devices",
+      "Modern and user-friendly interface",
+      "Supports multiple types of IPTV source formats",
+      "Features for offline viewing and content recording",
+      "Automatic synchronization of favorites across devices"
+    ],
+    "cons": [
+      "Requires users to provide their own valid IPTV content",
+      "Some advanced features require in-app purchases",
+      "No content is provided by the developers"
+    ],
+    "whatsNew": "The latest version adds offline downloads, OpenSubtitles integration, channel numbering for remote control navigation, and a refreshed modern interface.",
+    "faqs": [
+      {
+        "q": "Is MyPTV Smart IPTV Player free to download?",
+        "a": "Yes, you can download and install the app for free, though it offers optional in-app purchases for advanced features."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, MyPTV is a legitimate media player application. Always ensure you are using legally obtained content."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, the app is fully compatible with Android TV and Fire TV devices."
+      },
+      {
+        "q": "Does the app come with pre-loaded channels?",
+        "a": "No, MyPTV does not provide, host, or distribute any content. Users must supply their own legal playlists."
+      },
+      {
+        "q": "Can I record shows with this player?",
+        "a": "Yes, the app supports recording and timeshifting features to help you manage your viewing schedule."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:37:54.554Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:00.787Z"
+  "fetchedAt": "2026-12-13T14:32:49.667Z"
 }

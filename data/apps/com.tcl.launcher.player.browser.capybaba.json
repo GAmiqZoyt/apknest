@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 2200,
+  "ratings": 2264,
   "installs": "50,000+",
   "minInstalls": 50000,
   "version": "00.11.08_29ccf773_261201",
@@ -51,9 +51,101 @@
     "checkedAt": "2026-12-09T12:56:39.156Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "TV Launcher - Capybaba TV Home APK Download",
+    "metaDescription": "Enhance your living room setup with the ultra-lightweight TV Launcher by Capybaba. Fast, ad-free, and easy to use on Android TV and streaming devices.",
+    "intro": [
+      "TV Launcher - Capybaba TV Home is a lightweight personalization tool designed specifically for users who want a faster, cleaner interface for their Android TV, Google TV, or smart TV box. It replaces the standard home screen with a highly efficient layout that works instantly.",
+      "The app stands out by keeping its footprint under 1 MB, ensuring it doesn't slow down your hardware. It focuses on speed and smooth navigation, providing a customizable experience that handles both dedicated TV apps and sideloaded mobile applications with ease."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Customizable Home Screen",
+        "text": "Organize your apps into folders, use custom icon packs, and choose your preferred themes or wallpapers to make the interface your own."
+      },
+      {
+        "title": "Integrated Web Browser",
+        "text": "Navigate the web using your remote with an on-screen cursor. The browser is optimized to find and play MP4 and HLS videos directly from websites."
+      },
+      {
+        "title": "Smart Search",
+        "text": "Use the integrated search tool to quickly find apps or perform web searches with SafeSearch enabled by default."
+      },
+      {
+        "title": "Built-in Utilities",
+        "text": "Keep track of the time and weather with on-screen widgets, and even play a game of 2048 using your television remote."
+      },
+      {
+        "title": "Family Controls",
+        "text": "Protect your settings and specific applications with a PIN lock, ensuring that family members can only access authorized content."
+      },
+      {
+        "title": "Remote Shortcuts",
+        "text": "Assign specific buttons on your remote to launch your favorite apps quickly, or set up the launcher to override the default home screen."
+      }
+    ],
+    "benefits": [
+      "Keep your device running fast with an incredibly small download size.",
+      "Enjoy an uninterrupted experience with no advertisements.",
+      "Easily manage and hide apps you rarely use to keep your screen tidy.",
+      "Watch web videos directly in a player optimized for remote control navigation.",
+      "Back up and restore your preferred layout and settings whenever needed."
+    ],
+    "useCases": [
+      {
+        "title": "Decluttering Your TV",
+        "text": "If your TV home screen feels crowded or slow, this launcher simplifies the view by grouping your favorite apps and hiding the ones you do not need."
+      },
+      {
+        "title": "Browsing Web Content",
+        "text": "Use the built-in browser to view websites or watch videos on pages that are typically difficult to navigate with a standard television remote."
+      },
+      {
+        "title": "Personalizing the Interface",
+        "text": "Apply custom icons, themes, and wallpapers to match your aesthetic preferences while maintaining a smooth, responsive system performance."
+      }
+    ],
+    "pros": [
+      "Extremely lightweight and fast",
+      "No ads or in-app purchases",
+      "Comprehensive remote-friendly browser",
+      "PIN protection for privacy",
+      "Supports custom icon packs"
+    ],
+    "cons": [
+      "Some features require specific system support like Android TV services",
+      "DRM-protected video content will only play inside its original app",
+      "Advanced features like remote shortcuts require accessibility permissions"
+    ],
+    "whatsNew": "The latest version introduces a new wallpaper feature for additional home screen customization.",
+    "faqs": [
+      {
+        "q": "Is TV Launcher - Capybaba TV Home free?",
+        "a": "Yes, the app is completely free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is a clean, unmodified app. It does not track your private data for ads and stores your settings locally on your TV."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it is specifically designed for Android TV, Google TV, and various TV boxes running Android 7.0 or higher."
+      },
+      {
+        "q": "Does it have ads?",
+        "a": "No, the developer has included no advertisements in this application."
+      },
+      {
+        "q": "Can I hide apps I don't use?",
+        "a": "Absolutely, you can hide any apps from your home screen and restore them at any time through the settings."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "00.11.08_29ccf773_261201",
+    "writtenAt": "2026-12-13T16:23:41.002Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:24.457Z"
+  "fetchedAt": "2026-12-13T14:32:14.124Z"
 }

@@ -22,10 +22,10 @@
     "https://play-lh.googleusercontent.com/C_eT4GRKDLsAgCl6jZ0skfkHiekhK9ezG4i_Ffypz0PbKJiTZwJwMETLTrrTXm0hb7hj6uP8Lbm310gMzfutGQ"
   ],
   "video": "https://www.youtube.com/embed/KzD2OAt0dSY?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 3.3,
-  "ratings": 416,
-  "installs": "100,000+",
-  "minInstalls": 100000,
+  "score": 3.2,
+  "ratings": 539,
+  "installs": "500,000+",
+  "minInstalls": 500000,
   "version": "2.0.6",
   "androidVersion": "9",
   "contentRating": "Everyone",
@@ -44,11 +44,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bible-shorts-watch-study/com.biblewatch.app",
+    "checkedAt": "2026-12-13T14:38:21.054Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Bible Shorts: Watch & Study APK",
+    "metaDescription": "Download Bible Shorts: Watch & Study APK to explore cinematic Bible stories in short videos. Enjoy a calm, ad-free learning experience.",
+    "intro": [
+      "Bible Shorts: Watch & Study is a handy tool designed for anyone wanting to explore scriptures through engaging vertical videos. Developed by Peak APPSTD, the application lets you dive into familiar narratives using a modern, full-screen video format.",
+      "The app stands out by offering a calm and focused environment for your daily reflection. It keeps things simple with structured series and helpful reminders, ensuring you can easily fit spiritual study into your everyday routine."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Vertical Video Feed",
+        "text": "Swipe through immersive, full-screen short videos that bring traditional stories to life."
+      },
+      {
+        "title": "Organized Journeys",
+        "text": "Explore complete series from both the Old and New Testaments, following episodes chapter by chapter."
+      },
+      {
+        "title": "Save Favorites",
+        "text": "Keep track of meaningful stories by saving them to your personal favorites list to rewatch whenever you wish."
+      },
+      {
+        "title": "Daily Reminders",
+        "text": "Set up local notifications at your preferred time so you never miss your daily reading moment."
+      },
+      {
+        "title": "Easy Sharing",
+        "text": "Share inspiring videos with friends and family quickly through your other messaging and social apps."
+      },
+      {
+        "title": "Picture in Picture",
+        "text": "Continue watching your videos while using other apps on compatible Android devices."
+      }
+    ],
+    "benefits": [
+      "Enjoy a distraction-free viewing space with no social feeds or ads.",
+      "Follow structured series to better understand complete biblical narratives.",
+      "Pick up right where you left off during your current app session.",
+      "Build a consistent daily study habit with custom notification reminders."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Morning Devotion",
+        "text": "Set a morning reminder to watch a quick episode and start your day with reflection."
+      },
+      {
+        "title": "Following Story Arcs",
+        "text": "Choose a specific multi-part series to follow a complete chapter-by-chapter journey through the scriptures."
+      },
+      {
+        "title": "Sharing Inspiration",
+        "text": "Quickly send a moving video clip to a friend or family member using your installed messaging tools."
+      }
+    ],
+    "pros": [
+      "Clean, calm interface completely free of advertisements",
+      "Engaging cinematic video format for storytelling",
+      "Helpful local daily reminders to keep you on track",
+      "Includes session memory to track where you left off"
+    ],
+    "cons": [
+      "Requires an active internet connection to stream the video library",
+      "Contains optional in-app purchases",
+      "Picture in Picture support depends on your specific device and settings"
+    ],
+    "whatsNew": "The latest version brings helpful bug fixes and general improvements to keep your video viewing smooth.",
+    "faqs": [
+      {
+        "q": "Is Bible Shorts free to download?",
+        "a": "Yes, the app is free to download, though it does offer optional in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain ads, providing a distraction-free experience."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 9 or higher to run properly."
+      },
+      {
+        "q": "Do I need an internet connection to use it?",
+        "a": "Yes, an internet connection is necessary to load and play videos from the remote library."
+      },
+      {
+        "q": "Can I save videos to watch later?",
+        "a": "Yes, you can easily save meaningful stories to your Favorites list to return to them later."
+      },
+      {
+        "q": "How do I make sure I study every day?",
+        "a": "You can set a local daily Bible reminder inside the app at any time you choose."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.0.6",
+    "writtenAt": "2026-12-13T15:20:42.572Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:43.098Z"
+  "fetchedAt": "2026-12-13T14:38:20.754Z"
 }

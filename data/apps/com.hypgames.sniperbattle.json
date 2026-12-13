@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/suPY6sxeilM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 35046,
+  "ratings": 35089,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.05.04",
@@ -50,7 +50,12 @@
       "changes": "Get ready for the latest Sniper Battle update!\n• Upgraded to Unity 6, bringing major under-the-hood improvements and helping support better performance, stability, and future updates.\n• Improved Final Results: Get a deeper breakdown of how your score was earned, making it easier to see where your points came from.\n• Performance optimizations throughout the game for a smoother overall experience.\n• Various bug fixes and additional optimizations."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.miniclip.ultimatehunting",
+    "com.hypgames.ultimategolf",
+    "com.hypgames.ultimatepool",
+    "com.miniclip.ultimatefishing"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/sniper-battle-3d-war-shooter/com.hypgames.sniperbattle",
     "checkedAt": "2026-12-09T12:55:55.651Z"
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:12.940Z"
+  "fetchedAt": "2026-12-13T14:32:05.264Z"
 }

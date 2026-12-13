@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
-  "version": "1.18.1",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.19.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 18, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "• Fixed: in online scenarios, recruit and war orders were lost and some countries received no income\n• Allies you call to war now gather their troops and attack\n• If an ally cannot reach the enemy, it tells you up front and your relations do not drop",
+  "updated": "2026-12-12",
+  "recentChanges": "• Fixed: the start button and other bottom controls could not be tapped on some phones\n• Open player profiles in online rooms and manage friend requests in-game\n• See where attacks can start and when your attack order is queued\n• Confirm troop numbers before recruiting\n• Locate the target country on the map from the war declaration screen\n• See when your double gold reward is still being processed after a solo game",
   "playUrl": "https://play.google.com/store/apps/details?id=com.qeqron.hudut&hl=en&gl=us",
   "privacyPolicy": "https://hudutgame.blogspot.com/p/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.19.1",
+      "date": "2026-12-12",
+      "changes": "• Fixed: the start button and other bottom controls could not be tapped on some phones\n• Open player profiles in online rooms and manage friend requests in-game\n• See where attacks can start and when your attack order is queued\n• Confirm troop numbers before recruiting\n• Locate the target country on the map from the war declaration screen\n• See when your double gold reward is still being processed after a solo game"
+    },
     {
       "version": "1.18.1",
       "date": "2026-12-08",
@@ -46,11 +51,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/hudut-world-conquest-strategy/com.qeqron.hudut",
+    "checkedAt": "2026-12-13T14:39:54.221Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Hudut: World Conquest Strategy APK Download",
+    "metaDescription": "Lead your nation to global dominance in Hudut. Download the latest version of this turn-based grand strategy game for your Android device.",
+    "intro": [
+      "Hudut: World Conquest Strategy is a turn-based grand strategy game where you take control of one of 190 different nations. Designed for players who enjoy deep tactical gameplay, it tasks you with managing your economy, military, and diplomatic relations to expand your territory across a realistic world map.",
+      "What makes this game stand out is its commitment to historical depth and geographical accuracy. With thousands of provinces and sea zones, it offers both solo challenges against AI opponents and multiplayer sessions with friends, all within a landscape interface optimized for mobile devices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Global Map",
+        "text": "Navigate a massive world map containing over 1,800 land provinces and 1,600 sea zones based on real geography."
+      },
+      {
+        "title": "Diplomatic Depth",
+        "text": "Form alliances, sign non-aggression pacts, and manage complex international relations where your past actions influence future outcomes."
+      },
+      {
+        "title": "National Management",
+        "text": "Grow your economy, invest in technology, and manage your population to ensure your empire remains stable during expansion."
+      },
+      {
+        "title": "Military Strategy",
+        "text": "Plan your offensives, build defensive structures like forts, and handle the complexities of war weariness and debt."
+      },
+      {
+        "title": "Flexible Multiplayer",
+        "text": "Engage in online matches with up to 6 players in password-protected or open rooms, or play offline against AI."
+      },
+      {
+        "title": "Historical Scenarios",
+        "text": "Experience different eras, including the Cold War, the World Wars, and the modern day, through optional in-app purchase scenarios."
+      }
+    ],
+    "benefits": [
+      "Test your tactical skills against varying AI difficulty levels.",
+      "Engage with a world map that reflects real-life geography.",
+      "Easily manage games with a touch-friendly interface.",
+      "Play at your own pace with customizable turn limits.",
+      "Enjoy frequent updates from an active development team."
+    ],
+    "useCases": [
+      {
+        "title": "Global Diplomacy Simulator",
+        "text": "Use the game's diplomatic tools to roleplay international politics and test how alliances function under pressure."
+      },
+      {
+        "title": "Grand Strategy Learning",
+        "text": "New players can utilize the included five-minute tutorial to understand the basics of resource management and tactical expansion."
+      },
+      {
+        "title": "Competitive Multiplayer",
+        "text": "Host private online matches to challenge friends to see who can build the most powerful nation within a set turn timer."
+      }
+    ],
+    "pros": [
+      "Highly detailed strategic map",
+      "Deep diplomatic and economic systems",
+      "Supports multiple languages",
+      "Frequent updates based on player feedback"
+    ],
+    "cons": [
+      "Historical scenarios require in-app purchases",
+      "Contains advertisements",
+      "Can be complex for casual gamers"
+    ],
+    "whatsNew": "The latest update improves control responsiveness, allows for better player profile management in online rooms, and adds troop confirmation tools.",
+    "faqs": [
+      {
+        "q": "Is Hudut free to play?",
+        "a": "Yes, the core game is free to download and play, though it contains advertisements and optional in-app purchases."
+      },
+      {
+        "q": "Is this version of the game safe?",
+        "a": "Yes, this is the original, unmodified version of the game sourced directly from the developer."
+      },
+      {
+        "q": "What are the hardware requirements?",
+        "a": "The game requires Android 7.0 or higher and includes graphic settings to help it run on older devices."
+      },
+      {
+        "q": "Does this support offline play?",
+        "a": "Yes, you can play offline in single-player mode against the AI with various difficulty settings."
+      },
+      {
+        "q": "How many players can join an online match?",
+        "a": "Online matches support up to 6 players in either open or password-protected rooms."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.19.1",
+    "writtenAt": "2026-12-13T16:32:16.427Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:52:26.536Z"
+  "fetchedAt": "2026-12-13T14:39:53.876Z"
 }

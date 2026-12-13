@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download JUDU APK for Android",
+    "metaDescription": "Get the official JUDU app for Android to easily plan public transport trips, buy tickets, and pay for parking in Vilnius. Free download on ApkNest.",
+    "intro": [
+      "JUDU is a helpful Maps and Navigation application designed for anyone traveling around Vilnius. Whether you live in the city, commute to work or school, or are just visiting as a tourist, this tool brings essential transit and parking services together in one convenient place.",
+      "The application combines functions from previous services like m.Parking and m.Ticket, allowing you to manage your travel needs smoothly. You can easily connect your existing accounts, use your current public transport tickets, and link your Vilnius citizen card or JUDU card right inside the program."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Public Transport Planning",
+        "text": "Find the best travel routes, locate nearby stops, and plan your complete journey across the entire Vilnius public transport network."
+      },
+      {
+        "title": "Real-Time Timetables",
+        "text": "Track bus and trolleybus arrival times as they happen, and receive live updates regarding any changes to routes or schedules."
+      },
+      {
+        "title": "Ticket Purchasing",
+        "text": "Buy your public transport tickets directly through the application with ease and seamless payment options."
+      },
+      {
+        "title": "Parking Management",
+        "text": "Find nearby parking spots and parking lots on a map or list, including the Park and Ride service, and pay for parking in toll zones with just a few taps."
+      },
+      {
+        "title": "Active Parking Tracking",
+        "text": "Keep track of your ongoing parking sessions, receive helpful reminders, and stay informed with up-to-date traffic information and notifications."
+      }
+    ],
+    "benefits": [
+      "Manage all your Vilnius public transport and parking needs in a single app.",
+      "Save time by checking real-time bus and trolleybus schedules before you leave.",
+      "Pay effortlessly for both parking and transit tickets.",
+      "Link your existing portal accounts and transit cards to keep your current tickets."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Plan your morning trip to work or class, check live bus arrival times, and buy tickets quickly."
+      },
+      {
+        "title": "City Parking",
+        "text": "Locate the nearest parking space in Vilnius, pay for your spot digitally, and get reminders about your active session."
+      },
+      {
+        "title": "Navigating Visits",
+        "text": "Visitors can easily explore the Vilnius public transport network and find toll parking zones without guesswork."
+      }
+    ],
+    "pros": [
+      "Combines transit schedules, tickets, and parking in one tool",
+      "Real-time tracking for public transport arrival times",
+      "Contains no advertisements",
+      "No in-app purchases required"
+    ],
+    "cons": [
+      "Only useful for getting around Vilnius",
+      "Requires Android 7.0 or newer"
+    ],
+    "whatsNew": "Enjoy smoother real-time public transport arrival tracking and easier access to the Park and Ride service by finding parking lots on the map or in the list.",
+    "faqs": [
+      {
+        "q": "Is JUDU free to download and use?",
+        "a": "Yes, the app is a free download and contains no ads or in-app purchases."
+      },
+      {
+        "q": "Is it safe to install the original JUDU APK from ApkNest?",
+        "a": "Yes, ApkNest provides original and unmodified Android apps for safe installation."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device needs to run Android 7.0 or a newer version to use this application."
+      },
+      {
+        "q": "Does this app work outside of Vilnius?",
+        "a": "No, JUDU is specifically designed for public transport and parking services within Vilnius."
+      },
+      {
+        "q": "Can I use my existing Vilnius citizen card with this app?",
+        "a": "Yes, you can link your accounts to use your existing public transport tickets, Vilnius citizen card, or JUDU card."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is designed for mobile navigation and transit management in Vilnius, so it is optimized for smartphones rather than Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.10.0",
+    "writtenAt": "2026-12-13T15:50:21.776Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:23.727Z"

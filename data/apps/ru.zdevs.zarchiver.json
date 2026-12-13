@@ -1,0 +1,150 @@
+{
+  "appId": "ru.zdevs.zarchiver",
+  "slug": "zarchiver",
+  "title": "ZArchiver",
+  "summary": "The easy 7zip app!",
+  "description": "ZArchiver - is a program for archive management (including managing of application backups in archives). You can managment backup of application. It has a simple and functional interface. The app doesn't have permission to access the internet, so cannot transmit any information to other services or persons.\n \nZArchiver lets you:\n \n- Create the following archive types: 7z (7zip), zip, bzip2 (bz2), gzip (gz), XZ, lz4, tar, zst (zstd);\n- Decompress the following archive types: 7z (7zip), zip, rar, rar5, bzip2, gzip, XZ, iso, tar, arj, cab, lzh, lha, lzma, xar, tgz, tbz, Z, deb, rpm, zipx, mtz, chm, dmg, cpio, cramfs, img (fat, ntfs, ubf), wim, ecm, lzip, zst (zstd), egg, alz;\n- View archive contents: 7z (7zip), zip, rar, rar5, bzip2, gzip, XZ, iso, tar, arj, cab, lzh, lha, lzma, xar, tgz, tbz, Z, deb, rpm, zipx, mtz, chm, dmg, cpio, cramfs, img (fat, ntfs, ubf), wim, ecm, lzip, zst (zstd), egg, alz;\n- Create and decompress password-protected archives;\n- Edit archives: add/remove files to/from the archive (zip, 7zip, tar, apk, mtz);\n- Create and decompress multi-part archives: 7z, rar (decompress only);\n- Install APK and OBB file from backup (archive);\n- Partial archive decompression;\n- Open compressed files;\n- Open an archive file from mail applications;\n- Extract split archives: 7z, zip and rar (7z.001, zip.001, part1.rar, z01);\n \nParticular properties:\n- Start with Android 9 for small files (<10MB). If possible, use direct opening without extracting to a temporary folder;\n- Multithreading support (useful for multicore processors);\n- UTF-8/UTF-16 support for filenames allows you to use national symbols in filenames.\n \nATTENTION! Any useful ideas or wishes are welcome. You can send them by email or just leave a comment here.\n \nMini FAQ:\nQ: What password?\nA: The contents of some archives may be encrypted and the archive can only be opened with the password (don't use the phone password!).\nQ: The program is not working correctly?\nA: Send me an email with detailed description of the problem.\nQ: How to compress files?\nA: Select all the files you want to compress by clicking on icons (from the left of filenames). Click on the first of selected files and choose \"Compress\" from menu. Set desired options and press the OK button.\nQ: How to extract files?\nA: Click on the archive name and select suitable options (\"Extract Here\" or other).",
+  "developer": "ZDevs",
+  "developerWebsite": "http://zdevs.ru/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/ubWO7zLAqlwlULUxKYZuzkPjQFT9U2-MDwHlubO5Eee-Lx3LUzUzhTG_X17NltWEAw3ES66-VtectWveKsBS",
+  "headerImage": "https://play-lh.googleusercontent.com/kcbjE-4V-dVvRhnSZzb0eQNgVW_IZxMAPofquPaEfwpofJCsEC2lKLPUwbjsAegGQ8KuV13MfiXwjZ6Nn_iuJA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/Y4Oh7d3iRInBWzo0lng0A5SIvkqSsGV_Jtx0fi1flTlNTPAJYseFL34BHYeHN8XBpKs0HXwDl5pKE5sRU42OsA",
+    "https://play-lh.googleusercontent.com/GbjqOSamOMWbqfWoscKitbDX4QFu94U0xSYtfi_rAgbWCsThhQyq81RRmf2b3uKw9hSRLUbpes5PmBhbyQkq",
+    "https://play-lh.googleusercontent.com/3kDxBNRFudcvbhUAk7vLeorRXReT1-1jXSIqXC3gi7lSga9zKVXJSpXNsTlGn9kkHMWXs9hfOb2MCRAZNMJHsA",
+    "https://play-lh.googleusercontent.com/NBJxnDCu3WZxLeNmSn345SZmtqnOrW4BYsrxptm2rs7wEvscjCwTlcXUdzWscCEw-7Lf46bE8MVuZYNS3MmKzfE",
+    "https://play-lh.googleusercontent.com/WRpVk21L5gCjmiUxCe-57HOIgUt0kGem7KBAkkPD2rQGZcGf41trOn8ncq3U6hfCsdi209s0eAJGYTaPTaknVw",
+    "https://play-lh.googleusercontent.com/xneVYWVIiQf8u6ecS_BeSvztsDItSNZbqkrtl_HisUUxIzSZtO9uc1BHng1hvwI__4ZxfDQBfHTD4voMFJoh",
+    "https://play-lh.googleusercontent.com/xhbcGCcJWPvrrSbu3TjpD_Dt-_NgaDnV_3OwIJow8s5tUB6PDE1WGMQ9aM80aZ6SvhXQqCqhp9aCKGrlpFslpw",
+    "https://play-lh.googleusercontent.com/7SBLELvyD39QJDOtcR9khsJ4Gj0njRaCxNK6sZjo0USl2Ya0LCvX3DIgtstKrjBvRe3Mk0XePzGFsR33b_yK5Q"
+  ],
+  "video": "",
+  "score": 4.2,
+  "ratings": 1447844,
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "version": "1.0.10",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jan 24, 2012",
+  "updated": "2024-06-24",
+  "recentChanges": "- speedup file operations;\n- added SUI support;\n- added E-Ink theme;\n- added drag and drop file in or out from ZA;\n- other fixes and improvements.",
+  "playUrl": "https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver&hl=en&gl=us",
+  "privacyPolicy": "http://zdevs.ru/za_privacy_policy.txt",
+  "versionHistory": [
+    {
+      "version": "1.0.10",
+      "date": "2024-06-24",
+      "changes": "- speedup file operations;\n- added SUI support;\n- added E-Ink theme;\n- added drag and drop file in or out from ZA;\n- other fixes and improvements."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "ZArchiver APK - Free Download for Android",
+    "metaDescription": "Download original ZArchiver APK for free. Easily manage, create, and extract archives on your Android device without hidden costs.",
+    "intro": [
+      "ZArchiver by ZDevs is a tool designed to help you manage archives on your Android device. It is a helpful utility for anyone who frequently deals with compressed files and application backups.",
+      "The application offers a simple and functional interface that makes handling compressed folders straightforward. With a strong rating of 4.2 and over 100 million installs, it is a popular choice for users needing reliable file organization."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Create Archives",
+        "text": "Make new archive files including 7z, zip, bzip2, gzip, XZ, lz4, tar, and zst formats."
+      },
+      {
+        "title": "Decompress Files",
+        "text": "Extract a wide range of compressed file types such as rar, iso, arj, cab, and many others."
+      },
+      {
+        "title": "Password Protection",
+        "text": "Create and extract archives that require a password for added file security."
+      },
+      {
+        "title": "Edit Existing Archives",
+        "text": "Add or remove files directly inside zip, 7z, tar, apk, and mtz archives."
+      },
+      {
+        "title": "Multi-part Support",
+        "text": "Create multi-part 7z archives and decompress multi-part rar files with ease."
+      },
+      {
+        "title": "Multithreading",
+        "text": "Benefit from multithreading support, which is especially useful for multicore processors."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no in-app purchases required.",
+      "Does not contain any advertisements.",
+      "Works without internet permission, keeping your data private.",
+      "Supports national symbols in filenames using UTF-8 and UTF-16.",
+      "Allows partial archive decompression to save time and space."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Application Backups",
+        "text": "Keep your app backups organized and install APK and OBB files directly from archives."
+      },
+      {
+        "title": "Opening Email Attachments",
+        "text": "Easily open compressed archive files received directly from mail applications."
+      },
+      {
+        "title": "Handling Downloaded Archives",
+        "text": "Extract various downloaded compressed formats like zip, 7z, or tar right on your mobile device."
+      }
+    ],
+    "pros": [
+      "Simple and functional user interface",
+      "No internet access required, ensuring privacy",
+      "Supports a massive variety of archive formats",
+      "Includes multithreading for better performance on multicore devices"
+    ],
+    "cons": [
+      "Some archive formats can only be decompressed and not created",
+      "Requires knowing the correct password to open encrypted files"
+    ],
+    "whatsNew": "The latest version features faster file operations, SUI support, an E-Ink theme, drag and drop file support, along with other fixes and improvements.",
+    "faqs": [
+      {
+        "q": "Is ZArchiver free?",
+        "a": "Yes, the app is free and contains no in-app purchases."
+      },
+      {
+        "q": "Does ZArchiver contain ads?",
+        "a": "No, the application does not contain ads."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it does not have permission to access the internet, so it cannot transmit any information to other services or persons."
+      },
+      {
+        "q": "What should I do if an archive asks for a password?",
+        "a": "The contents of some archives are encrypted and can only be opened with the correct password provided by the creator, not your phone password."
+      },
+      {
+        "q": "How do I compress files using the app?",
+        "a": "Select the files you want by clicking their icons on the left, click on the first selected file, choose Compress from the menu, set your options, and press OK."
+      },
+      {
+        "q": "How do I extract files?",
+        "a": "Simply click on the archive name and select a suitable option like Extract Here."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.10",
+    "writtenAt": "2026-12-13T14:53:26.222Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:06.282Z"
+}

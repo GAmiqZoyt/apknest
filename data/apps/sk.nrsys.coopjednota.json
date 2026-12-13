@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "COOP Jednota Klub APK Download for Android",
+    "metaDescription": "Download the official COOP Jednota Klub app for your Android device. Manage your loyalty card, view weekly discounts, and find local stores easily.",
+    "intro": [
+      "COOP Jednota Klub is a dedicated shopping companion designed for customers of the COOP Jednota network in Slovakia. This application serves as a digital hub for loyalty program members, allowing you to track your shopping history, access rewards, and manage your account directly from your smartphone.",
+      "The app makes shopping more convenient by providing immediate access to weekly discount coupons and the latest promotional flyers. It is built to help you stay organized while shopping for groceries, offering a clear interface for tracking your savings and store information."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Loyalty Card Integration",
+        "text": "Link your existing COOP Jednota Klub or Klasik card to your account to view your balance and discount information."
+      },
+      {
+        "title": "Weekly Discount Coupons",
+        "text": "Get access to exclusive coupons every week that you can activate directly within the app."
+      },
+      {
+        "title": "Store Locator",
+        "text": "Search for the nearest COOP Jednota locations, check their operating hours, and see which payment methods they accept."
+      },
+      {
+        "title": "E-Receipt Service",
+        "text": "Reduce paper waste by opting for digital receipts that are stored in your account or sent to your email."
+      },
+      {
+        "title": "Purchase History",
+        "text": "Easily review a complete overview of your past transactions and accumulated rewards."
+      },
+      {
+        "title": "Promotional Flyers",
+        "text": "Browse all current store flyers and special offers to plan your shopping ahead of time."
+      }
+    ],
+    "benefits": [
+      "Save money by activating weekly personalized coupons.",
+      "Find essential store details like opening hours instantly.",
+      "Ditch paper clutter with the electronic receipt feature.",
+      "Keep track of your total loyalty savings in real-time.",
+      "Enjoy special benefits provided by network partners."
+    ],
+    "useCases": [
+      {
+        "title": "Planning Weekly Groceries",
+        "text": "Check the latest flyers in the app before you head out to see which items are currently on sale."
+      },
+      {
+        "title": "Tracking Your Savings",
+        "text": "Review your account after shopping to see the exact value of the discounts you have received."
+      },
+      {
+        "title": "Locating Nearby Stores",
+        "text": "Use the store locator to find a shop when you are in a new city or area within Slovakia."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface.",
+      "Great for managing loyalty rewards.",
+      "Eco-friendly digital receipt option.",
+      "Comprehensive store search functionality."
+    ],
+    "cons": [
+      "Requires an active loyalty card for full functionality.",
+      "Contains advertisements within the interface.",
+      "Mainly useful only for customers in Slovakia."
+    ],
+    "whatsNew": "The latest update includes general bug fixes and performance improvements to ensure a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is the COOP Jednota Klub app free to download?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official application provided by the developer and is safe to use."
+      },
+      {
+        "q": "Do I need to be a loyalty card holder to use the app?",
+        "a": "You can use the app to search for stores and view flyers, but you need a loyalty card to access specific member rewards and your personal purchase history."
+      },
+      {
+        "q": "Can I apply for a loyalty card through the app?",
+        "a": "Yes, if you do not have a card yet, the application allows you to apply for one."
+      },
+      {
+        "q": "Does this work on older Android phones?",
+        "a": "The app requires Android 8.0 or higher to function correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "7.23.9",
+    "writtenAt": "2026-12-13T16:22:22.952Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:56:10.265Z"

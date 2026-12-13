@@ -1,0 +1,147 @@
+{
+  "appId": "com.ghisler.android.TotalCommander",
+  "slug": "total-commander-file-manager",
+  "title": "Total Commander - file manager",
+  "summary": "Android version of the desktop file manager Total Commander (www.ghisler.com).",
+  "description": "Android version of the desktop file manager Total Commander (www.ghisler.com).\n\nImportant note: This app does NOT contain any ads. However, it contains a link \"Add plugins (download)\" in the home folder. This is treated as an ad by the Play Store because it links to our other apps (plugins).\n\nMain features:\n- Copy, Move whole subfolders\n- Drag & Drop (long press on file icon, move icon)\n- In place rename, create directories\n- Delete (no recycle bin)\n- Zip and unzip, unrar\n- Properties dialog, change permissions\n- Built-in text editor\n- Search function (also for text)\n- Select/unselect groups of files\n- Select by tapping on file icons\n- Select range: Long tap+release on icon\n- Show List of installed Applications, manually backup apps (built-in plugin)\n- FTP and SFTP client (plugin)\n- WebDAV (Web folders) (plugin)\n- LAN access (plugin)\n- Plugins for cloud services: Google Drive, Microsoft Live OneDrive, Dropbox\n- Root support for the main functions (optional)\n- Send files via Bluetooth (OBEX)\n- Thumbnails for pictures\n- Two panels side by side, or virtual two panel mode\n- Bookmarks\n- Directory history\n- Save files received from other apps via share function\n- Media player which can stream directly from LAN, WebDAV and cloud plugins\n- Configurable button bar for changing directories, internal commands, launching apps, and sending shell commands\n- Simple help function in English, German, Russian, Ukrainian and Czech\n- Optimizations for visually impaired, like text for icons\n- Supported languages of the main program: English, German, Bulgarian, Croatian, Czech, Danish, Dutch, French, Greek, Hebrew, Hungarian, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Romanian, Russian, Serbian, Simplified Chinese, Slovak, Slovenian, Spanish, Swedish, Traditional Chinese, Turkish, Ukrainian and Vietnamese.\n- Public translation via http://crowdin.net/project/total-commander\n\nAbout the new permission \"SuperUser\":\nThis permission is now requested to make Total Commander work better on rooted devices. It tells the SuperUser app that Total Commander supports root functions. It has no effect if your device is not rooted. Root functions allow Total Commander to write to system folders like /system or /data. You will be warned before anything is written if the partition is write protected.\nYou can find some more information here:\nhttp://su.chainfire.eu/#updates-permission",
+  "developer": "C. Ghisler",
+  "developerWebsite": "https://www.ghisler.com/android.htm",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/VTMbBYxj-emyJiSy5kxSeLmEu71LkKb-xPRmWecPwt6Tvmo1R85zj1XaVs-gw-EojZWXi78kkzbJiChSRotp9w",
+  "headerImage": "https://play-lh.googleusercontent.com/_DrWSyFmPZPYyAvMQW3thlIe8DG_eCKzkod66VeYxlUY6WKzbDkE5yV2NO1wnmEqxKg4K5t-ORYc78clMht9GQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/M9jaIu0W-Wd7ljE84sQ9Zh8CqpkjM24tY7XH5S5TSfYf4x8sBmK42LeyNKaX_ZkMyjBdsKaxjr7xvbQvuizMhQ",
+    "https://play-lh.googleusercontent.com/k-ZyMTlCkst6SPLN5V4QUockmYgotVB68cbe5snClUKNV2F7dle_EzbwugX_4cO60q8Pq6ssCIiw-bEBVk3TqQ",
+    "https://play-lh.googleusercontent.com/4d9BFJcNRvXSft_D_ntAqQMYvXiY6W--XeSzP0115txLOx4iRaTNyYjvMkkf72CqCYwHZuzncMRHsUsDWWtoZwE",
+    "https://play-lh.googleusercontent.com/4LGQNHFbBx0QaRLUceXnc2suxD5z1eaxq6pJxvdZloZqmeIB-2F4hgzdU7wTEjZOVQTAOumrcm9jPid99vGVoBY",
+    "https://play-lh.googleusercontent.com/k70xkp_TSkTHPrXmagDQ5h9OdeA0qPAg1CO_9lNgNRS0Wtfxfqtp4ai7Oru3JijMlYzsYSSPRalJ4HOezQb-_14",
+    "https://play-lh.googleusercontent.com/nW4YAhzYxCFu8D_pJckwlSLBf-H940V_rpLDoW4qOn5OYdGavbfm1W6nCquFuJGATeRM9OvmmtHfvrV2ZTFgEj8",
+    "https://play-lh.googleusercontent.com/EN7UStj1-XZZqgwQl1_7UfKxmHqXp6sD74a6uU3dTahb0y5JaovvFQQfP1fWehaPVGl1QMMzW310nn4cTzPusjk",
+    "https://play-lh.googleusercontent.com/AIxE5TB0JiFkq57TXEzEIjoows2AorA1Yj6B1B9c8e854CE2oqyU1ZzuCsD6jzklsue6rpLPINv93DxmLGvnElw"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 211934,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "3.62",
+  "androidVersion": "2.2",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "May 20, 2012",
+  "updated": "2026-02-13",
+  "recentChanges": "- Bugfixes",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=en&gl=us",
+  "privacyPolicy": "http://www.ghisler.com/totalcmd_privacy_policy.htm",
+  "versionHistory": [
+    {
+      "version": "3.62",
+      "date": "2026-02-13",
+      "changes": "- Bugfixes"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Total Commander APK for Android",
+    "metaDescription": "Download the official Total Commander APK to easily manage files on your Android device with a trusted two-panel file manager.",
+    "intro": [
+      "Total Commander is a handy file management application designed for Android devices, bringing the familiar experience of the popular desktop program right to your mobile screen. Developed by C. Ghisler, it is a great tool for anyone who wants to take better control of their phone storage, organize folders, and handle documents without hassle.",
+      "What makes this app stand out is its robust feature set that goes beyond basic file browsing. It supports two panels side by side, built-in archiving tools, a text editor, and options to connect with cloud services or network storage using plugins, giving you desktop-level organization in the palm of your hand."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dual Panel View",
+        "text": "Work with two panels side by side or use a virtual two-panel mode to easily move and copy files between different folders."
+      },
+      {
+        "title": "Archive Support",
+        "text": "Quickly zip and unzip your files, as well as unrar compressed folders directly on your device."
+      },
+      {
+        "title": "Built-in Search",
+        "text": "Find what you are looking for fast, with a search function that can even look for specific text inside documents."
+      },
+      {
+        "title": "App Backup",
+        "text": "View a list of your currently installed applications and manually back them up using the built-in plugin."
+      },
+      {
+        "title": "Text Editor and Media Streaming",
+        "text": "Open and edit text documents using the built-in editor, or stream media directly from cloud plugins, WebDAV, and LAN."
+      },
+      {
+        "title": "Customizable Buttons",
+        "text": "Set up your own button bar to quickly switch directories, launch apps, or run internal commands."
+      }
+    ],
+    "benefits": [
+      "Manage your device storage efficiently with copy, move, and delete functions.",
+      "Access cloud storage services like Google Drive, OneDrive, and Dropbox through optional plugins.",
+      "Customize the interface with support for many different languages.",
+      "Utilize accessibility options designed to help visually impaired users.",
+      "Connect to network locations via FTP, SFTP, WebDAV, and LAN."
+    ],
+    "useCases": [
+      {
+        "title": "Organizing Downloads",
+        "text": "Quickly sort through downloaded files, move them to appropriate folders, or extract zipped archives on the go."
+      },
+      {
+        "title": "Cloud and Network Access",
+        "text": "Connect to your cloud storage accounts or local network folders to stream media and manage remote documents directly."
+      },
+      {
+        "title": "Advanced Device Management",
+        "text": "Manage system files on rooted devices with optional root support to write to protected directories."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases",
+      "Familiar two-panel layout for easy file transfers",
+      "Supports a wide variety of plugins for cloud and network storage",
+      "Includes helpful built-in tools like a text editor and media streaming"
+    ],
+    "cons": [
+      "Interface may look a bit dated or complex for casual users",
+      "Some features require downloading additional plugins",
+      "Deletion is permanent as there is no recycle bin"
+    ],
+    "whatsNew": "The latest update includes minor bug fixes to keep the app running smoothly.",
+    "faqs": [
+      {
+        "q": "Is Total Commander free to download and use?",
+        "a": "Yes, the app is completely free and does not contain any in-app purchases."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "The app itself does not contain ads, though you may see a link to download official plugins in the home folder."
+      },
+      {
+        "q": "Can I use this app to manage files in the cloud?",
+        "a": "Yes, you can connect to services like Google Drive, Microsoft OneDrive, and Dropbox using available plugins."
+      },
+      {
+        "q": "Does it support root access?",
+        "a": "Yes, optional root support is available for main functions to help manage system folders on rooted devices."
+      },
+      {
+        "q": "Can I compress and extract files?",
+        "a": "Yes, the app lets you zip and unzip files, as well as unrar archives."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.62",
+    "writtenAt": "2026-12-13T15:00:12.199Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:19.874Z"
+}

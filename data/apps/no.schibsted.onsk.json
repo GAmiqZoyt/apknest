@@ -48,8 +48,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Ønsk APK - Download Official Wish List App for Android",
+    "metaDescription": "Organize your gift lists easily with Ønsk. Create, share, and track prices for birthdays, weddings, and holidays. Download the official APK for free.",
+    "intro": [
+      "Ønsk is a lifestyle application designed by Schibsted Norge to help you manage gift lists for any occasion. Whether you are planning for birthdays, weddings, Christmas, or personal goals, this app provides a central space to store all your gift ideas in one place.",
+      "The app simplifies the process of giving and receiving gifts by allowing users to share their lists with friends and family. With over 100,000 installs, it has become a reliable tool for keeping track of what people want and avoiding duplicate gifts."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Entry",
+        "text": "Add items to your lists using links from online stores, custom descriptions, or your own photos."
+      },
+      {
+        "title": "Smart Price Monitoring",
+        "text": "Paste a product link from an online retailer and the app will track the price to see if it is available for less elsewhere."
+      },
+      {
+        "title": "Easy Sharing",
+        "text": "Connect with friends and family via your contacts or by searching for their names to view their curated gift lists."
+      },
+      {
+        "title": "Collaborative Lists",
+        "text": "Invite others to join a shared list so you can work together on gifting goals for specific events."
+      },
+      {
+        "title": "Reservation System",
+        "text": "Mark items as reserved on a friend's list to ensure that two people do not purchase the same gift."
+      }
+    ],
+    "benefits": [
+      "Prevents duplicate gift purchases among friends.",
+      "Helps you find the best prices for online items.",
+      "Keeps all your personal gift ideas organized.",
+      "Makes coordinating group gifts much simpler."
+    ],
+    "useCases": [
+      {
+        "title": "Holiday Planning",
+        "text": "Compile a list of items you want for Christmas or birthdays to share with your family."
+      },
+      {
+        "title": "Wedding Coordination",
+        "text": "Create a shared list for wedding gifts to ensure guests have a clear guide on what you need."
+      },
+      {
+        "title": "Personal Inspiration",
+        "text": "Keep a private list of items you hope to purchase for yourself in the future."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases",
+      "Clean interface without any advertisements",
+      "Useful price tracking feature",
+      "Easy to collaborate with family members"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher",
+      "User experience relies on friends also using the app"
+    ],
+    "whatsNew": "The latest update includes minor performance improvements and general bug fixes.",
+    "faqs": [
+      {
+        "q": "Is the Ønsk app free to use?",
+        "a": "Yes, the app is completely free and does not contain any in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, Ønsk does not display any advertisements."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, this is an original, unmodified application provided by Schibsted Norge."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 7.0 or higher to install and run the application."
+      },
+      {
+        "q": "Can I use this for group gifting?",
+        "a": "Yes, the collaboration feature allows you to invite others to join lists for easier planning."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.12.1",
+    "writtenAt": "2026-12-13T16:21:13.577Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:47.371Z"

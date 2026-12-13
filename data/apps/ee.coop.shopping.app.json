@@ -48,9 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Coop Eesti APK - Download Official Shopping App",
+    "metaDescription": "Download Coop Eesti APK to use your digital loyalty card, scan items with your phone, pay securely, and view e-receipts on Android.",
+    "intro": [
+      "Coop Eesti is a shopping application created by Coop Eesti Keskühistu for Android users. Designed to make everyday grocery trips smoother, it brings your loyalty card, payment options, and receipts into a single, easy-to-use platform on your phone.",
+      "The app stands out by turning your mobile device into a convenient shopping assistant. Over 100,000 users rely on it to speed up their store visits, check personal discounts, and manage their purchases without needing paper receipts."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Loyalty Card",
+        "text": "Keep your loyalty card right on your phone and scan it easily at regular or smart checkouts."
+      },
+      {
+        "title": "Phone Shopping Remote",
+        "text": "Scan items directly into your virtual shopping cart using your smartphone camera as you browse the store."
+      },
+      {
+        "title": "In-App Payments",
+        "text": "Pay for your grocery cart conveniently inside the app using a bank card, Google Pay, Coop Plus, or Säästukaart Plus."
+      },
+      {
+        "title": "Personal Offers",
+        "text": "View and update your tailored discounts and special deals right from your mobile device."
+      },
+      {
+        "title": "Purchase History and E-Checks",
+        "text": "Access your past purchase records and digital receipts whenever you need them."
+      },
+      {
+        "title": "Store Feedback",
+        "text": "Share your thoughts and feedback about your shopping experience directly through the app."
+      }
+    ],
+    "benefits": [
+      "Leave your physical loyalty card at home",
+      "Skip long payment lines by paying on your phone",
+      "Keep track of all digital receipts in one place",
+      "Find personalized discounts tailored for you",
+      "Enjoy a completely ad-free shopping experience"
+    ],
+    "useCases": [
+      {
+        "title": "Quick Checkout Scanning",
+        "text": "Scan your digital loyalty card at the register instantly without digging through your wallet."
+      },
+      {
+        "title": "Self-Scanning While Shopping",
+        "text": "Use your phone to scan items into your cart as you walk down the aisles for a faster checkout."
+      },
+      {
+        "title": "Reviewing Past Spending",
+        "text": "Check your previous e-checks and purchase history to keep track of your household budget."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use",
+      "No ads or in-app purchases to worry about",
+      "Combines loyalty card and payment methods in one app",
+      "Clean and updated home screen and menu layout"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer to run",
+      "Mainly useful for shoppers visiting Coop stores in Estonia"
+    ],
+    "whatsNew": "The latest version brings a refreshed home screen and menu, new banners, a QR code for exiting through store gates, alongside various minor improvements and fixes.",
+    "faqs": [
+      {
+        "q": "Is Coop Eesti free to download?",
+        "a": "Yes, the app is completely free to download and use with no hidden costs."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, there are no ads or promotional interruptions inside the application."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, all features are available without requiring any in-app purchases."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or later to install and run this application."
+      },
+      {
+        "q": "Is this the official unmodified app?",
+        "a": "Yes, this is the original and unaltered application provided directly by Coop Eesti Keskühistu."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.0.0",
+    "writtenAt": "2026-12-13T16:06:21.517Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:30.296Z"
+  "fetchedAt": "2026-12-13T14:48:32.447Z"
 }

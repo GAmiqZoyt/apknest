@@ -1,0 +1,146 @@
+{
+  "appId": "za.kilowatch.ultimatefilemanager",
+  "slug": "ultimate-file-manager-pro",
+  "title": "Ultimate File Manager Pro",
+  "summary": "Mobile &amp; TV file manager with torrent downloads &amp; wireless transfer. No USB/ADB.",
+  "description": "Tired of clunky file managers that freeze, track your data, or fail on Android TV?\n\nMeet Ultimate File Manager Pro (UFM) — the dual-pane power tool built for Android phones, tablets, and Android TV / Fire TV. Manage, sync, transfer, and stream files across devices and clouds with maximum speed, zero tracking, and complete privacy.\n\nDitch USB cables and ADB commands: UFM turns your device into a secure local web server so you can manage storage and sideload apps right from your PC or Mac browser.\n\n---\n\nKEY FEATURES & CAPABILITIES:\n\n1. WIRELESS BROWSER ACCESS (NO USB, NO ADB)\n• Web File Server: Turn your device into a local HTTP/HTTPS server to browse, download, and upload full folders from any desktop browser.\n• Wireless Sideloading: Drag and drop APKs in your browser to install them directly onto your TV or phone.\n• Strong Security: Protected by a 4-digit PIN, local TLS encryption, and brute-force rate limiting.\n\n2. DUAL-PANE & DEDICATED TV EXPERIENCE\n• Dual-Pane Split-Screen: Side-by-side copy, move, and compare between folders, drives, or remote shares.\n• 100% Native TV Layout: Built specifically for D-pad remote navigation. No stretched phone layouts on your TV.\n• Pinned Favorites & TV Channels: Pin favorite folders or shares to your phone launcher or Android TV Preview Channels for 1-tap access.\n\n3. 100+ CLOUD & NETWORK PROTOCOLS\n• Multi-Threaded Transfers: Segmented transfers (up to 8 threads) for ultra-fast SMB, SFTP, and FTP speeds with live MB/s telemetry.\n• Network Protocols: Access SMB v1/v2/v3, NFS, FTP, SFTP (with TOFU key verification), WebDAV, and Amazon S3.\n• Cloud Drives (RClone): Direct access to Google Drive, OneDrive, Dropbox, Mega, pCloud, and Filen.\n• Storage Catalog: Mount Google Drive, Proton Drive, Synology, or Termux as native tiles on your main dashboard.\n\n4. NATIVE DOWNLOAD MANAGER (TORRENTS & HTTP)\n• Privacy-Hardened BitTorrent: BitTorrent & Magnet downloads with forced encryption, zero-seeding, and instant swarm disconnection upon completion.\n• Resumable HTTP/HTTPS: Multi-connection downloads with automatic redirects and pause/resume.\n• Storage Safety: Pre-flight space checks, FAT32 4GB limit detection, and Wi-Fi-only policies.\n\n5. ADVANCED AUTOMATED SYNC ENGINE\n• Sync Modes: Background Upload, Download, and 2-Way bidirectional sync profiles.\n• Smart Triggers: Set automated schedules (down to 5 minutes) or instant local file-change triggers.\n• Granular Filters: Include or exclude files by size, extension, age, or custom regex patterns.\n• Safe Conflict Rules: Skip, Overwrite, Keep Local/Remote, and safe deletion tracking via SHA-256 hashes.\n\n6. STORAGE ANALYZER & BULK DUPLICATE CLEANER\n• Visual Disk Analysis: Pinpoint space hogs across internal storage, SD cards, and USB drives.\n• Bulk Duplicate Deletion: Find and delete redundant duplicate copies in bulk while preserving original files with customizable retention rules.\n\n7. POWER TOOLS & MEDIA SUITE\n• Cinema Player: Stream LAN/Cloud media with 3-state repeat and custom subtitle styling (colors, size, fonts) with live preview.\n• Direct Media Extraction: Extract cinema audio (E-AC-3, DTS to AAC) and demux subtitles directly without copying gigabytes locally.\n• Rootless System Access: Access /Android/data and /Android/obb on Android 11+ via Shizuku & Porter.\n• Encrypted Archives: Create and extract password-protected ZIP, 7Z, and TAR archives (Zip Slip protected).\n• Custom \"Open With\" Chooser: Fast, uncapped app resolver with instant search and extension defaults.\n\n100% PRIVATE & LOCAL-FIRST:\n• Direct Routing: All traffic stays between your device and your server/cloud. Zero telemetry, no middleman servers.\n• Safe Credentials: Passwords and keys are protected locally using Android Keystore and EncryptedSharedPreferences.\n\nTake command of your files today with Ultimate File Manager Pro!",
+  "developer": "KiloWatch",
+  "developerWebsite": "",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/c8fqjvYvyqGqGwB8ixgy6DBTHuuoyVcTWw8M9XMPBda4oslX1JumEow_B0oy2vhY99gJDO1L6gX2I7HhIX0NiA",
+  "headerImage": "https://play-lh.googleusercontent.com/sZ_dS4zSSYFiWbWOL7fGfSH0OhTs4-icBA-wjpEphP0-twRpXogs9F3kB4LtK-Fh1hAN94yvStuoZuNYV8YISYk",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/I4yn0wn9_9rSj5HjRQsI61VHzqz2qbbgNL9UnW3BMDKA7F5Xig4Vqagt1tayuCieTVuGO2ofmQ8ftGvgKfIt",
+    "https://play-lh.googleusercontent.com/GVuwn_qBDF7fL7YAuPW_7NL9662HqCitiyzWxv6jBW5iyltw6ilWpjFWRB2dNMhjXd7mJSRpJNq5K0jkxES7V3o",
+    "https://play-lh.googleusercontent.com/Os4eZ57URFub-uEu3dRpulRT1t8QA8JLWFV76lXJUWaJ6tB2Bu5Sflf58w3wsGeun1ts4gy-fiZPTHWdHls2_fo",
+    "https://play-lh.googleusercontent.com/H91LBy4WPohiLGtb5zTpIOdaI-v44cq83-70zgC_7R0_gZRUh-1BS2au0L_7Vk_XPdwb4o5pp5dQBveWGghfMg",
+    "https://play-lh.googleusercontent.com/4LG1KpHpgz55K2-j-DU7_bXSHllmyOM9esviX9hDUSQix63wa4xL56XzB_OjR8XnjU51bOWhLshffArMJj7mwg",
+    "https://play-lh.googleusercontent.com/KWgm7UADfzoIEbpP8bW1h0Ah8cMvSY7TD9yRqsQVsgnTB42IIU38cfmBI6dNvLDQ2Tcq2MEVYYZp4VczKkqkWg",
+    "https://play-lh.googleusercontent.com/ozJ-P_vKpiS1XJO96bQaDM7uEc0sm3k3hXEebVBdL4xqEagKbRMTwxYGfKrwC9GyyKQ6CcmvldBabecR38kX",
+    "https://play-lh.googleusercontent.com/6HZS_fPdudZfMVCJLFFZcm0T-aZ3FB2e9oC1YI0VtX0DmEOpw1vPe3VMAAhYFDjSrFx1oqg5aDyfPIMjzrQ8pA"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 776,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "2.2.9-GOOGLE",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Mar 13, 2026",
+  "updated": "2026-12-04",
+  "recentChanges": "Added\n* Per-folder deletion rules\n* Show/hide file extensions\n* Adobe DNG &amp; RAW support\n* Empty Folder Cleaner\n* System-wide HTTP download interception\n* Configurable index badge\n* Automatic index synchronization\n* Mobile browser quick guide\n* Interactive tab gestures guide\n* Tab swipe safeguards\n* Setup wizard appearance step",
+  "playUrl": "https://play.google.com/store/apps/details?id=za.kilowatch.ultimatefilemanager&hl=en&gl=us",
+  "privacyPolicy": "https://kilowatch.co.za/UFM/UFMPrivacyPolicy.html",
+  "versionHistory": [
+    {
+      "version": "2.2.9-GOOGLE",
+      "date": "2026-12-04",
+      "changes": "Added\n* Per-folder deletion rules\n* Show/hide file extensions\n* Adobe DNG &amp; RAW support\n* Empty Folder Cleaner\n* System-wide HTTP download interception\n* Configurable index badge\n* Automatic index synchronization\n* Mobile browser quick guide\n* Interactive tab gestures guide\n* Tab swipe safeguards\n* Setup wizard appearance step"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Ultimate File Manager Pro APK - Free Android App Download",
+    "metaDescription": "Download Ultimate File Manager Pro APK to easily manage, sync, and transfer files on your phone or Android TV. Fast, secure, and easy to use.",
+    "intro": [
+      "Ultimate File Manager Pro by KiloWatch is a versatile tool designed to help you organize and transfer files on Android phones, tablets, and TV devices. It provides a comprehensive solution for managing local storage, cloud drives, and network connections in one place.",
+      "What sets this app apart is its focus on performance and privacy. It functions as a dual-pane manager that works seamlessly on both mobile touchscreens and Android TV remotes, allowing you to move files quickly without needing extra cables or complicated setup commands."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Wireless File Access",
+        "text": "Turn your device into a web server to upload or download files directly through a computer browser without needing a USB cable."
+      },
+      {
+        "title": "Dual-Pane Management",
+        "text": "Use a split-screen view to easily copy, move, or compare files between different folders, network locations, or cloud services."
+      },
+      {
+        "title": "Broad Network Support",
+        "text": "Connect to a wide range of services including Google Drive, OneDrive, Dropbox, and various network protocols like SMB, FTP, and SFTP."
+      },
+      {
+        "title": "Built-in Download Manager",
+        "text": "Handle HTTP and BitTorrent downloads directly within the app, featuring tools to pause, resume, and manage your storage space."
+      },
+      {
+        "title": "Storage Analysis",
+        "text": "Use the visual analyzer to find large files or bulk duplicates, helping you clear up space on your internal storage or SD cards."
+      },
+      {
+        "title": "Media Player",
+        "text": "Stream your media directly from cloud or network sources with support for custom subtitles and direct audio extraction."
+      }
+    ],
+    "benefits": [
+      "Manage files on your TV using a remote-friendly interface.",
+      "Sync data automatically between your device and cloud storage.",
+      "Improve your privacy with local-first data routing.",
+      "Find and remove duplicate files to save storage space.",
+      "Quickly install apps from your PC browser."
+    ],
+    "useCases": [
+      {
+        "title": "TV Media Organization",
+        "text": "Easily move movies or photos from your computer to your Android TV for a better viewing experience."
+      },
+      {
+        "title": "Cloud Backup",
+        "text": "Keep your important documents synchronized between your phone and your preferred cloud services automatically."
+      },
+      {
+        "title": "Quick File Transfers",
+        "text": "Send large files from your smartphone to a desktop computer using the built-in local web server feature."
+      }
+    ],
+    "pros": [
+      "Works perfectly with Android TV remotes",
+      "Does not require USB cables for file transfers",
+      "Supports a huge variety of cloud and network protocols",
+      "Clean dual-pane interface for efficient organization"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Some advanced features may require setup"
+    ],
+    "whatsNew": "The latest version introduces folder deletion rules, support for Adobe DNG and RAW files, an empty folder cleaner, and improved tab navigation.",
+    "faqs": [
+      {
+        "q": "Is Ultimate File Manager Pro free?",
+        "a": "Yes, it is available as a free app for Android."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is a secure app that focuses on local privacy and does not track your data."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, the app is specifically built with a native interface designed for Android TV and remote navigation."
+      },
+      {
+        "q": "Do I need a USB cable to transfer files?",
+        "a": "No, you can transfer files wirelessly by turning your device into a local web server."
+      },
+      {
+        "q": "Can I use it to manage cloud storage?",
+        "a": "Yes, it supports many cloud services including Google Drive, OneDrive, and Dropbox."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.2.9-GOOGLE",
+    "writtenAt": "2026-12-13T16:36:19.792Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:16.130Z"
+}

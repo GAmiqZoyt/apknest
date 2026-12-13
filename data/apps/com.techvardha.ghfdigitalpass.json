@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "GHF DigiPass APK - Official Student Management App",
+    "metaDescription": "Download the official GHF DigiPass APK for Android. Manage student attendance, digital IDs, and fee payments in one secure, ad-free mobile app.",
+    "intro": [
+      "GHF DigiPass is a mobile application developed by the Global Healing Foundation to help students, parents, and volunteers manage their organizational tasks. It serves as a central hub for tracking activities, verifying identity, and handling financial records directly from a smartphone.",
+      "This application stands out by replacing traditional paper or plastic ID cards with a modern digital alternative. It is built to be fast and lightweight, ensuring users can access their information even when they have a poor internet connection."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital ID Card",
+        "text": "Access your student identity pass directly from your phone with a clean design that shows your profile and verification status."
+      },
+      {
+        "title": "Attendance Monitoring",
+        "text": "Keep track of your class attendance and volunteer hours with real-time logs that show specific session dates and details."
+      },
+      {
+        "title": "Fee Management",
+        "text": "View your payment history and current status for any calendar year, making it easy to identify which months are paid or unpaid."
+      },
+      {
+        "title": "Instant Notifications",
+        "text": "Receive timely alerts about organizational announcements, upcoming events, and important updates regarding your membership."
+      },
+      {
+        "title": "Flexible Display Modes",
+        "text": "Choose between a bright light mode or an elegant dark mode to ensure the app is comfortable to use in any lighting condition."
+      },
+      {
+        "title": "Offline Functionality",
+        "text": "The app allows for quick access to your digital pass and records even if you are in an area with weak network connectivity."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for physical ID cards.",
+      "Quickly check your payment status.",
+      "Stay informed with real-time alerts.",
+      "Efficient and low battery consumption.",
+      "Simple interface for easy navigation."
+    ],
+    "useCases": [
+      {
+        "title": "School Check-ins",
+        "text": "Students can use their digital ID card on their phone for instant identity verification at classes."
+      },
+      {
+        "title": "Volunteer Tracking",
+        "text": "Volunteers can monitor their session history and keep track of their Seva activities through the attendance logs."
+      },
+      {
+        "title": "Financial Planning",
+        "text": "Parents can review payment records to ensure all dues are paid and accounts remain active for library and course access."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs.",
+      "Contains no advertisements.",
+      "Very lightweight and responsive.",
+      "Supports secure offline access."
+    ],
+    "cons": [
+      "Designed only for members of the GHF community.",
+      "Requires Android 7.0 or higher."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is GHF DigiPass free to download?",
+        "a": "Yes, this app is free and does not include any in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application is completely free of advertisements."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app is an official release from the Global Healing Foundation and uses secure servers to protect your data."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "This app is designed primarily for smartphone interfaces and may not be compatible with Android TV."
+      },
+      {
+        "q": "Does this app work on Huawei devices?",
+        "a": "The app is compatible with Android 7.0 and higher, so it should function on any device that supports standard Android applications."
+      },
+      {
+        "q": "Do I need an internet connection to see my pass?",
+        "a": "No, the app supports offline access, allowing you to view your digital pass even with a weak or nonexistent internet connection."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.16",
+    "writtenAt": "2026-12-13T17:04:21.947Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:37:47.512Z"

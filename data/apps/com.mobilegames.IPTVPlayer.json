@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 86,
+  "ratings": 90,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "1.0.6",
@@ -51,9 +51,99 @@
     "checkedAt": "2026-12-09T12:57:39.715Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "IPTV Player: M3U & Xtream APK Download",
+    "metaDescription": "Download IPTV Player: M3U & Xtream for Android. Manage your own playlists, EPG guides, and live streams easily on your phone, tablet, or Android TV.",
+    "intro": [
+      "IPTV Player: M3U & Xtream is a versatile media application designed for users who already have an existing IPTV service subscription. It acts as a bridge, allowing you to organize and watch your content by importing your own M3U playlists or logging in with Xtream Codes details provided by your service.",
+      "The application prioritizes user privacy and simplicity. It does not provide any video content or channels itself. Instead, it functions as a clean, reliable player that keeps your personal media library, TV schedules, and favorite shows organized in one interface on your Android devices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Import Options",
+        "text": "Easily add content by pasting M3U or M3U8 links, importing M3U files from your device, or using your Xtream Codes login credentials."
+      },
+      {
+        "title": "EPG Guide Support",
+        "text": "Automatically load and display XMLTV schedules so you can see what is currently playing and what is coming up next on your favorite channels."
+      },
+      {
+        "title": "Dual Playback Engines",
+        "text": "The app includes both a native hardware-accelerated engine and a compatibility engine to ensure smooth playback across various stream formats."
+      },
+      {
+        "title": "Smart Organization",
+        "text": "Channels, movies, and series are automatically sorted into groups with support for favorites, search, and recent history for quick access."
+      },
+      {
+        "title": "Android TV Optimized",
+        "text": "The interface is fully compatible with TV remotes, making navigation simple and intuitive on your large screen or streaming box."
+      },
+      {
+        "title": "Parental Controls",
+        "text": "Protect your content by using the built-in 4-digit PIN lock to hide specific channel groups from unauthorized viewers."
+      }
+    ],
+    "benefits": [
+      "Privacy-focused design with no ads or external analytics.",
+      "Fast and simple setup process for your existing IPTV services.",
+      "Supports picture-in-picture mode for multitasking while watching.",
+      "Keeps all your data stored locally on your device for security."
+    ],
+    "useCases": [
+      {
+        "title": "Centralizing Playlists",
+        "text": "Manage multiple M3U links and Xtream logins in one place to avoid switching between different apps."
+      },
+      {
+        "title": "Living Room Viewing",
+        "text": "Use the app on your Android TV or Fire TV to navigate live channels using only your standard remote control."
+      },
+      {
+        "title": "Content Management",
+        "text": "Easily browse through your provider's movie and series libraries using the visual poster grid layout."
+      }
+    ],
+    "pros": [
+      "Fully supports Android TV and Google TV remotes.",
+      "No advertisements or tracking included.",
+      "Includes a demo playlist for testing purposes.",
+      "Supports HLS and DASH streaming protocols."
+    ],
+    "cons": [
+      "Requires you to have your own external IPTV service provider.",
+      "Some advanced features require a Pro subscription.",
+      "Does not include any built-in channels or content."
+    ],
+    "whatsNew": "The app now offers full support for Android TV and Google TV remotes and includes fixes for playback crashes on certain live channels.",
+    "faqs": [
+      {
+        "q": "Is the app free to use?",
+        "a": "Yes, you can use the app for free with a single playlist, basic playback, and search. A Pro subscription is available for additional features."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "The app does not collect user data, has no ads, and stores your credentials locally on your own device."
+      },
+      {
+        "q": "Does this app include pre-installed channels?",
+        "a": "No, it is a player only. You must provide your own playlist or service login to view content."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it is fully optimized for Android TV and Google TV, allowing you to use your remote to change channels and control playback."
+      },
+      {
+        "q": "What version of Android is required?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.6",
+    "writtenAt": "2026-12-13T16:40:34.012Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:49.821Z"
+  "fetchedAt": "2026-12-13T14:32:38.211Z"
 }

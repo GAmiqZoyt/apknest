@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 46777,
+  "ratings": 46779,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "26.2623.81",
@@ -45,7 +45,12 @@
       "changes": "Advent is here—and so is a new version of the Moj Telekom app!\nOpen Magenta Moments and claim your Advent treat.\nDiscover what’s new and enjoy an even better app experience.\n\nWishing you a joyful holiday season,\nThe Moj Telekom app team"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.mobilisis.fleet.cnv.driver",
+    "com.mobilisis.spotium.ht",
+    "hr.tht.espots",
+    "hr.telekomcloud.storage"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T16:00:38.090Z"
+  "fetchedAt": "2026-12-13T14:45:18.339Z"
 }

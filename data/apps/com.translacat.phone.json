@@ -47,8 +47,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "TranslaCat: Game Translator APK Download",
+    "metaDescription": "Translate console and TV game text in real-time with TranslaCat. Enjoy 59 languages, live AI translations, and free phone-based game text support.",
+    "intro": [
+      "TranslaCat is a specialized tool for gamers who want to understand game text on their consoles or TVs in their native language. It is designed for players who enjoy titles that may not have official localization, allowing them to follow stories and menus in one of 59 available languages.",
+      "The application stands out by providing live, AI-powered translations directly to your mobile device or TV screen. It eliminates the need for camera-based scanning by working directly with console signals or Android TV/Google TV setups, ensuring a smooth gaming experience without waiting for official game patches."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Console Translation",
+        "text": "Get instant text translations for your PS5 and Xbox games without using your camera by leveraging remote connections."
+      },
+      {
+        "title": "Free Phone Mode",
+        "text": "View game translations directly on your smartphone screen for free while playing your favorite console games."
+      },
+      {
+        "title": "Android TV Integration",
+        "text": "Display translations directly over your game on a compatible Android TV or Google TV using a simple QR code pairing process."
+      },
+      {
+        "title": "Extensive Language Support",
+        "text": "Access 59 different languages, including recent additions like Persian, Urdu, Bengali, and Armenian."
+      },
+      {
+        "title": "Customizable Overlay",
+        "text": "Adjust the size, position, and opacity of the translation box on your screen to suit your personal preferences."
+      },
+      {
+        "title": "Smart Recognition",
+        "text": "The app identifies dialogs and sign-in screens automatically, ensuring translation remains accurate and consistent."
+      }
+    ],
+    "benefits": [
+      "Follow complex game stories in your preferred language.",
+      "Access translated menus and hints instantly.",
+      "Enjoy a cleaner look by using subtitle-only mode.",
+      "Experience improved translation speed and stability."
+    ],
+    "useCases": [
+      {
+        "title": "Translating Subtitles",
+        "text": "Turn on in-game subtitles and let TranslaCat display them in your language, keeping the screen clutter-free."
+      },
+      {
+        "title": "Menu Navigation",
+        "text": "Translate full-screen menus, settings, and objective hints to understand game mechanics in a foreign language."
+      },
+      {
+        "title": "Console Gaming",
+        "text": "Use your phone as a live translation screen for PS5 and Xbox titles that lack native language support."
+      }
+    ],
+    "pros": [
+      "No camera required for console translations",
+      "Supports 59 languages",
+      "Free to use in phone mode",
+      "Regular updates and AI improvements"
+    ],
+    "cons": [
+      "TV mode requires a paid subscription",
+      "Not compatible with external Android TV boxes for HDMI overlay",
+      "Requires stable Wi-Fi for optimal performance"
+    ],
+    "whatsNew": "The latest version adds new AI languages like Persian and Bengali, enhances speed, and improves Samsung TV compatibility and PS5 connection stability.",
+    "faqs": [
+      {
+        "q": "Is TranslaCat free to use?",
+        "a": "Yes, the phone mode is completely free. Translation on the TV and advanced AI features require a subscription."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "TranslaCat is an independent tool that does not store console passwords and respects your privacy."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it works on integrated Android TV and Google TV systems. External Android TV boxes are not supported for HDMI overlays."
+      },
+      {
+        "q": "Do I need a camera for translation?",
+        "a": "No, the app uses remote connection methods for consoles, meaning you do not need to point your camera at the TV."
+      },
+      {
+        "q": "How many languages are supported?",
+        "a": "The app currently supports 59 different languages, including Arabic, Turkish, and many others."
+      },
+      {
+        "q": "Does it work with any game?",
+        "a": "It works with games on your PS5 or Xbox, provided you turn on the subtitles for the best dialogue translation experience."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:38:32.043Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:16:00.183Z"

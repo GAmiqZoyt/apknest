@@ -45,8 +45,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MRAeasy APK: Official Tax Filing App for Mauritian Employers",
+    "metaDescription": "Download the official MRAeasy APK for secure, convenient PAYE and contribution filing. Manage Mauritian tax obligations easily from your Android device.",
+    "intro": [
+      "MRAeasy is the official mobile application created by the Mauritius Revenue Authority, specifically designed to help local employers handle their tax obligations. It provides a digital platform for filing and paying Pay-As-You-Earn (PAYE) taxes, alongside contributions for the National Pension Fund and the National Solidarity Fund.",
+      "This application streamlines the administrative workload for employers by pre-filling employee information, significantly reducing manual data entry. It offers a practical way to manage monthly tax returns, view past submission history, and organize pending payments directly from a smartphone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Automated Prefilling",
+        "text": "The app automatically populates employee details upon login to speed up the filing process."
+      },
+      {
+        "title": "Consolidated Returns",
+        "text": "Employers can manage both PAYE and mandatory contributions within a single return submission."
+      },
+      {
+        "title": "Flexible Editing",
+        "text": "Users have the ability to manually add new employees or update existing records as needed."
+      },
+      {
+        "title": "Submission History",
+        "text": "The app stores and displays the last five submitted tax returns for easy reference."
+      },
+      {
+        "title": "Payment Management",
+        "text": "Users can handle pending payments through authorized methods like Direct Debit or at the MRA Cash Office."
+      },
+      {
+        "title": "Offline Browsing",
+        "text": "Employers can review app content without an internet connection, only needing data for logins and submissions."
+      }
+    ],
+    "benefits": [
+      "Simplifies monthly tax compliance for employers.",
+      "Saves time by pre-loading employee data.",
+      "Reduces paperwork through digital filing.",
+      "Offers a clear record of recent tax submissions.",
+      "Provides secure methods for making payments."
+    ],
+    "useCases": [
+      {
+        "title": "Monthly Tax Filing",
+        "text": "Employers use the app to submit their monthly PAYE and contribution returns quickly."
+      },
+      {
+        "title": "Record Maintenance",
+        "text": "Easily add new staff members to the payroll system or correct existing employee information."
+      },
+      {
+        "title": "Payment Processing",
+        "text": "Handle tax payments securely via Direct Debit or coordinate visits to the MRA Cash Office."
+      }
+    ],
+    "pros": [
+      "Developed and managed by the Mauritius Revenue Authority.",
+      "Free to use with no in-app purchases or ads.",
+      "Reduces manual entry errors.",
+      "Accessible for review even without an active internet connection."
+    ],
+    "cons": [
+      "Requires an internet connection for actual filing and payments.",
+      "Limited to the last five returns for history viewing.",
+      "Not intended for personal income tax filing by individual employees."
+    ],
+    "whatsNew": "The latest update includes the new 2026 Income Tax filing options and an improved user interface for searching MRA e-Invoicing receipts.",
+    "faqs": [
+      {
+        "q": "Is the MRAeasy app free to download and use?",
+        "a": "Yes, MRAeasy is a completely free app provided by the Mauritius Revenue Authority with no hidden costs or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, as it is the official tool developed by the Mauritius Revenue Authority for tax management."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires Android 4.4 or higher to function correctly."
+      },
+      {
+        "q": "Does this app work for personal income tax?",
+        "a": "The app is primarily designed for employers to file PAYE and contributions for their employees."
+      },
+      {
+        "q": "Can I use this on Android TV or Huawei devices?",
+        "a": "The app is designed for mobile devices. While it may install on many Android systems, it is optimized for smartphone use and functionality on TV interfaces is not guaranteed."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "4.6.6",
+    "writtenAt": "2026-12-13T16:20:31.612Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:37:45.333Z"

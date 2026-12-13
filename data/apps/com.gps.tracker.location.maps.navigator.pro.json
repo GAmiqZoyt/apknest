@@ -22,10 +22,10 @@
     "https://play-lh.googleusercontent.com/qFK48SGtNLcDmQutu3YKJtuhw24O9jENtEwNvFXPQl0a2CRmhJWUGIR2dxBNKI_0Uf2DTP80y_pWoh0V8IUm6g"
   ],
   "video": "",
-  "score": 3.7,
-  "ratings": 375,
-  "installs": "100,000+",
-  "minInstalls": 100000,
+  "score": 3.5,
+  "ratings": 499,
+  "installs": "500,000+",
+  "minInstalls": 500000,
   "version": "1.0.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -44,11 +44,100 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/gps-tracker-%E2%80%93-live-location/com.gps.tracker.location.maps.navigator.pro",
+    "checkedAt": "2026-12-13T14:40:45.549Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "GPS Tracker – Live Location APK for Android",
+    "metaDescription": "Download the official GPS Tracker – Live Location APK to share real-time positions, find nearby places, and set safety zones easily.",
+    "intro": [
+      "GPS Tracker – Live Location is a helpful tool designed to help you view your current position, share whereabouts with trusted people, and discover points of interest around you. Built by gioia mia I, this application offers a straightforward way to manage location needs on your Android device.",
+      "Whether you want to keep track of frequent addresses or set up safety zones with smart notifications, this utility provides flexible map options and real-time updates in a single, easy-to-use platform."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Location Tracking",
+        "text": "Share your live location with trusted contacts and stay connected through continuous updates on the map."
+      },
+      {
+        "title": "Nearby Places Discovery",
+        "text": "Quickly find essential spots around you, such as gas stations, restaurants, stores, and parking areas."
+      },
+      {
+        "title": "Custom Safety Zones",
+        "text": "Set up location boundaries and receive notifications when a shared device enters or leaves the designated area."
+      },
+      {
+        "title": "Saved Addresses",
+        "text": "Bookmark your favorite and frequently visited locations for fast access whenever you need them."
+      },
+      {
+        "title": "Multiple Map Views",
+        "text": "Switch between different map styles to explore and view your surroundings in the way that suits you best."
+      }
+    ],
+    "benefits": [
+      "Quickly check your current GPS position with clear map details.",
+      "Easily share location updates with friends who have given consent.",
+      "Save important and frequently used addresses for future visits.",
+      "Receive smart notifications for safety zone updates.",
+      "Locate nearby amenities like ATMs and restaurants without hassle."
+    ],
+    "useCases": [
+      {
+        "title": "Finding Local Amenities",
+        "text": "Quickly locate nearby parking lots, gas stations, or eateries when traveling in an unfamiliar area."
+      },
+      {
+        "title": "Sharing Location with Family",
+        "text": "Keep trusted contacts informed of your live whereabouts during daily commutes or trips."
+      },
+      {
+        "title": "Monitoring Safety Zones",
+        "text": "Receive alerts when a connected device enters or leaves a specific pre-set boundary."
+      }
+    ],
+    "pros": [
+      "Provides real-time GPS updates and tracking",
+      "Includes helpful safety zone alerts",
+      "Allows you to save favorite addresses",
+      "Offers multiple map display options"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires active location permissions to function properly"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is GPS Tracker – Live Location free to download?",
+        "a": "Yes, this app is completely free to install and use."
+      },
+      {
+        "q": "Does the app contain in-app purchases?",
+        "a": "No, there are no in-app purchases available."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need Android 7.0 or higher to run this application."
+      },
+      {
+        "q": "Is it safe to download the APK from ApkNest?",
+        "a": "Yes, ApkNest only provides original, unmodified application files."
+      },
+      {
+        "q": "Can I use this app to track people without their consent?",
+        "a": "No, the app is strictly intended for locating your own devices and sharing with trusted contacts who have provided consent."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.0",
+    "writtenAt": "2026-12-13T15:20:49.792Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:39:38.117Z"
+  "fetchedAt": "2026-12-13T14:40:45.045Z"
 }

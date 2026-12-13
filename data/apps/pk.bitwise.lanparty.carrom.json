@@ -47,8 +47,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Carrom LAN Party: Offline APK Download",
+    "metaDescription": "Enjoy local multiplayer carrom games without internet. Download Carrom LAN Party: Offline APK to play with friends using Wi-Fi or a hotspot.",
+    "intro": [
+      "Carrom LAN Party: Offline is a digital board game that brings the classic tabletop experience to your Android device. It is designed for friends and family who want to play together in the same room without needing an active internet connection.",
+      "What sets this game apart is its ability to turn a mobile device into a central game board. By connecting through a local Wi-Fi network or a phone hotspot, multiple players can join the same match instantly, making it perfect for social gatherings."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Local Multiplayer",
+        "text": "Host a game on one phone and have friends join directly via a QR code scan, all without using data or internet."
+      },
+      {
+        "title": "Realistic Physics",
+        "text": "The game uses accurate mechanics for coins, strikers, and board friction to replicate the feel of playing on a real carrom board."
+      },
+      {
+        "title": "Versatile Game Modes",
+        "text": "Choose between classic team rules or a points-based system for up to four players."
+      },
+      {
+        "title": "Solo Practice",
+        "text": "If you are alone, you can compete against computer-controlled opponents with adjustable difficulty levels."
+      },
+      {
+        "title": "Player Controls",
+        "text": "Use simple slingshot-style gestures or precision buttons to control your aim and shooting power."
+      },
+      {
+        "title": "Persistent Gameplay",
+        "text": "If a connection drops, players can rejoin their session, and the game maintains progress even if a host phone screen is turned off."
+      }
+    ],
+    "benefits": [
+      "Play anywhere, even in areas with no signal.",
+      "Zero ads for an uninterrupted experience.",
+      "No account registration required.",
+      "Supports up to four players in a single match.",
+      "Respects your privacy with no data tracking."
+    ],
+    "useCases": [
+      {
+        "title": "Family Gatherings",
+        "text": "Keep everyone entertained at home by setting up a quick match that everyone can join on their own phones."
+      },
+      {
+        "title": "Road Trips",
+        "text": "Enjoy a fun competitive session during long travels without worrying about cellular data usage or stable internet."
+      },
+      {
+        "title": "Social Hangouts",
+        "text": "Turn a picnic or café visit into a mini-tournament where friends can join and leave seamlessly."
+      }
+    ],
+    "pros": [
+      "Works entirely offline via local network",
+      "Realistic board physics and mechanics",
+      "No advertisements",
+      "Easy QR code setup for guests"
+    ],
+    "cons": [
+      "Hosting requires an in-app purchase",
+      "Requires Android 8.0 or higher",
+      "Only one person needs the app to host, but guests must use a browser"
+    ],
+    "whatsNew": "The initial release introduces the ability to host local carrom matches where friends can join easily using a QR code.",
+    "faqs": [
+      {
+        "q": "Is this app free to download?",
+        "a": "Yes, you can download the app for free. Joining games and playing against the computer are included at no cost."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "Yes, the app is safe and does not collect personal data, track your activity, or show ads."
+      },
+      {
+        "q": "Do all players need to install the app?",
+        "a": "Only the host needs to install the application. Other players can join the game through their phone's web browser after scanning a QR code."
+      },
+      {
+        "q": "Does this game require an internet connection?",
+        "a": "No, it is built to run entirely offline using a local Wi-Fi connection or a mobile hotspot."
+      },
+      {
+        "q": "Can I play against the computer?",
+        "a": "Absolutely. You can play against easy, medium, or hard computer opponents in various modes when you don't have friends around to play."
+      },
+      {
+        "q": "Are there in-app purchases?",
+        "a": "Yes, while the app is free to download, hosting a game on your own phone is a one-time in-app purchase. You get a 3-day trial after hosting your first game."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.2",
+    "writtenAt": "2026-12-13T17:02:47.934Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:43:03.886Z"

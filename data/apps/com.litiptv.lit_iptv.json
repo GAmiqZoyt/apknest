@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/kCxrrVX-miw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 777,
+  "ratings": 785,
   "installs": "50,000+",
   "minInstalls": 50000,
   "version": "Varies with device",
@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-10T15:30:16.106Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Lit IPTV - Smart IPTV Player APK for Android",
+    "metaDescription": "Download Lit IPTV APK to manage your M3U playlists and Xtream Codes. Experience a high-quality video player with EPG, recording, and multi-device sync.",
+    "intro": [
+      "Lit IPTV is a comprehensive video player designed for users who want to organize their own M3U playlists and Xtream Codes logins in one place. It serves as a centralized hub for your media, allowing you to access live TV, movies, and series through your own authorized service providers.",
+      "This application distinguishes itself with a clean interface and smart features like cross-device synchronization and automatic metadata fetching. It is ideal for those who need a reliable, feature-rich player that handles both live broadcasts and on-demand content with ease."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Media Library",
+        "text": "Combine multiple IPTV servers and playlists into a single, cohesive library for easier browsing."
+      },
+      {
+        "title": "Live TV and EPG",
+        "text": "Enjoy live streaming with a fully functional 24-hour electronic program guide that refreshes automatically in the background."
+      },
+      {
+        "title": "Recording and Catch-up",
+        "text": "Record live programs directly to your device and use the catch-up feature to replay past broadcasts supported by your provider."
+      },
+      {
+        "title": "Rich Metadata",
+        "text": "The app automatically adds posters, ratings, cast information, and trailers to your movie and series collections."
+      },
+      {
+        "title": "Advanced Player Controls",
+        "text": "Includes hardware-accelerated playback, subtitle customization, picture-in-picture mode, and adjustable playback speeds."
+      },
+      {
+        "title": "Profile Management",
+        "text": "Create custom profiles with PIN protection, including specific modes for children."
+      }
+    ],
+    "benefits": [
+      "Sync your favorites and watch progress across all your devices.",
+      "Easily hide, reorder, or rename channel groups for a personalized interface.",
+      "Choose your preferred start screen on Android TV devices.",
+      "Download content for offline viewing when an internet connection is unavailable.",
+      "Enjoy a privacy-focused experience with no tracking across other apps."
+    ],
+    "useCases": [
+      {
+        "title": "Consolidating Multiple Sources",
+        "text": "Perfect for users with several different IPTV subscriptions who want to see all their channels in one unified grid."
+      },
+      {
+        "title": "Scheduling Recordings",
+        "text": "Great for Android TV users who want to record live shows ahead of time to watch them later."
+      },
+      {
+        "title": "Family-Friendly Viewing",
+        "text": "Use the profile and PIN features to restrict content access and ensure a safe environment for younger viewers."
+      }
+    ],
+    "pros": [
+      "Clean and modern user interface",
+      "Comprehensive metadata for movies and series",
+      "Flexible EPG support including custom XMLTV URLs",
+      "Hardware acceleration for smooth video playback"
+    ],
+    "cons": [
+      "Does not provide any media content or channels itself",
+      "Requires a paid subscription for some advanced features",
+      "Relies entirely on the quality of your own IPTV provider"
+    ],
+    "whatsNew": "The latest update improves playback reliability for live TV, syncs watch progress across devices, and enhances M3U playlist loading speeds.",
+    "faqs": [
+      {
+        "q": "Is Lit IPTV free to use?",
+        "a": "The app is free to download, but it contains optional in-app purchases to unlock additional features."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Lit IPTV is a standard video player that prioritizes user privacy and does not track your activity across other apps."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, the app is fully optimized for Android TV and Fire TV devices, including support for scheduled recordings."
+      },
+      {
+        "q": "Does the app provide TV channels?",
+        "a": "No, Lit IPTV is strictly a media player. You must provide your own valid M3U playlists or Xtream Codes from an authorized source."
+      },
+      {
+        "q": "Can I use it offline?",
+        "a": "You can watch content you have previously downloaded for offline viewing, and the app functions in an offline-first manner."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:25:13.741Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:48.222Z"
+  "fetchedAt": "2026-12-13T14:32:37.453Z"
 }

@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 5156,
+  "ratings": 5386,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.2.7",
@@ -48,9 +48,99 @@
     "checkedAt": "2026-12-12T15:44:26.048Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PDF Toolkit: Viewer & Editor APK",
+    "metaDescription": "Download PDF Toolkit: Viewer & Editor APK to easily read, edit, convert, and manage documents on your Android device for free.",
+    "intro": [
+      "PDF Toolkit: Viewer & Editor is a handy utility application designed to help users manage their documents efficiently on Android devices. Whether you need to handle files for daily studying, office work, or quick signing, this app brings everything together in one convenient place.",
+      "Developed by yaohuo, this software lets you skip jumping between different apps by automatically scanning and opening multiple file formats. It focuses on keeping your document handling simple, fast, and entirely private right on your phone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Preview",
+        "text": "Automatically scans and opens common file formats like PDF, Word, PPT, and Excel so you can manage and search everything centrally."
+      },
+      {
+        "title": "Professional Editing Tools",
+        "text": "Make quick modifications and confirmations by adding text, using brushes, or including handwritten signatures directly on your files."
+      },
+      {
+        "title": "Image to PDF Conversion",
+        "text": "Quickly turn your phone pictures into a single document with batch importing and automatic layout generation."
+      },
+      {
+        "title": "Simple Interface",
+        "text": "Navigate through clear operation steps and an intuitive layout designed to make every task worry-free."
+      },
+      {
+        "title": "Local Processing",
+        "text": "Keep your personal information secure because all files are processed locally on your device without cloud uploads."
+      }
+    ],
+    "benefits": [
+      "Centralize all your study and office documents in one place.",
+      "Sign and annotate digital papers directly from your mobile phone.",
+      "Convert photos into shareable documents with a single tap.",
+      "Enjoy an organized workflow without needing multiple apps.",
+      "Keep your private files secure with local-only processing."
+    ],
+    "useCases": [
+      {
+        "title": "Office Work",
+        "text": "Review and sign work documents on the go without needing a computer."
+      },
+      {
+        "title": "Study Notes",
+        "text": "Open and annotate reading materials and textbooks for school or university."
+      },
+      {
+        "title": "Photo Sharing",
+        "text": "Quickly convert a batch of smartphone images into a PDF for printing or sharing."
+      }
+    ],
+    "pros": [
+      "Completely free with no in-app purchases",
+      "Contains no advertisements",
+      "Supports multiple popular file formats",
+      "Processes documents locally for privacy"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer",
+      "No latest change log provided"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is PDF Toolkit: Viewer & Editor free to download?",
+        "a": "Yes, the app is completely free to use and contains no in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Is my personal data safe while using the app?",
+        "a": "Yes, all files are processed directly on your local device and are never uploaded to the cloud."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or a newer version to run properly."
+      },
+      {
+        "q": "Can I convert pictures into documents?",
+        "a": "Yes, the application supports quick conversion of mobile photos into PDF format with batch import capabilities."
+      },
+      {
+        "q": "Can I edit and sign files inside the app?",
+        "a": "Yes, it provides practical editing tools including text addition, brushes, and handwritten signatures."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2.7",
+    "writtenAt": "2026-12-13T15:13:25.224Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:44:25.659Z"
+  "fetchedAt": "2026-12-13T14:35:11.605Z"
 }

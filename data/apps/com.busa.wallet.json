@@ -32,7 +32,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-16",
+  "updated": "2026-12-12",
   "recentChanges": "Yasta ahora es más seguro: Hemos reforzado la protección de nuestra aplicación",
   "playUrl": "https://play.google.com/store/apps/details?id=com.busa.wallet&hl=en&gl=us",
   "privacyPolicy": "https://uninetplus.bancounion.com.bo/UninetPlus/help/unimovilpoliticas#:~:text=No%20utilices%20datos%20obvios%20para,en%20contacto%20con%20el%20banco.",
@@ -44,7 +44,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-13T14:42:47.340Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Billetera Móvil Yasta APK - Secure Finance App",
@@ -136,5 +139,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:47:25.852Z"
+  "fetchedAt": "2026-12-13T14:42:47.001Z"
 }

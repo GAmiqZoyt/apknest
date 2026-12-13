@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 220,
+  "ratings": 231,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.0.35",
+  "version": "1.0.36",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 4, 2026",
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "recentChanges": "تحسينات عامة على اللعبة\nوإصلاحات لتجربة أسلس\n\nGeneral improvements to the game\nand fixes for a smoother experience",
   "playUrl": "https://play.google.com/store/apps/details?id=no.end.koutbh&hl=en&gl=us",
   "privacyPolicy": "https://koutbh.com/en/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.36",
+      "date": "2026-12-12",
+      "changes": "تحسينات عامة على اللعبة\nوإصلاحات لتجربة أسلس\n\nGeneral improvements to the game\nand fixes for a smoother experience"
+    },
     {
       "version": "1.0.35",
       "date": "2026-12-07",
@@ -46,11 +51,109 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/koutbh-bahraini-kout-online/no.end.koutbh",
+    "checkedAt": "2026-12-13T14:40:36.213Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "KoutBH - Bahraini Kout Card Game APK | ApkNest",
+    "metaDescription": "Download KoutBH - كوت بحريني for Android. Enjoy the authentic Bahraini partnership card game with friends or bots online. Free to play.",
+    "intro": [
+      "KoutBH is an engaging card game designed for fans of the traditional Bahraini Kout experience. Whether you want to play with four or six players, this app brings the classic Gulf partnership game directly to your mobile device, offering both online connectivity and offline practice options.",
+      "The app allows you to immerse yourself in authentic gameplay that mirrors real-life Bahraini rules, including specific bidding stages and trump suit selections. With options to play against real people or computer-controlled opponents, it serves as a versatile digital space for card enthusiasts of all levels."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Gameplay",
+        "text": "Choose between 4-player or 6-player matches to suit your group size."
+      },
+      {
+        "title": "Private Tables",
+        "text": "Create custom games and invite your friends to join using a simple link or room code."
+      },
+      {
+        "title": "Offline Practice",
+        "text": "Sharpen your card-playing skills at your own pace by playing against computer bots without needing an internet connection."
+      },
+      {
+        "title": "Authentic Rules",
+        "text": "The game faithfully incorporates traditional mechanics like Bab, Inzili, Hukm, and the use of Jokers."
+      },
+      {
+        "title": "Social Interaction",
+        "text": "Stay connected with others through in-game chat, join clans, and track your progress with daily challenges and monthly leaderboards."
+      },
+      {
+        "title": "Customization",
+        "text": "Personalize your gaming environment by choosing different character avatars, card backs, and table designs."
+      }
+    ],
+    "benefits": [
+      "Enjoy authentic Bahraini rules on your phone or tablet.",
+      "Play anytime against friends or intelligent bots.",
+      "Compete on global leaderboards to showcase your skills.",
+      "Unlock achievements and complete daily tasks for extra engagement.",
+      "Switch easily between Arabic and English interfaces."
+    ],
+    "useCases": [
+      {
+        "title": "Casual Socializing",
+        "text": "Use the private table feature to host a virtual card night with friends no matter where they are."
+      },
+      {
+        "title": "Skill Building",
+        "text": "Utilize the offline mode to practice complex maneuvers like bidding and trick-taking before entering competitive online lobbies."
+      },
+      {
+        "title": "Competitive Play",
+        "text": "Climb the monthly rankings and participate in achievements to prove you are among the top Kout players."
+      }
+    ],
+    "pros": [
+      "Supports both online multiplayer and offline practice.",
+      "Includes social features like clans and chat.",
+      "Provides a highly customizable experience with different table and card themes.",
+      "Available in both English and Arabic."
+    ],
+    "cons": [
+      "Includes advertisements during gameplay.",
+      "Contains optional in-app purchases for game items.",
+      "Requires an active internet connection for online multiplayer modes."
+    ],
+    "whatsNew": "The latest update focuses on general game improvements and technical fixes to provide a smoother and more stable playing experience.",
+    "faqs": [
+      {
+        "q": "Is KoutBH free to download?",
+        "a": "Yes, the game is free to download and play."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, KoutBH is a legitimate application available on official platforms and does not contain unauthorized modifications."
+      },
+      {
+        "q": "What are the system requirements?",
+        "a": "The app requires a device running Android 7.0 or higher."
+      },
+      {
+        "q": "Can I play against my friends?",
+        "a": "Yes, you can create private tables and invite your friends using a specific link or code."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for phones and tablets, though performance on Android TV may vary based on device compatibility."
+      },
+      {
+        "q": "Can I exchange game currency for real money?",
+        "a": "No, all in-game currency is for entertainment purposes only and holds no real-world cash value."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.36",
+    "writtenAt": "2026-12-13T16:53:03.862Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:46:48.782Z"
+  "fetchedAt": "2026-12-13T14:40:35.672Z"
 }

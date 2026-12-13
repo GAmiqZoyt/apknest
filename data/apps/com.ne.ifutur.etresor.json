@@ -43,8 +43,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "eTRESOR Niger APK - Secure Public Payment App",
+    "metaDescription": "Manage your public payments and state financial transactions easily with the official eTRESOR Niger app. Download the secure APK today.",
+    "intro": [
+      "eTRESOR Niger is the official financial application developed by the Directorate General of the Treasury and Public Accounting (DGTCP) of Niger. It is designed for citizens to interact with the government for various administrative financial tasks through their mobile devices.",
+      "This platform serves as a centralized hub for handling state-related monetary operations. By moving these processes to a digital environment, the app helps users manage their interactions with the treasury more efficiently and with greater transparency."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Administrative Payments",
+        "text": "Conveniently pay your required taxes and various administrative fees directly through the application."
+      },
+      {
+        "title": "Receipt Management",
+        "text": "Access and download your payment receipts digitally to keep a clear record of your transactions."
+      },
+      {
+        "title": "Receive Government Funds",
+        "text": "Get your government-issued payments, such as stipends, reimbursements, or scholarships, deposited directly into your account."
+      },
+      {
+        "title": "Real-time History",
+        "text": "Keep track of your financial activity by viewing a complete and up-to-date log of all your past transactions."
+      },
+      {
+        "title": "24/7 Access",
+        "text": "The service is available at any time of the day or night, ensuring you can manage your obligations whenever it is convenient for you."
+      }
+    ],
+    "benefits": [
+      "Simplifies administrative financial tasks.",
+      "Provides a secure environment for state transactions.",
+      "Eliminates the need to visit government offices for basic payments.",
+      "Ensures full transparency of your financial history with the State of Niger."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Taxes",
+        "text": "Use the app to quickly settle your tax obligations from your smartphone without needing to stand in line."
+      },
+      {
+        "title": "Tracking Government Benefits",
+        "text": "Students or citizens receiving government allowances can monitor the status of their payments directly in their accounts."
+      },
+      {
+        "title": "Keeping Records",
+        "text": "Download official payment proofs immediately after a transaction to ensure you always have documentation on hand."
+      }
+    ],
+    "pros": [
+      "Official application managed by the DGTCP",
+      "Completely free to use with no hidden in-app purchases",
+      "Clean interface that is easy to navigate",
+      "No advertisements to interrupt your user experience"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to function",
+      "Limited to users who interact with the Treasury of Niger"
+    ],
+    "whatsNew": "The latest version features a refreshed user interface for a better experience and includes overall performance optimizations.",
+    "faqs": [
+      {
+        "q": "Is eTRESOR Niger free to download?",
+        "a": "Yes, the app is free to download and use for all relevant government transactions."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application of the Directorate General of the Treasury and Public Accounting of Niger, built for secure administrative transactions."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "The app is optimized for mobile smartphones running Android 7.0 or higher and is not intended for Android TV use."
+      },
+      {
+        "q": "Can I use this app on any Android device?",
+        "a": "It requires Android 7.0 or newer. As long as your device meets this version requirement, you should be able to install it."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, the application is entirely free of advertisements and in-app purchases."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.3.1",
+    "writtenAt": "2026-12-13T16:46:29.474Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:40:24.254Z"

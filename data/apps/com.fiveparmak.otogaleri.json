@@ -27,17 +27,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.0.48",
+  "version": "1.0.50",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 26, 2026",
-  "updated": "2026-12-07",
-  "recentChanges": "🛠️ Fixed the game not opening on some phones\n🧑‍💼 CEO MANAGEMENT: you pick his margin, car types, budget and parking spots\n🅿️ 14 parking spots, a sales team, and move cars between spots\n👑 VIP Store: premium cars and VIP discounts in the shops\n🏠 Real estate: portfolio by type and city, half the rent can be collected daily\n🎁 Daily reward, sales streak, big auction every 10 minutes, daily rival\n💸 Cash gifts and emblems in clans, MY CARD on your profile\n⚡ Bug fixes",
+  "updated": "2026-12-13",
+  "recentChanges": "🏛️ GALLERY PRESTIGE: 6 areas, 5 steps. Grow your 3D gallery, visitors see it\n🚗 LEGENDS: a collection garage for 8 special 3D cars with their own mods\n🏙️ A THIRD BRANCH in a third city\n🤖 FULL MANAGER: your CEO mods the cars he buys, then sells them\n💪 Monthly POWER PASS\n🏠 REAL ESTATE: more listings in DEALS\n⚡ Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fiveparmak.otogaleri&hl=en&gl=us",
   "privacyPolicy": "https://5parmak.site/games/cardealer/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.50",
+      "date": "2026-12-13",
+      "changes": "🏛️ GALLERY PRESTIGE: 6 areas, 5 steps. Grow your 3D gallery, visitors see it\n🚗 LEGENDS: a collection garage for 8 special 3D cars with their own mods\n🏙️ A THIRD BRANCH in a third city\n🤖 FULL MANAGER: your CEO mods the cars he buys, then sells them\n💪 Monthly POWER PASS\n🏠 REAL ESTATE: more listings in DEALS\n⚡ Bug fixes"
+    },
     {
       "version": "1.0.48",
       "date": "2026-12-07",
@@ -47,9 +52,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Car Dealer Tycoon: Used Cars APK | Free Simulation",
+    "metaDescription": "Run your own vehicle sales business in Car Dealer Tycoon. Buy, repair, and sell cars to build your empire. Download the latest APK today.",
+    "intro": [
+      "Car Dealer Tycoon: Used Cars is a simulation game developed by Sevgi Melisa Uzun where you take control of a vehicle sales lot. Designed for players who enjoy business management and automotive repair, it challenges you to turn a small operation into a successful dealership.",
+      "The game offers a hands-on experience where you handle everything from inspecting cars at auctions to performing repairs and negotiating prices with customers. With over 70 different vehicles to discover and a progression system that spans multiple cities, there is plenty of content to explore."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Inventory Management",
+        "text": "Browse the market for used cars, bid in auctions, and inspect vehicles to identify damage before purchasing."
+      },
+      {
+        "title": "Repair and Restoration",
+        "text": "Get your hands dirty by washing, repairing, painting, and servicing vehicles to increase their resale value."
+      },
+      {
+        "title": "Sales Negotiation",
+        "text": "Set your own prices and interact directly with customers through coffee offers and test drives to close the best deals."
+      },
+      {
+        "title": "Business Expansion",
+        "text": "Hire staff like mechanics and sales agents, upgrade your facilities with new equipment, and open branches in new cities."
+      },
+      {
+        "title": "Global Competition",
+        "text": "Join clans, participate in weekly league events, and compete against other players on global leaderboards."
+      },
+      {
+        "title": "Story Progression",
+        "text": "Follow a 15-chapter campaign that guides you from humble beginnings to becoming a legendary dealer."
+      }
+    ],
+    "benefits": [
+      "Learn the basics of business management and profit tracking.",
+      "Enjoy a detailed 3D car collection and simulation experience.",
+      "Experience the excitement of bidding and bargaining in real-time.",
+      "Grow your business from a small lot to a vast empire across multiple cities."
+    ],
+    "useCases": [
+      {
+        "title": "Casual Gaming",
+        "text": "Ideal for short play sessions where you want to wash or repair a few cars while on the go."
+      },
+      {
+        "title": "Strategy Development",
+        "text": "Perfect for testing your ability to balance repair costs against potential selling prices to maximize revenue."
+      },
+      {
+        "title": "Competitive Play",
+        "text": "Join a clan and work together with others to climb the ranks in weekly global competitions."
+      }
+    ],
+    "pros": [
+      "Extensive variety of over 70 cars to collect.",
+      "Deep gameplay mechanics that cover the full lifecycle of vehicle sales.",
+      "Strong progression system with clan wars and leagues.",
+      "Detailed repair and cleaning features."
+    ],
+    "cons": [
+      "Includes advertisements that may interrupt gameplay.",
+      "Contains optional in-app purchases for those looking to accelerate progress."
+    ],
+    "whatsNew": "The latest update introduces a prestige gallery system, a legends garage for special cars, a new city branch, and a full manager feature for automated sales.",
+    "faqs": [
+      {
+        "q": "Is Car Dealer Tycoon: Used Cars free to play?",
+        "a": "Yes, the game is free to download and play, though it contains optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is an original, unmodified version of the game provided for your device."
+      },
+      {
+        "q": "What are the Android requirements?",
+        "a": "The game requires Android version 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Do I need an account to play?",
+        "a": "No, you can start running your dealership immediately without needing to create an account."
+      },
+      {
+        "q": "Can I play this on my tablet?",
+        "a": "Yes, as long as your tablet runs Android 8.0 or higher, you can enjoy the game."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.50",
+    "writtenAt": "2026-12-13T16:44:27.684Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:09:45.681Z"
+  "fetchedAt": "2026-12-13T14:49:51.412Z"
 }

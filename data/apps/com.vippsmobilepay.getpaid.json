@@ -45,8 +45,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Get Paid APK: Simple Business Payment Solutions",
+    "metaDescription": "Manage your business sales and accept payments easily with the Get Paid app from Vipps MobilePay. Download the secure app for your Android device today.",
+    "intro": [
+      "Get Paid is a finance application developed by Vipps MobilePay AS designed specifically for business owners. It provides a straightforward way to manage sales, track transactions, and handle payments using the Vipps MobilePay platform.",
+      "The app is built to simplify the merchant experience. By integrating with Open Amount and Shopping Basket solutions, it helps business managers oversee their revenue streams and request payments from customers quickly and efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Sales Tracking",
+        "text": "View your total daily sales figures directly within the app interface."
+      },
+      {
+        "title": "Transaction History",
+        "text": "Keep a full record of every transaction made across all your sales points in one organized place."
+      },
+      {
+        "title": "Multiple Unit Management",
+        "text": "Easily switch between different sales units if you manage more than one business location."
+      },
+      {
+        "title": "QR Payment Requests",
+        "text": "Instantly create and show fixed-amount QR codes to customers to process payments."
+      },
+      {
+        "title": "Shopping Basket Support",
+        "text": "Supports the latest basket solutions, allowing customers to pay for their items via QR scanning."
+      }
+    ],
+    "benefits": [
+      "Streamlines the payment collection process for merchants.",
+      "Provides a clear and instant snapshot of daily business performance.",
+      "Centralizes transaction data from various sales points.",
+      "Simplifies the checkout experience for your customers.",
+      "Offers a user-friendly way to manage your business financials on the go."
+    ],
+    "useCases": [
+      {
+        "title": "Retail Checkout",
+        "text": "Use the app at your store counter to accept payments by letting customers scan a QR code for their shopping basket."
+      },
+      {
+        "title": "Daily Reporting",
+        "text": "Check your app at the end of the day to get an accurate total of your sales without needing extra hardware."
+      },
+      {
+        "title": "Multi-Store Management",
+        "text": "Quickly toggle between different business branches to verify transactions happening at separate locations."
+      }
+    ],
+    "pros": [
+      "Completely free to use for businesses.",
+      "No in-app purchases or hidden costs.",
+      "Clean and refreshed user interface.",
+      "Efficient and reliable QR payment processing."
+    ],
+    "cons": [
+      "Requires registration with Vipps MobilePay and activation codes from your administrator.",
+      "Limited feature set focusing primarily on transaction tracking and payment requests."
+    ],
+    "whatsNew": "The app has been updated with a fresh design and now allows customers to pay for shopping baskets by scanning a QR code.",
+    "faqs": [
+      {
+        "q": "Is the Get Paid app free?",
+        "a": "Yes, the app is free to download and use for businesses registered with Vipps MobilePay."
+      },
+      {
+        "q": "Does this app contain ads or in-app purchases?",
+        "a": "No, there are no ads and no in-app purchases in this application."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 8.0 or higher to function correctly."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, Get Paid is the official business tool from Vipps MobilePay AS and is a legitimate, secure application."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile devices and is not intended for use on Android TV."
+      },
+      {
+        "q": "How do I get started?",
+        "a": "You must register your business with Vipps MobilePay, sign up for their solutions, and obtain an activation code from your business portal administrator."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2026.48.0",
+    "writtenAt": "2026-12-13T16:33:56.177Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-12T16:01:08.261Z"

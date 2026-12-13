@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/pdvvMArufXs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 139207,
+  "ratings": 139305,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.157",
-  "androidVersion": "7.0",
+  "version": "1.170",
+  "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 24, 2023",
-  "updated": "2026-12-02",
-  "recentChanges": "+ Version_1.157: Update levels.",
+  "updated": "2026-12-10",
+  "recentChanges": "Version 1.170: Update level",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dino.moto.race.master&hl=en&gl=us",
   "privacyPolicy": "https://zegostudio.com/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.170",
+      "date": "2026-12-10",
+      "changes": "Version 1.170: Update level"
+    },
     {
       "version": "1.157",
       "date": "2026-12-02",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:10:15.493Z"
+  "fetchedAt": "2026-12-13T14:50:08.260Z"
 }

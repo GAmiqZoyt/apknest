@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/BNcFpybQnN0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 382392,
+  "ratings": 382448,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "5.44.0",
+  "version": "5.45.0",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.tensquaregames.hunting.clash.wild.hunter.deer&hl=en&gl=us",
   "privacyPolicy": "https://regulations.tensquaregames.com/en/privacy_policy_en/",
   "versionHistory": [
+    {
+      "version": "5.45.0",
+      "date": "2026-12-04",
+      "changes": "Hello Hunters and Huntresses!\nOur newest update brings fixes to some issues you reported.\nPlay and check it out for yourself!"
+    },
     {
       "version": "5.44.0",
       "date": "2026-12-04",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:09:42.700Z"
+  "fetchedAt": "2026-12-13T14:49:48.373Z"
 }

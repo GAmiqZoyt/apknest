@@ -27,17 +27,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.0.46",
+  "version": "1.0.47",
   "androidVersion": "9",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 22, 2025",
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.clickU&hl=en&gl=us",
   "privacyPolicy": "https://clicku.app/privacypolicy",
   "versionHistory": [
+    {
+      "version": "1.0.47",
+      "date": "2026-12-12",
+      "changes": ""
+    },
     {
       "version": "1.0.46",
       "date": "2026-12-08",
@@ -50,9 +55,103 @@
     "checkedAt": "2026-12-12T15:51:24.340Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "ClickU: Caribbean Social App APK Download",
+    "metaDescription": "Download ClickU for Android to connect with Caribbean friends, find local jobs, watch videos, and chat. A free, all-in-one social experience.",
+    "intro": [
+      "ClickU is a social networking platform developed specifically for people across the Caribbean. Whether you live in the region or abroad, this app serves as a digital hub to help you stay connected with your community.",
+      "The app brings together a wide variety of tools, including social messaging, video sharing, and professional networking, all within a single interface designed to foster regional connections."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Social Networking",
+        "text": "Build a personal profile, share updates on your wall, and interact with friends from across the Caribbean islands."
+      },
+      {
+        "title": "Integrated Messaging",
+        "text": "The app includes a built-in messenger for private text chats, voice notes, and both voice and video calls."
+      },
+      {
+        "title": "Video Content",
+        "text": "Explore a variety of short-form videos, go live to broadcast to your followers, and follow your favorite content creators."
+      },
+      {
+        "title": "Job and Skill Marketplace",
+        "text": "Use the dedicated job radar to search for local employment opportunities or advertise your own professional skills to others."
+      },
+      {
+        "title": "Community Groups",
+        "text": "Connect with like-minded individuals by creating or joining clubs focused on sports and gaming."
+      },
+      {
+        "title": "Verification Badges",
+        "text": "Personalize your experience and work toward earning an official golden-star badge to showcase your presence on the platform."
+      }
+    ],
+    "benefits": [
+      "Keep in touch with friends and family from any location.",
+      "Access professional networking and local job listings.",
+      "Enjoy a multi-purpose app that replaces the need for several separate social tools.",
+      "Create and share original video content with a regional audience.",
+      "Join niche communities based on gaming and athletic interests."
+    ],
+    "useCases": [
+      {
+        "title": "Finding Employment",
+        "text": "Professionals can browse for job openings while employers can search for skilled workers within the community."
+      },
+      {
+        "title": "Building Relationships",
+        "text": "Users looking for new friendships or dating opportunities can meet people from various Caribbean nations."
+      },
+      {
+        "title": "Entertainment and Socializing",
+        "text": "Spend time watching short videos, participating in challenges, or chatting with neighbors about sports and gaming."
+      }
+    ],
+    "pros": [
+      "Offers a wide variety of social and professional tools in one place",
+      "Completely free to use with no hidden costs",
+      "Contains no advertisements",
+      "Dedicated focus on the Caribbean community"
+    ],
+    "cons": [
+      "Requires Android 9 or higher",
+      "User base is geographically focused"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is ClickU free to download and use?",
+        "a": "Yes, the app is completely free to download and does not feature any in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, ClickU does not contain any ads."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You must have Android 9 or higher to install and run this application."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "ClickU is an original, unmodified application that provides a secure social platform for its users."
+      },
+      {
+        "q": "Can I use this app on my Android TV?",
+        "a": "The app is primarily designed for mobile devices, so functionality on Android TV is not guaranteed."
+      },
+      {
+        "q": "Does the app work on Huawei devices?",
+        "a": "Yes, as long as your device runs Android 9 or higher, the app can be installed."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.47",
+    "writtenAt": "2026-12-13T16:43:46.357Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:51:24.048Z"
+  "fetchedAt": "2026-12-13T14:38:15.925Z"
 }

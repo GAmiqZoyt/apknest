@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download iCom APK for Secure Messaging",
+    "metaDescription": "iCom is a secure, decentralized messenger based on the Matrix protocol. Download the official Android APK for private chats, voice, and video calls.",
+    "intro": [
+      "iCom is a privacy-focused communication tool designed for users who want a secure way to connect with others. Developed by UZINFOCOM, this messenger utilizes the decentralized Matrix protocol, ensuring that your conversations remain private and under your control.",
+      "What sets iCom apart is its focus on end-to-end encryption across all features. Whether you are sending simple text messages, sharing files, or engaging in high-quality video conferences, the app ensures that your data is protected and inaccessible to unauthorized parties."
+    ],
+    "keyFeatures": [
+      {
+        "title": "End-to-End Encryption",
+        "text": "Every message and call is protected by robust encryption, ensuring that only the intended recipients can access your communication."
+      },
+      {
+        "title": "Versatile Messaging",
+        "text": "Send various types of files, images, and documents. You can also utilize voice messages, which include a handy pause feature for convenience."
+      },
+      {
+        "title": "High-Quality Calling",
+        "text": "The app supports one-on-one and group voice and video calls, powered by WebRTC technology for clear audio and visual performance."
+      },
+      {
+        "title": "Interactive Features",
+        "text": "Engage with your contacts using polls, threaded conversations, and screen sharing capabilities during video calls."
+      },
+      {
+        "title": "Group Management",
+        "text": "Create and manage both private and public groups with powerful tools, making it easy to coordinate with friends, family, or colleagues."
+      },
+      {
+        "title": "Decentralized Network",
+        "text": "Built on the open-standard Matrix network, this app allows you to communicate seamlessly with users on other compatible platforms."
+      }
+    ],
+    "benefits": [
+      "Protects your privacy with end-to-end encryption.",
+      "No ads or in-app purchases to disrupt your experience.",
+      "High-quality audio and video for professional communication.",
+      "Cross-signing and encrypted backups keep your data safe.",
+      "Compatible with other apps on the open Matrix network."
+    ],
+    "useCases": [
+      {
+        "title": "Private Daily Chatting",
+        "text": "Use the app for everyday conversations with friends and family, knowing that your personal messages stay between you and the receiver."
+      },
+      {
+        "title": "Secure Work Collaboration",
+        "text": "Teams can utilize group chats and screen sharing features to collaborate on projects without compromising sensitive company information."
+      },
+      {
+        "title": "Community Building",
+        "text": "Start public or private groups to host discussions or coordinate events within your community using the built-in management tools."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs",
+      "Ad-free user experience",
+      "Strong focus on decentralized security",
+      "Includes useful tools like polls and file tracking"
+    ],
+    "cons": [
+      "Requires Android 10 or higher to function",
+      "The decentralized nature may require some time to set up and understand for new users"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is iCom free to use?",
+        "a": "Yes, iCom is completely free. It contains no ads and has no in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "The app is designed with a strong focus on security, using end-to-end encryption and the decentralized Matrix protocol to protect your data."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 10 or newer to use this application."
+      },
+      {
+        "q": "Can I use it to talk to people on other apps?",
+        "a": "Yes, because it is built on the open-standard Matrix protocol, you can communicate with users on other apps that also support Matrix."
+      },
+      {
+        "q": "Does it support video calling?",
+        "a": "Yes, iCom supports both one-on-one and group video calls with high-quality audio and video, as well as screen sharing."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.0",
+    "writtenAt": "2026-12-13T17:05:01.863Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:37.335Z"

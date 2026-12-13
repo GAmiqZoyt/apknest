@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "BPS Personas APK for Android",
+    "metaDescription": "Download the official BPS Personas app to manage your social security services easily from your mobile phone. Safe, free, and simple.",
+    "intro": [
+      "Welcome to BPS Personas, the official mobile application created by the Social Security Bank for citizens. If you need a convenient way to manage your social security matters directly from your smartphone, this tool brings essential services right to your fingertips.",
+      "The app has already earned a strong reputation among users, holding a 4.6 rating from nearly 1,500 reviews and crossing 100,000 installs. It is designed to be straightforward and accessible, requiring Android 7.0 or higher to run smoothly on your device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Illness and Unemployment Consultations",
+        "text": "Easily check the details regarding your illness and unemployment procedures straight from your phone."
+      },
+      {
+        "title": "Payment Receipts",
+        "text": "Quickly access and view your payment receipts without needing to visit an office in person."
+      },
+      {
+        "title": "Benefit Status Tracking",
+        "text": "Keep track of the current status of your benefits in a clear and organized manner."
+      },
+      {
+        "title": "Work Activity History",
+        "text": "Consult your recorded work activity details whenever you need to review them."
+      },
+      {
+        "title": "Social Security Identity",
+        "text": "The app personalizes your information based on your current status, whether you are retired, a pensioner, or currently working."
+      },
+      {
+        "title": "New Support Requests",
+        "text": "Submit requests for assistance with lenses, prostheses, and orthoses directly through the mobile platform."
+      }
+    ],
+    "benefits": [
+      "Handle your social security tasks from the comfort of your home.",
+      "Enjoy a personalized experience based on your specific employment or retirement status.",
+      "Check your benefit updates and payment receipts quickly.",
+      "Save time by avoiding in-person visits for routine consultations."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Payment History",
+        "text": "Users can view their payment receipts directly on their phones to keep track of received funds."
+      },
+      {
+        "title": "Monitoring Benefit Status",
+        "text": "Citizens can check whether their active benefit requests are currently being processed or approved."
+      },
+      {
+        "title": "Requesting Medical Equipment Support",
+        "text": "Individuals can apply for contributions toward glasses, orthoses, and prostheses using the latest updates."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden costs",
+      "Contains no advertisements",
+      "Provides direct official access to social security services",
+      "Personalizes information according to your individual user profile"
+    ],
+    "cons": [
+      "Requires an existing BPS personal username and password to log in",
+      "Not compatible with older Android devices running systems below version 7.0",
+      "An internet connection is required to fetch up-to-date personal data"
+    ],
+    "whatsNew": "You can now request contributions for lenses, prostheses, and orthoses, including early renewals for common and contact lenses.",
+    "faqs": [
+      {
+        "q": "Is BPS Personas free to download?",
+        "a": "Yes, the application is entirely free with no in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, there are no ads included in this application."
+      },
+      {
+        "q": "What do I need to log in?",
+        "a": "You need a registered BPS personal username and password to access the online services inside the app."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your mobile device needs to run Android 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Is this the official app?",
+        "a": "Yes, it is developed and provided officially by the Banco de Prevision Social."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "21.0.0",
+    "writtenAt": "2026-12-13T15:29:56.989Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:53:31.423Z"

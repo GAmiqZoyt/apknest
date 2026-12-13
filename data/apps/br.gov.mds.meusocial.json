@@ -51,8 +51,97 @@
     "checkedAt": "2026-12-12T15:43:58.297Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Meu Social - Gás do Povo APK",
+    "metaDescription": "Download the official Meu Social - Gás do Povo APK to check your gas benefit status, view refill history, and find nearby retailers securely.",
+    "intro": [
+      "Meu Social - Gás do Povo is an official tool created by the Federal Government for participants of the People's Gas Program. It is designed to help low-income families easily access information and manage benefits related to gas cylinder refills directly from their mobile devices.",
+      "This application brings government services straight to your smartphone in a clear and transparent way. Users can view their benefit status, check voucher histories, and find approved local sellers without needing to visit an office."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Check Program Status",
+        "text": "Quickly verify your current standing and eligibility within the People's Gas Program."
+      },
+      {
+        "title": "Receive Notifications",
+        "text": "Get alerts regarding new voucher releases, rule updates, and any pending issues with your account."
+      },
+      {
+        "title": "Track Refill History",
+        "text": "Keep an eye on the history and receipt of all available gas refill vouchers over time."
+      },
+      {
+        "title": "Find Local Retailers",
+        "text": "Use the built-in locator to find the nearest accredited gas retailers anywhere in the country."
+      },
+      {
+        "title": "View Expiry Dates",
+        "text": "Check the validity periods of your vouchers so you never miss out on picking up your refills."
+      },
+      {
+        "title": "Review Program Criteria",
+        "text": "Read through the main rules, such as income limits and Cadastro Único requirements, to understand how the benefit works."
+      }
+    ],
+    "benefits": [
+      "Access official government benefit information directly from your cell phone.",
+      "Locate nearby authorized gas retailers easily.",
+      "Stay informed with timely notifications on voucher availability.",
+      "Track your complete refill history in one place."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Benefit Eligibility",
+        "text": "Families can review the main access criteria and verify if their Cadastro Único and income data meet the program requirements."
+      },
+      {
+        "title": "Locating Nearby Refills",
+        "text": "Users can search for the closest accredited gas retailer in their region to pick up their cylinders."
+      },
+      {
+        "title": "Tracking Voucher Validity",
+        "text": "Beneficiaries can check when their vouchers were released and monitor expiry dates to ensure they use them on time."
+      }
+    ],
+    "pros": [
+      "Official application developed by the Federal Government",
+      "Completely free with no in-app purchases or ads",
+      "Helps users track benefit history and voucher status securely",
+      "Includes a handy locator for accredited gas sellers"
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher to run",
+      "Internet connection is required to check updates and status"
+    ],
+    "whatsNew": "The latest version features visual corrections within the app.",
+    "faqs": [
+      {
+        "q": "Is Meu Social - Gás do Povo free?",
+        "a": "Yes, the app is completely free to download and use, with no hidden fees or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, it is the official app from the Federal Government, developed by Serviços e Informações do Brasil and verified by Google Play."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The application requires Android 7.0 or higher to install and run properly on your mobile device."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "Can I generate voucher codes inside the app?",
+        "a": "Yes, generating voucher codes directly through the app to pick up gas cylinder refills is available starting from February 2026."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.3.4",
+    "writtenAt": "2026-12-13T15:05:38.024Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:43:57.567Z"

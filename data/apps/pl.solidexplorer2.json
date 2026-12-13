@@ -1,0 +1,150 @@
+{
+  "appId": "pl.solidexplorer2",
+  "slug": "solid-explorer-file-manager",
+  "title": "Solid Explorer File Manager",
+  "summary": "A powerful dual-pane file manager for local, cloud &amp; network storage.",
+  "description": "Solid Explorer is a powerful file manager that gives you full control over files on your device, in the cloud, and across your network.\n\n🗄️ Dual-pane layout — drag and drop files between two panels\n🔐 AES-256 encryption — lock files with password or fingerprint\n🖥️ Cloud & network access — Google Drive, OneDrive, Dropbox, SMB, SFTP, FTP & more\n🌐 Web file sharing — send files to any device with a web browser\n\n\nManage files your way\nNavigate two folders side by side and drag files between panels — the fastest way to organize storage. Use indexed search to find anything instantly, batch rename files with patterns, and browse collections that automatically sort your Downloads, Photos, Videos, Music, Documents, and Apps.\n\n\nAccess all your storage in one app\nConnect to Google Drive, OneDrive, Dropbox, Box, Mega*, MediaFire, Yandex, Owncloud and SugarSync. Access NAS drives and servers over SMB/CIFS (Samba), SFTP, FTP, and WebDAV. Transfer files between any two locations — cloud to cloud, server to phone, or SD card to NAS — just drag between panels.\n\n\nShare files with any device\nStart the built-in web server and share files with any phone, tablet, or computer on your network — the other device just needs a web browser. No app install needed on the receiving end.\n\n\nKeep your files private\nEncrypt sensitive files with AES-256 and lock them behind a password or fingerprint. Encrypted files stay protected even if you uninstall the app — no account required.\n\n\nClean up and free storage\nAnalyze what takes up space, find duplicate and large files, and clean up junk — similar to dedicated cleaner apps, but built right into your file manager. Works across internal storage, SD cards, USB OTG drives, and even cloud storage like Google Drive, OneDrive, and Dropbox.\n\n\nFull feature list:\n\n• Dual-pane layout — manage two folders side by side\n• Cloud storage — Google Drive, OneDrive, Dropbox, Box, NextCloud, SugarSync, MediaFire, Yandex, Mega*\n• Network protocols — FTP, SFTP, SMB/CIFS (Samba), WebDAV\n• Web file sharing — share files with any device via browser\n• Storage analyzer — find duplicates, large files, and junk to clean up\n• File encryption — AES-256 with password and fingerprint\n• Archives — create and extract ZIP, 7ZIP, RAR, TAR\n• Root explorer — browse system files on rooted devices\n• Indexed search — find files instantly with filters\n• Collections — Downloads, Recent, Photos, Videos, Music, Documents, Apps\n• Built-in media — image viewer, music player, video player, text editor\n• Batch rename — rename multiple files with patterns\n• FTP Server — access your phone's files from PC\n• Themes and icon sets — rich customization\n• Chromebook & tablet support — mouse, keyboard and trackpad input\n\nFollow us on Reddit: https://www.reddit.com/r/NeatBytes/\n\n* with paid add-on",
+  "developer": "NeatBytes",
+  "developerWebsite": "https://neatbytes.com/solidexplorer/",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/8TYqGVCV5BgN623s6nBzxatxLlmRotCINOvZHr4BrVvvdIV9RGWR97tAtwdpDtdm9d7hWgLh1d0A0PbqfLwLEkc",
+  "headerImage": "https://play-lh.googleusercontent.com/ZwiYf65ja1OmPvpjihu42IwpH9GSlKfJwmLdyOUNDm_hl9ZETvs-s9ZYxO65UTuDVbq1biI-mpe3OCFiKa56",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/n1ezpGdLdhzr3yigQufqx1Vb2u1mtWmEUT992605juj3UaZwHdaxbAalFT7MtulOayz9-UliVNdiB1gj5oJD6A",
+    "https://play-lh.googleusercontent.com/GA-mRT12bvffKAGb4Df78HZrOLfajwWVM84UHZ1qCqvwdRalU4otm9aoWKGBt5S1rF4HjxrueNiYu3U7mAEF",
+    "https://play-lh.googleusercontent.com/VcM-H8ZLZ6cWIU0PahbAPXKCpJy0FVCVI5RxcSlKrUdNmyxNBGm9QZ0KoK7SGprD8GxJiOhSJgbf7pGz542-UA",
+    "https://play-lh.googleusercontent.com/D5fACbqylcSB4faxk6A4-pScf-DJlAWOn40RJz9lAPeYG_CNDfErRYAZlefEX64QT30Frk7ILYw0edfZxKaEsZo",
+    "https://play-lh.googleusercontent.com/xSGoy_5bBhl_sNN48k8FH_SciyL1fg6nn62enCnZSOUPgSAZcdM_b6MraiwB5X7sPXqjBSuvg-XgqN_lhz__Ew",
+    "https://play-lh.googleusercontent.com/HxtFJN_4bZSCuCdiGakG_kMl5-8FnpSp9O0FDz2CWnnE1yvxYy_MlrhKBJjkrL58wH_xa3Xd1kv2hGjSckUiqA",
+    "https://play-lh.googleusercontent.com/1ZgksoZf-77x-zq2TdSDxOj_u5xzJH82Ul6rFLbzxLDk_ECcT5FU2mHFeSOgM_IzYCzW5Vx6iNoO2U-lQhjVvg",
+    "https://play-lh.googleusercontent.com/4Jwjmm05jJH-iIGof-XLGzi8n8qXQPagkMWjgNbX01RQcsGBuabJ3EI-voo_nJS3xflS3cLe8fh_9fyLrRLKow"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 160109,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "3.6.7",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jul 1, 2015",
+  "updated": "2026-12-07",
+  "recentChanges": "v3.6.7\n• fixed OneDrive upload to shared folders\n• ability to set custom S3 endpoint\n• archive extraction fix\n• FTP encoding fix\n\nv3.6.6\n• fixed license recognition issues\n• other minor fixes\n\nv3.6.5\n• fixed case file rename\n• video thumbnails on SFTP, improved streaming\n• foldable layout improvements\n• restored system folder visibility on unrooted devices\n\nv3.6.4\n• root access more reliable\n• export and install split APK bundles (.apks), new APK viewer\n• Fixed OneDrive uploads",
+  "playUrl": "https://play.google.com/store/apps/details?id=pl.solidexplorer2&hl=en&gl=us",
+  "privacyPolicy": "https://neatbytes.com/solidexplorer/index.php/legal/",
+  "versionHistory": [
+    {
+      "version": "3.6.7",
+      "date": "2026-12-07",
+      "changes": "v3.6.7\n• fixed OneDrive upload to shared folders\n• ability to set custom S3 endpoint\n• archive extraction fix\n• FTP encoding fix\n\nv3.6.6\n• fixed license recognition issues\n• other minor fixes\n\nv3.6.5\n• fixed case file rename\n• video thumbnails on SFTP, improved streaming\n• foldable layout improvements\n• restored system folder visibility on unrooted devices\n\nv3.6.4\n• root access more reliable\n• export and install split APK bundles (.apks), new APK viewer\n• Fixed OneDrive uploads"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Solid Explorer APK - Download Free Android App",
+    "metaDescription": "Download Solid Explorer APK for Android. A powerful dual-pane file manager to organize local, cloud, and network storage safely and easily.",
+    "intro": [
+      "Solid Explorer File Manager by NeatBytes is a productivity app designed to help you take full control of your files. Whether you are organizing local storage, managing cloud accounts, or connecting to network servers, this tool provides a clear and straightforward workspace for everyday device management.",
+      "With a user rating of 4.5 out of 5 stars and over ten million installs, this application stands out thanks to its unique dual-pane layout. It allows you to view two folders side by side, making it simple to transfer and organize your media, documents, and system files without hassle."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dual-pane view",
+        "text": "Browse two folders simultaneously and move items easily between them."
+      },
+      {
+        "title": "Cloud and network connection",
+        "text": "Link popular services like Google Drive and OneDrive, or connect to servers using FTP, SFTP, and SMB."
+      },
+      {
+        "title": "File encryption",
+        "text": "Protect sensitive documents using AES-256 encryption locked with a password or your fingerprint."
+      },
+      {
+        "title": "Storage cleaner",
+        "text": "Analyze your device space to locate large files, duplicates, and unnecessary data."
+      },
+      {
+        "title": "Web file sharing",
+        "text": "Share items with nearby computers, phones, or tablets using just a web browser."
+      },
+      {
+        "title": "Built-in media tools",
+        "text": "Open images, play music and videos, or read text files directly within the application."
+      }
+    ],
+    "benefits": [
+      "Manage all your cloud storage and local files inside a single application.",
+      "Easily move items between your phone and network servers using drag and drop.",
+      "Keep personal documents safe from prying eyes with strong encryption.",
+      "Free up valuable device space by identifying large and duplicate files.",
+      "Browse system directories and extract compressed archive formats seamlessly."
+    ],
+    "useCases": [
+      {
+        "title": "Cloud management",
+        "text": "Connect multiple cloud accounts in one place to transfer files between Google Drive, Dropbox, and OneDrive effortlessly."
+      },
+      {
+        "title": "Local cleanup",
+        "text": "Scan your internal storage and SD card to find duplicate media and heavy files that consume too much space."
+      },
+      {
+        "title": "Quick network sharing",
+        "text": "Start the built-in web server to quickly send photos or documents to a nearby computer without installing extra software."
+      }
+    ],
+    "pros": [
+      "Clean and easy-to-use dual-pane interface",
+      "Supports many cloud providers and network protocols",
+      "Built-in text editor and media players",
+      "Strong password and fingerprint encryption options"
+    ],
+    "cons": [
+      "Contains advertisements during free use",
+      "Some advanced cloud services require additional purchases"
+    ],
+    "whatsNew": "Recent updates fix OneDrive uploads to shared folders, improve custom S3 endpoint settings, resolve archive extraction errors, and restore system folder visibility on unrooted devices.",
+    "faqs": [
+      {
+        "q": "Is Solid Explorer free to download?",
+        "a": "Yes, it is available as a free app on ApkNest with optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, the file provided here is the original, unmodified application."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 6.0 or higher to run properly."
+      },
+      {
+        "q": "Can I connect to my cloud storage accounts?",
+        "a": "Yes, you can connect to popular services like Google Drive, OneDrive, and Dropbox."
+      },
+      {
+        "q": "Does it support compressed files?",
+        "a": "Yes, you can create and extract ZIP, 7ZIP, RAR, and TAR archives."
+      },
+      {
+        "q": "Can I use it to clean up storage?",
+        "a": "Yes, the built-in storage analyzer helps you find large files, duplicates, and junk to clean up."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.6.7",
+    "writtenAt": "2026-12-13T15:02:02.132Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:04.719Z"
+}

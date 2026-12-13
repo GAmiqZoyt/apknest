@@ -28,17 +28,22 @@
   "ratings": 134,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.13.0",
+  "version": "1.15.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 18, 2026",
-  "updated": "2026-11-27",
-  "recentChanges": "- Redesigned the TV remote UI\n- Added foldable support\n- Fixed some bugs",
+  "updated": "2026-12-11",
+  "recentChanges": "Added the option to resize the touchpad and buttons for a more personalized experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=nl.gardensnakes.atvremote&hl=en&gl=us",
   "privacyPolicy": "https://appletv-remote.mrproper.dev/privacy",
   "versionHistory": [
+    {
+      "version": "1.15.0",
+      "date": "2026-12-11",
+      "changes": "Added the option to resize the touchpad and buttons for a more personalized experience."
+    },
     {
       "version": "1.13.0",
       "date": "2026-11-27",
@@ -51,9 +56,100 @@
     "checkedAt": "2026-12-10T15:31:30.943Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Remote Control for Apple TV APK Download for Android",
+    "metaDescription": "Turn your Android phone into a powerful Apple TV remote. Download the Remote Control for Apple TV APK for easy navigation, keyboard support, and more.",
+    "intro": [
+      "Remote Control for Apple TV by developer jaAPP is a handy utility tool designed for users who want to manage their Apple TV hardware directly from their Android smartphone. It is a practical solution for anyone who has misplaced their original remote or simply prefers the convenience of using their mobile device as a control hub.",
+      "This application stands out by offering a versatile interface that supports both swipe-based touchpad navigation and traditional D-pad controls. It integrates seamlessly with your local network to provide a stable connection, and it is compatible with Apple TV HD and various generations of the Apple TV 4K."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Dual Control Modes",
+        "text": "Navigate menus using a gesture-based touchpad or switch to a traditional directional pad with arrow buttons."
+      },
+      {
+        "title": "Built-in Keyboard",
+        "text": "Use your phone's native keyboard to quickly type passwords, search queries, or usernames on your TV screen."
+      },
+      {
+        "title": "Media Management",
+        "text": "Easily control playback with buttons for play, pause, fast forward, rewind, and view detailed information about the content currently playing."
+      },
+      {
+        "title": "App Launching",
+        "text": "Open your favorite installed applications directly from your phone with a simple tap."
+      },
+      {
+        "title": "Multi-Device Support",
+        "text": "Easily manage multiple Apple TV units located in different rooms from within the same interface."
+      },
+      {
+        "title": "Customization",
+        "text": "Choose from eight different visual themes and adjust the size of buttons and touch areas to suit your preference."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to find or charge the physical remote.",
+      "Makes typing on your TV screen significantly faster.",
+      "Provides quick access to volume and power controls.",
+      "Supports convenient control via Wear OS smartwatches.",
+      "Offers a familiar touch-based interface for smoother browsing."
+    ],
+    "useCases": [
+      {
+        "title": "Quick Text Input",
+        "text": "Use your phone keyboard to type complex search terms or login credentials instead of scrolling through the on-screen keyboard."
+      },
+      {
+        "title": "Living Room Flexibility",
+        "text": "Manage different Apple TVs in your home without needing to switch between different physical remotes."
+      },
+      {
+        "title": "Smartwatch Integration",
+        "text": "Use your Wear OS watch to manage your media playback without picking up your phone."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive user interface.",
+      "Automatic device discovery on local Wi-Fi.",
+      "Multiple layout themes available.",
+      "Includes useful lock screen and widget controls."
+    ],
+    "cons": [
+      "Some features require an optional in-app purchase or subscription.",
+      "Requires devices to be on the same Wi-Fi network for a successful connection.",
+      "Not affiliated with Apple Inc."
+    ],
+    "whatsNew": "The latest update allows you to customize the interface by resizing the buttons and the touchpad to match your personal comfort level.",
+    "faqs": [
+      {
+        "q": "Is this app free to download?",
+        "a": "Yes, you can download and install the app for free. Some advanced features, such as the keyboard and app launcher, may require an optional purchase."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, this app is a legitimate tool provided by jaAPP and does not perform any unauthorized actions on your device."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "This app is designed to act as a remote for Apple TV hardware. It is listed under the Android TV and Fire TV category for compatibility with those systems."
+      },
+      {
+        "q": "What should I do if the app cannot find my Apple TV?",
+        "a": "Ensure both your phone and Apple TV are on the same Wi-Fi network, and check that your Apple TV settings allow access from everyone on the same network."
+      },
+      {
+        "q": "Which Apple TV models are supported?",
+        "a": "The app supports Apple TV HD and Apple TV 4K models, including the 1st, 2nd, and 3rd generations."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.15.0",
+    "writtenAt": "2026-12-13T16:39:46.715Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:27.085Z"
+  "fetchedAt": "2026-12-13T14:33:15.263Z"
 }

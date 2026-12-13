@@ -45,8 +45,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "NLB Klik Business APK for Android - Official Finance App",
+    "metaDescription": "Manage your company finances securely with NLB Klik Business. Download the official banking app for entrepreneurs and businesses today.",
+    "intro": [
+      "NLB Klik Business is a mobile banking solution developed by NLB d.d. designed to help entrepreneurs and small to medium-sized enterprises manage their professional finances. It serves as a modern digital platform for handling daily business operations securely from your mobile device.",
+      "This app stands out by offering a unified experience that syncs across mobile and web platforms. It is designed to replace older banking systems, providing a streamlined and intuitive interface that makes tracking accounts and processing payments simpler for business owners."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Overview",
+        "text": "Keep track of all your business accounts, deposits, loans, and credit cards in one central location."
+      },
+      {
+        "title": "Payment Processing",
+        "text": "Easily handle both domestic and international transfers, including convenient QR payment options."
+      },
+      {
+        "title": "Transaction Management",
+        "text": "Review your payment history, track scheduled transfers, and generate digitally signed confirmations automatically."
+      },
+      {
+        "title": "Multi-Company Support",
+        "text": "Manage multiple business entities and accounts seamlessly within the same application."
+      },
+      {
+        "title": "Biometric Security",
+        "text": "Ensure your financial data remains protected using secure login methods like PIN or biometric authentication."
+      },
+      {
+        "title": "Real-Time Notifications",
+        "text": "Stay updated on your financial activities with instant push notifications regarding your banking service orders."
+      }
+    ],
+    "benefits": [
+      "Simple management of business funds from anywhere.",
+      "User-friendly design for efficient daily navigation.",
+      "High security standards for every transaction.",
+      "Fast access to account statements and confirmations.",
+      "Consistent experience across mobile and web browsers."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Cash Flow Monitoring",
+        "text": "Quickly check your balances and pending transactions while on the move."
+      },
+      {
+        "title": "International Payments",
+        "text": "Send funds to partners abroad directly through the mobile interface."
+      },
+      {
+        "title": "Auditing and Documentation",
+        "text": "Retrieve automatically generated and signed receipts for tax or accounting purposes."
+      }
+    ],
+    "pros": [
+      "Clean and modern user interface",
+      "Supports biometrics for quick sign-in",
+      "Allows management of multiple companies",
+      "Includes helpful payment scheduling features",
+      "No ads or hidden in-app purchases"
+    ],
+    "cons": [
+      "Requires activation through a relationship manager",
+      "Does not support older Android versions below 9"
+    ],
+    "whatsNew": "The latest version adds support for push notifications and banking service orders, along with general improvements to system stability.",
+    "faqs": [
+      {
+        "q": "Is NLB Klik Business free to use?",
+        "a": "Yes, the app is free to download and install, and there are no in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it uses advanced transaction monitoring and secure authentication methods like biometrics to keep your business finances safe."
+      },
+      {
+        "q": "How do I start using the app?",
+        "a": "First, download the app, then contact your NLB relationship manager to activate the service for your account."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for mobile devices and is not intended for use on Android TV."
+      },
+      {
+        "q": "Can I access it via a web browser?",
+        "a": "Yes, the service is designed to work across mobile devices as well as web browsers on Windows, macOS, and Linux."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-13T17:01:20.833Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:56:16.358Z"

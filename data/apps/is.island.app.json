@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Ísland.is - Digital Iceland APK",
+    "metaDescription": "Download the official Ísland.is app for easy access to public services in Iceland. Safe, free, and designed for Android.",
+    "intro": [
+      "Ísland.is - Digital Iceland is a communication tool created by Stafrænt Ísland that brings together public services across Iceland into a single mobile application. It is designed for residents and users looking for a straightforward way to connect with government and public resources directly from their Android devices.",
+      "The application stands out by providing a centralized portal where you can securely view personal details and use various self-service tools. With a growing collection of available services, the platform aims to make finding information and handling official matters much simpler."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Centralized Portal",
+        "text": "Access a wide collection of public services for Iceland in one convenient location."
+      },
+      {
+        "title": "Secure Personal Info",
+        "text": "View your sensitive personal information safely and securely through the application."
+      },
+      {
+        "title": "Self-Service Tools",
+        "text": "Utilize various interactive tools to manage your public tasks independently."
+      },
+      {
+        "title": "Expanding Services",
+        "text": "Benefit from a continuously growing list of public offerings and features."
+      },
+      {
+        "title": "Simplified Experience",
+        "text": "Enjoy a streamlined design that makes finding official information quick and easy."
+      }
+    ],
+    "benefits": [
+      "Quickly find all public services in one place.",
+      "Access your personal details securely on the go.",
+      "Enjoy an ad-free experience with no hidden costs.",
+      "Save time with helpful digital self-service tools."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Public Information",
+        "text": "Users can quickly look up necessary details regarding public services in Iceland without visiting multiple websites."
+      },
+      {
+        "title": "Managing Personal Data",
+        "text": "Individuals can securely access their own personal information directly from their phone."
+      },
+      {
+        "title": "Using Digital Tools",
+        "text": "People can take advantage of various self-service tools to handle tasks efficiently."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases",
+      "No annoying advertisements",
+      "Brings all public services into one single app",
+      "Secure access to personal information"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer",
+      "Primarily focused on public services in Iceland",
+      "User rating of 3.1 leaves room for improvement"
+    ],
+    "whatsNew": "The latest version brings accessibility and consistency improvements across the entire app.",
+    "faqs": [
+      {
+        "q": "Is the app free?",
+        "a": "Yes, the app is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "Yes, this is the original, unmodified application provided securely through ApkNest."
+      },
+      {
+        "q": "Does it contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need Android 7.0 or higher to run this application."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The available data does not specify compatibility with Android TV."
+      },
+      {
+        "q": "Does it work on Huawei devices?",
+        "a": "The app requires Android 7.0, but specific compatibility with Huawei-exclusive services without Google Play is not mentioned."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.11.13",
+    "writtenAt": "2026-12-13T15:38:42.183Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:19.532Z"

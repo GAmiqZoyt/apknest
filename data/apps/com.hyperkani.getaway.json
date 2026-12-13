@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Ri3gB946B7U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 277,
+  "ratings": 301,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "0.1.54",
+  "version": "0.1.55",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 21, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "*PLAY button now continues the city you last played instead of jumping to the newest city.\n*Nitro pack offer.\n*Boat ride fixes",
+  "updated": "2026-12-12",
+  "recentChanges": "• New: tilt steering! Turn it on in SETTINGS &gt; CONTROLS\n• Jobs now start only from the START JOB button, so swiping down from the top no longer starts a job by accident\n• New players are shown around the cities and the job list\n• A job fix",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hyperkani.getaway&hl=en&gl=us",
   "privacyPolicy": "https://hyperkani.com/Hyperkani_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "0.1.55",
+      "date": "2026-12-12",
+      "changes": "• New: tilt steering! Turn it on in SETTINGS &gt; CONTROLS\n• Jobs now start only from the START JOB button, so swiping down from the top no longer starts a job by accident\n• New players are shown around the cities and the job list\n• A job fix"
+    },
     {
       "version": "0.1.54",
       "date": "2026-12-11",
@@ -66,9 +71,100 @@
     "checkedAt": "2026-12-10T15:29:02.343Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Stunt Car Getaway: Cop Chase APK for Android",
+    "metaDescription": "Experience high-speed chases and drive classic muscle cars in Stunt Car Getaway: Cop Chase. Download the official APK and escape the police today.",
+    "intro": [
+      "Stunt Car Getaway: Cop Chase is a high-octane racing game developed by Hyperkani that drops you into the seat of powerful muscle cars. Designed for anyone who enjoys fast-paced driving and thrilling police pursuits, this game captures the aesthetic of 1970s America as you complete various missions across iconic urban landscapes.",
+      "What sets this game apart is its focus on short, action-packed missions that are perfect for mobile gaming sessions. Whether you are drifting through the streets of San Francisco or navigating the tunnels of Chicago, the game offers a realistic damage system and diverse job types that keep every chase feeling fresh and intense."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Classic Muscle Cars",
+        "text": "Choose from nine different vehicles, ranging from heavy sedans to high-performance coupes, and customize them with new paint jobs and performance upgrades."
+      },
+      {
+        "title": "Iconic City Environments",
+        "text": "Explore three distinct cities, each featuring unique terrain like steep hills, busy piers, and underground tunnels that challenge your driving skills."
+      },
+      {
+        "title": "Diverse Mission Types",
+        "text": "Tackle a variety of crime-themed jobs, including high-speed escapes, tailing targets, and racing through checkpoints to climb the ranks from Street Jobs to Most Wanted."
+      },
+      {
+        "title": "Dynamic Police Chases",
+        "text": "The more you cause trouble, the harder the police will pursue you, utilizing ambushes and increasing the number of cruisers to stop your getaway."
+      },
+      {
+        "title": "Customizable Controls",
+        "text": "Play your way with multiple control schemes, including touch buttons, steering wheel overlays, or the newly added tilt steering option."
+      },
+      {
+        "title": "Repair and Damage System",
+        "text": "Your car takes visible damage during impacts, but you can pull into gas stations to patch up your ride between intense objectives."
+      }
+    ],
+    "benefits": [
+      "Quick, bite-sized mission structures are perfect for playing on the go.",
+      "Multiple control layouts accommodate all types of driving preferences.",
+      "The progression system offers clear goals from beginner to boss levels.",
+      "Free-roaming modes allow for stress-free exploration of city maps.",
+      "Dynamic environments provide a varied and challenging driving experience."
+    ],
+    "useCases": [
+      {
+        "title": "Commute Entertainment",
+        "text": "The short mission design makes it an ideal game to play while waiting for a bus or taking a quick break."
+      },
+      {
+        "title": "Test Your Reflexes",
+        "text": "Use the high-intensity police chases to sharpen your reaction times as you dodge traffic and outmaneuver sirens."
+      },
+      {
+        "title": "Casual Free Roaming",
+        "text": "When you want to skip the objectives, use the Free Ride mode to cruise through the city at your own pace."
+      }
+    ],
+    "pros": [
+      "Engaging and fast-paced gameplay loop.",
+      "Highly detailed car damage visuals.",
+      "Variety of control options for different players.",
+      "Authentic 70s muscle car aesthetic."
+    ],
+    "cons": [
+      "Contains in-app advertisements.",
+      "Includes optional in-app purchase offers.",
+      "Requires Android 7.0 or higher."
+    ],
+    "whatsNew": "The latest version adds tilt steering support, improved job initiation buttons to prevent accidental starts, and helpful guidance for new players exploring the cities.",
+    "faqs": [
+      {
+        "q": "Is Stunt Car Getaway: Cop Chase free to play?",
+        "a": "Yes, the game is free to download and play, though it contains advertisements and optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, our APK files are original and unmodified, ensuring a safe experience for your device."
+      },
+      {
+        "q": "What are the minimum requirements to play?",
+        "a": "You need a device running Android 7.0 or higher to install and run the game smoothly."
+      },
+      {
+        "q": "Can I play this on Android TV?",
+        "a": "This game is designed primarily for touchscreens, so functionality on Android TV is not officially supported."
+      },
+      {
+        "q": "How do I improve my steering?",
+        "a": "You can change your steering method, including the new tilt steering option, by going to Settings and then Controls."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "0.1.55",
+    "writtenAt": "2026-12-13T16:26:25.177Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:40:57.591Z"
+  "fetchedAt": "2026-12-13T14:31:44.017Z"
 }

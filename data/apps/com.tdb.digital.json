@@ -48,8 +48,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "TDB APK for Android - Free Download",
+    "metaDescription": "Download the official TDB app for Android. Manage accounts, handle transactions, apply for loans, and pay bills easily. Free and safe to install.",
+    "intro": [
+      "TDB is an official business application developed by the Trade and Development Bank, designed for customers who want to manage their finances directly from their Android devices. Whether you are opening a new account or managing existing funds, this tool brings banking services straight to your mobile phone.",
+      "Built with a focus on user experience, the software offers a refreshed design and simplified solutions for everyday banking needs. It allows you to handle everything from routine bill payments to international money transfers without needing to visit a physical branch."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Open current and savings accounts, register as a new bank customer, check account details, and extend your deposit periods easily."
+      },
+      {
+        "title": "Money Transfers",
+        "text": "Send funds between your own accounts, perform interbank and international transactions, and manage bulk payments with approval tools."
+      },
+      {
+        "title": "Card Control",
+        "text": "Order new cards, review card details, update your card status and limits, and generate secure PIN codes directly inside the platform."
+      },
+      {
+        "title": "Loan Options",
+        "text": "Apply for various financing solutions including car loans, pension loans, digital loans, and loans backed by your savings deposits."
+      },
+      {
+        "title": "Bill Payments",
+        "text": "Quickly settle your utility bills, taxes, customs fees, and clear any vehicle fines directly from your phone."
+      },
+      {
+        "title": "Helpful Calculators",
+        "text": "Check current foreign exchange rates, run cross-currency calculations, estimate savings growth, and compare different loan types."
+      },
+      {
+        "title": "Branch Finder",
+        "text": "Locate the nearest Trade and Development Bank branches and automated teller machines using location information."
+      }
+    ],
+    "benefits": [
+      "Manage your banking tasks completely free of charge.",
+      "Access a wide range of financial services without visiting a branch.",
+      "Enjoy a modern interface designed for smooth navigation.",
+      "Perform secure transactions and monitor your cards in real time.",
+      "Keep track of exchange rates and calculate savings on the go."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Monthly Bills",
+        "text": "Users can quickly settle utility bills, taxes, and traffic fines from home, avoiding long lines and paperwork."
+      },
+      {
+        "title": "Sending International Transfers",
+        "text": "Customers needing to send money abroad can execute SWIFT transactions securely through the mobile interface."
+      },
+      {
+        "title": "Checking Card Status",
+        "text": "Cardholders can instantly generate PIN codes, adjust limits, or change card statuses if they misplace their plastic card."
+      }
+    ],
+    "pros": [
+      "Clean and refreshed design based on user experience",
+      "Completely free to download and use with no hidden in-app purchases",
+      "Comprehensive suite of financial tools including loans and securities",
+      "Built-in financial calculators for mortgages, savings, and exchange rates"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer to run properly",
+      "Some advanced features require active bank customer status and registration",
+      "Lower overall user rating of 2.5 stars based on current reviews"
+    ],
+    "whatsNew": "This update brings bug fixes, a refreshed user interface, enhanced security measures, and general operational improvements.",
+    "faqs": [
+      {
+        "q": "Is the TDB app free to download?",
+        "a": "Yes, the application is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, this is the official unmodified application from the Trade and Development Bank, featuring security enhancements to protect your financial data."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the software does not contain any ads."
+      },
+      {
+        "q": "Can I open a new bank account using this app?",
+        "a": "Yes, new customers can register and open current or savings accounts directly through the platform."
+      },
+      {
+        "q": "Can I find nearby ATMs using the app?",
+        "a": "Yes, the tool includes a feature to view TDB branch and ATM locations."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.4",
+    "writtenAt": "2026-12-13T15:36:43.954Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:38:24.068Z"

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 2.7,
-  "ratings": 2001,
+  "ratings": 2004,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "7.7",
@@ -46,11 +46,101 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/m-go/ba.mtel.mgo",
+    "checkedAt": "2026-12-13T14:43:03.386Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "m:go APK - Download Free Android App",
+    "metaDescription": "Download the official m:go APK to easily manage your m:tel services, pay for parking, and activate tariff options right from your phone.",
+    "intro": [
+      "m:go is an official communication application designed for users who want a simpler way to manage their m:tel services directly from an Android smartphone. Developed by Mtel a.d. Banja Luka, this utility tool helps you take control of your mobile account without needing to call customer support or visit a physical shop.",
+      "This application stands out by offering unique services tailored specifically for the m:tel network. With over 100,000 installs and full support for devices running Android 8.0 and up, it provides a streamlined experience that helps you make the most of your mobile connection."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Quick Tariff Activation",
+        "text": "Activate your preferred tariff options in just a couple of taps right from your mobile device."
+      },
+      {
+        "title": "Parking Payment",
+        "text": "Pay for your parking spaces conveniently using the application."
+      },
+      {
+        "title": "Phone Book Search",
+        "text": "Easily search through your contacts and the phone book within the app interface."
+      },
+      {
+        "title": "Exclusive Offers",
+        "text": "Discover special deals and unique promotions created specifically for your m:tel number."
+      },
+      {
+        "title": "Network Integration",
+        "text": "Enjoy a service that is fully supported by the m:tel network for reliable daily use."
+      }
+    ],
+    "benefits": [
+      "Manage your m:tel mobile services entirely from your smartphone.",
+      "Quickly activate new tariff options in just two touches.",
+      "Pay for parking on the go without searching for physical tickets or coins.",
+      "Discover special offers tailored to your phone number.",
+      "Completely free to download and use with no hidden in-app purchases."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Mobile Tariffs",
+        "text": "Quickly check and activate new tariff options whenever your communication needs change."
+      },
+      {
+        "title": "Paying for Parking",
+        "text": "Handle parking fees directly from your phone while running errands in the city."
+      },
+      {
+        "title": "Finding Special Deals",
+        "text": "Browse through exclusive offers designed to give you extra value on your m:tel number."
+      }
+    ],
+    "pros": [
+      "Official application fully supported by the m:tel network",
+      "Completely free to use with no advertisements",
+      "No in-app purchases required",
+      "Simple interface for managing tariffs and parking"
+    ],
+    "cons": [
+      "Current user rating is average at 2.7 out of 5 stars",
+      "Requires Android 8.0 or newer to run",
+      "Primarily useful only for m:tel network subscribers"
+    ],
+    "whatsNew": "The latest version brings improvements to overall functionality and the display of special offers.",
+    "faqs": [
+      {
+        "q": "Is the m:go app free to download?",
+        "a": "Yes, downloading and using the application is completely free."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, there are no in-app purchases required to use the features."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or a newer version to install and run this app."
+      },
+      {
+        "q": "Is this an official m:tel application?",
+        "a": "Yes, this is the official m:tel application available on the Play Store, developed by Mtel a.d. Banja Luka."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "7.7",
+    "writtenAt": "2026-12-13T15:26:46.737Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:59:40.008Z"
+  "fetchedAt": "2026-12-13T14:43:03.016Z"
 }

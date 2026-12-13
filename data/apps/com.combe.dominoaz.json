@@ -5,7 +5,7 @@
   "summary": "Azerbaijani dominoes online: 101 and Telefon. Play with friends or anyone.",
   "description": "Dominoxana is Azerbaijani dominoes online: 101, Telefon, 5 Daş and 151, played by tea-house rules.\n\nPlay online\nTap Play and an opponent close to your rating is found in seconds.\n\nFriends tables\nOpen a table, send the link to your friends and talk by voice or chat. Four-player tables are played two against two.\n\nRating\nEvery game moves your rating. Climb the leaderboard and see your rating grow.\n\nClubs and arenas\nPlay with your club and take part in arenas every day.\n\nLevels and titles\nEvery game brings XP. Rise from beginner to domino sultan and wear your title at the table.\n\nDominoxana — Azerbaijan's own domino game. Download it and take a seat!",
   "developer": "Combe",
-  "developerWebsite": "https://dominoxana.blogspot.com/",
+  "developerWebsite": "https://dominoxana.com/",
   "genre": "Board",
   "genreId": "GAME_BOARD",
   "categories": [
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 4752,
+  "ratings": 5240,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.0.4",
+  "version": "2.0.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 6, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "Reconnect to the table after a dropped connection fixed. Bluetooth headphones work in voice chat.",
+  "updated": "2026-12-09",
+  "recentChanges": "Watch live games and challenge strong players. More reliable return to the table after a lost connection, and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.combe.dominoaz&hl=en&gl=us",
   "privacyPolicy": "https://mtqqjqdbijwhkkauzole.supabase.co/storage/v1/object/public/site/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.0.5",
+      "date": "2026-12-09",
+      "changes": "Watch live games and challenge strong players. More reliable return to the table after a lost connection, and bug fixes."
+    },
     {
       "version": "2.0.4",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/dominoxana-domino/com.combe.dominoaz",
+    "checkedAt": "2026-12-13T14:39:49.608Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Dominoxana Domino APK - Download Original Board Game",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:26.497Z"
+  "fetchedAt": "2026-12-13T14:39:49.359Z"
 }

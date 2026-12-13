@@ -46,8 +46,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Patient Portal APK - Manage Your Health Records Easily",
+    "metaDescription": "Download the official Patient Portal APK to securely access your medical records, schedule appointments, and track your health updates in Uzbekistan.",
+    "intro": [
+      "Patient Portal is a digital medical tool designed specifically for citizens of Uzbekistan. It serves as a central hub where users can view their personal health records and interact with healthcare services directly from their Android devices.",
+      "The application simplifies the way you engage with medical clinics by removing the need for physical paperwork and long wait times. By using the OneID system for secure login, you can keep all your health-related documents organized and accessible whenever you need them."
+    ],
+    "keyFeatures": [
+      {
+        "title": "OneID Integration",
+        "text": "Access your entire medical profile securely using your official OneID credentials."
+      },
+      {
+        "title": "Medical Document Storage",
+        "text": "Keep all your vaccination records, sick leave certificates, and medical test results in one convenient location."
+      },
+      {
+        "title": "Online Appointment Booking",
+        "text": "Schedule visits to your doctor directly through the interface without needing to call or visit the clinic in person."
+      },
+      {
+        "title": "Prescription Tracking",
+        "text": "View your prescribed medications and follow the recommended dosage schedules with ease."
+      },
+      {
+        "title": "Health Monitoring",
+        "text": "Set personal health goals and monitor your daily activity and progress over time."
+      },
+      {
+        "title": "Visit History",
+        "text": "Review your past doctor appointments and the specific medical recommendations provided during those visits."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to wait in long clinic lines.",
+      "Keeps your sensitive medical information organized in one place.",
+      "Provides easy access to your digital health certificates.",
+      "Allows for private control over who can view your medical data.",
+      "Offers a convenient way to manage daily health goals."
+    ],
+    "useCases": [
+      {
+        "title": "Booking Clinic Visits",
+        "text": "Quickly secure a time slot with your healthcare provider from home."
+      },
+      {
+        "title": "Accessing Test Results",
+        "text": "Check your laboratory findings as soon as they become available on your phone."
+      },
+      {
+        "title": "Managing Prescriptions",
+        "text": "Refer to your current medication list to ensure you stay on track with your treatment."
+      }
+    ],
+    "pros": [
+      "Completely free to use",
+      "No advertisements or intrusive promotions",
+      "Secure authentication via OneID",
+      "Convenient centralized health record storage"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Limited to users in Uzbekistan",
+      "Requires an active internet connection to sync data"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Patient Portal app free to download?",
+        "a": "Yes, this app is completely free to install and use."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is a legitimate tool that uses secure OneID authentication and allows you to manage your own privacy settings."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application is free of advertisements and in-app purchases."
+      },
+      {
+        "q": "What version of Android is required?",
+        "a": "You need a device running Android 8.0 or later to run the app."
+      },
+      {
+        "q": "Can I use this app on Android TV?",
+        "a": "This app is designed for mobile devices, so it may not be compatible or display correctly on Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.2",
+    "writtenAt": "2026-12-13T17:02:58.960Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:36.632Z"

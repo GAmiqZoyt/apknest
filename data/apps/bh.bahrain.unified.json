@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 1220,
+  "ratings": 1222,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "19.0.0",
@@ -43,11 +43,105 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/my-gov/bh.bahrain.unified",
+    "checkedAt": "2026-12-13T14:40:24.004Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyGov - Bahrain APK for Android",
+    "metaDescription": "Download the official MyGov - Bahrain app to access government and private services easily on your Android device.",
+    "intro": [
+      "MyGov - Bahrain is an official productivity application designed for smart devices in the Kingdom of Bahrain. It serves as a unified platform where users can easily access a wide range of services provided by different government and private organizations.",
+      "The app brings together various digital tools to help residents manage their official needs in one place. With no advertisements or hidden costs, it offers a streamlined way to handle everyday administrative tasks directly from your mobile device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Government Services Directory",
+        "text": "Browse through a complete directory to view detailed information regarding various government services."
+      },
+      {
+        "title": "Personal Profile Management",
+        "text": "Check your personal details, keep your information up to date, and adjust your notification preferences easily."
+      },
+      {
+        "title": "Express Payment Services",
+        "text": "Settle due amounts quickly using a variety of payment methods and check your history of past payments."
+      },
+      {
+        "title": "Official Documents",
+        "text": "Access your own and your family members' government documents, request renewals, or replace lost items."
+      },
+      {
+        "title": "Certificates and Statements",
+        "text": "View official government certificates and statements directly from your mobile device."
+      },
+      {
+        "title": "Customer Support",
+        "text": "Engage with public surveys and communicate directly through the built-in support options."
+      }
+    ],
+    "benefits": [
+      "Access multiple government and private services through a single app.",
+      "Pay bills and due amounts quickly with multiple payment options.",
+      "Keep track of official family documents and renewals in one place.",
+      "Receive direct updates and notifications about your ongoing requests.",
+      "Enjoy a completely free experience with zero advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Paying Bills",
+        "text": "Quickly check and pay any due government amounts using your preferred payment method."
+      },
+      {
+        "title": "Managing Documents",
+        "text": "View official papers for yourself and your family members, and handle renewals without hassle."
+      },
+      {
+        "title": "Submitting Requests",
+        "text": "Conduct transactions and submit requests for various electronic government services on the go."
+      }
+    ],
+    "pros": [
+      "Unified platform for multiple services",
+      "Completely free to use with no ads",
+      "Clean interface for managing personal documents",
+      "Convenient mobile payment options"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer",
+      "Internet connection required for all features",
+      "Specific to Bahrain-related services"
+    ],
+    "whatsNew": "The developers regularly update the application to fix bugs, boost performance, and deliver a better overall user experience.",
+    "faqs": [
+      {
+        "q": "Is MyGov - Bahrain free to download and use?",
+        "a": "Yes, the application is completely free and contains no in-app purchases or ads."
+      },
+      {
+        "q": "Is the APK on ApkNest safe to install?",
+        "a": "Yes, ApkNest provides original, unmodified files directly for secure installation."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or higher to run properly."
+      },
+      {
+        "q": "Can I pay bills using the app?",
+        "a": "Yes, you can use the express payment services to clear due amounts using multiple payment methods."
+      },
+      {
+        "q": "Does the app include family documents?",
+        "a": "Yes, you can view government documents for both yourself and your family members."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "19.0.0",
+    "writtenAt": "2026-12-13T15:31:57.338Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:46:44.181Z"
+  "fetchedAt": "2026-12-13T14:40:23.357Z"
 }

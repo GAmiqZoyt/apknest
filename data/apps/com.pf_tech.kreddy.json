@@ -51,8 +51,102 @@
     "checkedAt": "2026-12-12T15:47:45.609Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Lendo - See Your Credit Score APK for Android",
+    "metaDescription": "Download Lendo APK for Android to track your UC credit score, manage loans, check your home value, and explore financial tips for free.",
+    "intro": [
+      "Lendo is a finance app designed to help you take full control of your personal finances in one convenient place. Formerly known as Kreddy, the app allows users to easily view their UC credit score, keep track of various loans, and explore helpful financial guidance.",
+      "The app stands out by pulling information directly from UC to give you daily updates on your mortgages, student loans, and personal credits without requiring credit checks to view your score. You can also compare multiple lenders, check your estimated interest rates, and estimate your home value right from your phone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "UC Credit Score Tracking",
+        "text": "View your updated credit score directly from UC and receive advice on how to improve your financial standing."
+      },
+      {
+        "title": "Loan and Credit Overview",
+        "text": "Keep all your mortgages, personal loans, student loans, and credits organized in a single dashboard updated daily."
+      },
+      {
+        "title": "Loan Refinancing Comparison",
+        "text": "Challenge expensive loan costs by comparing multiple lenders with a single credit check."
+      },
+      {
+        "title": "Home Valuation",
+        "text": "Use the built-in AI valuation service to discover what your home is worth and track changes over time."
+      },
+      {
+        "title": "Interest Rate Estimates",
+        "text": "Check your expected consumer loan and mortgage interest rates directly within the application."
+      },
+      {
+        "title": "Safety Insurance and ID Protection",
+        "text": "Opt for additional financial support during life events or subscribe to monitoring services to help prevent identity theft."
+      }
+    ],
+    "benefits": [
+      "Check your UC credit score and loan details completely free of charge.",
+      "Access daily updates on your financial obligations straight from the comprehensive UC register.",
+      "Compare up to 40 different lenders using only a single credit check.",
+      "Monitor your home value with an up-to-date AI valuation tool."
+    ],
+    "useCases": [
+      {
+        "title": "Monitoring Your Credit Health",
+        "text": "Log in regularly to check your current UC credit score, compare it with the rest of Sweden, and learn tips on how to boost your financial standing."
+      },
+      {
+        "title": "Consolidating Existing Debts",
+        "text": "Review all your scattered personal loans, mortgages, and credits in one dashboard to see if you can refinance and lower your overall costs."
+      },
+      {
+        "title": "Tracking Property Worth",
+        "text": "Use the automated AI property valuation feature to quickly find out your home's current estimated value and follow its progress over time."
+      }
+    ],
+    "pros": [
+      "View your UC credit score and loan overview for free with no credit checks",
+      "Daily updates on mortgages, credits, and student loans",
+      "Compare numerous lenders with a single credit check",
+      "Includes helpful tools like home valuation and expected interest rate checks"
+    ],
+    "cons": [
+      "Contains in-app purchases for optional subscription services like ID Protection",
+      "Requires Android 7.0 or higher to run",
+      "Primarily tailored for users in Sweden due to UC integration"
+    ],
+    "whatsNew": "Kreddy is now Lendo with an updated name and fresh design, while keeping full access to your UC credit score, loan overview, and smart financial tools.",
+    "faqs": [
+      {
+        "q": "Is the Lendo app free to use?",
+        "a": "Yes, viewing your UC credit score and loan overview in the app is completely free."
+      },
+      {
+        "q": "Does checking my credit score in the app hurt my credit?",
+        "a": "No, checking your credit score and viewing your expected mortgage rate in the Lendo app does not perform a credit check on you."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android version 7.0 or higher to install and run properly."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain ads, though it does feature optional in-app purchases for subscription services."
+      },
+      {
+        "q": "Where does the financial data come from?",
+        "a": "Your credit score, loans, and credit information are retrieved directly from UC, Sweden's comprehensive credit register."
+      },
+      {
+        "q": "Can I protect myself against identity theft using the app?",
+        "a": "Yes, you can choose to subscribe to ID Protection from UC through your account to monitor activities related to your identity."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "4.2.6",
+    "writtenAt": "2026-12-13T15:23:14.090Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:47:45.264Z"

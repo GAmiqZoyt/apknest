@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 926,
+  "ratings": 925,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "1.8",
@@ -51,9 +51,99 @@
     "checkedAt": "2026-12-09T07:29:48.336Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Material Player: Video & Music APK - Smooth Media Playback",
+    "metaDescription": "Download Material Player for Android. Enjoy a powerful, ad-free media player supporting 4K video, high-quality audio, and a clean Material You design.",
+    "intro": [
+      "Material Player: Video & Music is a versatile media playback application developed by akiralab. It serves as a comprehensive hub for users who want to manage and enjoy both their video files and music collections within a single, streamlined interface.",
+      "The app stands out by combining powerful performance with a modern Material You design language. Whether you are watching high-definition films or listening to your favorite audio tracks, the application provides a smooth experience on Android 8.0 and higher."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Wide Format Compatibility",
+        "text": "The app handles almost all popular video and audio files, including MP4, MKV, AVI, FLAC, and AAC, ensuring you can play your media without format concerns."
+      },
+      {
+        "title": "High-Definition Playback",
+        "text": "Experience crystal clear quality with support for HD, Full HD, 2K, and 4K Ultra HD videos, backed by hardware acceleration for better efficiency."
+      },
+      {
+        "title": "Immersive Audio Support",
+        "text": "Enjoy high-quality sound with dedicated support for Dolby Atmos and other advanced audio codecs for a cinematic listening experience."
+      },
+      {
+        "title": "Dual Engine Options",
+        "text": "Users can take advantage of two distinct playback engines, MPV and ExoPlayer, to ensure the smoothest possible video performance."
+      },
+      {
+        "title": "Customizable Subtitles",
+        "text": "The player features robust subtitle support, including recent updates that allow for translation across more than 50 different languages."
+      },
+      {
+        "title": "Background and PiP Playback",
+        "text": "Keep your music or video playing while using other apps or even when your screen is turned off for multitasking convenience."
+      }
+    ],
+    "benefits": [
+      "Clean interface inspired by Material 3 design.",
+      "Efficient hardware acceleration for better battery life.",
+      "Smooth playback even for complex Dolby video files.",
+      "Includes a theme contrast adjuster for better visibility.",
+      "Ad-free environment for uninterrupted media enjoyment."
+    ],
+    "useCases": [
+      {
+        "title": "Cinematic Movie Nights",
+        "text": "Use the 4K and Dolby support to turn your mobile device into a high-quality portable movie theater."
+      },
+      {
+        "title": "On-the-Go Music Listening",
+        "text": "Manage your entire music library and listen to high-resolution files like FLAC with built-in playlist support."
+      },
+      {
+        "title": "Multitasking with Media",
+        "text": "Utilize background playback or Picture-in-Picture mode to listen to content while browsing the web or working in other apps."
+      }
+    ],
+    "pros": [
+      "Completely free from advertisements",
+      "Modern and highly readable user interface",
+      "Excellent support for a wide range of codecs",
+      "Fast app performance and quick loading times"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer",
+      "Some features require in-app purchases"
+    ],
+    "whatsNew": "The latest version introduces support for over 10 languages and adds subtitle translation for more than 50 languages. It also includes performance optimizations and improved controls for the video player.",
+    "faqs": [
+      {
+        "q": "Is Material Player free to use?",
+        "a": "Yes, the app is free to download and use, though it offers in-app purchases."
+      },
+      {
+        "q": "Is it safe to download this app?",
+        "a": "Material Player is an original, unmodified application provided by the developer akiralab, making it safe for your device."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application does not include any advertisements."
+      },
+      {
+        "q": "Can I use this for my music collection?",
+        "a": "Yes, it functions as both a video and a full-featured music player with playlist support."
+      },
+      {
+        "q": "Does it support 4K video playback?",
+        "a": "Yes, it supports HD, Full HD, 2K, and 4K playback with hardware acceleration."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.8",
+    "writtenAt": "2026-12-13T16:36:04.477Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:39:08.515Z"
+  "fetchedAt": "2026-12-13T14:29:58.277Z"
 }

@@ -51,9 +51,99 @@
     "checkedAt": "2026-12-10T15:31:26.258Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download G3Link – grandMA3 OSC Remote APK",
+    "metaDescription": "Manage your grandMA3 lighting system remotely with G3Link. Get the app for Android to control groups, presets, and playbacks from anywhere on stage.",
+    "intro": [
+      "G3Link is a productivity app designed for lighting technicians and programmers who work with grandMA3 consoles or onPC systems. It provides a wireless remote interface, allowing users to control their lighting fixtures directly from their Android device instead of being tethered to a console.",
+      "This application simplifies technical setups by offering direct access to essential functions like groups, presets, and macros. It is built to improve efficiency during pre-production, focusing, and general troubleshooting tasks, making it a valuable tool for anyone working in theatre, touring, or opera production environments."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Group Selection",
+        "text": "Instantly select and manage your lighting groups without needing to return to the main console."
+      },
+      {
+        "title": "Preset Management",
+        "text": "Recall and update your presets directly from the stage, including full support for All 1 and All 2 types."
+      },
+      {
+        "title": "Command Execution",
+        "text": "Send macros and custom commands to your system using the interface on your Android device."
+      },
+      {
+        "title": "Patch Control",
+        "text": "Easily sync, save, and load your patch data even when working in an offline state."
+      },
+      {
+        "title": "Real-time Feedback",
+        "text": "Receive status updates regarding your connection, fixture highlight modes, and live button feedback."
+      },
+      {
+        "title": "Quick Connectivity",
+        "text": "Features a convenient status dot that allows you to connect or disconnect your session quickly."
+      }
+    ],
+    "benefits": [
+      "Eliminate the need to walk back and forth to the console.",
+      "Perform faster fixture alignment and troubleshooting.",
+      "Work efficiently during rehearsals and technical runs.",
+      "Maintain control over your rig from anywhere on the stage.",
+      "Seamlessly integrate with grandMA3 via your local network."
+    ],
+    "useCases": [
+      {
+        "title": "Pre-Focusing Fixtures",
+        "text": "Walk around the stage to aim and focus your lights accurately while triggering changes remotely."
+      },
+      {
+        "title": "Rehearsal Tech Runs",
+        "text": "Make quick adjustments to lighting states or presets on the fly as scenes develop during rehearsals."
+      },
+      {
+        "title": "System Maintenance",
+        "text": "Perform fixture checks and resolve hardware or addressing issues without an assistant at the console."
+      }
+    ],
+    "pros": [
+      "Highly responsive wireless control",
+      "Clean and easy-to-use interface",
+      "Supports both consoles and onPC setups",
+      "No ads in the application"
+    ],
+    "cons": [
+      "Requires proper local network configuration",
+      "Full functionality requires a Pro purchase"
+    ],
+    "whatsNew": "The latest version adds the ability to sync all preset pools 1 through 5 and improves connectivity with a status dot indicator.",
+    "faqs": [
+      {
+        "q": "Is G3Link free to use?",
+        "a": "Yes, there is a free version available that covers basic operational needs for testing, with an option to purchase Pro features."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, G3Link is an official productivity tool available for Android that does not contain malicious code or unauthorized modifications."
+      },
+      {
+        "q": "Does this work on Android TV or Fire TV?",
+        "a": "The app is categorized for use on Android TV and Fire TV devices, providing flexibility for your lighting setup hardware."
+      },
+      {
+        "q": "What do I need to get started?",
+        "a": "You need a grandMA3 console or onPC, a local network connection, and OSC Send & Receive enabled in your grandMA3 settings."
+      },
+      {
+        "q": "Is this officially endorsed by MA Lighting?",
+        "a": "No, G3Link is an independent tool and is not affiliated with or endorsed by MA Lighting Technology GmbH."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.5.1",
+    "writtenAt": "2026-12-13T16:54:02.281Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:24.824Z"
+  "fetchedAt": "2026-12-13T14:33:16.027Z"
 }

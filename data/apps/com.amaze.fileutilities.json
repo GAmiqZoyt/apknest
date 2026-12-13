@@ -1,0 +1,146 @@
+{
+  "appId": "com.amaze.fileutilities",
+  "slug": "amaze-file-utilities",
+  "title": "Amaze File Utilities",
+  "summary": "Analyse, transfer and open media files all in one open source app.",
+  "description": "From the developers of open source app Amaze File Manager. An open source app to view, manage and analyse internal storage media files with built-in media players, without any ads and with a beautiful UI.\n\nAnalyse:\n- Analyse storage for junk files to delete\n- Group similar images, memes, low-light images, blurred images, selfies or group images\n- Group large or duplicate files in storage\n- Group old downloads, recordings or screenshots\n- Group unused / most used / least used installed apps, large apps or games, apps that use most data\n- Clear RAM for better performance\n\nMedia Files:\n- View / group / sort in list or grid\n- Delete / share / go to location\n- Open using inbuilt player\n- Jump to any date instantly\n- Search for any media file instantly\n- Cast on tv \n\nMusic Player:\n- Shuffle, play on repeat\n- View waveform data for better insight of song\n- Change playback pitch or speed\n- Add, remove songs to playlists\n\nVideo Player: \n- Play videos with gestures to skip, manage volume, brightness within player\n- View in picture-in-picture mode\n- Supports gesture to play, pause, skip, change brightness or volume within player\n- Play in background\n- Lock gestures or orientation\n- Search and download online subtitles within player\n- Change playback aspect ratio, pitch and speed\n\nImage Viewer:\n- View, share or delete images\n- Edit using inbuilt image editor\n- Add stickers, text, rotate, crop or draw over images\n- View image histogram or other metadata\n\nDocument Viewer:\n- View pdf, epub, docx, xps, oxps, cbz, fb2 and mobi files using inbuilt viewer\n- Search for text in viewer\n- Switch between dark or light mode in pdf viewer\n- Bookmark a page in your epub digital book\n\nTransfer:\n- Transfer data between devices through wifi p2p\n- High transfer speeds using android Wifi-direct\n\nContact:\nTelegram - https://t.me/AmazeFileManager\n\nIssue tracker:\nhttps://github.com/TeamAmaze/AmazeFileUtilities-Issue-Tracker/issues\n\nSource Code:\nhttps://github.com/TeamAmaze/AmazeFileUtilities\n\nNote: This app is based on a trial period post which you're supposed to subscribe/ get lifetime membership to continue using the app.",
+  "developer": "Team Amaze",
+  "developerWebsite": "https://teamamaze.xyz/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/_ZAYFmFFNYYWVM1zAYkJe8qdvY1RNxfPhkMBlR-QFeoDfDjGkjAL1z27k1H_9LMVgdQKCvLsHfzdGFx06jOR_A",
+  "headerImage": "https://play-lh.googleusercontent.com/4WhLA29mWXwOuE0yM5oxykU9uMlNiZpIXeI-issGN9x2_yVxUzhSvGNBlX3i_42F8GsRdXTpNJF-cK5Cfnj3VWY",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/ueuSYpteroCUyobFiUPNLnHc3v6I7g1UwVw21KR8mA8py4fAI5iK8gpwJLMe7_PRCqK0_ew4Z21925T_P7Vg2WE",
+    "https://play-lh.googleusercontent.com/oo-mlkNdKN__0PlBlHj_diIi0sQFlyoieMe6zRvh4fhKv1jXi3nlfHVHvz4YVabZVbZeeWvf04v1qk9SwtAMrQ",
+    "https://play-lh.googleusercontent.com/8beJ9PstPoCRyDwpMGqf-jafV2mJX0wZqGZX9QY1b88BvmFJ6I1duD9hz1_epXJ3WPmYHnVSOMoYAlMxEn-I7mg",
+    "https://play-lh.googleusercontent.com/Z7QEBTsd8y8z76MTrsOPWbjynvk6sm0dUyeqxsOoT6iHKvq_3at8NZmyHDhGCVniOt1zn5s9kge-yk7hUo5IGbU",
+    "https://play-lh.googleusercontent.com/_zQUly69fue7pGm3j2MQnPbkcbK9xSr-Ixm74EtBx27oiBDn8E9UnWpnMnsnd2Aeza5FxXDWce1UZ_cPGTtO",
+    "https://play-lh.googleusercontent.com/uZDjGVRk64g38UyK77CjU1oQIyCf9EW69bfKbKjjb2PI3DSxNxmiOizZFGGqsXtBTv7ymamq-fCFkCVepIyl2A",
+    "https://play-lh.googleusercontent.com/gD05Eo8UnpJaLYmgHrzbkvStj2XuW9_cE3DKtPHRA1OY5F3G7W-0mXPAaHtJoWSLLloalKNhhRuUHgiEHNkSTw",
+    "https://play-lh.googleusercontent.com/Ofq5ao99nBf3Wc8bPPdKWjQn92U30swg6EQCuse6FZhxY6LsceQBCJeTYUwyTkhAo3TfZsejUL3Nsf-2NAthKZ8"
+  ],
+  "video": "https://www.youtube.com/embed/Bg0_j7Qk7d8?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.2,
+  "ratings": 763,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.94",
+  "androidVersion": "5.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Apr 8, 2022",
+  "updated": "2024-07-17",
+  "recentChanges": "Changelog:\n- Bugfixes in video and audio players\n- Analyse list of apps growing in size\n- Improved performance\n- Update translations\n- Other bugfixes",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.amaze.fileutilities&hl=en&gl=us",
+  "privacyPolicy": "https://teamamaze.xyz/privacy-policy-utilities",
+  "versionHistory": [
+    {
+      "version": "1.94",
+      "date": "2024-07-17",
+      "changes": "Changelog:\n- Bugfixes in video and audio players\n- Analyse list of apps growing in size\n- Improved performance\n- Update translations\n- Other bugfixes"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Amaze File Utilities APK for Android",
+    "metaDescription": "Download Amaze File Utilities APK to manage, analyze, and open media files on your Android device with built-in players and an open source interface.",
+    "intro": [
+      "Amaze File Utilities is a handy tool developed by Team Amaze for Android users who want a simple way to look through internal storage, check media files, and keep their devices organized. It is designed for anyone needing an open source utility to handle daily file management tasks without unnecessary clutter.",
+      "Brought to you by the creators of Amaze File Manager, this application stands out by combining media playback, storage analysis, and fast Wi-Fi transfers into one clean interface. It helps you find duplicate files, organize photos into groups, and stream media directly to your television."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Storage Analysis",
+        "text": "Scan your internal storage to locate junk files, find duplicate documents, and group similar photos like selfies or screenshots to clean up space."
+      },
+      {
+        "title": "Built-in Media Players",
+        "text": "Play audio and video files using the internal players, which support background playback, gesture controls for volume and brightness, and picture-in-picture mode."
+      },
+      {
+        "title": "Image and Document Viewers",
+        "text": "View photos, edit them with stickers and text, or open documents such as PDF, EPUB, and DOCX files with built-in dark and light modes."
+      },
+      {
+        "title": "Fast File Transfer",
+        "text": "Share and move data quickly between different devices using Wi-Fi peer-to-peer and Android Wi-Fi-direct speeds."
+      },
+      {
+        "title": "RAM Booster",
+        "text": "Clear your device memory instantly to help improve overall performance when your phone feels sluggish."
+      }
+    ],
+    "benefits": [
+      "Quickly find and clean up old downloads, heavy apps, and unused games.",
+      "Cast your media files directly to a TV screen with ease.",
+      "Organize your music library with custom playlists, waveforms, and speed controls.",
+      "Search for online subtitles directly inside the video player.",
+      "Transfer files between devices without needing mobile data."
+    ],
+    "useCases": [
+      {
+        "title": "Freeing Up Storage Space",
+        "text": "Use the analysis tools to spot large files, group blurry photos, and clear out junk data to get more storage room on your phone."
+      },
+      {
+        "title": "Enjoying Media on the Go",
+        "text": "Watch videos with custom gestures or listen to music while adjusting playback speed and viewing song waveforms."
+      },
+      {
+        "title": "Sharing Files Locally",
+        "text": "Send large files quickly to nearby friends and devices using high-speed Wi-Fi direct connections."
+      }
+    ],
+    "pros": [
+      "Open source app built by trusted developers",
+      "Clean interface with built-in media and document viewers",
+      "Handy storage analysis to group similar or duplicate images",
+      "Includes fast Wi-Fi transfer capabilities"
+    ],
+    "cons": [
+      "Requires a subscription or lifetime membership after the trial period",
+      "Some features may require in-app purchases"
+    ],
+    "whatsNew": "The latest version brings bug fixes for the audio and video players, performance improvements, updated translations, and a tool to analyze growing apps.",
+    "faqs": [
+      {
+        "q": "Is Amaze File Utilities free to download?",
+        "a": "The app is free to download, though it operates on a trial period after which a subscription or lifetime membership is required to continue using it."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the original, unmodified application provided directly from the developers."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "Your device needs to run Android 5.0 or higher to install and run this application."
+      },
+      {
+        "q": "Can I view PDF and document files?",
+        "a": "Yes, the app includes a built-in viewer that supports PDF, EPUB, DOCX, XPS, and other document formats with options for dark or light mode."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain ads."
+      },
+      {
+        "q": "Can I transfer files without the internet?",
+        "a": "Yes, you can transfer data between devices locally using Wi-Fi peer-to-peer and Android Wi-Fi-direct."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.94",
+    "writtenAt": "2026-12-13T15:34:52.898Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:13.943Z"
+}

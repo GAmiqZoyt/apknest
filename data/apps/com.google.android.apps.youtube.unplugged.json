@@ -48,8 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "YouTube TV APK for Android",
+    "metaDescription": "Download official YouTube TV APK to stream live sports, local news, and shows from 100+ networks without a cable box. Cancel anytime.",
+    "intro": [
+      "YouTube TV is an entertainment application developed by Google LLC that allows users to watch live television over the internet. Designed for individuals who want to ditch traditional cable boxes, this platform delivers broadcasts directly to supported screens.",
+      "The application stands out by offering access to over 100 networks, including major broadcast, sports, news, and kids channels. Users can enjoy cloud storage for recordings and share their household subscription across multiple personal profiles."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Network Streaming",
+        "text": "Stream major broadcast and cable networks such as CBS, FOX, NBC, HGTV, TNT, and the NFL Network without needing a physical cable box."
+      },
+      {
+        "title": "Cloud DVR Storage",
+        "text": "Record your favorite programs with cloud DVR storage that has no space limits, keeping each recording stored for up to 9 months."
+      },
+      {
+        "title": "Household Accounts",
+        "text": "Share your membership with up to 6 accounts per household, giving everyone their own individual login, personal recommendations, and separate DVR space."
+      },
+      {
+        "title": "NFL Sunday Ticket",
+        "text": "Enjoy out-of-market Sunday football games on your television and supported devices as part of the service's exclusive home offerings."
+      },
+      {
+        "title": "Flexible Monthly Membership",
+        "text": "Pay for your subscription on a month-to-month basis with the freedom to cancel online at any time without long-term contracts."
+      },
+      {
+        "title": "Multi-Device Viewing",
+        "text": "Watch your favorite live broadcasts, news segments, and sports events seamlessly on your smartphone, tablet, computer, or TV."
+      }
+    ],
+    "benefits": [
+      "Watch live television without a traditional cable box or contract.",
+      "Record unlimited shows with cloud DVR storage for up to 9 months.",
+      "Get personalized recommendations for up to 6 household members.",
+      "Access local news, sports, and major networks nationwide in the US.",
+      "Stream content easily on phones, tablets, computers, and TVs."
+    ],
+    "useCases": [
+      {
+        "title": "Catching Live Sports",
+        "text": "Watch regional sports networks, golf channels, and major football games live on game day from your living room or mobile device."
+      },
+      {
+        "title": "Recording Favorite Shows",
+        "text": "Save ongoing television series and movies to your cloud DVR to watch later at your own convenience."
+      },
+      {
+        "title": "Family Entertainment",
+        "text": "Set up individual profiles for up to six household members so kids can watch cartoons while adults stream news and lifestyle shows."
+      }
+    ],
+    "pros": [
+      "Over 100 channels including sports, news, and entertainment",
+      "No storage limits for cloud DVR recordings",
+      "Up to 6 individual accounts per household",
+      "No long-term contracts or cancellation fees"
+    ],
+    "cons": [
+      "Requires a paid monthly membership for full access",
+      "Only available nationwide in the United States",
+      "Certain games and events are excluded from specific sports packages"
+    ],
+    "whatsNew": "This update includes bug fixes and performance improvements to keep your streaming experience running smoothly.",
+    "faqs": [
+      {
+        "q": "Is YouTube TV free to use?",
+        "a": "The application offers a free trial, but continued viewing requires a paid monthly membership."
+      },
+      {
+        "q": "Is the official YouTube TV app safe to install?",
+        "a": "Yes, the official application provided by Google LLC is completely safe to download and install on your supported devices."
+      },
+      {
+        "q": "Does YouTube TV work on Android TV and Fire TV?",
+        "a": "Yes, the app is listed under the Android TV and Fire TV site categories and supports streaming on those devices."
+      },
+      {
+        "q": "Can I cancel my subscription at any time?",
+        "a": "Yes, you can easily cancel your monthly membership online 24 hours a day without any cancellation fees."
+      },
+      {
+        "q": "How many accounts are included in a household membership?",
+        "a": "Each household subscription allows for up to 6 YouTube TV accounts, giving each person their own login and recommendations."
+      },
+      {
+        "q": "Where is YouTube TV available?",
+        "a": "The service is available nationwide across the United States."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T15:01:54.512Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:57:16.111Z"

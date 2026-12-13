@@ -47,8 +47,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Mobile ID App APK for Android",
+    "metaDescription": "Get the official Mobile ID App to store government-issued IDs on your Android device safely. Completely free with no ads.",
+    "intro": [
+      "The Mobile ID App is a lifestyle application designed for Android users who want to keep their official identification documents securely on their smartphones. Created by the Ministry of the Interior and Safety, this application is built for individuals who hold eligible government-issued documents and want a digital alternative that carries the exact same legal validity as traditional physical cards.",
+      "This app allows you to carry multiple forms of official identification right in your pocket without needing your physical wallet every time. With over ten million installs and a solid 4.1 rating, it provides a trusted way to verify your identity using modern smartphone technology while maintaining strict security measures."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Government-Issued Digital IDs",
+        "text": "Store your official Resident Registration Card, Driver's License, National Veterans Registration Card, and Overseas Koreans Identity Verification Card directly on your phone."
+      },
+      {
+        "title": "Equal Legal Validity",
+        "text": "Enjoy the exact same legal effect and validity as traditional physical identification cards during daily verification processes."
+      },
+      {
+        "title": "Biometric Authentication",
+        "text": "Protect your stored personal identification data with built-in biometric security features supported by your Android device."
+      },
+      {
+        "title": "IC Card Tagging Support",
+        "text": "Easily link your digital ID by scanning and tagging an IC ID directly with the back upper section of your smartphone."
+      },
+      {
+        "title": "Facial Recognition Check",
+        "text": "Complete quick facial recognition verification steps using your smartphone front camera for secure identity confirmation."
+      },
+      {
+        "title": "Flexible Issuance Options",
+        "text": "Choose between replacing your physical card with an IC ID for direct mobile setup or utilizing on-site QR issuance at designated centers."
+      }
+    ],
+    "benefits": [
+      "Carries the exact same legal power as physical identification cards",
+      "Completely free to download and use with no hidden in-app purchases",
+      "Contains zero advertisements for a clean, distraction-free experience",
+      "Eliminates the need to carry multiple physical cards in your wallet",
+      "Allows smooth reissuance when upgrading phones if using an IC card"
+    ],
+    "useCases": [
+      {
+        "title": "Daily Identity Verification",
+        "text": "Present your mobile resident registration card or driver's license seamlessly whenever official identity confirmation is required."
+      },
+      {
+        "title": "Convenient Driver's License Management",
+        "text": "Keep your official driving credentials accessible on your personal smartphone for everyday use and transport-related needs."
+      },
+      {
+        "title": "Veteran and Overseas Verification",
+        "text": "Store specific identification types like National Veterans Registration Cards or Overseas Koreans Identity Verification Cards digitally."
+      }
+    ],
+    "pros": [
+      "Official government-backed application with full legal validity",
+      "Free of ads and in-app purchase requirements",
+      "Requires Android 8.0 for broad device compatibility",
+      "Securely encrypted storage on personal mobile devices"
+    ],
+    "cons": [
+      "Requires an initial in-person identity verification process at an issuing agency",
+      "Not compatible with corporate-issued phones or anonymous prepaid devices",
+      "Requires a smartphone registered directly under the applicant's name"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Mobile ID App free to download and use?",
+        "a": "Yes, the app is completely free and does not include any ads or in-app purchases."
+      },
+      {
+        "q": "Is my personal identification data safe in this app?",
+        "a": "Yes, your IDs are securely encrypted and stored on your personal smartphone, protected by biometric authentication."
+      },
+      {
+        "q": "What Android version is required to run the app?",
+        "a": "You need Android OS 8.0 or higher, along with a device that supports biometric authentication and NFC."
+      },
+      {
+        "q": "Can I use a corporate-issued phone with this app?",
+        "a": "No, corporate-issued phones and anonymous prepaid phones currently cannot be used with this application."
+      },
+      {
+        "q": "Do these digital IDs have the same legal power as physical cards?",
+        "a": "Yes, mobile IDs issued through this platform have the exact same legal effect as traditional physical IDs."
+      },
+      {
+        "q": "Do I need to visit an agency in person to set it up?",
+        "a": "Yes, at least one in-person identity verification process is required at the issuing agency since these are official legal IDs."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.9.0",
+    "writtenAt": "2026-12-13T15:05:53.188Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:56:48.092Z"

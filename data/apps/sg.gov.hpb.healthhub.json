@@ -48,8 +48,108 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "HealthHub SG APK - Download Free Android App",
+    "metaDescription": "Download HealthHub SG APK to manage public healthcare records, appointments, and bills in Singapore safely and easily.",
+    "intro": [
+      "HealthHub SG is an official digital health platform designed for people in Singapore to easily handle their public healthcare needs. Created by Synapxe Pte Ltd, this health and fitness application gathers your personal and family medical information into a single convenient space on your Android device.",
+      "The app stands out by bringing together multiple public healthcare clusters into one unified platform. Users can log in quickly using biometrics to view test results, handle medical bills, and arrange visits to polyclinics without needing to visit multiple websites or offices."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Secure Biometric Login",
+        "text": "Quickly and securely open your account and view sensitive health records using a simple biometric scan."
+      },
+      {
+        "title": "Customizable Homepage",
+        "text": "Personalize your main screen with your favorite services, upcoming medical tasks, and helpful health reminders."
+      },
+      {
+        "title": "Care Circle for Loved Ones",
+        "text": "Add your children or other dependents to your Care Circle to view their health records and manage tasks on their behalf."
+      },
+      {
+        "title": "Appointments and Queue Numbers",
+        "text": "Set your preferred polyclinic, schedule visits, and grab a digital queue number right from your phone."
+      },
+      {
+        "title": "Streamlined Bill Payments",
+        "text": "Pay multiple medical bills across different healthcare clusters at once using payment methods like PayNow, digital wallets, and cards."
+      },
+      {
+        "title": "Medication Refills",
+        "text": "View your current prescriptions, request refills, and arrange for eligible medications to be delivered straight to your door."
+      },
+      {
+        "title": "Comprehensive Health Records",
+        "text": "Check your immunizations, test results, medical leave documents, and alerts whenever you need them."
+      }
+    ],
+    "benefits": [
+      "Manage all public healthcare needs for your entire family in one place.",
+      "Save time by skipping physical queues and booking polyclinic appointments online.",
+      "Pay multiple healthcare bills easily with flexible payment options.",
+      "Access important medical documents and test results instantly.",
+      "Receive personalized health tasks and information from your care team."
+    ],
+    "useCases": [
+      {
+        "title": "Booking a Polyclinic Visit",
+        "text": "A user feeling unwell can check available time slots for the next day, book an appointment, and get a digital queue number before heading out."
+      },
+      {
+        "title": "Managing Family Health",
+        "text": "Parents can add their children to their Care Circle to track vaccination history and handle medical appointments for them."
+      },
+      {
+        "title": "Handling Bills and Medications",
+        "text": "Patients can review their prescriptions, request a refill to be delivered to their home, and clear multiple hospital bills in a single transaction."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Contains no advertisements for an uninterrupted experience.",
+      "Combines multiple public healthcare services into one unified app.",
+      "Offers fast and secure biometric login.",
+      "Supports convenient digital payments like PayNow and mobile wallets."
+    ],
+    "cons": [
+      "Requires Android 11 or higher, which may not support older devices.",
+      "All services are subject to specific availability and policies by each healthcare cluster.",
+      "Only relevant to individuals using public healthcare services in Singapore."
+    ],
+    "whatsNew": "Singapore’s public healthcare apps have been unified into this single enhanced HealthHub app to provide a more seamless digital experience across healthcare clusters.",
+    "faqs": [
+      {
+        "q": "Is HealthHub SG free to download and use?",
+        "a": "Yes, the app is completely free to download and does not contain any in-app purchases or ads."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app is Singapore's official national digital healthcare platform and uses secure biometric scans to protect your personal health records."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 11 or higher to run properly."
+      },
+      {
+        "q": "Can I manage healthcare records for my family members?",
+        "a": "Yes, you can add your children and other dependents to your Care Circle to view their records and handle transactions for them."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "No, the app is designed for mobile phones and handheld Android devices."
+      },
+      {
+        "q": "Can I pay hospital bills through the app?",
+        "a": "Yes, you can pay multiple bills across different healthcare clusters in a single transaction using various payment methods."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "7.0.1",
+    "writtenAt": "2026-12-13T15:10:13.024Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:55:54.767Z"

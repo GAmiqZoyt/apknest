@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PDF Reader & Translator APK",
+    "metaDescription": "Download PDF Reader & Translator APK to read, translate into 50+ languages, and manage documents securely on your Android device.",
+    "intro": [
+      "PDF Reader & Translator by NANO SOLUTIONS is a handy tool designed for anyone who needs to handle documents on their Android phone. Whether you want to catch up on a long reading assignment, review a work contract, or open documents sent through your email and chat applications, this application gives you a reliable way to view and manage your files without hassle.",
+      "What sets this app apart is its blend of everyday reading tools and built-in translation capabilities. You can view files smoothly, convert images or paper documents into digital pages, and translate text into more than 50 different languages directly on your device. It respects your privacy by keeping your files on your phone and does not require you to create an account or sign in."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comfortable Reading",
+        "text": "Enjoy smooth continuous scrolling, zoom up to 4x, a page counter, a night mode for dark environments, and full-screen reading options that keep your screen awake."
+      },
+      {
+        "title": "Built-In Translation",
+        "text": "Translate documents or text from photos into over 50 languages. After a one-time download of about 30 MB per language, the translation works completely offline."
+      },
+      {
+        "title": "Essential Document Tools",
+        "text": "Merge multiple files, split specific pages into a new document, lock sensitive files with AES-256 encryption, or unlock password-protected documents."
+      },
+      {
+        "title": "Document Scanner",
+        "text": "Turn physical paper pages into digital documents using the built-in scanner from Google Play services, or convert your personal photos into a single document."
+      },
+      {
+        "title": "Flexible Opening Options",
+        "text": "Open files directly from your device storage, or send them over from your favorite email, cloud storage, or chat apps using the share or open options."
+      },
+      {
+        "title": "Privacy-Focused Design",
+        "text": "The software processes everything locally on your phone and does not ask for permission to access all your device storage or photos."
+      }
+    ],
+    "benefits": [
+      "Translate files offline after downloading your preferred languages.",
+      "Keep your reading position remembered automatically even after closing the app.",
+      "Secure private documents easily with password protection.",
+      "Access recent and favorite files quickly with one tap.",
+      "Choose your preferred display language from eleven available options."
+    ],
+    "useCases": [
+      {
+        "title": "Studying Foreign Documents",
+        "text": "Students can open research papers in a foreign language and translate the text offline directly on their phone."
+      },
+      {
+        "title": "Digitizing Paper Notes",
+        "text": "Professionals can scan physical paperwork into digital files on the go using their phone camera."
+      },
+      {
+        "title": "Securing Sensitive Files",
+        "text": "Users can add password protection to confidential documents before sharing them with others."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases required.",
+      "Does not require user accounts, sign-ins, or broad storage permissions.",
+      "Translation feature works offline after initial language downloads.",
+      "Includes helpful management tools like merging, splitting, and locking."
+    ],
+    "cons": [
+      "Shows ads, including full-screen ads on startup and banner ads while reading.",
+      "Scanned documents made entirely of images cannot be translated without text content.",
+      "Machine translations can contain mistakes and should be verified for important documents."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is PDF Reader & Translator free?",
+        "a": "Yes, the application is free to download and use, and it does not feature any in-app purchases."
+      },
+      {
+        "q": "Does the app require an internet connection to translate?",
+        "a": "No. Once you download the language pack of about 30 MB over Wi-Fi, translations work completely offline."
+      },
+      {
+        "q": "Does the app scan all the files on my phone?",
+        "a": "No, the app only lists the files that you explicitly open with it and does not ask for permission to access all your files or photos."
+      },
+      {
+        "q": "Do I need to create an account to use it?",
+        "a": "No account or sign-in is required to use the features of this application."
+      },
+      {
+        "q": "Can I protect my documents with a password?",
+        "a": "Yes, you can lock your files using AES-256 encryption or unlock password-protected documents when you know the password."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.5.3",
+    "writtenAt": "2026-12-13T15:55:32.874Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:56:21.832Z"

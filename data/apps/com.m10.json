@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 261848,
+  "ratings": 262475,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.474.0",
+  "version": "1.475.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,13 +39,21 @@
   "privacyPolicy": "http://m10.az/en/privacy-policy",
   "versionHistory": [
     {
+      "version": "1.475.3",
+      "date": "2026-12-07",
+      "changes": "• Fixed bugs and improved application stability\n• Optimized processes for smoother and faster operation"
+    },
+    {
       "version": "1.474.0",
       "date": "2026-11-17",
       "changes": "• Fixed bugs and improved application stability\n• Optimized processes for smoother and faster operation"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-13T14:39:40.843Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download m10 — Digital Wallet APK",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:18.203Z"
+  "fetchedAt": "2026-12-13T14:39:40.488Z"
 }

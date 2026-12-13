@@ -46,8 +46,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Norlys: Elpriser APK - Download Free App",
+    "metaDescription": "Download the official Norlys: Elpriser time for time APK to track electricity prices, manage your power consumption, and lower screen time.",
+    "intro": [
+      "Norlys: Elpriser time for time is a helpful tool designed to help you follow hourly electricity prices and check your overall power usage in Denmark. Anyone can use the app for free, whether you already have an electricity agreement with Norlys or simply want an easy way to monitor energy costs.",
+      "Beyond tracking electricity rates, the application includes a built-in screen time management tool to help you build healthier digital habits. It brings together power tracking and lifestyle balance into one user-friendly mobile experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Hourly Electricity Prices",
+        "text": "Access current electricity prices hour by hour alongside future price forecasts to help you plan your daily energy usage."
+      },
+      {
+        "title": "Green Energy Insights",
+        "text": "See when the electricity grid has the highest concentration of renewable energy sources."
+      },
+      {
+        "title": "Smart Notifications",
+        "text": "Receive direct alerts on your phone regarding daily low prices so you know the best times to run appliances."
+      },
+      {
+        "title": "Screen Time Management",
+        "text": "View your app usage habits and temporarily lock time-consuming apps to reduce your mobile screen time."
+      },
+      {
+        "title": "Customer Overview",
+        "text": "Norlys electricity customers can view total prices including taxes, VAT, grid rates, monthly reports, and billing agreements."
+      },
+      {
+        "title": "Improved Widgets",
+        "text": "Place polished and optimized Norlys widgets directly on your device start screen for quick price checks."
+      }
+    ],
+    "benefits": [
+      "Plan heavy power usage for hours when electricity prices drop to their lowest levels.",
+      "Charge your electric car during cost-effective hours by tracking spot prices.",
+      "Gain better control over your daily digital habits with integrated screen time limits.",
+      "Monitor how your electricity consumption develops over time with detailed reports."
+    ],
+    "useCases": [
+      {
+        "title": "Timing Household Chores",
+        "text": "Check the app notifications to start the washing machine or dishwasher when electricity prices are cheap."
+      },
+      {
+        "title": "Smart Electric Car Charging",
+        "text": "Use hourly price forecasts to plug in and charge your electric vehicle during the most affordable hours of the day."
+      },
+      {
+        "title": "Reducing Phone Distractions",
+        "text": "Review your most-used apps and lock them temporarily to create a more focused and present everyday life."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use for everyone in Denmark",
+      "Contains no advertisements or in-app purchases",
+      "Helps both reduce electricity bills and manage screen time",
+      "Provides helpful widgets for quick home screen access"
+    ],
+    "cons": [
+      "Requires Android 10 or newer to install and run",
+      "Some detailed billing and tax features are limited to active Norlys customers"
+    ],
+    "whatsNew": "This update brings polished and optimized home screen widgets for an even sharper look when checking electricity prices.",
+    "faqs": [
+      {
+        "q": "Is the Norlys app free to download?",
+        "a": "Yes, the app is completely free to download and use for anyone in Denmark, regardless of your electricity provider."
+      },
+      {
+        "q": "Does the app contain ads or require purchases?",
+        "a": "No, the app contains no ads and has no in-app purchases."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 10 or a newer version to run properly."
+      },
+      {
+        "q": "How does the screen time feature work?",
+        "a": "The screen time tool uses Accessibility Services to detect which app you have open so it can help you limit them. It never accesses your screen content or personal data."
+      },
+      {
+        "q": "Do I need to be a Norlys customer to use it?",
+        "a": "No, anyone can use the app to check electricity prices, though Norlys customers get access to extra features like viewing their specific bills and agreements."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.3.0",
+    "writtenAt": "2026-12-13T15:58:41.183Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-12T16:01:04.260Z"

@@ -21,21 +21,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphbau1nXKRXzZ5TcSsWu6QAJBYmvxVVx8hyyLgMnZWGqAIl8KYOdFifp095BvXPMD-B95dphaaq2nBINkdvdqGW-KNz4ILPt"
   ],
   "video": "",
-  "score": 4.5,
-  "ratings": 1988,
+  "score": 4.4,
+  "ratings": 2345,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-25",
-  "recentChanges": "🎁 Welcome Bonus\nOffer Migration\nBug Fixes &amp; Stability Improvements",
+  "updated": "2026-12-09",
+  "recentChanges": "VoLTE  activation\nInteractive banners\nBug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare&hl=en&gl=us",
   "privacyPolicy": "https://mobilis.dz/mcare_privacy_policy",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-09",
+      "changes": "VoLTE  activation\nInteractive banners\nBug fixes and performance improvements"
+    },
     {
       "version": "1.1.0",
       "date": "2026-11-25",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mobiliscare/dz.mobilis.mcare",
+    "checkedAt": "2026-12-13T14:37:18.360Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download MobilisCare APK for Android - Manage Your Account",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:14:41.840Z"
+  "fetchedAt": "2026-12-13T14:37:18.045Z"
 }

@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 31, 2026",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "recentChanges": "Parannuksia käyttökokemukseen.",
   "playUrl": "https://play.google.com/store/apps/details?id=fi.omaoomi.app&hl=en&gl=us",
   "privacyPolicy": "https://oomi.fi/tietosuojaselosteet/",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-08",
+      "changes": "Parannuksia käyttökokemukseen."
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-01",
@@ -44,9 +49,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OmaOomi APK - Official Electricity Management App",
+    "metaDescription": "Manage your Oomi electricity contracts, view bills, and track consumption easily with the official OmaOomi app. Download the original APK for free.",
+    "intro": [
+      "OmaOomi is the official digital service created by Oomi Oy to help their electricity customers manage their energy services directly from a smartphone. Designed for convenience, this app acts as a personal portal for handling all matters related to your electricity account without needing to visit a website.",
+      "The application is built for simplicity and clarity, allowing users to stay on top of their energy usage and financial obligations. By centralizing account information, it provides a straightforward way to engage with electricity services at any time of the day."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Consumption Tracking",
+        "text": "Keep a close eye on your electricity usage patterns to better understand your household energy habits."
+      },
+      {
+        "title": "Bill Management",
+        "text": "Easily access and review your electricity bills through the app to ensure you stay updated on your payment status."
+      },
+      {
+        "title": "Contract Overview",
+        "text": "View details of your existing electricity contracts whenever you need to check your service terms."
+      },
+      {
+        "title": "New Agreement Signing",
+        "text": "The app provides the functionality to sign up for new electricity contracts directly within the interface."
+      },
+      {
+        "title": "Pricing Information",
+        "text": "Stay informed about electricity prices so you can make better decisions regarding your energy consumption."
+      }
+    ],
+    "benefits": [
+      "Monitor electricity usage in real-time.",
+      "Access billing history without paper documents.",
+      "Manage energy contracts from your mobile device.",
+      "Stay updated on current electricity prices.",
+      "Quickly sign new contracts digitally."
+    ],
+    "useCases": [
+      {
+        "title": "Monthly Budgeting",
+        "text": "Use the consumption and billing features to estimate and plan your household energy budget."
+      },
+      {
+        "title": "Checking Contract Terms",
+        "text": "Quickly look up your current agreement details when you need to verify your plan features."
+      },
+      {
+        "title": "Starting New Service",
+        "text": "Easily set up a new electricity agreement through the app when moving to a new home."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Clean interface free from advertisements.",
+      "Official application direct from the service provider.",
+      "Lightweight and straightforward navigation."
+    ],
+    "cons": [
+      "Exclusively for current Oomi customers.",
+      "Requires a relatively recent Android version (7.0 or higher)."
+    ],
+    "whatsNew": "The latest version introduces various improvements to the overall user experience.",
+    "faqs": [
+      {
+        "q": "Is OmaOomi free to use?",
+        "a": "Yes, the application is completely free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Are there any ads in the app?",
+        "a": "No, OmaOomi does not feature any advertisements."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, this is an official application from Oomi Oy provided in its original, unmodified form."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or newer to function correctly."
+      },
+      {
+        "q": "Can I sign a contract inside the app?",
+        "a": "Yes, the app supports the ability to sign new electricity contracts."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.1",
+    "writtenAt": "2026-12-13T16:49:24.985Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:50.570Z"
+  "fetchedAt": "2026-12-13T14:48:46.374Z"
 }

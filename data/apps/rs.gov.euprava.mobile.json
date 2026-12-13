@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "eUprava APK: Official Serbian Government Portal App",
+    "metaDescription": "Download the official eUprava APK to manage public services, view personal documents, and submit government requests directly from your mobile device.",
+    "intro": [
+      "eUprava is the official mobile application for the Republic of Serbia, designed to help citizens access government services quickly and easily. Managed by the Office for Information Technology and e-Government, this tool aims to simplify administrative tasks without the need to visit physical offices or wait in long queues.",
+      "This application brings a wide range of public services directly to your smartphone. It offers a centralized hub for managing personal data and interacting with various government departments, making official communication more convenient for everyone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Centralized Portal Access",
+        "text": "Link your accounts to access various government portals and services using a single, unified login process."
+      },
+      {
+        "title": "Document Management",
+        "text": "View your personal records, including passport information, driver's licenses, and details regarding your registered vehicles."
+      },
+      {
+        "title": "Service Requests",
+        "text": "Submit electronic requests for various services, such as birth certificate extracts, and monitor the status of your applications in real-time."
+      },
+      {
+        "title": "Real-time Notifications",
+        "text": "Receive timely alerts and updates regarding new digital services, changes to existing procedures, and important government news."
+      },
+      {
+        "title": "Secure Authentication",
+        "text": "The app integrates with ConsentID for high-level security verification when performing sensitive operations."
+      },
+      {
+        "title": "Easy Registration",
+        "text": "New users can register directly within the application if they do not yet have an account on the main eUprava or eid.gov.rs portals."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for physical visits to government offices.",
+      "Saves time by handling administrative requests on your phone.",
+      "Provides a secure and organized way to view personal documents.",
+      "Keeps you informed with direct updates from public institutions.",
+      "Offers a straightforward interface for complex governmental tasks."
+    ],
+    "useCases": [
+      {
+        "title": "Scheduling Appointments",
+        "text": "Use the app to book dates for personal document processing, such as renewing an ID or passport."
+      },
+      {
+        "title": "Education Services",
+        "text": "Parents can use the platform to handle the registration process for enrolling their children in primary school."
+      },
+      {
+        "title": "Record Requests",
+        "text": "Apply for official excerpts from birth registers or other vital records without waiting at a service window."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use.",
+      "Official government-backed application.",
+      "No ads or in-app purchases included.",
+      "High level of security and data privacy."
+    ],
+    "cons": [
+      "Requires high-level authentication like ConsentID for certain tasks.",
+      "Only relevant for citizens of the Republic of Serbia."
+    ],
+    "whatsNew": "The latest version adds new service options and includes fixes for reported technical bugs to improve overall performance.",
+    "faqs": [
+      {
+        "q": "Is the eUprava app free?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official app from the Republic of Serbia and utilizes secure protocols to protect your personal data."
+      },
+      {
+        "q": "Do I need other apps to use this?",
+        "a": "You may need to install the ConsentID app if you wish to access services that require a higher level of security verification."
+      },
+      {
+        "q": "What version of Android is required?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Can I use this for non-Serbian government services?",
+        "a": "No, the application is strictly designed for services provided by the Republic of Serbia."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.2.0",
+    "writtenAt": "2026-12-13T16:21:43.954Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:55:50.235Z"

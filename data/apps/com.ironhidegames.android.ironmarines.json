@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/R5nfsjQf7m4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 129356,
+  "ratings": 129371,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.9.20",
@@ -45,7 +45,12 @@
       "changes": "* Bug fixes and improvements"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.ironhidegames.android.kingdomrush",
+    "com.ironhidegames.kingdomrush.mp",
+    "com.ironhidegames.android.ironmarines",
+    "com.ironhide.games.clashoftheolympians"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:44:30.466Z"
+  "fetchedAt": "2026-12-13T14:48:26.028Z"
 }

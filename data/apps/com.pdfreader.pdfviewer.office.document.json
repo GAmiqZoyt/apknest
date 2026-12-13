@@ -48,8 +48,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PDF Reader & Viewer APK for Android",
+    "metaDescription": "Download PDF Reader & Viewer: Edit PDF APK to read, edit, scan, and manage your office documents offline on your Android device.",
+    "intro": [
+      "PDF Reader & Viewer: Edit PDF developed by Wdream Limited is a productivity tool created to help users handle office documents efficiently on Android devices. Whether you are studying for a class or managing work contracts, this application brings together reading, editing, and scanning functions in a single place.",
+      "Designed to run entirely offline, the app supports popular document formats such as PDF, Word, Excel, PowerPoint, and text files. It aims to simplify your daily document tasks without requiring an internet connection."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Reading",
+        "text": "Open and read PDF, DOC, XLSX, PPT, and TXT files instantly with support for vertical, horizontal, and full-screen modes."
+      },
+      {
+        "title": "Built-in Editor",
+        "text": "Highlight text, add electronic signatures, draw annotations, and search through your documents easily."
+      },
+      {
+        "title": "Scanner and Converter",
+        "text": "Use your camera to scan physical notes and receipts into PDFs, convert images to PDF format, or export documents back to Word and Excel."
+      },
+      {
+        "title": "Smart File Management",
+        "text": "Sort, rename, move, and organize your files within a structured folder system, and secure sensitive documents using hidden folders."
+      },
+      {
+        "title": "Advanced PDF Tools",
+        "text": "Combine multiple PDF files into one, split documents into separate files, and compress them to save storage space."
+      }
+    ],
+    "benefits": [
+      "Manage all your office documents without needing multiple applications.",
+      "Work with your files completely offline without an internet connection.",
+      "Scan paper notes and receipts directly into digital PDF format using your camera.",
+      "Keep your private files secure with protected hidden folders.",
+      "Save device storage by compressing large PDF documents."
+    ],
+    "useCases": [
+      {
+        "title": "For Students",
+        "text": "Quickly open lecture notes, highlight important textbook sections, and read various document formats for your classes."
+      },
+      {
+        "title": "For Professionals",
+        "text": "Review and sign work contracts, manage spreadsheets, and handle presentations while traveling or away from a desk."
+      },
+      {
+        "title": "For Paperless Organization",
+        "text": "Scan physical receipts and handwritten notes using your phone camera to store them neatly as digital PDF files."
+      }
+    ],
+    "pros": [
+      "Supports multiple document formats including PDF, Word, Excel, and PowerPoint",
+      "Works fully offline for privacy and convenience",
+      "Includes built-in scanning and conversion tools",
+      "Lightweight application with file organization features"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes optional in-app purchases",
+      "Current user rating is relatively low at 1.9 stars"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is PDF Reader & Viewer free to download?",
+        "a": "Yes, the app is free to download and use, and it also contains in-app purchases."
+      },
+      {
+        "q": "Does the app require an internet connection to work?",
+        "a": "No, it works fully offline so you can manage and view your documents without internet access."
+      },
+      {
+        "q": "What file formats does the document reader support?",
+        "a": "It supports PDF, Word (DOC, DOCX), Excel (XLS, XLSX), PowerPoint (PPT, PPTX), TXT, and HWP files."
+      },
+      {
+        "q": "Can I sign documents using this app?",
+        "a": "Yes, you can insert electronic signatures directly onto your PDF files."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly on your device."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2.9",
+    "writtenAt": "2026-12-13T15:15:32.921Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:56:44.946Z"

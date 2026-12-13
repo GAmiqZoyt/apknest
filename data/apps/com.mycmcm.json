@@ -44,8 +44,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "myCMCM APK: Official Health Document Manager for Android",
+    "metaDescription": "Download the official myCMCM APK to manage your medical records, submit invoices, and track reimbursements directly from your smartphone securely.",
+    "intro": [
+      "myCMCM is an official mobile application developed by CMCM designed to help users organize their health documents digitally. It serves as a centralized hub for managing medical records, invoices, and insurance reimbursements directly from your Android device.",
+      "The app stands out by eliminating the need for physical paperwork. By allowing users to submit documents via camera or file upload, it streamlines the health management process, making it faster and more accessible for individuals and their family members."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Digitization",
+        "text": "Submit your medical invoices and certificates instantly by taking a photo or uploading a PDF."
+      },
+      {
+        "title": "Secure Data Backup",
+        "text": "Your medical history is linked to your account, ensuring your records remain available even if you switch to a new phone."
+      },
+      {
+        "title": "Profile Management",
+        "text": "Easily update your personal contact details, including phone numbers and email addresses, within the app settings."
+      },
+      {
+        "title": "Family Oversight",
+        "text": "Manage health records and reimbursement information for your registered family members all in one interface."
+      },
+      {
+        "title": "Real-time Tracking",
+        "text": "Stay informed by checking the status of your submitted requests and documents at any time."
+      },
+      {
+        "title": "Flexible Coverage",
+        "text": "Update your insurance coverage plans quickly and efficiently with just a few taps."
+      }
+    ],
+    "benefits": [
+      "Go completely paperless with digital document uploads.",
+      "Access your health history securely from anywhere.",
+      "Monitor reimbursement status in real-time.",
+      "Quickly update contact information and coverage settings.",
+      "Easily manage health files for your family members."
+    ],
+    "useCases": [
+      {
+        "title": "Submitting Medical Bills",
+        "text": "Simply photograph your latest medical invoice to submit it for reimbursement without visiting a branch."
+      },
+      {
+        "title": "Updating Account Details",
+        "text": "If you move or change your phone number, you can update your profile information immediately to keep your account accurate."
+      },
+      {
+        "title": "Checking Claim Status",
+        "text": "Check whether your recent reimbursement requests have been processed while on the go."
+      }
+    ],
+    "pros": [
+      "Totally free to download and use.",
+      "Contains no advertisements.",
+      "No in-app purchases required.",
+      "Clean and straightforward user interface."
+    ],
+    "cons": [
+      "Requires Android 7.0 or higher.",
+      "Functionality is limited to users of CMCM services."
+    ],
+    "whatsNew": "The latest update allows users to modify contact information and coverage plans directly in the app, alongside general performance improvements and bug fixes.",
+    "faqs": [
+      {
+        "q": "Is myCMCM free to use?",
+        "a": "Yes, the app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is myCMCM safe?",
+        "a": "Yes, the app is the official tool from CMCM and secures your personal health data to your account."
+      },
+      {
+        "q": "Does this app have ads?",
+        "a": "No, this application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or newer to use this application."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is designed for smartphones and is not optimized for Android TV screens."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.3",
+    "writtenAt": "2026-12-13T16:46:14.863Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:29.653Z"

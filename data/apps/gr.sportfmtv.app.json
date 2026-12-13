@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "SPORTFM TV APK - Watch Live Sports on Android",
+    "metaDescription": "Download the official SPORTFM TV APK to watch live sports broadcasts, event highlights, and on-demand shows directly on your Android device.",
+    "intro": [
+      "SPORTFM TV is an application designed for sports fans who want to keep up with live action and recorded broadcasts on their mobile devices. It provides a straightforward way to view various athletic events and sports-related programs whenever you have an internet connection.",
+      "This app helps you track upcoming matches using a built-in schedule and offers a mix of live streams and video highlights. By creating a personal account, you can access the content library and enjoy sports media tailored to your interests."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Broadcasts",
+        "text": "Stream sporting events in real-time directly through the application interface."
+      },
+      {
+        "title": "On-Demand Content",
+        "text": "Catch up on shows and past highlights whenever it fits your schedule."
+      },
+      {
+        "title": "Programme Guide",
+        "text": "Check the integrated schedule to see what is airing next and plan your viewing."
+      },
+      {
+        "title": "Chromecast Support",
+        "text": "Easily cast your favorite sports videos from your phone to a larger television screen."
+      },
+      {
+        "title": "Landscape Viewing",
+        "text": "Rotate your device to enjoy a wider perspective for an immersive sports viewing experience."
+      }
+    ],
+    "benefits": [
+      "Access a wide variety of live sports events in one place.",
+      "Easily view content on a larger screen via casting.",
+      "Never miss a match with the convenient program guide.",
+      "Enjoy flexibility with both live and on-demand options."
+    ],
+    "useCases": [
+      {
+        "title": "Watching Live Matches",
+        "text": "Perfect for following your favorite teams when you are away from your home television."
+      },
+      {
+        "title": "Reviewing Highlights",
+        "text": "Use the app to quickly watch snippets of games you missed during your busy day."
+      },
+      {
+        "title": "Planning Your Week",
+        "text": "Browse the schedule in advance so you can clear your calendar for big upcoming games."
+      }
+    ],
+    "pros": [
+      "Simple and clean interface",
+      "Easy access to sports highlights",
+      "Support for TV casting",
+      "Convenient mobile accessibility"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Content availability depends on your current location",
+      "Requires an account to access video"
+    ],
+    "whatsNew": "The latest update brings better casting stability for Chromecast, added support for landscape video mode, and various performance improvements to make the app run smoother.",
+    "faqs": [
+      {
+        "q": "Is SPORTFM TV free to use?",
+        "a": "Yes, during the initial launch period, the app is free to access."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "This is an original, unmodified version of the app, ensuring you receive the authentic software directly from the developer."
+      },
+      {
+        "q": "Does it support casting to my TV?",
+        "a": "Yes, the app includes improved support for casting to your television using Chromecast."
+      },
+      {
+        "q": "Can I watch everything in the app?",
+        "a": "Content availability may vary based on your geographic location and specific viewing rights."
+      },
+      {
+        "q": "Do I need to sign up?",
+        "a": "Yes, you must create an account within the app to view the available broadcasts and videos."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:19:16.786Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:37:53.283Z"

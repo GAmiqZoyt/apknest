@@ -51,8 +51,103 @@
     "checkedAt": "2026-12-10T15:30:37.298Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Sparkle TV - IPTV Player APK",
+    "metaDescription": "Get the official Sparkle TV - IPTV Player APK for Android TV and Fire TV. Stream live television and manage your own media sources easily.",
+    "intro": [
+      "Sparkle TV - IPTV Player is an application designed for Android TV, Google TV, and Fire TV devices that allows you to watch live television streams from your chosen IPTV provider. Developed by HKAB, the app requires Android 6.0 or newer and offers a convenient way to bring your personal media and television sources together in one place on the big screen.",
+      "This player stands out by supporting a wide variety of standard formats and sources, including m3u playlists, xtream codes, xmltv guide data, Jellyfin, and HdHomeRun. It keeps your viewing organized with program guides, favorite channels, sorting options, and home screen integration for recent content and playback."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Format Compatibility",
+        "text": "Works seamlessly with common streaming sources like m3u playlists, xmltv, and xtream codes."
+      },
+      {
+        "title": "Program Guide and Images",
+        "text": "View channel schedules with built-in electronic program guides, complete with logotypes and program images."
+      },
+      {
+        "title": "Multiview and DVR",
+        "text": "Watch multiple video streams at the same time and schedule recordings for your favorite programs."
+      },
+      {
+        "title": "Audio and Subtitles",
+        "text": "Easily switch between multiple audio tracks and enable subtitles including teletext and cc."
+      },
+      {
+        "title": "Parental Controls",
+        "text": "Protect your application settings and restrict viewing using built-in parental control options."
+      },
+      {
+        "title": "Remote Customization",
+        "text": "Tailor your remote control buttons to fit your viewing habits and utilize a sleep timer for bedtime watching."
+      }
+    ],
+    "benefits": [
+      "Organize your personal IPTV sources and playlists neatly on your TV screen.",
+      "Never miss a show by viewing upcoming schedules with detailed channel guides.",
+      "Control your live viewing experience with audio track switching and subtitle support.",
+      "Integrate your recent channels and playback history directly onto your device home screen.",
+      "Protect application settings from unwanted changes using built-in parental controls."
+    ],
+    "useCases": [
+      {
+        "title": "Watching Live Television",
+        "text": "Bring your legal IPTV provider streams onto your living room Android TV or Fire TV stick."
+      },
+      {
+        "title": "Managing Media Sources",
+        "text": "Connect and switch between multiple supported television sources and playlists from one app."
+      },
+      {
+        "title": "Scheduling Recordings",
+        "text": "Use DVR capabilities to record programs and series to watch later at your convenience."
+      }
+    ],
+    "pros": [
+      "Supports a wide selection of standard IPTV and PVR sources",
+      "Clean interface designed specifically for Android TV and Fire TV",
+      "Includes helpful features like program guides and parental controls",
+      "Contains no advertisements"
+    ],
+    "cons": [
+      "Does not provide any channels, media, or content sources by default",
+      "Many advanced features like DVR and multiview require the Plus version",
+      "Most features are restricted to Android TV and Google TV devices"
+    ],
+    "whatsNew": "Version 2.4.1 adds the option to select only channels or VOD when adding sources, improves the VOD grid and item counter settings, supports the Arabic language, and brings various stability enhancements.",
+    "faqs": [
+      {
+        "q": "Is Sparkle TV free to download and use?",
+        "a": "Yes, you can download the app for free, though certain advanced features require purchasing the Plus version."
+      },
+      {
+        "q": "Does Sparkle TV come with pre-loaded channels?",
+        "a": "No, the app does not provide any channels, sources, or media. You must supply your own legal content."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official, original application from developer HKAB with no modifications."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, the app is specifically built for Android TV, Google TV, and Fire TV devices running Android 6.0 or higher."
+      },
+      {
+        "q": "Can I use multiple sources at the same time?",
+        "a": "Yes, using multiple sources at the same time is supported with the Plus version of the application."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, Sparkle TV does not contain ads."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.4.1",
+    "writtenAt": "2026-12-13T15:32:28.592Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:30:37.004Z"

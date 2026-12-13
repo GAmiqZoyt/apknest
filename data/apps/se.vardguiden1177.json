@@ -49,8 +49,112 @@
     "checkedAt": "2026-12-12T15:47:30.682Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "1177 APK for Android",
+    "metaDescription": "Download the official 1177 app to access trusted healthcare information, medical journals, and digital care services easily on your Android device.",
+    "intro": [
+      "The 1177 app is a helpful medical tool developed by Inera AB for users who want direct access to healthcare services and medical guidance. It connects you straight to 1177.se, digital e-services, and telephone support, making it simple to find reliable health information and patient rights guidelines.",
+      "With over one million installations, this application stands out by bringing essential healthcare management right to your mobile device. You can securely sign in using BankID or Freja eID Plus to handle personal medical tasks without needing to visit a clinic or make a physical appointment for basic requests."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Health and Disease Information",
+        "text": "Browse through a wide range of inspiration and educational content about various health topics, diseases, and rules regarding healthcare rights."
+      },
+      {
+        "title": "Secure Personal Login",
+        "text": "Log into your account safely using trusted verification methods like BankID or Freja eID Plus to protect your private medical data."
+      },
+      {
+        "title": "Access Medical Journals",
+        "text": "Read your personal health journal directly within the application to stay informed about your medical history and notes."
+      },
+      {
+        "title": "Prescription Management",
+        "text": "View your current and past prescriptions, and easily submit requests for renewed prescriptions through the digital e-services."
+      },
+      {
+        "title": "Appointment Scheduling",
+        "text": "Book new healthcare appointments, reschedule existing ones, or cancel visits directly from your phone."
+      },
+      {
+        "title": "High-Cost Cover Tracking",
+        "text": "Check important details and information regarding your high-cost protection status for medical expenses."
+      },
+      {
+        "title": "Around-the-Clock Phone Support",
+        "text": "Quickly reach out by phone to get professional healthcare advice available 24 hours a day."
+      }
+    ],
+    "benefits": [
+      "Manage your personal healthcare needs entirely from your mobile device.",
+      "Access reliable medical information and guidance around the clock.",
+      "Securely view your journals and prescriptions without extra paperwork.",
+      "Conveniently book or change your clinic appointments on the go.",
+      "Completely free to use with no hidden in-app purchases or advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Medical History",
+        "text": "A user can log in with their BankID to quickly review their personal journal entries after a recent doctor visit."
+      },
+      {
+        "title": "Renewing Prescriptions",
+        "text": "Patients running low on medication can request a prescription renewal directly through the app instead of calling the clinic."
+      },
+      {
+        "title": "Managing Appointments",
+        "text": "Individuals can easily reschedule or cancel upcoming medical appointments when their personal schedule changes."
+      },
+      {
+        "title": "Getting Nighttime Advice",
+        "text": "Anyone experiencing sudden health concerns in the middle of the night can use the app to call for professional medical guidance."
+      }
+    ],
+    "pros": [
+      "Direct access to official healthcare e-services and phone support",
+      "Completely free to download and use",
+      "Contains no annoying advertisements",
+      "Secure authentication using BankID or Freja eID Plus",
+      "Clean interface suitable for everyday health management"
+    ],
+    "cons": [
+      "Requires Android 9 or newer, leaving older devices unsupported",
+      "Mainly tailored for users within the specific regional healthcare network",
+      "Some features require specific electronic ID methods to function"
+    ],
+    "whatsNew": "The latest update includes improvements for IDP whitelisting to ensure smoother authentication.",
+    "faqs": [
+      {
+        "q": "Is the 1177 app free to download?",
+        "a": "Yes, the app is completely free to install and use with no hidden costs or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is an official, unmodified application by Inera AB and uses secure login methods like BankID and Freja eID Plus to protect your data."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 9 or higher to install and run this version of the app."
+      },
+      {
+        "q": "Can I use this app on Android TV?",
+        "a": "No, this medical application is designed for mobile phones and tablets, not Android TV devices."
+      },
+      {
+        "q": "Do I need an electronic ID to log in?",
+        "a": "Yes, you need BankID or Freja eID Plus to access personal services like your journal and prescriptions."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.0.8",
+    "writtenAt": "2026-12-13T15:15:17.891Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:47:30.397Z"

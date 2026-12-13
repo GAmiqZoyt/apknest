@@ -48,8 +48,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "KOREK APK - Download Official App",
+    "metaDescription": "Download the official KOREK APK to access MauPass services and check Mauritius Driving Licence details securely on your Android device.",
+    "intro": [
+      "KOREK is an official utility application created by the Government of Mauritius for Android users. It serves as the updated version of the former MauPass app, giving citizens a convenient way to access national authentication services directly from their smartphones.",
+      "This app stands out by connecting directly with authorized government systems to display official personal details and driving licence records in real time. It is designed with data protection and security in mind, ensuring your personal information is accessed safely without unnecessary storage on your mobile device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "MauPass Access",
+        "text": "Provides secure login and access to essential MauPass services using the national authentication framework."
+      },
+      {
+        "title": "Personal Information",
+        "text": "View your official personal details securely retrieved straight from authorized government databases."
+      },
+      {
+        "title": "Driving Licence Details",
+        "text": "Eligible users aged 18 and above can conveniently check their driving licence information."
+      },
+      {
+        "title": "Penalty Points Tracking",
+        "text": "Easily view your driving licence penalty points and check your complete history of traffic infractions."
+      },
+      {
+        "title": "Real-Time Data",
+        "text": "Retrieves up-to-date information instantly through official government interoperability platforms."
+      },
+      {
+        "title": "Secure Framework",
+        "text": "Complies with strict data protection, security, and auditing requirements to keep your information safe."
+      }
+    ],
+    "benefits": [
+      "Enjoy secure access to official government services from your phone.",
+      "Easily check your Mauritius driving licence information and records.",
+      "Keep track of penalty points and infraction history in real time.",
+      "Protects your privacy by not storing personal data unnecessarily on your device.",
+      "Replaces the older MauPass app with a smoother and more feature-rich experience."
+    ],
+    "useCases": [
+      {
+        "title": "Managing MauPass Services",
+        "text": "Log in securely to utilize various government services available through the national authentication framework."
+      },
+      {
+        "title": "Checking Licence Status",
+        "text": "Adult drivers can quickly review their driving licence details and status on the go."
+      },
+      {
+        "title": "Tracking Penalty Points",
+        "text": "Monitor your driving record by viewing accumulated penalty points and past infractions directly from the app."
+      }
+    ],
+    "pros": [
+      "Official application developed by the Government of Mauritius",
+      "Completely free to download and use with no hidden costs",
+      "Contains zero advertisements or in-app purchases",
+      "Retrieves live data securely via approved government interfaces"
+    ],
+    "cons": [
+      "Data displayed is for informational purposes only and cannot replace a physical driving licence",
+      "Requires Android 7.0 or higher to run properly",
+      "Primarily relevant for individuals interacting with Mauritius government services"
+    ],
+    "whatsNew": "This update introduces bug fixes and general improvements, while officially rebranding the former MauPass application to KOREK with new driving licence features.",
+    "faqs": [
+      {
+        "q": "Is KOREK free to download?",
+        "a": "Yes, the app is completely free to download and use."
+      },
+      {
+        "q": "Does the application contain ads?",
+        "a": "No, KOREK does not contain any advertisements."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, there are no purchases or hidden fees required to use this app."
+      },
+      {
+        "q": "Is it safe and official?",
+        "a": "Yes, it is developed under the aegis of the Ministry of Information Technology, Communication and Innovation (MITCI) and complies with strict government data security standards."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Does this app replace my physical driving licence?",
+        "a": "No, the driving licence details shown in the application are for informational purposes only and do not constitute a digital driving licence at this stage."
+      },
+      {
+        "q": "Who can view driving licence details on KOREK?",
+        "a": "Access to driving licence information is available for eligible users who are 18 years of age and above."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.3.1",
+    "writtenAt": "2026-12-13T15:51:21.062Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:37:43.159Z"

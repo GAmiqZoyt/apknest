@@ -45,8 +45,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Omnibus y Horarios STM APK Download for Android",
+    "metaDescription": "Track Montevideo buses in real-time with the Omnibus y Horarios STM app. Get accurate schedules, location tracking, and route details on your Android.",
+    "intro": [
+      "Omnibus y Horarios STM is a navigation tool designed for commuters in Montevideo who rely on public transportation. It provides an easy way to check the movement of city and intercity buses throughout the day.",
+      "The app distinguishes itself by using live data from municipal services to help you track buses on a map. It is built for convenience, offering features like proximity alerts and route saving so you spend less time waiting at the stop."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-time Tracking",
+        "text": "View the live position of urban and intercity buses on an interactive map with frequent updates."
+      },
+      {
+        "title": "Proximity Alerts",
+        "text": "Set custom distance notifications to receive sound and vibration alerts when a bus is approaching."
+      },
+      {
+        "title": "Route Planning",
+        "text": "Access full route maps and official departure schedules for various bus lines."
+      },
+      {
+        "title": "Personalized Favorites",
+        "text": "Save your frequently used bus routes for quick and easy access without searching again."
+      },
+      {
+        "title": "Custom Interface",
+        "text": "Adjust text size, menu styles, and theme settings to make the app easier to read and use."
+      },
+      {
+        "title": "Easy Navigation",
+        "text": "Choose your preferred landing screen or let the map follow your current position automatically."
+      }
+    ],
+    "benefits": [
+      "Reduces waiting time by providing accurate arrival information.",
+      "Helps you plan your travel schedule with reliable route data.",
+      "Allows for hands-free tracking through proximity notifications.",
+      "Simple interface requires no account registration to get started."
+    ],
+    "useCases": [
+      {
+        "title": "Morning Commute",
+        "text": "Check the map to see exactly when your bus will reach your stop so you can leave your home at the right time."
+      },
+      {
+        "title": "Exploring the City",
+        "text": "Use the route search function to find the best way to get to your destination using the Metropolitan Transportation System."
+      },
+      {
+        "title": "Staying Alert",
+        "text": "Set a proximity alert while traveling, allowing you to relax or look at your phone until the bus is nearby."
+      }
+    ],
+    "pros": [
+      "Uses official public data sources for accuracy",
+      "Completely free to use",
+      "Highly customizable display settings",
+      "No login or personal account required"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Independent app not affiliated with the Montevideo Municipality"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is this app free?",
+        "a": "Yes, Omnibus y Horarios STM is free to download and use."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is an independent navigation tool that uses public data provided by the Montevideo Municipality."
+      },
+      {
+        "q": "Does this app require an account?",
+        "a": "No, you do not need to create an account or sign in to use any features."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "The app requires Android 7.0 or higher to function properly."
+      },
+      {
+        "q": "Is the bus location always accurate?",
+        "a": "The app relies on public transportation API data, which provides real-time information, but accuracy depends on the data provided by the transport system."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "9.2.1",
+    "writtenAt": "2026-12-13T16:44:50.565Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:53:29.147Z"

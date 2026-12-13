@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 699517,
+  "ratings": 699574,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.90.3",
+  "version": "2.91.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 3, 2018",
   "updated": "2026-12-02",
-  "recentChanges": "• You can now top up your savings account automatically. Set the amount, account, and date, and the money will be transferred to your savings account on the set schedule.\n• Open Banking has been updated! Your cards and accounts from other banks now appear on the home screen together with their balances. From the card page, you can track payments, manage permissions, and make transfers from cards issued by other banks directly in our app.",
+  "recentChanges": "• Пользователи, подтвердившие личность через SİMA, теперь могут управлять уведомлениями о НДС и менять номер телефона.\n• Добавьте в аккаунт «ƏDV geri al» 5 чеков за покупки, оплаченные картой Birbank, и получайте мгновенный возврат НДС по следующим чекам до конца месяца.\n• Мы обновили дизайн кабинета «ƏDV geri al». Теперь отслеживать НДС в ожидании и ежемесячный доход стало удобнее.",
   "playUrl": "https://play.google.com/store/apps/details?id=az.kapitalbank.mbanking&hl=en&gl=us",
   "privacyPolicy": "https://kapitalbank.az/data-privacy",
   "versionHistory": [
+    {
+      "version": "2.91.2",
+      "date": "2026-12-02",
+      "changes": "• Пользователи, подтвердившие личность через SİMA, теперь могут управлять уведомлениями о НДС и менять номер телефона.\n• Добавьте в аккаунт «ƏDV geri al» 5 чеков за покупки, оплаченные картой Birbank, и получайте мгновенный возврат НДС по следующим чекам до конца месяца.\n• Мы обновили дизайн кабинета «ƏDV geri al». Теперь отслеживать НДС в ожидании и ежемесячный доход стало удобнее."
+    },
     {
       "version": "2.90.3",
       "date": "2026-12-02",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-13T14:39:21.371Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Birbank APK: Mobile Banking by Kapital Bank OJSC",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:12.432Z"
+  "fetchedAt": "2026-12-13T14:39:21.029Z"
 }

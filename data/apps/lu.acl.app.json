@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "myACL APK for Android - Roadside Assistance & Travel",
+    "metaDescription": "Download the myACL app for Automobile Club du Luxembourg members. Manage your membership, request roadside help, and find traffic updates easily.",
+    "intro": [
+      "The myACL app is the official mobile companion for members of the Automobile Club du Luxembourg. It provides a convenient way for drivers to manage their membership details and access club services directly from their Android smartphones.",
+      "Designed with a focus on simplicity, the app organizes essential road assistance tools and member benefits into one interface. Whether you are traveling or handling daily vehicle needs, it serves as a digital hub for all your club-related requirements."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Roadside Assistance",
+        "text": "Send a request for help using your phone's location if you run into trouble on the road."
+      },
+      {
+        "title": "Digital Membership Card",
+        "text": "Keep your membership status accessible at all times, replacing the need for a physical paper card."
+      },
+      {
+        "title": "Live Road Information",
+        "text": "Access real-time traffic updates, view motorway webcams, and check current fuel and charging station prices."
+      },
+      {
+        "title": "Membership Management",
+        "text": "Review your membership dates, manage household member details, and handle renewals securely."
+      },
+      {
+        "title": "Exclusive Club Benefits",
+        "text": "Browse and redeem discounts for travel, mobility, and everyday life offered to club members."
+      },
+      {
+        "title": "News and Travel Content",
+        "text": "Read the latest club updates and AutoTouring articles, including information on member-exclusive trips."
+      }
+    ],
+    "benefits": [
+      "One-tap access to emergency assistance.",
+      "Eliminates the need to carry physical membership documentation.",
+      "Stay informed with live road and traffic data.",
+      "Easily manage your membership account from anywhere.",
+      "Get quick access to special partner discounts."
+    ],
+    "useCases": [
+      {
+        "title": "Emergency Vehicle Breakdown",
+        "text": "Use the app to send your location to the support team so they can find you and track the arrival of a tow truck."
+      },
+      {
+        "title": "Checking Travel Conditions",
+        "text": "Before you leave, use the app to check motorway cameras and traffic to plan a better route."
+      },
+      {
+        "title": "Accessing Partner Discounts",
+        "text": "Show your digital membership card directly on your screen when shopping or using services at club partners."
+      }
+    ],
+    "pros": [
+      "Official and reliable source for ACL members",
+      "Clean and easy-to-navigate interface",
+      "No advertisements or in-app purchase prompts",
+      "Real-time assistance tracking"
+    ],
+    "cons": [
+      "Requires an active ACL membership to use most features",
+      "Not intended for non-members"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the myACL app free to download?",
+        "a": "Yes, the app is free to download and does not feature any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the official application provided by the Automobile Club du Luxembourg."
+      },
+      {
+        "q": "Do I need to be an ACL member to use this?",
+        "a": "Yes, the app is specifically designed for members of the Automobile Club du Luxembourg."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "The app is optimized for mobile phones and may not function correctly on Android TV devices."
+      },
+      {
+        "q": "Can I use this if I don't have a Google Play account?",
+        "a": "You can download the original APK file here, provided your device meets the minimum requirement of Android 8.0."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.3",
+    "writtenAt": "2026-12-13T16:34:45.395Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:31.133Z"

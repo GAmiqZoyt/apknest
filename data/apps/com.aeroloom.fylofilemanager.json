@@ -1,0 +1,146 @@
+{
+  "appId": "com.aeroloom.fylofilemanager",
+  "slug": "fylo-file-manager",
+  "title": "Fylo - File Manager",
+  "summary": "Smart File Manager: Browse, organize, ZIP/RAR, manage PDFs, images &amp; media.",
+  "description": "Fylo is a private file manager and file explorer for Android, built with Material 3\nExpressive (Material You) design. Browse, organize, convert and protect your files\nwith built-in tools for storage, archives, PDFs, images and media.\n\n⭐ WHY FYLO\n\n• Clean Material You interface with dynamic color, dark and AMOLED themes\n• No ads and no advertising or analytics SDKs\n• Files are processed locally unless you choose to share, transfer, or access them\n  through a network connection\n• Tools for files, archives, PDFs, images and media in one app\n\n📁 BROWSE & MANAGE\n\n• Fast explorer for internal storage and SD card\n• Copy, move, rename, delete, share, compress and multi-select files\n• Smart categories: Images, Videos, Audio, Documents, PDFs, APKs and Archives\n• Recents, Favorites, Downloads and dual-pane mode\n• Recycle bin to restore deleted files\n\n🧹 STORAGE CLEANUP\n\n• Storage analyzer to see what's using space\n• Find large, old and duplicate files, then delete the ones you choose\n• Duplicate file finder with visual matching\n• Deleted items go to the Recycle bin, so you can restore them\n\n🗜️ ARCHIVES\n\n• Extract ZIP, RAR, 7z, TAR and GZ archives\n• Open password-protected ZIP archives\n• Create ZIP files\n• Preview archive contents before extracting\n\n🖼️ IMAGE TOOLS\n\n• Convert, resize, crop and compress images\n• Upscale by 2× or 4× resampling\n• Add watermarks, remove EXIF/GPS metadata and blur faces\n• Batch rename, create contact sheets and convert to .ico\n\n🎵 MEDIA\n\n• Built-in music player and video player\n• Audio tools to convert, cut and extract audio\n\n📑 BUILT-IN VIEWERS\n\n• View PDF, Word, Excel, PowerPoint, text, code, Markdown, fonts, images, audio\n  and video files\n\n🔒 PRIVACY & VAULT\n\n• Vault: move files into private app storage, accessible after a biometric or\n  device-credential check\n• Lock individual files so their previews don't appear\n• Document scanner to save pages as PDF\n\n🌐 NETWORK\n\n• Browse SMB, FTP and WebDAV servers on your local network\n\n🏠 EXTRAS\n\n• Home-screen widgets, customisable themes, accent colours and layout\n\n💎 FYLO PRO (OPTIONAL PURCHASE)\n\nSome tools require Fylo Pro: PDF tools, video tools, Manage on PC, Nearby transfer,\nchecksum verification, APK inspector, APK extractor, and folder colours and icons.\n\nFylo Pro is available as a monthly or yearly subscription, or a one-time purchase.\nPrices are shown by Google Play for your region.",
+  "developer": "AeroLoom Studio",
+  "developerWebsite": "https://fylofilemanager.netlify.app/",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/YajsrMFy6j_W52tZsJ9Ch1S2vYdW2J0ySq3EZkgZwHbV5_DHyNZm74IOiuhB44zeOu-Fr651A8qVAt75Bos7DA",
+  "headerImage": "https://play-lh.googleusercontent.com/ulVJMqGXW85j67dF6L2msl8gpWzWxYPoVXvv-nj4QEQkSadW50e_o_E2PVf7Jpbf1sj3Ga7fLje0-PpaDp_j",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/50neZwlj4KMoGDEWAq2qRe2hOJIKNhMJoUfaVnTlXr6gRpXfLB-HNRXRyTUn5RafuaOUVj1-oihQaGSzY_IypjE",
+    "https://play-lh.googleusercontent.com/jzlVQXWKf_YX24iYE1PKzcZa-w5TC_R2b-Mpx7WY-oRda-UQtPGYa6sEdHr012Mh9aWKov4xDRhmZx09cRFnsw",
+    "https://play-lh.googleusercontent.com/-EvM5Bc913epWvoPleKhZhplLCVnVBqt0RrUG1Ct1_vYzWmlmaECL-TanohEy_f_hLUbeDTBGqOllnnVyIot",
+    "https://play-lh.googleusercontent.com/qC9NTwJewW5tyTUIqivLP4bQFvrqYBJttnYvoCOfgh2f8hPerwtWf_ZZciw3YBDzbHUkwRT22NySaY7TfwEb",
+    "https://play-lh.googleusercontent.com/rxcCeQVtsEkdh5GfJaCrBwfoIYscv58Gy7dd-EvEtZazyhaT5frAJl1MfEefLGIjdqAo5UxsdK8tiJ32so2uoA",
+    "https://play-lh.googleusercontent.com/yqISeW9ByM_jZ9QoLiGHzA4rMaUnEV8zGoKwNcFsZYpBsxLjmVxVy4l-Fm3X9XTb3287lzUZx8d9HiGeWWi6IA8",
+    "https://play-lh.googleusercontent.com/ulVJMqGXW85j67dF6L2msl8gpWzWxYPoVXvv-nj4QEQkSadW50e_o_E2PVf7Jpbf1sj3Ga7fLje0-PpaDp_j",
+    "https://play-lh.googleusercontent.com/50neZwlj4KMoGDEWAq2qRe2hOJIKNhMJoUfaVnTlXr6gRpXfLB-HNRXRyTUn5RafuaOUVj1-oihQaGSzY_IypjE"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 452,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "3.1",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Aug 6, 2026",
+  "updated": "2026-11-30",
+  "recentChanges": "• Smart suggestions: tidier file names and better folders\n• Organize into folders: gather a folder&#39;s photos, videos, PDFs and more in one tap\n• Bold UI: rounder, bolder buttons and stronger colours (Settings, at the top)\n• Themed app icon that matches your wallpaper\n• Frosted-glass video controls and an Up next preview\n• Select, copy, move, share and delete in folders opened through Android&#39;s picker\n• Hidden files look faded\n• SAF now work properly\n• Many fixes",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.aeroloom.fylofilemanager&hl=en&gl=us",
+  "privacyPolicy": "https://fylofilemanager.netlify.app/",
+  "versionHistory": [
+    {
+      "version": "3.1",
+      "date": "2026-11-30",
+      "changes": "• Smart suggestions: tidier file names and better folders\n• Organize into folders: gather a folder&#39;s photos, videos, PDFs and more in one tap\n• Bold UI: rounder, bolder buttons and stronger colours (Settings, at the top)\n• Themed app icon that matches your wallpaper\n• Frosted-glass video controls and an Up next preview\n• Select, copy, move, share and delete in folders opened through Android&#39;s picker\n• Hidden files look faded\n• SAF now work properly\n• Many fixes"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download Fylo - File Manager APK - Free Android App",
+    "metaDescription": "Organize, compress, and manage your documents and media with Fylo. A private, secure file explorer for Android with built-in tools and a modern design.",
+    "intro": [
+      "Fylo - File Manager is a versatile productivity app developed by AeroLoom Studio. It provides a comprehensive set of tools for browsing and organizing your files, ranging from documents and PDFs to photos, videos, and compressed archives on your Android device.",
+      "Built with a focus on privacy and a modern design, this app helps you maintain a clean digital workspace. It serves as an all-in-one hub for storage management, offering intuitive navigation and useful utilities to keep your internal storage and SD card tidy."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive File Management",
+        "text": "Easily copy, move, rename, delete, and share your files with a fast explorer interface that supports dual-pane mode."
+      },
+      {
+        "title": "Archive Support",
+        "text": "Create and extract various archive formats including ZIP, RAR, 7z, and TAR, even when they are password-protected."
+      },
+      {
+        "title": "Storage Cleanup Tools",
+        "text": "Identify and remove duplicate, large, or outdated files to free up space, with a helpful recycle bin for restoring deleted items."
+      },
+      {
+        "title": "Media and Image Editing",
+        "text": "Perform basic image tasks like resizing, cropping, and conversion, or use the built-in media players for audio and video files."
+      },
+      {
+        "title": "Built-in Privacy Vault",
+        "text": "Secure your sensitive documents and files within a private vault that requires your biometric or device credentials to access."
+      },
+      {
+        "title": "Network Connectivity",
+        "text": "Browse files directly from your local network by connecting to SMB, FTP, or WebDAV servers."
+      }
+    ],
+    "benefits": [
+      "No advertisements or tracking SDKs included.",
+      "Includes a document scanner to digitize your physical pages.",
+      "Offers a highly customizable interface with Material You styling.",
+      "Efficient storage analysis helps you reclaim valuable space.",
+      "Processes files locally to ensure data privacy."
+    ],
+    "useCases": [
+      {
+        "title": "Cleaning Up Phone Storage",
+        "text": "Use the storage analyzer to quickly find and delete large files or duplicates taking up unnecessary space."
+      },
+      {
+        "title": "Organizing Downloads",
+        "text": "Automatically sort your photos, PDFs, and media into smart categories so you can find what you need in seconds."
+      },
+      {
+        "title": "Securing Sensitive Documents",
+        "text": "Store private identification or financial documents in the app's protected vault to keep them hidden from prying eyes."
+      }
+    ],
+    "pros": [
+      "Clean, modern user interface.",
+      "Excellent privacy features with local processing.",
+      "Wide support for different file formats and archives.",
+      "Helpful built-in viewers for documents and media."
+    ],
+    "cons": [
+      "Advanced tools like APK inspection and PC management require a purchase.",
+      "Requires Android 8.0 or higher to run."
+    ],
+    "whatsNew": "The latest version introduces smarter file suggestions, improved folder organization, a refreshed interface with bolder UI elements, and better performance for system file pickers.",
+    "faqs": [
+      {
+        "q": "Is Fylo - File Manager free to use?",
+        "a": "Yes, the core file management features are free. Some advanced utilities are available through an optional one-time or subscription purchase."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Fylo is a safe, private file manager that processes files locally and does not include ads or data-tracking SDKs."
+      },
+      {
+        "q": "Does it require special permissions?",
+        "a": "Yes, the app requires storage access permissions to browse, organize, and manage your files and media."
+      },
+      {
+        "q": "Can I recover files I deleted by mistake?",
+        "a": "Yes, the app features a recycle bin that temporarily holds deleted items, allowing you to restore them if needed."
+      },
+      {
+        "q": "Does the app support cloud storage?",
+        "a": "The app focuses on local and network storage (SMB/FTP/WebDAV) rather than direct cloud drive integration."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.1",
+    "writtenAt": "2026-12-13T16:37:20.521Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:14.682Z"
+}

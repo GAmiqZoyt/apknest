@@ -48,8 +48,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "AirMirror: TV Cast & Mirror APK",
+    "metaDescription": "Download the official AirMirror: TV Cast & Mirror app to easily display content from your Apple devices onto your Android TV over WiFi.",
+    "intro": [
+      "AirMirror: TV Cast & Mirror is a wireless streaming application developed by BoostVision. It is designed for anyone who wants to display photos, web videos, and audio from an iPhone, iPad, or Mac directly onto an Android TV or Fire TV. If you use both Apple devices and an Android television, this app helps bridge the gap without needing extra hardware converters.",
+      "With over five million installs and a solid user rating, this application focuses on providing a stable connection over your local WiFi network. It allows you to switch freely between portrait and landscape modes while controlling your media playback easily. The latest version also includes QR code scanning for an even smoother setup experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Wireless Streaming",
+        "text": "Stream audio, video, and photos from compatible Apple devices straight to your big screen."
+      },
+      {
+        "title": "Web Video Casting",
+        "text": "Cast web videos smoothly and quickly without complicated setups."
+      },
+      {
+        "title": "Playback Control",
+        "text": "Easily manage your media playback directly on the receiving television."
+      },
+      {
+        "title": "Orientation Switching",
+        "text": "Switch between portrait and landscape display modes depending on what you are viewing."
+      },
+      {
+        "title": "Simple Connectivity",
+        "text": "Connect your devices easily as long as they share the same WiFi network."
+      }
+    ],
+    "benefits": [
+      "Share photos and memories with family on a large screen.",
+      "Display presentations or teaching materials clearly during meetings.",
+      "Enjoy fitness videos at home with high-quality audio and video.",
+      "Stream music with great sound quality through your TV speakers."
+    ],
+    "useCases": [
+      {
+        "title": "Business and Education",
+        "text": "Share presentations from an iPhone or iPad onto a large display during professional meetings or teaching sessions."
+      },
+      {
+        "title": "Fitness at Home",
+        "text": "Follow along with fitness instructors by streaming exercise videos from your mobile device to your television."
+      },
+      {
+        "title": "Family Photo Sharing",
+        "text": "Air cast travel pictures and home videos so everyone in the room can view them together."
+      }
+    ],
+    "pros": [
+      "Simple connection process over local WiFi",
+      "Supports audio, video, and photo streaming from Apple devices",
+      "Contains no advertisements",
+      "Allows manual switching between portrait and landscape views"
+    ],
+    "cons": [
+      "Does not support DRM-protected content such as Netflix or paid movie rentals",
+      "Requires both devices to be connected to the exact same WiFi network"
+    ],
+    "whatsNew": "You can now scan a QR code to enjoy a smoother screen mirroring and casting experience.",
+    "faqs": [
+      {
+        "q": "Is AirMirror: TV Cast & Mirror free to download?",
+        "a": "Yes, the app is free to download and install, though it includes in-app purchases."
+      },
+      {
+        "q": "Is this original app safe to install?",
+        "a": "Yes, ApkNest provides original and unmodified APK files for safe installation."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "Yes, it is specifically designed for Android TV and Fire TV devices."
+      },
+      {
+        "q": "What do I need to make the streaming work?",
+        "a": "Both your Apple device and your Android TV must be connected to the same WiFi network."
+      },
+      {
+        "q": "Can I use this app to watch Netflix?",
+        "a": "No, the app does not work with DRM-protected content like Netflix or paid iTunes videos."
+      },
+      {
+        "q": "What should I do if the connection fails?",
+        "a": "Most connection issues can be resolved by restarting your Apple device and the TV receiver app."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.5.1",
+    "writtenAt": "2026-12-13T15:08:09.280Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:57:29.949Z"

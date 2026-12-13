@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYGfe_EpUebziZa9h8MU-LXSEXErm-mQ1V9pc_EVck5Zk2UCkhQZV1Hu0gCTACy5Q_Wbp_uhWKkD98PdbI3PmnP5b0E7Lxc"
   ],
   "video": "",
-  "score": 4.9,
-  "ratings": 3583,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.13",
+  "score": 5,
+  "ratings": 5064,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.14",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 6, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "• Christmas in the store: +25% Octanes on the jerrycan and drum offers until 6 January\n• Gift Octanes to a friend by their nick\n• New rotary swaps: 3-rotor turbo and 4-rotor\n• Several copies of the same car (CHANGE CAR in the garage)\n• Manual gearbox on the test drive\n• Fixes: rolling anti-lag, pause from gas + brake on gesture navigation, long part requirements",
+  "updated": "2026-12-11",
+  "recentChanges": "• 5 new cars\n• Sequential dog box and short-throw shifter for manual gearboxes\n• Gear chart in Setup → Gearbox\n• Boost in PSI (Settings → Race)\n• Speed splits up to 500-600 km/h\n• Tournament creator: a win pays your entry back at least x1.25\n• Each copy of a car keeps its own records\n• High-revving N/A fours: cheaper atmo parts, new race cams. Twin-turbo six coupe: new turbo stages\n• Fixes: crashes (Xiaomi start, maps), gas+brake pause on Infinix, rivals over a tournament&#39;s power limit",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dynoracer.game&hl=en&gl=us",
   "privacyPolicy": "https://dynoracer.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.14",
+      "date": "2026-12-11",
+      "changes": "• 5 new cars\n• Sequential dog box and short-throw shifter for manual gearboxes\n• Gear chart in Setup → Gearbox\n• Boost in PSI (Settings → Race)\n• Speed splits up to 500-600 km/h\n• Tournament creator: a win pays your entry back at least x1.25\n• Each copy of a car keeps its own records\n• High-revving N/A fours: cheaper atmo parts, new race cams. Twin-turbo six coupe: new turbo stages\n• Fixes: crashes (Xiaomi start, maps), gas+brake pause on Infinix, rivals over a tournament&#39;s power limit"
+    },
     {
       "version": "1.0.13",
       "date": "2026-12-10",
@@ -53,9 +58,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "DynoRacer: Racing & Car Tuning APK",
+    "metaDescription": "Download DynoRacer: Racing & Car Tuning APK for free. Build, tune, and race your dream car with realistic physics and sound.",
+    "intro": [
+      "DynoRacer: Racing and Car Tuning is an engaging racing game developed by Szymon Nytko Development designed for players who love customizing vehicles and testing them out on the drag strip. It gives you the chance to take a stock vehicle, upgrade its parts, and compete in various racing challenges.",
+      "The game appeals to car enthusiasts by offering detailed tuning options, authentic engine noises, and multiple racing modes ranging from highway cruising to structured drag tournaments."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Realistic Physics",
+        "text": "Every single run is simulated 960 times a second to accurately account for wheelspin, clutch slip, weight transfer, and turbo spool."
+      },
+      {
+        "title": "Deep Car Tuning",
+        "text": "Access hundreds of performance parts, engine swaps, and dyno adjustments like ECU maps and boost by gear to optimize your ride."
+      },
+      {
+        "title": "Skill-Based Drag Racing",
+        "text": "Master the Christmas tree light with precise reaction times, launch control, and manual or automatic gear shifting."
+      },
+      {
+        "title": "Multiple Showrooms and Maps",
+        "text": "Choose vehicles from European, Asian, and American showrooms and race across diverse locations like Tokyo at night, Route 66, and snowy tracks."
+      },
+      {
+        "title": "Highway and Free Ride Modes",
+        "text": "Weave through motorway traffic, test your overtaking skills against oncoming vehicles, or enjoy an empty road in free ride."
+      },
+      {
+        "title": "Live Synthesized Engine Sounds",
+        "text": "Hear authentic audio details like diesel clatter, supercharger whine, turbo whistles, and exhaust pops that change as you modify parts."
+      }
+    ],
+    "benefits": [
+      "Build and customize your dream car from stock components to high-performance racing machines.",
+      "Test driving skills against rivals in duels or challenge the ghost of your personal best.",
+      "Experience responsive touch pedal controls tailored for mobile devices.",
+      "Set up custom tournaments with your own rules and power limits."
+    ],
+    "useCases": [
+      {
+        "title": "Fine-Tuning on the Dyno",
+        "text": "Spend time in your garage cell adjusting air-fuel ratios, rev limiters, and shift points to watch your power and torque curves shift live."
+      },
+      {
+        "title": "Competing in Tournaments",
+        "text": "Enter brackets of 4, 8, or 16 drivers in fresh events updated regularly to win prize money and improve your quarter-mile times."
+      },
+      {
+        "title": "Highway Traffic Weaving",
+        "text": "Navigate through night and desert traffic where speed cameras score every kilometer per hour over the speed limit."
+      }
+    ],
+    "pros": [
+      "Realistic physics engine with no scripted outcomes",
+      "Extensive performance part options and engine swaps",
+      "Live synthesized engine sounds that react to modifications",
+      "Multiple game modes including drag strips, highway racing, and free ride"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Includes in-app purchases",
+      "Requires Android 10 or newer to run"
+    ],
+    "whatsNew": "The latest version adds 5 new cars, a sequential dog box, speed splits up to 600 km/h, tournament creators, and various bug fixes.",
+    "faqs": [
+      {
+        "q": "Is DynoRacer free to download?",
+        "a": "Yes, it is listed as a free game with optional in-app purchases and contains ads."
+      },
+      {
+        "q": "Is the APK file safe to download from ApkNest?",
+        "a": "ApkNest provides original, unmodified, and secure Android app files for safe installation."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 10 or a newer version to operate properly."
+      },
+      {
+        "q": "Can I tune my car's engine?",
+        "a": "Yes, you can modify hundreds of performance parts and adjust ECU maps, boost, and gearboxes on the dyno."
+      },
+      {
+        "q": "Are the engine sounds realistic?",
+        "a": "Engine sounds are synthesized live based on how the engine fires and changes dynamically as you swap parts."
+      },
+      {
+        "q": "What kind of racing modes are available?",
+        "a": "You can participate in drag racing, highway weaving, overtaking challenges, and custom tournaments."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.14",
+    "writtenAt": "2026-12-13T15:23:29.565Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-11T16:42:43.708Z"
+  "fetchedAt": "2026-12-13T14:43:29.619Z"
 }

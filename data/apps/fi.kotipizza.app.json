@@ -48,9 +48,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Kotipizza APK",
+    "metaDescription": "Download the official Kotipizza app for Android. Order your favorite food quickly, collect reward points, and track your delivery.",
+    "intro": [
+      "Kotipizza is a handy food and drink application developed by Kotipizza Oyj for Android users. It is designed for anyone who wants a straightforward way to order from Kotipizza directly from their mobile device.",
+      "The application lets you skip the hassle by storing your past orders for quick reordering. It also rewards loyal customers with points for every euro spent, giving you a chance to win prizes like free food and dips."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Fast Ordering",
+        "text": "Browse the complete menu or instantly reorder your favorite meals with just a single click using your order history."
+      },
+      {
+        "title": "Loyalty Points and Rewards",
+        "text": "Collect points for every euro you spend within the program, which you can use to win prizes ranging from dips to a free pizza."
+      },
+      {
+        "title": "Exclusive Deals",
+        "text": "Get early access to special benefits, perks, and offers sent straight to your mobile device as a loyal customer."
+      },
+      {
+        "title": "Restaurant Locator",
+        "text": "Quickly find the nearest Kotipizza location, view operating hours, and check important restaurant details at a glance."
+      },
+      {
+        "title": "Real-Time Tracking",
+        "text": "Follow the progress of your active food purchase and see the estimated arrival time directly on your screen."
+      },
+      {
+        "title": "Flexible Payment Options",
+        "text": "Pay for your meals conveniently using supported payment methods, including the Epassi lunch benefit."
+      }
+    ],
+    "benefits": [
+      "Quickly reorder past meals with a single click",
+      "Earn rewards and prizes for every euro you spend",
+      "Track the progress and estimated time of your food order",
+      "Find nearby restaurant hours and info easily",
+      "Be the first to hear about special member offers"
+    ],
+    "useCases": [
+      {
+        "title": "Quick Dinner Ordering",
+        "text": "Use your past order list to grab your favorite meal in seconds when you are in a rush."
+      },
+      {
+        "title": "Finding a Local Restaurant",
+        "text": "Check opening hours and locate the closest Kotipizza branch while you are out and about."
+      },
+      {
+        "title": "Collecting Rewards",
+        "text": "Accumulate points with every purchase to unlock prizes and special loyalty perks over time."
+      }
+    ],
+    "pros": [
+      "Simple and fast menu browsing",
+      "Order tracking feature shows estimated delivery time",
+      "Earn points and win prizes on purchases",
+      "No ads or in-app purchases"
+    ],
+    "cons": [
+      "Requires Android 10 or newer to run",
+      "Internet connection required for all features"
+    ],
+    "whatsNew": "You can now pay using the Epassi lunch benefit while collecting your reward points at the same time.",
+    "faqs": [
+      {
+        "q": "Is the Kotipizza app free to download?",
+        "a": "Yes, the application is completely free to install and does not include any in-app purchases or ads."
+      },
+      {
+        "q": "Is this app safe and official?",
+        "a": "Yes, this is the original, unmodified application provided directly by Kotipizza Oyj."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device must be running Android 10 or a newer version to install and use this application."
+      },
+      {
+        "q": "Can I track my order?",
+        "a": "Yes, the built-in order tracking lets you view the progress of your food and gives you an estimated time."
+      },
+      {
+        "q": "Can I collect points with my orders?",
+        "a": "Yes, loyal customers collect points for every euro they spend, which can be used to win various prizes."
+      },
+      {
+        "q": "Does it work on Android TV or Huawei devices?",
+        "a": "The app is primarily designed for Android mobile phones requiring Android 10 or higher. Compatibility with Android TV or devices without Google Play services may vary."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2.4",
+    "writtenAt": "2026-12-13T16:13:41.141Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:08:03.384Z"
+  "fetchedAt": "2026-12-13T14:48:50.706Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 181,
+  "ratings": 180,
   "installs": "50,000+",
   "minInstalls": 50000,
   "version": "1.1.5",
@@ -51,9 +51,98 @@
     "checkedAt": "2026-12-12T15:39:07.207Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Echogram - Player for Telegram APK | Stream Media Easily",
+    "metaDescription": "Download Echogram to stream videos directly from your Telegram channels and chats. Organize your media and enjoy a smooth playback experience today.",
+    "intro": [
+      "Echogram is a dedicated media player designed specifically for Telegram users. It allows you to transform your chat history, channels, and media folders into a personalized, organized streaming library, making it perfect for anyone who frequently receives video content through Telegram.",
+      "The app distinguishes itself by acting as a native player that bypasses the need for manual file downloads or format conversions. It offers a smooth, responsive experience that lets you start watching videos instantly, even while the file is still transferring, all while keeping your local device storage clean."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Instant Streaming",
+        "text": "Start watching your videos immediately without waiting for the full file download to finish."
+      },
+      {
+        "title": "Universal Device Support",
+        "text": "Stream your media directly to your Android TV, Fire TV, or cast to other devices using Google Cast or DLNA."
+      },
+      {
+        "title": "Advanced Playback",
+        "text": "Enjoy hardware-accelerated playback with full support for MKV files, multiple audio tracks, and customizable subtitles."
+      },
+      {
+        "title": "Smart Organization",
+        "text": "Automatically sort your media by channel, chat, or folder, and view rich details like posters and ratings for movies and series."
+      },
+      {
+        "title": "Memory Management",
+        "text": "The app manages storage intelligently by streaming content rather than permanently saving every video to your phone."
+      },
+      {
+        "title": "Resume Playback",
+        "text": "Never lose your place with a dedicated home screen row that lets you pick up exactly where you left off in any video."
+      }
+    ],
+    "benefits": [
+      "Save significant space on your device by streaming instead of downloading files.",
+      "Easily watch Telegram content on your big screen TV.",
+      "Customize the look and size of subtitles for better accessibility.",
+      "Find specific media quickly with powerful search tools across your channels."
+    ],
+    "useCases": [
+      {
+        "title": "Home Cinema",
+        "text": "Use the app on your Android TV to watch high-quality video content shared in your favorite Telegram channels on the big screen."
+      },
+      {
+        "title": "Binge Watching",
+        "text": "Keep track of your favorite shows and movies with the Continue Watching feature, which keeps your progress synced."
+      },
+      {
+        "title": "Efficient Media Browsing",
+        "text": "Quickly filter through large volumes of shared media in Telegram folders to find specific videos, images, or audio clips."
+      }
+    ],
+    "pros": [
+      "Smooth and fast video playback experience.",
+      "Built-in support for MKV and various subtitle formats.",
+      "Respects user privacy by using the official Telegram API.",
+      "Clean interface that organizes cluttered chat media."
+    ],
+    "cons": [
+      "Requires a stable internet connection for consistent streaming.",
+      "Relies on the availability of media within your existing Telegram chats."
+    ],
+    "whatsNew": "The latest update adds support for Telegram albums, improves the Shows carousel for better episode management, and introduces an option to download subtitles via OpenSubtitles.",
+    "faqs": [
+      {
+        "q": "Is Echogram free to use?",
+        "a": "Yes, Echogram is a free app available for installation."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, it uses the official Telegram API and does not store or share your personal data, ensuring your media remains private."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "Absolutely, Echogram is fully compatible with Android TV and Fire TV devices."
+      },
+      {
+        "q": "Does it download videos to my phone?",
+        "a": "The app is designed to stream content to save space, meaning it does not permanently store video files on your device unless necessary."
+      },
+      {
+        "q": "What happens if I lose my internet connection?",
+        "a": "Since the app streams content from Telegram, you will need an active internet connection to play your videos."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.5",
+    "writtenAt": "2026-12-13T16:27:29.457Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:39:06.851Z"
+  "fetchedAt": "2026-12-13T14:29:57.505Z"
 }

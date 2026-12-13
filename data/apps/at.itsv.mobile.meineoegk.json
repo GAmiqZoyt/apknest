@@ -46,11 +46,107 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/meine-%C3%B6gk/at.itsv.mobile.meineoegk",
+    "checkedAt": "2026-12-13T14:39:07.079Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Meine ÖGK APK Download for Android",
+    "metaDescription": "Download the official Meine ÖGK app for Android. Manage health insurance, submit bills, and access your digital e-card easily.",
+    "intro": [
+      "Meine ÖGK is the official service application created by the Austrian Health Insurance Fund for insured members. It serves as your digital customer service hub to help you manage your health insurance matters directly from your smartphone.",
+      "The application makes healthcare access much easier by offering helpful tools like a digital e-card, invoice scanning for faster refunds, and prescription viewing. It is fully accessible and designed to save you time and effort."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital e-Card",
+        "text": "Identify yourself directly using your mobile phone at doctors' offices and pharmacies as a complement to the physical card."
+      },
+      {
+        "title": "Submit Invoices",
+        "text": "Get your money back faster by simply taking a picture of your medical bills and sending them through the software."
+      },
+      {
+        "title": "Access Prescriptions",
+        "text": "View and redeem your current prescriptions directly through the application."
+      },
+      {
+        "title": "Find Doctors and Pharmacies",
+        "text": "Search for nearby doctors with an ÖGK contract by specialty, view them on a map, and find local pharmacies including emergency services."
+      },
+      {
+        "title": "Personal Data Overview",
+        "text": "Check your insurance status, view co-insured persons, and look up recent doctor visits at any time."
+      },
+      {
+        "title": "Service Requests",
+        "text": "Order a new e-card, download your insurance confirmation, and report your return to work after being on sick leave."
+      }
+    ],
+    "benefits": [
+      "Manage your health insurance needs from anywhere without visiting an office.",
+      "Submit medical bills quickly using your phone camera for faster refunds.",
+      "Easily access your digital e-card for appointments at doctors and pharmacies.",
+      "Keep track of your benefits, cost overviews, and personal health data securely."
+    ],
+    "useCases": [
+      {
+        "title": "Visiting the Doctor",
+        "text": "Show your digital e-card straight from your smartphone when checking in at the doctor's office."
+      },
+      {
+        "title": "Getting Bill Refunds",
+        "text": "Photograph a paper medical bill right after your visit and submit it digitally to request reimbursement."
+      },
+      {
+        "title": "Booking Dental Appointments",
+        "text": "Schedule appointments for dental checkups directly at ÖGK dental health centers."
+      }
+    ],
+    "pros": [
+      "Official application from the Austrian Health Insurance Fund",
+      "Completely free to use with no advertisements or in-app purchases",
+      "Certified for digital accessibility by TÜV Austria-WACA",
+      "Convenient digital e-card feature for everyday use"
+    ],
+    "cons": [
+      "Requires Android 10 or newer to run",
+      "Primarily relevant for members of the Austrian health insurance system"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Meine ÖGK app free?",
+        "a": "Yes, the application is completely free to download and use."
+      },
+      {
+        "q": "Does the application contain ads?",
+        "a": "No, there are no advertisements or hidden in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is the official digital customer service tool provided directly by the Austrian Health Insurance Fund."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device must be running Android 10 or a newer version to install and run the software."
+      },
+      {
+        "q": "Can I use the digital e-card everywhere?",
+        "a": "You can use the digital e-card to identify yourself at participating doctors' offices and pharmacies as a complement to your physical card."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "No, this tool is designed for mobile smartphones where you can use the camera for bill scanning and show your digital e-card."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.9.1",
+    "writtenAt": "2026-12-13T15:42:25.980Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:07.980Z"
+  "fetchedAt": "2026-12-13T14:39:06.420Z"
 }

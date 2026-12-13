@@ -48,9 +48,104 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "OmaKanta APK - Free Medical App for Android",
+    "metaDescription": "Download the official OmaKanta APK for Android to manage prescriptions, view health records, and check lab results easily and securely.",
+    "intro": [
+      "OmaKanta is a handy medical application created by Kansaneläkelaitos that helps users keep track of their personal health information anytime and anywhere. It is designed for everyday people who want a convenient way to check their medical details right from their mobile devices.",
+      "What makes this app stand out is its ability to bring vital healthcare functions directly to your fingertips, allowing you to handle prescription renewals and view test results without visiting a clinic. Over 100,000 users rely on it for round-the-clock access to their health data."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Prescription Management",
+        "text": "View all your active prescriptions and submit renewal requests directly through the app."
+      },
+      {
+        "title": "Health Records Access",
+        "text": "Check notes and records written by doctors and nurses concerning your visits."
+      },
+      {
+        "title": "Laboratory Results",
+        "text": "Review your lab test results as soon as they become available."
+      },
+      {
+        "title": "Smart Notifications",
+        "text": "Receive alerts regarding new prescriptions, renewed medications, lab referrals, and doctor records."
+      },
+      {
+        "title": "Secure Sign-In",
+        "text": "Log in quickly and safely using your preferred password, fingerprint, or facial recognition."
+      },
+      {
+        "title": "Vaccination Reminders",
+        "text": "Get helpful reminders for tetanus and diphtheria vaccine boosters if you are 25, 45, or 65 years old."
+      }
+    ],
+    "benefits": [
+      "Access your health information 24 hours a day, 7 days a week.",
+      "Request prescription refills easily from home.",
+      "Stay informed with instant alerts for new lab results and medical notes.",
+      "Keep your data secure with biometric login options like fingerprints.",
+      "Enjoy a completely free experience with no hidden costs."
+    ],
+    "useCases": [
+      {
+        "title": "Renewing Medications",
+        "text": "Send a request to renew a running prescription without needing to call or visit your healthcare provider."
+      },
+      {
+        "title": "Checking Test Results",
+        "text": "Read your laboratory test outcomes directly on your phone as soon as they are published."
+      },
+      {
+        "title": "Tracking Medical History",
+        "text": "Look back at notes from previous doctor and nurse appointments to remember care instructions."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no ads",
+      "Secure biometric login options",
+      "Handy notification system for test results and prescriptions",
+      "Clear overview of personal medical history"
+    ],
+    "cons": [
+      "Requires Android 10 or newer to run",
+      "Functions are still being added gradually in stages",
+      "Requires internet connection and proper login credentials to access data"
+    ],
+    "whatsNew": "This update includes minor improvements and bug fixes to help the application run much more smoothly.",
+    "faqs": [
+      {
+        "q": "Is OmaKanta free to use?",
+        "a": "Yes, the app is entirely free with no in-app purchases or ads."
+      },
+      {
+        "q": "Is the application safe and secure?",
+        "a": "Yes, it uses secure login methods including passwords, fingerprint recognition, and face recognition to protect your private health information."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 10 or a newer version to install and run this application."
+      },
+      {
+        "q": "Can I renew prescriptions through the app?",
+        "a": "Yes, you can easily view your prescriptions and send requests for their renewal."
+      },
+      {
+        "q": "Will I get notified about new laboratory results?",
+        "a": "Yes, the app can send you notifications about new lab results, doctor records, and prescription updates if you allow notifications."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "The app is designed for mobile devices and requires features like touch screens or biometric sensors, so it is not optimized for Android TV."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.6.0",
+    "writtenAt": "2026-12-13T16:11:53.242Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:46.830Z"
+  "fetchedAt": "2026-12-13T14:48:44.044Z"
 }

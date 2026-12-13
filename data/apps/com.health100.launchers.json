@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/bkAbCv70HejRWTmXhtgeyTeD5h-ih3kNDQwyvU7Y2grOpfI1pZOlw5AL8pu1oJzo19g4sbIhPoJwt7Yct4VlZck"
   ],
   "video": "https://www.youtube.com/embed/r1JsAIu_bjE?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.7,
-  "ratings": 1074,
+  "score": 4.6,
+  "ratings": 1196,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "1.19.0",
@@ -51,9 +51,104 @@
     "checkedAt": "2026-12-10T15:25:26.069Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Health100 APK: Official Medical App for Android",
+    "metaDescription": "Download the official Health100 APK to manage your health care, pharmacy needs, and benefits easily in one secure Android app. Get it free today.",
+    "intro": [
+      "Health100 is a helpful medical application designed for Android users who want a simpler way to manage their medical care, pharmacy services, and insurance benefits all in one place. Instead of jumping between different systems, this app gathers your essential health information together so you can easily stay informed about your well-being.",
+      "Developed by Health100, the application has earned a strong 4.6 rating from nearly 1,200 user reviews and has surpassed 100,000 installs. It brings together visit summaries, prescriptions, and benefit details into a single modern platform to help you take control of your health journey with confidence."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Health Records",
+        "text": "Access and connect your health records, including shared records and visit summaries, directly from your mobile device."
+      },
+      {
+        "title": "Pharmacy and Prescription Management",
+        "text": "Easily handle eligible prescriptions and pharmacy services through a simple and straightforward experience."
+      },
+      {
+        "title": "Appointment Scheduling",
+        "text": "Schedule and manage upcoming appointments across supported care services without any unnecessary hassle."
+      },
+      {
+        "title": "Benefits and Claims Overview",
+        "text": "View and understand your eligible benefits information, keeping track of your coverage details and claims in one spot."
+      },
+      {
+        "title": "Medication Reminders",
+        "text": "Stay on track with your health routine by receiving timely reminders for your medications and important appointment updates."
+      },
+      {
+        "title": "Real-Time AI Insights",
+        "text": "Utilize integrated technology to receive real-time personal health care information and guidance."
+      }
+    ],
+    "benefits": [
+      "Brings your health care, pharmacy, and benefits together in one easy-to-use application.",
+      "Helps you stay organized with timely medication reminders and appointment updates.",
+      "Provides clear access to your visit histories and shared medical records.",
+      "Comes entirely free of charge with no ads or in-app purchases to worry about."
+    ],
+    "useCases": [
+      {
+        "title": "Preparing for Doctor Visits",
+        "text": "Review past visit summaries and use the pre-visit preparation tools to get ready for upcoming appointments with your healthcare provider."
+      },
+      {
+        "title": "Tracking Medications",
+        "text": "Manage your pharmacy orders, check prescription status, and receive helpful reminders so you never miss a dose."
+      },
+      {
+        "title": "Reviewing Insurance Benefits",
+        "text": "Check your coverage details and look over recent claims to better understand your eligible health benefits."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no hidden costs",
+      "Contains zero advertisements for an uninterrupted experience",
+      "Includes no in-app purchases or paywalls",
+      "High user rating of 4.6 based on over a thousand reviews",
+      "Brings multiple healthcare services into a single unified platform"
+    ],
+    "cons": [
+      "Not all health information may be available, depending on participating partners and your personal authorization",
+      "Requires Android version 11 or higher to run properly",
+      "Features and information availability may vary based on your specific care providers"
+    ],
+    "whatsNew": "The latest version introduces pre-visit preparation tools, improved health data integration through Android Health Connect, enhanced navigation, and better prescription order tracking.",
+    "faqs": [
+      {
+        "q": "Is Health100 free to download and use?",
+        "a": "Yes, Health100 is a completely free Android application with no in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, Health100 contains no advertisements."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 11 or a newer version to install and run Health100."
+      },
+      {
+        "q": "Is this the original and safe app?",
+        "a": "Yes, this is the original, unmodified medical application provided directly by Health100."
+      },
+      {
+        "q": "Will all of my medical records appear in the app?",
+        "a": "Not necessarily. The availability of your health information depends on participating partners and your personal authorization."
+      },
+      {
+        "q": "Does Health100 work on Android TV?",
+        "a": "No, this medical application is designed for mobile Android devices rather than Android TV systems."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.19.0",
+    "writtenAt": "2026-12-13T15:32:20.826Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-12T15:38:21.343Z"
+  "fetchedAt": "2026-12-13T14:29:15.537Z"
 }

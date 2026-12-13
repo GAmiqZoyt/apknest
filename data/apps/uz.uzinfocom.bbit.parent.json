@@ -47,8 +47,97 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "BBAT (Ota-ona) APK - Download for Android",
+    "metaDescription": "Easily track your child's kindergarten life with the BBAT (Ota-ona) app. Monitor attendance, payments, menus, and announcements in one place.",
+    "intro": [
+      "BBAT (Ota-ona) is a specialized tool developed by UZINFOCOM for parents and guardians of children attending kindergartens connected to the BBAT system. It serves as a digital bridge between families and school administrators, helping you stay updated on your child's daily activities without needing constant phone calls.",
+      "The app makes managing your child's education simple and efficient. By centralizing everything from meal schedules to tuition payments, it removes the need to scroll through group chats or manually track information, ensuring you have all the important details right at your fingertips."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Attendance Tracking",
+        "text": "View real-time updates on when your child arrives and leaves kindergarten, along with a complete monthly attendance history."
+      },
+      {
+        "title": "Payment Management",
+        "text": "Access your billing information, including payment history and outstanding debts, with helpful reminders sent before deadlines."
+      },
+      {
+        "title": "Daily Menu",
+        "text": "Stay informed about what your child is eating for breakfast, lunch, and dinner every single day."
+      },
+      {
+        "title": "Instant Notifications",
+        "text": "Receive direct alerts regarding upcoming events, parent meetings, and general announcements from kindergarten staff."
+      },
+      {
+        "title": "Multi-Child Support",
+        "text": "Manage profiles for multiple children under one account and switch between them with a single tap."
+      },
+      {
+        "title": "Absence Reporting",
+        "text": "Notify the administration directly through the app if your child is sick or unable to attend, replacing the need for phone calls."
+      }
+    ],
+    "benefits": [
+      "Reduces the need for frequent phone calls to staff.",
+      "Keeps financial records transparent and accessible.",
+      "Provides quick access to teacher and group contact information.",
+      "Works smoothly on various devices including older models."
+    ],
+    "useCases": [
+      {
+        "title": "Monitoring Daily Meals",
+        "text": "Check the app in the morning to see the planned menu so you know what your child will be eating throughout the day."
+      },
+      {
+        "title": "Reporting Sick Days",
+        "text": "Quickly submit an absence notice via the app when your child cannot attend school, saving time for both you and the teacher."
+      },
+      {
+        "title": "Tracking Tuition Payments",
+        "text": "Review your payment history and receive automated reminders to ensure your monthly tuition is always paid on time."
+      }
+    ],
+    "pros": [
+      "Entirely free to use",
+      "No ads or in-app purchases",
+      "Simple and intuitive user interface",
+      "Real-time communication with school staff"
+    ],
+    "cons": [
+      "Requires the kindergarten to be registered with the BBAT system",
+      "Requires an initial setup with the kindergarten administration"
+    ],
+    "whatsNew": "The latest version improves overall application stability and addresses some minor performance issues.",
+    "faqs": [
+      {
+        "q": "Is BBAT (Ota-ona) free to use?",
+        "a": "Yes, this app is free to download and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is the app safe to install?",
+        "a": "Yes, it is an original, unmodified application provided by the developer, UZINFOCOM."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Why can't I sign in?",
+        "a": "Ensure your phone number is correctly registered in the system by contacting your child's kindergarten administration."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The app is optimized for mobile phones and is not specifically designed for Android TV interfaces."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.14",
+    "writtenAt": "2026-12-13T17:01:46.859Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:40.221Z"

@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 290,
+  "ratings": 313,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.45",
+  "version": "1.0.48",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 19, 2024",
-  "updated": "2026-10-15",
+  "updated": "2026-11-27",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.soin.pronto&hl=en&gl=us",
   "privacyPolicy": "http://api.plusamigo.com/terms",
   "versionHistory": [
+    {
+      "version": "1.0.48",
+      "date": "2026-11-27",
+      "changes": ""
+    },
     {
       "version": "1.0.45",
       "date": "2026-10-15",
@@ -45,9 +50,100 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download UNO PLUS APK for Android",
+    "metaDescription": "Get the official UNO PLUS APK to earn rewards on fuel fill-ups at UNO stations and purchases at Pronto stores. Safe, free, and easy to use.",
+    "intro": [
+      "Welcome to UNO PLUS, your handy companion app developed by SOIN for shoppers who want to get more out of their routine stops. Designed specifically for regular visitors, this application turns your everyday stops into rewarding experiences right from your Android device.",
+      "Whether you are dropping by for fuel or picking up items at the store, this platform makes it simple to collect your perks. It is an ideal choice for anyone looking to make the most of their visits to participating locations without any complicated steps."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Fuel Rewards",
+        "text": "Collect rewards every single time you fill up your vehicle at participating UNO stations."
+      },
+      {
+        "title": "Store Purchases",
+        "text": "Earn benefits not just on gas, but also on every item you buy during your stops at Pronto stores."
+      },
+      {
+        "title": "Simple Interface",
+        "text": "Navigate through your account and available perks easily with a clean and friendly layout."
+      },
+      {
+        "title": "Official and Secure",
+        "text": "Download the authentic app designed to keep your personal usage straightforward and safe."
+      },
+      {
+        "title": "Lightweight Setup",
+        "text": "Requires Android 8.0 or higher to run smoothly on a wide variety of mobile phones."
+      }
+    ],
+    "benefits": [
+      "Get rewarded for routine fuel stops",
+      "Save value on everyday Pronto store purchases",
+      "Enjoy a completely free app experience",
+      "No hidden ads to interrupt your browsing",
+      "No unexpected in-app purchases required"
+    ],
+    "useCases": [
+      {
+        "title": "Filling Up Gas",
+        "text": "Open the app during your routine fuel stop at an UNO station to collect your eligible rewards."
+      },
+      {
+        "title": "Convenience Store Shopping",
+        "text": "Scan or use the app when making purchases inside Pronto stores to add perks to your account."
+      },
+      {
+        "title": "Tracking Benefits",
+        "text": "Check your accumulated rewards and manage your account details directly from your phone."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use",
+      "Contains no advertisements",
+      "No in-app purchases or hidden fees",
+      "Straightforward rewards for fuel and store visits"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to install",
+      "Only useful if you frequently visit UNO and Pronto locations",
+      "Limited to specific supported store and station types"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is UNO PLUS free to download?",
+        "a": "Yes, the app is completely free with no hidden charges or in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, UNO PLUS does not contain any advertisements."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or a newer version to install and run this app."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, ApkNest offers the original, unmodified APK file directly for secure installation."
+      },
+      {
+        "q": "How do I earn rewards?",
+        "a": "You earn rewards by getting fuel fill-ups at UNO stations and making purchases at Pronto stores."
+      },
+      {
+        "q": "Does it work on Android TV or Huawei devices?",
+        "a": "The app requires Android 8.0+, but because it is designed as a mobile shopping and rewards tool, compatibility depends on your specific device setup and Google Play services availability."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.48",
+    "writtenAt": "2026-12-13T15:39:48.057Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:27.422Z"
+  "fetchedAt": "2026-12-13T14:48:30.995Z"
 }

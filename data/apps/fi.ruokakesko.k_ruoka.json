@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 13169,
+  "ratings": 13185,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "7.11.4",
+  "version": "8.0.2",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 3, 2024",
   "updated": "2026-12-03",
-  "recentChanges": "Searching for products is now quicker: you can see your previous searches and go straight to the product categories that match your search. On a new or short shopping list, you can add your frequently bought products with one tap. In Scan &amp; Go stores, your basket is now kept even if your internet connection drops mid-scan. We&#39;ve also improved accessibility, especially for screen reader users.\n\n– Towards better trade every day",
+  "recentChanges": "Ordering from the online store is now smoother. When you edit an order and change the delivery time, your saved payment card stays selected. We fixed a bug where your upcoming orders didn&#39;t always show on the Home screen when you opened the app. We&#39;ve also improved accessibility, especially searching with a screen reader.\n\n– Towards better trade every day",
   "playUrl": "https://play.google.com/store/apps/details?id=fi.ruokakesko.k_ruoka&hl=en&gl=us",
   "privacyPolicy": "https://www.k-ruoka.fi/artikkelit/sovellus/k-ruoka-sovelluksen-kayttoehdot",
   "versionHistory": [
+    {
+      "version": "8.0.2",
+      "date": "2026-12-03",
+      "changes": "Ordering from the online store is now smoother. When you edit an order and change the delivery time, your saved payment card stays selected. We fixed a bug where your upcoming orders didn&#39;t always show on the Home screen when you opened the app. We&#39;ve also improved accessibility, especially searching with a screen reader.\n\n– Towards better trade every day"
+    },
     {
       "version": "7.11.4",
       "date": "2026-12-03",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:07:48.377Z"
+  "fetchedAt": "2026-12-13T14:48:44.860Z"
 }

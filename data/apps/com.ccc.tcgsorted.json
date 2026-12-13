@@ -46,8 +46,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Sorted: TCG Collection Manager APK for Android",
+    "metaDescription": "Download Sorted: TCG Collection Manager APK to scan, track, and manage your card game collections easily. Get the original app for Android.",
+    "intro": [
+      "Sorted: TCG Collection Manager is a handy tool designed for trading card game players and collectors. Created by Creative Collectible Company, LLC, this application helps you keep all your cards, decks, and market prices organized in one convenient place.",
+      "With a solid 4.4 rating from over a thousand users and more than 100,000 installs, this app supports major games like Pokémon, Magic: The Gathering, Yu-Gi-Oh!, Lorcana, One Piece, Flesh and Blood, Riftbound, and Gundam, allowing you to switch between different card games effortlessly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Bulk Scanner",
+        "text": "Add large stacks of cards in mere seconds by using your phone camera to scan quantities, conditions, and rarities without manual typing."
+      },
+      {
+        "title": "Market Prices",
+        "text": "Keep track of real-time market prices and monitor the total worth of your collection as the market changes."
+      },
+      {
+        "title": "Wishlist Tracking",
+        "text": "Create a separate wishlist to monitor cards you still need to find, and easily check them off as you grow your collection."
+      },
+      {
+        "title": "Deck Building",
+        "text": "Build and manage your game decks directly inside the application, organizing them by format using the cards you already own."
+      },
+      {
+        "title": "Digital Binder Layout",
+        "text": "Browse your cards through a clean, modern digital binder interface where you can quickly sort and filter items by set, type, or value."
+      },
+      {
+        "title": "Import and Export",
+        "text": "Bring in your existing card lists via CSV files or other apps so you do not have to start over from scratch."
+      }
+    ],
+    "benefits": [
+      "Scan multiple cards quickly using your device camera.",
+      "Keep all your different trading card game collections inside a single app.",
+      "Monitor real-time market values to know what your cards are worth.",
+      "Easily transfer existing collection lists using CSV file imports.",
+      "Organize and build gameplay decks without switching between different tools."
+    ],
+    "useCases": [
+      {
+        "title": "Cataloging New Purchases",
+        "text": "After opening a fresh stack of cards, use the bulk scanner to quickly add them all to your digital collection in seconds."
+      },
+      {
+        "title": "Trading with Friends",
+        "text": "Pull up your wishlist and collection values on the spot to ensure fair trades and track missing cards you want to acquire."
+      },
+      {
+        "title": "Preparing for Tournaments",
+        "text": "Build and check your gameplay decks right alongside your inventory to ensure you have the right cards ready for your next event."
+      }
+    ],
+    "pros": [
+      "Supports a wide variety of popular trading card games.",
+      "Fast bulk scanning feature saves a lot of manual data entry time.",
+      "Clean and modern interface designed specifically for collectors.",
+      "Allows smooth importing and exporting of collection data."
+    ],
+    "cons": [
+      "Contains ads during use.",
+      "Includes optional in-app purchases.",
+      "Requires Android 8.0 or newer to run properly."
+    ],
+    "whatsNew": "The latest update brings scanner setting improvements that show specific finish and printing options for active games, as well as edition choices and bug fixes for Yu-Gi-Oh! cards.",
+    "faqs": [
+      {
+        "q": "Is Sorted: TCG Collection Manager free to download?",
+        "a": "Yes, the app is listed under free apps on ApkNest, though it does contain ads and in-app purchases."
+      },
+      {
+        "q": "Is this original Android APK safe to install?",
+        "a": "Yes, ApkNest provides original, unmodified, and free Android application packages for safe installation."
+      },
+      {
+        "q": "What Android version is required to run this app?",
+        "a": "The app requires Android 8.0 or a newer version to operate correctly."
+      },
+      {
+        "q": "Which card games are supported in the app?",
+        "a": "The application supports Pokémon, Magic: The Gathering, Yu-Gi-Oh!, Lorcana, One Piece, Flesh and Blood, Riftbound, and Gundam."
+      },
+      {
+        "q": "Can I import my existing card lists?",
+        "a": "Yes, you can easily import your existing collection from CSV files or other apps so you do not have to rebuild it manually."
+      },
+      {
+        "q": "Does the app track card prices?",
+        "a": "Yes, it shows real market prices for your cards and tracks your total collection value over time."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.4.1",
+    "writtenAt": "2026-12-13T15:32:52.152Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
   "fetchedAt": "2026-12-11T16:42:14.622Z"

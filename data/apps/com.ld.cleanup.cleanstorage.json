@@ -46,8 +46,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Smart Cleaner: Clean & Hide APK",
+    "metaDescription": "Download Smart Cleaner: Clean & Hide APK to easily remove duplicate photos, compress videos, and secure private media in a protected vault.",
+    "intro": [
+      "Smart Cleaner: Clean & Hide is a handy tool created by Launcher Dev designed to help users organize their photo galleries and reclaim device storage. It is built for anyone whose phone is slowing down or running out of space due to a cluttered collection of pictures and video files.",
+      "The application stands out by offering both storage management and privacy features in a single package. It carefully scans your device for unnecessary copies while ensuring you keep complete control over your media library, never deleting anything without your direct approval."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Duplicate Photo Detection",
+        "text": "Quickly scans your device to locate exact duplicate photos and visually similar images taking up space."
+      },
+      {
+        "title": "Duplicate Video Finder",
+        "text": "Identifies duplicate and similar video files so you can decide which ones to keep or remove."
+      },
+      {
+        "title": "Video Compression",
+        "text": "Helps you reduce the file size of your videos to save valuable storage space on your device."
+      },
+      {
+        "title": "Private Media Vault",
+        "text": "Allows you to move personal photos and videos into a separate, encrypted vault secured by your own PIN."
+      },
+      {
+        "title": "Side-by-Side Review",
+        "text": "Lets you compare similar images right next to each other before you make any decisions to delete."
+      },
+      {
+        "title": "Manual Control",
+        "text": "Ensures the app never deletes files automatically, giving you the final say on every single action."
+      }
+    ],
+    "benefits": [
+      "Frees up valuable storage space on your Android device.",
+      "Keeps your personal photos and videos hidden from prying eyes.",
+      "Makes finding specific memories in a crowded gallery much easier.",
+      "Protects your sensitive media with a custom PIN and encryption.",
+      "Prevents accidental deletions by requiring your confirmation."
+    ],
+    "useCases": [
+      {
+        "title": "Clearing Out Burst Shots",
+        "text": "Quickly sort through dozens of nearly identical action photos to keep just the best one and delete the rest."
+      },
+      {
+        "title": "Securing Personal Memories",
+        "text": "Move private documents, photos, or videos into the secure vault so they are separate from your main gallery."
+      },
+      {
+        "title": "Freeing Up Phone Memory",
+        "text": "Compress large video files and remove duplicate copies to regain enough storage space for new apps and games."
+      }
+    ],
+    "pros": [
+      "Simple and user-friendly interface for easy navigation.",
+      "Includes a secure, encrypted private vault for sensitive files.",
+      "Requires manual confirmation for all deletions to prevent mistakes.",
+      "Effectively targets duplicate photos and similar videos."
+    ],
+    "cons": [
+      "Contains advertisements during use.",
+      "Includes optional in-app purchases."
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Smart Cleaner: Clean & Hide free?",
+        "a": "Yes, the app is free to download and use, though it contains ads and offers in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app gives you full control and never deletes files automatically without your review and confirmation."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "This app requires Android 8.0 or higher to run properly."
+      },
+      {
+        "q": "How does the private vault work?",
+        "a": "Selected photos and videos are moved into a separate, encrypted storage area that can only be accessed using your personal PIN."
+      },
+      {
+        "q": "Can I restore hidden files later?",
+        "a": "Yes, you can easily move your hidden photos and videos back to your main gallery whenever you want."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.4",
+    "writtenAt": "2026-12-13T15:17:55.000Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
   "fetchedAt": "2026-12-12T15:53:40.979Z"

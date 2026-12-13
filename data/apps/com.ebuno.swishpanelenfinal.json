@@ -51,8 +51,104 @@
     "checkedAt": "2026-12-12T15:47:37.471Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "SveaPanelen APK",
+    "metaDescription": "Download SveaPanelen to earn rewards by answering surveys, playing mobile games, and getting cashback, all directly on your Android phone.",
+    "intro": [
+      "SveaPanelen is a lifestyle app created by Flow Group AB that allows users to collect rewards and earn money directly from their mobile devices. It is designed for anyone who wants to use their spare time to share opinions, try games, and get cashback.",
+      "The app stands out by offering quick payouts through Swish with no withdrawal limits, and it allows users to log in easily using BankID to get started right away."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Answer Surveys",
+        "text": "Share your thoughts and opinions on various topics whenever you have a spare moment."
+      },
+      {
+        "title": "Play Mobile Games",
+        "text": "Try out popular mobile games and earn money while having fun."
+      },
+      {
+        "title": "Quiz Duels",
+        "text": "Challenge other users in fun quiz duels within the app."
+      },
+      {
+        "title": "Cashback on Purchases",
+        "text": "Get money back when shopping from your favorite stores."
+      },
+      {
+        "title": "Exclusive Offers",
+        "text": "Earn extra rewards by completing various missions and deals directly in the app."
+      },
+      {
+        "title": "Focus Groups and Interviews",
+        "text": "Participate in deeper studies to earn more money and influence future products and services."
+      }
+    ],
+    "benefits": [
+      "Earn money and rewards on your own schedule",
+      "Fast payouts sent directly via Swish in seconds",
+      "No withdrawal limits to worry about",
+      "Secure and simple login using BankID",
+      "Choose which surveys and data you want to share"
+    ],
+    "useCases": [
+      {
+        "title": "During Your Daily Commute",
+        "text": "Answer short surveys or play games on your phone while traveling to pass the time and earn rewards."
+      },
+      {
+        "title": "Taking a Quick Break",
+        "text": "Use a spare minute during the day to check out exclusive offers or challenge someone in a quiz duel."
+      },
+      {
+        "title": "Shopping Online",
+        "text": "Receive cashback when purchasing items from your favorite stores through the platform."
+      }
+    ],
+    "pros": [
+      "Quick and hassle-free payouts via Swish",
+      "Easy login process with BankID",
+      "Contains no ads",
+      "No in-app purchases required",
+      "Flexibility to choose preferred surveys and data sharing"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer to run",
+      "Earnings depend on survey availability and participation",
+      "Relies on having a BankID for login"
+    ],
+    "whatsNew": "The latest update includes general bug fixes to improve the app experience.",
+    "faqs": [
+      {
+        "q": "Is SveaPanelen free to download and use?",
+        "a": "Yes, the app is completely free and contains no in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app uses secure BankID login and lets you decide how much data you wish to share."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run the app."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "How do I get paid?",
+        "a": "You can get your earnings paid out quickly via Swish without any withdrawal limits."
+      },
+      {
+        "q": "Can I use it on Android TV?",
+        "a": "The app is designed for mobile phones where you can easily answer surveys and play games on the go."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2026.11.3",
+    "writtenAt": "2026-12-13T15:47:41.204Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-12T15:47:37.108Z"

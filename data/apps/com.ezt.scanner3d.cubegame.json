@@ -23,8 +23,8 @@
     "https://play-lh.googleusercontent.com/xqTV3Hmggk767M8C8cDKso2S79UoCOm20oOlaBPkV7PLATPR_aluTkVh_9pvvx9z5ghy67qiPcIlMOgBE1ov6A"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
+  "score": 2.8,
+  "ratings": 385,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "1.1.0",
@@ -47,9 +47,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Cube Solver - Cube Scanner APK for Android",
+    "metaDescription": "Download Cube Solver - Cube Scanner APK to easily solve 2x2, 3x3, and 4x4 puzzle cubes using your camera and 3D step-by-step guides.",
+    "intro": [
+      "Cube Solver - Cube Scanner is a helpful puzzle companion designed for anyone struggling to solve scrambled puzzle cubes. Whether you are picking up a puzzle cube for the very first time or looking for a tool to assist with your regular practice routine, this application gives you a clear path from mixed-up colors to a completed puzzle.",
+      "The application stands out by letting you use your phone camera to scan all six faces of your puzzle, or alternatively, you can enter the colors by hand. Once your cube is logged, it generates a solution that you can follow on an interactive 3D model, complete with adjustable turn speeds and step-by-step guidance."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Camera Scanning",
+        "text": "Hold each face of your puzzle inside the camera guide to capture colors automatically with helpful prompts for lighting and movement."
+      },
+      {
+        "title": "Manual Color Entry",
+        "text": "If you prefer not to use your camera, you can enter all six faces manually and use face letters to easily distinguish colors."
+      },
+      {
+        "title": "Interactive 3D Solutions",
+        "text": "Follow every turn on an interactive 3D cube animation where you can move forward, backward, pause, or adjust the playback speed."
+      },
+      {
+        "title": "Multiple Cube Sizes",
+        "text": "Generate real solutions for scrambled 2x2, 3x3, and 4x4 puzzle cubes to fit the specific puzzle you are working on."
+      },
+      {
+        "title": "Built-in Practice Timer",
+        "text": "Generate custom scrambles, time your solves, and track your best times alongside your recent history and practice reminders."
+      }
+    ],
+    "benefits": [
+      "Quickly scan or type in your puzzle colors without hassle.",
+      "Learn how to solve your puzzle step by step with clear 3D animations.",
+      "Improve your speed using the integrated timer and historical tracking.",
+      "Practice different cube sizes including 2x2, 3x3, and 4x4.",
+      "Work on your puzzles offline since the solver runs directly on your device."
+    ],
+    "useCases": [
+      {
+        "title": "Unscrambling a Stuck Puzzle",
+        "text": "When you get stuck halfway through a puzzle, scan the remaining sides to find out exactly how to finish it."
+      },
+      {
+        "title": "Learning the Steps",
+        "text": "Switch from compact solutions to detailed step-by-step stages to truly understand how to complete a puzzle cube on your own."
+      },
+      {
+        "title": "Timing Your Practice",
+        "text": "Use the built-in timer and generated scrambles to time your practice sessions and monitor your personal bests."
+      }
+    ],
+    "pros": [
+      "Offers both camera scanning and manual color input options",
+      "Interactive 3D guide clearly shows every single move",
+      "Includes a built-in timer to track your solving progress",
+      "Works directly on your device"
+    ],
+    "cons": [
+      "Contains ads and in-app purchases",
+      "Certain features like 4x4 solving require premium access"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Cube Solver - Cube Scanner free to download?",
+        "a": "Yes, the app is free to download and use, though it contains ads and optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, you can safely download and install the original, unmodified application package from ApkNest."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 7.0 or higher to run properly on your device."
+      },
+      {
+        "q": "Can I use the app without a camera?",
+        "a": "Yes, camera scanning is completely optional. You can always enter all six faces of your puzzle manually."
+      },
+      {
+        "q": "What cube sizes are supported?",
+        "a": "The application supports 2x2, 3x3, and 4x4 puzzle cubes, with 4x4 solving available through premium."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-13T15:38:12.893Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:39:31.449Z"
+  "fetchedAt": "2026-12-13T14:44:26.396Z"
 }

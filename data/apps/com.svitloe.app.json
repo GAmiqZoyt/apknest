@@ -53,8 +53,103 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Світло Є APK for Android - Free Download",
+    "metaDescription": "Download Світло Є: Графіки відключень APK to track power outage schedules, view air alarm maps, and get timely alerts across Ukraine.",
+    "intro": [
+      "Світло Є: Графіки відключень is a practical tool designed to help people across Ukraine keep track of electricity availability. Developed by Вячеслав «Панчер» Белик, the application brings power outage schedules, queue information, and air alarm maps together into one simple interface.",
+      "The application makes it easy to monitor multiple queues at once, view schedules for today and tomorrow, and receive timely reminders before the power goes off or comes back on. It works smoothly on devices running Android 8.0 and higher, offering a helpful way to stay prepared throughout the day."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Power Outage Schedules",
+        "text": "View schedules for today, tomorrow, and previous days across all regions of Ukraine and Kyiv."
+      },
+      {
+        "title": "Queue Search by Address",
+        "text": "Easily find your specific queue number by entering your address in various cities and regions."
+      },
+      {
+        "title": "Alarm Map and Threat Tracking",
+        "text": "Check air alerts, artillery threats, and track aerial targets at regional, district, and community levels."
+      },
+      {
+        "title": "Customizable Notifications",
+        "text": "Receive reminders 15, 30, or 60 minutes before scheduled power changes, with optional silent mode settings."
+      },
+      {
+        "title": "Home Screen Widgets",
+        "text": "Add regular, compact, list, or ring widgets with adjustable transparency directly to your home screen."
+      },
+      {
+        "title": "Offline Schedule Access",
+        "text": "Access the last downloaded power schedule on your phone even without an active internet connection."
+      }
+    ],
+    "benefits": [
+      "Simultaneously track multiple electricity queues.",
+      "Get helpful reminders before power outages or restorations.",
+      "Stay informed with integrated air alarm maps.",
+      "Customize the app appearance with light and dark themes.",
+      "Share schedules easily via popular messaging apps."
+    ],
+    "useCases": [
+      {
+        "title": "Planning the Day",
+        "text": "Check today and tomorrow's power schedules to plan household chores and work tasks around outages."
+      },
+      {
+        "title": "Staying Alert to Dangers",
+        "text": "Monitor regional air alarm maps and subscribe to notifications for incoming threats."
+      },
+      {
+        "title": "Managing Multiple Locations",
+        "text": "Track different queues at the same time to stay prepared for outages at home and work."
+      }
+    ],
+    "pros": [
+      "Provides schedules for all regions of Ukraine",
+      "Includes customizable reminders and melodies",
+      "Works offline with previously downloaded data",
+      "Features a variety of home screen widgets"
+    ],
+    "cons": [
+      "Schedule data may occasionally update with a delay",
+      "Requires internet connection to fetch brand new schedule updates",
+      "Contains advertisements"
+    ],
+    "whatsNew": "Version 3.0 introduces a modern design with a light theme, customizable features, redesigned queue cards, emergency outage alerts, and an air alarm map with target tracking.",
+    "faqs": [
+      {
+        "q": "Is Світло Є: Графіки відключень free to use?",
+        "a": "Yes, the application is free and offers all basic features without mandatory payments."
+      },
+      {
+        "q": "Is this an official government or energy company app?",
+        "a": "No, it is an independent information application created by a developer using open sources, not an official service of energy companies."
+      },
+      {
+        "q": "Does the app work without an internet connection?",
+        "a": "Yes, the last downloaded graph is stored on your phone and remains available offline, though an internet connection is needed to retrieve new updates."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 8.0 or higher to run properly."
+      },
+      {
+        "q": "Can I track power queues for multiple locations?",
+        "a": "Yes, the application supports simultaneous tracking of several queues with separate notification settings."
+      },
+      {
+        "q": "Are there ads in the application?",
+        "a": "Yes, the app contains ads and offers optional in-app purchases to support ongoing development."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.0.6",
+    "writtenAt": "2026-12-13T15:55:10.916Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-12T15:53:10.857Z"

@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Catch: Live Transit & Reports APK for Android",
+    "metaDescription": "Download Catch to easily navigate public transit. Get real-time schedules, trip planning, and community rider reports for a stress-free commute.",
+    "intro": [
+      "Catch: Live Transit & Reports is a navigation tool developed by Vibe Fellows designed to simplify your daily commute. Whether you are navigating your home city or visiting a new place, this app helps you find buses, trains, trams, and subways with ease.",
+      "What sets Catch apart is its community-focused design. Beyond just showing you when your next ride arrives, it allows users to share safety updates and incident reports, helping you stay informed about your surroundings and plan your trips with confidence."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Trip Planning",
+        "text": "Easily map out your journey from start to finish, including transfers and specific arrival times for bus, train, or subway travel."
+      },
+      {
+        "title": "Community Rider Reports",
+        "text": "View real-time reports from other commuters regarding incidents or station conditions and contribute your own observations to help others."
+      },
+      {
+        "title": "Safety Awareness Map",
+        "text": "Check insights about stop accessibility, lighting, and general comfort levels shared by other riders so you know what to expect at your destination."
+      },
+      {
+        "title": "Live Transit Tracking",
+        "text": "Access up-to-date departure times and see where your vehicle is located when live data is provided by local transit agencies."
+      },
+      {
+        "title": "Location Sharing",
+        "text": "Temporarily share your trip progress with friends or family for added peace of mind, or use it to easily meet up with others."
+      },
+      {
+        "title": "Wear OS Integration",
+        "text": "Keep your schedule visible by using home screen widgets or the dedicated Wear OS app right on your wrist for quick access while walking."
+      }
+    ],
+    "benefits": [
+      "Reduces travel stress with clear route guidance.",
+      "Provides helpful context on safety and station environments.",
+      "Allows you to quickly share your location with loved ones.",
+      "Works consistently across multiple major cities and countries.",
+      "Helps you stay informed about potential transit delays."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Save your work and home locations to see departure times and the fastest routes with a single tap every morning."
+      },
+      {
+        "title": "Traveling in New Cities",
+        "text": "Use the app in locations like New York, Chicago, or across parts of Europe to navigate public transit like a local."
+      },
+      {
+        "title": "Checking Safety Before Arrival",
+        "text": "Review user-submitted notes about station accessibility or safety before you arrive to ensure you feel comfortable."
+      }
+    ],
+    "pros": [
+      "Helpful community-driven incident reporting",
+      "Clean and intuitive interface",
+      "Useful location sharing features",
+      "Includes dedicated watch support"
+    ],
+    "cons": [
+      "Live data availability depends on local transit providers",
+      "Some advanced features require a paid subscription"
+    ],
+    "whatsNew": "The app now includes full trip planning capabilities to guide you from point A to point B, alongside a new rider reporting system.",
+    "faqs": [
+      {
+        "q": "Is Catch: Live Transit & Reports free to use?",
+        "a": "Yes, core features like trip planning, departure tracking, and rider reports are free. There is an optional Plus tier for additional features."
+      },
+      {
+        "q": "Is it safe to download this app?",
+        "a": "Yes, Catch is a legitimate navigation app available on official platforms. As with any app, ensure you download it from a reputable source."
+      },
+      {
+        "q": "Does the app work everywhere?",
+        "a": "The app is currently available in specific regions including parts of Europe like Germany and Sweden, as well as several major US cities."
+      },
+      {
+        "q": "Does it support Wear OS?",
+        "a": "Yes, the app has a dedicated companion for Wear OS, allowing you to view departure information directly from your watch face."
+      },
+      {
+        "q": "What happens if live data is not available?",
+        "a": "When live tracking information is not provided by the local transit agency, the app will display the official scheduled arrival times instead."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:48:23.770Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-12T16:00:52.435Z"

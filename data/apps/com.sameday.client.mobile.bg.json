@@ -48,9 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download SAMEDAY България APK for Android",
+    "metaDescription": "Download the official SAMEDAY България app to track shipments, pay securely online, manage easybox deliveries, and control your packages easily.",
+    "intro": [
+      "SAMEDAY България is a productivity tool developed by Delivery Solutions for anyone expecting packages and looking to stay in total control of their deliveries. With over 100,000 installs, this application brings all your shipping information together in one convenient place on your mobile device.",
+      "This official release helps you manage incoming parcels effortlessly, whether they are heading to a home address or an easybox terminal. It offers helpful tracking options and payment features designed to make waiting for deliveries stress-free."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real Time Tracking",
+        "text": "Follow your delivery on an interactive map and see how many stops the courier has left before arriving."
+      },
+      {
+        "title": "Online Card Payments",
+        "text": "Pay securely with a bank card directly inside the application instead of needing physical cash upon receipt."
+      },
+      {
+        "title": "Easybox Management",
+        "text": "Extend the free storage period by an extra 24 hours once your package is loaded into an easybox terminal."
+      },
+      {
+        "title": "Parcel Redirection",
+        "text": "Change the destination of your shipment to a different address or an easybox location if your plans change."
+      },
+      {
+        "title": "Delivery Postponement",
+        "text": "Delay your home delivery for up to 5 days in Sofia or up to 2 days in other Bulgarian locations."
+      },
+      {
+        "title": "Shipment History",
+        "text": "View all current package statuses linked to your phone number and access your history for the past 90 days."
+      }
+    ],
+    "benefits": [
+      "Never miss a delivery thanks to timely notifications sent before the courier arrives.",
+      "Save favorite delivery locations and easybox devices for faster future orders.",
+      "Quickly validate your package pickup using a handy PIN or QR code.",
+      "Avoid carrying physical cash by paying for cash-on-delivery items online."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Busy Schedules",
+        "text": "If you are not going to be home, you can easily postpone your delivery for a few days or redirect the package to a neighbor."
+      },
+      {
+        "title": "Locker Pickups",
+        "text": "When you need an extra day to pick up an item from an easybox locker, you can extend the storage time directly through your phone."
+      },
+      {
+        "title": "Contactless Payments",
+        "text": "Pay for your shipments instantly using saved bank cards without scrambling for exact cash when the courier rings the bell."
+      }
+    ],
+    "pros": [
+      "Completely free to download and use with no ads or in-app purchases",
+      "Real-time tracking with interactive map and arrival estimates",
+      "Flexible parcel management including redirection and storage extension",
+      "View past shipment history for up to 90 days"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to run properly",
+      "Internet connection is required to track and update shipment details"
+    ],
+    "whatsNew": "The latest version introduces a refreshed interface along with new features and improvements to deliver a smoother and more pleasant user experience.",
+    "faqs": [
+      {
+        "q": "Is the SAMEDAY България app free?",
+        "a": "Yes, the application is completely free to download and use with no hidden fees, ads, or in-app purchases."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, this is the original, unmodified application provided safely for your Android device."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or higher to install and run correctly."
+      },
+      {
+        "q": "Can I pay for my shipments inside the app?",
+        "a": "Yes, you can pay for cash-on-delivery parcels using bank cards directly within the app."
+      },
+      {
+        "q": "How can I track my packages?",
+        "a": "You can track deliveries in real time using the interactive map and view the status of all shipments associated with your registration phone number."
+      },
+      {
+        "q": "Can I extend my easybox storage time?",
+        "a": "Yes, you can extend the free storage period by another 24 hours once the shipment is loaded into an easybox."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.3.0-bg",
+    "writtenAt": "2026-12-13T15:54:26.392Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:59:51.293Z"
+  "fetchedAt": "2026-12-13T14:43:45.266Z"
 }

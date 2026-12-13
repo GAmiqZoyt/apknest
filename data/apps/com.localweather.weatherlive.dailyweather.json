@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Weather APK - Get Accurate Daily Forecasts Free",
+    "metaDescription": "Download the Weather app to stay updated on local conditions, air quality, and hourly forecasts with this simple, easy-to-use Android tool.",
+    "intro": [
+      "Weather by developer murphy raw is a straightforward Android application designed to keep you informed about current and upcoming meteorological conditions. It is perfect for users who want a clean, no-nonsense way to check their local forecast without extra clutter.",
+      "This app stands out because it focuses on essential data points like air quality, rainfall, and wind speed in one accessible interface. It is a reliable choice for anyone needing quick, daily updates on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Local Forecasts",
+        "text": "Access detailed weather information for your chosen city at any time."
+      },
+      {
+        "title": "Hourly and Daily Planning",
+        "text": "View breakdown reports by the hour or get a broader look at the daily forecast to manage your schedule."
+      },
+      {
+        "title": "Atmospheric Details",
+        "text": "Monitor specific metrics including wind speed, rainfall amounts, and air quality levels."
+      },
+      {
+        "title": "Sun Cycle Tracking",
+        "text": "Stay aware of exactly when the sun will rise and set in your area each day."
+      },
+      {
+        "title": "Flexible Settings",
+        "text": "Search for any city by name and adjust the app language to suit your preferences."
+      }
+    ],
+    "benefits": [
+      "Simple and intuitive user interface.",
+      "Completely free to use for all features.",
+      "Helps you plan your day around changing weather.",
+      "Quickly search for any city globally.",
+      "Provides essential safety data like air quality."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commute",
+        "text": "Check the rainfall and wind speed before leaving your house to decide if you need an umbrella."
+      },
+      {
+        "title": "Outdoor Scheduling",
+        "text": "Consult the hourly forecast to pick the best window for outdoor activities like hiking or running."
+      },
+      {
+        "title": "Travel Preparation",
+        "text": "Look up the weather in your destination city ahead of time so you can pack appropriately."
+      }
+    ],
+    "pros": [
+      "User-friendly and clean interface",
+      "No in-app purchases required",
+      "Includes useful data like sunrise/sunset and air quality",
+      "Easy city search functionality"
+    ],
+    "cons": [
+      "Displays advertisements within the app",
+      "Requires Android 8.0 or higher"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is the Weather app free to use?",
+        "a": "Yes, this app is completely free to download and use."
+      },
+      {
+        "q": "Does this app have any hidden costs?",
+        "a": "No, there are no in-app purchases included in this application."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "ApkNest provides original and unmodified files, making it safe for your Android device."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or newer to use this app."
+      },
+      {
+        "q": "Does this app work on all Android devices?",
+        "a": "It is designed for standard Android smartphones and tablets meeting the minimum OS requirement."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.3",
+    "writtenAt": "2026-12-13T16:29:18.058Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:41.851Z"

@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 292,
+  "ratings": 300,
   "installs": "5,000+",
   "minInstalls": 5000,
   "version": "2.0.7",
@@ -56,9 +56,103 @@
     "checkedAt": "2026-12-10T15:30:47.079Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Basic Player IPTV APK | Latest Version",
+    "metaDescription": "Download Basic Player IPTV for Android. A high-performance media player supporting M3U playlists, Xtream codes, and Google Drive sync for your devices.",
+    "intro": [
+      "Basic Player IPTV by NaseApp is a dedicated media player designed for users who want to organize and watch their own streaming content. It serves as a central hub for your M3U playlists and Xtream code links, offering a modern interface that works across various Android devices including TVs, tablets, and phones.",
+      "This application stands out by focusing on user convenience and performance. It allows you to sync your settings via Google Drive, provides advanced parental controls to lock specific categories, and features a highly customizable layout that makes navigating your personal media collection simple and efficient."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Content Loading",
+        "text": "Easily import your content using M3U files, M3U links, or your Xtream login credentials."
+      },
+      {
+        "title": "Google Drive Integration",
+        "text": "Keep your playlists and personal configurations consistent across all your devices by syncing with Google Drive."
+      },
+      {
+        "title": "Advanced Player Controls",
+        "text": "Manage your viewing experience with options for subtitles, language selection, playback speed, and sleep timers."
+      },
+      {
+        "title": "Parental Security",
+        "text": "Protect your viewing environment by applying locks to categories that you wish to keep private or restricted."
+      },
+      {
+        "title": "Customized Interface",
+        "text": "Personalize your experience by choosing different themes and setting your preferred startup screen, such as Favorites or History."
+      },
+      {
+        "title": "Performance Monitoring",
+        "text": "View real-time statistics including internet speed and streaming resolution to ensure you are getting the best quality."
+      }
+    ],
+    "benefits": [
+      "Seamlessly syncs your media across multiple Android devices.",
+      "Fully optimized for navigation with remote controls on Android TVs.",
+      "Resume your shows exactly where you left off.",
+      "Clean interface allows for easy sorting and category management.",
+      "Supports external subtitle files like SRT and VTT."
+    ],
+    "useCases": [
+      {
+        "title": "Home Theater Setup",
+        "text": "Use it on your Android TV or Fire TV device to organize all your video content in one high-performance player."
+      },
+      {
+        "title": "Managing Multiple Devices",
+        "text": "Use the Google Drive sync feature to ensure your playlists are instantly available whether you switch from your phone to your tablet."
+      },
+      {
+        "title": "Child-Friendly Viewing",
+        "text": "Utilize the parental control features to lock specific content categories, ensuring children only access appropriate media."
+      }
+    ],
+    "pros": [
+      "Works excellently on Android TV and streaming boxes.",
+      "Clean and intuitive user interface.",
+      "No advertisements in the player.",
+      "Helpful resume and auto-play features."
+    ],
+    "cons": [
+      "Does not include any built-in channels or media content.",
+      "Requires users to have their own M3U or Xtream sources."
+    ],
+    "whatsNew": "The latest update adds a Recently Added folder for movies and series, enables direct channel jumping using remote numeric keys, improves gesture controls, and includes various performance optimizations.",
+    "faqs": [
+      {
+        "q": "Is Basic Player IPTV free to download?",
+        "a": "Yes, you can download and install the app for free."
+      },
+      {
+        "q": "Does this app come with pre-loaded channels?",
+        "a": "No, this is strictly a media player. It does not provide, host, or contain any channels or media files."
+      },
+      {
+        "q": "Can I use this on my Android TV?",
+        "a": "Yes, it is fully optimized for Android TV, TV Boxes, and Fire TV devices with full remote support."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Basic Player IPTV is an official application designed to play your own personal media content and respects privacy standards."
+      },
+      {
+        "q": "Does it support subtitles?",
+        "a": "Yes, it supports built-in subtitles and allows you to load external .SRT and .VTT subtitle files."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the application does not contain ads."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.0.7",
+    "writtenAt": "2026-12-13T16:52:54.991Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:42:05.458Z"
+  "fetchedAt": "2026-12-13T14:32:53.473Z"
 }

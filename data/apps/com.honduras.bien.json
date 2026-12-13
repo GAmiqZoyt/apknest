@@ -48,8 +48,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download BIEN APK - Official Identity Wallet App",
+    "metaDescription": "Get the official BIEN APK on ApkNest. Securely store your National Identity on your Android device. Free to download with zero ads.",
+    "intro": [
+      "BIEN is a secure digital wallet app designed for your smartphone that lets you keep your National Identity credentials right in your pocket. It is created by the Dirección de Gestión por Resultados and is built for citizens and resident foreigners who want a reliable way to manage their important identification documents.",
+      "What makes this app unique is its official backing, using RNP as the root of trust provider for Hondurans and INM for resident foreigners. This gives you a safe, self-sovereign way to handle your personal credentials directly from your mobile device without needing to carry physical paperwork everywhere you go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Identity Storage",
+        "text": "Keep your official identification credentials safely stored inside your phone."
+      },
+      {
+        "title": "Self-Sovereign Wallet",
+        "text": "Manage your personal documents directly with full control on your own device."
+      },
+      {
+        "title": "RNP Integration",
+        "text": "Uses the National Persons Registry as the root of trust provider for Hondurans."
+      },
+      {
+        "title": "INM Support",
+        "text": "Provides identity credential support for resident foreigners through the National Migration Institute."
+      },
+      {
+        "title": "Clean Experience",
+        "text": "Enjoy a streamlined tool with no advertisements to distract you."
+      },
+      {
+        "title": "Completely Free",
+        "text": "Download and use the application without any hidden fees or in-app purchases."
+      }
+    ],
+    "benefits": [
+      "Keep your official identification securely on your smartphone at all times.",
+      "Enjoy a completely free app with zero annoying ads or interruptions.",
+      "Manage your personal credentials easily with a user-friendly digital wallet.",
+      "Trust official data backed by RNP and INM standards."
+    ],
+    "useCases": [
+      {
+        "title": "Carrying Digital Credentials",
+        "text": "Store your official identification documents on your phone so you always have them accessible."
+      },
+      {
+        "title": "Managing Residency Documents",
+        "text": "Resident foreigners can keep their INM-supported credentials organized inside the wallet."
+      },
+      {
+        "title": "Quick Identity Access",
+        "text": "Pull up your self-sovereign identity information quickly when needed directly from your Android device."
+      }
+    ],
+    "pros": [
+      "Official application from the Dirección de Gestión por Resultados",
+      "Contains zero ads for a clean user experience",
+      "No in-app purchases or hidden subscription costs",
+      "Backed by trusted official identity providers"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer to run",
+      "Currently holds a mixed user rating of 2.8 out of 368 ratings",
+      "Limited to specific national and residency documentation functions"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is BIEN free to download and use?",
+        "a": "Yes, the app is completely free to download with no in-app purchases."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, BIEN does not contain any advertisements."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is an official, unmodified application designed as a secure digital wallet for your National Identity with official RNP and INM support."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 8.0 or later to install and run this application."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "No, this is a smartphone-focused digital wallet designed for mobile devices, not television screens."
+      },
+      {
+        "q": "Does it work on Huawei devices without Google services?",
+        "a": "As long as your Huawei device meets the minimum Android 8.0 requirement and supports standard app installation, it should run, though official Google Play Services dependency is not explicitly required for standard APK usage."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.91.0",
+    "writtenAt": "2026-12-13T15:38:35.011Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:38:28.530Z"

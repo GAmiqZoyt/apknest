@@ -48,8 +48,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Kagi Translate APK - Get the Official App for Android",
+    "metaDescription": "Download Kagi Translate for accurate, context-aware translations. Enjoy an ad-free experience with voice, image, and text translation tools.",
+    "intro": [
+      "Kagi Translate is a versatile language tool designed for anyone who needs accurate communication across different languages. Whether you are traveling, learning a new language, or working with foreign text, this app offers a reliable way to understand and translate written or spoken words.",
+      "What sets this app apart is its focus on context. Rather than providing simple word-for-word translations, it allows you to adjust the tone, formality, and gender settings to ensure your messages sound natural and professional in every situation."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart Context Adjustment",
+        "text": "Easily switch between formal and casual tones, or specify gender requirements to make your translations more precise."
+      },
+      {
+        "title": "Voice Translation",
+        "text": "Engage in real-time conversations using the voice-to-voice translation feature to speak and listen in another language."
+      },
+      {
+        "title": "Visual Translation",
+        "text": "Instantly translate text found in images, documents, or signs using your device camera."
+      },
+      {
+        "title": "Integrated Dictionary",
+        "text": "Deepen your understanding with a dictionary that provides pronunciations, word origins, and synonyms."
+      },
+      {
+        "title": "Text Proofreading",
+        "text": "Improve your writing with built-in tools that offer corrections and help you learn from past language mistakes."
+      }
+    ],
+    "benefits": [
+      "Completely free of advertisements for a distraction-free experience.",
+      "Does not track your usage, ensuring better data privacy.",
+      "Highly accurate translations that account for modern slang.",
+      "User-friendly design makes navigation simple for everyone."
+    ],
+    "useCases": [
+      {
+        "title": "Travel Assistance",
+        "text": "Use the visual translation tool to quickly read menus, hotel forms, or street signs in foreign countries."
+      },
+      {
+        "title": "Language Learning",
+        "text": "Utilize the dictionary and proofreading features to master new vocabulary and improve your writing skills."
+      },
+      {
+        "title": "Professional Communication",
+        "text": "Adjust your translation settings to ensure your business emails or documents maintain the appropriate level of formality."
+      }
+    ],
+    "pros": [
+      "Ad-free and zero trackers",
+      "Highly context-aware translations",
+      "Versatile features including image and voice support",
+      "Clean and intuitive user interface"
+    ],
+    "cons": [
+      "Some advanced models and features require a Kagi membership",
+      "Requires Android 7.0 or higher"
+    ],
+    "whatsNew": "The latest version features a redesigned settings layout, improved account authentication, and new options for romanization within translation history.",
+    "faqs": [
+      {
+        "q": "Is Kagi Translate free?",
+        "a": "Yes, the app is free to download and use."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, it is a secure app that does not include ads or trackers."
+      },
+      {
+        "q": "Does it work without an internet connection?",
+        "a": "The app is designed to provide translations, but requires an active connection for its core cloud-based translation features."
+      },
+      {
+        "q": "Can I use this on older Android devices?",
+        "a": "It requires Android 7.0 or newer to function properly."
+      },
+      {
+        "q": "Does the app include hidden in-app purchases?",
+        "a": "The app does not have in-app purchases, though certain advanced features are available for Kagi members."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.3.0",
+    "writtenAt": "2026-12-13T16:26:32.172Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:15:59.463Z"

@@ -47,8 +47,107 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Swipe Photo Cleaner - Clean AI APK",
+    "metaDescription": "Download Swipe Photo Cleaner - Clean AI APK to organize your phone gallery, remove duplicate photos, and easily free up storage space.",
+    "intro": [
+      "Swipe Photo Cleaner - Clean AI is a helpful tool designed to help you regain storage space by clearing out duplicate pictures, similar shots, screenshots, and large video files. It is especially useful for anyone dealing with a full gallery warning, whether you are a parent with countless family snapshots or a traveler returning with a heavy camera roll.",
+      "Sorting through a massive photo library manually can take hours, but this application simplifies the process by grouping unwanted media together. You can comfortably review your files using a straightforward swipe gesture, ensuring nothing gets erased until you give your final approval."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Swipe Sorting",
+        "text": "Review your photo gallery one picture at a time by swiping right to keep items or left to remove them."
+      },
+      {
+        "title": "Duplicate Finder",
+        "text": "Locate exact copies of images saved across your device and clear out the extras quickly."
+      },
+      {
+        "title": "Similar Image Grouping",
+        "text": "Spot near-identical photos and burst shots so you can keep your favorite and delete the rest."
+      },
+      {
+        "title": "Screenshot Organization",
+        "text": "Gather all your old screen captures, receipts, and codes into one location for fast reviewing."
+      },
+      {
+        "title": "Video Compressor",
+        "text": "Shrink the file sizes of large videos you wish to keep on your device."
+      },
+      {
+        "title": "Duplicate Contacts",
+        "text": "Scan your address book to find and clean up repeated contact entries."
+      },
+      {
+        "title": "Secret Library",
+        "text": "Store private videos and pictures inside a secure, PIN-protected space within the app."
+      }
+    ],
+    "benefits": [
+      "Quickly free up valuable storage space on your Android device.",
+      "Keep your photo gallery neat and well-organized.",
+      "Review items securely with a simple confirmation step before deletion.",
+      "Protect private media using a PIN-secured library.",
+      "Check how much storage space you recover after every cleaning session."
+    ],
+    "useCases": [
+      {
+        "title": "Clearing Travel Photos",
+        "text": "Quickly go through dozens of burst shots and blurry pictures taken during a vacation to save only the best memories."
+      },
+      {
+        "title": "Managing Daily Screenshots",
+        "text": "Easily gather and remove old receipts, codes, and temporary screenshots that clog up your device storage."
+      },
+      {
+        "title": "Tidying Up Contact Lists",
+        "text": "Scan your address book to merge or remove repeated entries and keep your communications organized."
+      }
+    ],
+    "pros": [
+      "Intuitive swipe-based interface makes cleaning fast.",
+      "Photos are analyzed directly on your device for privacy.",
+      "Includes helpful extra features like a video compressor and secret library.",
+      "Clear overview of recovered storage space."
+    ],
+    "cons": [
+      "Some features require an optional paid subscription.",
+      "Deleted items are permanently removed once confirmed.",
+      "Requires Android 8.0 or higher to run."
+    ],
+    "whatsNew": "The latest version introduces the ability to find and clean up similar and duplicate videos, along with a refreshed first launch experience and routine bug fixes.",
+    "faqs": [
+      {
+        "q": "Is Swipe Photo Cleaner - Clean AI free to use?",
+        "a": "Yes, it is available as a free app with optional in-app purchases for certain features."
+      },
+      {
+        "q": "Is this app safe for my personal photos?",
+        "a": "Yes, your photos are analyzed locally on your device and are never uploaded to servers or used to train AI models."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or higher to function properly."
+      },
+      {
+        "q": "Can I undo a photo deletion?",
+        "a": "No, once you confirm the deletion, items are permanently removed from your device, so you should review your selections carefully."
+      },
+      {
+        "q": "Does the app need an internet connection to clean my gallery?",
+        "a": "No, the cleaning process works directly on your device without needing the internet. An internet connection is only used for app updates and purchases."
+      },
+      {
+        "q": "Will cleaning my gallery make my phone processor faster?",
+        "a": "The app successfully frees up storage space, but it does not change your phone's processor or memory performance."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.4.2",
+    "writtenAt": "2026-12-13T15:31:43.206Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-09T13:16:16.373Z"

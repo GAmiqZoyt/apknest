@@ -51,9 +51,99 @@
     "checkedAt": "2026-12-12T15:39:10.434Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "PlayAll: Video & Music Player APK Download",
+    "metaDescription": "Download PlayAll: Video & Music Player to watch all video formats, listen to music with an equalizer, and cast content to your TV.",
+    "intro": [
+      "PlayAll is a versatile media player designed for Android users who need a single solution for both video and audio files. Whether you are watching movies in various formats or listening to your favorite music tracks, this app acts as a comprehensive library for all your media needs on your device.",
+      "What makes PlayAll stand out is its ability to handle almost any file type, including 4K video and diverse audio formats, while remaining lightweight. It offers a clean interface and practical features like gesture controls and a built-in equalizer to ensure you have full control over your viewing and listening experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Universal Media Support",
+        "text": "Play virtually any file format, including MP4, MKV, MP3, and WAV, ensuring that your existing media library works perfectly."
+      },
+      {
+        "title": "Smart Gesture Controls",
+        "text": "Easily manage your playback by swiping to change volume or brightness and using double-tap gestures to seek through videos."
+      },
+      {
+        "title": "Advanced Equalizer",
+        "text": "Enhance your audio experience with a built-in 5-band equalizer that includes bass boost and surround sound options for music."
+      },
+      {
+        "title": "Private Storage",
+        "text": "Secure your sensitive videos and audio files by moving them into a hidden folder protected by biometric or PIN locks."
+      },
+      {
+        "title": "Seamless Casting",
+        "text": "Enjoy your media on the big screen by casting your videos and music directly to Chromecast or Google TV devices."
+      },
+      {
+        "title": "Personalized Playback",
+        "text": "Customize your experience with subtitle support, playback speed adjustments, and a variety of visual themes to match your style."
+      }
+    ],
+    "benefits": [
+      "Keep all your media files organized in one simple application.",
+      "Listen to your audio files while using other apps or with the screen off.",
+      "Save storage space by using the built-in duplicate file finder.",
+      "Enjoy battery-efficient performance while watching high-definition content.",
+      "Backup your playlists and settings easily to Google Drive."
+    ],
+    "useCases": [
+      {
+        "title": "Watching HD Movies",
+        "text": "Play high-resolution 4K or Full HD movie files directly from your phone storage without needing a separate video player."
+      },
+      {
+        "title": "Personalized Music Listening",
+        "text": "Organize your songs into playlists and use the equalizer to tune the audio quality to your specific preference."
+      },
+      {
+        "title": "Securing Private Media",
+        "text": "Use the private folder feature to hide personal videos and sensitive recordings from your main device gallery."
+      }
+    ],
+    "pros": [
+      "Wide range of supported video and audio formats.",
+      "Includes useful tools like a ringtone maker and video-to-audio converter.",
+      "Clean interface with customizable visual themes.",
+      "Support for casting to external display devices."
+    ],
+    "cons": [
+      "The free version of the app contains advertisements.",
+      "Some advanced visual styles are reserved for the professional version."
+    ],
+    "whatsNew": "The latest update adds the ability to cast both videos and music to Chromecast and Google TV, with an option to hear equalizer effects on the TV while casting.",
+    "faqs": [
+      {
+        "q": "Is PlayAll free to use?",
+        "a": "Yes, PlayAll is free to download and use, though it does include advertisements."
+      },
+      {
+        "q": "Is it safe to install this app?",
+        "a": "PlayAll is a standard media player app; as with any app, ensure you download it from a trusted source to maintain your device security."
+      },
+      {
+        "q": "Does this app work offline?",
+        "a": "Yes, it is designed as an offline player, meaning it plays files stored locally on your device without requiring an internet connection."
+      },
+      {
+        "q": "Can I use this app on my Android TV?",
+        "a": "The app is optimized for Android phones, but you can cast content to Chromecast or Google TV devices."
+      },
+      {
+        "q": "Does the app support subtitles?",
+        "a": "Yes, you can load various subtitle files such as SRT, ASS, and VTT and customize their appearance and timing."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.3",
+    "writtenAt": "2026-12-13T17:04:14.624Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:39:10.103Z"
+  "fetchedAt": "2026-12-13T14:29:59.772Z"
 }

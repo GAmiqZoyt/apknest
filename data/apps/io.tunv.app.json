@@ -51,9 +51,99 @@
     "checkedAt": "2026-12-10T15:30:40.346Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Tunvio IPTV Player & EPG APK for Android",
+    "metaDescription": "Organize your media with the Tunvio IPTV Player. Manage your playlists, EPGs, and watch content on your phone or Android TV with this clean media player.",
+    "intro": [
+      "Tunvio IPTV Player & EPG is a versatile media management tool designed for users who want a structured way to play their existing streaming content. By supporting M3U, Xtream, and Stalker formats, this application acts as a clean interface that organizes your media files, movies, and live TV channels into a user-friendly layout.",
+      "This app is built to work across phones, tablets, and television systems, providing a unified viewing experience. It focuses on privacy and simplicity, ensuring that your credentials remain on your device while offering tools like custom EPG support and automated content posters to enhance your library navigation."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Playlist Support",
+        "text": "Easily integrate your own sources using M3U, M3U8, Xtream Codes, Stalker Portals, or direct streaming links."
+      },
+      {
+        "title": "Enhanced Media Organization",
+        "text": "The player automatically fetches posters, plots, and ratings for your movies and series, making your collection look professional."
+      },
+      {
+        "title": "Smart TV Guide",
+        "text": "View a grid-based TV guide that shows current and upcoming programming, allowing you to reorder categories and mark favorites."
+      },
+      {
+        "title": "Device Connectivity",
+        "text": "Use your phone as a remote control for your TV, allowing for faster text input and easy navigation."
+      },
+      {
+        "title": "Personalized Profiles",
+        "text": "Set up individual profiles for household members to keep track of personal watch histories and favorites."
+      },
+      {
+        "title": "Advanced Playback Options",
+        "text": "Enjoy features like picture-in-picture mode, subtitle styling, sleep timers, and the ability to switch between two different playback engines."
+      }
+    ],
+    "benefits": [
+      "No ads or tracking for a clean viewing experience.",
+      "Works across multiple devices including Android TV.",
+      "Resume watching movies exactly where you left off.",
+      "Supports quick voice search for your favorite content.",
+      "Fully functional without needing to create an account."
+    ],
+    "useCases": [
+      {
+        "title": "Centralized Media Hub",
+        "text": "Use the app to aggregate multiple streaming sources and playlists into a single, organized interface."
+      },
+      {
+        "title": "Family-Friendly Viewing",
+        "text": "Create specific profiles for children or other family members so everyone has their own history and preferences."
+      },
+      {
+        "title": "TV Convenience",
+        "text": "Control your living room TV navigation directly from your smartphone for a faster and smoother search experience."
+      }
+    ],
+    "pros": [
+      "Ad-free interface",
+      "No registration or email required",
+      "Comprehensive EPG and poster support",
+      "Local storage of user credentials"
+    ],
+    "cons": [
+      "Does not provide any pre-loaded content or channels",
+      "Requires your own IPTV provider account to function"
+    ],
+    "whatsNew": "The latest update adds phone-as-remote functionality, voice search, household profiles, and general performance improvements for recordings and catalog loading.",
+    "faqs": [
+      {
+        "q": "Is Tunvio free to use?",
+        "a": "Yes, the app is free to install and use. It also offers optional premium features through in-app purchases."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Tunvio does not track your data and keeps your credentials stored locally on your device."
+      },
+      {
+        "q": "Does Tunvio include movies or channels?",
+        "a": "No, it is strictly a player. You must provide your own valid M3U, Xtream, or Stalker account from a provider."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "Yes, it is fully compatible with Android TV, Fire TV, and other smart TV platforms."
+      },
+      {
+        "q": "How do I manage my history?",
+        "a": "You can manage viewing history through your personal profile, which also allows you to continue watching where you stopped."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.4.7",
+    "writtenAt": "2026-12-13T17:00:39.387Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:02.344Z"
+  "fetchedAt": "2026-12-13T14:32:50.386Z"
 }

@@ -51,9 +51,101 @@
     "checkedAt": "2026-12-09T12:57:21.607Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Kyu Launcher APK - Clean Android TV Interface",
+    "metaDescription": "Download Kyu Launcher APK for a fast, ad-free, and minimal home screen experience on your Android TV, Smart TV, or projector.",
+    "intro": [
+      "Kyu Launcher is a lightweight and clean home screen replacement designed specifically for Android TV and Google TV devices. It is perfect for users who want a simplified interface that prioritizes quick access to their installed applications without the clutter of unwanted recommendations.",
+      "Developed by Cute Little Apps, this launcher focuses on speed and smooth navigation using a standard TV remote. It removes the bloat found in many default TV interfaces, providing a distraction-free environment that is easy for anyone in the household to use."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Custom Folders",
+        "text": "Organize your app library exactly how you like by grouping icons into custom folders for quick access."
+      },
+      {
+        "title": "Minimal Design",
+        "text": "Enjoy a clean, fast, and responsive home screen that eliminates forced content rows and advertising."
+      },
+      {
+        "title": "Remote Optimization",
+        "text": "Built specifically for D-pad and TV remote controls to ensure navigation is fluid and lag-free."
+      },
+      {
+        "title": "Personalization Options",
+        "text": "Change the look of your TV with custom wallpapers, adjustable icon colors, and various theme settings."
+      },
+      {
+        "title": "Integrated Tools",
+        "text": "Manage your HDMI inputs in one spot and keep track of your tasks with an easy-to-access TV to-do list."
+      },
+      {
+        "title": "Tracking-Free Experience",
+        "text": "The app is designed to be private, meaning it includes no bloatware and does not track your personal usage habits."
+      }
+    ],
+    "benefits": [
+      "Significantly faster navigation on your smart TV.",
+      "Easier for less tech-savvy users to operate.",
+      "Zero advertisements cluttering your main screen.",
+      "Complete control over which apps and folders are displayed.",
+      "Smooth performance across various TV boxes and projectors."
+    ],
+    "useCases": [
+      {
+        "title": "Organizing Large App Libraries",
+        "text": "Use folders to categorize your streaming services, games, and utility apps so you never have to scroll through long lists."
+      },
+      {
+        "title": "Family-Friendly Setup",
+        "text": "Create a simplified home screen that allows children or elderly family members to find their favorite programs instantly."
+      },
+      {
+        "title": "Managing Multiple Inputs",
+        "text": "Quickly switch between different HDMI devices like consoles or cable boxes directly from the launcher interface."
+      }
+    ],
+    "pros": [
+      "Extremely fast and lightweight",
+      "No ads or forced recommendations",
+      "High level of visual customization",
+      "Clean, intuitive user interface",
+      "Optimized for standard TV remotes"
+    ],
+    "cons": [
+      "Some advanced customization options require an upgrade",
+      "Watch tab functionality relies on specific device support",
+      "Limited to Android 8.1 and newer"
+    ],
+    "whatsNew": "The latest version introduces new folder display modes with icon-based labels, icon radius adjustments, tinted color options, and general speed improvements.",
+    "faqs": [
+      {
+        "q": "Is Kyu Launcher free to use?",
+        "a": "Yes, it is free to download and use with optional in-app purchases available for specific premium features."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, Kyu Launcher is a privacy-focused application that does not track your data or include intrusive bloatware."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it is fully compatible with Android TV boxes, Smart TVs, Google TV devices, and projectors running Android 8.1 or higher."
+      },
+      {
+        "q": "Do I need a special remote for this?",
+        "a": "No, it is specifically designed to work with standard TV D-pad remotes."
+      },
+      {
+        "q": "Does this launcher show ads?",
+        "a": "No, the developer has intentionally designed the launcher to be free of advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "0.99",
+    "writtenAt": "2026-12-13T16:40:14.674Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:37.165Z"
+  "fetchedAt": "2026-12-13T14:32:24.552Z"
 }

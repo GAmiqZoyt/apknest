@@ -45,8 +45,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Landspítali APK Download for Android",
+    "metaDescription": "Manage your healthcare experience with the official Landspítali app. View medical records, track appointments, and stay connected securely.",
+    "intro": [
+      "The Landspítali app is a dedicated mobile tool designed for patients receiving care at the Landspítali hospital. It serves as a personal health portal, allowing individuals to manage their medical interactions directly from their Android devices.",
+      "By requiring an electronic identity card for access, the application ensures that your sensitive health information remains private. It simplifies communication between patients and medical staff, providing a streamlined way to handle hospital logistics."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Medical Records Access",
+        "text": "View your various research and test results directly within the app interface."
+      },
+      {
+        "title": "Appointment Management",
+        "text": "Check your scheduled visits and make changes to your booking dates as needed."
+      },
+      {
+        "title": "Inpatient Tools",
+        "text": "Patients staying in the hospital can track their medications, daily menus, and health measurements."
+      },
+      {
+        "title": "Educational Resources",
+        "text": "Access specialized learning materials sent by the hospital to help you understand your care."
+      },
+      {
+        "title": "Patient Questionnaires",
+        "text": "Complete and submit important medical forms or surveys requested by healthcare providers."
+      },
+      {
+        "title": "Family Access",
+        "text": "Authorized relatives can check the status of surgeries and view relevant medical data."
+      }
+    ],
+    "benefits": [
+      "Direct access to your health records.",
+      "Convenient digital appointment scheduling.",
+      "Clear communication with hospital departments.",
+      "Secure login via electronic ID.",
+      "Easy monitoring for family members."
+    ],
+    "useCases": [
+      {
+        "title": "Preparing for Surgery",
+        "text": "Family members can use the app to stay updated on the progress of a loved one's operation."
+      },
+      {
+        "title": "Ongoing Outpatient Care",
+        "text": "Patients can quickly check their upcoming appointments and edit them if their schedule changes."
+      },
+      {
+        "title": "Inpatient Daily Management",
+        "text": "Those admitted to the hospital can keep track of their medication schedules and view daily meal options."
+      }
+    ],
+    "pros": [
+      "Completely free to use",
+      "No advertisements or distractions",
+      "High security standards for patient data",
+      "User-friendly navigation"
+    ],
+    "cons": [
+      "Requires an electronic identity card for access",
+      "Only useful for patients of Landspítali",
+      "Limited to specific regions"
+    ],
+    "whatsNew": "The latest version includes general improvements and fixes for the communication module.",
+    "faqs": [
+      {
+        "q": "Is the Landspítali app free?",
+        "a": "Yes, the app is free to download and use for Landspítali patients."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, the app requires a secure electronic identity card, ensuring your personal health data is protected."
+      },
+      {
+        "q": "Does this app have ads?",
+        "a": "No, the application does not contain any advertisements or in-app purchases."
+      },
+      {
+        "q": "Can I use this on a tablet?",
+        "a": "The app is designed for Android devices running version 8.0 or higher."
+      },
+      {
+        "q": "Does it work for patients outside of Landspítali?",
+        "a": "No, this service is specifically for individuals receiving care within the Landspítali healthcare system."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.1.4",
+    "writtenAt": "2026-12-13T16:28:32.751Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:17.385Z"

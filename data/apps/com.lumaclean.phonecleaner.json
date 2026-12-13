@@ -48,8 +48,93 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "LumaClean: Phone Cleaner APK Download for Android",
+    "metaDescription": "Download LumaClean: Phone Cleaner to scan junk files, manage large media, and delete duplicate photos. Keep your Android storage optimized and clean.",
+    "intro": [
+      "LumaClean: Phone Cleaner is a handy tool designed to help you regain control over your Android device storage. Whether your phone is running low on space or you just want to tidy up your files, this app provides a straightforward way to identify what is taking up room.",
+      "What makes this application unique is its focus on local analysis. It scans your device for clutter and duplicate images without needing to upload your personal files, putting you in complete control of what stays and what gets deleted."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart Scanning",
+        "text": "Quickly identify temporary junk and unnecessary files that can be safely removed to clear up storage."
+      },
+      {
+        "title": "Large File Management",
+        "text": "Browse through your biggest files to see exactly what is occupying your phone's memory."
+      },
+      {
+        "title": "Duplicate Photo Detection",
+        "text": "The app automatically groups similar-looking photos, allowing you to choose which ones to keep and which to discard."
+      },
+      {
+        "title": "Media Cleanup",
+        "text": "Specifically locate unwanted images to free up space taken by your photo gallery."
+      },
+      {
+        "title": "User-Confirmed Deletion",
+        "text": "The app does not delete anything automatically; you must manually review and confirm every removal action."
+      }
+    ],
+    "benefits": [
+      "Reclaims precious storage space for new apps and media.",
+      "Keeps your file system organized and easy to browse.",
+      "Provides a simple interface for managing large files.",
+      "Ensures privacy by performing all scans locally on your device."
+    ],
+    "useCases": [
+      {
+        "title": "Clearing Storage Space",
+        "text": "Use the smart scan to remove system junk and reclaim space when you get the low storage warning."
+      },
+      {
+        "title": "Gallery Organization",
+        "text": "Run the photo cleaning tool to delete multiple versions of the same shot."
+      },
+      {
+        "title": "Managing Large Files",
+        "text": "Identify and remove old videos or large documents you no longer need to keep."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive interface",
+      "Works entirely offline for better privacy",
+      "Manual confirmation prevents accidental data loss",
+      "Lightweight and practical tool"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires Android 7.0 or higher"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is LumaClean free to use?",
+        "a": "Yes, LumaClean is free to download and use."
+      },
+      {
+        "q": "Is this app safe for my personal photos?",
+        "a": "Yes, the app processes data locally on your device, and nothing is deleted without your explicit manual confirmation."
+      },
+      {
+        "q": "Does LumaClean contain ads?",
+        "a": "Yes, the app is supported by advertisements."
+      },
+      {
+        "q": "Will this delete my files automatically?",
+        "a": "No, the app allows you to review all items before you decide to delete them."
+      },
+      {
+        "q": "What is the minimum Android version required?",
+        "a": "You need a device running Android 7.0 or higher to use this application."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.0.7",
+    "writtenAt": "2026-12-13T16:31:34.840Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:37:22.114Z"

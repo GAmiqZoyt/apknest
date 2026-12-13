@@ -46,11 +46,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/location-tracker/com.phlocationshare.tracklocation",
+    "checkedAt": "2026-12-13T14:43:20.945Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Location Tracker APK for Android",
+    "metaDescription": "Download Location Tracker APK to share live positions and routes with family and friends safely. Requires Android 7.0 and works with mutual consent.",
+    "intro": [
+      "Location Tracker by Nullbyte Labs is a handy navigation tool designed to help you stay connected with your family and trusted friends. By requiring agreement from both sides, this application allows loved ones to share their live movements and coordinate easily in daily life.",
+      "With over 100,000 installs on Android devices, this app focuses on privacy and mutual consent. It lets you view shared routes, find nearby essentials like grocery stores and hospitals, and manage your sharing settings directly from your phone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Map Sharing",
+        "text": "View where your paired family members and friends are currently located on the map and check the distance between you."
+      },
+      {
+        "title": "Movement History",
+        "text": "Review recent routes and location history of your contacts once they grant you permission to see it."
+      },
+      {
+        "title": "Unique Connection Codes",
+        "text": "Easily link with trusted people by using a unique location code after they accept your sharing request."
+      },
+      {
+        "title": "Nearby Places Finder",
+        "text": "Quickly search for helpful spots around you such as hotels, public toilets, grocery stores, schools, and hospitals."
+      },
+      {
+        "title": "Coordinates and Surroundings",
+        "text": "Check your exact current position, geographical coordinates, and surrounding points of interest directly on the map."
+      },
+      {
+        "title": "Privacy Controls",
+        "text": "Stop sharing your location instantly, remove contacts, or adjust your notification preferences whenever you want."
+      }
+    ],
+    "benefits": [
+      "Stay connected with loved ones safely through mutual consent.",
+      "Find essential nearby services like hospitals and grocery stores quickly.",
+      "Keep full control over your privacy with easy-to-use toggle settings.",
+      "View distance and routes for trusted contacts in real time."
+    ],
+    "useCases": [
+      {
+        "title": "Family Coordination",
+        "text": "Keep track of family members during busy days or trips to ensure everyone reaches their destination safely."
+      },
+      {
+        "title": "Finding Local Amenities",
+        "text": "Locate nearby public toilets, grocery stores, or schools when you are in an unfamiliar neighborhood."
+      },
+      {
+        "title": "Meeting Up with Friends",
+        "text": "Share your live position with friends using a secure code so you can find each other effortlessly."
+      }
+    ],
+    "pros": [
+      "Requires mutual consent from both parties before sharing begins",
+      "Easy to stop sharing or remove contacts at any time",
+      "Includes a built-in search tool for nearby public places",
+      "Completely free to download and use with no in-app purchases"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires both users to agree and actively participate for location sharing to work",
+      "Requires Android 7.0 or newer"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Location Tracker free to download?",
+        "a": "Yes, the app is free to use and does not contain any in-app purchases."
+      },
+      {
+        "q": "Is my personal data safe?",
+        "a": "Yes, your information stays safe and locations are never shared without explicit permission from both sides."
+      },
+      {
+        "q": "Can I stop sharing my location at any time?",
+        "a": "Yes, you can turn off location sharing or remove contacts directly inside the app whenever you choose."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "This application requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Does this app work without the other person agreeing?",
+        "a": "No, both people must agree and accept the request before any location sharing can take place."
+      },
+      {
+        "q": "Can I find nearby grocery stores with this app?",
+        "a": "Yes, the app includes a feature to help you find grocery stores, hospitals, hotels, schools, and public toilets near you."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-13T15:53:26.069Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-12T15:56:24.850Z"
+  "fetchedAt": "2026-12-13T14:43:20.586Z"
 }

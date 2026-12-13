@@ -48,8 +48,98 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "SpaceUp — AI Storage Cleaner APK | Download Latest Version",
+    "metaDescription": "Free up space on your phone with SpaceUp. Clean duplicate photos, remove screenshots, and manage storage privately on your Android device.",
+    "intro": [
+      "SpaceUp is a helpful storage management tool designed for Android users who want to organize their photo gallery and reclaim device memory. If your phone is running low on space due to numerous duplicates, old screenshots, or blurry images, this app provides a simple way to identify and remove unwanted files.",
+      "What sets SpaceUp apart is its commitment to privacy, as all scanning happens directly on your device without the need for cloud uploads or online accounts. With its intuitive interface, you can quickly manage your media and contacts to keep your phone running efficiently."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Duplicate File Removal",
+        "text": "Easily detect and delete exact copies of your photos that take up unnecessary room."
+      },
+      {
+        "title": "Smart Photo Cleanup",
+        "text": "The app uses AI to group similar photos together, allowing you to select the best shot and clear out the rest."
+      },
+      {
+        "title": "Screenshot and Blur Eraser",
+        "text": "Quickly identify old, unwanted screenshots and out-of-focus images to free up storage in seconds."
+      },
+      {
+        "title": "Large Video Review",
+        "text": "View a list of your biggest video files sorted by size so you can decide which ones to keep or remove."
+      },
+      {
+        "title": "Contact Management",
+        "text": "Find and merge duplicate entries in your address book to keep your contacts organized and clean."
+      },
+      {
+        "title": "Media Compression",
+        "text": "Shrink the size of your photos and videos to save space while maintaining quality."
+      }
+    ],
+    "benefits": [
+      "Reclaim significant storage space quickly.",
+      "Keep your photo gallery organized and tidy.",
+      "Ensure total privacy with local on-device processing.",
+      "Restore accidentally deleted items from your trash for 30 days.",
+      "Simple interface that is easy to navigate."
+    ],
+    "useCases": [
+      {
+        "title": "Clearing Out Old Screenshots",
+        "text": "Use the app to scan for and delete months of accumulated, no-longer-needed screenshots in one pass."
+      },
+      {
+        "title": "Cleaning Up Burst Photos",
+        "text": "After a trip or event, use the similar photo finder to keep only the best shots from your continuous shooting sessions."
+      },
+      {
+        "title": "Managing Address Books",
+        "text": "Quickly clean up your contact list by finding and merging repeated names from previous backups or imports."
+      }
+    ],
+    "pros": [
+      "Completely private as it does not require an account or cloud sync.",
+      "Features a 30-day trash recovery window for safety.",
+      "Efficient and fast scanning technology.",
+      "Includes a straightforward month-by-month cleanup tool."
+    ],
+    "cons": [
+      "Contains in-app purchases for some features.",
+      "Requires Android 7.0 or higher."
+    ],
+    "whatsNew": "The app now performs faster background scans to prepare results as soon as you open it, and includes reliability fixes for scan results.",
+    "faqs": [
+      {
+        "q": "Is SpaceUp free to use?",
+        "a": "Yes, it is a free app available for download, though it includes optional in-app purchases."
+      },
+      {
+        "q": "Is it safe to use this cleaner?",
+        "a": "Yes, the app is designed to be safe because you manually review every file before deletion, and deleted items are kept in your phone's trash for 30 days."
+      },
+      {
+        "q": "Does my data go to the cloud?",
+        "a": "No, all scanning and processing happen locally on your device, ensuring your photos and data remain private."
+      },
+      {
+        "q": "Does it work on all Android devices?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I back up my contacts?",
+        "a": "Yes, you have the option to back up your contacts before merging or removing them."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.0",
+    "writtenAt": "2026-12-13T16:39:59.403Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
   "fetchedAt": "2026-12-10T15:46:36.864Z"

@@ -46,8 +46,102 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Via Toll APK for Lithuania Road Payments",
+    "metaDescription": "Easily manage road tolls in Lithuania with the official Via Toll app. Secure, compliant, and efficient for individual drivers and fleet managers.",
+    "intro": [
+      "Via Toll is an official digital solution developed by Kapsch TrafficCom AG, designed to help drivers and fleet operators handle road toll payments across Lithuania. Whether you are driving a single personal vehicle or managing a large commercial fleet, this app provides a central platform to stay compliant with national tolling requirements.",
+      "The application simplifies the process by removing the need for physical tickets or paper records. It provides a transparent, secure way to manage your transit through Lithuania's toll road network using your smartphone, ensuring your vehicle data and payment history are always accessible."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Account Management",
+        "text": "Register personal or business accounts easily with options to store payment methods for secure transactions and balance refills."
+      },
+      {
+        "title": "Fleet Oversight",
+        "text": "Keep track of your entire collection of vehicles by recording details like license plates, emission classes, and axle counts to ensure correct toll billing."
+      },
+      {
+        "title": "Route Planning",
+        "text": "Use the built-in map to plan your journey across Lithuania, see an instant cost preview, and purchase passes directly within the app."
+      },
+      {
+        "title": "Trip Tracking",
+        "text": "Utilize GPS technology to pay only for the distance you travel on tolled roads by starting your trip tracking at the beginning of your journey."
+      },
+      {
+        "title": "Financial Documentation",
+        "text": "Access a full history of your travels and transactions, with the ability to download official receipts and invoices for your records."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "The interface is available in several languages, including Lithuanian, English, German, and Polish, to assist international travelers."
+      }
+    ],
+    "benefits": [
+      "Ensures full compliance with Lithuanian toll legislation.",
+      "Calculates costs precisely based on your vehicle specifications.",
+      "Eliminates the need for physical vignettes or paper tickets.",
+      "Supports both prepaid balances and postpaid invoicing.",
+      "Provides transparent records of all your road usage."
+    ],
+    "useCases": [
+      {
+        "title": "Commercial Transport",
+        "text": "Fleet managers can oversee multiple heavy-goods vehicles, assign them to drivers, and maintain digital compliance records."
+      },
+      {
+        "title": "Route Pre-booking",
+        "text": "Travelers planning a specific route can map their journey, buy a pass in advance, and have immediate digital proof of payment."
+      },
+      {
+        "title": "Flexible Pay-As-You-Go",
+        "text": "Drivers who prefer not to book specific routes can start trip tracking upon entering the toll network and pay automatically for their distance traveled."
+      }
+    ],
+    "pros": [
+      "No in-app purchases or hidden fees.",
+      "Completely free of advertisements.",
+      "Supports multiple languages for international use.",
+      "Provides accurate, automated cost calculations."
+    ],
+    "cons": [
+      "Requires Android 10 or higher to function.",
+      "Relies on continuous GPS tracking for the pay-as-you-go feature."
+    ],
+    "whatsNew": "This is the initial production version of the application.",
+    "faqs": [
+      {
+        "q": "Is the Via Toll app free to use?",
+        "a": "Yes, the app is free to download and use without any in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is an official application from Kapsch TrafficCom AG intended for legal toll management."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app does not contain any advertisements."
+      },
+      {
+        "q": "Can I use this on older Android versions?",
+        "a": "No, the app specifically requires Android 10 or newer."
+      },
+      {
+        "q": "Will this work on my Huawei device?",
+        "a": "If your Huawei device runs Android 10 or higher and supports Google Play Services, it should be compatible."
+      },
+      {
+        "q": "Can I manage multiple drivers with one account?",
+        "a": "Yes, the app allows for role management and driver assignment within your account profile."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.26.2",
+    "writtenAt": "2026-12-13T17:01:02.541Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:25.217Z"

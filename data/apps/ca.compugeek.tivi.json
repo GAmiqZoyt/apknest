@@ -51,9 +51,100 @@
     "checkedAt": "2026-12-09T12:56:49.688Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "TIVI Launcher APK for Android TV - Clean Customization",
+    "metaDescription": "Transform your living room screen with TIVI Launcher. A clean, ad-free, and highly customizable interface for your Android TV and Fire TV device.",
+    "intro": [
+      "TIVI Launcher is a personalization app designed to replace the standard home screen on Android TV and Fire TV devices. It provides a polished and user-friendly interface that lets you take control of how your apps and content are displayed, making it ideal for users who want a decluttered viewing experience.",
+      "Built using the native Android TV Leanback framework, this launcher offers a smooth and responsive experience. It stands out by removing the typical clutter and ads found on default interfaces, allowing you to prioritize the apps and services you use the most."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart Layout Control",
+        "text": "Organize your apps, TV inputs, and content channels in flexible grids or rows. You can adjust the density to show anywhere from three to seven apps per row."
+      },
+      {
+        "title": "Custom App Folders",
+        "text": "Keep your home screen tidy by grouping your favorite applications into custom folders that open in an easy-to-navigate overlay."
+      },
+      {
+        "title": "Visual Personalization",
+        "text": "Tweak the look of your TV with light, dark, and auto UI modes. You can even customize icon colors, use your own images, or apply third-party icon packs."
+      },
+      {
+        "title": "Integrated Weather and Feeds",
+        "text": "Stay informed with a built-in five-day weather forecast or monitor your home security by adding IP camera and live video streams directly to your home screen."
+      },
+      {
+        "title": "Dynamic Backgrounds",
+        "text": "Choose from a wide variety of background options, including Unsplash photography, local images, video wallpapers, or even live streaming playlists."
+      },
+      {
+        "title": "Security and Backup",
+        "text": "Lock your settings and apps with a PIN code to prevent unauthorized changes and easily save or restore your launcher preferences using local or network storage."
+      }
+    ],
+    "benefits": [
+      "Enjoy a cleaner, ad-free television home screen.",
+      "Easily find your most-used apps with intelligent sorting.",
+      "Match your home screen to your decor with flexible color themes.",
+      "Access HDMI and AV inputs quickly from one place.",
+      "Customize every layout detail to suit your preferences."
+    ],
+    "useCases": [
+      {
+        "title": "Simplify TV Navigation",
+        "text": "Create folders for streaming services like Netflix, Disney+, and YouTube to reduce screen clutter."
+      },
+      {
+        "title": "Home Security Monitoring",
+        "text": "Add live video feeds from your IP security cameras as cards on your home screen for quick, real-time checks."
+      },
+      {
+        "title": "Create a Personal Aesthetic",
+        "text": "Use your own photos or live video backgrounds to turn your idle TV into a dynamic piece of digital art."
+      }
+    ],
+    "pros": [
+      "Completely free of advertisements",
+      "High level of visual and layout customization",
+      "Supports live video wallpapers and streaming feeds",
+      "Helpful intelligent sorting for frequently used apps"
+    ],
+    "cons": [
+      "Some advanced features require a one-time purchase",
+      "Requires Android 7.0 or higher",
+      "Takes time to set up and configure all preferences"
+    ],
+    "whatsNew": "The 1.5 update introduces a progress indicator for backups, improved icon scaling in folders, and better label scrolling. It also includes fixes for navigation freezing and UI color inconsistencies.",
+    "faqs": [
+      {
+        "q": "Is TIVI Launcher free to use?",
+        "a": "Yes, you can use the core features for free. There is an optional one-time premium upgrade available if you wish to unlock additional advanced customization and security features."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "TIVI Launcher is a legitimate app developed by CompuGeek.ca and is designed to improve the functionality of your Android TV device without compromising its security."
+      },
+      {
+        "q": "Does this work on Android TV devices?",
+        "a": "Yes, the app is specifically built for the Android TV and Fire TV platform and uses the native Leanback framework for full compatibility."
+      },
+      {
+        "q": "Can I hide the apps I don't use?",
+        "a": "Yes, you can customize your rows and folders to hide or rearrange any apps you prefer not to see on your primary home screen."
+      },
+      {
+        "q": "Does this app include ads?",
+        "a": "No, TIVI Launcher does not include any advertisements or tracking, ensuring your experience remains clutter-free."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-13T16:54:18.322Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:41:30.256Z"
+  "fetchedAt": "2026-12-13T14:32:19.361Z"
 }

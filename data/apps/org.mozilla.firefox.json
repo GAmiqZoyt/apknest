@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/GWrwiqlSARJonztl8dmhXA45PEZ7_1J5ALQdAeDLLCc-gQG4b-S86paFzvAdTqqh6HkVv_kMwCjBCp7_fDOt"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 6625388,
+  "score": 4.7,
+  "ratings": 6629029,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "161.0.1",
+  "version": "162.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 21, 2010",
   "updated": "2026-12-04",
-  "recentChanges": "New\n• Firefox is now on Google Play for cars with Google built-in. Browse while parked; your browsing history is never shared with the car maker.\n• Home screen search widgets with image, private and voice search.\n• Clearer prompts for extension updates needing new permissions.\n\nFixed\n• Landscape pages no longer shrink when printed or saved to PDF.\n• Faster backdrop-filter rendering on some devices.\n• Security fixes.\n\nChanged\n• Unlimited homepage shortcuts, with room for your most-visited sites.",
+  "recentChanges": "-Firefox now includes stronger protection against fingerprinting in Standard Enhanced Tracking Protection.\n-Fixed an issue where Firefox was not switching between light and dark theme to match the device if the setting changed while Firefox was still open.\n-Fixed long-pressing an image inside a link not showing the image&#39;s description.\n-Links can now be saved straight into a tab group without opening them first. Long-press any link, choose Open in tab group, and pick a group or create a new one.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=en&gl=us",
   "privacyPolicy": "https://www.mozilla.org/privacy/firefox/",
   "versionHistory": [
+    {
+      "version": "162.0",
+      "date": "2026-12-04",
+      "changes": "-Firefox now includes stronger protection against fingerprinting in Standard Enhanced Tracking Protection.\n-Fixed an issue where Firefox was not switching between light and dark theme to match the device if the setting changed while Firefox was still open.\n-Fixed long-pressing an image inside a link not showing the image&#39;s description.\n-Links can now be saved straight into a tab group without opening them first. Long-press any link, choose Open in tab group, and pick a group or create a new one."
+    },
     {
       "version": "161.0.1",
       "date": "2026-12-04",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:40:29.793Z"
+  "fetchedAt": "2026-12-13T14:46:40.522Z"
 }

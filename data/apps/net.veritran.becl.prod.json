@@ -22,10 +22,10 @@
   ],
   "video": "https://www.youtube.com/embed/kitqXgBTRGs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.6,
-  "ratings": 838228,
+  "ratings": 838266,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.16.0.52289",
+  "version": "7.20.1.52926",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=net.veritran.becl.prod&hl=en&gl=us",
   "privacyPolicy": "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/politica-de-privacidad-y-uso---bancoestado.html",
   "versionHistory": [
+    {
+      "version": "7.20.1.52926",
+      "date": "2026-12-01",
+      "changes": "Mejoras de seguridad y compatibilidad con nuevos dispositivos."
+    },
     {
       "version": "7.16.0.52289",
       "date": "2026-12-01",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T16:00:19.624Z"
+  "fetchedAt": "2026-12-13T14:44:42.673Z"
 }

@@ -48,8 +48,94 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "MyGovID APK: Verify Irish Government Services Identity",
+    "metaDescription": "Download the official MyGovID app to verify your identity, access Irish public services, and request your Public Services Card securely.",
+    "intro": [
+      "MyGovID is the official digital identity application developed by the Government of Ireland. It is designed for individuals aged 16 and over who wish to verify their identity online to access a broad range of public services.",
+      "This tool simplifies the process of obtaining a Public Services Card by guiding users through a secure verification journey. It replaces manual processes with a digital verification flow that confirms your identity using your passport and personal documentation."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Document Verification",
+        "text": "Securely scan your Irish passport and take a matching selfie to confirm your identity."
+      },
+      {
+        "title": "Address Confirmation",
+        "text": "Submit official proof of your address on the island of Ireland, such as a recent utility bill or insurance document."
+      },
+      {
+        "title": "Multi-Factor Security",
+        "text": "Protect your account with security questions and mobile phone verification codes for every login."
+      },
+      {
+        "title": "Public Services Access",
+        "text": "Once verified, the app grants you access to various online government services throughout Ireland."
+      },
+      {
+        "title": "Card Issuance",
+        "text": "Successful identity verification enables the process for receiving your Public Services Card via post."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need for some in-person visits to government offices.",
+      "Provides a secure way to manage your official digital identity.",
+      "Ensures your privacy by not storing personal data on your device.",
+      "Streamlines access to multiple government service portals."
+    ],
+    "useCases": [
+      {
+        "title": "Public Services Card Application",
+        "text": "Use the app to verify your details and initiate the arrival of your card by mail."
+      },
+      {
+        "title": "Online Service Portal Access",
+        "text": "Verify your identity to log in and use various digital government portals."
+      },
+      {
+        "title": "Document Verification",
+        "text": "Quickly provide proof of identity and residency for official government records."
+      }
+    ],
+    "pros": [
+      "Official government-developed tool",
+      "High security standards with multi-factor authentication",
+      "No ads or in-app purchases",
+      "Data privacy focus as info is not stored on the phone"
+    ],
+    "cons": [
+      "Requires a valid Irish passport for verification",
+      "Only available for users aged 16 and older",
+      "Review process can take up to 10 working days"
+    ],
+    "whatsNew": "The latest update resolves previous network errors and updates file sharing permissions to comply with modern store requirements.",
+    "faqs": [
+      {
+        "q": "Is MyGovID free to use?",
+        "a": "Yes, this app is free to download and use for all Irish residents."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it is the official app for the Government of Ireland and features secure data handling practices."
+      },
+      {
+        "q": "What happens if my application is rejected?",
+        "a": "If your application is not successful, you will need to visit your local Intreo Centre to complete the process."
+      },
+      {
+        "q": "Does the app store my personal information?",
+        "a": "No, your personal information is not stored on your mobile phone or within the application once your request is submitted."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires a device running Android 10 or higher."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.7.5",
+    "writtenAt": "2026-12-13T16:19:59.987Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:39:50.334Z"

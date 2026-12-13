@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/bUka2aookZVC5t9dmBg2X5xVnsxRoX8Bh8UTS7lyIdAC_992gfJwiE_hjmlwcVaeicOzAhJRgwaN9rjU1tw5aHA"
   ],
   "video": "",
-  "score": 3,
-  "ratings": 52,
+  "score": 2.6,
+  "ratings": 58,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "1.1.0",
@@ -46,11 +46,108 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/phone-locator/com.phonetracker.trackphlocator",
+    "checkedAt": "2026-12-13T14:43:15.429Z"
+  },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Download Phone Locator APK Free",
+    "metaDescription": "Get the original Phone Locator APK. Share live locations and routes with trusted family and friends securely.",
+    "intro": [
+      "Phone Locator is a helpful Maps and Navigation application developed by Jerome Easy Tools for Android users. Designed to make everyday meetups easier, it helps people share live locations and routes with friends and family members they trust.",
+      "The application stands out by focusing on mutual consent and transparency, requiring both users to accept a connection before any location sharing begins. It brings real-time tracking, route history, and nearby searches together into a single user-friendly utility."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Location Code Connection",
+        "text": "Generate a unique code and share it with friends or family to establish a connection once both parties accept."
+      },
+      {
+        "title": "Real-Time Map View",
+        "text": "Check the live locations of connected contacts who have enabled sharing to see where everyone is at any moment."
+      },
+      {
+        "title": "Route History",
+        "text": "Review recent movement history and the routes taken by your contacts, provided you have their authorization."
+      },
+      {
+        "title": "Nearby Place Search",
+        "text": "Explore your surroundings by searching for nearby hotels, grocery stores, hospitals, schools, and public restrooms."
+      },
+      {
+        "title": "Phone Number Region Lookup",
+        "text": "Enter a phone number to discover the approximate registration region associated with it."
+      },
+      {
+        "title": "Privacy Control",
+        "text": "Stop sharing your location, remove contacts, or manage optional notifications whenever you want."
+      }
+    ],
+    "benefits": [
+      "Stay informed about when friends or family reach their destinations.",
+      "Easily coordinate meetups in busy neighborhoods.",
+      "Maintain complete control over your shared location data.",
+      "Find essential facilities and services around you quickly."
+    ],
+    "useCases": [
+      {
+        "title": "Meeting Up in Crowded Places",
+        "text": "Keep track of family members in busy neighborhoods to ensure everyone finds each other without hassle."
+      },
+      {
+        "title": "Checking Travel Progress",
+        "text": "Verify if a friend or family member has safely reached their destination using live maps."
+      },
+      {
+        "title": "Locating Nearby Amenities",
+        "text": "Search for grocery stores, hospitals, or hotels when you are in an unfamiliar area."
+      }
+    ],
+    "pros": [
+      "Requires explicit mutual consent for all location sharing",
+      "Includes helpful nearby search and region lookup tools",
+      "Allows users to easily remove contacts or stop sharing at any time",
+      "Completely free to download and use"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires both users to actively accept connection codes",
+      "Lower overall user rating of 2.6 out of 5 stars"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Phone Locator free to download and use?",
+        "a": "Yes, the app is listed under free apps and does not contain in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "The app is designed with transparency and mutual consent, ensuring that secret tracking is not supported and you can stop sharing at any time."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "Can I track someone without their approval?",
+        "a": "No, location sharing requires explicit consent and acceptance from both parties."
+      },
+      {
+        "q": "Does the phone number lookup show current locations?",
+        "a": "No, the phone number lookup only shows the approximate registration region associated with the number, not the device's current location."
+      },
+      {
+        "q": "Can I remove contacts once added?",
+        "a": "Yes, you can remove contacts or stop sharing your location whenever you choose."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-13T15:41:42.089Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-12T15:56:18.635Z"
+  "fetchedAt": "2026-12-13T14:43:14.876Z"
 }

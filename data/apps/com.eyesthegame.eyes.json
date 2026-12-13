@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/-ltP5gATpY8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 893537,
+  "ratings": 893510,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "8.4.8",
+  "version": "8.4.14",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 14, 2013",
-  "updated": "2026-11-25",
-  "recentChanges": "Improved Your Own Monster menu\nFixed Good Boy ignoring meat that lands upside down\nFixed cases where the selected difficulty did not match the difficulty used in-game.\nFixed fog and lighting failing to return to normal after potion effects ended.\nImproved Khmer text rendering and updated translations.\nImproved chat reliability on slower connections and achievement and leaderboard syncing after returning to the game.\nFixed the mouse cursor appearing during death sequences.",
+  "updated": "2026-12-11",
+  "recentChanges": "In the Mansion, you can push doors open a little to peek through. Sometimes a handle moves on its own.\nThe Mansion clock now shows your local time and chimes on the hour.\nThe gramophones in the Mansion and Hospital play their full recordings again.\nSomething happens when lightning flashes in the Mansion’s upstairs hallway\nSome of the Mansion’s original rattling sounds are back, including the old computer on the office desk.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.eyesthegame.eyes&hl=en&gl=us",
   "privacyPolicy": "https://eyesthehorrorgame.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "8.4.14",
+      "date": "2026-12-11",
+      "changes": "In the Mansion, you can push doors open a little to peek through. Sometimes a handle moves on its own.\nThe Mansion clock now shows your local time and chimes on the hour.\nThe gramophones in the Mansion and Hospital play their full recordings again.\nSomething happens when lightning flashes in the Mansion’s upstairs hallway\nSome of the Mansion’s original rattling sounds are back, including the old computer on the office desk."
+    },
     {
       "version": "8.4.8",
       "date": "2026-11-25",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:43:42.482Z"
+  "fetchedAt": "2026-12-13T14:44:27.205Z"
 }

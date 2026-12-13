@@ -1,0 +1,146 @@
+{
+  "appId": "nextapp.fx",
+  "slug": "fx-file-explorer",
+  "title": "FX File Explorer",
+  "summary": "No ads. No annoyances. No tracking. Manage your files. Retain your privacy.",
+  "description": "FX File Explorer features a Material Design UI and new ways to transfer your files between devices and computers:\n\n* SMBv2 support.\n* New \"FX Connect\" transfers files from phone-to-phone with Wi-Fi Direct.  Supports NFC to connect two phones by physically touching their backs together. (requires FX+)\n* New \"Web Access\" enables transfer and management of files and media from your computer's web browser.  You can drag-and-drop entire folders to your phone from your computer, or stream your phone's music playlists to your computer over Wi-Fi. (requires FX+)\n\nFX is a file explorer built to make working with files and media on your phone or tablet as easy as it is on your computer:\n\n* Productivity-oriented \"Home Screen\": Directly access your important folders, media, and cloud storage\n* Multiple window support, with dual-view mode to see two windows at once\n* \"Usage View\" mode shows the total size and content makeup of every folder, as you browse and manage files\n* Support for most file archive formats\n\nFX protects your privacy:\n\n* No advertisements\n* No tracking of user activity: FX does not ever \"phone home\"\n* Built by NextApp, Inc., a US corporation founded in 2002; all proprietary code was developed in-house\n\nThe optional FX+ Add-On module enables more functionality:\n\n* Access networked computers, including FTP, SSH FTP, WebDAV, and Windows Networking (SMB1 and SMB2)\n* Connect to cloud storage including Google Drive, Dropbox, SugarSync, Box, SkyDrive, and OwnCloud\n* Manage installed applications, with support for browsing applications based on their required permissions\n* Create and explore inside AES-256/AES-128 encrypted zip files\n* Browse audio content by artist/album/playlist; manage and organize playlists\n* Directly browse photo and video folders\n* Encrypted password keyring (use one password to access network and cloud locations)\n\nFX includes a number of built-in editing/viewing applets:\n\n* Text Editor (with undo/redo history, cut/paste, search, and pinch-to-zoom)\n* Binary (Hex) Viewer\n* Image Viewer\n* Media Player and pop-up Audio Player\n* Zip, Tar, GZip, Bzip2, 7zip archive creators and extractors\n* RAR file extractor\n* Shell Script Executor\n\nAndroid 8 / 9 Location Permission Notice\n\n* NOTE: Android 8.0+ unfortunately required us to add the \"approximate location\" permission, as it's now required for apps that support Wi-Fi direct (because Wi-Fi direct leaks this information).  FX does not ever actually query your location, and this permission will only ever be asked for on Android 8.0 and later when using FX Connect.  This requirement previously applied only to Android 9.0, but because FX now specifies full support for the latest Android API, Android 8.0 also requires this permission.",
+  "developer": "NextApp, Inc.",
+  "developerWebsite": "http://android.nextapp.com",
+  "genre": "Business",
+  "genreId": "BUSINESS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/W7jtBpt48s9vRY38gN_fNiOC_cuD_r83ITwvzviq_dqoGnac9GYhTwJpNBnqRRNI5fxUS9AthppfMxwMQfwm2A",
+  "headerImage": "https://play-lh.googleusercontent.com/pvBPYoiXZaKMG-PaWPZ5r2_SKuZmXvDs9QnoWtqP6nFSfP9NpOB8HnV0QLKsFpAw1FHpAc0nz6igdHqcjSAJPA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/JVjB40niKBazi7HD7wdb23IxUd7-n4-so2B5SrS0Mlp-txpP3Z3AucMDQz1H-bU8mTNMx42upxRDc2aLu9mLkQ",
+    "https://play-lh.googleusercontent.com/HF3M3L1SOLHHJZ9YvaT1mUA7kAI7T_Wys9WJUO_Xt_XRmnfCNSp-0ypGC87LZZTXyndkTyhYzemfJ0l3L3pl-A",
+    "https://play-lh.googleusercontent.com/ebdfHzxVt2kmQD71eRtecFt7cYOJEIEdrkLp5TBmjZSGmBUyVvZdyZ7MtwORUkI4jFDi7tdAM6j1w7vDMuv5",
+    "https://play-lh.googleusercontent.com/PfcQg815x-NsZbWChlY6r_sBPswsPmE78cGDRSKJgITFHkXTH6la5NDcZUsb_ZyWB6XjBqdRYal6DBCE3Thb",
+    "https://play-lh.googleusercontent.com/nUcFJOAhXGV2nRTn9TeL7NG_HzcmDcJaJnZJtGsdHnDHthlotIHEN6--rXFeCztQ4tQV1moUSVTS_Wgk8D8G3A",
+    "https://play-lh.googleusercontent.com/RHZ2pvVN4BU58PcODmdHlPhoIb2-0-FsNge80PB5h0rty4Qx8ZythxW_-irBhloxgqyzDV8kdp-r5D_d2iZ9ULA",
+    "https://play-lh.googleusercontent.com/QT64SbK6vGW6EhbkU8eTTRQtwisQP8H8R_lBRUhlDHsue_tac2hjYnHObegxtaSU0Nc26fwRsinsBoSyATn1",
+    "https://play-lh.googleusercontent.com/C2wGcL3ys7vypDy0KrsqNk89Xhfz5F2Xf-QDQRcgYYKQJOQQNu1fx8tmI0xHkE3bOsABuejCc3sjVUs1xDXjraU"
+  ],
+  "video": "",
+  "score": 3.8,
+  "ratings": 77545,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "9.0.1.2",
+  "androidVersion": "5.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Aug 17, 2011",
+  "updated": "2023-04-09",
+  "recentChanges": "FX 9.0\nMajor UI Updates\nImproved Android 11/12 Support, e.g. &quot;Manage All Files&quot; permission usage\nSSH Curve25519 support\nSMB3 support\nDropbox API fixes\nNow requires Android 5.0+.\nTranslucent themes have been removed temporarily, but may return at some point.  \nAndroid 13 support, removed ridiculous previously required location permission for Android 13+ Wifi Direct!",
+  "playUrl": "https://play.google.com/store/apps/details?id=nextapp.fx&hl=en&gl=us",
+  "privacyPolicy": "http://www.nextapp.com/fx/privacy.html",
+  "versionHistory": [
+    {
+      "version": "9.0.1.2",
+      "date": "2023-04-09",
+      "changes": "FX 9.0\nMajor UI Updates\nImproved Android 11/12 Support, e.g. &quot;Manage All Files&quot; permission usage\nSSH Curve25519 support\nSMB3 support\nDropbox API fixes\nNow requires Android 5.0+.\nTranslucent themes have been removed temporarily, but may return at some point.  \nAndroid 13 support, removed ridiculous previously required location permission for Android 13+ Wifi Direct!"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download FX File Explorer APK",
+    "metaDescription": "Get the original FX File Explorer APK to easily manage your phone or tablet files, protect your privacy, and enjoy an ad-free experience.",
+    "intro": [
+      "FX File Explorer, developed by NextApp, Inc., is a business and productivity tool designed to help you easily manage files and media on your Android phone or tablet just like you would on a computer. It is built for anyone who wants a clean and straightforward way to handle documents, photos, and music without any distractions.",
+      "What sets this app apart is its strong commitment to user privacy, offering a completely ad-free experience with no tracking or activity monitoring. With over 10 million installs and a solid rating of 3.8 from more than 77,000 ratings, it provides a reliable workspace complete with a productivity-oriented home screen and multiple window support."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Productivity Home Screen",
+        "text": "Directly access your most important folders, media files, and cloud storage right from the main screen."
+      },
+      {
+        "title": "Dual-View Mode",
+        "text": "Use multiple window support to view and work with two different folders at the same time."
+      },
+      {
+        "title": "Usage View",
+        "text": "Easily check the total size and content makeup of every folder as you browse and manage your storage."
+      },
+      {
+        "title": "Built-in Viewers and Editors",
+        "text": "Open and edit files using the included text editor, binary viewer, image viewer, media player, and archive extractors."
+      },
+      {
+        "title": "Privacy Protection",
+        "text": "Enjoy your file management tasks with zero advertisements and no user activity tracking."
+      }
+    ],
+    "benefits": [
+      "Keep your personal data private with no user tracking or activity monitoring.",
+      "Work without annoying pop-up ads or interruptions.",
+      "Manage large archives by creating and extracting common compressed file formats.",
+      "View the exact storage size and contents of every folder at a glance.",
+      "Easily open text, image, and media files directly inside the app."
+    ],
+    "useCases": [
+      {
+        "title": "Organizing Device Storage",
+        "text": "Browse through internal storage and memory cards to sort, move, and organize documents, photos, and downloads."
+      },
+      {
+        "title": "Managing Compressed Files",
+        "text": "Extract downloaded zip, tar, or 7zip archives or create new ones to share multiple documents at once."
+      },
+      {
+        "title": "Viewing Media and Documents",
+        "text": "Quickly check photos, play audio files, or edit text documents using the built-in view and edit tools."
+      }
+    ],
+    "pros": [
+      "Completely free of advertisements",
+      "Does not track user activity or phone home",
+      "Dual-window mode for easy multitasking",
+      "Built-in text editor and media viewers"
+    ],
+    "cons": [
+      "Some advanced networking and cloud features require an in-app purchase",
+      "Requires Android 5.0 or newer"
+    ],
+    "whatsNew": "Version 9.0 brings major user interface updates, improved support for Android 11, 12, and 13, SMB3 support, and SSH Curve25519 support.",
+    "faqs": [
+      {
+        "q": "Is FX File Explorer free to download?",
+        "a": "Yes, it is available as a free app on ApkNest, with optional in-app purchases for additional features."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, you are downloading the original, unmodified application file to ensure safety and security."
+      },
+      {
+        "q": "Does FX File Explorer contain ads?",
+        "a": "No, the app contains zero advertisements."
+      },
+      {
+        "q": "Does the app track my activity?",
+        "a": "No, NextApp does not track user activity and the app never phones home."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The current version requires Android 5.0 or higher to run properly."
+      },
+      {
+        "q": "Can I manage cloud storage with this app?",
+        "a": "Yes, optional in-app modules allow you to connect to popular cloud storage services and network locations."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "9.0.1.2",
+    "writtenAt": "2026-12-13T15:02:55.546Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-13",
+  "fetchedAt": "2026-12-13T14:46:17.578Z"
+}

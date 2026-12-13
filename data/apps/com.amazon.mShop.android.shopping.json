@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/0cXihLp1aIQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 4805425,
+  "ratings": 4808938,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "32.20.2.100",
+  "version": "32.21.0.100",
   "androidVersion": "12",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en&gl=us",
   "privacyPolicy": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
   "versionHistory": [
+    {
+      "version": "32.21.0.100",
+      "date": "2026-12-05",
+      "changes": "Access popular pages quickly with our new shortcuts. Tap and hold the Amazon app icon to access your Orders, Daily Deals, Shopping Cart, and Search.\nEnjoy our latest update where we have fixed some bugs and improved our app to provide you a seamless shopping experience"
+    },
     {
       "version": "32.20.2.100",
       "date": "2026-10-27",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:31:20.766Z"
+  "fetchedAt": "2026-12-13T14:38:18.541Z"
 }

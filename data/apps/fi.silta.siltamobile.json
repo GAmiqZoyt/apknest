@@ -44,8 +44,95 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Simo - Silta Mobiili APK - Download Latest Version",
+    "metaDescription": "Access your payroll data securely on your phone with the official Simo - Silta Mobiili app. View pay slips, tax details, and vacation status easily.",
+    "intro": [
+      "Simo - Silta Mobiili is a business tool designed to give employees direct access to their payroll information. If your employer uses Silta payroll services, this app provides a convenient way to stay updated on your salary and tax details directly from your Android device.",
+      "This updated application serves as a modern replacement for the previous version of the software. It offers a secure and simplified user experience, ensuring that your important work-related documents and financial statuses are always available at your fingertips."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Salary Overview",
+        "text": "Keep track of your pay information and salary details whenever you need to see them."
+      },
+      {
+        "title": "Tax Information",
+        "text": "Monitor your tax rate and receive helpful notifications when you are close to hitting your tax card income limit."
+      },
+      {
+        "title": "Vacation Tracking",
+        "text": "Easily view your remaining vacation days to help you plan your time off."
+      },
+      {
+        "title": "PDF Pay Slips",
+        "text": "Access your official pay slips in a digital format that can be viewed as PDFs."
+      },
+      {
+        "title": "Secure Login",
+        "text": "Use your online banking credentials or mobile ID for the initial setup, followed by convenient PIN or fingerprint access."
+      }
+    ],
+    "benefits": [
+      "View your payroll documents anytime and anywhere.",
+      "Receive automatic alerts regarding your tax income limits.",
+      "Quick access with biometric fingerprint authentication.",
+      "Reliable and official salary data provided by your employer.",
+      "Easy digital access to past and present pay slips."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Pay Slips",
+        "text": "Quickly review your latest pay slip as a PDF after a deposit is made."
+      },
+      {
+        "title": "Planning Vacations",
+        "text": "Check your remaining holiday allowance before scheduling a trip or time off."
+      },
+      {
+        "title": "Managing Taxes",
+        "text": "Stay informed about your tax rate and receive notifications so you do not exceed your income limit."
+      }
+    ],
+    "pros": [
+      "Clean and professional user interface.",
+      "Strong security with banking-level authentication.",
+      "No ads or in-app purchases.",
+      "Helpful notifications for tax limits."
+    ],
+    "cons": [
+      "Requires an employer with an active agreement with Silta.",
+      "Limited functionality if your company does not use the specific payroll service.",
+      "Requires Android 10 or higher."
+    ],
+    "whatsNew": "This updated app replaces the old Simo application, providing a fresh home for all your current payroll and salary information.",
+    "faqs": [
+      {
+        "q": "Is the Simo app free to use?",
+        "a": "Yes, the application is completely free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is an official tool from Silta Oy that provides secure access to your personal work data."
+      },
+      {
+        "q": "Why can I not see my information?",
+        "a": "The app only displays data if your employer has an active payroll agreement with Silta."
+      },
+      {
+        "q": "Can I use my fingerprint to sign in?",
+        "a": "Yes, after the initial setup using your banking credentials, you can enable fingerprint authentication for faster access."
+      },
+      {
+        "q": "Does this work on all Android devices?",
+        "a": "The app requires Android 10 or newer to function correctly."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "5.0.1",
+    "writtenAt": "2026-12-13T16:59:56.054Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
   "fetchedAt": "2026-12-10T15:47:22.676Z"

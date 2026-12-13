@@ -48,8 +48,99 @@
   "similarIds": [],
   "mirrorLinks": {},
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "GDGS Ma3ak APK Download - Official Lebanon Security App",
+    "metaDescription": "Download the official GDGS Ma3ak app to manage Lebanon General Security services directly from your phone. Secure, easy, and efficient document handling.",
+    "intro": [
+      "Ma3ak is the official mobile application developed by the General Directorate of General Security in Lebanon. It is designed to help residents and citizens access various security-related services without needing to visit an office in person.",
+      "This tool simplifies the process of handling government documentation by offering a digital platform for submissions, renewals, and status tracking. It prioritizes user security and convenience, ensuring that official administrative tasks can be completed through a smartphone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Identity Verification",
+        "text": "Verify your identity once using facial recognition and e-passport chip scanning to access government services seamlessly."
+      },
+      {
+        "title": "Service Management",
+        "text": "Submit applications for visas, residence permits, and passport renewals directly within the application."
+      },
+      {
+        "title": "Document Wallet",
+        "text": "Store and organize your important verified identity documents in one encrypted digital location."
+      },
+      {
+        "title": "Real-Time Tracking",
+        "text": "Receive instant notifications regarding the status of your applications and get alerts when further action is needed."
+      },
+      {
+        "title": "Office Locator",
+        "text": "Find the nearest General Security office, view operating hours, and get directions instantly."
+      },
+      {
+        "title": "In-App Support",
+        "text": "Access a dedicated support center for frequently asked questions or to open a direct support inquiry."
+      }
+    ],
+    "benefits": [
+      "Eliminates the need to wait in long queues at government offices.",
+      "Enables secure online payments for various services.",
+      "Protects sensitive data using robust encryption and biometric authentication.",
+      "Offers a dual-language interface in both English and Arabic.",
+      "Allows multiple users to register on a single device."
+    ],
+    "useCases": [
+      {
+        "title": "Renewing Documents",
+        "text": "Use the app to easily apply for passport or residency permit renewals from the comfort of your home."
+      },
+      {
+        "title": "Tracking Applications",
+        "text": "Monitor the progress of multiple active requests to stay updated on your official administrative tasks."
+      },
+      {
+        "title": "Finding Local Offices",
+        "text": "Locate a nearby General Security branch when you need in-person assistance for specific government services."
+      }
+    ],
+    "pros": [
+      "Official government-backed application",
+      "No ads or in-app purchases",
+      "Advanced security features like biometric locks",
+      "Supports multiple accounts on one phone"
+    ],
+    "cons": [
+      "Requires a phone capable of reading e-passport chips",
+      "Needs an active internet connection to function",
+      "Version requires Android 8.0 or higher"
+    ],
+    "whatsNew": "The latest version now supports multiple user accounts on one device, adds the ability to manage active sessions, includes app announcements, and improves passport chip reading and layout for foldables.",
+    "faqs": [
+      {
+        "q": "Is the Ma3ak app free to use?",
+        "a": "Yes, the app is free to download and does not contain any ads or in-app purchases."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is the official application from the General Directorate of General Security and uses encryption and biometric protection to keep your data secure."
+      },
+      {
+        "q": "Can I use this on any phone?",
+        "a": "The app requires Android 8.0 or higher, and certain features like passport chip reading require a compatible device."
+      },
+      {
+        "q": "Does this work on tablets?",
+        "a": "Yes, the app has been updated to include improved layout support for tablets and foldable devices."
+      },
+      {
+        "q": "Can I manage multiple people on one phone?",
+        "a": "Yes, the current version allows multiple users to register and use their accounts on the same phone."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-13T16:50:36.428Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
   "fetchedAt": "2026-12-10T15:42:10.689Z"

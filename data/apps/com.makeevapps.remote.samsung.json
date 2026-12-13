@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 578,
+  "ratings": 580,
   "installs": "50,000+",
   "minInstalls": 50000,
   "version": "1.4.1",
@@ -48,9 +48,100 @@
     "checkedAt": "2026-12-10T15:31:16.900Z"
   },
   "region": "",
-  "content": null,
-  "contentStale": true,
+  "content": {
+    "seoTitle": "Remote for Samsung TV APK Download",
+    "metaDescription": "Turn your phone into a remote for your Samsung Smart TV. Easy setup via Wi-Fi to control volume, launch apps, and use your phone keyboard.",
+    "intro": [
+      "Remote for Samsung TV by MakeevApps s.r.o. is a handy utility that turns your Android device into a remote control for your compatible television. It is designed for users who need a convenient way to manage their TV without relying on the physical remote.",
+      "This application simplifies your viewing experience by utilizing your home Wi-Fi network. It is a practical tool for anyone who has misplaced their original remote or simply wants the comfort of controlling their television directly from their mobile screen."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Essential Controls",
+        "text": "Easily manage your TV basics like volume adjustment, muting, channel switching, and input selection."
+      },
+      {
+        "title": "Navigation Interface",
+        "text": "Navigate menus smoothly using on-screen directional buttons, home, back, and dedicated playback controls."
+      },
+      {
+        "title": "Integrated Keyboard",
+        "text": "Speed up typing for searches and password entry by using your smartphone keyboard instead of the TV interface."
+      },
+      {
+        "title": "App Management",
+        "text": "Launch your favorite installed television applications instantly with a single tap."
+      },
+      {
+        "title": "Screen Mirroring",
+        "text": "Show your mobile content, such as photos or presentations, on your television display."
+      },
+      {
+        "title": "Multi-TV Support",
+        "text": "Seamlessly switch between multiple compatible televisions connected to the same network."
+      }
+    ],
+    "benefits": [
+      "Convenient replacement if your physical remote is lost.",
+      "Faster text entry for searching content.",
+      "Direct app launching for quick entertainment.",
+      "Works over your local Wi-Fi connection.",
+      "Ability to control multiple TV units from one phone."
+    ],
+    "useCases": [
+      {
+        "title": "Lost Remote",
+        "text": "Quickly regain full control of your television when your original remote is nowhere to be found."
+      },
+      {
+        "title": "Typing Searches",
+        "text": "Use your phone to type long movie titles or login credentials instantly."
+      },
+      {
+        "title": "Sharing Photos",
+        "text": "Use the mirroring feature to display your phone photos on the big screen during family gatherings."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive interface.",
+      "Convenient keyboard functionality.",
+      "Supports screen mirroring for photos.",
+      "Easy setup process over Wi-Fi."
+    ],
+    "cons": [
+      "Functionality depends on your specific TV model.",
+      "Requires initial connection approval on some televisions.",
+      "In-app purchases are present for certain features."
+    ],
+    "whatsNew": "The latest version adds improved compatibility for Samsung Smart TVs, faster text input capabilities, and quicker app launching.",
+    "faqs": [
+      {
+        "q": "Is the app free to use?",
+        "a": "Yes, you can download and use the app, though it includes in-app purchases."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "Yes, this is an original application that connects directly to your TV over Wi-Fi."
+      },
+      {
+        "q": "Does this work on all Samsung TVs?",
+        "a": "It is designed for compatible Samsung Smart TVs that support network remote-control functionality."
+      },
+      {
+        "q": "Do I need a special cable?",
+        "a": "No, both your phone and your television must be connected to the same Wi-Fi network."
+      },
+      {
+        "q": "Can I use this for non-Samsung TVs?",
+        "a": "This app is specifically designed for compatible Samsung Smart TVs."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.4.1",
+    "writtenAt": "2026-12-13T16:25:31.584Z"
+  },
+  "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:42:20.697Z"
+  "fetchedAt": "2026-12-13T14:33:10.390Z"
 }
