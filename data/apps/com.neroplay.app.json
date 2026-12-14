@@ -1,0 +1,148 @@
+{
+  "appId": "com.neroplay.app",
+  "slug": "neroplay-iptv-player",
+  "title": "NeroPlay - IPTV Player",
+  "summary": "Stream your own IPTV playlists with a fast, simple, all-in-one player.",
+  "description": "NeroPlay connects to your existing IPTV subscription and gives you a solid streaming interface on phone, tablet, and Android TV. Add your Xtream Codes login or an M3U / M3U8 URL and you're watching — Live TV, Movies, and Series in one app.\n\n⚠️ NeroPlay does not provide, sell, or bundle any channels, streams, or content. You connect your own IPTV credentials from a provider you already subscribe to. It's a media player.\n\n★ FEATURES\n\n- Xtream Codes & M3U — connect via Xtream API or any M3U / M3U8 link.\nLive TV, Movies & Series — your content organized into channels, VOD, and series with season/episode structure.\n- EPG / TV Guide — full program guide with now & next, a scrollable timeline, and per-day view.\n- Catch-up TV — replay past programs on channels that support it.\n- TMDB metadata — posters, plot summaries, cast, ratings, and trailers pulled automatically.\n- Chromecast — cast movies, and series directly to your TV.\n- Android TV — a 10-foot UI built for the remote, plus a separate phone and tablet layout.\n- Favorites & Continue Watching — pin channels and resume movies or episodes where you stopped.\n- Multiple playlists— separate playlists, favorites, and watch history per playlist.\n- Parental controls — PIN-lock adult categories.\n- Subtitles & audio tracks — switch languages and captions on the fly.\n- Picture-in-Picture — keep watching while using other apps.\n\n★ WHY NEROPLAY\nNo ads. Fast channel switching. Search works across Live TV, movies, and series at once. The layout is the same whether you're on your phone or a 65-inch screen — channels where you'd expect them, nothing buried.\n\n★ IMPORTANT\nNeroPlay is an independent IPTV/M3U player with no connection to any content provider. It ships with no channels or media. You're responsible for the playlists and services you connect — only use content you have a subscription or legal right to access.\n\nDownload NeroPlay for a smooth IPTV playlist experience.",
+  "developer": "SabyStudio",
+  "developerWebsite": "https://neroplay.app",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/_kd6CqNLiy8j_jiz6TTprAd5NrHlAmlehLn7rRXXjoB8Ypbhkq_Xe3vbXiDhGjRt75xNE-ZF79tJse6hAeG-7kI",
+  "headerImage": "https://play-lh.googleusercontent.com/8IYKifHA36wmNrjKndkz4oDQWUIGBBLNeCgmc_p9IHfPkpwVfcDpLZlE3fKI_nAf3jP83QOsWqVgVZvBVH9TIA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/xgIj6o3V2UviwkJea6zl3qxHS8fqEwXiKZYfNgMcyHBgcEZ11plPea0k0OY4BTjyrr1LaprPDHJW79ArKNv0gZo",
+    "https://play-lh.googleusercontent.com/RLRsK1hZ_eQOyFkUEJ0iTP_HlYoQP15ApgwOgNSNwNAz_2iq2xFID1K3vIEskJCkaAvv4uibi0T-NAQBuv5Wcw",
+    "https://play-lh.googleusercontent.com/gPNWJug88aSH4yocfS5B5IiypOVCAXBT3Bn-dKJCPyb5bJUZSCxEFQuUa55mp5w1gMMFkLxazpjoRbiGfBVK2g",
+    "https://play-lh.googleusercontent.com/rGvj1X39W8mtfyJBjaybsvY18xBbBNk7GP-YtWlCp5RoSkSOTFGWkBbhL79GnA6sam4v1txx7Vkue1_vFANF",
+    "https://play-lh.googleusercontent.com/T0D6IGudeMHi_GQeMQqiWCOjYKKFE_cCC2L-uta_GKnzYhZNbasgqLY02GxeGSXrxKtD_BuyH-E2CJ__Ct1iWqY",
+    "https://play-lh.googleusercontent.com/7HScW3Wx__YthJ5oyLhoXUk4IeV4ln8wtQ5AMZR693d8vdnwB0nJz-CjhIrYomAT7Ea0Nn4WrDDL0sbjOwo73Q",
+    "https://play-lh.googleusercontent.com/YNl1Q0jHSfqdkfuNIWUWckiaxRo16kOGCPIwsZfI8jzAfHvU2J2sc1rzBuPl3LgFRMUNdFAOFjSRQzVV2dB0PvI",
+    "https://play-lh.googleusercontent.com/Dlr82BebARPnJj0yclkruH4VxR6r2fjmwTl9zBHcWO_acOvPfYoN63R6enoI0mzr4t0W9KiAPM0Z7htbMirfeQ"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.6.9",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jun 16, 2026",
+  "updated": "2026-10-25",
+  "recentChanges": "• New tablet layout for movies and series\n• Redesigned Live TV guide, shown when opening a channel\n• Channel info bar with logo and current programme\n• Improved current programme detection\n• TV guide refresh options: 12h, 24h or 3 days\n• Faster guide loading after adding a playlist\n• Bug fixes and performance improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.neroplay.app&hl=en&gl=us",
+  "privacyPolicy": "https://neroplay.app/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.6.9",
+      "date": "2026-10-25",
+      "changes": "• New tablet layout for movies and series\n• Redesigned Live TV guide, shown when opening a channel\n• Channel info bar with logo and current programme\n• Improved current programme detection\n• TV guide refresh options: 12h, 24h or 3 days\n• Faster guide loading after adding a playlist\n• Bug fixes and performance improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/neroplay-iptv-player/com.neroplay.app",
+    "checkedAt": "2026-12-14T15:44:50.150Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "NeroPlay - IPTV Player APK | Stream Your Playlists Easily",
+    "metaDescription": "Download the NeroPlay IPTV player for Android. Organize and watch your own IPTV subscriptions, live TV, and movies with this clean, ad-free experience.",
+    "intro": [
+      "NeroPlay is a versatile video player designed for users who want a clean interface to manage their existing IPTV subscriptions. Whether you prefer using your smartphone, tablet, or a dedicated Android TV device, this app acts as a central hub for your personal streaming content.",
+      "The application stands out by offering a clutter-free experience that works seamlessly across different screen sizes. It prioritizes speed and usability, allowing you to access your live channels, movies, and TV series without encountering advertisements or complex navigation menus."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Connectivity",
+        "text": "Easily connect your streaming services by adding your Xtream Codes credentials or by using M3U and M3U8 playlist links."
+      },
+      {
+        "title": "Organized Media Library",
+        "text": "The app automatically categorizes your content into Live TV, Movies, and Series, keeping your episodes and seasons neatly structured."
+      },
+      {
+        "title": "Integrated TV Guide",
+        "text": "View a full program guide with timeline support, letting you see what is currently airing and what is coming up next."
+      },
+      {
+        "title": "Rich Metadata",
+        "text": "Enhance your viewing experience with automatic details like movie posters, cast information, plot summaries, and trailers."
+      },
+      {
+        "title": "Multi-Device Casting",
+        "text": "Use the Chromecast feature to effortlessly send your favorite movies and shows from your phone or tablet to your television."
+      },
+      {
+        "title": "Personalization Tools",
+        "text": "Manage your viewing habits with features like favorite lists, the ability to continue watching where you left off, and parental controls for restricted content."
+      }
+    ],
+    "benefits": [
+      "Enjoy a completely ad-free streaming environment.",
+      "Experience fast loading and quick channel switching.",
+      "Use the same intuitive layout on mobile devices and large television screens.",
+      "Switch audio tracks and subtitle files instantly while watching."
+    ],
+    "useCases": [
+      {
+        "title": "Home Entertainment Hub",
+        "text": "Use the app on your Android TV or Fire TV to organize all your IPTV channels into one remote-friendly interface."
+      },
+      {
+        "title": "On-the-Go Viewing",
+        "text": "Watch your series or movies on your tablet or phone, using Picture-in-Picture mode to multitask while you stream."
+      },
+      {
+        "title": "Catching Up",
+        "text": "Use the catch-up feature to replay programs you missed if your provider supports recorded or past broadcasts."
+      }
+    ],
+    "pros": [
+      "Clean, modern user interface",
+      "No advertisements or in-app purchases",
+      "Excellent support for Android TV remote controls",
+      "Automatic metadata fetching for a professional look"
+    ],
+    "cons": [
+      "Does not include any built-in channels or subscription services",
+      "Requires a stable internet connection for smooth high-definition playback"
+    ],
+    "whatsNew": "The latest update introduces a new tablet layout, a redesigned live TV guide, improved program detection, and more flexible guide refresh intervals.",
+    "faqs": [
+      {
+        "q": "Is NeroPlay free to use?",
+        "a": "Yes, the app is free and does not contain any ads or hidden in-app purchase requirements."
+      },
+      {
+        "q": "Is NeroPlay safe?",
+        "a": "NeroPlay is a standard media player application that does not modify your device or bundle malicious content."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it is specifically optimized for Android TV and Fire TV devices with a layout designed for remote control navigation."
+      },
+      {
+        "q": "Does this app provide me with TV channels?",
+        "a": "No, NeroPlay is strictly a media player. You must provide your own valid M3U link or Xtream Codes subscription from a third-party provider."
+      },
+      {
+        "q": "Can I use parental controls?",
+        "a": "Yes, the app includes a PIN-lock feature that allows you to secure specific categories, such as adult content."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.6.9",
+    "writtenAt": "2026-12-14T16:30:48.212Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-14",
+  "fetchedAt": "2026-12-14T15:44:49.798Z"
+}

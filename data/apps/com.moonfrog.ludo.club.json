@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/tjJfuyYTJRg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 2005407,
+  "ratings": 2005887,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.6.73",
+  "version": "2.6.74",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 6, 2017",
-  "updated": "2026-12-01",
+  "updated": "2026-12-11",
   "recentChanges": "To make our game better for you, we frequently update it. This update includes:\n&gt; General bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.moonfrog.ludo.club&hl=en&gl=us",
   "privacyPolicy": "https://moonfroglabs.com/privacy-policy-2/",
   "versionHistory": [
+    {
+      "version": "2.6.74",
+      "date": "2026-12-11",
+      "changes": "To make our game better for you, we frequently update it. This update includes:\n&gt; General bug fixes and performance improvements"
+    },
     {
       "version": "2.6.73",
       "date": "2026-12-01",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ludo-club-fun-dice-game/com.moonfrog.ludo.club",
+    "checkedAt": "2026-12-14T15:49:57.122Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Ludo Club - Fun Dice Game APK",
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:37:52.795Z"
+  "fetchedAt": "2026-12-14T15:49:56.820Z"
 }

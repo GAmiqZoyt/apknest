@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/N2JXR1h367sKk5amcmcl6td2x094ViUDX3BV3q5B8gIKj2mXaZbp0eD36EHZs78Gwsub3Hk3t3o5wtjY1WzU1Oc"
   ],
   "video": "",
-  "score": 4.3,
-  "ratings": 3105,
+  "score": 4.4,
+  "ratings": 3112,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.7.0",
+  "version": "5.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 14, 2020",
-  "updated": "2026-11-23",
-  "recentChanges": "- An automatic wallpaper-changing feature has been added.\n- Bug fixes and improvements.",
+  "updated": "2026-12-13",
+  "recentChanges": "• Now all wallpapers can become live wallpapers.\n• Effects for live wallpapers, light/dark theme support, and lock screen unlock support.\n• App has been redesigned; new interface.\n• Automatic wallpaper changing on a schedule.\n• Smart color-based search.\n• Other improvements and bug fixes.\n• Wallpaper will be added to cloud. You will receive notifications when new wallpapers are added.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pashapuma.pix.wallpapers&hl=en&gl=us",
   "privacyPolicy": "https://pashapuma.github.io/pixMaterial/pix_wallpapers/policy",
   "versionHistory": [
+    {
+      "version": "5.0",
+      "date": "2026-12-13",
+      "changes": "• Now all wallpapers can become live wallpapers.\n• Effects for live wallpapers, light/dark theme support, and lock screen unlock support.\n• App has been redesigned; new interface.\n• Automatic wallpaper changing on a schedule.\n• Smart color-based search.\n• Other improvements and bug fixes.\n• Wallpaper will be added to cloud. You will receive notifications when new wallpapers are added."
+    },
     {
       "version": "4.7.0",
       "date": "2026-11-23",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:59:31.112Z"
+  "fetchedAt": "2026-12-14T15:59:51.070Z"
 }

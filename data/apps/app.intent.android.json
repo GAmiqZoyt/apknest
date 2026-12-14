@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 2339,
+  "ratings": 2343,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.0.10",
+  "version": "1.0.0.11",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 21, 2025",
-  "updated": "2026-12-07",
-  "recentChanges": "- Image Translation Upgraded: Enjoy a smoother experience with an optimized workflow, multi-image logic, fresh new visuals, and fixes for quota and cache issues that caused submission failures.\n- Login Streamlined: Phone number login has been removed, and interface prompts for low quotas or selection limits are now clearer.\n- New Insights: Added appointment info display and usage stats to help you track service updates.\n- Bug Fixes: Resolved known V1 issues in login, calls, subtitle...",
+  "updated": "2026-12-10",
+  "recentChanges": "- Upgraded the subscription page with clearer pricing and a better visual experience.\n- Optimized the refresh mechanism and interface details when translation quota is low, ensuring timely updates.\n- Improved the account deletion process by adding a forced deletion option and clearer tips for phone-only users who cannot receive verification codes.",
   "playUrl": "https://play.google.com/store/apps/details?id=app.intent.android&hl=en&gl=us",
   "privacyPolicy": "https://intent.app/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.0.11",
+      "date": "2026-12-10",
+      "changes": "- Upgraded the subscription page with clearer pricing and a better visual experience.\n- Optimized the refresh mechanism and interface details when translation quota is low, ensuring timely updates.\n- Improved the account deletion process by adding a forced deletion option and clearer tips for phone-only users who cannot receive verification codes."
+    },
     {
       "version": "1.0.0.10",
       "date": "2026-12-07",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:57.264Z"
+  "fetchedAt": "2026-12-14T15:59:06.498Z"
 }

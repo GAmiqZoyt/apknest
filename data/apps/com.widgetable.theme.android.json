@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 591931,
+  "ratings": 593062,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "4.3.020",
+  "version": "4.3.031",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 14, 2022",
-  "updated": "2026-12-07",
-  "recentChanges": "Statuses just got more fun!\nSearch for the perfect status or use AI to create your own character status. Whatever you’re up to, find a fun way to express it. Bring your ideas to life!",
+  "updated": "2026-12-13",
+  "recentChanges": "Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.widgetable.theme.android&hl=en&gl=us",
   "privacyPolicy": "https://widgetable.net/privacy",
   "versionHistory": [
+    {
+      "version": "4.3.031",
+      "date": "2026-12-13",
+      "changes": "Bug fixes and performance improvements"
+    },
     {
       "version": "4.3.020",
       "date": "2026-12-07",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:14:01.917Z"
+  "fetchedAt": "2026-12-14T16:02:30.078Z"
 }

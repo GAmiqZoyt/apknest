@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/dbJCfelFa8Y?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 1673775,
+  "ratings": 1676561,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.78.2",
+  "version": "2.79.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 17, 2010",
-  "updated": "2026-12-04",
-  "recentChanges": "We are constantly working on improving the App for you. This version contains smaller bug fixes and improvements.",
+  "updated": "2026-12-10",
+  "recentChanges": "You can now give your locations their own name and icon, right in your location list. The app now also uses the full screen, even on devices with rounded corners. Plus bug fixes and better stability.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.wetter.androidclient&hl=en&gl=us",
   "privacyPolicy": "https://www.wetter.com/internal/news/datenschutzhinweise_aid_614ae65187629322ad0dd008.html?webid=lrekP5cHl",
   "versionHistory": [
+    {
+      "version": "2.79.3",
+      "date": "2026-12-10",
+      "changes": "You can now give your locations their own name and icon, right in your location list. The app now also uses the full screen, even on devices with rounded corners. Plus bug fixes and better stability."
+    },
     {
       "version": "2.78.2",
       "date": "2026-12-04",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:48.451Z"
+  "fetchedAt": "2026-12-14T15:58:54.190Z"
 }

@@ -2,8 +2,8 @@
   "appId": "gr.da.opeka.ebys",
   "slug": "app-ebys",
   "title": "ΕΒΥΣ",
-  "summary": "EVYS Digital Card",
-  "description": "The application of the Food Assistance and Material Deprivation Program (EVYS) of OPEKA.\n\nFor beneficiaries\n• Your household's digital card, with barcode for the store's cash register\n• Available balance and history of credits and purchases\n• Single-use codes to confirm each purchase, available even without an internet connection\n• Digital receipt for each purchase, with the items and amounts\n• Map with nearby Partner Stores\n• Your household members and Program announcements\n\nFor Partner Providers (stores)\n• Cash register for purchases with the EVYS card: barcode scan, cart and confirmation with a single-use code\n• Transactions, stores and product catalog\n• Daily settlements and payment status\n\nConnection\nBeneficiaries and providers are connected with TAXISnet codes. Employees are linked to the account provided to them by their employer.\n\nImportant\nThe EBYS card is a government benefit in kind and is used only for purchases at Partner Stores. The application does not make payments or money transfers.\n\nPrivacy Policy: https://app.ebys.gr/privacy.html\nProgram Information: https://ebys.gr",
+  "summary": "EVYS Voucher: balance, purchases with a single-use code, nearby stores",
+  "description": "The application of the Food Assistance and Material Deprivation Program (EVYS) of OPEKA.\n\nFor beneficiaries\n• Your household voucher, with barcode for the store cashier\n• Available balance and history of credits and purchases\n• Single-use codes to confirm each purchase, available even without an internet connection\n• Digital receipt for each purchase, with the items and amounts\n• Map with nearby Partner Stores\n• Your household members and Program announcements\n\nFor Partner Providers (stores)\n• Cashier for purchases with the EVYS voucher: barcode scan, cart and confirmation with a single-use code\n• Transactions, stores and product catalog\n• Daily settlements and payment status\n\nConnection\nBeneficiaries and providers are connected with TAXISnet codes. Employees are linked to the account provided to them by their employer.\n\nImportant\nThe EBYS voucher is a government benefit in kind and is used only for purchases at Partner Stores. The application does not make payments or money transfers.\n\nPrivacy Policy: https://app.ebys.gr/privacy.html\nProgram Information: https://ebys.gr",
   "developer": "Opeka Apps",
   "developerWebsite": "https://ebys.gr",
   "genre": "Tools",
@@ -11,32 +11,37 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/UIGaYgxkRCxUT363i6gbOy7vNMyAA4aio-xbVg8ZcH0a_FieTzgqVJqaioaPp7QxHJivia-iDoTvzdl99PqSHg",
-  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphbmqNJ_iYrY8aQ8DgZn_q6nNUuEh8yzqqjzYFpW0D0W7-D1QZAYLdl39YQb6p262uA4PT5FgfWQKzuk9FiJMF5A4a9kxso",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphas0heL4vw_mq0RhPyGrBaNFuEjUQ8mCtph6basocb8FsWShiSRNYlDCh_2_oFnysPOm8j9a7bPxaN0hlFCgjgqdGqQ4g",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZ9zUUCDRsZ73-66G7sKaWpgcZAYNTjQFnB4v8VRLE3O6sedzoYEgaXiRyMZFiUZzSlzlRB4N63yzk_8NDai4j6r8Bh6kCH",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/pcsb/AEecphasE4dpoMai6Vv4wb0WNSSS7Af4rlDD7Sz8FXDornfjbakmtqiUuL1qkKotr9SDB42RnVEJdtPys8JsbpnEb_qCiuNep-M",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYa_yU72lC0nk9mPA3ZMDrjrtNXmMcW015AJSRRFXCXsATsxlLkw9ZAuj459ygB8ODnpa2hJiIWT4iUSeUgStxsxNi48Ns",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphbXucLx3GVZu_XPxaK8ALF1fSUfvWIEDnVRLW7ZiIIxaHktDuAdYuiUyZTCScqSLPROB5d_ISDdCuugPwhG6aBsoXC5mqnY",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYy75YLTjtDOnx5wA3w8t7OT1khF8KmUIYJwLOan8CVIZh6ciCXF2a2y_JmPNkkHJe9JelMp47KNRgfyZaWEB8hOyoyFA",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYQ7LPXEwaZr5e43Js4FnoY7Ee3P4jevMuIm5Ejx_kzTIZ5cV_2q9-8E1pHdyQ57f84E-nkfPPXdC1Fsv3hwaSLcgSzmks",
-    "https://play-lh.googleusercontent.com/pcsb/AEecpha3FcBlVIKdyC0oNlWfuXsIgtf2Mvb22358ZAV5ohwdHMZfytwJnpuFkoi9O8NiNVjBDp-qwdbV5BDS2ygFmqClOpNIog"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ6fX6HkwIEnu288b3eIYnvU--QvNME4ArvFQM1rCynrDv1l4VqFZNJRJ0Y33Y3aa8wnjL3fC0G1HwC4DTlcUpkweaIVF0",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbuFb0ynPK8WUn45r6yjQ2ne6WE6jjleca9dF4h8pDWKVNz7d2BypAS8VdpcVP_mwCYnE0nU3Mk9suWqvLpBzrIFH-bdNJh",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYT_W_JomeZYCZKre16LMUMFswdrByM6Zh4i87YMqA7WehP7DFTxWZWtxUA1PqKYQd1dpvcOT7KDWaXByiGVbkrI0grflTC",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphag_-pWLaYoDpZm7-PMBc0ElOrYjCOgSOlTHtVO3BneJNDnbqq3jgwmUUdnMembznaKDjnSFv46GmL2M1xAPJZehzNZ5g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYE_Hu8fYZYef3ipYnksX47dDQ8MrP2h87LHTfk72RP4CFE4eeJLkhmfPv_DJi1mP3g8dK6PeMTAWrl99ukXaBkYcZvxTI",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZDHTd3A01ryuxQ0IN1p8_oLgjenDzfYVTDkz4I-q71kcOCRohyGEvcnVaNvYi6mIxnthNY6gDXWkaethkKImcXEz_f9g"
   ],
   "video": "",
   "score": null,
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.0.62632",
+  "version": "1.0.62868",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-10",
-  "recentChanges": "Μικρές διορθώσεις και βελτιώσεις στην εμφάνιση.",
+  "updated": "2026-12-12",
+  "recentChanges": "• Νέο: «Πώς λειτουργεί» σε 5 βήματα, την πρώτη φορά που ανοίγετε την εφαρμογή.\n• Το εικονίδιο πάνω δεξιά ανοίγει το Προφίλ: τα στοιχεία σας μαζί, με τηλέφωνο και email, η βοήθεια και η αποσύνδεση.\n• Κινήσεις: επιλογή διαστήματος με ημερολόγιο.\n• Ανακοινώσεις: φίλτρα 1, 3, 6 και 12 μηνών.",
   "playUrl": "https://play.google.com/store/apps/details?id=gr.da.opeka.ebys&hl=en&gl=us",
   "privacyPolicy": "https://app.ebys.gr/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.62868",
+      "date": "2026-12-12",
+      "changes": "• Νέο: «Πώς λειτουργεί» σε 5 βήματα, την πρώτη φορά που ανοίγετε την εφαρμογή.\n• Το εικονίδιο πάνω δεξιά ανοίγει το Προφίλ: τα στοιχεία σας μαζί, με τηλέφωνο και email, η βοήθεια και η αποσύνδεση.\n• Κινήσεις: επιλογή διαστήματος με ημερολόγιο.\n• Ανακοινώσεις: φίλτρα 1, 3, 6 και 12 μηνών."
+    },
     {
       "version": "1.0.62632",
       "date": "2026-12-10",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-14T15:53:25.158Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ΕΒΥΣ APK - Official Food Assistance App for Android",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:38:01.623Z"
+  "fetchedAt": "2026-12-14T15:53:24.834Z"
 }

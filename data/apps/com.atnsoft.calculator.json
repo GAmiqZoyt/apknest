@@ -1,0 +1,147 @@
+{
+  "appId": "com.atnsoft.calculator",
+  "slug": "voice-calculator-pro",
+  "title": "Voice Calculator Pro",
+  "summary": "Simple &amp; scientific calculator, no ads: math, percentages, history, memory",
+  "description": "A simple and convenient multi-screen calculator for phones and tablets — built for everyday tasks, percentages, and complex calculations. A smart scientific, math, and engineering calculator. Free with no ads!\n\nMain Features\n\n✓ Voice input: Instantly enter mathematical expressions in your language. Tap the microphone and say \"thirty-one point five times six plus seventy-two\" — the expression and result appear on screen right away.\n\n✓ Multi-screen & Screen Manager: Run several calculations at once on separate screens and switch between them with a swipe or via the Screen Manager (tap the screen number). Add notes to screens. Tap the result to copy it to the clipboard, and use the dedicated [📋] button to paste.\n\n✓ Calculation history: Add text notes and use advanced search (supports multiple terms separated by spaces). Long-press to select entries for sharing, copying, editing notes, or deleting.\n\n✓ Smart percentages & per mille (‰): Perform standard calculations (200 + 10% = 220, 10 % 200 = 20) and complex chains (10 %% 2000 = 2). Choose between \"calculator\" logic (200 + 10% = 220; 200 + 10‰ = 202) and strict \"mathematical\" logic (200 + 10% = 200.1; 200 + 10‰ = 200.01).\n\n✓ Multiple memory cells: Enable [M+], [M−], [MC], and [M1] via the [☰] menu → \"Show memory buttons\". Save intermediate results, switch between memory cells with [M1], and insert a stored value into your expression simply by tapping it above the keyboard.\n\nUsability & Interface\n\n✓ Intuitive editor: Pinch to resize expression and result text. Syntax errors are instantly highlighted in red.\n\n✓ Long-press actions: On [×] or [/] — encloses the entire expression in parentheses; on [2]–[9] — enters that many zeros ([2] — 00, [3] — 000, up to [9]); on [0] — enters E; on [.] — enters E−; on [DEG] and [RAD] — enters the deg and rad conversion functions; on [C] — clears all screens; on the result field or screen number — opens a context menu.\n\n✓ Undo actions: Accidentally pressed [=] or cleared the screen with [C]? Undo it immediately by pressing the button again. This also lets you save the current calculation to History.\n\n✓ Flexible settings: Scientific and engineering notation for large numbers, regional number formats, 9 expression alignment positions, haptic feedback, full-screen mode, and a \"Keep screen on\" option.\n\n✓ Rounding mode: Set the number of decimal places and choose the rounding rule — half up (1.5 → 2), half down (1.5 → 1), half to even (2.5 → 2; 3.5 → 4), or truncation (2.9 → 2).\n\n✓ Design: Smooth Material animations and modern themes, including \"Neumorphism\" for light and dark modes. Visual theme picker, split-screen support, and a True Black option in the black \"Modern\" theme for OLED/AMOLED displays.\n\nAdvanced Mathematics\n\n✓ Scientific keyboard: Swipe left on the main keyboard to open it; in landscape mode, it appears automatically — a full-featured math calculator for school, college, and work.\n\n✓ Trigonometry & functions: Sin, cos, tan, csc, sec, cot, and their inverses. Calculations in degrees (DEG), radians (RAD), gradians (GRD), and hyperbolic mode (HYP).\n\n✓ Algebra: Natural (ln) and common (log) logarithms, exponential function (exp), roots (√), and raising to any power (^).\n\n✓ Number theory & combinatorics: Greatest common divisor (gcd) and least common multiple (lcm), permutations (npr), combinations (ncr), factorial (!), gamma function (gamma), and random numbers (rand).\n\n✓ Number analysis: Integer (int) and fractional (frac) parts, absolute value (abs), sign (sign), rounding (round, floor, ceil), modulo (mod), and integer division (div).\n\n✓ Constants: Pi (π), Euler's number (e), and the golden ratio (φ).",
+  "developer": "ATNSOFT",
+  "developerWebsite": "https://atnsoft.com",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Ecqc3CQNYLbdfWaa6p_WXMSogdoSSuzC_8_7-bF_rIKT8TP5maUdjHQxY6EAuKENpH89MJaeEKbojDAYaYEBDB8",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphb_5cxKrPcZuOk2S4lJRNclUMXkvdTRHnrRdXRfBXHXeo-x3e9uVhtKndQ0RVTXuA7gFLKtll9ODHAPj70F-yNm6ET8sscp",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/V57c0YY1uqVtSUyEMJK_Br2IiSIUrNn5dZTZKaKqOdbFSmelb6lZNbJFZX-qB6xPXOGzFFRio2PGDULmE_WYgw",
+    "https://play-lh.googleusercontent.com/IMyXofG4QbgiU1BZ6wzSI9oqhRCnm0p8GCjJr-BBFQbfgrvHJH76yefB1AGpVHT9NFA7IIxba2QQTF_qoZDHUA",
+    "https://play-lh.googleusercontent.com/YJqJiH7X45P6ZBSfLTca0XuSepPiHyEhVyKFZOyS16J09CS-_lGcIcO7WucOy1DXZXU3DOx8duxfB9a5A1DdYi0",
+    "https://play-lh.googleusercontent.com/YIvkoLhB690W4p2XvqjowJ3AZd6dTvPM0uHmU1c6DLECiNjO9LS0-Jrz8YH7RGVOcFGgE4okmln2X6t0jqXG0g",
+    "https://play-lh.googleusercontent.com/ULralKIHcMpie-yS-WDaSZsq0uTbDLP3_3RYWo977gtfVHWunyFF3pJKXzn5P0m8bMRdfV833AxiMv-0zMg3",
+    "https://play-lh.googleusercontent.com/V57c0YY1uqVtSUyEMJK_Br2IiSIUrNn5dZTZKaKqOdbFSmelb6lZNbJFZX-qB6xPXOGzFFRio2PGDULmE_WYgw",
+    "https://play-lh.googleusercontent.com/IMyXofG4QbgiU1BZ6wzSI9oqhRCnm0p8GCjJr-BBFQbfgrvHJH76yefB1AGpVHT9NFA7IIxba2QQTF_qoZDHUA",
+    "https://play-lh.googleusercontent.com/YJqJiH7X45P6ZBSfLTca0XuSepPiHyEhVyKFZOyS16J09CS-_lGcIcO7WucOy1DXZXU3DOx8duxfB9a5A1DdYi0"
+  ],
+  "video": "",
+  "score": 4.6,
+  "ratings": 5537,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "2.1.0",
+  "androidVersion": "5.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Aug 7, 2014",
+  "updated": "2026-11-16",
+  "recentChanges": "✓ Design: &quot;Neumorphism&quot; theme, True Black &amp; Material animations.\n✓ UX: Pinch-to-zoom text directly on expressions &amp; results, plus instant Undo.\n✓ Scientific keyboard (swipe left): trigonometry, logarithms, combinatorics, constants.\n✓ Screen Manager (up to 99), multi-selection &amp; smart search in History.\n✓ Features: advanced % and ‰, quick brackets via long press, error highlighting.\n✓ Settings: scientific/engineering notation, new number formats, Split-Screen support.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.atnsoft.calculator&hl=en&gl=us",
+  "privacyPolicy": "https://atnsoft.com/calculator/privacy_policy/?paid",
+  "versionHistory": [
+    {
+      "version": "2.1.0",
+      "date": "2026-11-16",
+      "changes": "✓ Design: &quot;Neumorphism&quot; theme, True Black &amp; Material animations.\n✓ UX: Pinch-to-zoom text directly on expressions &amp; results, plus instant Undo.\n✓ Scientific keyboard (swipe left): trigonometry, logarithms, combinatorics, constants.\n✓ Screen Manager (up to 99), multi-selection &amp; smart search in History.\n✓ Features: advanced % and ‰, quick brackets via long press, error highlighting.\n✓ Settings: scientific/engineering notation, new number formats, Split-Screen support."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Voice Calculator Pro APK for Android - Free Download",
+    "metaDescription": "Download the free Voice Calculator Pro APK. A powerful scientific math tool for Android with voice input, multiple screens, and no ads.",
+    "intro": [
+      "Voice Calculator Pro, developed by ATNSOFT, is a comprehensive productivity tool designed for students, engineers, and anyone needing a reliable way to perform math calculations on their Android device. This application functions as both a simple everyday tool and an advanced scientific calculator, providing a clean and intuitive experience without any advertisements.",
+      "What sets this calculator apart is its versatility and user-centric design. Whether you need to handle complex percentages, store values in memory cells, or track your calculation history, the app offers a fluid interface with multi-screen support, allowing you to manage multiple tasks simultaneously with ease."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Voice Input",
+        "text": "Speak your mathematical equations naturally, and the app will instantly transcribe and solve them for you."
+      },
+      {
+        "title": "Screen Manager",
+        "text": "Run multiple calculation screens at the same time, enabling you to switch between different tasks by simply swiping."
+      },
+      {
+        "title": "Advanced Scientific Keyboard",
+        "text": "Access trigonometry, logarithms, combinatorics, and various mathematical constants by swiping to the dedicated scientific keyboard."
+      },
+      {
+        "title": "Detailed History",
+        "text": "Keep track of your work with a searchable history that allows you to add notes, edit entries, and share your results."
+      },
+      {
+        "title": "Flexible Percentage Logic",
+        "text": "Choose between standard calculator percentage logic or strict mathematical rules for your complex percentage chains."
+      },
+      {
+        "title": "Customizable Interface",
+        "text": "The app features modern themes, including a True Black mode for OLED screens and pinch-to-zoom text for improved readability."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Zero advertisement interruptions for a distraction-free environment.",
+      "Highly customizable settings for rounding, formatting, and screen layout.",
+      "Built-in undo feature prevents loss of work during fast calculations.",
+      "Professional-grade support for complex engineering and algebraic functions."
+    ],
+    "useCases": [
+      {
+        "title": "Academic Work",
+        "text": "Ideal for college students performing calculus, trigonometry, or statistics homework that requires scientific functions."
+      },
+      {
+        "title": "Financial Planning",
+        "text": "Quickly calculate tips, taxes, or complex interest rates using the advanced percentage and history tracking tools."
+      },
+      {
+        "title": "Professional Engineering",
+        "text": "Utilize scientific notation, unit conversions, and constants to handle heavy technical computations in the field."
+      }
+    ],
+    "pros": [
+      "Ad-free interface is clean and uncluttered.",
+      "Supports multiple concurrent calculation screens.",
+      "Comprehensive scientific and algebraic feature set.",
+      "Voice input accuracy is helpful for quick math.",
+      "Highly responsive and intuitive gesture-based controls."
+    ],
+    "cons": [
+      "Advanced scientific features may overwhelm casual users.",
+      "Large number of settings might require a learning curve."
+    ],
+    "whatsNew": "The latest version introduces a modern Neumorphism design, better screen management, and a handy instant undo feature for all calculations.",
+    "faqs": [
+      {
+        "q": "Is Voice Calculator Pro free?",
+        "a": "Yes, this app is completely free and does not contain any in-app purchases."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the developer has chosen to keep this application entirely ad-free."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is an original, unmodified application provided for your productivity needs."
+      },
+      {
+        "q": "Does it work on older Android versions?",
+        "a": "The app requires Android 5.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I use this for complex engineering math?",
+        "a": "Yes, the scientific keyboard includes support for trigonometry, exponents, factorials, and various constants."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.0",
+    "writtenAt": "2026-12-14T16:26:36.210Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-14",
+  "fetchedAt": "2026-12-14T15:58:32.397Z"
+}

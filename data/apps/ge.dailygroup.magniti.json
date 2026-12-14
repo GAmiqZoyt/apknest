@@ -22,19 +22,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
-  "version": "0.0.5",
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "0.0.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 13, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "Improved app behavior after being closed by the system.",
+  "updated": "2026-12-12",
+  "recentChanges": "improve datepicker",
   "playUrl": "https://play.google.com/store/apps/details?id=ge.dailygroup.magniti&hl=en&gl=us",
   "privacyPolicy": "https://static.dailygroup.ge/magniti/privacy",
   "versionHistory": [
+    {
+      "version": "0.0.6",
+      "date": "2026-12-12",
+      "changes": "improve datepicker"
+    },
     {
       "version": "0.0.5",
       "date": "2026-12-10",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-14T15:52:25.339Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Magniti: Shop & Win! APK - Official App",
@@ -135,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:17.840Z"
+  "fetchedAt": "2026-12-14T15:52:24.889Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/watch?v=LAIGCQWOJ6s",
   "score": 4.6,
-  "ratings": 295569,
+  "ratings": 295732,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.7",
+  "version": "1.7.1",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.TornadoBear.WayofKings&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.7.1",
+      "date": "2026-12-07",
+      "changes": "Improvements and bug fixes"
+    },
     {
       "version": "1.7",
       "date": "2026-11-05",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:47:10.222Z"
+  "fetchedAt": "2026-12-14T16:01:09.182Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 2592948,
+  "ratings": 2596299,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "26.47.0",
+  "version": "26.47.5",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.life360.android.safetymapd&hl=en&gl=us",
   "privacyPolicy": "http://life360.com/privacy_policy",
   "versionHistory": [
+    {
+      "version": "26.47.5",
+      "date": "2026-12-10",
+      "changes": "In this update, we&#39;ve squashed some bugs and fine-tuned the performance, ensuring a smoother and more efficient experience for you."
+    },
     {
       "version": "26.47.0",
       "date": "2026-12-10",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:38:15.203Z"
+  "fetchedAt": "2026-12-14T15:46:22.824Z"
 }

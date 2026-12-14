@@ -24,29 +24,48 @@
     "https://play-lh.googleusercontent.com/EvZlHLMfluHg1UzpIuSxBG_CQjZvaD-I1MfJmv_MUKeQ4vb8Zw4rLfHn2Pf0gyNYSV-j_Obk-zTFQhouE4SF0A"
   ],
   "video": "https://www.youtube.com/embed/CjDZ_kpYYwA?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.7,
-  "ratings": 605687,
+  "score": 4.8,
+  "ratings": 608127,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.0.20",
+  "version": "3.0.21",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 4, 2024",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "recentChanges": "Usability improvements and minor bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.splendapps.checkmate&hl=en&gl=us",
   "privacyPolicy": "https://splendapps.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.0.21",
+      "date": "2026-12-14",
+      "changes": "Usability improvements and minor bug fixes."
+    },
     {
       "version": "3.0.20",
       "date": "2026-12-07",
       "changes": "Usability improvements and minor bug fixes."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.splendapps.checkmate",
+    "com.splendapps.torch",
+    "com.splendapps.decibel",
+    "com.splendapps.voicerec",
+    "com.splendapps.splendo",
+    "com.splendapps.shark",
+    "com.splendapps.bmicalc",
+    "com.splendapps.sudoku",
+    "com.splendapps.splendshot",
+    "com.splendapps.bubble"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/chess-online-offline/com.splendapps.checkmate",
+    "checkedAt": "2026-12-14T15:52:44.341Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Chess Online & Offline APK - Download Free Android Game",
@@ -142,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-13T14:44:50.721Z"
+  "fetchedAt": "2026-12-14T15:52:43.703Z"
 }

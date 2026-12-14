@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/iXwYvXnwkFE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 5066,
+  "ratings": 5073,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.7.0.2333",
+  "version": "1.7.0.2336",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 7, 2025",
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "recentChanges": "- Generative Fill, now powered by Firefly Image 5: higher-quality results\n- Smarter AI Assistant: select an object for tailored edit suggestions, and guide any edit with a reference image or style\n- A fresh, easier-to-use AI Assistant design\n- Enhanced mouse support, including zoom in and out of the canvas\n- Larger touch targets for easier, more comfortable tapping\n- Stability improvements and bug fixes for a smoother editing experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail&hl=en&gl=us",
   "privacyPolicy": "https://www.adobe.com/privacy/policy.html",
   "versionHistory": [
+    {
+      "version": "1.7.0.2336",
+      "date": "2026-12-11",
+      "changes": "- Generative Fill, now powered by Firefly Image 5: higher-quality results\n- Smarter AI Assistant: select an object for tailored edit suggestions, and guide any edit with a reference image or style\n- A fresh, easier-to-use AI Assistant design\n- Enhanced mouse support, including zoom in and out of the canvas\n- Larger touch targets for easier, more comfortable tapping\n- Stability improvements and bug fixes for a smoother editing experience"
+    },
     {
       "version": "1.7.0.2333",
       "date": "2026-11-27",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:30:14.108Z"
+  "fetchedAt": "2026-12-14T15:42:15.616Z"
 }

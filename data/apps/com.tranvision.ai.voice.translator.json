@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/JVKei21PMwjmpJtpkfZ_ma9txZSnYrk7G4Gf4sIjmdKAQNe_TX7uVMADbrtwwA_rVf2d2AxI8CpRzrVul9uy"
   ],
   "video": "",
-  "score": 4.4,
-  "ratings": 22702,
+  "score": 4.5,
+  "ratings": 23590,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.2.7",
+  "version": "1.2.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 10, 2025",
-  "updated": "2026-10-23",
+  "updated": "2026-12-14",
   "recentChanges": "1. Expanded translation language support with new variants, including English (US), English (UK), Bengali (India), Serbian (Latin), and Tamazight (Tifinagh).\n2. Fixed minor bugs and improved overall experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tranvision.ai.voice.translator&hl=en&gl=us",
   "privacyPolicy": "https://www.tranvision.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.8",
+      "date": "2026-12-14",
+      "changes": "1. Expanded translation language support with new variants, including English (US), English (UK), Bengali (India), Serbian (Latin), and Tamazight (Tifinagh).\n2. Fixed minor bugs and improved overall experience."
+    },
     {
       "version": "1.2.7",
       "date": "2026-10-23",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:55.069Z"
+  "fetchedAt": "2026-12-14T15:59:04.315Z"
 }

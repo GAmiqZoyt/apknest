@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.0.7",
+  "version": "1.1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 10, 2026",
   "updated": "2026-12-09",
-  "recentChanges": "",
+  "recentChanges": "Fix bug.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lumaclean.phonecleaner&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/clean-16",
   "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-09",
+      "changes": "Fix bug."
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-09",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/lumaclean-phone-cleaner/com.lumaclean.phonecleaner",
+    "checkedAt": "2026-12-14T15:52:23.685Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "LumaClean: Phone Cleaner APK Download for Android",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:22.114Z"
+  "fetchedAt": "2026-12-14T15:52:23.358Z"
 }

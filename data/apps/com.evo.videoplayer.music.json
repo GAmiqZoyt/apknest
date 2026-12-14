@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100+",
   "minInstalls": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 21, 2026",
-  "updated": "2026-11-28",
-  "recentChanges": "• Updated app interface for a better experience.\n• Improved screen layouts and navigation.\n• Enhanced visual consistency.\n• Improved usability and accessibility.\n• Minor design enhancements and refinements.",
+  "updated": "2026-12-11",
+  "recentChanges": "- Improved app stability and performance.\n- Enhanced user experience and navigation.\n- General improvements and optimizations.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.evo.videoplayer.music&hl=en&gl=us",
   "privacyPolicy": "https://evo-video-player-music.netlify.app/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-11",
+      "changes": "- Improved app stability and performance.\n- Enhanced user experience and navigation.\n- General improvements and optimizations."
+    },
     {
       "version": "1.0.4",
       "date": "2026-11-28",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:26:36.080Z"
+  "fetchedAt": "2026-12-14T16:02:58.350Z"
 }

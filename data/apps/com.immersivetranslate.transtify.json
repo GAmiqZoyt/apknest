@@ -1,9 +1,9 @@
 {
   "appId": "com.immersivetranslate.transtify",
   "slug": "immersive-translate",
-  "title": "Immersive Translate",
-  "summary": "AI-powered Translation：Over 20 million users across all platforms.",
-  "description": "“Immersive Translate” is a next-generation AI translation tool with over 20 million users across all platforms.\nIt helps you break down language barriers and connect with a broader world.\nWith the global translation feature, you can translate text in any app without copying and pasting.\nThe input box translation feature lets you easily send cross-language messages in your native language, making communication smoother and more natural than ever.\nIt supports WhatsApp, Instagram, Telegram, Discord, Slack, and more.\n\nWe pioneered the AI “Bilingual Side-by-Side” web translation layout, which presents translations in a vertical dual-column format.\nThis significantly reduces content “intrusiveness” and offers a much more comfortable and immersive reading experience for foreign web pages.\nImmersive Translate integrates multiple top-tier AI translation models—including ChatGPT, DeepL, DeepSeek, Gemini, Claude, Qwen, Kimi, and others—supporting 100+ languages with highly accurate and fluent translation quality.\nOn the web, Immersive Translate also supports advanced features such as online video subtitle translation (YouTube, Netflix), real-time meeting translation (Zoom, Meet, Teams), image translation, manga translation, and PDF document translation.\n\n💻 Key Features of “Immersive Translate”\n\n📱 Global Translation\n- Floating Button Swipe Translation: Translate any on-screen text by dragging the floating bubble—no need to switch apps\n- Input Box Translation: Translate text in input fields with one tap and chat with the world in your native language\n\n📰 Web Translation\n- 🚀 Automatically identifies the main content area of webpages and performs bilingual side-by-side translation, minimizing layout intrusion and enhancing immersion\n- 🚀 Deeply optimized translation for major websites such as Google, Twitter, Reddit, YouTube, Facebook, Bloomberg, The Wall Street Journal, and more—improving your search, social, and information-browsing experience\n- 🚀 Web Input Box Translation: Type in your native language and press space three times to instantly translate into your target language. Enjoy bilingual real-time interaction with Google Search, ChatGPT, and web-based social platforms\n- 🚀 Supports translation for specific online manga sites, allowing fans of Japanese, Korean, and English comics to read raw chapters without language barriers—and stay updated with the latest releases\n\n👨🏻‍🔬 Advanced AI Translation Features\n- 🚀 AI Expert Mode: Set a specialized AI expert persona to get more domain-accurate translations\n- 🚀 AI Terminology Glossary: Create custom term glossaries so translations use consistent, accurate industry-specific terms\n- 🚀 AI Context-Aware Translation (Beta): The system understands the full context and terminology before translating, delivering higher translation accuracy\n- 🚀 AI Subtitles (Beta): Automatically detects speech in videos without subtitles and generates bilingual subtitles (currently limited to YouTube)\n\n🔒 Privacy Statement\nThe input box translation feature under Global Translation uses the AccessibilityService API to read text within input fields solely for translation purposes.\nThis permission is only used to enable translation. We do not collect or store any personal information.\n\n📧 Contact Us\n🚀 If you encounter any issues or have suggestions during use, feel free to contact our support team.\nEmail: support@immersivetranslate.com",
+  "title": "Immersive Translate AI",
+  "summary": "Screen, PDF, Web, Manga &amp; Chat Translator. Bilingual AI reading in 100+ langs.",
+  "description": "Immersive Translate is an all-in-one AI Screen Translator, Video & Subtitle Translator, Bilingual Web Browser, PDF Translator, Photo Translator, Manga Translator, and Chat Translator trusted by over 30 million users worldwide. Break language barriers across 100+ languages with top-tier AI models—including ChatGPT, DeepL, DeepSeek, Gemini, Claude, and Qwen—without copying, pasting, or switching apps.\n\nDownload to try basic translation for free, and sign up to claim free bonus AI model tokens!\n\n■ Global Screen Translator & Chat Input Translator\n• Floating Bubble Screen Translate: Drag the floating bubble over any text on your phone screen to get instant, accurate on-screen translation across apps, social feeds, news, and games.\n• Instant Chat & Input Box Translator: Type in your native language inside WhatsApp, Instagram, Telegram, Discord, or Slack, tap once, and send natural foreign-language replies effortlessly.\n\n■ Bilingual Web Browser (News, Online Video Subtitles & Manga)\n• Pioneering Bilingual Side-by-Side Reading: Smartly detects main article content and displays original and translated text vertically, preserving clean layouts for immersive reading.\n• Optimized for Top Global Sites: Enjoy smooth bilingual browsing on X (Twitter), Reddit, Google Search, Bloomberg, WSJ, Reuters, and The Guardian—plus one-tap Bilingual Share cards and home screen site shortcuts.\n• Online Video & Subtitle Translator: Translate online videos on web YouTube, Netflix, and more with crisp dual-language subtitles; AI Video Subtitles (Beta) also auto-generates bilingual captions for videos without subtitles.\n• Online Manga & Comic Reading: Smoothly read raw Japanese, Korean, and English web comics right inside the browser with AI comic translation.\n\n■ Layout-Preserving PDF & Document Translator\n• BabelDOC PDF & Multi-Format Translator: Batch translate PDF, EPUB, DOCX, HTML, TXT, Markdown, and subtitle files in one place.\n• Built for Academic & Work Docs: Preserves original formatting, complex math formulas, tables, and scanned pages—ideal for research papers, e-books, and technical manuals.\n\n■ Camera & Photo Translator\n• Instant Camera & Image Translation: Snap a photo of menus, street signs, or printed notes—or upload JPG/PNG/WebP images and screenshots—and choose your preferred AI model for crisp, accurate translated text.\n\n■ Multi-Model AI Text Comparison & Advanced AI Engine\n• Side-by-Side Multi-Model Compare: Enter any text to compare translations across GPT, Gemini, DeepSeek, Qwen, and more simultaneously and pick the most natural phrasing.\n• Pro AI Customization: Tailor output with AI Expert domain personas, custom Terminology Glossaries, and AI Context-Aware Translation (Beta) for human-like fluency.\n\n■ Home Screen Widgets & Cross-Platform Sync\n• Quick Android Widgets: Launch Text, Screen, Document, Photo, and Bilingual Web Search directly from your home screen.\n• Seamless Multi-Device Sync: Sync bookmarks, settings, and Pro benefits across Android, iOS, and Chrome/Edge browser extensions with one account.\n\n■ Privacy & AccessibilityService API Disclosure\nThe Input Box Translation feature under Global Translation uses the Android AccessibilityService API solely to read text inside input fields so it can be translated in place when triggered by the user. Screen translation uses Android screen capture permission strictly for translation requests initiated by you. We never collect, store, or share your personal or sensitive data, and you can stop the service anytime with one tap.\n\n■ Supported Languages (100+)\nEnglish, Chinese (Simplified & Traditional), Japanese, Korean, German, French, Spanish, Portuguese, Italian, Russian, Arabic, Indonesian, Vietnamese, Thai, Dutch, Polish, Turkish, Hindi, and 80+ more languages.\n\n■ Contact & Support\nQuestions or suggestions? Reach us anytime via Settings -> Feedback or support@immersivetranslate.com.",
   "developer": "Funstory.ai Limited",
   "developerWebsite": "",
   "genre": "Tools",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 721,
+  "ratings": 733,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.6.17",
+  "version": "2.6.18",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 3, 2025",
   "updated": "2026-12-07",
-  "recentChanges": "",
+  "recentChanges": "Hey, Immersive Translate friends!\nThis update:\n- Faster Launch: App startup and home page load quicker.\n- Better Browsing: Smoother web page loading.\n- Image Translation: Available with any translation quota.\n- General improvements: Smaller app size, bug fixes and stability enhancements.\n\nGot feedback? Settings - Feedback.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.immersivetranslate.transtify&hl=en&gl=us",
   "privacyPolicy": "https://immersive-translate.owenyoung.com/PRIVACY",
   "versionHistory": [
+    {
+      "version": "2.6.18",
+      "date": "2026-12-07",
+      "changes": "Hey, Immersive Translate friends!\nThis update:\n- Faster Launch: App startup and home page load quicker.\n- Better Browsing: Smoother web page loading.\n- Image Translation: Available with any translation quota.\n- General improvements: Smaller app size, bug fixes and stability enhancements.\n\nGot feedback? Settings - Feedback."
+    },
     {
       "version": "2.6.17",
       "date": "2026-11-18",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:16:00.904Z"
+  "fetchedAt": "2026-12-14T15:59:12.314Z"
 }

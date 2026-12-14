@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/9OK4aXesf-g?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.7,
-  "ratings": 1322716,
+  "ratings": 1322669,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "501.2",
+  "version": "508",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.vsco.cam&hl=en&gl=us",
   "privacyPolicy": "https://vsco.co/about/privacy_policy",
   "versionHistory": [
+    {
+      "version": "508",
+      "date": "2026-12-11",
+      "changes": "Regular Updates —\nThanks for creating with VSCO! We regularly release updates to improve your experience. Update to the latest version of the app for access to our newest presets, editing tools, and inspiring content.\n\nIf you encounter any issues or require further assistance, please visit https://vs.co/help."
+    },
     {
       "version": "501.2",
       "date": "2026-10-28",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:30:18.393Z"
+  "fetchedAt": "2026-12-14T15:42:23.613Z"
 }

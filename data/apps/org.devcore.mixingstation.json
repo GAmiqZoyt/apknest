@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 7439,
+  "ratings": 7451,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.2.4",
+  "version": "3.3.0",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 4, 2020",
-  "updated": "2026-11-17",
-  "recentChanges": "Changelog 3.2.4\n= Added\n- &quot;Auto Mix On&quot; option: Automatically turn mix on when moving send from -inf position\n- Wing: Mute button in oscillator view\n- dMix: Add missing matrix channels\n\n= Fixed\ndMix: Rare crash on connection loss \n- A&amp;H Qu: FW1.2.0, can&#39;t name scenes\n- Freeze of the app after closing and re-opening window multiple times\n- Split screen crash\nFull changelog: https://mixingstation.app/changelogs",
+  "updated": "2026-12-14",
+  "recentChanges": "Changelog 3.3.0\n= Added\n- A&amp;H Avantis: Soft Key control\n- A&amp;H Avantis: Support for latest firmware\n- A&amp;H Avantis: Ultra FX metering and PEQ/Dynamics\n- FX graphics for all A&amp;H and Behringer desks\n- Option to highlight channel using the channel color as background\n- SuperRack: Touch and Turn support\n- Reoder EQ bands by frequency\n- Wing: External FX routing\n\n= Fixed\n- A&amp;H SQ/Qu: Channel Safe view dissapearing when using cue list mode\nFull changelog: https://mixingstation.app/changelogs",
   "playUrl": "https://play.google.com/store/apps/details?id=org.devcore.mixingstation&hl=en&gl=us",
   "privacyPolicy": "https://mixingstation.app/data-protection",
   "versionHistory": [
+    {
+      "version": "3.3.0",
+      "date": "2026-12-14",
+      "changes": "Changelog 3.3.0\n= Added\n- A&amp;H Avantis: Soft Key control\n- A&amp;H Avantis: Support for latest firmware\n- A&amp;H Avantis: Ultra FX metering and PEQ/Dynamics\n- FX graphics for all A&amp;H and Behringer desks\n- Option to highlight channel using the channel color as background\n- SuperRack: Touch and Turn support\n- Reoder EQ bands by frequency\n- Wing: External FX routing\n\n= Fixed\n- A&amp;H SQ/Qu: Channel Safe view dissapearing when using cue list mode\nFull changelog: https://mixingstation.app/changelogs"
+    },
     {
       "version": "3.2.4",
       "date": "2026-11-17",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:31:22.718Z"
+  "fetchedAt": "2026-12-14T16:03:26.940Z"
 }

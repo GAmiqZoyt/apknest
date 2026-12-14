@@ -21,11 +21,11 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 397439,
+  "ratings": 397654,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "26.11.25-f1086f",
-  "androidVersion": "6.0",
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
@@ -35,6 +35,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.wave.personal&hl=en&gl=us",
   "privacyPolicy": "https://www.wave.com/en/privacy/index.html",
   "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-11",
+      "changes": "Bug fixes."
+    },
     {
       "version": "26.11.25-f1086f",
       "date": "2026-12-08",
@@ -136,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:43:57.708Z"
+  "fetchedAt": "2026-12-14T16:00:38.443Z"
 }

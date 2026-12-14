@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 671542,
+  "ratings": 674336,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.7.0",
+  "version": "3.7.2",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.blink.drama.player&hl=en&gl=us",
   "privacyPolicy": "https://www.blinkdrama.life/Privacy-Policy.html",
   "versionHistory": [
+    {
+      "version": "3.7.2",
+      "date": "2026-12-03",
+      "changes": "We continuously improve BlinkDrama to provide you with a smoother viewing experience.\n\nWhat&#39;s New:\n• Optimized performance and stability for smoother playback\n• Improved the user experience to help you discover more exciting short dramas\n\nIf you need help, go to Profile &gt; Contact Support to reach our customer support team. We&#39;re available 24/7 to assist you.\nWe welcome your ratings and feedback! Your support helps us continuously improve and build a better BlinkDrama community together!"
+    },
     {
       "version": "3.7.0",
       "date": "2026-12-03",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:34:36.187Z"
+  "fetchedAt": "2026-12-14T15:46:30.779Z"
 }

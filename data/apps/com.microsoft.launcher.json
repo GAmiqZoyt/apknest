@@ -9,7 +9,8 @@
   "genre": "Personalization",
   "genreId": "PERSONALIZATION",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/Dh6LsB6hAI6_MpC4PatXZNg1BjLuSShVJPGL2vfwNdrSiCuokU40zu59lDBM1d5IJ4G39gR0T4scrCNOduym2gg",
   "headerImage": "https://play-lh.googleusercontent.com/WRbs19VPO_N0NIfHXeB6JshQYO8lvTzbbujjL-mBWpeqesyM1-3v5nt5_rNjf40q_jLOGk5YF6y7M0PN6Q-csw",
@@ -22,7 +23,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1745559,
+  "ratings": 1745816,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "6.260701.0.1180290",
@@ -43,7 +44,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/microsoft-launcher/com.microsoft.launcher",
+    "checkedAt": "2026-12-14T15:44:26.034Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Microsoft Launcher APK for Android: Personalize Your Phone",
@@ -140,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:12:57.104Z"
+  "fetchedAt": "2026-12-14T15:44:25.680Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 2.3,
-  "ratings": 24508,
+  "ratings": 24757,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.28.263300458",
+  "version": "1.28.263380507",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=hu.gov.dap.app&hl=en&gl=us",
   "privacyPolicy": "https://dap.gov.hu/mobilapp-adatkezelesi",
   "versionHistory": [
+    {
+      "version": "1.28.263380507",
+      "date": "2026-12-07",
+      "changes": "Javítottunk több, az előző verzióban található hibát."
+    },
     {
       "version": "1.28.263300458",
       "date": "2026-12-07",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:39:04.806Z"
+  "fetchedAt": "2026-12-14T16:03:50.187Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 326,
+  "ratings": 328,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "Varies with device",
+  "version": "2.0.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 3, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "What&#39;s new in OPUS 2.0.1\n\n- Tabbed search and favorites\n- Upgrade your device limit in the app\n- Crash and stability fixes",
+  "updated": "2026-12-10",
+  "recentChanges": "• Catch-up: rewind live TV on channels where your provider offers an archive\n• New live player with a timeline and Back to Live\n• TV Guide: jump straight to a past programme\n• Channel list inside the player: press Up while watching\n• Audio and subtitle selection on live channels\n• Stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.biel.opus.media.player&hl=en&gl=us",
   "privacyPolicy": "https://opusmediaplayer.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.0.4",
+      "date": "2026-12-10",
+      "changes": "• Catch-up: rewind live TV on channels where your provider offers an archive\n• New live player with a timeline and Back to Live\n• TV Guide: jump straight to a past programme\n• Channel list inside the player: press Up while watching\n• Audio and subtitle selection on live channels\n• Stability improvements"
+    },
     {
       "version": "Varies with device",
       "date": "2026-12-04",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:32:42.176Z"
+  "fetchedAt": "2026-12-14T15:44:36.125Z"
 }

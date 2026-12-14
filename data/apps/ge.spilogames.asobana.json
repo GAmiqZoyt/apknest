@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.8.0",
+  "version": "1.8.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 26, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "ახალ ვერსიაში:\n- ინგლისური ინტერფეისი. ახალი თამაში გეკითხება, ქართული გინდა თუ ინგლისური, ხოლო პარამეტრებში ენის შეცვლა ნებისმიერ დროს შეგიძლია.\n- თავსატეხები, სიტყვები და ასოები ქართული რჩება.\n- ვისაც თამაში უკვე შენახული აქვს, მისთვის არაფერი იცვლება.",
+  "updated": "2026-12-13",
+  "recentChanges": "ახალ ვერსიაში:\n- გასწორდა შეცდომა, რის გამოც თამაში ზოგ ტელეფონზე მოულოდნელად იხურებოდა.",
   "playUrl": "https://play.google.com/store/apps/details?id=ge.spilogames.asobana&hl=en&gl=us",
   "privacyPolicy": "https://spilogames.ge/en/asobana/privacy/",
   "versionHistory": [
+    {
+      "version": "1.8.1",
+      "date": "2026-12-13",
+      "changes": "ახალ ვერსიაში:\n- გასწორდა შეცდომა, რის გამოც თამაში ზოგ ტელეფონზე მოულოდნელად იხურებოდა."
+    },
     {
       "version": "1.8.0",
       "date": "2026-12-09",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:31.535Z"
+  "fetchedAt": "2026-12-14T16:03:38.117Z"
 }

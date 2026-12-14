@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 27,
+  "ratings": 29,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "3.4.5",
+  "version": "3.4.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 9, 2026",
-  "updated": "2026-11-22",
-  "recentChanges": "International cricket and more rugby in the Sports Hub: every Test, one-day and T20 international, plus URC, Top 14 and the European Cups. Find a channel previews the game before you choose. Pause and rewind live TV keeps your recording until you change channel. The Guide opens on what&#39;s on now and remembers your category, with a new setting to preview whatever you highlight. Trending and Popular rows show what&#39;s really popular. Fewer crashes on high-quality movies.",
+  "updated": "2026-12-12",
+  "recentChanges": "Fewer pauses in movies and episodes: a bigger buffer, extra connections when one can&#39;t keep up, and a picture straight away when you resume. Clear messages when a connection is too slow for a file, with other versions one press away. New Boost voices makes dialogue clearer when surround sound plays as stereo. Every version of a movie shares one resume point. Dolby Vision movies your device can&#39;t decode play as regular HDR.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tivratv.tv&hl=en&gl=us",
   "privacyPolicy": "https://tivratv.com/privacy.htm",
   "versionHistory": [
+    {
+      "version": "3.4.8",
+      "date": "2026-12-12",
+      "changes": "Fewer pauses in movies and episodes: a bigger buffer, extra connections when one can&#39;t keep up, and a picture straight away when you resume. Clear messages when a connection is too slow for a file, with other versions one press away. New Boost voices makes dialogue clearer when surround sound plays as stereo. Every version of a movie shares one resume point. Dolby Vision movies your device can&#39;t decode play as regular HDR."
+    },
     {
       "version": "3.4.5",
       "date": "2026-11-22",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tivra-iptv-player-sports-hub/com.tivratv.tv",
+    "checkedAt": "2026-12-14T15:44:45.470Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "TIVRA IPTV Player & Sports Hub APK | Download for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:01.506Z"
+  "fetchedAt": "2026-12-14T15:44:45.136Z"
 }

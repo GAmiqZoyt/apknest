@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/hVEFxxnEpmc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 408166,
+  "ratings": 408764,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.108.5.2",
@@ -45,8 +45,17 @@
       "changes": "1. Black Friday is coming! Limited-time surprises and exciting rewards await!\n\n2. Improved the player naming process for a smoother experience!\n\n3. Optimized gameplay flow and UI for easier navigation!\n\n4. Improved overall game stability and performance."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.shimmergames.tenants.gp",
+    "com.shimmergames.minirpg.gp",
+    "com.shimmergames.fantasyschool",
+    "com.Shimmer.SoloKnight",
+    "com.shimmergames.justtrap"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/rent-please-landlord-sim/com.shimmergames.tenants.gp",
+    "checkedAt": "2026-12-14T15:47:53.498Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Rent Please! Landlord Sim APK - Build Your Rental Empire",
@@ -143,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:06.833Z"
+  "fetchedAt": "2026-12-14T15:47:53.041Z"
 }

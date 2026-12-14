@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/watch?v=vcnsxpTRgjA",
   "score": 4.6,
-  "ratings": 85173,
+  "ratings": 85709,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "0.6.7",
+  "version": "0.6.8",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast&hl=en&gl=us",
   "privacyPolicy": "https://rotatelab.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "0.6.8",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "0.6.7",
       "date": "2026-12-04",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:31:10.530Z"
+  "fetchedAt": "2026-12-14T15:43:12.485Z"
 }

@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "6.7.9",
+  "version": "6.8.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 28, 2012",
-  "updated": "2026-11-12",
-  "recentChanges": "A refreshed home screen – We’ve added a new carousel so you can swipe through the latest offers and competitions.\n\nA quicker, simpler sign-up – We’ve made joining Circle K Extra easier, with a new welcome screen, faster date of birth entry, autofill support, and clear guidance on any details that need attention.",
+  "updated": "2026-12-11",
+  "recentChanges": "Better-organised Offers\nWe&#39;ve refreshed the Offers section with clearer grouping and ordering, so it&#39;s easier to browse and find what you&#39;re looking for.\n\nClearer &quot;Buy 6, Get 7th Free&quot; tracking\nUpdated indicators make it easier to see how close you are to your free reward.",
   "playUrl": "https://play.google.com/store/apps/details?id=clients.topaz&hl=en&gl=us",
   "privacyPolicy": "https://www.circlek.ie/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "6.8.0",
+      "date": "2026-12-11",
+      "changes": "Better-organised Offers\nWe&#39;ve refreshed the Offers section with clearer grouping and ordering, so it&#39;s easier to browse and find what you&#39;re looking for.\n\nClearer &quot;Buy 6, Get 7th Free&quot; tracking\nUpdated indicators make it easier to see how close you are to your free reward."
+    },
     {
       "version": "6.7.9",
       "date": "2026-11-12",
@@ -135,5 +140,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:39:43.785Z"
+  "fetchedAt": "2026-12-14T15:56:05.203Z"
 }

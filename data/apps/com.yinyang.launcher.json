@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 2439,
+  "ratings": 2458,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "5.15.1",
+  "version": "5.16.0",
   "androidVersion": "12",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 11, 2024",
   "updated": "2026-12-04",
-  "recentChanges": "🔍 Spotlight does more: find apps, settings, contacts and the web in one search. Do quick sums, and call or text a contact right from the results.\n🎨 Soft 3D looks: 13 new soft, raised looks for your home screen, in light and dark.\n⚙️ Easier Settings: regrouped so things are quicker to find, with search at the top.\nPlus bug fixes and speed improvements.",
+  "recentChanges": "🤖 Ask AI from Spotlight: search with ChatGPT, Claude, Perplexity or Gemini right from Spotlight, and switch engines from the dropdown on the web search row.\n🛠️ Fixes: Line and Ink icons now show the right drawing for every app, and dock apps open in the profile you picked, personal or work.\nPlus other bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.yinyang.launcher&hl=en&gl=us",
   "privacyPolicy": "https://www.yinyanglauncher.com/privacy_policy",
   "versionHistory": [
+    {
+      "version": "5.16.0",
+      "date": "2026-12-04",
+      "changes": "🤖 Ask AI from Spotlight: search with ChatGPT, Claude, Perplexity or Gemini right from Spotlight, and switch engines from the dropdown on the web search row.\n🛠️ Fixes: Line and Ink icons now show the right drawing for every app, and dock apps open in the profile you picked, personal or work.\nPlus other bug fixes."
+    },
     {
       "version": "5.15.1",
       "date": "2026-12-04",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:46:44.932Z"
+  "fetchedAt": "2026-12-14T15:59:44.475Z"
 }

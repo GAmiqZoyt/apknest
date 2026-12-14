@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Dx8ELbk_t1I?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 56,
+  "ratings": 63,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.2.10",
+  "version": "1.2.11",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "• New with Oryx Pro: Flazing icons animate (Split &amp; merge, Unstack, Cascade, Look around) with Flazing from Google Play.\n• Icon packs like Flazing: apps the pack doesn&#39;t theme fill its tile, no colour in the corners.\n• Home starts more smoothly on slower phones.",
+  "updated": "2026-12-14",
+  "recentChanges": "What&#39;s new in 1.2.11\n• All apps, your way: choose Rows, a Background colour and See-through, up to Clear for just your wallpaper. All free, and nothing changes until you pick.\n• Uninstall apps right from Oryx: hold an app and tap Uninstall.\n• Tap the glowing HS Studio mark in Settings to see our other apps.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hsstudio.oryxlauncher&hl=en&gl=us",
   "privacyPolicy": "https://hitensoni.com/oryx/privacy/",
   "versionHistory": [
+    {
+      "version": "1.2.11",
+      "date": "2026-12-14",
+      "changes": "What&#39;s new in 1.2.11\n• All apps, your way: choose Rows, a Background colour and See-through, up to Clear for just your wallpaper. All free, and nothing changes until you pick.\n• Uninstall apps right from Oryx: hold an app and tap Uninstall.\n• Tap the glowing HS Studio mark in Settings to see our other apps."
+    },
     {
       "version": "1.2.10",
       "date": "2026-12-08",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:46:40.493Z"
+  "fetchedAt": "2026-12-14T15:59:38.510Z"
 }

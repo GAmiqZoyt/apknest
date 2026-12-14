@@ -1,0 +1,147 @@
+{
+  "appId": "cz.hipercalc",
+  "slug": "hiper-scientific-calculator",
+  "title": "HiPER Scientific Calculator",
+  "summary": "Excellent scientific calculator with symbolic algebra, integrals, derivatives",
+  "description": "Excellent scientific calculator with step-by-step solutions, symbolic algebra, graphing, equations, integrals and derivatives.\n\nFamiliar from school: HiPER offers the functions you know from 991 calculators (991ES Plus, 991EX, 991MS, 991CW) and from the 570, 82 and 100MS models – fractions, equations, matrices, vectors, statistics, complex numbers, integrals and derivatives. On top of that, you get step-by-step solutions and graphs you would otherwise need an 84 Plus graphing calculator for.\n\nThe calculator has globally more than 50 million downloads and 250 000 five-star ratings.\n\nYou can write expressions in a natural way and watch your calculations. The result is displayed as a number, simplified expression etc.\n\nAn expression can also be entered from a photo. Take a picture of a handwritten or printed expression, and the calculator recognizes it and inserts it into the display, ready to be edited or evaluated. (premium)\n\nA step-by-step solution shows how an expression is solved, one step at a time, from the entered expression to the final result. Every step is explained, so you can see not only the result, but also the way to it. (more detailed steps are premium)\n\nCalculation details give you extended information about the result - alternative forms of the result, all complex roots, the unit circle, properties of a function and more.\n\nThe calculator has several layouts suitable for various screen sizes:\n- \"pocket\" for small devices\n- \"compact\" for smartphones (in portrait and landscape orientation)\n- \"expanded\" for tablets\n\nUsers can choose from several high-quality themes.\n\nThe calculator has many functions, such as:\n- up to 100 digits of significand and 9 digits of exponent\n- basic arithmetic operations including percentage, modulo and negation;\n- fractions and mixed numbers;\n- periodic numbers and their conversion to fractions;\n- unlimited number of braces;\n- operator priority;\n- repeated operations;\n- selecting a part of an expression and applying context operations to the selection;\n- equations (with one or more variables, systems of equations)\n- variables and symbolic computation;\n- derivatives and integrals;\n- graphs of functions, equations, integral area and limits; 3D graphs;\n- matrices and vectors\n- statistics\n- regression analysis\n- complex numbers\n- conversion between rectangular and polar coordinates\n- sums and products of series\n- limits\n- advanced number operations such as random numbers, combinations, permutations, common greatest divisor, etc.;\n- trigonometric and hyperbolic functions;\n- powers, roots, logarithms, etc.;\n- degrees, minutes and seconds conversion;\n- fixed point, scientific and engineering display format;\n- display exponent as SI units prefix;\n- memory operations with unlimited extended memories;\n- clipboard operations with various clipboard formats;\n- result history;\n- multiline display on tablets showing the complete history of calculations and access to the previous results;\n- binary, octal and hexadecimal numeral systems;\n- logical operations;\n- bitwise shifts and rotations;\n- more than 120 physical and mathematical constants;\n- conversion among 250 units;\n- Reverse Polish notation.\n\nThe calculator has many settings to manage the calculation precision, decimal and thousand separators, etc.\n\nAll features are described with a built-in help.",
+  "developer": "HiPER Labs",
+  "developerWebsite": "https://hiperlabs.eu",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/K6jjz8LVIrs_UPmKTjJPHkRtTW27CGhdWoauqTYgugiWkhBhveWh097U0ZEjLe8f7dzhnkHniKgry7C3US6x2IE",
+  "headerImage": "https://play-lh.googleusercontent.com/rKhopu8l7AEUGhvkTgOftlhqJpFZQpst0ZPDZBmcfmd7FaogEKmc16Ym8Qw37e92zPLNtoyPpAqZ74gH_iGUQw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/tAM5PoIhpOEt98wBW8B_QGimi5OvX8LM1ye7R5Fy1sST8I4mIkgB1Dv3JR9vmPif8515wW9oAU7fHDGiUQAm8Q",
+    "https://play-lh.googleusercontent.com/8JVr_PZ7mHIJK1jFA22I4-skoeovdsnODAt6dihTw-Fk2roR7geG6yOKXF8ZZryMyN2Q9KFoolyGr5rS_iOf",
+    "https://play-lh.googleusercontent.com/Z1raQjDsfw07dDcYyj1knvSedQr45pu2Ci3bOun8M-9I3EeNIUsci1XBP8ZPOGRhtjPuFKu1hGkc5LQqsHm6",
+    "https://play-lh.googleusercontent.com/uqjRDVLrwdyDLJLxBjFmh4D8cFs6b3iUOdeCmcTunyzeR7DRmgJsgAkiv6EBLAWRA1zcCLh3jux0w_qvsqfC_w",
+    "https://play-lh.googleusercontent.com/9U4MLiGKbEz5ffD8DMgTXWH1pm8jyE7DQRmaz4uD3IQUUoSBW6WVZlTNRO6bhk0SYKP-gZwr3SkYobLkJlTJ",
+    "https://play-lh.googleusercontent.com/VLq_dBwDQaJQKJsNsbl5h6_3xcuR8zqF76HphqLieDLNYmBbmXu75GYk7aGVNku1L90ClwVbBF_yJV4wr5cfp08",
+    "https://play-lh.googleusercontent.com/vmXG_bfwJnQssxzMe1R_SlpWsknubFNzvvn-Ws8OHpBRMn4EF9X2oeqwOUncv3GtTOA4K2ImcsMK5rNJp0_yz1o",
+    "https://play-lh.googleusercontent.com/2HUnlFyIm216lgoNsZeROJewDLMR7reMmlmD1bXQ-R1pv3PXm7urWW0osE9bicRd8Jg2jDlTqYRVEaWn_ng_xA"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 261989,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "12.2.2",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Apr 9, 2015",
+  "updated": "2026-12-08",
+  "recentChanges": "- Faster evaluation of roots, logarithms, trigonometric functions and more\n- Numerical solving of equations, polynomial roots, integrals and sums with user-defined precision\n- Step-by-step solutions for matrix equations\n- More trigonometric equations solved symbolically\n- Automatic selection of the angular unit\n- Limits with factorial\n- New language: Indonesian",
+  "playUrl": "https://play.google.com/store/apps/details?id=cz.hipercalc&hl=en&gl=us",
+  "privacyPolicy": "https://hiperlabs.eu/privacy-policy/android-googlePlay-free.html",
+  "versionHistory": [
+    {
+      "version": "12.2.2",
+      "date": "2026-12-08",
+      "changes": "- Faster evaluation of roots, logarithms, trigonometric functions and more\n- Numerical solving of equations, polynomial roots, integrals and sums with user-defined precision\n- Step-by-step solutions for matrix equations\n- More trigonometric equations solved symbolically\n- Automatic selection of the angular unit\n- Limits with factorial\n- New language: Indonesian"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "HiPER Scientific Calculator APK Download",
+    "metaDescription": "Download HiPER Scientific Calculator for Android. A powerful tool for algebra, calculus, and graphing with step-by-step solutions.",
+    "intro": [
+      "HiPER Scientific Calculator is a robust tool designed for students, engineers, and scientists who need a reliable way to perform complex mathematical tasks on their mobile devices. It mirrors the layout and functionality of standard scientific calculators, providing a familiar experience for those used to academic devices.",
+      "What sets this app apart is its ability to handle advanced symbolic algebra, integrals, derivatives, and graphing. It offers a user-friendly way to input equations naturally and provides detailed, step-by-step solutions that help users understand the logic behind each result."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Natural Expression Entry",
+        "text": "Write out your mathematical expressions just as you would on paper and see the results displayed in a clear, simplified format."
+      },
+      {
+        "title": "Advanced Mathematics",
+        "text": "Perform complex calculations including matrices, vectors, statistics, complex numbers, and symbolic algebra with ease."
+      },
+      {
+        "title": "Step-by-Step Solutions",
+        "text": "Follow the logical process from your initial expression to the final answer with explained steps for better learning."
+      },
+      {
+        "title": "Graphic Representation",
+        "text": "Create and visualize 2D and 3D graphs of functions, equations, integral areas, and limits directly in the app."
+      },
+      {
+        "title": "Unit Conversions and Constants",
+        "text": "Access a database of over 120 physical and mathematical constants along with the ability to convert between 250 different units."
+      },
+      {
+        "title": "Customizable Interface",
+        "text": "The app offers various display layouts tailored for small phones, standard smartphones, and larger tablets to ensure a comfortable workflow."
+      }
+    ],
+    "benefits": [
+      "High precision with up to 100 digits of significand.",
+      "Supports multiple numeral systems including binary, octal, and hexadecimal.",
+      "Simplifies complex calculus tasks like derivatives and integrals.",
+      "Highly configurable settings for display format and precision.",
+      "Includes built-in help documentation for every feature."
+    ],
+    "useCases": [
+      {
+        "title": "Academic Study",
+        "text": "Perfect for high school and college students needing help with homework, from basic arithmetic to advanced calculus."
+      },
+      {
+        "title": "Scientific Research",
+        "text": "Useful for professionals who need to utilize constants, unit conversions, and statistical regression analysis on the go."
+      },
+      {
+        "title": "Engineering Projects",
+        "text": "Manage complex calculations involving vectors, matrices, and trigonometric functions required for various engineering fields."
+      }
+    ],
+    "pros": [
+      "Wide range of advanced mathematical functions.",
+      "Excellent step-by-step educational explanations.",
+      "Supports portrait and landscape modes.",
+      "Multiple high-quality themes available.",
+      "Extensive history and memory management."
+    ],
+    "cons": [
+      "The free version contains advertisements.",
+      "Some advanced features require a purchase within the app."
+    ],
+    "whatsNew": "The latest update brings faster performance for logarithms, roots, and trigonometric functions, adds support for new mathematical operations like limits with factorials, and includes the Indonesian language.",
+    "faqs": [
+      {
+        "q": "Is HiPER Scientific Calculator free to use?",
+        "a": "Yes, the app is free to download and use, though it does contain advertisements."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, HiPER Scientific Calculator is a reputable tool available on official app stores and is safe for your device."
+      },
+      {
+        "q": "What version of Android do I need?",
+        "a": "You need Android 7.0 or higher to run this application."
+      },
+      {
+        "q": "Can I perform symbolic calculations?",
+        "a": "Yes, the app is specifically designed to handle symbolic algebra, including derivatives and integrals."
+      },
+      {
+        "q": "Does the app support tablets?",
+        "a": "Yes, it features an expanded layout specifically designed to utilize the larger screen real estate of tablets."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "12.2.2",
+    "writtenAt": "2026-12-14T16:13:45.188Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-14",
+  "fetchedAt": "2026-12-14T15:58:24.344Z"
+}

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 260215,
+  "ratings": 262904,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "0.1.240",
+  "version": "0.1.259",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 6, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "[Optimization and Adjustments]\n1. Deployment Formations can now be saved by Officer ratio\n2. Optimized the PD Assessment rankings and battle results screens\n3. Added special effects for upgrading Island Scenic Decorations\n\n[Fixes]\n1. Fixed incorrect values returned for recycling some decorations\n2. Fixed some UI display issues",
+  "updated": "2026-12-11",
+  "recentChanges": "[New Content]\n1. Gen 4 Heroes Detective Arthur, Iron Vanguard Natasha, and The Unseen Owen report for duty!\n2. All-new SR K9s Aurora and Flash join the PD!\n(The above content will gradually unlock based on each State&#39;s progress.)\n\n[Optimization and Adjustments]\n1. Optimized the PD Assessment schedule and results screen.\n2. Improved some screens for a better visual and interactive experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.slg.policewar&hl=en&gl=us",
   "privacyPolicy": "https://www.walgames.com/en/article/privacy_policy",
   "versionHistory": [
+    {
+      "version": "0.1.259",
+      "date": "2026-12-11",
+      "changes": "[New Content]\n1. Gen 4 Heroes Detective Arthur, Iron Vanguard Natasha, and The Unseen Owen report for duty!\n2. All-new SR K9s Aurora and Flash join the PD!\n(The above content will gradually unlock based on each State&#39;s progress.)\n\n[Optimization and Adjustments]\n1. Optimized the PD Assessment schedule and results screen.\n2. Improved some screens for a better visual and interactive experience."
+    },
     {
       "version": "0.1.240",
       "date": "2026-12-04",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:41:30.409Z"
+  "fetchedAt": "2026-12-14T15:50:43.269Z"
 }

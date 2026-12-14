@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 10417,
+  "ratings": 10793,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.40",
+  "version": "0.42",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://www.adaric.com/PrivacypolicyEN.html",
   "versionHistory": [
     {
+      "version": "0.42",
+      "date": "2026-12-09",
+      "changes": "🐾 New Update Available!\n-Added more relaxing tile matching levels.\n-Improved gameplay performance and stability.\n-Fixed minor bugs for a smoother experience.\nMatch, relax, and enjoy more cozy moments with adorable cats! 🐱✨"
+    },
+    {
       "version": "0.40",
       "date": "2026-12-09",
       "changes": "🐾 New Update Available!\n-Added more relaxing tile matching levels.\n-Improved gameplay performance and stability.\n-Fixed minor bugs for a smoother experience.\nMatch, relax, and enjoy more cozy moments with adorable cats! 🐱✨"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tile-manor/com.tilematch.cat",
+    "checkedAt": "2026-12-14T15:54:09.424Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Tile Manor APK Download for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:38:23.872Z"
+  "fetchedAt": "2026-12-14T15:54:09.085Z"
 }

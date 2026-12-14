@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 85137,
+  "ratings": 85188,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.210.9",
+  "version": "2.212.7",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 26, 2019",
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "recentChanges": "We worked on bug fixes and other improvements to make your experience even better.\n\nQuestions? Send us a message at support@wolt.com or ping us using the app’s chat.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.wolt.courierapp&hl=en&gl=us",
   "privacyPolicy": "https://wolt.com/en/courier-privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.212.7",
+      "date": "2026-12-12",
+      "changes": "We worked on bug fixes and other improvements to make your experience even better.\n\nQuestions? Send us a message at support@wolt.com or ping us using the app’s chat."
+    },
     {
       "version": "2.210.9",
       "date": "2026-12-07",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-14T15:52:11.730Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Wolt Courier Partner APK for Android",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:16.407Z"
+  "fetchedAt": "2026-12-14T15:52:11.302Z"
 }

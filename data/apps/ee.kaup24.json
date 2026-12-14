@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 15938,
+  "ratings": 15965,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "4.158.1",
+  "version": "4.158.2",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -38,13 +38,21 @@
   "privacyPolicy": "https://kaup24.ee/et/t/privaatsuspoliitika",
   "versionHistory": [
     {
+      "version": "4.158.2",
+      "date": "2026-12-11",
+      "changes": "Meil on nüüd midagi veelgi täiuslikumat, nimelt on Kaup24.ee mobiilne rakendus senisest veelgi mugavam! \nOotame rõõmuga Teie tagasisidet. Kommentaaride, kaebuste või ettepanekute korral võtke meiega julgesti ühendust meiliaadressil pood@kaup24.ee."
+    },
+    {
       "version": "4.158.1",
       "date": "2026-12-01",
       "changes": "Meil on nüüd midagi veelgi täiuslikumat, nimelt on Kaup24.ee mobiilne rakendus senisest veelgi mugavam! \nOotame rõõmuga Teie tagasisidet. Kommentaaride, kaebuste või ettepanekute korral võtke meiega julgesti ühendust meiliaadressil pood@kaup24.ee."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/kaup24-ee-mobiilne-e-pood/ee.kaup24",
+    "checkedAt": "2026-12-14T15:50:36.622Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Kaup24.ee Mobiilne e-pood APK | Download Official App",
@@ -136,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:48:33.894Z"
+  "fetchedAt": "2026-12-14T15:50:36.230Z"
 }

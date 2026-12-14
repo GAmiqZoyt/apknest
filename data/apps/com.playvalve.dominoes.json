@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/n6DQt-kh9ws?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 889749,
+  "ratings": 891085,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.2.0",
+  "version": "3.2.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://bluetile.com/privacy-policy.html",
   "versionHistory": [
     {
+      "version": "3.2.1",
+      "date": "2026-12-10",
+      "changes": "&gt; New challenges!\n&gt; Amazing new gifts\n&gt; Added +1000 new levels\n&gt; New games modes"
+    },
+    {
       "version": "3.2.0",
       "date": "2026-11-26",
       "changes": "&gt; New challenges!\n&gt; Amazing new gifts\n&gt; Added +1000 new levels\n&gt; New games modes"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/domino-legends-classic-game/com.playvalve.dominoes",
+    "checkedAt": "2026-12-14T15:49:18.435Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Domino Legends: Classic Game APK Download",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:47:21.981Z"
+  "fetchedAt": "2026-12-14T15:49:17.994Z"
 }

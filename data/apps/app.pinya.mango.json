@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/oUFAqqrr0CU?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 611,
+  "ratings": 615,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.74",
+  "version": "1.75",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 31, 2026",
-  "updated": "2026-12-02",
-  "recentChanges": "- Tap a badge to see its notifications (PRO)\n- Calendar icons that show today&#39;s date\n- New App Group dock widget\n- Hide unused apps automatically\n- Color filters and grayscale mode\n- Bug fixes and performance improvements",
+  "updated": "2026-12-12",
+  "recentChanges": "- Place and resize widgets freely\n- Choose what unlocks Private Space\n- Filter community themes by layout\n- Depth effect wallpaper filter\n- App names inside big Canvas apps\n- Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=app.pinya.mango&hl=en&gl=us",
   "privacyPolicy": "https://mangolauncher.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.75",
+      "date": "2026-12-12",
+      "changes": "- Place and resize widgets freely\n- Choose what unlocks Private Space\n- Filter community themes by layout\n- Depth effect wallpaper filter\n- App names inside big Canvas apps\n- Bug fixes and performance improvements"
+    },
     {
       "version": "1.74",
       "date": "2026-12-02",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:46:41.986Z"
+  "fetchedAt": "2026-12-14T15:59:41.591Z"
 }

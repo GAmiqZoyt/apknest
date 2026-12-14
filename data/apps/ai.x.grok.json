@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 4262396,
+  "ratings": 4277190,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.2.62-release.00",
+  "version": "1.2.63-release.00",
   "androidVersion": "9",
   "contentRating": "Teen",
   "adSupported": false,
@@ -37,13 +37,21 @@
   "privacyPolicy": "https://x.ai/legal/privacy-policy",
   "versionHistory": [
     {
+      "version": "1.2.63-release.00",
+      "date": "2026-12-09",
+      "changes": ""
+    },
+    {
       "version": "1.2.62-release.00",
       "date": "2026-12-09",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/grok-ai/ai.x.grok",
+    "checkedAt": "2026-12-14T15:54:39.047Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Grok APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:38:41.562Z"
+  "fetchedAt": "2026-12-14T15:54:38.299Z"
 }

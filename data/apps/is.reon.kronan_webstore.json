@@ -27,7 +27,7 @@
   "ratings": 157,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "6.0.9",
+  "version": "6.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=is.reon.kronan_webstore&hl=en&gl=us",
   "privacyPolicy": "https://kronan.is/personuverndarstefna/",
   "versionHistory": [
+    {
+      "version": "6.1.1",
+      "date": "2026-12-08",
+      "changes": "Minniháttar lagfæringar og bættur hraði."
+    },
     {
       "version": "6.0.9",
       "date": "2026-12-08",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:39:23.279Z"
+  "fetchedAt": "2026-12-14T16:03:54.659Z"
 }

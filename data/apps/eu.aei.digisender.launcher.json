@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/9y0WXiHIMyM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.8,
-  "ratings": 5511,
+  "ratings": 5510,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.22.2",
+  "version": "3.22.4",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 21, 2018",
-  "updated": "2026-12-01",
-  "recentChanges": "New in version 3.22.2:\n\n- Minor bug fixes and performance enhancements",
+  "updated": "2026-12-10",
+  "recentChanges": "New in version 3.22.4:\n\n- Minor bug fixes and performance enhancements",
   "playUrl": "https://play.google.com/store/apps/details?id=eu.aei.digisender.launcher&hl=en&gl=us",
   "privacyPolicy": "https://digisender.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.22.4",
+      "date": "2026-12-10",
+      "changes": "New in version 3.22.4:\n\n- Minor bug fixes and performance enhancements"
+    },
     {
       "version": "3.22.2",
       "date": "2026-12-01",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:30:08.658Z"
+  "fetchedAt": "2026-12-14T16:03:25.468Z"
 }

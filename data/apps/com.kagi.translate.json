@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 287,
+  "ratings": 292,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 23, 2026",
-  "updated": "2026-12-01",
-  "recentChanges": "• Authentication: an improved way to log into your Kagi accounts.\n• Redesigned Settings: a cleaner layout with dedicated sections to help you navigate better.\n• Romanization: choose whether to show it, and find it in your translation history.\n• Bug fixes and performance improvements.",
+  "updated": "2026-12-10",
+  "recentChanges": "• Proofreading is smoother and more polished, with subtle animations, haptic feedback and a drag-to-open suggestions panel\n• Bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kagi.translate&hl=en&gl=us",
   "privacyPolicy": "https://kagi.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-10",
+      "changes": "• Proofreading is smoother and more polished, with subtle animations, haptic feedback and a drag-to-open suggestions panel\n• Bug fixes and improvements"
+    },
     {
       "version": "1.3.0",
       "date": "2026-12-01",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:15:59.463Z"
+  "fetchedAt": "2026-12-14T15:59:09.395Z"
 }

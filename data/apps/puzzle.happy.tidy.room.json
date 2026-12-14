@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/xNbqkPf8DZUvh5GMot2caQARL2B93YXofrg90DKtOqKDUfKxJJuHsMKtXDcfemLRlBFCE3LzSLDxufNnghAisA"
   ],
   "video": "",
-  "score": 4.7,
-  "ratings": 12234,
-  "installs": "500,000+",
-  "minInstalls": 500000,
-  "version": "2.4",
+  "score": 4.5,
+  "ratings": 13316,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "2.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=puzzle.happy.tidy.room&hl=en&gl=us",
   "privacyPolicy": "https://bravehk.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.6",
+      "date": "2026-12-11",
+      "changes": "+ Update content"
+    },
     {
       "version": "2.4",
       "date": "2026-12-10",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:31:09.077Z"
+  "fetchedAt": "2026-12-14T15:42:48.857Z"
 }

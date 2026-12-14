@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/8i38Daeqtd4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 123962,
+  "ratings": 123963,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.4.15",
@@ -45,7 +45,10 @@
       "changes": "We&#39;re always working to make sure you have the best game possible! In our latest update, we&#39;ve addressed a couple bugs, and the stable is now much nicer for you!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.starstable.ssom",
+    "com.starstable.horses"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:50:11.409Z"
+  "fetchedAt": "2026-12-14T16:00:43.742Z"
 }

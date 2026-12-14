@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 10265,
+  "ratings": 10279,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.106.2",
+  "version": "4.106.3",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ispring.islearn&hl=en&gl=us",
   "privacyPolicy": "http://www.ispringsolutions.com/company/policy/privacy.html",
   "versionHistory": [
+    {
+      "version": "4.106.3",
+      "date": "2026-12-08",
+      "changes": "🏗️ Building a better app! This update focuses on improved functionality and bug fixes for a more enjoyable experience."
+    },
     {
       "version": "4.106.2",
       "date": "2026-12-08",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T13:12:44.185Z"
+  "fetchedAt": "2026-12-14T16:02:21.053Z"
 }

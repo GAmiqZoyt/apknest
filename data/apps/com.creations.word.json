@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 195,
+  "ratings": 231,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.6.0",
+  "version": "1.6.1",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "Word Road now speaks Spanish, German and Brazilian Portuguese: choose your language in Settings. Go ad-free with the new No Ads option. Plus bug fixes and improvements.",
+  "updated": "2026-12-13",
+  "recentChanges": "Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.creations.word&hl=en&gl=us",
   "privacyPolicy": "https://kooply.com/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "1.6.1",
+      "date": "2026-12-13",
+      "changes": "Bug fixes and stability improvements."
+    },
     {
       "version": "1.6.0",
       "date": "2026-12-10",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:55:02.833Z"
+  "fetchedAt": "2026-12-14T15:57:33.210Z"
 }

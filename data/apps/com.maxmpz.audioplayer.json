@@ -1,0 +1,146 @@
+{
+  "appId": "com.maxmpz.audioplayer",
+  "slug": "poweramp-music-player",
+  "title": "Poweramp Music Player",
+  "summary": "The ultimate music player for Android with equalizer and bass boost",
+  "description": "Poweramp plays local music files and radio streams in various formats, including Hi-Res, with powerful Bass/Treble and Equalization controls.\n\nFeatures\n===\n• Audio engine:\n  • supports hi-res output\n  • custom DSP, including updated Equalizer/Tone/Stereo expand, and the Reverb/Tempo effects\n  • unique DVC (Direct Volume Control) mode allowing powerful equalization/bass/tone control without distortion\n  • internal 64bit processing\n  • AutoEq presets\n  • configurable per-output Options\n  • configurable resampler, dither options\n  • opus, tak, mka, dsd dsf/dff formats support\n  • radios/streams in .m3u format\n  • gapless smoothing\n\n• UI:\n  • visualizations (.milk presets and spectrum)\n  • synchronized/plain lyrics\n  • Light and Dark skins included, both with Pro Buttons and Static Seekbar options\n  • as previously, 3rd party skins are available\n\nOther features:\n- multiband graphical equalizer for all supported formats, built-in and custom presets. Up to 32 bands supported\n- parametric equalizer mode where each band is added and configured separately\n- separate powerful Bass/Treble\n- stereo eXpansion, mono mixing, balance, tempo control, reverb, system MusicFX (if supported by the device)\n- Android Auto\n- Chromecast\n- Direct Volume Control (DVC) for extended dynamic range and really deep bass\n- crossfade\n- gapless \n- replay gain\n- plays songs from folders and from own library\n- dynamic queue\n- lyrics support, including lyrics search via plugin\n- embed and standalone .cue files support\n- support for m3u, m3u8, pls, wpl playlists, playlist importing and exporting\n- downloads missing album art\n- artist images downloading\n- custom visual themes, skins available on Play\n- widgets with an advanced customization\n- lock screen options\n- Milkdrop compatible visualization support (and 3rd party downloadable visualizations)\n- tag editor\n- audio info with detailed audio processing information\n- high level of customization via settings\n\n* Android Auto, Chromecast are trademarks of Google LLC.\n\nThis version is 15 days full featured Trial. See Related Apps for Poweramp Full Version Unlocker or use Buy option in Poweramp settings to buy the Full Version.\n\nAll Permissions in Details :\n• Modify or delete the contents of your shared storage  -  to read or modify your media files, including playlists, album covers, CUE files, LRC files on the older versions of Androids\n• Foreground Service  - to be able to play music in the background\n• Modify system settings; Disable your screen lock; This app can appear on top of other apps - optional - to enable player on the lock screen\n• Prevent phone from sleeping - to be able to play music in background on old Androids\n• Full network access - to search for covers and play http streams, for Chromecast\n• View network connections - to be able to load covers only via wifi\n• Modify audio settings - to be able to switch audio to speaker\n• Send sticky broadcast - for 3rd party APIs accessing Poweramp\n• Access Bluetooth settings - to be able to get Bluetooth parameters on old Androids\n• Set Volume Key Long Press Listener - optional - to set previous/next track action to volume buttons\n• Control vibration - to enable vibration feedback for headset button presses\n• Allow app to send you notifications - optional - to show the playback notification\n• Allow app to find, connect to, and determine the relative position of nearby devices (Pair with Bluetooth devices; Connect to paired Bluetooth devices) - to be able to get/control Bluetooth output parameters",
+  "developer": "Poweramp Software Design (Max MP)",
+  "developerWebsite": "http://powerampapp.com/",
+  "genre": "Music & Audio",
+  "genreId": "MUSIC_AND_AUDIO",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/-21ASw97RWIu-CnDVbEEtTrfVIDqpfhY4eofgk5aT98q4E8jnrMVxNqI0J7JYgRTkHjoOoWM58ScUzu30cxevQ",
+  "headerImage": "https://play-lh.googleusercontent.com/U4KEfDh7gSSj_hcXBpSg4NvBwUxe71J3PFPNmcxsWxaSgGOaUyshZit31-dx05lSGnhK-Hyh4IVG6D1lmh0",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/Fdo6u2psYiIECcCdsFAll11hhKMiIZrKDYa3s6mYuTmnNkVireLVbf9HxnAu5SSBiLDuIaxnHb0dJJh7xC7Eiw",
+    "https://play-lh.googleusercontent.com/8cKf7K7Ts2ge0Y_gF0ZqfR96Ycn0BEFldEBCROBPcFwKoq2t5yKRZSuJUrWk_2cLp4kw3MPbWoKMLAPqTpmi8w",
+    "https://play-lh.googleusercontent.com/W_ZO0SgF_dbjb6ITuWWiEgKH8tq-ddkZufuSRdyYMAzG6UJdXwmuaiJas26ZG7sWpBbq3-DHJS21FRbzRnNQ",
+    "https://play-lh.googleusercontent.com/ygWkhPjV1ZH6C5LQhduPlM2qE68KM12E0z7qHajeUUJSLHMDuirQlAf-0FYriv3oSfcxhfxrCtI7ZmcBcdSsvEc",
+    "https://play-lh.googleusercontent.com/ThCQO-FTEyxK0stxxAH1C9kLatR3Yj8RsClkJ2dpHBt1LfLMs1M-WceW3jDBh8Od3JrrmAT-JoU4_sMwc_O_tA",
+    "https://play-lh.googleusercontent.com/zVZZvPRlUHa06iDpjRSPtQrnPlzqx3gBBBZIP-aBValZZKXGx-ps9zFvl_XA24bgjjIBLsK83pbBMzz-o7Hy4A",
+    "https://play-lh.googleusercontent.com/49hgqAYqzI873oyqi0Qeja16ecgP3sgC823r9_EnhfsGlYF1KMCZhY9lgTdJkF1ZPbHLlAmF0fE6bPGP61h1",
+    "https://play-lh.googleusercontent.com/7u_y2PtPvleqxZBA0L31uLUlXAZKSCB3dEwQHDCUjvnV9qyfllIiDMxPso5iMWkTT7e1O1CHKGQKA3iGXE8I"
+  ],
+  "video": "https://www.youtube.com/embed/phKBDNdtIpY?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.1,
+  "ratings": 1368349,
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "version": "build-1035-bundle-play",
+  "androidVersion": "5.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 1, 2010",
+  "updated": "2026-12-13",
+  "recentChanges": "• new Blended skin option\n• workaround for DVC + BT AAC/SBC codecs silence (enables Compensate DVC volume) on Samsung OneUI 9.0\n• the current track&#39;s genre is now sent over AVRCP\n• DAPs without DVC: No Headroom Gain Reduction option is now available\n• LG Android 15+: DSD64/128 DoP support (for custom ROMs supporting that)\n• removed the implicit 1.5x gain multiplier from Low Pass parametric filters; existing presets updated to compensate\n• bug fixes, stability, and other small improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer&hl=en&gl=us",
+  "privacyPolicy": "https://www.iubenda.com/privacy-policy/8016901/full-legal",
+  "versionHistory": [
+    {
+      "version": "build-1035-bundle-play",
+      "date": "2026-12-13",
+      "changes": "• new Blended skin option\n• workaround for DVC + BT AAC/SBC codecs silence (enables Compensate DVC volume) on Samsung OneUI 9.0\n• the current track&#39;s genre is now sent over AVRCP\n• DAPs without DVC: No Headroom Gain Reduction option is now available\n• LG Android 15+: DSD64/128 DoP support (for custom ROMs supporting that)\n• removed the implicit 1.5x gain multiplier from Low Pass parametric filters; existing presets updated to compensate\n• bug fixes, stability, and other small improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Poweramp Music Player APK - Premium Audio for Android",
+    "metaDescription": "Enhance your listening experience with Poweramp Music Player. Enjoy high-res audio, advanced equalizers, and full format support on your Android device.",
+    "intro": [
+      "Poweramp Music Player is a powerful audio application designed for users who want complete control over their music library and sound quality. Developed by Max MP, it offers a sophisticated way to manage and play local music files on Android devices.",
+      "The app distinguishes itself with a high-fidelity audio engine, advanced internal 64-bit processing, and extensive customization options. Whether you are an audiophile or a casual listener, its flexible settings and deep sound shaping tools provide a premium experience for every track."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Advanced Audio Engine",
+        "text": "Supports hi-res output and various file formats like opus, tak, dsd, and mka with high-precision internal processing."
+      },
+      {
+        "title": "Precise Equalization",
+        "text": "Features a multiband graphical and parametric equalizer with independent bass and treble controls for tailored sound profiles."
+      },
+      {
+        "title": "Direct Volume Control",
+        "text": "The unique DVC mode allows for powerful sound adjustment and deep bass response without introducing audio distortion."
+      },
+      {
+        "title": "Visual Customization",
+        "text": "Change the look of your player with built-in light and dark skins, support for third-party themes, and dynamic visualizations."
+      },
+      {
+        "title": "Smart Library Management",
+        "text": "Organizes your collection by folders or internal library tags and supports automatic downloading of missing album art and artist images."
+      },
+      {
+        "title": "Connectivity Support",
+        "text": "Easily cast your music via Chromecast or integrate it into your vehicle's audio system using Android Auto."
+      }
+    ],
+    "benefits": [
+      "Experience crystal clear audio quality with high-res output.",
+      "Fine-tune every frequency to match your preferred listening style.",
+      "Seamlessly play music without annoying pauses between tracks.",
+      "Manage your local files and playlists with a highly intuitive interface.",
+      "Enhance the aesthetic of your player with downloadable visual themes."
+    ],
+    "useCases": [
+      {
+        "title": "High-Quality Listening",
+        "text": "Perfect for users who store high-resolution audio files on their device and want to hear every detail."
+      },
+      {
+        "title": "In-Car Audio",
+        "text": "Use the Android Auto integration to enjoy your curated music collection safely and easily while driving."
+      },
+      {
+        "title": "Multi-Room Casting",
+        "text": "Stream your local library directly to compatible speakers or devices using the built-in Chromecast feature."
+      }
+    ],
+    "pros": [
+      "Incredible sound customization options.",
+      "Wide range of file format compatibility.",
+      "Highly responsive and feature-rich interface.",
+      "Regular updates and improvements."
+    ],
+    "cons": [
+      "The interface may feel complex for beginners.",
+      "Full access to all features requires a separate purchase."
+    ],
+    "whatsNew": "The latest version adds a new blended skin option, improved DSD support for specific devices, and various stability fixes for a smoother playback experience.",
+    "faqs": [
+      {
+        "q": "Is Poweramp Music Player free to use?",
+        "a": "The app provides a full-featured trial version. You can unlock the full version through an in-app purchase."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, Poweramp is a well-established, legitimate application from a trusted developer."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "While primarily designed for mobile devices, the app's features are focused on the Android mobile experience."
+      },
+      {
+        "q": "Can I use it to play my own music files?",
+        "a": "Absolutely, the app is built specifically to play local music files and streams stored on your device."
+      },
+      {
+        "q": "Does it support Bluetooth devices?",
+        "a": "Yes, the app is designed to work with Bluetooth headsets and can manage various Bluetooth output parameters."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "build-1035-bundle-play",
+    "writtenAt": "2026-12-14T16:11:36.421Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-14",
+  "fetchedAt": "2026-12-14T15:58:09.152Z"
+}

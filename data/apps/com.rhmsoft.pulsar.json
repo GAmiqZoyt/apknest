@@ -1,0 +1,146 @@
+{
+  "appId": "com.rhmsoft.pulsar",
+  "slug": "pulsar-music-player",
+  "title": "Pulsar Music Player",
+  "summary": "Full featured mp3 and audio player with Chromecast and Android Auto support.",
+  "description": "Pulsar Music Player has long been one of the best music players on Android. It is an offline audio player without advertisements. Its gorgeous user interface matches every single detail of the material design guidelines.\n\nPulsar contains almost every necessary feature to fulfill all of your musical needs including: gapless playback, lyrics display, crossfade, play speed adjustment, tag editing, last.fm scrobbling, Chromecast, voice command, Android Auto, equalizer, music visualizer, audio balance, ReplayGain, sleep timer, etc.\n\nPulsar is the ultimate audio player on Android, with millions of downloads. It has been translated into 36 different languages.\n\nKey Features:\n\n✓ Gorgeous user interface and animation with material design.\n✓ Manage and play music by album, artist, folder, and genre.\n✓ Smart playlists with most played, recently played, and newly added tracks.\n✓ Automatic sync missing album/artist images.\n✓ Fast search across albums, artists, and songs.\n✓ Resizable home screen widget.\n✓ Gapless playback support.\n✓ Play speed adjustment.\n✓ Crossfade support.\n✓ Replay gain volume normalization.\n✓ Built-in metadata tag editor (mp3 and more).\n✓ Display lyrics (embedded and lrc file).\n✓ Sava/restore playback position (useful for podcast and audiobook).\n✓ Music visualizer rendering.\n✓ Chromecast (Google Cast) support.\n✓ Google voice commands support.\n✓ Android Auto support.\n✓ Disable car auto play on Bluetooth.\n✓ Sound balance adjustment.\n✓ Last.fm scrobbling.\n✓ Various colorful themes.\n✓ Free of advertisements.\n✓ Sleep timer.\n\nPulsar supports standard music file types including mp3, aac, flac, ogg, wav and etc.\nIf you cannot find your music in Pulsar, please click the “rescan library” menu item from the action bar to rescan your device.\n\nPulsar audio player has a complete online user manual, click here:\nhttps://rhmsoft.com/pulsar/help/help.html\n\nIf you can help to translate this mp3 player to your native language, or there is any mistake in current translation, please contact our email: support@rhmsoft.com.\n\nIf you run into any issues or have any suggestions while using this mp3 player, please feel free to contact us: support@rhmsoft.com.\nYou can also share your comments to the Pulsar audio player thread on xda-developers: \nhttp://forum.xda-developers.com/android/apps-games/app-pulsar-music-player-t3197336\n\nThanks for using Pulsar Music Player!\n\nAlbum and artist images used in the screenshots are licensed under Public Domain License:\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+  "developer": "Rhythm Software",
+  "developerWebsite": "https://rhmsoft.com/pulsar/index.html",
+  "genre": "Music & Audio",
+  "genreId": "MUSIC_AND_AUDIO",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/41Kj08OZnkmKwL-wyxl8-SnhiWUr2WSW-Jf3KqOti8KqNtycWvMDLCUyaBt7hQevzxUW8036smSgRzJLorHUmw",
+  "headerImage": "https://play-lh.googleusercontent.com/mD0uWy21ygVsIt1KMmqZ1zVjXvsj7238Aax4dniJojgkipMFCK1WSDps_D0Myx4kK46Y77CRKXVolULmylIVqQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/teccDluqeCwYX2095fu2zgToh6GiAV_d5fIkx6p-ksfbHXwOQs_L4HmTUW9b-quJY0nGnWw2m2amVWIA0C64TQ",
+    "https://play-lh.googleusercontent.com/K-rihx6DoBJ6ftYk0BB3N3bgPm_gvDgHVTF2OavlopGRCqxKTLGs4HLPdBzp7Xh-41F5cHDajl7PDBc_7aTaPnA",
+    "https://play-lh.googleusercontent.com/NzKVdOqRm5wVMi4UH813EHof2RkdmFGcWkV4XcQSpDOcAMor3WTvMfQ5DWBMNJB9ttXg56iP7Zf90WLST_0K",
+    "https://play-lh.googleusercontent.com/0lbLt2ymBcn_xKO1mDjKbBnxpCDj_2oSgmi7CXY_3QxPqkPJ7-Ty1yhRlDSoEtwxs0ZvqtgC5Kvr7g7UJJVFSf0",
+    "https://play-lh.googleusercontent.com/LoMpWxiJGWhC4fzA1vsoIOCwWKDfwXjbGiALIseES8uevGsWQCs0bPmGlESyjndEz-gTU-tPpY68NY8fD9t-",
+    "https://play-lh.googleusercontent.com/73km5ZW_GNsgEXJ5pRXtRkd9FmiEJsBfLeu4gsLsqQpVia9dMiZt10sDZ61hROtr9GV4QFhLWDcTV8-2yQ6gWQ",
+    "https://play-lh.googleusercontent.com/I8IBHE4Z_seRXYFyvfe-zSFZbSI1wHymiYNlXn5p-l4cTEzr60-OUJEgBPMtc3sok968RDvlP7V9B-1ECj9xT6U",
+    "https://play-lh.googleusercontent.com/5gjtOxOGlv6u9CML0g2UTGqxTjSfIgSDp49ChoglWPQJ25UpHmksbQmvCaGXzWm07JhqabfWD5Bi54wQuXDERA"
+  ],
+  "video": "https://www.youtube.com/embed/vJH80JdW87k?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.6,
+  "ratings": 241585,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "1.14.2",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Sep 8, 2015",
+  "updated": "2026-11-27",
+  "recentChanges": "✓ Fixed an issue with the toolbar SearchView back button on Moto devices.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.rhmsoft.pulsar&hl=en&gl=us",
+  "privacyPolicy": "https://rhmsoft.com/privacy.html",
+  "versionHistory": [
+    {
+      "version": "1.14.2",
+      "date": "2026-11-27",
+      "changes": "✓ Fixed an issue with the toolbar SearchView back button on Moto devices."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download Pulsar Music Player APK for Android",
+    "metaDescription": "Get the official Pulsar Music Player APK. A clean, offline audio player for Android with Chromecast support, no ads, and a beautiful interface.",
+    "intro": [
+      "Pulsar Music Player is a comprehensive offline audio application designed for Android users who value a clean and efficient way to listen to their local music library. It is perfect for anyone who wants a dedicated player that works seamlessly without needing a constant internet connection.",
+      "This app is well-regarded for its commitment to a smooth experience, offering a beautiful design that follows standard interface guidelines. It is packed with essential audio features, making it a reliable choice for managing large collections of songs on your phone or tablet."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Smart Library Management",
+        "text": "Easily organize and browse your music collection by artist, album, genre, or specific folders on your device."
+      },
+      {
+        "title": "Advanced Playback Options",
+        "text": "Enjoy features like gapless playback, crossfade, and adjustable playback speeds for a customized listening experience."
+      },
+      {
+        "title": "Smart Playlists",
+        "text": "The app automatically generates playlists for your most played, recently played, and newly added tracks."
+      },
+      {
+        "title": "Connectivity Support",
+        "text": "Stream your music wirelessly using Chromecast or control your tunes easily while driving with full Android Auto integration."
+      },
+      {
+        "title": "Customizable Experience",
+        "text": "Personalize the app with a variety of themes and use the built-in equalizer or visualizer to fine-tune your audio output."
+      },
+      {
+        "title": "Metadata Editing",
+        "text": "Keep your library tidy with an integrated tag editor that allows you to manage song information and display lyrics directly."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no advertisements.",
+      "Works entirely offline for privacy and convenience.",
+      "Supports a wide range of formats including MP3, FLAC, and WAV.",
+      "Battery-efficient performance for long listening sessions.",
+      "Helpful tools like sleep timers and playback position saving."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Connect to your car's system via Android Auto for safe and simple music navigation while driving."
+      },
+      {
+        "title": "Home Entertainment",
+        "text": "Cast your favorite albums or local playlists to your smart speakers or TV using Chromecast support."
+      },
+      {
+        "title": "Audiobook Listening",
+        "text": "Save your playback position, making it easy to pick up exactly where you left off in an audiobook or long podcast."
+      }
+    ],
+    "pros": [
+      "Clean and intuitive material design interface.",
+      "Includes Chromecast and Android Auto support.",
+      "Zero advertisements or in-app purchases.",
+      "Includes useful metadata tag editing capabilities."
+    ],
+    "cons": [
+      "Requires Android 6.0 or higher.",
+      "Focused on local files only, not streaming services."
+    ],
+    "whatsNew": "The latest version resolves a bug related to the search button in the toolbar on Moto devices.",
+    "faqs": [
+      {
+        "q": "Is Pulsar Music Player free?",
+        "a": "Yes, Pulsar is completely free to use and does not contain any advertisements or hidden in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the original and unmodified version of the app from the developer, ensuring it is safe for your device."
+      },
+      {
+        "q": "Does it support high-quality audio files?",
+        "a": "Yes, it supports standard formats including MP3, AAC, FLAC, OGG, and WAV."
+      },
+      {
+        "q": "Can I use it on Android Auto?",
+        "a": "Yes, Pulsar features built-in support for Android Auto, allowing you to control your music playback from your car dashboard."
+      },
+      {
+        "q": "Why can I not see my music files?",
+        "a": "If your files are missing, simply open the app menu and select the rescan library option to refresh your file list."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.14.2",
+    "writtenAt": "2026-12-14T16:20:11.742Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-14",
+  "fetchedAt": "2026-12-14T15:58:09.889Z"
+}

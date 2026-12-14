@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.2.36",
+  "version": "2.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 11, 2024",
-  "updated": "2026-08-10",
-  "recentChanges": "",
+  "updated": "2026-12-12",
+  "recentChanges": "Fixed switching between children and between schools.\nFixed the PIN screen getting stuck after a cancelled security check.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lms.ejournal&hl=en&gl=us",
   "privacyPolicy": "https://onlineschool.emis.ge/privacy_policy",
   "versionHistory": [
+    {
+      "version": "2.0.1",
+      "date": "2026-12-12",
+      "changes": "Fixed switching between children and between schools.\nFixed the PIN screen getting stuck after a cancelled security check."
+    },
     {
       "version": "1.2.36",
       "date": "2026-08-10",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:25.776Z"
+  "fetchedAt": "2026-12-14T16:03:36.647Z"
 }

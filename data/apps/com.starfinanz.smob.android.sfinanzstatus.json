@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 768512,
+  "ratings": 768553,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "9.0.2",
@@ -50,7 +50,17 @@
       "changes": "+ Viel Neues kommt mit der Version 9.0.1 +\n\n- Die Startseite und das Profil wurden überarbeitet.\n- Kontofunktionen sind jetzt per Longpress direkt erreichbar.\n- Die Finanzübersicht lässt sich individueller gestalten.\n- Neu: Mehr Services im Bereich Immobilie und der neue Bereich Vorteilswelt mit Reisen und Tickets (bei teilnehmenden Sparkassen).\n\n- Außerdem hält Google Pay Einzug in die App."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.starfinanz.smob.android.sfinanzstatus",
+    "com.starfinanz.mobile.android.pushtan",
+    "com.starfinanz.mobile.android.sbusiness",
+    "de.starfinanz.fico2.xamarin.neutral",
+    "de.starfinanz.fico2.xamarin",
+    "com.starfinanz.mobile.android.invest",
+    "com.starfinanz.mobile.android.bwpushtan",
+    "com.starfinanz.smob.android.bwmobilbanking",
+    "com.starfinanz.smob.android.starmoney"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-11T16:33:58.818Z"
@@ -156,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:36:22.342Z"
+  "fetchedAt": "2026-12-14T16:00:43.034Z"
 }

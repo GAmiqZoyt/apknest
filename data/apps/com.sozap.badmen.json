@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/vCwnASrMmxY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 334567,
+  "ratings": 334583,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.3.0",
@@ -45,7 +45,14 @@
       "changes": "NEW: CLOTHES &amp; CLOTHES SKINS\nYour robber finally gets a wardrobe.\n- 3 new outfits — Gentleman suit, Overall, Sweatsuit — each with skins to collect: Big Pimpin&#39;, Jailbird, VHS Flex, Street Sifu and more.\n- New Clothes screen in Equipment: preview outfits and skins in 3D.\n- Hide your armor so your outfit shows on the heist.\n- Clothes and skins drop from Vanity Crates.\n- Your whole crew sees your look, in lobby and on the job.\nPlus stability fixes and improvements."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.sozap.badmen",
+    "com.sozap.questopia",
+    "com.sozap.warehousematch",
+    "com.sozap.pixelshooter",
+    "com.sozap.traindefense",
+    "com.sozap.fishraid"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -138,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:49:47.636Z"
+  "fetchedAt": "2026-12-14T16:00:36.056Z"
 }

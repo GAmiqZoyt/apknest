@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 1215719,
+  "ratings": 1215786,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.22.1",
+  "version": "4.23.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=im.thebot.messenger&hl=en&gl=us",
   "privacyPolicy": "https://astratech.ae/platform-terms/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "4.23.1",
+      "date": "2026-12-07",
+      "changes": "Send faster, Call clearer. This update tidies up a few things behind the scenes so your calls connect better and your money moves without a hitch."
+    },
     {
       "version": "4.22.1",
       "date": "2026-11-27",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:36:45.386Z"
+  "fetchedAt": "2026-12-14T15:48:26.931Z"
 }

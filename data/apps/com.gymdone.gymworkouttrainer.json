@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 11221,
+  "ratings": 11223,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "91.4.0",
+  "version": "91.4.11",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 27, 2018",
-  "updated": "2026-12-05",
-  "recentChanges": "- All-new workout experience: redesigned set logging with quick weight entry, warm-up sets, personal records and a smarter rest timer\n - Redesigned workout summary: muscles worked, session stats and easy sharing\n- Smoother and faster: fixed crashes, snappier stats screens\n- Full support for Android 16 and the latest devices",
+  "updated": "2026-12-12",
+  "recentChanges": "- Fixed a crash when leaving an exercise right after opening it.\n- Google sign-in now uses the new Android sign-in system.\n- Preparation for automatic sign-in when you move to a new phone.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gymdone.gymworkouttrainer&hl=en&gl=us",
   "privacyPolicy": "http://gymdone.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "91.4.11",
+      "date": "2026-12-12",
+      "changes": "- Fixed a crash when leaving an exercise right after opening it.\n- Google sign-in now uses the new Android sign-in system.\n- Preparation for automatic sign-in when you move to a new phone."
+    },
     {
       "version": "91.4.0",
       "date": "2026-12-05",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:47:17.604Z"
+  "fetchedAt": "2026-12-14T16:00:18.128Z"
 }

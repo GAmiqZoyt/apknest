@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 2250,
+  "ratings": 2289,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.13.0",
+  "version": "1.13.2",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 7, 2024",
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "recentChanges": "1. Use glossary groups in simultaneous interpretation and online meeting interpretation. Create groups in the desktop app or on the web.\n2. Two-Way Interpretation adds Extended Display mode. Show captions on a connected external display if your phone’s system supports it.\n3. Simultaneous interpretation and Conversation Translation now support USB microphones, including wireless models with USB receivers.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.transgull.translator&hl=en&gl=us",
   "privacyPolicy": "https://transgull.com/about/privacy",
   "versionHistory": [
+    {
+      "version": "1.13.2",
+      "date": "2026-12-12",
+      "changes": "1. Use glossary groups in simultaneous interpretation and online meeting interpretation. Create groups in the desktop app or on the web.\n2. Two-Way Interpretation adds Extended Display mode. Show captions on a connected external display if your phone’s system supports it.\n3. Simultaneous interpretation and Conversation Translation now support USB microphones, including wireless models with USB receivers."
+    },
     {
       "version": "1.13.0",
       "date": "2026-12-06",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:16:04.610Z"
+  "fetchedAt": "2026-12-14T15:59:13.036Z"
 }

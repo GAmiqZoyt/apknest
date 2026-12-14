@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 3116,
+  "ratings": 3610,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.12",
+  "version": "1.0.14",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 3, 2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "recentChanges": "Ready to race? Go full throttle for victory!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.peb.autorace&hl=en&gl=us",
   "privacyPolicy": "https://peb.kr/peb/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.14",
+      "date": "2026-12-14",
+      "changes": "Ready to race? Go full throttle for victory!"
+    },
     {
       "version": "1.0.12",
       "date": "2026-12-10",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:29:08.521Z"
+  "fetchedAt": "2026-12-14T16:03:18.929Z"
 }

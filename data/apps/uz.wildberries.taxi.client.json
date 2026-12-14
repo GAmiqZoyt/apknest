@@ -20,10 +20,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 67608,
+  "ratings": 68042,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.42",
+  "version": "1.0.43",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -34,6 +34,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=uz.wildberries.taxi.client&hl=en&gl=us",
   "privacyPolicy": "https://legal.wildberries.ru/privacy-policy-taxi/",
   "versionHistory": [
+    {
+      "version": "1.0.43",
+      "date": "2026-12-12",
+      "changes": "Внешне мы ничего не меняли. Просто сделали так, чтобы внутри всё чуть лучше «дружило» между собой"
+    },
     {
       "version": "1.0.42",
       "date": "2026-12-03",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:40:53.166Z"
+  "fetchedAt": "2026-12-14T15:57:49.047Z"
 }

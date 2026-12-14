@@ -2,8 +2,8 @@
   "appId": "com.alcambio.app",
   "slug": "al-cambio-dolar-en-venezuela",
   "title": "Al Cambio - Dólar en Venezuela",
-  "summary": "Instantly convert from Bolivar to Dollar, Euro, and other currencies.",
-  "description": "Al Cambio is the essential tool for staying informed about the dollar in Venezuela. Make your calculations in seconds and stay up-to-date with features designed for you!\n\nWith Al Cambio you can:\n\n💵 Check the official BCV rates and convert them into bolivars, Colombian pesos (COP), or Brazilian reals (BRL).\n\n🧮 Use the calculator with the current rate or the next BCV rate, ideal for comparing and anticipating official exchange rates.\n\n🔢 Enjoy greater precision, as calculations now use all decimal places published by the BCV.\n\n💱 Explore the new BCV rate presentation, which gives greater prominence to the dollar and the euro with four visible decimal places and a clearer view.\n\n📊 Follow the dollar's evolution with interactive 7-, 30-, and 90-day charts.\n\n📲 Easily share your calculations via WhatsApp, email, or the app of your choice.\n\n👤 Create Payment Profiles to send and receive bank details (Mobile Payment, national accounts, Zelle).\n\n⚡ Access the USDT Rate (P2P): a prominent benchmark, calculated from verified Binance P2P ads and updated hourly.\n\n🌍 Available Currencies:\n• Official Dollar of the Central Bank of Venezuela (BCV)\n• Euro (BCV)\n• Colombian Peso (COP)\n• Brazilian Real (BRL)\n• Other currencies published by the BCV\n\n🪙 Crypto Benchmarks:\nUSDT Rates (P2P, Binance Market)\n• Average USDT\n• Buy\n• Sell\n\n📌 Important Note:\nAl Cambio exclusively uses official rates published by the Central Bank of Venezuela: https://www.bcv.org.ve/. We are not affiliated with any government entity nor do we set the rates displayed in the app.\n\nThe official BCV rates are updated solely as published by the agency, and the USDT (P2P) Rate is shown as a statistical reference for a decentralized market. Neither rate is equivalent to a guaranteed value nor constitutes a financial recommendation.\n\nFor more information, please see our Privacy Policy and Terms of Use at: https://alcambio.app/privacypolicy",
+  "summary": "Dollar and euro BCV exchange rate today. Use the calculator to find out how much it is in bolivars.",
+  "description": "Check the BCV dollar exchange rate in Venezuela today, review the BCV euro exchange rate, and use the calculator to find out how much it is in bolivars. With Al Cambio, you can also check rates from previous dates, track the USDT value, and share a calculation along with your Mobile Payment details.\n\n🧮 Your dollar and bolivar calculator\n\nEnter an amount in dollars to see its equivalent in bolivars, or start with the amount in bolivars. If you have multiple amounts, you can add or subtract them and share the result.\n\nChoose between BCV dollar, BCV euro, USDT, average dollar, and Colombian peso (COP). The average dollar is calculated from two values: the BCV dollar rate and the USDT reference rate in bolivars. If you prefer to calculate with your own value, you can enter a custom rate.\n\nSet your default currency to appear first every time you open the calculator.\n\n📷 Price Scanner\n\nAre you in a store and want to know how much a product costs in bolivars? Point your camera at the price and you'll see its equivalent without having to type it in.\n\n📅 Calculate with the next BCV rate\n\nAs soon as the Central Bank of Venezuela (BCV) publishes the dollar or euro exchange rate for the next value date, you can use it in the calculator. Select that date and enter your amount to see its equivalent in bolivars, even before the rate takes effect.\n\nYou can also calculate with today's current rate or check the calendar to see what the official rate was on a previous date. The calculator uses all the decimal places published by the BCV.\n\n📊 Charts of the BCV dollar, USDT, and the gap\n\nUse Al Cambio as a monitor of the dollar in Venezuela. Explore the interactive charts to see how the BCV dollar has changed over the last week, in recent months, or over the course of a year.\n\nCheck the USDT buy, sell, and average exchange rates in bolivars, updated hourly with data from Binance P2P. The USDT chart allows you to track these three values ​​over the last 24 hours, 7 days, one month, three months, six months, or one year. To compare USDT with the BCV dollar, open the exchange rate gap chart. There you'll see the difference in bolivars and as a percentage, and how that difference has changed over time.\n\n💬 Share the amount and your Mobile Payment details\n\nWhen someone asks you for the amount in bolivars and your Mobile Payment details, you can send them both in a single message. Save your Mobile Payment details, bank accounts, Zelle, or digital wallets in your Payment Profiles. After calculating, choose the profile you want to share and send it along with the result via WhatsApp or your preferred app. You can also copy just the amount.\n\n🔔 Daily Rates at Your Fingertips\n\nAdd a widget to check rates from your phone's home screen. You can also receive notifications and share the daily rates.\n\n⭐ Al Cambio Premium\n\nWith Premium, you can check rates, use the calculator, and explore charts without ads. If your account has a free trial available, you can try Premium for 7 days.\n\nInformation Sources\n\nAl Cambio is an independent app for checking rates and calculating amounts. The official dollar and euro rates come from the Central Bank of Venezuela. The USDT reference is calculated from Binance P2P ads. Al Cambio does not set rates and is not affiliated with any government entity.\n\nCentral Bank of Venezuela: https://www.bcv.org.ve/\nPrivacy Policy and Terms of Use: https://alcambio.app/privacypolicy",
   "developer": "1969 Avenue",
   "developerWebsite": "https://alcambio.app/",
   "genre": "Finance",
@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 129818,
+  "ratings": 130116,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "8.3.0",
+  "version": "8.3.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 20, 2020",
-  "updated": "2026-11-26",
-  "recentChanges": "* Perfiles de pago renovados.\n* Guarda tus billeteras digitales.\n* Nueva gráfica de la brecha cambiaria.",
+  "updated": "2026-12-09",
+  "recentChanges": "- Se agrega compartir a la gráfica de la brecha.\n- Corrección de anuncios en Premium.\n- Optimización general.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.alcambio.app&hl=en&gl=us",
   "privacyPolicy": "https://alcambio.app/privacypolicy",
   "versionHistory": [
+    {
+      "version": "8.3.2",
+      "date": "2026-12-09",
+      "changes": "- Se agrega compartir a la gráfica de la brecha.\n- Corrección de anuncios en Premium.\n- Optimización general."
+    },
     {
       "version": "8.3.0",
       "date": "2026-11-26",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:13:48.331Z"
+  "fetchedAt": "2026-12-14T16:02:28.644Z"
 }

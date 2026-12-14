@@ -25,11 +25,11 @@
   ],
   "video": "https://www.youtube.com/embed/Wm3KRIFG9V8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 251211,
+  "ratings": 251662,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "34.1.910",
-  "androidVersion": "7.0",
+  "version": "34.5.915",
+  "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://www.smart-id.com/data-protection/",
   "versionHistory": [
     {
+      "version": "34.5.915",
+      "date": "2026-12-08",
+      "changes": "•\tRemember to download the latest version of the Smart-ID app to get the best experience!"
+    },
+    {
       "version": "34.1.910",
       "date": "2026-11-09",
       "changes": "•\tRemember to download the latest version of the Smart-ID app to get the best experience!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/smart-id/com.smart_id",
+    "checkedAt": "2026-12-14T15:50:26.521Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Smart-ID APK: Secure Electronic Authentication App",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:42:01.498Z"
+  "fetchedAt": "2026-12-14T15:50:25.992Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/x1SUbViLh88?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 247678,
+  "ratings": 247672,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.72.2",
+  "version": "8.73.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "May 30, 2012",
-  "updated": "2026-12-09",
-  "recentChanges": "Hi! We cleaned up some bugs in our latest update to make everything work better for you. Check it out!",
+  "updated": "2026-12-11",
+  "recentChanges": "Addressed and fixed bugs to enhance your experience. Thank you for your feedback!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.icomvision.bsc.tbc&hl=en&gl=us",
   "privacyPolicy": "https://www.tbcbank.ge/web/en/web/guest/privacy-policy",
   "versionHistory": [
+    {
+      "version": "8.73.0",
+      "date": "2026-12-11",
+      "changes": "Addressed and fixed bugs to enhance your experience. Thank you for your feedback!"
+    },
     {
       "version": "8.72.2",
       "date": "2026-12-09",
@@ -50,7 +55,10 @@
     "ge.tbc.msme",
     "ge.tbcbank.tbcpass"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-14T15:52:16.317Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "TBC Bank APK Download - Official Finance App",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:14.866Z"
+  "fetchedAt": "2026-12-14T15:52:15.963Z"
 }

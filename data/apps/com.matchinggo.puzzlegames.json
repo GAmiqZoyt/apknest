@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/Wmba3ZkJydM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 6466,
+  "ratings": 6503,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.7.1",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/matching-go/com.matchinggo.puzzlegames",
+    "checkedAt": "2026-12-14T15:55:03.618Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Matching Go! - Puzzle Games APK Download",
@@ -143,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:38:51.184Z"
+  "fetchedAt": "2026-12-14T15:55:02.963Z"
 }

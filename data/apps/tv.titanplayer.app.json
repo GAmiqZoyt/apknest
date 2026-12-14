@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 816,
+  "ratings": 823,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "5.5.3-cronos",
+  "version": "6.0.3",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 1, 2026",
-  "updated": "2026-10-30",
-  "recentChanges": "Trailers in the background on movie and series pages, full screen on Android TV\nPlaylists load up to 2× faster\n&quot;At every app launch&quot;: refresh now runs in the background, Home opens right away\nTV guide always up to date: no more finished programmes shown\n&quot;Watched&quot; and &quot;Continue w whatever the quality\nParental control: PIN to open settings\nFixes and stability impro",
+  "updated": "2026-12-11",
+  "recentChanges": "Trending: this week&#39;s real trends, updated every day\nCopy or move several playlists and addons to another profile at once\nTV guide: guides with errors are read, failures explained\nAndroid TV: redesigned Wide channel switch banner and mini-player program card, ratings on Modern 2 posters\nNew TV settings: &quot;Gray bars in HDR&quot; and &quot;Programme image while watching&quot;\nFixes: Back in the players, Quality button on series, Stalker portals with username and password",
   "playUrl": "https://play.google.com/store/apps/details?id=tv.titanplayer.app&hl=en&gl=us",
   "privacyPolicy": "https://iptv-titan.com/en/privacy",
   "versionHistory": [
+    {
+      "version": "6.0.3",
+      "date": "2026-12-11",
+      "changes": "Trending: this week&#39;s real trends, updated every day\nCopy or move several playlists and addons to another profile at once\nTV guide: guides with errors are read, failures explained\nAndroid TV: redesigned Wide channel switch banner and mini-player program card, ratings on Modern 2 posters\nNew TV settings: &quot;Gray bars in HDR&quot; and &quot;Programme image while watching&quot;\nFixes: Back in the players, Quality button on series, Stalker portals with username and password"
+    },
     {
       "version": "5.5.3-cronos",
       "date": "2026-10-30",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:32:45.114Z"
+  "fetchedAt": "2026-12-14T15:44:33.974Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/IQdJTvs0N2U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 120118,
+  "ratings": 120213,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.8.1",
+  "version": "2.9.0",
   "androidVersion": "8.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 13, 2025",
-  "updated": "2026-11-18",
-  "recentChanges": "Bug fixes and improvements",
+  "updated": "2026-12-11",
+  "recentChanges": "- Preparation for the new content &quot;Domination&quot;\n- Minor bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gget_WW&hl=en&gl=us",
   "privacyPolicy": "https://legal.bandainamcoent.co.jp/privacy/",
   "versionHistory": [
+    {
+      "version": "2.9.0",
+      "date": "2026-12-11",
+      "changes": "- Preparation for the new content &quot;Domination&quot;\n- Minor bug fixes and improvements"
+    },
     {
       "version": "2.8.1",
       "date": "2026-11-18",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:38:54.052Z"
+  "fetchedAt": "2026-12-14T16:03:47.982Z"
 }

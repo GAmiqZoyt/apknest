@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/TI2Ku2kbQ1Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 35897,
+  "ratings": 35964,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.8.3",
+  "version": "1.8.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 20, 2023",
-  "updated": "2026-10-16",
-  "recentChanges": "Bug fixes and stability improvements.",
+  "updated": "2026-12-11",
+  "recentChanges": "1.8.8:\n- Holiday theme: new app icon, splash screen and lobby background.\n- New holiday avatars and a holiday frame added to Profile.\n- Flying Gift: a gift box now flies across the lobby. Tap it to grab a surprise!\n- Daily Attendance: day 7 reward price is now readable and the popup opens automatically on your first login of the day.\n- Ad performance improvements.\n- Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.flatgames.patrolofficer&hl=en&gl=us",
   "privacyPolicy": "https://www.joygame.com/en/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.8.8",
+      "date": "2026-12-11",
+      "changes": "1.8.8:\n- Holiday theme: new app icon, splash screen and lobby background.\n- New holiday avatars and a holiday frame added to Profile.\n- Flying Gift: a gift box now flies across the lobby. Tap it to grab a surprise!\n- Daily Attendance: day 7 reward price is now readable and the popup opens automatically on your first login of the day.\n- Ad performance improvements.\n- Bug fixes and stability improvements."
+    },
     {
       "version": "1.8.3",
       "date": "2026-10-16",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:39:43.057Z"
+  "fetchedAt": "2026-12-14T15:55:53.397Z"
 }

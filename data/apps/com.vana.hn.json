@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 28659,
+  "ratings": 28737,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "9.23.0",
+  "version": "9.25.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-04",
-  "recentChanges": "Mejoras en el flujo de desembolso\nMejoras en el flujo de solicitud\nMejoras varias",
+  "recentChanges": "Mejoras en el flujo de eliminación de cuenta\nRediseño en pantalla de inicio\nMejoras varias",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vana.hn&hl=en&gl=us",
   "privacyPolicy": "https://cdn.vana.hn/privacy-policy/index.html",
   "versionHistory": [
+    {
+      "version": "9.25.0",
+      "date": "2026-12-04",
+      "changes": "Mejoras en el flujo de eliminación de cuenta\nRediseño en pantalla de inicio\nMejoras varias"
+    },
     {
       "version": "9.23.0",
       "date": "2026-12-04",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-14T15:54:24.323Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Vana - Préstamos confiables APK",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:38:31.379Z"
+  "fetchedAt": "2026-12-14T15:54:23.985Z"
 }

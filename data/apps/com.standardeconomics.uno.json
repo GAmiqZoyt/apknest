@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 224651,
+  "ratings": 225744,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.standardeconomics.uno&hl=en&gl=us",
   "privacyPolicy": "https://uno.global/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.6.2",
+      "date": "2026-12-09",
+      "changes": "Bug fixes"
+    },
     {
       "version": "2.6.1",
       "date": "2026-12-03",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:34:35.488Z"
+  "fetchedAt": "2026-12-14T15:46:30.025Z"
 }

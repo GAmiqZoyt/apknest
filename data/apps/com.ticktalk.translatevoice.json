@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 209212,
+  "ratings": 209164,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "477.0",
+  "version": "478.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 22, 2014",
   "updated": "2026-11-26",
-  "recentChanges": "• 21 new languages to translate: Acehnese, Assamese, Aymara, Bashkir, Bhojpuri, Breton, Guarani, Kapampangan (Pampanga), Konkani, Kurdish (Sorani), Lingala, Lombard, Maithili, Occitan, Oromo, Pangasinan, Quechua, Sanskrit, Sicilian, Tatar and Tswana.\n• Pick them from the language list to translate text to and from any other language.",
+  "recentChanges": "• New: play a translation slower (0.75× or 0.5×) to catch the pronunciation.\n• Talk: improvements to Listening and Conversation, and the microphone always switches off when you leave the screen.\n• Fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ticktalk.translatevoice&hl=en&gl=us",
   "privacyPolicy": "http://www.talkao.com/policy/",
   "versionHistory": [
+    {
+      "version": "478.0",
+      "date": "2026-11-26",
+      "changes": "• New: play a translation slower (0.75× or 0.5×) to catch the pronunciation.\n• Talk: improvements to Listening and Conversation, and the microphone always switches off when you leave the screen.\n• Fixes and improvements."
+    },
     {
       "version": "477.0",
       "date": "2026-11-26",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:12:39.844Z"
+  "fetchedAt": "2026-12-14T15:59:02.165Z"
 }

@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 25563,
+  "ratings": 26014,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.47.0",
+  "version": "2.48.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,13 +38,34 @@
   "privacyPolicy": "https://sporty.com/about/privacy-policy/private-policy",
   "versionHistory": [
     {
+      "version": "2.48.0",
+      "date": "2026-12-08",
+      "changes": ""
+    },
+    {
       "version": "2.47.0",
       "date": "2026-12-08",
       "changes": ""
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.beinsports.andcontent",
+    "com.wwe.universe",
+    "com.football433",
+    "com.foxsports.android",
+    "com.uefa.ucl",
+    "com.uefa.euro2016",
+    "com.handmark.sportcaster",
+    "com.othermedia.EcbCricket",
+    "ott.mysportlive",
+    "com.espn.score_center",
+    "com.bundesliga",
+    "com.livescore"
+  ],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-14T15:52:59.179Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "SportyTV: Live Scores & News APK Download",
@@ -140,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:37:41.029Z"
+  "fetchedAt": "2026-12-14T15:52:58.817Z"
 }

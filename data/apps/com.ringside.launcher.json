@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/kyHnv52L17o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 461,
+  "ratings": 488,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "2.12.0",
+  "version": "2.16.2",
   "androidVersion": "12",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 6, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "New in 2.12.0:\n• Circle setups: keep several sets of apps on your circles, such as Work and Home, and switch between them with a swipe on the centre button. Each home screen can show its own setup.\n• Swipes on the centre button: give a swipe up, down, left or right its own action.\n• Page dots: show them always, only while swiping or never, and pick their shape, colour, size and opacity.",
+  "updated": "2026-12-12",
+  "recentChanges": "New in 2.16.2:\n• A double tap now runs your double-tap gesture anywhere on an animated theme, also on things in the scene that answer taps.\n• Weather effects use less battery and memory: settled frost, snow and rain no longer keep redrawing the screen.\n• The high-quality fold animation uses less battery in the background.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ringside.launcher&hl=en&gl=us",
   "privacyPolicy": "https://shumsoftware.com/#/products/ringside/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.16.2",
+      "date": "2026-12-12",
+      "changes": "New in 2.16.2:\n• A double tap now runs your double-tap gesture anywhere on an animated theme, also on things in the scene that answer taps.\n• Weather effects use less battery and memory: settled frost, snow and rain no longer keep redrawing the screen.\n• The high-quality fold animation uses less battery in the background."
+    },
     {
       "version": "2.12.0",
       "date": "2026-12-10",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:46:39.062Z"
+  "fetchedAt": "2026-12-14T15:59:37.052Z"
 }

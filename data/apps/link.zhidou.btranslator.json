@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 2.8,
-  "ratings": 1596,
+  "ratings": 1598,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.8.6",
+  "version": "1.9.0",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 8, 2023",
-  "updated": "2026-11-06",
+  "updated": "2026-12-11",
   "recentChanges": "Fixed some known issues.",
   "playUrl": "https://play.google.com/store/apps/details?id=link.zhidou.btranslator&hl=en&gl=us",
   "privacyPolicy": "https://freetalk.zhidou.link/Bluetooth/PrivacyPolicy/list.html?language=en",
   "versionHistory": [
+    {
+      "version": "1.9.0",
+      "date": "2026-12-11",
+      "changes": "Fixed some known issues."
+    },
     {
       "version": "1.8.6",
       "date": "2026-11-06",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-09T13:16:02.400Z"
+  "fetchedAt": "2026-12-14T15:59:10.094Z"
 }

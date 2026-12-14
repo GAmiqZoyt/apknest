@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 2080,
+  "ratings": 2095,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.972",
+  "version": "1.974",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 27, 2025",
   "updated": "2026-12-10",
-  "recentChanges": "v1.972:\n▸ Fixed app launching\n\nv1.97:\n▸ Open apps in app bubbles\n▸ Assign a color to a drawer tag\n▸ Capture current wallpaper to enable widget glass effects\n▸ Grid folders reflow when resized\n▸ Preview folders in 3x3 grid\n▸ Change panel folder background colors\n▸ Option to disable wallpaper zoom\n▸ Improved notification counts\n▸ Icon packs load faster\n▸ Widget related fixes\n▸ Allow sharper widget corners\n▸ Fixed slow preview positioning, custom icon picker, assistant action, search results",
+  "recentChanges": "Open apps in bubbles 🫧\n\nv1.972-1.974:\n▸ App launch and back gesture fixes\n\nv1.97:\n▸ Open apps in app bubbles\n▸ Assign a color to a drawer tag\n▸ Capture current wallpaper to enable widget glass effects\n▸ Grid folders reflow \n▸ 3x3 folder previews\n▸ Change panel folder background colors\n▸ Improved notification counts\n▸ Icon packs load faster\n▸ Widget related fixes\n▸ Allow sharper widget corners\n▸ Fixed slow preview positioning, custom icon picker, assistant action, search results",
   "playUrl": "https://play.google.com/store/apps/details?id=com.otp.octopilauncher&hl=en&gl=us",
   "privacyPolicy": "https://octopiappfactory.wordpress.com/privacy-policy-for-octopi-launcher/",
   "versionHistory": [
+    {
+      "version": "1.974",
+      "date": "2026-12-10",
+      "changes": "Open apps in bubbles 🫧\n\nv1.972-1.974:\n▸ App launch and back gesture fixes\n\nv1.97:\n▸ Open apps in app bubbles\n▸ Assign a color to a drawer tag\n▸ Capture current wallpaper to enable widget glass effects\n▸ Grid folders reflow \n▸ 3x3 folder previews\n▸ Change panel folder background colors\n▸ Improved notification counts\n▸ Icon packs load faster\n▸ Widget related fixes\n▸ Allow sharper widget corners\n▸ Fixed slow preview positioning, custom icon picker, assistant action, search results"
+    },
     {
       "version": "1.972",
       "date": "2026-12-10",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:30:10.980Z"
+  "fetchedAt": "2026-12-14T15:44:27.241Z"
 }

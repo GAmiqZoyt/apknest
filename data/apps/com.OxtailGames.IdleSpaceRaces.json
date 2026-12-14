@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=4rQOvj9GNdQ",
   "score": 3.2,
-  "ratings": 2461,
+  "ratings": 2460,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.9.6",
+  "version": "1.9.7",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 23, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "Minor fixes",
+  "updated": "2026-12-13",
+  "recentChanges": "Minor fix",
   "playUrl": "https://play.google.com/store/apps/details?id=com.OxtailGames.IdleSpaceRaces&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.9.7",
+      "date": "2026-12-13",
+      "changes": "Minor fix"
+    },
     {
       "version": "1.9.6",
       "date": "2026-12-11",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:47:33.318Z"
+  "fetchedAt": "2026-12-14T16:01:35.852Z"
 }

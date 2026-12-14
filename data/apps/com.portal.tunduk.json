@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 21302,
+  "ratings": 21753,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.11.1",
+  "version": "3.11.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 23, 2020",
-  "updated": "2026-12-09",
-  "recentChanges": "Добавлена возможность оформления страхования пассажирских перевозок. Оптимизирована услуга перерегистрации авто. Исправлены ошибки и произведена оптимизация приложения. Доработана возможность выбора типа номера при покупке авто.",
+  "updated": "2026-12-10",
+  "recentChanges": "Оптимизирована работа приложения",
   "playUrl": "https://play.google.com/store/apps/details?id=com.portal.tunduk&hl=en&gl=us",
   "privacyPolicy": "https://portal.tunduk.kg/privacy",
   "versionHistory": [
+    {
+      "version": "3.11.2",
+      "date": "2026-12-10",
+      "changes": "Оптимизирована работа приложения"
+    },
     {
       "version": "3.11.1",
       "date": "2026-12-09",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:41:30.774Z"
+  "fetchedAt": "2026-12-14T15:57:45.341Z"
 }
