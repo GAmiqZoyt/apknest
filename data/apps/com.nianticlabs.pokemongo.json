@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=RDGFFrH2hGU",
   "score": 3.4,
-  "ratings": 15354345,
+  "ratings": 15353851,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "0.441.1",
+  "version": "0.441.2",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 6, 2016",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "recentChanges": "Trainers, \n\nHere’s what’s new in Pokémon GO!\nMinor bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=us",
   "privacyPolicy": "https://nianticlabs.com/privacy/pokemongo/en",
   "versionHistory": [
+    {
+      "version": "0.441.2",
+      "date": "2026-12-11",
+      "changes": "Trainers, \n\nHere’s what’s new in Pokémon GO!\nMinor bug fixes and performance improvements"
+    },
     {
       "version": "0.441.1",
       "date": "2026-12-09",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:42:57.448Z"
+  "fetchedAt": "2026-12-15T20:24:03.737Z"
 }

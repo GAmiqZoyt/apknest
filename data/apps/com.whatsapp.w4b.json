@@ -26,10 +26,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 26368909,
+  "ratings": 26367631,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "2.26.48.77",
+  "version": "2.26.49.74",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,6 +40,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.whatsapp.w4b&hl=en&gl=us",
   "privacyPolicy": "https://www.whatsapp.com/legal/business-app-privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.26.49.74",
+      "date": "2026-12-12",
+      "changes": "We update the app regularly to fix bugs, optimize performance and improve the experience. Thanks for using WhatsApp!"
+    },
     {
       "version": "2.26.48.77",
       "date": "2026-12-10",
@@ -161,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:41:32.719Z"
+  "fetchedAt": "2026-12-15T20:22:29.104Z"
 }

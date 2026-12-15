@@ -1,0 +1,146 @@
+{
+  "appId": "ml.dgt.sigidolo",
+  "slug": "sigi-dolo",
+  "title": "Sigi Dolo",
+  "summary": "Submit and track your registration application in Mali.",
+  "description": "Sigi Dolo allows you to submit and track a vehicle registration application in Mali from your phone.\n\nEnter the owner's and vehicle's information, then attach the required supporting documents. You can save a draft and return to it later.\n\nAfter submitting, keep your application number. You can track the progress using this number or the chassis number, read messages from the registration center, and correct your application if requested.\n\nWhen the payment notice is available, you can open TrésorPay from your application. The temporary registration certificate can be downloaded as soon as it is issued.",
+  "developer": "DGPC MALI",
+  "developerWebsite": "",
+  "genre": "Auto & Vehicles",
+  "genreId": "AUTO_AND_VEHICLES",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZqitcNoVPbzqQvfVVlJ1fY5lr0EqCx5PW4AEsdEwL7PYmfDW48cDDSNgqiP8uaWbtWgyBaUYJxum79xSMXk6qE_qcreSs",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZs2EAiWlmeTyBUL27WnNLZ220I_qJYEis1xlNt_94_HV1B9bouQxjSBLnroSk2Npac4T-rtTWAwn6q1izxeAPvxc_4A245",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbNBzENwKhFBucZnPtGnfvEuejpfkEe9Re9CmXkWfmGYMCKYkqF9pN-uNF2UtRHteOwjVGARQhrkYPGJo_zpUscUbVqXX8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ6jGuISjO7rhNUCcWEfHUGe4AzdizTIchsSM4tIrPcHtb4YFHXV9MLq0v4F7p4WvxOo8b_PTUEg2J0s7My2iLU1xpw2mU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYq5qg1otuGBaHJzjklg1JHenDcjtF9LM_3Q_FoU3ufIlZichaV1WwlKzTY3myIyoQW1iPnDCx8QrCHrwcU1ppdjYCkGw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZucOLrdCD1BmFYHkJ2bdtqE5Q44ojTC-l1ezjwPi51g2v5pDM-ryOrx5I03fwJv6rhxa_q41_sy97_hlW-AoSzPyeI7BI",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYzDJNl1M7vf7TvQ3lDslypcruie3ibEdnwsM0bpnlmPyqkMddLpo-dh67Xcu445YQrKwfhNWDHn5DF0bwTFG9g2Dq2PLI"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "50+",
+  "minInstalls": 50,
+  "version": "0.1.3",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 9, 2026",
+  "updated": "2026-12-15",
+  "recentChanges": "Améliorations des performances et corrections de bugs.",
+  "playUrl": "https://play.google.com/store/apps/details?id=ml.dgt.sigidolo&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/sigi-dolo-confidentialite",
+  "versionHistory": [
+    {
+      "version": "0.1.3",
+      "date": "2026-12-15",
+      "changes": "Améliorations des performances et corrections de bugs."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sigi-dolo/ml.dgt.sigidolo",
+    "checkedAt": "2026-12-15T20:33:57.445Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Sigi Dolo APK - Manage Vehicle Registration in Mali",
+    "metaDescription": "Submit and monitor your vehicle registration application in Mali directly from your Android phone with the official Sigi Dolo app.",
+    "intro": [
+      "Sigi Dolo is a dedicated mobile tool designed for residents of Mali to handle their vehicle registration requirements conveniently. Developed by DGPC MALI, this application streamlines the process of submitting official paperwork without needing to visit an office in person.",
+      "This app stands out by offering a comprehensive digital interface for tracking the status of your vehicle files. It provides a secure way to manage your data, receive updates from the registration center, and access essential documents directly from your device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Application Submission",
+        "text": "Easily input owner and vehicle details to start your registration process from your smartphone."
+      },
+      {
+        "title": "Document Upload",
+        "text": "Attach all necessary supporting documents directly within the app to complete your application package."
+      },
+      {
+        "title": "Draft Management",
+        "text": "Start your application and save it as a draft so you can come back and finish it whenever you have time."
+      },
+      {
+        "title": "Live Tracking",
+        "text": "Use your application number or vehicle chassis number to monitor the progress of your request in real time."
+      },
+      {
+        "title": "Communication Portal",
+        "text": "Receive direct messages from the registration center and make requested corrections to your file easily."
+      },
+      {
+        "title": "Integrated Payments",
+        "text": "Access the TrésorPay platform directly through the app once your payment notice becomes available."
+      }
+    ],
+    "benefits": [
+      "Save time by avoiding physical trips to the registration office.",
+      "Conveniently track your registration progress from anywhere.",
+      "Securely manage all your vehicle paperwork in one digital space.",
+      "Download your temporary registration certificate as soon as it is approved."
+    ],
+    "useCases": [
+      {
+        "title": "New Vehicle Registration",
+        "text": "Submit a fresh application for a newly purchased vehicle and upload the required proof of ownership."
+      },
+      {
+        "title": "Monitoring Application Status",
+        "text": "Check in periodically to see if your application has been processed or if the authorities require additional information."
+      },
+      {
+        "title": "Fee Settlement",
+        "text": "Open the payment portal through the app to pay your registration fees as soon as you receive the notification."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs.",
+      "No in-app advertisements to distract you.",
+      "Simplifies complex government paperwork.",
+      "Allows for draft saving to work at your own pace."
+    ],
+    "cons": [
+      "Requires a stable internet connection.",
+      "Specifically designed for use in Mali only.",
+      "Relies on the availability of the external TrésorPay service."
+    ],
+    "whatsNew": "The latest version includes general performance improvements and bug fixes for a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is Sigi Dolo free to use?",
+        "a": "Yes, the app is free to download and use for all your vehicle registration needs."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "Yes, this is an official tool provided for vehicle owners to interact with local registration services securely."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or higher to install and operate the application."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the app does not contain any advertisements or in-app purchases."
+      },
+      {
+        "q": "Can I use this on a tablet?",
+        "a": "As long as your tablet runs Android 7.0 or higher, the app should be compatible."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "0.1.3",
+    "writtenAt": "2026-12-15T21:13:41.064Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-15",
+  "fetchedAt": "2026-12-15T20:33:57.182Z"
+}

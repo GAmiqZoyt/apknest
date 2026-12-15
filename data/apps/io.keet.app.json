@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/IB14nQNujH4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 3684,
+  "ratings": 3765,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.27.1",
+  "version": "4.27.2",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 23, 2023",
-  "updated": "2026-12-03",
-  "recentChanges": "- Fixed an issue preventing users from leaving disabled rooms.\n- Translations update.\n\nFull changelog: https://github.com/holepunchto/keet-mobile-releases/blob/main/CHANGELOG.md",
+  "updated": "2026-12-12",
+  "recentChanges": "- Bug fixes\n\nFull changelog: https://github.com/holepunchto/keet-mobile-releases/blob/main/CHANGELOG.md",
   "playUrl": "https://play.google.com/store/apps/details?id=io.keet.app&hl=en&gl=us",
   "privacyPolicy": "https://keet.io/privacy/",
   "versionHistory": [
+    {
+      "version": "4.27.2",
+      "date": "2026-12-12",
+      "changes": "- Bug fixes\n\nFull changelog: https://github.com/holepunchto/keet-mobile-releases/blob/main/CHANGELOG.md"
+    },
     {
       "version": "4.27.1",
       "date": "2026-12-03",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/keet-private-encrypted-chat/io.keet.app",
+    "checkedAt": "2026-12-15T20:35:10.455Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Keet - Private Encrypted Chat APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:12.110Z"
+  "fetchedAt": "2026-12-15T20:35:10.048Z"
 }

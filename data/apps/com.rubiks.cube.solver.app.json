@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/_Xl4XpiY2Zl1zmIyG2ii5s9JY6lFafkE5-Z68w-MGya7KJzgsbfesg_zXfdIJFJqYxmi5gMXyuXKV0k5w_7b"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 20741,
+  "score": 4.9,
+  "ratings": 21716,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "7.0",
+  "version": "7.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 25, 2024",
   "updated": "2026-12-11",
-  "recentChanges": "- Resolved app freezes (ANRs) and crashes on small devices\n- Improved overall app performance",
+  "recentChanges": "- Improved app stability with fewer crashes\n- Smoother and faster performance\n- Bug fixes and minor improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.rubiks.cube.solver.app&hl=en&gl=us",
   "privacyPolicy": "https://spywire-tech.blogspot.com/2024/12/rubiks-cube-solver.html",
   "versionHistory": [
+    {
+      "version": "7.2",
+      "date": "2026-12-11",
+      "changes": "- Improved app stability with fewer crashes\n- Smoother and faster performance\n- Bug fixes and minor improvements"
+    },
     {
       "version": "7.0",
       "date": "2026-12-11",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:39:27.840Z"
+  "fetchedAt": "2026-12-15T20:37:33.789Z"
 }

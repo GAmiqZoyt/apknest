@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 6735,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.2.8",
+  "ratings": 6867,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.2.10",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 15, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "- Prayer reminders that stay on time, every day\n- Bug fixes and performance improvements",
+  "updated": "2026-12-13",
+  "recentChanges": "- Friends are back: add your friends, follow their streak and their prayers, invite them into your family\n- Share a dua&#39;s card as a story\n- Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=studio.liori.deengo&hl=en&gl=us",
   "privacyPolicy": "https://lioruby.notion.site/Privacy-Policy-3582985deb2e8074890de6dd4b276557?source=copy_link",
   "versionHistory": [
+    {
+      "version": "1.2.10",
+      "date": "2026-12-13",
+      "changes": "- Friends are back: add your friends, follow their streak and their prayers, invite them into your family\n- Share a dua&#39;s card as a story\n- Bug fixes and performance improvements"
+    },
     {
       "version": "1.2.8",
       "date": "2026-12-09",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:01.508Z"
+  "fetchedAt": "2026-12-15T20:39:08.988Z"
 }

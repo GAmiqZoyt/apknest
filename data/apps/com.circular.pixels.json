@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/TwFgoJ_cV-Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.2,
-  "ratings": 248672,
+  "ratings": 249008,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "0.9.72",
+  "version": "0.9.73",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.circular.pixels&hl=en&gl=us",
   "privacyPolicy": "https://www.pixelcut.ai/privacy",
   "versionHistory": [
+    {
+      "version": "0.9.73",
+      "date": "2026-12-08",
+      "changes": "- Bug fixes and improvements"
+    },
     {
       "version": "0.9.72",
       "date": "2026-12-08",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:47:23.395Z"
+  "fetchedAt": "2026-12-15T20:40:20.487Z"
 }

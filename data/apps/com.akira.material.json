@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 930,
+  "ratings": 933,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "1.8",
@@ -45,7 +45,12 @@
       "changes": "Languages\n• Now available in 10+ languages\n• Subtitle translation for 50+ languages\n\nVideo player\n• Redesigned video player controls\n• Much smoother playback, especially for Dolby videos\n• Two playback engines: MPV and ExoPlayer\n\nDesign\n• A more Material 3 Expressive look\n• Redesigned UI and dialogs\n• New theme contrast adjuster\n• Old app icons are back\n\nSpeed\n• Faster app opening\n• Faster app performance\n• Tons of bug fixes"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.akira.bill",
+    "com.akira.material",
+    "com.akira.mdm",
+    "com.akira.sync"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/material-player/com.akira.material",
     "checkedAt": "2026-12-09T07:29:48.336Z"
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:42:00.690Z"
+  "fetchedAt": "2026-12-15T20:23:02.402Z"
 }

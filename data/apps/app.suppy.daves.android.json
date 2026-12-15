@@ -43,8 +43,24 @@
       "changes": "Thanks for using daves Food Stores! \nWe update our app regularly to give you the best possible shopping experience.\nFrom now on, you can benefit from an enhanced user interface including some crazy features, including improvements in speed and reliability.\nLet us know your feedback!"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.boohoo.karenmillen",
+    "com.wolt.courierapp",
+    "com.fifthfinger.clients.joann",
+    "com.lidl.eci.lidlplus",
+    "com.point4more.ios.tak.user.prod",
+    "com.aosom.mall",
+    "com.au.metrosixty",
+    "digital.rbi.timhortons",
+    "de.autodoc.gmbh",
+    "app.nl.socialdeal",
+    "com.deliveroo.orderapp",
+    "com.picnic.android"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/daves/app.suppy.daves.android",
+    "checkedAt": "2026-12-15T20:34:19.529Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "daves Food Stores APK: Grocery Delivery in Malta",
@@ -141,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:37:36.548Z"
+  "fetchedAt": "2026-12-15T20:34:18.941Z"
 }

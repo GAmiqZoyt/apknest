@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "5.3.1",
+  "version": "5.4.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 15, 2021",
-  "updated": "2026-11-18",
-  "recentChanges": "Bug Fixes and Improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "View your digital driving licence with zero balance: simply switch on your mobile data, log in and access your licence, even without credit.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.maupassauthenticator&hl=en&gl=us",
   "privacyPolicy": "https://maupass.govmu.org/LandingPage/privacypolicy",
   "versionHistory": [
+    {
+      "version": "5.4.0",
+      "date": "2026-12-15",
+      "changes": "View your digital driving licence with zero balance: simply switch on your mobile data, log in and access your licence, even without credit."
+    },
     {
       "version": "5.3.1",
       "date": "2026-11-18",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/korek/com.maupassauthenticator",
+    "checkedAt": "2026-12-15T20:34:36.371Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "KOREK APK - Download Official App",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:37:43.159Z"
+  "fetchedAt": "2026-12-15T20:34:36.052Z"
 }

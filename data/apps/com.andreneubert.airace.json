@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/_EmjUojU56A?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 228,
+  "ratings": 234,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "1.5.2",
@@ -50,7 +50,11 @@
       "changes": "Fairer duels, bigger rewards.\n\nHalcyon now plays like a human in every minigame: beatable on Beginner, a fair fight on Advanced. Pruning is far more forgiving, and campaign opponents are gentler.\n\nFinish the daily scenario to earn Shards and Weights. The top three each week win an exclusive animated frame. Tap any player on the leaderboard to see their player card, and restyle your own right there. Plus a clearer minigame overview with its own leaderboards."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.andreneubert.epochclash",
+    "com.andreneubert.memorialand",
+    "de.AndreNeubert.RouletteTactics"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -143,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:49:30.293Z"
+  "fetchedAt": "2026-12-15T20:40:42.873Z"
 }

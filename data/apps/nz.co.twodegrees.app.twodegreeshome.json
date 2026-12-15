@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 1783,
+  "ratings": 1786,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.47.99",
+  "version": "1.48.101",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 29, 2022",
-  "updated": "2026-12-02",
-  "recentChanges": "- Stability improvements",
+  "updated": "2026-12-13",
+  "recentChanges": "UX and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=nz.co.twodegrees.app.twodegreeshome&hl=en&gl=us",
   "privacyPolicy": "https://www.2degrees.nz/termsofuse/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.48.101",
+      "date": "2026-12-13",
+      "changes": "UX and stability improvements"
+    },
     {
       "version": "1.47.99",
       "date": "2026-12-02",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:40:07.638Z"
+  "fetchedAt": "2026-12-15T20:38:14.405Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/K9KgEfRgwCQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 1126655,
+  "ratings": 1126799,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.13.3",
+  "version": "1.13.4",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.lumber.inc&hl=en&gl=us",
   "privacyPolicy": "https://appquantum.com/privpolicy/",
   "versionHistory": [
+    {
+      "version": "1.13.4",
+      "date": "2026-12-04",
+      "changes": "- Bug fixes\n- Technical improvements"
+    },
     {
       "version": "1.13.3",
       "date": "2026-12-04",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:44:05.064Z"
+  "fetchedAt": "2026-12-15T20:42:43.226Z"
 }

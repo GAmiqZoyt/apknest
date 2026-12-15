@@ -2,8 +2,8 @@
   "appId": "ma.sheftidib.app",
   "slug": "ma-sheftidib-app",
   "title": "شفتي الذيب",
-  "summary": "Who's the wolf among you? Play Loop-Garo in Moroccan Arabic with your friends, each on their own phone.",
-  "description": "You Saw the Wolf — The Wolf Game (Loub-Garo) in Moroccan Arabic\n\nAt night, the wolves go out to hunt... and during the day, the whole village gathers to discover which one is the wolf.\n\nWill you discover the wolf before it discovers you?\n\nHow to Play\n• Set up a game board and send the code to your friends\n• Everyone plays on their phone and sees their turn alone\n• At night, each turn does its work in secret\n• During the day, you talk, speculate, and vote to see who goes out\n\nRoles\n[The Wolf, the Fortune Teller, the Witch, the Hunter... adjust according to the roles available]\n\nWhy Did You See the Wolf?\n\n• It's a game played in our local dialect, not a translation.\n\n• You can play using Arabic letters, Arabizi, French, or English.\n• Great for evenings with family and friends.\n• [Number of players: X to Y]\n\nFollow us on our Discord server and come play with us at our evening gatherings!",
+  "summary": "Who's the wolf among you? Play the wolf game in colloquial Arabic with your friends, each on their phone.",
+  "description": "You Saw the Wolf — The Wolf Game in Moroccan Arabic\n\nAt night, the wolves go out to hunt... and during the day, the whole village gathers to discover which one is the wolf.\n\nWill you discover the wolf before it discovers you?\n\nHow to Play\n• Set up a game board and send the code to your friends\n• Everyone plays on their phone and sees their turn alone\n• At night, each turn does its work in secret\n• During the day, you talk, speculate, and vote to see who goes out\n\nRoles\n[The Wolf, the Fortune Teller, the Witch, the Hunter... adjust according to the roles available]\n\nWhy Did You See the Wolf?\n\n• It's a game played in our local dialect, not a translation.\n\n• You can play using Arabic letters, Arabizi, French, or English.\n• Great for evenings with family and friends.\n• [Number of players: X to Y]\n\nFollow us on our Discord server and come play with us at our evening gatherings!",
   "developer": "Shefti Dib",
   "developerWebsite": "https://sheftidib.ma",
   "genre": "Card",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 102,
-  "installs": "10,000+",
-  "minInstalls": 10000,
-  "version": "2.1.0",
+  "ratings": 133,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "2.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 29, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "التطبيق ولّى أسرع ومرتاح كثر، وصلحنا شي مشاكل صغار. ووجدنا التطبيق للجديد اللي جاي فالأيام الجاية. لعب مزيان!",
+  "updated": "2026-12-14",
+  "recentChanges": "التطبيق ولّى أسرع ومرتاح كثر، وصلحنا شي مشاكل صغار.",
   "playUrl": "https://play.google.com/store/apps/details?id=ma.sheftidib.app&hl=en&gl=us",
   "privacyPolicy": "https://sheftidib.ma/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.0",
+      "date": "2026-12-14",
+      "changes": "التطبيق ولّى أسرع ومرتاح كثر، وصلحنا شي مشاكل صغار."
+    },
     {
       "version": "2.1.0",
       "date": "2026-12-08",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%D8%B4%D9%81%D8%AA%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A%D8%A8/ma.sheftidib.app",
+    "checkedAt": "2026-12-15T20:36:48.762Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Shefti Dib APK - Play The Wolf Game in Moroccan Arabic",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:53.295Z"
+  "fetchedAt": "2026-12-15T20:36:47.549Z"
 }

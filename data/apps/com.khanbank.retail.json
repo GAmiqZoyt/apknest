@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/DQYLEX_60Wo?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 25748,
+  "ratings": 25758,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.4.16",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 4, 2021",
-  "updated": "2026-11-28",
+  "updated": "2026-12-12",
   "recentChanges": "MNG\n      •\tКарт, хуримтлалын үйлчилгээ авах болон Alipay хэтэвч руу гуйвуулга хийхдээ Passkey хамгаалалтаар илүү хурдан, хялбар, аюулгүй баталгаажуулах боломжтой боллоо.\n      •\tИргэний бүртгэлийн дугаараар танин баталгаажуулалт хийх боломжтой боллоо.\nENG\n      •\tCard services, savings services and transfers to Alipay wallets can now be verified faster, more easily, and more securely with Passkey.\n      •\tYou can now verify your identity using your Civil identification number.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.khanbank.retail&hl=en&gl=us",
   "privacyPolicy": "https://www.khanbank.com/personal/news/privacy/",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:35:40.083Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Khan Bank APK for Android Free Download",
@@ -147,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:17.193Z"
+  "fetchedAt": "2026-12-15T20:35:39.641Z"
 }

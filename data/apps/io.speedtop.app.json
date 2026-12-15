@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 236699,
+  "ratings": 237732,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 18, 2025",
   "updated": "2026-12-04",
-  "recentChanges": "",
+  "recentChanges": "- Improved connection speed and stability\n- Fixed an issue where connection status displayed abnormally in certain scenarios\n- Reduced app size\n- Other bug fixes and experience optimizations",
   "playUrl": "https://play.google.com/store/apps/details?id=io.speedtop.app&hl=en&gl=us",
   "privacyPolicy": "https://speedtop.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.3",
+      "date": "2026-12-04",
+      "changes": "- Improved connection speed and stability\n- Fixed an issue where connection status displayed abnormally in certain scenarios\n- Reduced app size\n- Other bug fixes and experience optimizations"
+    },
     {
       "version": "1.2.2",
       "date": "2026-12-04",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:46:36.822Z"
+  "fetchedAt": "2026-12-15T20:37:21.214Z"
 }

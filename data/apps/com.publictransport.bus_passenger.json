@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 1.8,
-  "ratings": 698,
+  "ratings": 704,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.44",
+  "version": "1.1.45",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 5, 2024",
-  "updated": "2026-12-02",
-  "recentChanges": "",
+  "updated": "2026-12-15",
+  "recentChanges": "Some improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.publictransport.bus_passenger&hl=en&gl=us",
   "privacyPolicy": "https://www.freeprivacypolicy.com/live/9c5a5f47-cc2f-46ec-bf8e-74ee044f1e77",
   "versionHistory": [
+    {
+      "version": "1.1.45",
+      "date": "2026-12-15",
+      "changes": "Some improvements"
+    },
     {
       "version": "1.1.44",
       "date": "2026-12-02",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ubcard/com.publictransport.bus_passenger",
+    "checkedAt": "2026-12-15T20:35:41.770Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "UBCARD APK for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:21.858Z"
+  "fetchedAt": "2026-12-15T20:35:41.289Z"
 }

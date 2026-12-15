@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/jiKsZESD_FX4mVtPEmErwm9-abDZcF2FVNq1KR-D7zOlYTmRljgI_sGhmWA4TrRJzxdad21WBkyfFK3j0ihfV5A",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZY38YVemeF_87AeRsd926THCe5NULvmd7jzgvMetPmNbjTvlmetyJ3kC-GAJmwwzvNbaBQt7-F1a5KdvHJMnUNrypjAe4",
   "headerImage": "https://play-lh.googleusercontent.com/NBWT4FQ3IeW3_MIKEchhKzsGXFBw0zhLcgusb6Wp3F_fbZTtT5TZy0g9zirc9xTKrm5P-V9Tggg-RCccW9InZg",
   "screenshots": [
     "https://play-lh.googleusercontent.com/jnLtKs-hku6LPPkjQaI6FgpUK7WlJ4fJr-1-nKmrTHSyGfmNBxrXdC9kmml0DP4vIoLjbAceqdFyUA9FQ5EWPa8",
@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/fu17MhCyBvI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 361886,
+  "ratings": 365053,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.15.0",
+  "version": "1.15.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.sled.surfers.game&hl=en&gl=us",
   "privacyPolicy": "https://www.crazylabs.com/apps-pps",
   "versionHistory": [
+    {
+      "version": "1.15.1",
+      "date": "2026-12-09",
+      "changes": "Less bugs, more speed!\nWe’ve made behind-the-scenes improvements to keep Sled Surfers running smoothly.\nExpect better performance, fewer crashes, and a more responsive sled experience.\nUpdate now and glide through the snow with confidence!"
+    },
     {
       "version": "1.15.0",
       "date": "2026-11-24",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:42:35.302Z"
+  "fetchedAt": "2026-12-15T20:23:44.114Z"
 }

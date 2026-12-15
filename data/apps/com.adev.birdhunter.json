@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1932,
+  "ratings": 2296,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 14, 2026",
-  "updated": "2026-12-05",
-  "recentChanges": "• New hunts: starlings, blackbirds, doves, sandgrouse and houbara, kingfishers, nightjars, winter ducks, Canada geese, cranes and storks\n• New maps\n• 22 new dog breeds; Big Kennel: 6 dogs when alone; dogs volume slider\n• Akkar, Al-Qammouaa, Aaqoura, Baskinta in multiplayer\n• Hunting Cabin, game table, Ivory Classic 4x4\n• Christmas guns, packs and daily gift; Arsenal Pack\n• Many fixes",
+  "updated": "2026-12-11",
+  "recentChanges": "• New level: Swallows, 7 kinds\n• Coastal River: Free Hunt, decoys one by one\n• Dove Field, Canada Geese, Cranes in multiplayer\n• In rooms others see your camp, cabin, headlamp\n• Mirror water; swim on every map\n• New mallards; birds move in your hand\n• Levels don&#39;t stop early: birds come slower\n• Thrush terraces in two seasons; new grass\n• Button visibility; lighter low graphics\n• Many fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.adev.birdhunter&hl=en&gl=us",
   "privacyPolicy": "https://adev-tech.com/apps/bird-hunter/privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.9",
+      "date": "2026-12-11",
+      "changes": "• New level: Swallows, 7 kinds\n• Coastal River: Free Hunt, decoys one by one\n• Dove Field, Canada Geese, Cranes in multiplayer\n• In rooms others see your camp, cabin, headlamp\n• Mirror water; swim on every map\n• New mallards; birds move in your hand\n• Levels don&#39;t stop early: birds come slower\n• Thrush terraces in two seasons; new grass\n• Button visibility; lighter low graphics\n• Many fixes"
+    },
     {
       "version": "1.0.8",
       "date": "2026-12-05",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bird-hunter-hunting-simulator/com.adev.birdhunter",
+    "checkedAt": "2026-12-15T20:31:16.992Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Bird Hunter: Hunting Simulator APK",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:42:13.607Z"
+  "fetchedAt": "2026-12-15T20:31:16.591Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 184,
+  "ratings": 185,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.5.1",
+  "version": "2.0.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 22, 2026",
-  "updated": "2026-10-09",
+  "updated": "2026-12-14",
   "recentChanges": "Your favorite launcher, newsreader and movie guide just got a little better.",
   "playUrl": "https://play.google.com/store/apps/details?id=de.cyberdream.tv.launcher&hl=en&gl=us",
   "privacyPolicy": "https://dream-apps.de/ds-launcher",
   "versionHistory": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-14",
+      "changes": "Your favorite launcher, newsreader and movie guide just got a little better."
+    },
     {
       "version": "1.5.1",
       "date": "2026-10-09",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:44:11.412Z"
+  "fetchedAt": "2026-12-15T20:25:23.255Z"
 }

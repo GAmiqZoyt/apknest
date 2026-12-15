@@ -11,8 +11,8 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/B0HnHt3exV11Mf5wdNPv_cwQ64x9XkIMLXkZjKc7Bmc3fW2wEU12SwpoxPMg823KeLhGT5nTELYhKj9_bc-l",
-  "headerImage": "https://play-lh.googleusercontent.com/UDHXPPAmgL-i-a3Lu_dHcJ4drYCLahTD3pr96e2a48-7zTXoXF4zPAdn-G5Fq20LRSjmBUQiDDXgDCXOj_qr5Q",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphabzgdUUAsnE6L7-zUFjvV65t2T2qWI4Dz2fC1f-o02P2kiX9KejZGLRYdLun7RE7XMK16VFMo7TqBpfmB_S1NU9zIxbJA",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZaKzXYSR7lKJFE-PrRUy6Lazf0l-2zC3ToXLlz5WtCDMkKNnGOElZurw4hsNx-Xkuc4d8GkpCw3U-eqmR-8PUh7f-X3GLa",
   "screenshots": [
     "https://play-lh.googleusercontent.com/pcsb/AEecphbUtPGEYUywkNu6PWjIkbGKIngxCAtEf5hGijEC2VTapc5XfGtEfuGm_knXJ6tt3Kn_Odf5eysEVUOS9Zax3YdueO3b-T0",
     "https://play-lh.googleusercontent.com/pcsb/AEecphalxUywyWFu9Il4KDRtqWCHulIJhkXvtUhof2rGROeqOKNbvEvOtPFC8RGIkJHIALj3J0-PJ3TRkkhJTPelVPZPO7195HY",
@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/tI5kp4PizK4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 3666,
+  "ratings": 3996,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.0.23",
+  "version": "2.0.30",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 13, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "New kit fitting room: tap a kit in cosmetics and see your player wear it on a shop podium.\nLocker room now opens instantly.\nAdded the missing Yildizname kit image.\nSmall bug fixes.",
+  "updated": "2026-12-15",
+  "recentChanges": "Duel connection and in-match ball movement fixes.\nNew icons, interface improvements and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.footballcareerrise.game&hl=en&gl=us",
   "privacyPolicy": "https://starkickgame.com/privacy/",
   "versionHistory": [
+    {
+      "version": "2.0.30",
+      "date": "2026-12-15",
+      "changes": "Duel connection and in-match ball movement fixes.\nNew icons, interface improvements and bug fixes."
+    },
     {
       "version": "2.0.23",
       "date": "2026-12-09",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:43:40.322Z"
+  "fetchedAt": "2026-12-15T20:42:19.725Z"
 }

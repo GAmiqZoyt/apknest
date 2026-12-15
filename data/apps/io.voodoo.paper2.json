@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/QzWlt6Ac7_4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 2570247,
+  "ratings": 2571030,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "4.42.0",
+  "version": "4.43.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 13, 2018",
-  "updated": "2026-12-01",
-  "recentChanges": "QUALITY UPDATE\n· Improved shadows in menus\n· A cleaner screen with fewer texts during matches\n· Performance improvements &amp; bug fixes\n\nUpdate now for a smoother, cleaner game!",
+  "updated": "2026-12-15",
+  "recentChanges": "VISUAL UPDATE\n· Popular characters now have their own unique effects\n· The level edge lights up as you slide along it\n· Performance improvements &amp; bug fixes\n\nUpdate now and show off your style!",
   "playUrl": "https://play.google.com/store/apps/details?id=io.voodoo.paper2&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "4.43.0",
+      "date": "2026-12-15",
+      "changes": "VISUAL UPDATE\n· Popular characters now have their own unique effects\n· The level edge lights up as you slide along it\n· Performance improvements &amp; bug fixes\n\nUpdate now and show off your style!"
+    },
     {
       "version": "4.42.0",
       "date": "2026-12-01",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:42:34.583Z"
+  "fetchedAt": "2026-12-15T20:23:41.909Z"
 }

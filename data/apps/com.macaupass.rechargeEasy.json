@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 2.6,
-  "ratings": 3216,
+  "ratings": 3220,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "6.3.3",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 19, 2014",
-  "updated": "2026-11-06",
+  "updated": "2026-12-13",
   "recentChanges": "(1) UI updates\n(2) App performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.macaupass.rechargeEasy&hl=en&gl=us",
   "privacyPolicy": "https://mpay.oss-cn-hongkong.aliyuncs.com/tdrmp/HelpCenter/index.html#/agreement/contract",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mpay/com.macaupass.rechargeEasy",
+    "checkedAt": "2026-12-15T20:32:37.742Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download MPay APK for Secure Mobile Payments",
@@ -138,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:42:37.965Z"
+  "fetchedAt": "2026-12-15T20:32:37.368Z"
 }

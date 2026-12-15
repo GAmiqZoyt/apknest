@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 328,
+  "ratings": 331,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "2.0.4",
@@ -50,7 +50,11 @@
       "changes": "What&#39;s new in OPUS 2.0.1\n\n- Tabbed search and favorites\n- Upgrade your device limit in the app\n- Crash and stability fixes"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.biel.opus.tvremote",
+    "com.biel.opus.media.player",
+    "com.biel.opus.vpn"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/opus-iptv-player-m3u-xtream/com.biel.opus.media.player",
     "checkedAt": "2026-12-10T15:30:24.748Z"
@@ -151,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:44:36.125Z"
+  "fetchedAt": "2026-12-15T20:25:48.724Z"
 }

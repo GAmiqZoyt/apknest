@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 8081,
+  "ratings": 8134,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.3.3",
+  "version": "2.3.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 12, 2019",
-  "updated": "2026-11-30",
+  "updated": "2026-12-09",
   "recentChanges": "Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.movitel.mz.emola&hl=en&gl=us",
   "privacyPolicy": "https://movitel.co.mz/digital-services/1503630144128?tab=politica-de-privacidade-do-aplicativo-e-mola",
   "versionHistory": [
+    {
+      "version": "2.3.4",
+      "date": "2026-12-09",
+      "changes": "Bug fixes and performance improvements"
+    },
     {
       "version": "2.3.3",
       "date": "2026-11-30",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:37:00.267Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "e-Mola APK Download for Secure Mobile Finance",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:59.897Z"
+  "fetchedAt": "2026-12-15T20:36:59.975Z"
 }

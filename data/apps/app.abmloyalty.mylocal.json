@@ -23,17 +23,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "4.0.16",
+  "version": "4.0.17",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 16, 2025",
-  "updated": "2026-12-01",
+  "updated": "2026-12-14",
   "recentChanges": "Au fost remediate erorile și stabilitatea aplicației a fost îmbunătățită.",
   "playUrl": "https://play.google.com/store/apps/details?id=app.abmloyalty.mylocal&hl=en&gl=us",
   "privacyPolicy": "https://my.mylocal.abmloyalty.app",
   "versionHistory": [
+    {
+      "version": "4.0.17",
+      "date": "2026-12-14",
+      "changes": "Au fost remediate erorile și stabilitatea aplicației a fost îmbunătățită."
+    },
     {
       "version": "4.0.16",
       "date": "2026-12-01",
@@ -41,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/my-local/app.abmloyalty.mylocal",
+    "checkedAt": "2026-12-15T20:35:18.270Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "My LOCAL APK Download for Android",
@@ -135,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:05.644Z"
+  "fetchedAt": "2026-12-15T20:35:17.928Z"
 }

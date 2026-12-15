@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 57700,
+  "ratings": 57711,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.730",
+  "version": "1.0.732",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 13, 2018",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=md.maib.maibank&hl=en&gl=us",
   "privacyPolicy": "https://personal.maib.md/BankFlexPB/(S(2griforjmp0s0sv0dqkv0k5j))/html/privacy.htm",
   "versionHistory": [
+    {
+      "version": "1.0.732",
+      "date": "2026-12-14",
+      "changes": ""
+    },
     {
       "version": "1.0.730",
       "date": "2026-12-10",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:35:21.447Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download maibank APK",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:06.433Z"
+  "fetchedAt": "2026-12-15T20:35:21.057Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 2426,
+  "ratings": 2453,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.25.5",
+  "version": "3.26.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 12, 2016",
-  "updated": "2026-11-05",
-  "recentChanges": "We update the Paynet app regularly to make your payments faster, safer and more reliable. Here’s what’s new in the latest update:\n• Fixed some issues with in-app payment confirmation\n• Various bug fixes &amp; performance improvements\nStay safe: Always follow the push notification and in-app instructions when confirming a payment. Never share your payment details with anyone, not even someone claiming to be from Paynet.",
+  "updated": "2026-12-14",
+  "recentChanges": "Security comes first 🔒 We&#39;ve added new rules for passwords and PINs. Avoid simple combinations (1234, 1111, 1212) and your date of birth. Never share your PIN, password or OTP codes with anyone. Paynet will never ask for this information by phone, email or messaging apps.",
   "playUrl": "https://play.google.com/store/apps/details?id=md.fusionworks.paynet&hl=en&gl=us",
   "privacyPolicy": "https://paynet.md/home/terms#panel4",
   "versionHistory": [
+    {
+      "version": "3.26.0",
+      "date": "2026-12-14",
+      "changes": "Security comes first 🔒 We&#39;ve added new rules for passwords and PINs. Avoid simple combinations (1234, 1111, 1212) and your date of birth. Never share your PIN, password or OTP codes with anyone. Paynet will never ask for this information by phone, email or messaging apps."
+    },
     {
       "version": "3.25.5",
       "date": "2026-11-05",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:35:07.170Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Paynet Wallet APK for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:04.903Z"
+  "fetchedAt": "2026-12-15T20:35:06.818Z"
 }

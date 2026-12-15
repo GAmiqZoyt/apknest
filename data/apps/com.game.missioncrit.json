@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/s7gNi7HI5lg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 119817,
+  "ratings": 119827,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.7.45",
+  "version": "1.7.46",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.game.missioncrit&hl=en&gl=us",
   "privacyPolicy": "https://say.games/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.7.46",
+      "date": "2026-12-11",
+      "changes": "Bug fixes and perormance improvements"
+    },
     {
       "version": "1.7.45",
       "date": "2026-12-02",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:49:45.418Z"
+  "fetchedAt": "2026-12-15T20:40:56.884Z"
 }

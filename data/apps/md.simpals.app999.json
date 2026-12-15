@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 39237,
+  "ratings": 39265,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "73.38",
+  "version": "73.39",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 1, 2019",
-  "updated": "2026-11-25",
-  "recentChanges": "",
+  "updated": "2026-12-13",
+  "recentChanges": "- New «Jobs» section: job directions, quick filters, popular searches, companies and jobs on the map.\n- «Call» and «Message» buttons on job and CV cards.\n- Transport ad page: messenger links, car park address and opening hours.\n- Fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=md.simpals.app999&hl=en&gl=us",
   "privacyPolicy": "https://999.md/info/privacy-policy",
   "versionHistory": [
+    {
+      "version": "73.39",
+      "date": "2026-12-13",
+      "changes": "- New «Jobs» section: job directions, quick filters, popular searches, companies and jobs on the map.\n- «Call» and «Message» buttons on job and CV cards.\n- Transport ad page: messenger links, car park address and opening hours.\n- Fixes and improvements."
+    },
     {
       "version": "73.38",
       "date": "2026-11-25",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/999-md-classifieds-board/md.simpals.app999",
+    "checkedAt": "2026-12-15T20:35:12.527Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "999.md: Buy & Sell APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:11.395Z"
+  "fetchedAt": "2026-12-15T20:35:11.842Z"
 }

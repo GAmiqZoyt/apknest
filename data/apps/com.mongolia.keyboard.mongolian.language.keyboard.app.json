@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/FyjsRkeTaLg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 6283,
+  "ratings": 6285,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "5.1",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mongolian-keyboard/com.mongolia.keyboard.mongolian.language.keyboard.app",
+    "checkedAt": "2026-12-15T20:35:56.476Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Mongolian Keyboard APK - Fast Typing & Emoji App",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:25.524Z"
+  "fetchedAt": "2026-12-15T20:35:56.170Z"
 }

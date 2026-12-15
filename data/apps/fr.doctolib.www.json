@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 854686,
+  "ratings": 856175,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "5.19.0",
+  "version": "5.21.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=fr.doctolib.www&hl=en&gl=us",
   "privacyPolicy": "https://www.doctolib.fr/sante/privacy-policy-fr/",
   "versionHistory": [
+    {
+      "version": "5.21.0",
+      "date": "2026-12-08",
+      "changes": "The Doctolib app continues to improve!\n\nWe are constantly working on developing new functionalities and improving the Doctolib app. This week we released a new version of the app. This one includes some minor changes that may not be visible to the user, yet are contributing to make the app better.\n\nThanks for using Doctolib!"
+    },
     {
       "version": "5.19.0",
       "date": "2026-12-01",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:51:35.630Z"
+  "fetchedAt": "2026-12-15T20:29:26.646Z"
 }

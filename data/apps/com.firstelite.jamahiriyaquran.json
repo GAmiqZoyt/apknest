@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 525,
+  "ratings": 669,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.0.4",
+  "version": "2.0.6",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 28, 2026",
-  "updated": "2026-11-24",
+  "updated": "2026-12-08",
   "recentChanges": "- إصلاح التسميع الذي لم يكن يعمل على بعض الأجهزة\n- الشريط الجانبي يختفي أثناء التسميع على الجهاز اللوحي\n- إصلاح البطء عند عرض الصفحة كاملة بإطارها على الجهاز اللوحي\n- صور جديدة لعدد من القراء\n- إصلاحات أخرى",
   "playUrl": "https://play.google.com/store/apps/details?id=com.firstelite.jamahiriyaquran&hl=en&gl=us",
   "privacyPolicy": "https://legal.abdeljawad.com/jamahiriya-quran/",
   "versionHistory": [
+    {
+      "version": "2.0.6",
+      "date": "2026-12-08",
+      "changes": "- إصلاح التسميع الذي لم يكن يعمل على بعض الأجهزة\n- الشريط الجانبي يختفي أثناء التسميع على الجهاز اللوحي\n- إصلاح البطء عند عرض الصفحة كاملة بإطارها على الجهاز اللوحي\n- صور جديدة لعدد من القراء\n- إصلاحات أخرى"
+    },
     {
       "version": "2.0.4",
       "date": "2026-11-24",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%D9%85%D8%B5%D8%AD%D9%81-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1%D9%8A%D8%A9/com.firstelite.jamahiriyaquran",
+    "checkedAt": "2026-12-15T20:31:35.953Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "مصحف الجماهيرية APK Download for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:42:15.041Z"
+  "fetchedAt": "2026-12-15T20:31:35.378Z"
 }

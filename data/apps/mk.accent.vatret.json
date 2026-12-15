@@ -1,0 +1,142 @@
+{
+  "appId": "mk.accent.vatret",
+  "slug": "app-vatret",
+  "title": "Мој ДДВ",
+  "summary": "My tax, my savings",
+  "description": "My VAT - VAT refund application for the citizens of the Republic of North Macedonia.\nEasily scan your fiscal accounts to receive a VAT refund of 20% for purchased Macedonian goods and services, ie 10% for other goods and services, from the calculated tax stated in the fiscal account.\n\nThis opportunity to refund part of the VAT is available to all citizens of the Republic of North Macedonia who are over 15 years old, who are registered or will be registered on the IRS system ujp.gov.mk.\n\nView reports, amount of refund and withdrawal of error scanned accounts you have at:\nhttps://mojddv.ujp.gov.mk/\n\n\nThe application now supports two types of barcode scanners:\n\n1. Basic\n- Only scans directly above the code\n- No auto-focus\n- high speed - real time scanning from video streams\n\n2. Advanced\n- Optimized for DataMatrix\n- High-Speed ​​Scanning: Industrial Scanning Algorithm\n- Omni-directional scanning for 360 degrees\n- Scanning at an angle of up to 45 degrees\n- Patterns recovery for damaged codes\n\nChanging the type of barcode scanner is done at the Profile screen.\n\n\n*** Scanning problems ***\n\n1. If the scan screen does not open\n-Check if the app has camera privilege.\n\n2. If the camera opens, but on all accounts it returns to the previous screen and the accounts are not in the report.\n-Try switching to the Basic Barcode Scanner type via the profile screen.\n\n3. The app scans some bills and not others.\n- It is best scanned when the bill is not bent. So place it on a table and tighten it so that it is flat.\nTry to keep the camera pointed at the Datamartix code for 10 seconds.\nIn this way, even slightly damaged bills are scanned.\n\n4. The application does not scan receipts from Makpetrol\n- Makpetrol invoices are scanned only with the Advanced Barcode Scanner type.\nOnly if they are not damaged. Basic type will not scan them.\n\nFAQ\n\n1. Uncompatible device (Your device isn't compatible with this version)\n- The application can be used on devices with Android 4.4 and above, with a camera with autofocus.\n\n2. Logging in\n- Email and password from ePDD are used to get the ePDD user number. If you have forgotten your password, you should reset it through the ePDD website. A pin is generated only the first time and after that it is used for logging in. Pay attention to lower/uppercase letters in the email.\n\n3. Invalid pin\n-The PIN that can be entered is a 4-digit number from 0000 to 9999.\n\n4. Change pin\n-If you have forgotten your pin, in the top right menu, you have the option to change/enter a new pin.\n\n5. Entering a transaction account\n- Enter the transaction account and password from ePDD (not the pin) for confirmation. A transaction account is not the same as a debit/credit card number.\n\n6. There is no connection to the IRS\n- Check if you have an active internet connection (3G, 4G, WiFi).\n\n7. Scanning\n-When the camera is opened it doesn't need to have a button or take a picture, it just needs to be positioned over the barcode (anywhere on the screen) to read it.\n\n8. Damaged Accounts\n-If the receipt has more than 10% damage (defective printer, bad paper), the application cannot read it. If the barcode cannot be read that account can be entered through manual entry in the IRS.\n\n9. From what date are tax refund receipts valid\n- All fiscal accounts dated after 01.07.2019 from the last 10 days.\n\n10. Electricity and telephone bills\n- Utility bills cannot be scanned.\n\n11. Why there is no refund amount\n-Scanned receipts need to be validated and processed to be added to the refund calculation.\n\n12. Slow app opening and slow PIN login screen appearing\n-When opening the application, it tries to establish an internet connection to the IRS.\nIf the internet connection is not stable, there may be a slight delay until the PIN login screen appears.",
+  "developer": "Министерство за финансии Управа за јавни приходи",
+  "developerWebsite": "http://ujp.gov.mk/",
+  "genre": "Finance",
+  "genreId": "FINANCE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/vpdpcP5vzf0NMBxpV41G4o9pPoGhBvBVtG7NOpVDHJvjEhEUZaEi2xZL9lYiInpr8tkMNfnzfKZsZdZMRts3ALs",
+  "headerImage": "https://play-lh.googleusercontent.com/G0_9GY-4uVfe0Zw9ToiRlN4g17qwhPwtv-uBiziCj1thqkea0nDQFqDEYJEmMmtQ1a7cG5NUsbxfdqMQ3NKWmw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/gfbqI84QWtNJjtg_SY_rRfwUooEwDWo13xKjYmwPgBl5Hhx-HZK2j1Df9IYy8zATOgAveDxvn9zd1dXQUsjNYQ",
+    "https://play-lh.googleusercontent.com/OlOWQ9_VJje6zRokTbLflafODQlWsswNsKEVmvPlnRN8VlUHS6HRHDdqGIw8sRsz4sYDWhsKtZW_fn-I0V1o6A",
+    "https://play-lh.googleusercontent.com/vK_GvdeP85w41Z0avUGE8zUAgMHcM_DSSq67y1Ye8TYBKvW_b3cehl5DFKovZgFEEzx4Egl6mMXv7mBR9_kKt-k",
+    "https://play-lh.googleusercontent.com/p7CpibP_PpzYFIDrrXY1vtbe7v3qqUUnNawLhb5VCNwdbChwlGZtG_15Zng5JhezKUilvbqB8eNc70T5Mg-JbQ",
+    "https://play-lh.googleusercontent.com/Miq-5J1_vXlxznAzQi9AiWP1dFoEZxeGl8-zM9_3-RH57bRm4xyBV2-rlOLFg9qK09aKHqAskPJwu3G2g5AFETA",
+    "https://play-lh.googleusercontent.com/U5Pf_9wxtx0JVYoQA3k3-VYs17SDE-YCu_XEELT2xdu-dwI9i4pHaMXExucuvzxaCVX8feP3zHbWZapnYuN2Ag",
+    "https://play-lh.googleusercontent.com/l0h2B6yxIq3AurHhsiO_w-52xl8BnMQJ3RMn1mSmyhe-oHM6E6CO7ZSn55YnG7UchZeGlsA-BVCR9f6wo8oL4sY",
+    "https://play-lh.googleusercontent.com/vr8MyZzE2SpyDH3YSvXiKYpR24J8M2cxyPWte0rjatP3lDvZzapz-s5sJ3EvuELoiFzmby3PNPERqFpkpCK1Vg"
+  ],
+  "video": "",
+  "score": 3.2,
+  "ratings": 4170,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "3.1.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jun 29, 2019",
+  "updated": "2026-05-04",
+  "recentChanges": "Преглед на пораки/нотификации",
+  "playUrl": "https://play.google.com/store/apps/details?id=mk.accent.vatret&hl=en&gl=us",
+  "privacyPolicy": "https://mojddv.ujp.gov.mk/privacy",
+  "versionHistory": [
+    {
+      "version": "3.1.0",
+      "date": "2026-05-04",
+      "changes": "Преглед на пораки/нотификации"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Moj DDV APK Download for North Macedonia Tax Refunds",
+    "metaDescription": "Download the official Moj DDV app to scan your fiscal receipts and claim VAT refunds in North Macedonia. Simple, secure, and free finance tool.",
+    "intro": [
+      "Moj DDV is the official mobile application from the Public Revenue Office of North Macedonia. Designed for citizens over the age of 15, this finance app helps users manage and submit their fiscal receipts to receive a partial refund on the value-added tax paid for local goods and services.",
+      "The application serves as a bridge between the consumer and the tax authorities, making it easier to track your refund status directly from your smartphone. By scanning fiscal documents, users can securely contribute their purchase data to the national tax system and monitor their accumulated savings."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Fiscal Receipt Scanning",
+        "text": "The app uses your phone camera to capture fiscal codes, allowing you to submit receipts for potential VAT refunds quickly."
+      },
+      {
+        "title": "Flexible Scanner Modes",
+        "text": "Users can switch between Basic and Advanced scanning modes within the profile settings to handle different types of barcodes and receipt conditions."
+      },
+      {
+        "title": "Refund Tracking",
+        "text": "The platform provides a dedicated portal where you can monitor your total refund amount and review your scanning history."
+      },
+      {
+        "title": "Security-First Login",
+        "text": "Access your account safely using your existing credentials from the IRS electronic system, protected by a user-defined 4-digit PIN."
+      },
+      {
+        "title": "Notification System",
+        "text": "Stay updated with the latest alerts and messages from the tax office directly through the application interface."
+      }
+    ],
+    "benefits": [
+      "Receive a percentage back on your daily shopping",
+      "Easy digital tracking of your tax refund progress",
+      "Eliminates the need for manual paperwork",
+      "Completely free to use for all eligible citizens"
+    ],
+    "useCases": [
+      {
+        "title": "Daily Shopping",
+        "text": "Scan your receipts immediately after purchasing groceries or services to ensure they are logged for your tax refund."
+      },
+      {
+        "title": "Monitoring Savings",
+        "text": "Periodically log in to the app to check your total accumulated refund amount and verify that your receipts have been processed."
+      },
+      {
+        "title": "Troubleshooting Scans",
+        "text": "If a receipt is not recognized, use the flat-surface technique to stabilize the document and ensure the camera captures the code correctly."
+      }
+    ],
+    "pros": [
+      "Official government application",
+      "No ads or hidden in-app purchases",
+      "Advanced scanner handles damaged codes",
+      "Simple interface for all age groups"
+    ],
+    "cons": [
+      "Requires a stable internet connection",
+      "Cannot scan utility bills or highly damaged receipts",
+      "Requires registration on the official IRS portal first"
+    ],
+    "whatsNew": "The latest version introduces an improved notification and message center for better communication with the tax authorities.",
+    "faqs": [
+      {
+        "q": "Is Moj DDV free to use?",
+        "a": "Yes, the app is completely free to download and use for all citizens of North Macedonia."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, this is the official application developed by the Ministry of Finance and Public Revenue Office."
+      },
+      {
+        "q": "Does the app work on all Android devices?",
+        "a": "It requires Android 7.0 or higher. Your device must have a functional camera with autofocus to scan receipts effectively."
+      },
+      {
+        "q": "Why is my receipt not scanning?",
+        "a": "Ensure the receipt is flat on a table and not bent. If it remains unreadable, the receipt may be too damaged for the app to process."
+      },
+      {
+        "q": "Can I use this for utility bills?",
+        "a": "No, the application does not support scanning of electricity or telephone bills."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "3.1.0",
+    "writtenAt": "2026-12-15T21:01:08.437Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-15",
+  "fetchedAt": "2026-12-15T20:38:38.942Z"
+}

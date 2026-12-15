@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.1.11",
+  "version": "0.1.12",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 5, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "Fix Bug Pekerja Tidak bisa diajak bicara\nMap Baru\nDagang Kopi keliling\nRekrut Pekerja\nShowrom Mobil\nDan Banyak Lagi",
+  "updated": "2026-12-15",
+  "recentChanges": "Fix Bug",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RioGames.OrangSusahSimulatorIndonesia&hl=en&gl=us",
   "privacyPolicy": "https://mirandonando.github.io/orangsusahsimulator_privacy-policy/",
   "versionHistory": [
+    {
+      "version": "0.1.12",
+      "date": "2026-12-15",
+      "changes": "Fix Bug"
+    },
     {
       "version": "0.1.11",
       "date": "2026-12-14",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:47:09.188Z"
+  "fetchedAt": "2026-12-15T20:28:39.817Z"
 }

@@ -45,7 +45,20 @@
       "changes": "v1.0.23 — More stable\n\n🎯 What&#39;s new:\n• Purchases and subscriptions now work reliably after returning from the background\n• Fixed crashes and startup freezes on some Android TV boxes\n• Lower memory use when switching channels; more stable on low-memory devices\n• Can&#39;t pay on your TV? Follow the steps and QR code to get Pro on your phone\n• Fixed playlists appearing twice and deleted playlists sometimes coming back\n\nFeedback: support@parsplayer.com"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.rljentertainment.umc.android",
+    "com.padel.fast",
+    "com.connectplayers",
+    "com.im.cyclingplus",
+    "com.streamisrael",
+    "com.savvytrader.savvytradermobile",
+    "com.emilyskyefit.app",
+    "com.tw.taiwanplus",
+    "com.phlox.tvwebbrowser",
+    "com.sommtv",
+    "com.efe.user",
+    "com.nscatv"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/pars-iptv-player-m3u-xtream/com.aglontech.parsiptvplayer",
     "checkedAt": "2026-12-10T15:30:45.580Z"
@@ -146,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:44:52.095Z"
+  "fetchedAt": "2026-12-15T20:26:01.329Z"
 }

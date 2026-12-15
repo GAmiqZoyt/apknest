@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/IgTaB-tShew?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 43753,
+  "ratings": 44002,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.147.2219",
-  "androidVersion": "6.0",
+  "version": "1.147.2224",
+  "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 9, 2025",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "recentChanges": "[Fix]\nFixed some known issues.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.whalejoy.horrorstory.gp&hl=en&gl=us",
   "privacyPolicy": "https://ws-horror-res.blueultra.net/en/content.html?wj/privacy_policy",
   "versionHistory": [
+    {
+      "version": "1.147.2224",
+      "date": "2026-12-15",
+      "changes": "[Fix]\nFixed some known issues."
+    },
     {
       "version": "1.147.2219",
       "date": "2026-12-07",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:43:48.428Z"
+  "fetchedAt": "2026-12-15T20:42:27.104Z"
 }

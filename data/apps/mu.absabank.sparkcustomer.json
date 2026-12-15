@@ -24,8 +24,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
+  "installs": "50,000+",
+  "minInstalls": 50000,
   "version": "1.2.1",
   "androidVersion": "10",
   "contentRating": "Everyone",
@@ -44,7 +44,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:34:43.227Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Spark by Absa Mauritius APK - Download for Android",
@@ -136,5 +139,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:37:46.077Z"
+  "fetchedAt": "2026-12-15T20:34:42.821Z"
 }

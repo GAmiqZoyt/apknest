@@ -1,0 +1,150 @@
+{
+  "appId": "com.codeb.wallet",
+  "slug": "codeb-wallet-id-2fa-passes",
+  "title": "CodeB Wallet: ID, 2FA & Passes",
+  "summary": "Boarding passes (.pkpass), 2FA codes, passkeys, digital ID and PDF signing.",
+  "description": "CodeB Wallet is a digital ID wallet for Android: your digital identity documents, PDF signing with a qualified electronic signature, passkeys, loyalty cards, tickets and boarding passes in one private app. It is built to comply with the EU Digital Identity Wallet Architecture and Reference Framework (ARF 3.0, eIDAS 2.0) by Aloaha Limited in Malta, a maker of smart card, PKI and digital signature software since 2003.\n\nYOUR DIGITAL ID\n• Keep your personal ID (PID), mobile driving licence, Photo ID, proof of age and membership cards on your phone.\n• Show your ID in person by QR code, NFC or Bluetooth, without internet, or online with services that accept EU digital identity wallets.\n• Share only what is needed, for example “over 18” instead of your date of birth. You always see who is asking and what for.\n• Check another person’s ID or age.\n\nPASSPORT AND ID CARD READER (NFC)\n• Read the chip of your passport or ID card. The app checks that the issuing country signed the data and that the chip is no copy.\n• Create a free CodeB account with your passport or ID card in about two minutes.\n\nSIGN PDF DOCUMENTS\n• Qualified electronic signature with your own signature card over NFC: Maltese eID card, D-Trust signature cards and the German health professional card (HBA). No card reader, no extra software.\n• Advanced electronic signature with the CodeB signing service, with trusted timestamp and long-term validation data (PAdES).\n• Scan paper with the camera and sign it. Place a visible signature. Ask other people to sign.\n• Check a signed PDF: who signed it, and whether it was changed afterwards.\n\nPASSKEYS AND TWO-STEP SIGN-IN\n• Passkey provider on Android 14 and newer, with a separate pseudonym for every website.\n• Authenticator for one-time codes (2FA).\n\nTICKETS, BOARDING PASSES AND LOYALTY CARDS\n• Scan a loyalty card, voucher or ticket, or type its number. At the till the code is shown large at full brightness.\n• Open pass files (.pkpass) from a mail, a chat or a download. The card says whether the file is signed and by whom.\n• Move in many cards at once from screenshots, photos or PDFs, read on your phone only.\n• QR, Aztec, PDF417, Data Matrix, EAN, UPC, Code 128, Code 39 and ITF.\n• Reminders before a voucher or ticket runs out, a shortcut for one card and a home-screen widget.\n\nMY DOCUMENTS\n• Keep the PDFs that matter, such as a signed contract, a certificate or a letter, encrypted on your phone.\n• Send a PDF directly to another CodeB Wallet over Bluetooth, without a server.\n\nYOUR PHONE AS A CARD\n• Door and PC access card from your organisation, also for readers of the open PKOC standard.\n• Smart card for Windows sign-in at a contactless reader, and NFC tag for a link, text or contact.\n• Confirm a payment or a login when your bank asks, and call with a verified identity.\n\nPRIVATE BY DESIGN\n• Your documents stay on your phone, protected by your PIN, biometrics and the phone’s secure hardware.\n• Nothing leaves your phone without your confirmation. For signing, only a fingerprint (hash) of the document goes to the signing service.\n• A history of what you shared and signed, stored only on your phone, which you can save as PDF or CSV.\n• Password-protected backup file for a new phone, Android or iPhone.\n• No advertising, no tracking, no analytics. Free, with no in-app purchases.\n\nSTANDARDS\nEUDI ARF 3.0, OpenID4VCI, OpenID4VP, SD-JWT VC, ISO/IEC 18013-5 mdoc, ICAO 9303, WebAuthn passkeys, PAdES, CSC remote signing, PKOC, NFC NDEF.\n\nGOOD TO KNOW\nCodeB Wallet is independently developed. It is not yet certified as an EU Digital Identity Wallet and is not an official government wallet. Documents from the CodeB issuer (phone.codeb.io) are test credentials. In English, German, French, Maltese, Spanish, Finnish and Polish. Needs Android 10 or newer; reading cards needs NFC.\n\nMade in Malta by Aloaha Limited. Questions: info@aloaha.com · https://myeudi.app/",
+  "developer": "ALOAHA LTD",
+  "developerWebsite": "https://myeudi.app/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/wjKvNMmQyO2z55uh79_VttTSCcYHf0HnUHuhPxVwtxRUx2kdCgY5W3MbAgoNIyh-WnO4N59rqH_dz41V0js1A5c",
+  "headerImage": "https://play-lh.googleusercontent.com/bqFemNELrVmXKa7LMQMWL5HNCp0ITai_zaaE2AKhegEMEKKY-IR9NKBEu9E2a3JHB54J4LEUqCNrv92Hds0DGQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphavCQMcABaVpc0PTY-a2I-vignwF7oY4_19EwXfsvexy9S1NEFp_KalahurPdP7-TJ2ol5MX_HmdaDzS8e8C3EGezGCKZM",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbA08wTgxE_FpdrU6Q2XuIy_mKNm9CUcEQqHTivsjVW7n8BRCyUK0N_HW6qtRB0_m2RekcGEXnGBTbV74-DlKrcYTJC6GZv",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbi6CMoGfNg6fisMw0OtOYNpt0QYa78EyCgYOSJyj6JrYqZP2SFh1qYk3MMUqsW-M28Cs3XsbSZ3z9TOUOEjwYT72l1OM0w",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYGWe9j0SBi7EmN0PKxWxLJ9LEPoZ_95JBHJFV8M8wbHwrj4BmvUa3isVgaTFU0MeqAXZr4mBRBmWJov77nebV2P7UiM97G",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpharuMcpT14UrK99dmJra7hDtwlXa5MtzhZItGWQuRehb41GLeNJ3ZDkAGJWZy9dSNmgptN3TZt6hbSkb6pWT-L3rHjtK8U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphakAV3MmXd8_b_sLdQsMeDzh9UTpK94b5OigFv_fxDVoanh85A1xkHqbu0LBekqrM5FefjA8CIx38_JsX1AQq_vhCd4Ohs",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZNuO2UB8DPs-TogHjSi2gJWgykOczPhRRqq4IZE8lGa571TIOiZmNWCdvMSJ4DVLZ9AFMN_zIk_D9UptAALpR04YgflMt7",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYBejhNc1ynIrSaJabsnN_Y6KR3M53ZyiiArBzsh9g0fIDPzOY9jnQLKg_kNfr6FnHk0RhS4HiSBGiCQ8_TgwpojpKUZuY"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "2026.13.135",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 2, 2026",
+  "updated": "2026-12-14",
+  "recentChanges": "Renewing a card now renews all its formats in one step. Clearer message when you cancel the phone unlock while adding a document. Clearer reasons when a document reading is refused. Clearer message when an issuer declines a document, and readable names for document details. Reliability improvements.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.codeb.wallet&hl=en&gl=us",
+  "privacyPolicy": "https://myeudi.app/en/privacy.html",
+  "versionHistory": [
+    {
+      "version": "2026.13.135",
+      "date": "2026-12-14",
+      "changes": "Renewing a card now renews all its formats in one step. Clearer message when you cancel the phone unlock while adding a document. Clearer reasons when a document reading is refused. Clearer message when an issuer declines a document, and readable names for document details. Reliability improvements."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/codeb-wallet-id-2fa-passes/com.codeb.wallet",
+    "checkedAt": "2026-12-15T20:34:16.190Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "CodeB Wallet: ID, 2FA & Passes APK for Android",
+    "metaDescription": "Download CodeB Wallet to store digital IDs, boarding passes, 2FA codes, and sign PDFs securely on your Android device. Private, ad-free, and free to use.",
+    "intro": [
+      "CodeB Wallet is a comprehensive tool for Android users designed to organize digital identity documents, travel passes, and security credentials in one place. Whether you are managing loyalty cards, signing important documents, or handling two-factor authentication, this app provides a centralized, private space for your digital life.",
+      "Developed with a focus on privacy and adherence to modern security standards, the app functions as a versatile digital assistant. It allows you to store various files and identification records locally on your device, ensuring that you maintain full control over your personal information without third-party tracking."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital ID Management",
+        "text": "Keep your personal identification, membership cards, and driving licenses on your phone and share them securely via QR code or NFC."
+      },
+      {
+        "title": "Document Signing",
+        "text": "Easily sign PDF documents using advanced electronic signatures and verify signatures on existing files to ensure document integrity."
+      },
+      {
+        "title": "Passkeys and 2FA",
+        "text": "Use the app as a secure provider for passkeys and generate one-time codes for two-factor authentication on your favorite websites."
+      },
+      {
+        "title": "NFC Passport Reader",
+        "text": "Scan the chip in your passport or ID card to verify its authenticity directly using your device's NFC capability."
+      },
+      {
+        "title": "Boarding Passes and Loyalty Cards",
+        "text": "Store and organize tickets, vouchers, and loyalty cards, with support for many common barcode and QR formats for quick scanning at checkout."
+      },
+      {
+        "title": "Encrypted Local Storage",
+        "text": "All your documents and history remain on your phone, protected by biometric locks or a PIN, ensuring your data is not stored on external servers."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no advertisements or hidden in-app purchases.",
+      "Maintains total privacy by keeping all sensitive data on your device.",
+      "Supports a wide range of barcode formats for maximum ticket compatibility.",
+      "Enables secure offline sharing of identity information via Bluetooth or NFC.",
+      "Includes helpful features like document expiration reminders and home-screen widgets."
+    ],
+    "useCases": [
+      {
+        "title": "Traveling",
+        "text": "Keep your boarding passes and digital IDs easily accessible for quick boarding and identification without needing paper documents."
+      },
+      {
+        "title": "Remote Signing",
+        "text": "Digitally sign contracts or certificates on the go using your mobile device and verify the signatures of others."
+      },
+      {
+        "title": "Security Management",
+        "text": "Manage your online accounts by storing 2FA codes and passkeys in one encrypted, easy-to-access location."
+      }
+    ],
+    "pros": [
+      "No ads or data tracking",
+      "Supports high-level encryption for all stored files",
+      "Includes offline functionality for ID sharing",
+      "Works with standard PKPASS files"
+    ],
+    "cons": [
+      "Requires devices with NFC for certain features like chip reading",
+      "Not an official government-issued digital wallet",
+      "Requires Android 10 or higher"
+    ],
+    "whatsNew": "The latest version improves card renewal processes, clarifies messaging when document reading or issuance is declined, and enhances overall system reliability.",
+    "faqs": [
+      {
+        "q": "Is CodeB Wallet free to use?",
+        "a": "Yes, the app is completely free, does not contain advertisements, and has no in-app purchases."
+      },
+      {
+        "q": "Is my data safe in this app?",
+        "a": "The app is designed with privacy in mind. Your documents are stored locally on your device and are protected by your phone's hardware security, PIN, or biometrics."
+      },
+      {
+        "q": "Does this app work with government services?",
+        "a": "CodeB Wallet is an independently developed tool. It is not currently certified as an official government digital identity wallet."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires a device running Android 10 or newer."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "No, the app is designed for mobile devices, particularly those equipped with NFC for document and card reading."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2026.13.135",
+    "writtenAt": "2026-12-15T21:12:07.753Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-15",
+  "fetchedAt": "2026-12-15T20:34:15.891Z"
+}

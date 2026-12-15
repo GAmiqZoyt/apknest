@@ -28,24 +28,40 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.2.3",
+  "version": "1.2.11",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
-  "offersIAP": false,
+  "offersIAP": true,
   "released": "Nov 25, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "What&#39;s new in 1.2.3\n• Fewer crashes, and tap a player to see their stats\n• Full power is now easy to reach at the sides of the board\n• Every game tells its story: comebacks, your best shots and what went well. Tap a moment to watch it\n• Feel every shot: a power ring, pockets that light up, coins flying home and a big moment for the queen\n• Live league: see who passed you, race your rival and watch the table move\n• A daily gift to open, week after week, plus streak rewards on key days",
+  "updated": "2026-12-15",
+  "recentChanges": "What&#39;s new in 1.2.11\n• Much smoother games on budget phones that used to lag\n• Fewer freezes on budget phones, especially when an ad closes\n• Shot of the day is a real challenge now: trick shots and tight spots from real games, a new kind each day of the week\n• Remove ads for good with a one-time purchase in Settings. No subscription\n• Back shots: pull toward the middle of the board to hit coins behind your striker",
   "playUrl": "https://play.google.com/store/apps/details?id=com.apex.carrom.carrom_online&hl=en&gl=us",
   "privacyPolicy": "https://carromhub.app/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.11",
+      "date": "2026-12-15",
+      "changes": "What&#39;s new in 1.2.11\n• Much smoother games on budget phones that used to lag\n• Fewer freezes on budget phones, especially when an ad closes\n• Shot of the day is a real challenge now: trick shots and tight spots from real games, a new kind each day of the week\n• Remove ads for good with a one-time purchase in Settings. No subscription\n• Back shots: pull toward the middle of the board to hit coins behind your striker"
+    },
     {
       "version": "1.2.3",
       "date": "2026-12-11",
       "changes": "What&#39;s new in 1.2.3\n• Fewer crashes, and tap a player to see their stats\n• Full power is now easy to reach at the sides of the board\n• Every game tells its story: comebacks, your best shots and what went well. Tap a moment to watch it\n• Feel every shot: a power ring, pockets that light up, coins flying home and a big moment for the queen\n• Live league: see who passed you, race your rival and watch the table move\n• A daily gift to open, week after week, plus streak rewards on key days"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.apex.solitaire.solitaireOnline",
+    "com.apex.jam.jam_online",
+    "com.apex.ludo.ludo_online",
+    "com.apex.bubbles.bubblesOnline",
+    "com.apex.space.spaceOnline",
+    "com.apex.carrom.carrom_online",
+    "com.apex.bricks.bricksOnline",
+    "com.apex.jigsaw.jigsawOnline",
+    "com.apex.nonogram.nonogram_online",
+    "com.apex.numbers.numbers_online"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -148,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:52.811Z"
+  "fetchedAt": "2026-12-15T20:41:05.061Z"
 }

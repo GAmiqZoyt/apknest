@@ -23,20 +23,25 @@
   ],
   "video": "https://www.youtube.com/embed/6664mpKmccA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 42467,
+  "ratings": 42550,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.33.10",
+  "version": "1.33.11",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 4, 2020",
-  "updated": "2026-12-11",
-  "recentChanges": "• Added a setting to show high-resolution system emoji in chats\n• Your account and group settings are now restored automatically if they expire from the network\n• The reminder to save your Recovery Password now appears once you&#39;ve sent 5 messages\n• Fixed an issue where you could be removed from a group after being invited back\n• Fixed several crashes and freezes, including when sending media and viewing animated images",
+  "updated": "2026-12-14",
+  "recentChanges": "• Made it harder to hide your Recovery Password by accident\n• Fixed a crash when taking a photo",
   "playUrl": "https://play.google.com/store/apps/details?id=network.loki.messenger&hl=en&gl=us",
   "privacyPolicy": "https://getsession.org/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.33.11",
+      "date": "2026-12-14",
+      "changes": "• Made it harder to hide your Recovery Password by accident\n• Fixed a crash when taking a photo"
+    },
     {
       "version": "1.33.10",
       "date": "2026-12-11",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:45:28.302Z"
+  "fetchedAt": "2026-12-15T20:26:31.165Z"
 }

@@ -25,11 +25,11 @@
   ],
   "video": "https://www.youtube.com/embed/8hebTAiEZJQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 2354457,
+  "ratings": 2353752,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.186.0",
-  "androidVersion": "6.0",
+  "version": "4.188.0",
+  "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.vng.g6.a.zombie&hl=en&gl=us",
   "privacyPolicy": "https://deadtarget.com/",
   "versionHistory": [
+    {
+      "version": "4.188.0",
+      "date": "2026-12-03",
+      "changes": ""
+    },
     {
       "version": "4.186.0",
       "date": "2026-12-03",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:43:21.338Z"
+  "fetchedAt": "2026-12-15T20:40:50.869Z"
 }

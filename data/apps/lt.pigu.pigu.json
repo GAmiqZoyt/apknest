@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 41158,
+  "ratings": 41570,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.158.1",
+  "version": "4.158.2",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 2, 2012",
-  "updated": "2026-12-01",
+  "updated": "2026-12-15",
   "recentChanges": "Atlikome kelis patobulinimus, kurie leis Jums dar greičiau apsipirkti. \nMes visada laukiame Jūsų atsiliepimų. Jeigu turite pastebėjimų, nusiskundimų ar pasiūlymų, rašykite mums el. paštu kokybe@pigu.lt.",
   "playUrl": "https://play.google.com/store/apps/details?id=lt.pigu.pigu&hl=en&gl=us",
   "privacyPolicy": "https://pigu.lt/lt/t/privatumo-politika",
   "versionHistory": [
+    {
+      "version": "4.158.2",
+      "date": "2026-12-15",
+      "changes": "Atlikome kelis patobulinimus, kurie leis Jums dar greičiau apsipirkti. \nMes visada laukiame Jūsų atsiliepimų. Jeigu turite pastebėjimų, nusiskundimų ar pasiūlymų, rašykite mums el. paštu kokybe@pigu.lt."
+    },
     {
       "version": "4.158.1",
       "date": "2026-12-01",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pigu-lt-mobilioji-parduotuv%C4%97/lt.pigu.pigu",
+    "checkedAt": "2026-12-15T20:32:01.459Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Pigu.lt - mobilioji parduotuvė APK for Android",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:42:26.716Z"
+  "fetchedAt": "2026-12-15T20:32:00.715Z"
 }

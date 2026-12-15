@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 2.6,
-  "ratings": 208,
+  "ratings": 209,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.5.1",
+  "version": "1.5.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 5, 2025",
-  "updated": "2026-11-05",
+  "updated": "2026-12-13",
   "recentChanges": "- Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=me.otpbanka.mobile&hl=en&gl=us",
   "privacyPolicy": "https://www.ckb.me/ckbgoprivacypolicy",
   "versionHistory": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-13",
+      "changes": "- Bug fixes and performance improvements"
+    },
     {
       "version": "1.5.1",
       "date": "2026-11-05",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:36:10.753Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "OTP mobilna banka APK for Android - Download Free",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:31.582Z"
+  "fetchedAt": "2026-12-15T20:36:10.506Z"
 }

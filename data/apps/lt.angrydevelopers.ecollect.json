@@ -1,0 +1,154 @@
+{
+  "appId": "lt.angrydevelopers.ecollect",
+  "slug": "atlieku-grafikas",
+  "title": "Atliekų grafikas",
+  "summary": "Never miss your waste collection day.",
+  "description": "⚠️ IMPORTANT: This app is NOT a government or municipal authority, does not represent one, and is not affiliated with one. It is an independent, privately developed app that collects publicly available waste collection schedules published by waste management providers and presents them in a more convenient format. The official and primary source of information is always the waste management provider’s website — the sources are listed below.\n\nWaste and garbage collection schedules for your address. Find out when all types of waste will be collected and receive a reminder before collection day. No more searching through PDF schedules or browsing waste management providers’ websites — everything is available in one place.\n\n♻️ Upcoming collections for your address\n📅 Monthly calendar\n🔔 Reminders the day before, in the morning, or as a weekly summary\n🔎 “Where does it go?” — enter an item and find out which bin it belongs in\n📖 Quick waste sorting guide\n\nWhy use this app?\n• Your entire collection schedule in one place — no need to search through PDF files.\n• Reminders help you avoid missing collection day.\n• Simple, fast, and ad-free.\n• Schedules are regularly updated using information published on waste management providers’ websites.\n\n────────────────────────\nDATA SOURCES\n\nThe schedules displayed in the app are collected from the following publicly available sources published by waste management providers. These are the app’s only data sources; the app does not create or generate its own collection schedule data.\n\n• Alytaus regiono atliekų tvarkymo centras (ARATC) — https://www.aratc.lt\n• Šiaulių regiono atliekų tvarkymo centras (ŠRATC) — https://www.sratc.lt\n• Telšių regiono atliekų tvarkymo centras (TRATC) — https://tratc.lt\n• Klaipėdos regiono atliekų tvarkymo centras (KRATC) — https://www.kratc.lt\n• Kauno švara — https://grafikai.svara.lt\n• Ecoservice — https://ecoservice.lt\n• Ekonovus — https://www.ekonovus.lt\n• Nemenčinės komunalininkas — https://www.nemenkom.lt\n• Nemėžio komunalininkas — https://www.nkom.lt\n• Elektrėnų komunalinis ūkis — https://www.eku.lt\n• Utenos komunalininkas — https://www.utenoskom.lt\n• Širvintų šiluma — https://sirvintusiluma.lt\n• Molėtų švara — https://www.moletusvara.lt\n• Ukmergės rajono savivaldybė — https://www.ukmerge.lt\n\nAll collection schedules belong to the waste management providers that publish them. If the information shown in the app differs from the information published on a provider’s website, the information on the provider’s website should be considered correct — please let us know and we will update it.\n\nThe app is continuously being improved, with plans to add more waste management providers, new features, and additional reminder options.",
+  "developer": "Arturas Kravcenko",
+  "developerWebsite": "https://atlieku-grafikas.lt",
+  "genre": "House & Home",
+  "genreId": "HOUSE_AND_HOME",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/kSz44CmMfa2JCkQmdS2uaAFWEgVvZTwyk9evWmwsJR5T0pELixDCjcDke597y66ipIN8_u9j1I-DZO7As4Trom0",
+  "headerImage": "https://play-lh.googleusercontent.com/UsklWJjGFJlU9X_Aa4hGrBHTPPDivthYDHYUUSFLWE6-mcG3LzsSu0zlN9qmLCDk_mZuSoN8ZgG1vFI3BG4wGHk",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/jR2gH-QnXRGy962JmyUBO0JH02dMtfzzeG0OWzDtGxf4Pio0wTHdRkafNc5W18GDR2lB5Yl1vaEbcJPrxrp9_Fk",
+    "https://play-lh.googleusercontent.com/a3Io2eu6JgBeRHx1fDaI4qLrqUTHAYuck1z2L2ZtosroOk55jojWQkoclSNNz9pfqFtEwNRjuWVAwF5uREFa1Q",
+    "https://play-lh.googleusercontent.com/X5fSMRlcduvOT4rq4NuTRWpx05g8oeJary3asbkLEttXFqVJrNiK0a49Czh018koYWI6z6B8IzcpIVgkin-gwQ",
+    "https://play-lh.googleusercontent.com/neLgxiEdO8sWbTegvRxmRE2Vl-dEWYqDMDAonXosV0LuRriDcZ6aExmqxynEpgVeHX2u4Ms_RA5IN_p-wixJ7Uo",
+    "https://play-lh.googleusercontent.com/QG2ZKVE_uQQ5FDodRwAXH_Wjj_OvHHqpXTKDBpAV1xFNLYTMQQOFOs7UYuJXmor1cThbII51Aihk2iLWrFy1-jQ",
+    "https://play-lh.googleusercontent.com/oWryZTkmURcrSPyIh5yLi3Szbax-L0wVTCvlj9JrO3g18P_dgWyBCj2ptNOJXloDgSW8JbEU5Du7IhlmoZfxBg",
+    "https://play-lh.googleusercontent.com/c21pIh51Rwleuk-3y4jkN_bsiFHXij6ef18CYNT_-gwneGZ3Na5UZSsc0ir3jAZ9OWN1uTouvwHCAJYCE6Xw",
+    "https://play-lh.googleusercontent.com/ogulAVUjdrf675_9b0tHbCetPCEbprsXEc8hDZRjEcyJoedlQ7sR2-iUqlNZHrNqhYQo4nDLNTsBm9bZKR83CM0"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.57.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-12-02",
+  "recentChanges": "• Survey module\n• Schedule type selection (Kaišiadorys)\n• Notification after a missed bin collection\n• Bulky waste collection sites\n• Free reminders\n• Custom reminder time\n• Bin management\n• Guest account\n• Game\n• Improved &quot;Where to throw?&quot;\n• Calendar synchronization",
+  "playUrl": "https://play.google.com/store/apps/details?id=lt.angrydevelopers.ecollect&hl=en&gl=us",
+  "privacyPolicy": "https://atlieku-grafikas.lt/privatumas",
+  "versionHistory": [
+    {
+      "version": "1.57.0",
+      "date": "2026-12-02",
+      "changes": "• Survey module\n• Schedule type selection (Kaišiadorys)\n• Notification after a missed bin collection\n• Bulky waste collection sites\n• Free reminders\n• Custom reminder time\n• Bin management\n• Guest account\n• Game\n• Improved &quot;Where to throw?&quot;\n• Calendar synchronization"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-15T20:32:09.541Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Atliekų grafikas APK Download - Manage Waste Reminders",
+    "metaDescription": "Download Atliekų grafikas APK to track your waste collection schedules, get reminders, and learn proper recycling habits in one simple app.",
+    "intro": [
+      "Atliekų grafikas is a helpful Android app designed for residents who want to keep track of their local waste and recycling pickup schedules. It simplifies the process of staying organized by pulling publicly available information from various regional waste management providers into one convenient digital calendar.",
+      "Unlike browsing through multiple municipal websites or hunting for PDF documents, this app gathers everything you need in a clean, user-friendly interface. It acts as an independent tool to help you stay on top of your household chores without the clutter of advertisements."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Centralized Schedules",
+        "text": "Access waste collection timetables for your specific address from multiple Lithuanian waste management providers in one location."
+      },
+      {
+        "title": "Customizable Reminders",
+        "text": "Set up alerts to notify you before your bins need to be taken out, with options for specific timing or weekly summaries."
+      },
+      {
+        "title": "Waste Sorting Guide",
+        "text": "Use the built-in search feature to learn exactly which bin an item belongs in, helping you sort your garbage correctly."
+      },
+      {
+        "title": "Calendar Integration",
+        "text": "Sync your local collection dates directly with your device's calendar to ensure you never miss a pickup day."
+      },
+      {
+        "title": "Comprehensive Support",
+        "text": "The app pulls data from a wide variety of providers including ARATC, KRATC, Ecoservice, Ekonovus, and many local utility companies."
+      },
+      {
+        "title": "Missed Collection Alerts",
+        "text": "Receive notifications if you happen to miss a scheduled bin collection, keeping you informed about your service status."
+      }
+    ],
+    "benefits": [
+      "Saves time by avoiding manual searches for PDF schedules.",
+      "Helps prevent missed pickups with timely mobile notifications.",
+      "Provides clear guidance on proper waste sorting techniques.",
+      "Offers an ad-free experience for cleaner navigation.",
+      "Includes a guest account mode for easy access."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Organization",
+        "text": "Check the app each evening to see which type of waste you need to put out on the curb the following morning."
+      },
+      {
+        "title": "Sorting Confusion",
+        "text": "Quickly search for a specific item, like a plastic bottle or old newspaper, to see which color-coded bin is intended for that material."
+      },
+      {
+        "title": "Managing Multiple Locations",
+        "text": "Use the bin management features to track schedules for different addresses if you have multiple properties."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "Ad-free interface ensures a distraction-free experience.",
+      "Regularly updated with data from official provider websites.",
+      "Lightweight and straightforward to navigate."
+    ],
+    "cons": [
+      "Not affiliated with government or municipal authorities.",
+      "Data accuracy relies entirely on the schedules published by external waste management providers.",
+      "Does not cover every single region or provider in the country."
+    ],
+    "whatsNew": "The latest version adds a survey module, support for new schedule types like Kaišiadorys, and helpful features like bulky waste collection sites and calendar synchronization.",
+    "faqs": [
+      {
+        "q": "Is Atliekų grafikas free to use?",
+        "a": "Yes, the app is completely free to download and use with no hidden in-app purchases."
+      },
+      {
+        "q": "Is the app official government software?",
+        "a": "No, this is an independent, privately developed tool that gathers publicly available data from waste management companies."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the app provides an ad-free experience."
+      },
+      {
+        "q": "What should I do if the schedule in the app is wrong?",
+        "a": "Always defer to the official waste management provider's website. If you spot a discrepancy, you can report it so the app data can be updated."
+      },
+      {
+        "q": "Will this work on my Android device?",
+        "a": "The app requires Android 7.0 or higher to function properly."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is a legitimate utility app that retrieves public information for your convenience without requiring malicious permissions."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.57.0",
+    "writtenAt": "2026-12-15T21:11:13.148Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-15",
+  "fetchedAt": "2026-12-15T20:32:09.247Z"
+}
