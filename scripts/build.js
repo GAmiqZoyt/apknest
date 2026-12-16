@@ -71,7 +71,19 @@ const dlUrl = (a) => `/app/${a.slug}/download/`;
 // Versioned asset links: every change to style.css/app.js gets a new URL,
 // so browsers never keep using an old copy after an update.
 const assetVer = (f) => { try { return crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', 'assets', f))).digest('hex').slice(0, 8); } catch { return '1'; } };
-const CSS_V = assetVer('style.css'), JS_V = assetVer('app.js');
+const JS_V = assetVer('app.js');
+// Self-hosted font + the whole stylesheet inlined into each page: the page can
+// draw immediately, with no extra connections (fastest on slow mobile networks).
+const FONT_CSS = (() => {
+  const css = fs.readFileSync(path.join(ROOT, 'node_modules', '@fontsource-variable', 'plus-jakarta-sans', 'wght.css'), 'utf8');
+  const ranges = {};
+  for (const m of css.matchAll(/plus-jakarta-sans-(latin(?:-ext)?)-wght-normal\.woff2[\s\S]*?unicode-range:\s*([^;]+);/g)) ranges[m[1]] = m[2];
+  return ['latin-ext', 'latin'].filter((k) => ranges[k]).map((k) =>
+    `@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-display:optional;font-weight:200 800;src:url(/fonts/pjs-${k}.woff2) format('woff2');unicode-range:${ranges[k]}}`).join('');
+})();
+// keeps the space before ':' (in selectors "a :is(...)" differs from "a:is(...)")
+const minifyCss = (c) => c.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replace(/;}/g, '}').trim();
+const INLINE_CSS = FONT_CSS + minifyCss(fs.readFileSync(path.join(ROOT, 'public', 'assets', 'style.css'), 'utf8'));
 const PLAY_SVG = `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.6 11.6 2.5 2.5-11 6.3 8.5-8.8Zm3.9-2.2c.8.5.8 1.6 0 2.1l-2.6 1.5-2.7-2.8 2.7-2.8 2.6 2ZM6.7 1.8l11 6.3-2.5 2.5-8.5-8.8Z"/></svg>`;
 
 function ad(slot) {
@@ -103,12 +115,13 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? abs(
 <meta name="theme-color" content="#0b1220">
 <meta name="color-scheme" content="light dark">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>${INLINE_CSS}</style>
 ${head}
 </head>
 <body data-cc-live="${LIVE_CC.join(',')}" data-cc-default="${LIVE_CC.includes(T.default) ? T.default : LIVE_CC[0] || ''}">
@@ -558,7 +571,7 @@ ${config.categories.map((c) => {
     title: `${S.name} – ${S.tagline}`,
     description: `Download original Android APKs for phones, Huawei devices, Android TV and Fire TV. Install guides, requirements, version history and FAQs for ${apps.length}+ free apps and games.`,
     canonical: '/', body,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: S.name, url: abs('/'), potentialAction: { '@type': 'SearchAction', target: abs('/search/?q={q}'), 'query-input': 'required name=q' } }],
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'Organization', name: S.name, url: abs('/'), logo: abs('/icon-512.png') }, { '@context': 'https://schema.org', '@type': 'WebSite', name: S.name, url: abs('/'), potentialAction: { '@type': 'SearchAction', target: abs('/search/?q={q}'), 'query-input': 'required name=q' } }],
   }));
 }
 
@@ -741,6 +754,12 @@ LIVE_CC = ALL_CC.map((c) => c.code).filter((c) => TRENDING.countries[c]);
 for (const a of apps) { const k = slugify(a.developer || ''); DEV_COUNT.set(k, (DEV_COUNT.get(k) || 0) + 1); }
 fs.rmSync(DIST, { recursive: true, force: true });
 copyDir(path.join(ROOT, 'public'), DIST);
+// self-hosted font files
+{
+  const fdir = path.join(ROOT, 'node_modules', '@fontsource-variable', 'plus-jakarta-sans', 'files');
+  fs.mkdirSync(path.join(DIST, 'fonts'), { recursive: true });
+  for (const k of ['latin', 'latin-ext']) fs.copyFileSync(path.join(fdir, `plus-jakarta-sans-${k}-wght-normal.woff2`), path.join(DIST, 'fonts', `pjs-${k}.woff2`));
+}
 // flag images for every configured country
 {
   const src = path.join(ROOT, 'node_modules', 'flag-icons', 'flags', '4x3');
