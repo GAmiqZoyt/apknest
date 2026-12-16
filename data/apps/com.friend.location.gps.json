@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 2103,
+  "ratings": 2115,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.1.3",
@@ -42,7 +42,11 @@
       "changes": "Fixed some known issues."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.mlfilerecovery.fixtool",
+    "com.friends.gpslocation",
+    "com.easy.restore"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/friend-location-phone-tracker/com.friend.location.gps",
     "checkedAt": "2026-12-13T14:42:26.240Z"
@@ -139,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:32:26.285Z"
+  "fetchedAt": "2026-12-16T12:35:07.428Z"
 }

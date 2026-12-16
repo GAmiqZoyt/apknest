@@ -12,7 +12,7 @@
     "games"
   ],
   "icon": "https://play-lh.googleusercontent.com/ATq_MNmPHllUJIMn6vKqHdD_iQIAP-9zoCZwGTqw8cKS3iZavGPYie_8F5a6qFbdqE1fdMSSgh_0D90UyJ7ZGvQ",
-  "headerImage": "https://play-lh.googleusercontent.com/UjDpqYNXBc9udZ6XI2qdy3rOMde9cPFmf_zKE0tdHwxBrCirhrQIIwgdVbMo8Zl07zQcUJvzj0k8w5ugHYIq7A",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphayjJHDUcFC6K4Qiwr9uWpjzwCyL_ZKTkNYUm8XAjjY-gNJbRcJbqCoJ6gofn34-GPvREXBYy_nHYOeTq4TBwMYZWiZyA",
   "screenshots": [
     "https://play-lh.googleusercontent.com/jQZ4npLfJrWRZR2SyRNXtPP1Hf2grMdY5FqCJ_PvYDGMjFv9PpZP2T7H5zH8o-Z-XWhW91tRJFVJRRDzOErS",
     "https://play-lh.googleusercontent.com/3OAiXPr5Wu3cH0DcHUt58dyJpyf5Oa3HfJFlexoS2-yNSwZJTnnl48_8Q4WhgF_9Am_IQmGdSi1L1-PFOyz4fQQ",
@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/DvlykWV3Vesrce_r4XYz_xFuF5qNHcwdTaptm2AucJhdF_V3COtACVVx9xKK4aEWZxdGFKE0e9D-VkyM45Cn"
   ],
   "video": "https://www.youtube.com/embed/VFjQb8XgWN8?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.6,
-  "ratings": 4061,
+  "score": 4.7,
+  "ratings": 4366,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.18",
+  "version": "1.0.19",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 11, 2026",
-  "updated": "2026-11-26",
-  "recentChanges": "[Version Update Notes]\nDear players, the new version is live. What&#39;s new:\n\nGuild Impeachment\nIf the guild leader has not logged in for 72 hours (3 days), members can start an impeachment.\n\nOne-Tap ID Copy\nTap to copy your ID instantly and share it more easily.\n\nBug Fixes\nFixed an issue where red dots appeared incorrectly in Settings and Guild screens.\n\nPerformance Improvements\nImproved network stability to reduce lag and crashes.\n\nThanks for your support, and enjoy the game!",
+  "updated": "2026-12-10",
+  "recentChanges": "Lots packed into this update:\n\n1.Six new languages: German, French, Russian, Spanish, Italian and Portuguese\n2.New Legendary weapon skills: Hound&#39;s Axe, Salted Fish Sword, Kunai, Pixel Sword, Contract Blade and more\n3.Christmas event: Christmas Treasure Hunt is live — loot awaits!\n4.The UI got a festive makeover, and it&#39;s feeling like the holidays already\n5.New special Boss: Azure Flame Ancient Dragon. Ready for the fight?",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mobibrain.championforge&hl=en&gl=us",
   "privacyPolicy": "https://gameteamhw.github.io/common/Champion%20Forge/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.19",
+      "date": "2026-12-10",
+      "changes": "Lots packed into this update:\n\n1.Six new languages: German, French, Russian, Spanish, Italian and Portuguese\n2.New Legendary weapon skills: Hound&#39;s Axe, Salted Fish Sword, Kunai, Pixel Sword, Contract Blade and more\n3.Christmas event: Christmas Treasure Hunt is live — loot awaits!\n4.The UI got a festive makeover, and it&#39;s feeling like the holidays already\n5.New special Boss: Azure Flame Ancient Dragon. Ready for the fight?"
+    },
     {
       "version": "1.0.18",
       "date": "2026-11-26",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:51.540Z"
+  "fetchedAt": "2026-12-16T12:44:03.734Z"
 }

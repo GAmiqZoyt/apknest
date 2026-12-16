@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/d7GDbVbksa8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 10496871,
+  "ratings": 10497003,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "1.75.0",
+  "version": "1.75.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.fingersoft.hillclimb&hl=en&gl=us",
   "privacyPolicy": "http://www.fingersoft.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.75.1",
+      "date": "2026-12-14",
+      "changes": "- Feature:\nHow about xmas in your face?\n- Translation updates\n- Various bug fixes"
+    },
     {
       "version": "1.75.0",
       "date": "2026-12-03",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:24:38.933Z"
+  "fetchedAt": "2026-12-16T12:27:04.258Z"
 }

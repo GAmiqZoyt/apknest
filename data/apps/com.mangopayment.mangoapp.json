@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYwvBfoDx2hlTNX-ZaFOMS_V5S2-jTozP_jiglxTX3mITopW5n1Gm3zk7f14Lg35HJ8rvuJSCXhfWsHkMRaZPLCzsTykjhT",
+  "icon": "https://play-lh.googleusercontent.com/cxNOeFNw6HdmQG_BfoSCokrmYvHNdelp5AItTV2OQEzG4fCuVewZee71_haUCJzCQ0BTxECP2mGFQgsfonfjnA",
   "headerImage": "https://play-lh.googleusercontent.com/klP7Smz2b2Fo23Ke-uSPe6V0BmSWQqfd3CM1NVNqjYFR1ik5X3mXGmbQNWNpZwdhsqyMF43GdtKfxAygmIdRrnU",
   "screenshots": [
     "https://play-lh.googleusercontent.com/cyH-T2AxlTGav2KuRyz2e5-wRjUbbBvtWVqWFPi8mJCuO4uBzLXCEhMInMmmmZSdQKlHLiHv9yQt3FnImDwo1w",
@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/cq7Zw69ULgQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 14552,
+  "ratings": 14614,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.1.16",
+  "version": "2.1.17",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 10, 2021",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "recentChanges": "¡Mango se renueva para vos! Cada detalle está pensado para que te enfoques en lo que realmente importa. Podés chatear mientras enviás o pedís dinero, acceder a la información al instante, moverte con mayor naturalidad y dividir gastos de forma intuitiva. Todo más simple, más ágil y diseñado para acompañarte mejor en cada decisión. Mango, la nueva forma de vivir.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mangopayment.mangoapp&hl=en&gl=us",
   "privacyPolicy": "https://mangoapp.com.py/privacy-policy/index.html",
   "versionHistory": [
+    {
+      "version": "2.1.17",
+      "date": "2026-12-11",
+      "changes": "¡Mango se renueva para vos! Cada detalle está pensado para que te enfoques en lo que realmente importa. Podés chatear mientras enviás o pedís dinero, acceder a la información al instante, moverte con mayor naturalidad y dividir gastos de forma intuitiva. Todo más simple, más ágil y diseñado para acompañarte mejor en cada decisión. Mango, la nueva forma de vivir."
+    },
     {
       "version": "2.1.16",
       "date": "2026-12-10",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-16T12:38:03.932Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Billetera Mango APK - Download Free Android App",
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:32.576Z"
+  "fetchedAt": "2026-12-16T12:38:03.528Z"
 }

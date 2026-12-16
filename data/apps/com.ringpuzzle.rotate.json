@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 12860,
+  "ratings": 15360,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.0.1",
+  "version": "1.0.0.2",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 10, 2026",
-  "updated": "2026-11-20",
-  "recentChanges": "1.Supports Google Push Notifications \n2.bugfxied",
+  "updated": "2026-12-15",
+  "recentChanges": "Update ad strategy",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ringpuzzle.rotate&hl=en&gl=us",
   "privacyPolicy": "https://ringspuzzle.ringspuzzleos.com/Ringspuzzle-Rotate-Win/",
   "versionHistory": [
+    {
+      "version": "1.0.0.2",
+      "date": "2026-12-15",
+      "changes": "Update ad strategy"
+    },
     {
       "version": "1.0.0.1",
       "date": "2026-11-20",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:56:38.803Z"
+  "fetchedAt": "2026-12-16T12:41:54.153Z"
 }

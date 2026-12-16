@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.1.12",
+  "version": "0.1.14",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 5, 2026",
   "updated": "2026-12-15",
-  "recentChanges": "Fix Bug",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RioGames.OrangSusahSimulatorIndonesia&hl=en&gl=us",
   "privacyPolicy": "https://mirandonando.github.io/orangsusahsimulator_privacy-policy/",
   "versionHistory": [
+    {
+      "version": "0.1.14",
+      "date": "2026-12-15",
+      "changes": ""
+    },
     {
       "version": "0.1.12",
       "date": "2026-12-15",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:28:39.817Z"
+  "fetchedAt": "2026-12-16T12:30:42.854Z"
 }

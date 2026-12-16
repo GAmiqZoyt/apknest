@@ -23,10 +23,10 @@
   ],
   "video": "https://www.youtube.com/embed/kMvZ0vzU0jw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 149281,
+  "ratings": 149326,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "5.61.0",
+  "version": "5.62.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -38,13 +38,21 @@
   "privacyPolicy": "https://www.qpony.pl/polityka-prywatnosci",
   "versionHistory": [
     {
+      "version": "5.62.1",
+      "date": "2026-12-10",
+      "changes": ""
+    },
+    {
       "version": "5.61.0",
       "date": "2026-12-10",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/blix-gazetki-promocyjne/com.gazetki.gazetki",
+    "checkedAt": "2026-12-16T12:39:03.468Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Blix - Gazetki Promocyjne APK Download for Android",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:01.899Z"
+  "fetchedAt": "2026-12-16T12:39:03.154Z"
 }

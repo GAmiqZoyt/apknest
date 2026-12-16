@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/embed/tNIEMUh-KtY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 7738223,
+  "ratings": 7746694,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.33.0",
+  "version": "7.33.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 17, 2021",
-  "updated": "2026-12-15",
-  "recentChanges": "A Scan &amp; Pay Floating Icon is now available on the home screen. We have made payments more reliable and improved app stability and speed.",
+  "updated": "2026-12-16",
+  "recentChanges": "We have made payments and bill payments more reliable and improved app stability and speed.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.naviapp&hl=en&gl=us",
   "privacyPolicy": "https://navi.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.33.2",
+      "date": "2026-12-16",
+      "changes": "We have made payments and bill payments more reliable and improved app stability and speed."
+    },
     {
       "version": "7.33.0",
       "date": "2026-12-13",
@@ -169,5 +174,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:26:43.969Z"
+  "fetchedAt": "2026-12-16T12:29:07.707Z"
 }

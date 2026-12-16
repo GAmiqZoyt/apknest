@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/5_yiVYxrcII?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 1537548,
+  "ratings": 1537847,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.07.0.02",
+  "version": "3.07.1.00",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ketchapp.rider&hl=en&gl=us",
   "privacyPolicy": "https://www.ketchappgames.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "3.07.1.00",
+      "date": "2026-12-01",
+      "changes": "Bugfixes and improvements."
+    },
     {
       "version": "3.07.0.02",
       "date": "2026-12-01",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:49:58.537Z"
+  "fetchedAt": "2026-12-16T12:42:33.075Z"
 }

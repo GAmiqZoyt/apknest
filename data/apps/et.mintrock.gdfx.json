@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "0.15.91",
+  "version": "0.15.100",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-07",
-  "recentChanges": "",
+  "updated": "2026-12-15",
+  "recentChanges": "Minor bug fixed.",
   "playUrl": "https://play.google.com/store/apps/details?id=et.mintrock.gdfx&hl=en&gl=us",
   "privacyPolicy": "https://m.nexon.com/terms/305",
   "versionHistory": [
+    {
+      "version": "0.15.100",
+      "date": "2026-12-15",
+      "changes": "Minor bug fixed."
+    },
     {
       "version": "0.15.91",
       "date": "2026-12-07",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:56:02.490Z"
+  "fetchedAt": "2026-12-16T12:41:22.072Z"
 }

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/8WtbkmPShunb3MK2B9zeuWowNEaCOys2lJa8eXtHN4-oZ2z0WnU-TeJFVMSxw84Bz7Uer3lIgmp2SMFcpZq2fQ"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.19.1",
+  "score": 4.4,
+  "ratings": 278,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.22.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 18, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "• Fixed: the start button and other bottom controls could not be tapped on some phones\n• Open player profiles in online rooms and manage friend requests in-game\n• See where attacks can start and when your attack order is queued\n• Confirm troop numbers before recruiting\n• Locate the target country on the map from the war declaration screen\n• See when your double gold reward is still being processed after a solo game",
+  "updated": "2026-12-15",
+  "recentChanges": "• Rebellions are much rarer: conquered provinces are protected, and you get 5 turns to stop an uprising with Send relief\n• New Rebellions option and faster assimilation\n• Peace talks: bots can no longer take all your land\n• Free scenario: 1991\n• Online: Quick play button\n• New maps: Detailed Americas and Detailed World, plus a bundle of all maps\n• Faster turns; armies shown as numbers",
   "playUrl": "https://play.google.com/store/apps/details?id=com.qeqron.hudut&hl=en&gl=us",
   "privacyPolicy": "https://hudutgame.blogspot.com/p/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.22.0",
+      "date": "2026-12-15",
+      "changes": "• Rebellions are much rarer: conquered provinces are protected, and you get 5 turns to stop an uprising with Send relief\n• New Rebellions option and faster assimilation\n• Peace talks: bots can no longer take all your land\n• Free scenario: 1991\n• Online: Quick play button\n• New maps: Detailed Americas and Detailed World, plus a bundle of all maps\n• Faster turns; armies shown as numbers"
+    },
     {
       "version": "1.19.1",
       "date": "2026-12-12",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-13T14:39:53.876Z"
+  "fetchedAt": "2026-12-16T12:36:22.850Z"
 }

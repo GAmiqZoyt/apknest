@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/r0qMNmAUqz8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 92601,
+  "ratings": 92595,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.0.10",
+  "version": "5.1.00",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 4, 2014",
-  "updated": "2026-11-22",
+  "updated": "2026-12-15",
   "recentChanges": "A new Ooredoo Money experience is here—simpler, clearer, and more secure.\n\n• Enjoy easier navigation and a refreshed experience.\n• Send money with clearer beneficiary management, flexible transfer options, transparent rates and fees, and real-time transaction updates.\n• Recharge Hala, Shahry, and international numbers with improved payment options. View balances, expiry dates, bills, due dates, and scheduled payments.\n• Manage your cards and complete payments with the new checkout experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=qa.ooredoo.omm&hl=en&gl=us",
   "privacyPolicy": "https://www.ooredoo.qa/portal/OoredooQatar/website-privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.1.00",
+      "date": "2026-12-15",
+      "changes": "A new Ooredoo Money experience is here—simpler, clearer, and more secure.\n\n• Enjoy easier navigation and a refreshed experience.\n• Send money with clearer beneficiary management, flexible transfer options, transparent rates and fees, and real-time transaction updates.\n• Recharge Hala, Shahry, and international numbers with improved payment options. View balances, expiry dates, bills, due dates, and scheduled payments.\n• Manage your cards and complete payments with the new checkout experience."
+    },
     {
       "version": "5.0.10",
       "date": "2026-11-22",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ooredoo-money/qa.ooredoo.omm",
+    "checkedAt": "2026-12-16T12:39:55.652Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Ooredoo Money APK - Free Android App",
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:31.741Z"
+  "fetchedAt": "2026-12-16T12:39:55.347Z"
 }

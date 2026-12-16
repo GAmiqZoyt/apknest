@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.1.53",
+  "version": "0.1.54",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Apr 14, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "- Updated the Hong Kong home screen layout so you can find travel information at a glance.\n- Improved arrival predictions for more accurate ETAs.",
+  "updated": "2026-12-15",
+  "recentChanges": "- Added a reminder sound setting so you can turn sounds on or off as needed.\n- Improved saved trips in Melbourne, making departure options clearer at a glance.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.metalight.transitnow&hl=en&gl=us",
   "privacyPolicy": "https://global.api.metalight.ai/www/protocol/19a634fa-7f5a-4c2a-8f31-f10f739cb21e.html",
   "versionHistory": [
+    {
+      "version": "0.1.54",
+      "date": "2026-12-15",
+      "changes": "- Added a reminder sound setting so you can turn sounds on or off as needed.\n- Improved saved trips in Melbourne, making departure options clearer at a glance."
+    },
     {
       "version": "0.1.53",
       "date": "2026-12-08",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:56:00.122Z"
+  "fetchedAt": "2026-12-16T12:41:18.474Z"
 }

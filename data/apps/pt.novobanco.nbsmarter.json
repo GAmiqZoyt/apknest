@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 35644,
+  "ratings": 35667,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.25.2",
+  "version": "4.25.3",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 4, 2020",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "recentChanges": "Atualizamos a aplicação regularmente para corrigir erros, otimizar o desempenho e melhorar a sua experiência.",
   "playUrl": "https://play.google.com/store/apps/details?id=pt.novobanco.nbsmarter&hl=en&gl=us",
   "privacyPolicy": "https://www.novobanco.pt/site/cms.aspx?labelid=politicaprivacidade",
   "versionHistory": [
+    {
+      "version": "4.25.3",
+      "date": "2026-12-14",
+      "changes": "Atualizamos a aplicação regularmente para corrigir erros, otimizar o desempenho e melhorar a sua experiência."
+    },
     {
       "version": "4.25.2",
       "date": "2026-12-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-16T12:39:11.897Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "App novobanco APK - Free Download for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:08.333Z"
+  "fetchedAt": "2026-12-16T12:39:11.609Z"
 }

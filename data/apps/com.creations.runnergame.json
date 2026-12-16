@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/vJS81m0C0TI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.2,
-  "ratings": 321915,
+  "ratings": 322309,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.203",
+  "version": "2.203.0.1",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.creations.runnergame&hl=en&gl=us",
   "privacyPolicy": "https://kooply.com/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "2.203.0.1",
+      "date": "2026-12-08",
+      "changes": "Bug fixes and improvements"
+    },
     {
       "version": "2.203",
       "date": "2026-12-08",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:41.951Z"
+  "fetchedAt": "2026-12-16T12:32:57.883Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/R21DxOaLmWM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 1187,
+  "ratings": 1197,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.14.0",
@@ -50,7 +50,10 @@
       "changes": "- Bug fixes and improvements"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.gameplaygalaxy.tx",
+    "com.deemedyainc.duels"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -143,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:50:03.017Z"
+  "fetchedAt": "2026-12-16T12:42:42.053Z"
 }

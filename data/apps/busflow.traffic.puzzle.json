@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/s_vdjf_33AWmt9FsBR_RAfNV-1a40i5RxUFjIqUoJMOFIBg_KEdX-w0DU57X9DBBk08EfTo_ngWDqnjUKuE9QA"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 25996,
+  "score": 4.5,
+  "ratings": 27510,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 18, 2026",
-  "updated": "2026-12-07",
-  "recentChanges": "Bug fixes and improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "New streak events are here in Bus Crowd!\n- Ticket Streak: Win levels in a row to boost your ticket multiplier, collect more tickets, and win rewards.\n- Treasure Rush: Keep your streak going to complete the challenge and claim rewards.\nUpdate now and join the events!",
   "playUrl": "https://play.google.com/store/apps/details?id=busflow.traffic.puzzle&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/fingerrushofpp/home",
   "versionHistory": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-15",
+      "changes": "New streak events are here in Bus Crowd!\n- Ticket Streak: Win levels in a row to boost your ticket multiplier, collect more tickets, and win rewards.\n- Treasure Rush: Keep your streak going to complete the challenge and claim rewards.\nUpdate now and join the events!"
+    },
     {
       "version": "1.2.4",
       "date": "2026-12-07",
@@ -57,7 +62,10 @@
     "busjam.traffic.puzzle",
     "screw.yarn.unravel"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bus-crowd-traffic-jam/busflow.traffic.puzzle",
+    "checkedAt": "2026-12-16T12:37:00.610Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Bus Crowd - Traffic Jam APK for Android",
@@ -149,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:02:48.680Z"
+  "fetchedAt": "2026-12-16T12:37:00.271Z"
 }

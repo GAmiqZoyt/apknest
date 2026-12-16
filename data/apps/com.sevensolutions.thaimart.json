@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.1.41",
+  "version": "1.1.43",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-08",
-  "recentChanges": "• ปรับปรุงประสบการณ์การใช้งาน",
+  "updated": "2026-12-15",
+  "recentChanges": "• เพิ่มประสบการณ์ไลฟ์\n• เพิ่มประสิทธิภาพการใช้งาน",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sevensolutions.thaimart&hl=en&gl=us",
   "privacyPolicy": "https://thaimart.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.43",
+      "date": "2026-12-15",
+      "changes": "• เพิ่มประสบการณ์ไลฟ์\n• เพิ่มประสิทธิภาพการใช้งาน"
+    },
     {
       "version": "1.1.41",
       "date": "2026-12-08",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:50:37.317Z"
+  "fetchedAt": "2026-12-16T12:34:45.624Z"
 }

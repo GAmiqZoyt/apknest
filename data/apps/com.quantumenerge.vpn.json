@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 465,
+  "ratings": 487,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 27, 2024",
-  "updated": "2026-10-28",
+  "updated": "2026-12-15",
   "recentChanges": "Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.quantumenerge.vpn&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/quantum--vpn/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.2.3",
+      "date": "2026-12-15",
+      "changes": "Fix bugs"
+    },
     {
       "version": "1.2.2",
       "date": "2026-10-28",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/quantum-vpn-stable-secure/com.quantumenerge.vpn",
+    "checkedAt": "2026-12-16T12:37:36.165Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Quantum VPN APK for Secure Browsing",
@@ -134,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:23.744Z"
+  "fetchedAt": "2026-12-16T12:37:35.868Z"
 }

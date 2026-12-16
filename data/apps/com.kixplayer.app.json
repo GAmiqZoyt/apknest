@@ -1,9 +1,9 @@
 {
   "appId": "com.kixplayer.app",
   "slug": "kix-iptv-player",
-  "title": "Kix IPTV Player",
-  "summary": "Play your M3U &amp; Xtream content: live TV, movies and series.",
-  "description": "Kix IPTV Player lets you play your own M3U playlists and Xtream content on Android phones, tablets, and Android TV.\n\nEnjoy live TV, movies, and series through a fast, modern interface designed for both touchscreens and TV remotes.\n\nKEY FEATURES\n\n• M3U playlist and Xtream support\n• Live TV, movies, and series (VOD)\n• Built-in EPG (TV guide) support\n• Catch-up TV playback when supported by your provider\n• Optimized layouts for Android phones, tablets, and Android TV\n• Hardware-accelerated video playback\n• Multiple audio tracks and subtitle support\n• Favorites, watch history, and continue watching\n• Parental controls with PIN protection\n\nPREMIUM ACCESS\n\nAn active Kix Premium subscription is required to add and use playlists. Purchases and subscription management are handled securely through Google Play.\n\nThe availability of streams, EPG data, catch-up TV, audio tracks, subtitles, and playback quality depends on your provider, device, and internet connection.\n\nIMPORTANT CONTENT NOTICE\n\nKix IPTV Player is a media player only. It does not provide, sell, host, recommend, or include TV channels, movies, series, playlists, or IPTV subscriptions.\n\nUsers must provide their own M3U playlists or Xtream account details from sources they are legally authorized to access.\n\nKix IPTV Player is not affiliated with any third-party content provider and does not endorse unauthorized streaming.",
+  "title": "Kix IPTV Player: M3U & Xtream",
+  "summary": "Smart player for live TV, movies &amp; series from your own playlists, with EPG.",
+  "description": "Kix IPTV Player lets you play your own M3U playlists and Xtream content on Android phones, tablets, and Android TV.\n\nKix is a smart IPTV player: watch live channels, movies, and series in a fast, modern interface built for both touchscreens and remote controls.\n\nKEY FEATURES\n\n• M3U and M3U8 playlist support, plus Xtream login\n• Live TV, movies, and series (VOD) in separate sections\n• Built-in EPG (program guide) to see what is on now and next\n• Catch-up playback when supported by your provider\n• Layouts optimized for phones, tablets, and the big screen\n• Hardware-accelerated video for smooth streaming\n• Multiple audio tracks and subtitles\n• Favorites, watch history, and continue watching\n• Parental controls with PIN protection\n\nHOW IT WORKS\n\n1. Install Kix and activate Premium.\n2. Add your M3U or M3U8 link, or sign in with your Xtream account details.\n3. Your channels, films, and shows are sorted into categories.\n4. Pick a title and start watching.\n\nBUILT FOR EVERY SCREEN\n\nOn a television, menus are designed around the D-pad of your remote, so browsing from the sofa feels natural. On a phone or tablet, the same library appears in a touch-friendly layout.\n\nPICK UP WHERE YOU LEFT OFF\n\nMark favorites for quick access, resume a film or episode from the moment you stopped, and open your history to find something you watched earlier.\n\nSAFE FOR FAMILIES\n\nParental controls with a PIN help you decide what younger viewers can open.\n\nPREMIUM ACCESS\n\nAn active Kix Premium subscription is required to add and use playlists. Purchases and subscription management are handled securely through Google Play.\n\nThe availability of streams, guide data, catch-up, audio tracks, subtitles, and picture quality depends on your provider, device, and internet connection.\n\nQUESTIONS\n\nDoes Kix include channels or films?\nNo. The app is an empty media player until you add a source of your own.\n\nWhich sources can I add?\nM3U and M3U8 links, and Xtream accounts.\n\nWhy is the program guide or catch-up missing for some channels?\nThese depend on what your provider supplies.\n\nIMPORTANT CONTENT NOTICE\n\nKix IPTV Player is a media player only. It does not provide, sell, host, recommend, or include TV channels, movies, series, playlists, or IPTV subscriptions.\n\nUsers must provide their own M3U playlists or Xtream account details from sources they are legally authorized to access.\n\nKix IPTV Player is not affiliated with any third-party content provider and does not endorse unauthorized streaming.",
   "developer": "Kix Player LLC",
   "developerWebsite": "https://www.kixplayer.com",
   "genre": "Video Players & Editors",
@@ -12,18 +12,18 @@
     "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/lrR-IhKeMNKO70eN3-pFaANck_Ec4Iyw4Axb0Vg4kX_cD_olVmgGa02mKMJCDJXnK5TdmdkWtn2MuzKHoB3vIFg",
-  "headerImage": "https://play-lh.googleusercontent.com/5E3_qLfHnWfj-jenMQeye-fnlZ9OW15bvTgkJaseKplCdB-lT8hkE3nVZ_bVFoYpbw7SzKVjr6I9W5puoC2bOQ",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphafuL-wqSvRixl_mJmzmQbhnhqGV7oUvmPYAMUnhWOn4b7oTQ8cSE3D1Pgo3AyHWsuwTIOv131oNyHeMwf1xDSXbv1ZTN4G",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/0m_X_ssta0_kQ8gaGwku_XUOveQKxtxmnRIzcssv1866RjqWwh5TXxbJdCTekeFWRxbd4B3vIdCWp-1OVwbxmw",
-    "https://play-lh.googleusercontent.com/x0wCRoQt2yqEdmsZPL0-EPm9vt_mX6kLveAIS2ilcTHihvGLpUlNM1DTW_RKUgDi9vtb7TK_dQeCs5oiOMw9",
-    "https://play-lh.googleusercontent.com/bnC0LsorNfrfdXrz8KkAVeP20QEfAPIxEJ1fjvOOWOoYV0aX5eX10EwmJezRhCd4K8gN32hxnN2VXD7_sCl9y0s",
-    "https://play-lh.googleusercontent.com/V_5x7C9QKT2592_os3-hvxSStXGtW5oJJFrXNtMRGZnn4ONl0YhSUC4KnFfWO44sbkRTtxuzV2reEBqhL5MZ",
-    "https://play-lh.googleusercontent.com/TiqvodzpA97BC_teRpBhIXvcs0Hs7gG4BcIaTmwHZWYw-78-FJlzdi2fmM-xWnTb0_iLyGlFfzPxOroawPlVYx8",
-    "https://play-lh.googleusercontent.com/ws3I-9KdqrebyRSjcXhXA5sMKEbvtVlRclzMExHzilhDSZ3XaXyd1pA3eujR4BiY0aQXppiFaTgANnwWx0jnwg",
-    "https://play-lh.googleusercontent.com/1C_8dPTVNyxISxX-pVnwk9HYr-7TlQRoZjNIfkCbhs29kOEuE9_L1nyfB1uuWm2iOd14Txpw4oXpTJqEgKAIfg",
-    "https://play-lh.googleusercontent.com/OMU-hLjGhOwFA1Yo65PT3FAr526zTLXQqu0bMNeJgLCoZjDS4MbHLYMn3IepMjWXLHpO5AoGrsQ-2x9Aq91a"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZkIGDKcguAuOVTpf7Xd3jsPtdDmcICf1MODWpXIxA36AYSt8zCMZ0ABOgBCNWyEMn9xFWpq_yhauPWi7YJQBF90TEiAz0",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZYKzUDonVBSGLlVeDBOG5zIwAwp3BnljRHpjROXBtfT_bc1wN-IDMmurPreqdPJH5zT51uWV2pLXRO8WInneZOeMvQPXeD",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYTmYtfvyV2esVJ1aOhShrUAqeq_LTwFnMxBLWvu0D5mdCA0xcJN_qXu6NTH17TFujIsV0mzsDmVPdoh3K_ngkez56xEP8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaWMnsV9f8lwb9PJILELPU1KizHX_ic84-iCSwZm8V9p1DQ5C8tLsivruBJ2bctxDZFYUbhKSNfR3-ge-hXH6LKJ6q2o_c",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb8KQp0eDjHuXXrujVbX60-yQIbydttpi40db5do_OjRloGGZirCyd_ehxKzgm9nydLjbKCHUeCIn9eKtqgP3LaSKj7NuFF",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYqZnRHSJ-XiTUkowQeLpErgATtguleQE0F8LWtC0NcJQqaPNSUUHkoG8nd0b8tlDsYgG6ORxBekVMnOgbKEB9YZkE7kSZh",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbIEN4fuqwNKgcdeDx1fAA-RbenPGV3rdExek2CKeRMT6aKtk98Mxrw2QRI0Lykpx4ScKT9gYutMDa7afRyqJ54o50rbxo",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZcKPXsCwPB11CHEXEfPJYiB6p2cyfmynxaoO9WobcD5HyOozeYt5zZaOEivILleDWlvZJVmdCdNOfg1FjvTEvQw4wNdA"
   ],
-  "video": "https://www.youtube.com/embed/2mK3evhJFAQ?vq=large&rel=0&autohide=1&showinfo=0",
+  "video": "https://www.youtube.com/embed/aq_mUrS4j1M?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
   "installs": "5,000+",
@@ -150,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-15T20:25:59.830Z"
+  "fetchedAt": "2026-12-16T12:28:20.902Z"
 }

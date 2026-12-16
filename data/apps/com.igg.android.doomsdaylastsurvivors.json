@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/hRyl3k-6Sck?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 2796721,
+  "ratings": 2799580,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.63.0",
+  "version": "1.64.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 15, 2021",
-  "updated": "2026-11-13",
-  "recentChanges": "Updates:\n1. Dune: Part Three collaboration event begins 11/18 UTC.\n2. Added Thanksgiving-themed reunion event.\n3. Added Alliance Entrustment Squad feature (preview period). Can be accessed from Alliance settings.\n4. New Rustwaste Conquest event begins 11/18 UTC. Extreme Showdown will be temporarily unavailable.\n5. Added Hospital Auto-Heal: Automatically uses resources and Speedups to heal wounded troops.\n6. Optimized Quick Training in Barracks.\n7. Other bug fixes and optimizations.",
+  "updated": "2026-12-11",
+  "recentChanges": "Updates:\n1. Rustwaste Conquest optimizations: coalition buffs and sharing, schedule, map pacing, Beacon Tower contests, Tactical Order and relocation rules, and ranking rewards.\n2. New Wondrous Winter themed event.\n3. Adjusted the first Island Raid start time.\n4. Optimized Auto-Join Rally and Rally features.\n5. Adjusted Alliance Resource Center construction requirements and some Alliance Tech/skill effects.\n6. Merged Gem and Mall on the main screen and adjusted the location of Latest News.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.igg.android.doomsdaylastsurvivors&hl=en&gl=us",
   "privacyPolicy": "https://policies.igg.com/view/?id=2",
   "versionHistory": [
+    {
+      "version": "1.64.0",
+      "date": "2026-12-11",
+      "changes": "Updates:\n1. Rustwaste Conquest optimizations: coalition buffs and sharing, schedule, map pacing, Beacon Tower contests, Tactical Order and relocation rules, and ranking rewards.\n2. New Wondrous Winter themed event.\n3. Adjusted the first Island Raid start time.\n4. Optimized Auto-Join Rally and Rally features.\n5. Adjusted Alliance Resource Center construction requirements and some Alliance Tech/skill effects.\n6. Merged Gem and Mall on the main screen and adjusted the location of Latest News."
+    },
     {
       "version": "1.63.0",
       "date": "2026-11-13",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-12T15:59:32.614Z"
+  "fetchedAt": "2026-12-16T12:43:09.269Z"
 }

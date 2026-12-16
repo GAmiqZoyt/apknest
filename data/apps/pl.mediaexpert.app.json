@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 86432,
+  "ratings": 86871,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.21.2",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-24",
+  "updated": "2026-12-14",
   "recentChanges": "W tej wersji dodaliśmy możliwość płatności Google Pay dla wybranych kategorii, dzięki której za zakupy zapłacisz jeszcze szybciej i wygodniej. Możesz teraz również przesuwać ikonę asystenta Mariana, a odświeżony widok ścieżki kategorii na ekranie wyników wyszukiwania ułatwia poruszanie się po liście produktów.\nDodatkowo wprowadziliśmy drobne poprawki zwiększające wygodę i stabilność działania. Zaktualizuj aplikację i korzystaj jeszcze wygodniej każdego dnia.",
   "playUrl": "https://play.google.com/store/apps/details?id=pl.mediaexpert.app&hl=en&gl=us",
   "privacyPolicy": "https://www.mediaexpert.pl/s,zasady-przetwarzania-danych",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mediaexpert/pl.mediaexpert.app",
+    "checkedAt": "2026-12-16T12:38:45.152Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Media Expert APK - Download Free Shopping App",
@@ -146,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:53.532Z"
+  "fetchedAt": "2026-12-16T12:38:44.591Z"
 }

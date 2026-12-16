@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "2.2",
+  "version": "2.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "New in 2.2: Dvoboj on two devices. A child challenges a brother or sister on another phone or tablet, the challenge arrives as a notification, and both play the same ten questions. Dvoboj with a child from another family: an eight-character code an adult sends to the other family. A new card on the home screen turns a photo of a notebook page into a quiz.",
+  "updated": "2026-12-15",
+  "recentChanges": "Quizzes from photos, rebuilt 📷 The camera opens straight away and every page is checked: blurry, too dark, too small. Pametko reads the subject and lesson off the first page and asks if it looks like another subject. A finished quiz opens for review first, and any question can be changed or removed. Making a quiz can be stopped with Odustani. Pages added to a saved quiz are reviewed too. Editing stays above the keyboard, and Likovni says why a strip cannot be drawn.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pametko.app&hl=en&gl=us",
   "privacyPolicy": "https://www.pametko.app/privatnost",
   "versionHistory": [
+    {
+      "version": "2.6",
+      "date": "2026-12-15",
+      "changes": "Quizzes from photos, rebuilt 📷 The camera opens straight away and every page is checked: blurry, too dark, too small. Pametko reads the subject and lesson off the first page and asks if it looks like another subject. A finished quiz opens for review first, and any question can be changed or removed. Making a quiz can be stopped with Odustani. Pages added to a saved quiz are reviewed too. Editing stays above the keyboard, and Likovni says why a strip cannot be drawn."
+    },
     {
       "version": "2.2",
       "date": "2026-12-04",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-10T15:47:21.264Z"
+  "fetchedAt": "2026-12-16T12:47:15.761Z"
 }

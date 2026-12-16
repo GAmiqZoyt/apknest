@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/5fAewGJNkfSmSWKcMOUBPbZtXvHIjwAwBy3anH9Uh9IABi7d2DpnuTzG6tPaHEpQTsVk3jy8hvBiGUtNcfW9BCE"
   ],
   "video": "https://www.youtube.com/embed/quP8WYlrSn4?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.8,
-  "ratings": 40077,
+  "score": 4.9,
+  "ratings": 40817,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.2.62",
+  "version": "2.2.64",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 2, 2023",
-  "updated": "2026-12-05",
-  "recentChanges": "v2.2.62\n- New Event System! Goes live December 1st\n- Card Odds display added ingame\n- Fishing Aquarium Added\n- New QoL options\n- Improved fanfare for cards and black hole\n- Many improvements, full notes on website",
+  "updated": "2026-12-15",
+  "recentChanges": "v2.2.64\n- Improved Founders Lounge\n- New Founder Jackpot reward\n- Option to condense stonks popups when claiming lots of freebies\n- Arcanist: auto refresh wizards option and cast spells while minimized\n- Various event tweaks\n- Many improvements, full notes on website",
   "playUrl": "https://play.google.com/store/apps/details?id=com.checkbox.minershminer&hl=en&gl=us",
   "privacyPolicy": "https://idleobeliskminer.com/privacy_policy",
   "versionHistory": [
+    {
+      "version": "2.2.64",
+      "date": "2026-12-15",
+      "changes": "v2.2.64\n- Improved Founders Lounge\n- New Founder Jackpot reward\n- Option to condense stonks popups when claiming lots of freebies\n- Arcanist: auto refresh wizards option and cast spells while minimized\n- Various event tweaks\n- Many improvements, full notes on website"
+    },
     {
       "version": "2.2.62",
       "date": "2026-12-05",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:44:11.070Z"
+  "fetchedAt": "2026-12-16T12:44:05.186Z"
 }

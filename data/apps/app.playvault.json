@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.6.14",
+  "version": "0.6.17",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 18, 2026",
-  "updated": "2026-12-02",
+  "updated": "2026-12-12",
   "recentChanges": "First release of PlayVault: private browser with pop-up blocking, videos saved for offline viewing, Shorts and a home screen with \nwidgets and app lock.",
   "playUrl": "https://play.google.com/store/apps/details?id=app.playvault&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/playvault-privacy-policy",
   "versionHistory": [
+    {
+      "version": "0.6.17",
+      "date": "2026-12-12",
+      "changes": "First release of PlayVault: private browser with pop-up blocking, videos saved for offline viewing, Shorts and a home screen with \nwidgets and app lock."
+    },
     {
       "version": "0.6.14",
       "date": "2026-12-02",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/playvault-private-browser/app.playvault",
+    "checkedAt": "2026-12-16T12:37:37.622Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "PlayVault: Private Browser APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:24.448Z"
+  "fetchedAt": "2026-12-16T12:37:37.351Z"
 }

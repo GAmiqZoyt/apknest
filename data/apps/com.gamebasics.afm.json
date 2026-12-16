@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/WyXRi-eZ6HA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 41290,
+  "ratings": 41342,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "27.1.4",
@@ -45,7 +45,11 @@
       "changes": "Hi Coach,\nHere’s a new version for you, containing a serious amount of bug fixes and exciting new content!\nThere’s a lot coming in the next weeks! Enjoy FHC!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.gamebasics.afm",
+    "com.gamebasics.osm",
+    "com.gamebasics.ufm"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -146,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:42:05.846Z"
+  "fetchedAt": "2026-12-16T12:43:16.429Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 19514,
+  "ratings": 19523,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "15.8.2",
+  "version": "15.9.1",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 30, 2014",
-  "updated": "2026-11-30",
+  "updated": "2026-12-11",
   "recentChanges": "Vi gör kontinuerligt uppdateringar och förbättringar av SVT Play.\n\nHåll appen uppdaterad för att inte missa något.",
   "playUrl": "https://play.google.com/store/apps/details?id=se.svt.android.svtplay&hl=en&gl=us",
   "privacyPolicy": "https://www.svt.se/kontakt/cookies-och-personuppgifter",
   "versionHistory": [
+    {
+      "version": "15.9.1",
+      "date": "2026-12-11",
+      "changes": "Vi gör kontinuerligt uppdateringar och förbättringar av SVT Play.\n\nHåll appen uppdaterad för att inte missa något."
+    },
     {
       "version": "15.8.2",
       "date": "2026-11-30",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/svt-play/se.svt.android.svtplay",
+    "checkedAt": "2026-12-16T12:33:11.685Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "SVT Play APK for Android - Free Download",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:30.691Z"
+  "fetchedAt": "2026-12-16T12:33:11.381Z"
 }

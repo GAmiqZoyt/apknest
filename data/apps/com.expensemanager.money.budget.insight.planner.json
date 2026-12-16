@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/ZaLo-A9biMQ11B8pe_0dxrTLKPynXzVm-H1qBpwbEz065N46MXRi1qzZqA1BXa1YJXsHQKkfN0Fb34EyeTA2tQ"
   ],
   "video": "",
-  "score": 4.4,
-  "ratings": 2835,
+  "score": 4.2,
+  "ratings": 2101,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.0.1",
@@ -45,7 +45,17 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "app.subwallet.mobile",
+    "com.payhawk",
+    "com.folio3.cattlytics",
+    "jp.moneyexpress.dcom",
+    "com.melco.dx.melcoapp",
+    "com.subsplashconsulting.s_JFMJJ5",
+    "com.gartner.mygartner",
+    "com.ewbank.digital",
+    "com.algorand.android"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-09T07:28:37.616Z"
@@ -141,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:35:23.783Z"
+  "fetchedAt": "2026-12-16T12:48:00.550Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 2.3,
-  "ratings": 75448,
+  "ratings": 75976,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.5.0",
+  "version": "2.5.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-04",
-  "recentChanges": "Descoperă Rent-a-box, noul serviciu din aplicația SAMEDAY!\nAcum poți închiria un sertar la orice easybox, pentru 24, 48 sau 72 de ore. \nPrelungești închirierea simplu, până la maximum 28 de zile, împarți accesul trimițând codul familiei sau prietenilor, iar noi te anunțăm în aplicație înainte de expirarea perioadei.",
+  "updated": "2026-12-14",
+  "recentChanges": "Ultima actualizare a aplicației SAMEDAY aduce noi funcționalități și optimizări, permițându-ți să trimiți colete de la o adresă la alta sau la easybox. De asemenea, interfața a fost îmbunătățită pentru a oferi o experiență mai intuitivă și plăcută.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sameday.client.mobile&hl=en&gl=us",
   "privacyPolicy": "https://sameday.ro/politica-de-confidentialitate-mobile-app/",
   "versionHistory": [
+    {
+      "version": "2.5.1",
+      "date": "2026-12-14",
+      "changes": "Ultima actualizare a aplicației SAMEDAY aduce noi funcționalități și optimizări, permițându-ți să trimiți colete de la o adresă la alta sau la easybox. De asemenea, interfața a fost îmbunătățită pentru a oferi o experiență mai intuitivă și plăcută."
+    },
     {
       "version": "2.5.0",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sameday-app/com.sameday.client.mobile",
+    "checkedAt": "2026-12-16T12:40:03.432Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download SAMEDAY Romania APK - Free Android App",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:39.089Z"
+  "fetchedAt": "2026-12-16T12:40:02.840Z"
 }

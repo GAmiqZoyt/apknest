@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 11090,
+  "ratings": 11112,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.3.0",
+  "version": "6.4.0",
   "androidVersion": "8.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jun 11, 2022",
-  "updated": "2026-12-10",
-  "recentChanges": "- Major UI upgrades.\n- Online gameplay upgrades.\n- Minor bug fixes.",
+  "updated": "2026-12-14",
+  "recentChanges": "- Multiplayer and chat improvements.\n- Settings and dialog polish.\n- Jump effects and haptics.\n- Ads optimizations.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mygdx.game.ludo&hl=en&gl=us",
   "privacyPolicy": "https://www.termsfeed.com/live/dc4258c0-fea6-4edb-b704-a5490e5f9393",
   "versionHistory": [
+    {
+      "version": "6.4.0",
+      "date": "2026-12-14",
+      "changes": "- Multiplayer and chat improvements.\n- Settings and dialog polish.\n- Jump effects and haptics.\n- Ads optimizations."
+    },
     {
       "version": "6.3.0",
       "date": "2026-12-10",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:52:06.094Z"
+  "fetchedAt": "2026-12-16T12:35:39.538Z"
 }

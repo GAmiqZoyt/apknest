@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 169675,
+  "ratings": 170129,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "0.586",
+  "version": "0.587",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 27, 2023",
-  "updated": "2026-12-11",
-  "recentChanges": "* Fixed rotating obstacles behaving incorrectly in several levels",
+  "updated": "2026-12-14",
+  "recentChanges": "* Fixed rotating platforms not behaving correctly in several levels",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hyperkani.trialbike&hl=en&gl=us",
   "privacyPolicy": "http://hyperkani.com/Hyperkani_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "0.587",
+      "date": "2026-12-14",
+      "changes": "* Fixed rotating platforms not behaving correctly in several levels"
+    },
     {
       "version": "0.586",
       "date": "2026-12-11",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:59:24.192Z"
+  "fetchedAt": "2026-12-16T12:42:44.193Z"
 }

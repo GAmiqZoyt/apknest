@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 13044,
+  "ratings": 13052,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.2.4",
@@ -47,7 +47,12 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.first.pdfreader",
+    "com.quickdoc.pdfreader",
+    "com.media.purerestore.data.recovery",
+    "com.media.quickrecover.data.recovery"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:41:20.535Z"
+  "fetchedAt": "2026-12-16T12:46:34.155Z"
 }

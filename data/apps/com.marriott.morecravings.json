@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 2.6,
-  "ratings": 801,
+  "ratings": 811,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.6",
+  "version": "3.0.7",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 14, 2022",
-  "updated": "2026-11-04",
+  "updated": "2026-12-11",
   "recentChanges": "Minor bug fixes and UI improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.marriott.morecravings&hl=en&gl=us",
   "privacyPolicy": "https://www.marriott.co.uk/about/privacy.mi",
   "versionHistory": [
+    {
+      "version": "3.0.7",
+      "date": "2026-12-11",
+      "changes": "Minor bug fixes and UI improvements."
+    },
     {
       "version": "3.0.6",
       "date": "2026-11-04",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/more-cravings/com.marriott.morecravings",
+    "checkedAt": "2026-12-16T12:39:51.721Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "More Cravings APK: Dine and Save at Marriott Bonvoy Venues",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:31.025Z"
+  "fetchedAt": "2026-12-16T12:39:51.357Z"
 }

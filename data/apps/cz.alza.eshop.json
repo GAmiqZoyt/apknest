@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 105726,
+  "ratings": 106005,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2026.24.0",
+  "version": "2026.25.0",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=cz.alza.eshop&hl=en&gl=us",
   "privacyPolicy": "https://www.alza.cz/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2026.25.0",
+      "date": "2026-12-12",
+      "changes": "This release includes bug fixes and minor enhancements based upon your suggestions and comments. We have added the option to set a preferred application for bank payments."
+    },
     {
       "version": "2026.24.0",
       "date": "2026-11-27",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:55:18.746Z"
+  "fetchedAt": "2026-12-16T12:41:26.841Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 24245,
+  "ratings": 24259,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "Varies with device",
-  "androidVersion": "Varies with device",
+  "version": "5.0.2",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jul 3, 2018",
-  "updated": "2026-12-03",
-  "recentChanges": "• Поддержка Узбекистана: время намазов для Ташкента и городов Узбекистана, начало намаза и время азана\n• Имена Аллаха и салаваты на узбекском языке, выбор языка на экранах Имена Аллаха и Салават\n• Уведомления о намазе на языке выбранной страны\n• Азан не звучит, если уведомления отключены\n• Исправления и улучшения",
+  "updated": "2026-12-15",
+  "recentChanges": "• Новый календарь: в каждом дне — дата по григорианскому календарю и по хиджре\n• Месяцы хиджры над календарём, дни событий отмечены точкой\n• Справка о каждом событии — нажмите на событие в списке\n• Исправления и улучшения",
   "playUrl": "https://play.google.com/store/apps/details?id=ru.oddiapps.salattime&hl=en&gl=us",
   "privacyPolicy": "https://oddiapps.ru/apps/salattimeapp/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "5.0.2",
+      "date": "2026-12-15",
+      "changes": "• Новый календарь: в каждом дне — дата по григорианскому календарю и по хиджре\n• Месяцы хиджры над календарём, дни событий отмечены точкой\n• Справка о каждом событии — нажмите на событие в списке\n• Исправления и улучшения"
+    },
     {
       "version": "Varies with device",
       "date": "2026-12-03",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:49:14.774Z"
+  "fetchedAt": "2026-12-16T12:34:10.277Z"
 }

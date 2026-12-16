@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 147777,
+  "ratings": 149043,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.5.3",
+  "version": "1.5.4",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.nebula.arrows&hl=en&gl=us",
   "privacyPolicy": "https://www.hurelax.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.5.4",
+      "date": "2026-12-14",
+      "changes": "Better controls and smoother gameplay.\nBug fixes included."
+    },
     {
       "version": "1.5.3",
       "date": "2026-12-10",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:24:22.277Z"
+  "fetchedAt": "2026-12-16T12:26:45.021Z"
 }

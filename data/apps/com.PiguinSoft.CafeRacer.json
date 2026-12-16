@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/MoBeRpWElx4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 168909,
+  "ratings": 168947,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "36",
+  "version": "37",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 13, 2016",
-  "updated": "2026-11-05",
-  "recentChanges": "- Clear coat and buffing discovered! Flat paint, Gloss and everything in between now available\n- Tired of customizing one part at a time? Customization combinations are here\n- Peg scraping logic updated. You can now lose traction when a foot peg digs in. Visual cues and angle warnings added\n- Flat shifting has been banned and clutch animations are back.\n- Phantom crashes after riding long distances have been exorcised\n- Advertising back end redone with Google UMP\n- A lot of other bug fixes",
+  "updated": "2026-12-15",
+  "recentChanges": "v1.130.07\n- New area, free for all. Featuring elevation changes, varied turns and lanes and updated car &amp; bike handling\n- Better crashes. Not that you&#39;ll crash\n- Lean angles rebalanced per bike\n- Solved the Mystery of the Disappearing Clouds\n- Throttle lock locks again\n- High pitched &quot;feature&quot; sounds muted\n- Daily rewards clock fixed. Clocks are hard\n- Direction buttons unstuck after pause\n- Faster startup\n- Hate paywalls and pop-up ads? Me too. Billboards and posters added instead.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.PiguinSoft.CafeRacer&hl=en&gl=us",
   "privacyPolicy": "http://caferacergame.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "37",
+      "date": "2026-12-15",
+      "changes": "v1.130.07\n- New area, free for all. Featuring elevation changes, varied turns and lanes and updated car &amp; bike handling\n- Better crashes. Not that you&#39;ll crash\n- Lean angles rebalanced per bike\n- Solved the Mystery of the Disappearing Clouds\n- Throttle lock locks again\n- High pitched &quot;feature&quot; sounds muted\n- Daily rewards clock fixed. Clocks are hard\n- Direction buttons unstuck after pause\n- Faster startup\n- Hate paywalls and pop-up ads? Me too. Billboards and posters added instead."
+    },
     {
       "version": "36",
       "date": "2026-11-05",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:50:01.568Z"
+  "fetchedAt": "2026-12-16T12:42:40.628Z"
 }

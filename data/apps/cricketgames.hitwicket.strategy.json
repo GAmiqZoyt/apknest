@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/P2QOSsOb0jw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 292193,
+  "ratings": 292533,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "12.46.0",
+  "version": "12.47.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 22, 2019",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "recentChanges": "Improvements &amp; Fixes\n• Revamped VS screen for a cleaner pre-match experience.\n• Alliances now support tags\n• Improved in-match animations for smoother gameplay\n• Performance optimizations to reduce lags, crashes, and memory usage",
   "playUrl": "https://play.google.com/store/apps/details?id=cricketgames.hitwicket.strategy&hl=en&gl=us",
   "privacyPolicy": "https://hitwicket.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "12.47.0",
+      "date": "2026-12-11",
+      "changes": "Improvements &amp; Fixes\n• Revamped VS screen for a cleaner pre-match experience.\n• Alliances now support tags\n• Improved in-match animations for smoother gameplay\n• Performance optimizations to reduce lags, crashes, and memory usage"
+    },
     {
       "version": "12.46.0",
       "date": "2026-12-04",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:44:40.020Z"
+  "fetchedAt": "2026-12-16T12:46:58.521Z"
 }

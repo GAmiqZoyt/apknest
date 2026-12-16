@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 2734,
+  "ratings": 4957,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.1",
+  "version": "1.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 5, 2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.aiimage.imagegenerator.aivideo.aiphoto&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/privacy-policy-aap880/home",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-10",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bemopix-ai-video-generator/com.aiimage.imagegenerator.aivideo.aiphoto",
+    "checkedAt": "2026-12-16T12:39:36.671Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "BemoPix: AI Video Generator APK for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:22.724Z"
+  "fetchedAt": "2026-12-16T12:39:36.396Z"
 }

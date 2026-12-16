@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 48309,
+  "ratings": 48308,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.6200",
+  "version": "6.6300",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,12 +40,22 @@
   "privacyPolicy": "https://www.fitness22.com/privacy-policy",
   "versionHistory": [
     {
+      "version": "6.6300",
+      "date": "2026-12-13",
+      "changes": ""
+    },
+    {
       "version": "6.6200",
       "date": "2026-11-29",
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.fitness22.workout",
+    "com.fitness22.running",
+    "com.clearskyapps.fitnessfamily.Run5K",
+    "com.clearskyapps.fitnessfamily.RunC210K"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -143,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:15.885Z"
+  "fetchedAt": "2026-12-16T12:46:35.225Z"
 }

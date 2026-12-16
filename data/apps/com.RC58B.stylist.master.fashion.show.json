@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 861,
+  "ratings": 952,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.5",
+  "version": "1.0.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Sep 15, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "",
+  "updated": "2026-12-15",
+  "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC58B.stylist.master.fashion.show&hl=en&gl=us",
   "privacyPolicy": "https://namigamenamigame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "1.0.7",
+      "date": "2026-12-15",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "1.0.5",
       "date": "2026-12-09",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:49:33.334Z"
+  "fetchedAt": "2026-12-16T12:47:54.809Z"
 }

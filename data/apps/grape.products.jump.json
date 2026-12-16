@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 95768,
+  "ratings": 112789,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.5 PRG",
+  "version": "1.0.6 ARN",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 23, 2026",
-  "updated": "2026-11-07",
-  "recentChanges": "• Added a new quest\n• Added the ability to select system apps in split tunneling\n• Fixed an issue with updating the VPN limit after subscribing\n• Fixed several issues on Honor devices",
+  "updated": "2026-12-15",
+  "recentChanges": "• Implemented VPN configuration delivery under severe network restrictions\n• Fixed referral system bugs\n• Updated backup VPN configurations",
   "playUrl": "https://play.google.com/store/apps/details?id=grape.products.jump&hl=en&gl=us",
   "privacyPolicy": "https://doc-hosting.flycricket.io/jump-vpn-privacy-policy/c330165b-6c34-4731-87ec-1a5d8664516c/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.6 ARN",
+      "date": "2026-12-15",
+      "changes": "• Implemented VPN configuration delivery under severe network restrictions\n• Fixed referral system bugs\n• Updated backup VPN configurations"
+    },
     {
       "version": "1.0.5 PRG",
       "date": "2026-11-07",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:56:19.517Z"
+  "fetchedAt": "2026-12-16T12:41:41.853Z"
 }

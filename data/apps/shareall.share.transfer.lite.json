@@ -23,9 +23,9 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "500,000+",
-  "minInstalls": 500000,
-  "version": "1.0.16",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "1.0.18",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=shareall.share.transfer.lite&hl=en&gl=us",
   "privacyPolicy": "https://www.xshareall.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.18",
+      "date": "2026-12-13",
+      "changes": ""
+    },
     {
       "version": "1.0.16",
       "date": "2026-12-08",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:49:52.592Z"
+  "fetchedAt": "2026-12-16T12:34:10.982Z"
 }

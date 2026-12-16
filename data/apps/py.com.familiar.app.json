@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 4130,
+  "ratings": 4136,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.3.9",
+  "version": "7.0.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 23, 2015",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "recentChanges": "¡Bienvenido a tu nueva App Familiar! Actualizamos nuestra interfaz para ofrecerte una mejor experiencia. Esta inversión incluye un nuevo diseño en nuestras secciones principales. \n\nAcceso optimizado: un proceso de inicio de sesión más dinámico y eficiente. \n\nPanel principal (dashboard): nueva organización de información para que visualices tus datos clave de inmediato. \n\n¡Actualizá ahora y descubrí esta nueva experiencia diseñada para vos!",
   "playUrl": "https://play.google.com/store/apps/details?id=py.com.familiar.app&hl=en&gl=us",
   "privacyPolicy": "https://www.familiar.com.py/seguridad-politicas-de-seguridad",
   "versionHistory": [
+    {
+      "version": "7.0.0",
+      "date": "2026-12-10",
+      "changes": "¡Bienvenido a tu nueva App Familiar! Actualizamos nuestra interfaz para ofrecerte una mejor experiencia. Esta inversión incluye un nuevo diseño en nuestras secciones principales. \n\nAcceso optimizado: un proceso de inicio de sesión más dinámico y eficiente. \n\nPanel principal (dashboard): nueva organización de información para que visualices tus datos clave de inmediato. \n\n¡Actualizá ahora y descubrí esta nueva experiencia diseñada para vos!"
+    },
     {
       "version": "6.3.9",
       "date": "2026-12-08",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-16T12:38:11.364Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Banco Familiar APK: Official Mobile Banking for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:36.662Z"
+  "fetchedAt": "2026-12-16T12:38:10.967Z"
 }

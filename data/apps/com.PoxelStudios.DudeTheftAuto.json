@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/0JO-7wmjlwk?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 1378903,
+  "ratings": 1379975,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "0.9.1.1b",
+  "version": "0.9.1.2",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 8, 2018",
   "updated": "2026-11-08",
-  "recentChanges": "⚓ Added a brand-new Multiplayer map: Delta Docks\n🔫 Added a new Gun Shop near Chad’s area\n💥 Added 6 new weapons to Singleplayer\n🎯 Improved weapon animations and handling\n🐛 Fixed various bugs and issues\n⚡ General improvements and optimizations",
+  "recentChanges": "🌦️ Added a brand-new Weather System!\n\n☀️ Clear Sky  \n🌦️ Light Rain  \n🌧️ Heavy Rain  \n⛈️ Thunderstorm  \n🌪️ Sandstorm  \n\n🎮 Redesigned Main Menu with a fresh new look!\n🐛 Bug fixes and improvements!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.PoxelStudios.DudeTheftAuto&hl=en&gl=us",
   "privacyPolicy": "https://poxelstudios.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "0.9.1.2",
+      "date": "2026-11-08",
+      "changes": "🌦️ Added a brand-new Weather System!\n\n☀️ Clear Sky  \n🌦️ Light Rain  \n🌧️ Heavy Rain  \n⛈️ Thunderstorm  \n🌪️ Sandstorm  \n\n🎮 Redesigned Main Menu with a fresh new look!\n🐛 Bug fixes and improvements!"
+    },
     {
       "version": "0.9.1.1b",
       "date": "2026-11-08",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:47:59.301Z"
+  "fetchedAt": "2026-12-16T12:47:34.962Z"
 }

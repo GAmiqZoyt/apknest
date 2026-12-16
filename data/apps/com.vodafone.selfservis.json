@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 1339610,
+  "ratings": 1339861,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "21.2.2",
+  "version": "21.3.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 4, 2014",
   "updated": "2026-12-09",
-  "recentChanges": "• Improved screen reader support before sign-in and on notification screens.\n• Screen readers now announce the Tobi Digital Assistant button in the correct order in the bottom navigation.\n• See personalized Yanımda suggestions on your home screen with Smart Recommendations, when available.\n• Verify your identity digitally under Line Settings &gt; eSIM and get your eSIM QR code without visiting a store.",
+  "recentChanges": "Fixed Search Feature\nHome Internet customers can now access information and services without navigating through menus.\nOur offers are now more personalized for you!\nWe&#39;ve personalized the Offers section on Yanımda to help you discover tailored deals.\nSwitching to Redbox plans is now available on Yanımda!\nYou can now switch to Redbox plans directly through Yanımda.\nKazançlarım\nKazançlarım is all new! Save with Vodafone perks and get more from your plan&#39;s offers.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vodafone.selfservis&hl=en&gl=us",
   "privacyPolicy": "https://www.vodafone.com.tr/gizlilik-ve-guvenlik-politikalari",
   "versionHistory": [
+    {
+      "version": "21.3.1",
+      "date": "2026-12-09",
+      "changes": "Fixed Search Feature\nHome Internet customers can now access information and services without navigating through menus.\nOur offers are now more personalized for you!\nWe&#39;ve personalized the Offers section on Yanımda to help you discover tailored deals.\nSwitching to Redbox plans is now available on Yanımda!\nYou can now switch to Redbox plans directly through Yanımda.\nKazançlarım\nKazançlarım is all new! Save with Vodafone perks and get more from your plan&#39;s offers."
+    },
     {
       "version": "21.2.2",
       "date": "2026-11-16",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-16T12:36:15.390Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Vodafone Yanımda APK | Free Official App",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:52:20.496Z"
+  "fetchedAt": "2026-12-16T12:36:15.128Z"
 }

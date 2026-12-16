@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/uEZ3eQNJlXI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 729835,
+  "ratings": 730042,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "5.1.0",
+  "version": "5.2.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 28, 2014",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "recentChanges": "Am făcut îmbunătățiri de funcționalitate ale aplicației, precum și bugfixing, astfel încât tu să poți profita rapid și ușor de ofertele zilnice personalizate.",
   "playUrl": "https://play.google.com/store/apps/details?id=ro.emag.android&hl=en&gl=us",
   "privacyPolicy": "https://www.emag.ro/info/prelucrarea-datelor-cu-caracter-personal",
   "versionHistory": [
+    {
+      "version": "5.2.0",
+      "date": "2026-12-15",
+      "changes": "Am făcut îmbunătățiri de funcționalitate ale aplicației, precum și bugfixing, astfel încât tu să poți profita rapid și ușor de ofertele zilnice personalizate."
+    },
     {
       "version": "5.1.0",
       "date": "2026-12-08",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/emag-cump%C4%83r%C4%83turi-online/ro.emag.android",
+    "checkedAt": "2026-12-16T12:39:59.007Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "eMAG: Cumpărături online APK - Download Official App",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:37.624Z"
+  "fetchedAt": "2026-12-16T12:39:58.463Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/lKCkcASWupI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.9,
-  "ratings": 72010,
+  "ratings": 72051,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.0.26999",
@@ -45,7 +45,18 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.funcraft.profootballmanager",
+    "com.funcraft.farkle",
+    "com.funcraft.bingodice",
+    "com.funcraft.diceyatzy",
+    "com.funcraft.probasketballmanager",
+    "com.funcraft.dicewords",
+    "com.funcraft.yatzyconnect",
+    "com.funcraft.mergetower",
+    "com.funcraft.cardconnect",
+    "com.funcraft.castlemerge"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -145,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:41:50.357Z"
+  "fetchedAt": "2026-12-16T12:42:52.778Z"
 }

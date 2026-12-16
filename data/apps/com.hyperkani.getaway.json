@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Ri3gB946B7U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 379,
+  "ratings": 402,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "0.1.62",
+  "version": "0.1.63",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 21, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "•Reckless cops\n•Crash effects and the wreck explosion for cops",
+  "updated": "2026-12-16",
+  "recentChanges": "• Smoother driving on phones with 90 Hz screens\n• New GRAPHICS setting: HIGH or LOW. Slower phones get LOW automatically for a smoother ride\n• More phones now get shadows\n• Remove Ads owners: 3 free nitro refills every day, no ads needed\n• Bug fixes and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hyperkani.getaway&hl=en&gl=us",
   "privacyPolicy": "https://hyperkani.com/Hyperkani_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "0.1.63",
+      "date": "2026-12-16",
+      "changes": "• Smoother driving on phones with 90 Hz screens\n• New GRAPHICS setting: HIGH or LOW. Slower phones get LOW automatically for a smoother ride\n• More phones now get shadows\n• Remove Ads owners: 3 free nitro refills every day, no ads needed\n• Bug fixes and stability improvements"
+    },
     {
       "version": "0.1.62",
       "date": "2026-12-14",
@@ -176,5 +181,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:24:45.038Z"
+  "fetchedAt": "2026-12-16T12:27:14.263Z"
 }

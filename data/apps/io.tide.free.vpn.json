@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 1205,
+  "ratings": 1413,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 6, 2026",
   "updated": "2026-12-08",
-  "recentChanges": "Bug fixed",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=io.tide.free.vpn&hl=en&gl=us",
   "privacyPolicy": "https://tidevpn.io/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-08",
+      "changes": ""
+    },
     {
       "version": "1.0.2",
       "date": "2026-11-20",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tide-vpn/io.tide.free.vpn",
+    "checkedAt": "2026-12-16T12:36:35.804Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Tide VPN APK for Android",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:52:32.574Z"
+  "fetchedAt": "2026-12-16T12:36:35.390Z"
 }

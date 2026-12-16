@@ -23,10 +23,10 @@
   ],
   "video": "https://www.youtube.com/embed/-e79avqJfSA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 4652700,
+  "ratings": 4653938,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.3.0.2130",
+  "version": "3.3.2.2132",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.newreading.goodreels&hl=en&gl=us",
   "privacyPolicy": "https://m.goodshort.com/other/static_file/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "3.3.2.2132",
+      "date": "2026-11-27",
+      "changes": "Original dramas and Movies"
+    },
     {
       "version": "3.3.0.2130",
       "date": "2026-11-27",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:29:06.560Z"
+  "fetchedAt": "2026-12-16T12:31:06.035Z"
 }

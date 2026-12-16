@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/GWzM0l6a2Ys?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 236789,
+  "ratings": 236804,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.18.1.16768",
+  "version": "2.18.3.16970",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 30, 2016",
-  "updated": "2026-12-10",
-  "recentChanges": "Bug fixes for the achievements",
+  "updated": "2026-12-15",
+  "recentChanges": "BUNDLES! You can now buy all tribes, or all tribes+skins as a one time purchase with a discount. The bundle is not visible if you already own enough tribes or skins.",
   "playUrl": "https://play.google.com/store/apps/details?id=air.com.midjiwan.polytopia&hl=en&gl=us",
   "privacyPolicy": "https://polytopia.io/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.18.3.16970",
+      "date": "2026-12-15",
+      "changes": "BUNDLES! You can now buy all tribes, or all tribes+skins as a one time purchase with a discount. The bundle is not visible if you already own enough tribes or skins."
+    },
     {
       "version": "2.18.1.16768",
       "date": "2026-12-10",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-10T15:44:22.897Z"
+  "fetchedAt": "2026-12-16T12:44:17.304Z"
 }

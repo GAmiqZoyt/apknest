@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 254238,
+  "ratings": 254788,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "7.6.8",
@@ -46,8 +46,24 @@
       "changes": "&quot;You do not have an internet connection&quot; error has been resolved"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.musicplayer.player.mp3player.white",
+    "mediaplayer.mp3.audio.musicplayer",
+    "com.eliferun.music",
+    "com.sec.android.app.music",
+    "musicplayer.musicapps.music.mp3player",
+    "com.dywx.larkplayer",
+    "media.music.musicplayer",
+    "www.whimmusic.info",
+    "com.shaiban.audioplayer.mplayer",
+    "com.music.player.simple",
+    "musicplayer.hdvideoplayer.backgroundmusic",
+    "free.mediaplayer.mp3.audio.music"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fastsave-music-player/com.fastsave.musicplayer",
+    "checkedAt": "2026-12-16T12:37:42.395Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "FastSave: Music Player APK for Android",
@@ -147,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:37:37.484Z"
+  "fetchedAt": "2026-12-16T12:37:42.130Z"
 }

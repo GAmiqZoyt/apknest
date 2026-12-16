@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.2.35",
+  "version": "1.2.36",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-04",
-  "recentChanges": "- New: &quot;Write to us&quot; – chat with the redu team in the app, with a notification when we reply\n- Share a product from a shop&#39;s website to redu and it goes into your list with its price and link\n- Shopping list: a new &quot;By category&quot; tab, and items grouped by category within each store\n- Deleting an item no longer moves your other items to other stores\n- Flyer rows show an arrow when there is more to see\n- The store map uses only your approximate location\n- New store logos and smaller fixes",
+  "updated": "2026-12-12",
+  "recentChanges": "- My stores: choose your town and stores; search, deals, catalogs and your list start from them\n- Catalogs: every store, yours first; upcoming catalogs show when they start\n- Filter a catalog&#39;s products, or tap a store&#39;s logo in the catalog search\n- List: paste a list from any message to add many items at once\n- Add notes to items and send your list as a checklist\n- A festive holiday icon 🎄\n- Fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=md.redu.app&hl=en&gl=us",
   "privacyPolicy": "https://redu.md/legal/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.36",
+      "date": "2026-12-12",
+      "changes": "- My stores: choose your town and stores; search, deals, catalogs and your list start from them\n- Catalogs: every store, yours first; upcoming catalogs show when they start\n- Filter a catalog&#39;s products, or tap a store&#39;s logo in the catalog search\n- List: paste a list from any message to add many items at once\n- Add notes to items and send your list as a checklist\n- A festive holiday icon 🎄\n- Fixes and improvements"
+    },
     {
       "version": "1.2.35",
       "date": "2026-12-04",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:38:04.166Z"
+  "fetchedAt": "2026-12-16T12:48:05.732Z"
 }

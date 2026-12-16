@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/QAI1F1LPKn4HwQTh0sUVxNfZ3uf_-Z8Fx3NNJkrg3Wbusw1oQrhtLYmiVzPn-eRkIUWRiskqnUahaLvLolu9",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYIjVNf5Zm4NNeCEMw4Q8H4P8V0ewbbcVcRplx9aR1ZwJWb8b3xhY0EN-dciJyyjts4d7jrNOCbl1RJiCZo9w3MqYz2vpY",
   "headerImage": "https://play-lh.googleusercontent.com/hsnagF8HiD-GVbQNngWaK4jDG5lk50RlhjHoQVkSMkD99rCtR1Bzdzk2E1L0A0kX9nmq1pqONpQHSDS9U-qkNQ",
   "screenshots": [
     "https://play-lh.googleusercontent.com/veJbPeCBzSTAnyOZ752eFHscuca-Em9fMuKh6zrYNA-hOo-kPalzfyBvMoOqcm51h6sjTr-vGV6uVYp12udz9t0",
@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/veJbPeCBzSTAnyOZ752eFHscuca-Em9fMuKh6zrYNA-hOo-kPalzfyBvMoOqcm51h6sjTr-vGV6uVYp12udz9t0"
   ],
   "video": "",
-  "score": 4.5,
-  "ratings": 796,
+  "score": 4.4,
+  "ratings": 827,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.14.0",
+  "version": "1.15.0",
   "androidVersion": "9",
   "contentRating": "PEGI 18",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 18, 2026",
-  "updated": "2026-11-27",
-  "recentChanges": "Updates and Improvements",
+  "updated": "2026-12-11",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.romanixltd.zinxro&hl=en&gl=ro",
   "privacyPolicy": "https://zinx.ro/en/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.15.0",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "1.14.0",
       "date": "2026-11-27",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/zinx-casino-sports-betting/com.romanixltd.zinxro",
+    "checkedAt": "2026-12-16T12:40:16.825Z"
+  },
   "region": "ro",
   "content": {
     "seoTitle": "Download Zinx: Casino & Sports Betting APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:45.213Z"
+  "fetchedAt": "2026-12-16T12:40:16.540Z"
 }

@@ -2,8 +2,8 @@
   "appId": "de.kba.ikfz",
   "slug": "i-kfz",
   "title": "i-Kfz",
-  "summary": "Vehicle registration document - manage digitally and securely",
-  "description": "The digital vehicle registration document (DFZ) is a digital version of the vehicle registration certificate that can be used in the i-Kfz app on your device. With the i-Kfz app, vehicle owners can view, update and, if necessary, share their vehicle registration document (Zulassungsbescheinigung Teil I (ZB I)) anytime, anywhere. This facilitates access to important vehicle data and reduces the amount of paperwork required. The app also offers a secure and user-friendly way to manage vehicle registration certificates digitally.\n\n\nApp functions:\n\nADD:\nVehicle owners can have a DFZ issued either using the eID function or by scanning a QR code in the app. There are several options for obtaining a QR code: QR codes are provided both on site, during the registration process or on request, as well as when registering online.\n\nUPDATE:\nThe validity and current status of the digital vehicle registration document are automatically checked when the app is opened. The i-Kfz app also offers automatic updates, such as reminders of upcoming periodic technical inspections.\n\nSHARE:\nWith just a few clicks, the vehicle owner can generate any number of shared versions of a DFZ and share them with third parties via link or QR code for permanent or temporary use.\n\nVIEW:\nWith the help of a user-friendly display, you can view your vehicle and owner data at any time, even without an internet connection, and present it during a traffic check or periodic technical inspections, for example.\n\nDELETE:\nYou can delete the DFZ and its shared versions in the app yourself.\n\n\nThe i-Kfz app is constantly being developed. We welcome feedback in the store or in the app.\n\nIf you have any questions or suggestions, our support team will be happy to assist you: i-Kfz@support.bdr.de\n\n\nPrivacy policy:\nhttp://www.kba.de/app-dse_en\n\nAccessibility statement:\nhttp://www.kba.de/app-bfe-android_en\n\nEnd User Licence Agreement (EULA):\nhttp://www.kba.de/app-eula_en",
+  "summary": "Manage digitally and securely",
+  "description": "The i-Kfz app enables the use of the digital driver's license (DF) and digital vehicle registration document (DFZ) on the mobile device. Citizens can view and update their vehicle registration document (Zulassungsbescheinigung Teil I (ZB I)) and driving license (EU card driving licenses issued in Germany since 01/01/1999) anytime and anywhere and share the DFZ, as needed. This facilitates access to important vehicle and personal data and reduces the amount of paperwork required. The app also offers a secure and user-friendly way to manage these documents digitally.\n\n\nApp functions:\n\nISSUANCE:\nCitizens can have a DF and DFZ issued using the eID function (e.g. of the ID card). For the DFZ, issuance can also be done using a QR code. There are several options for obtaining a QR code: QR codes are provided both on site, during the registration process or on request, as well as when registering online. To issue a DF, a valid, civilian card driving license issued in Germany since 01/01/1999, is required.\n\nVIEW:\nWith the help of a user-friendly display, you can view your vehicle and personal data at any time, even without an internet connection, and present it during a traffic check or periodic technical inspection, for example.\n\nVERIFY:\nDuring a traffic check, the required data from the DF and DFZ can be quickly and securely transferred to the inspector using a QR code scanner. The person being checked makes the decision about data access and selects the documents to be transmitted in advance.\n\nUPDATE:\nThe validity and current status of the DF and DFZ are automatically checked when the app is opened. The i-Kfz app also offers automatic updates, such as reminders of upcoming periodic technical inspections or information messages that a deletion has taken place.\n\nSHARE DFZ:\nWith just a few clicks, vehicle owners can generate any number of shared versions of a DFZ and share them with third parties via link or QR code for permanent or temporary use.\n\n\nDevelopment of the i-Kfz app is ongoing. The KBA welcomes feedback on the app.\n\nIf you have any questions or suggestions, our support team will be happy to assist you: i-Kfz@support.bdr.de\n\n\nPrivacy policy:\nhttp://www.kba.de/app-dse_en\n\nAccessibility statement:\nhttp://www.kba.de/app-bfe-android_en\n\nEnd User Licence Agreement (EULA):\nhttp://www.kba.de/app-eula_en",
   "developer": "Kraftfahrt-Bundesamt",
   "developerWebsite": "https://www.kba.de/i-kfz-app",
   "genre": "Auto & Vehicles",
@@ -12,33 +12,38 @@
     "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/aSXxzyJgIiTQ-sCMfZbaoRT_GPYLewn67RC_Or2ebNDM7mgN4M2Rqr-F5gEjr90-vRsHUIoXq-8Fw48jO6KhlA",
-  "headerImage": "https://play-lh.googleusercontent.com/q85znjzIUPvt9y3AqFTt2JEhxeZxQpnH4ZSjSNU0_WdW40CbnE9bBJ84VmXaXQwdYChW5Bjwbt8egHIykythzg",
+  "headerImage": "https://play-lh.googleusercontent.com/e6btIiu22_yfOmo2OEsCqW3EVXUNDvntCTu2PAXMgBBsRDxaq5ePbeQFEZhQxLquLgYZaE9dZHnu3APxXXivIA",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/-qAmIImQGLFyvQIvHStsrcE4zmhctabXgyezJfMxcfgT88iK2Acf3jZUdrVpsJqwOyZOfwG_JUX2NwEWD2Vz",
-    "https://play-lh.googleusercontent.com/SzNkT29i2PFK6npi8EdmfgPbGnL5BBtUYuzkhl0nyBnuy7wJZOd0UUQd1-2SrqhfABvZMe6qRGf5vi1KT86p",
-    "https://play-lh.googleusercontent.com/5F64M5VeKz43eS6TgAL5u_tniLjH0lpKyt9rJGi4ZNhZd_z-cUjMP7vp1vl3N4Vo3Uu1rcHM_-AKvNfyTM47pQ",
-    "https://play-lh.googleusercontent.com/zrdzJmAbVrDxVtO0n20qg5oYntFx151qMutdv1OS2TuWaNp2hh7YTrRALAbCWAGonAsgb3BD0MhdSOFzNp9LpXA",
-    "https://play-lh.googleusercontent.com/T36lzbVJ4_ai1GH2jFtfD7f0CsRQk-tBGfWisd0880dtzLMEta41At6YwK7qCaIVrbQQCBq-Aa-IGjOOLKJ0nA",
-    "https://play-lh.googleusercontent.com/XPX6LO7cZjUTbR0Q6mChPNkD4ChXlS8RgHKcn-wu2o8seHhZ3wQ19FI6GC_YJwe0IgOqd94EQ4Jqr9AQub_S",
-    "https://play-lh.googleusercontent.com/VEgwlCy9zUSPXG6gFHfH9jue_4P_yxRKM4xqElIytbZj0v1m9dgWGj_POnG9tnvw23j2caqcJqbtK0z5UtMR",
-    "https://play-lh.googleusercontent.com/n-Ho065O4UEkay0YjekvhpKT6_NuLmoest5vglspz1F2F52Acuyi28LEMAOPLFPY48neO8rcmaz-IvQotW4QlA"
+    "https://play-lh.googleusercontent.com/WSXFOQzqYbUqNeVE5G4K9V5XmJrguZbsLYp-KWk3ju7tyIXSPHPW8-nrwEvqukIFa2nZ3eM0EyADuKU4XTqDuw",
+    "https://play-lh.googleusercontent.com/NPWacrWmbOG7FiqQcDqqvRA-PeMvQpiLnkeEP3wlHq4GiSFF1Hxh-1-a56c-kLfieuDUsFlTptYMKJpflO_p0zo",
+    "https://play-lh.googleusercontent.com/uvw9OT489W1fYR5oDbfcoKEc5UnPc0FaEZdl0h_aJEZB83mUF0B8VTY2oEXztpKGBNVWU0fZ2ac3N2ML0olq",
+    "https://play-lh.googleusercontent.com/O2OvhKmd2al_Ng46hyRPlRzu7QTGCdpPjDZ9Yau917tyWDoxjYpU-2xZqqbTp2PN68igQpjUi6a1ZZKI8LqR3g",
+    "https://play-lh.googleusercontent.com/juXewavZ67-PCIuxU-LuoSUc_8_6_pBWER_pRYTpIve4Tpr0F7qawxpvO59sXCTWdl-NsweqVwwTniGOs7eOww",
+    "https://play-lh.googleusercontent.com/uHsRIIlj9U2-bOWMW_LfpTxDh2WkltANht7cdJ3P5Ga4lfquXVK3fBKRj3T7rYSve7AjUJRPpfmFUKrilRYOX7M",
+    "https://play-lh.googleusercontent.com/g6uvVbkk9xSzMdsH3MAuirtc4VV0pjlP6A97SS6-YL8QGondHCcQPhpmN-Dbpi-3lkbhslilG-cMV_SwoJClQw",
+    "https://play-lh.googleusercontent.com/igqVDIdkeyZOV2noTWx8pE9qKaStJuFppnB6gEswc6oqqXRngQ6WGs3T-K9IwZmzi1ztFzgwo7ghxgJfBHL1"
   ],
   "video": "",
   "score": null,
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.3.3",
-  "androidVersion": "12",
+  "version": "2.0.0",
+  "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 26, 2025",
-  "updated": "2026-09-23",
-  "recentChanges": "Update of D-Trust certificates",
+  "updated": "2026-12-01",
+  "recentChanges": "With this update, the digital driving licence (DF) is available in the app:\n- The DF is updated automatically.\n- At present, the DF is only valid in combination with an ID card or passport.\n\nVerification function for DF and DFZ:\n- The verification function allows documents to be presented.\n- Using a QR code, documents can be temporarily transferred on site and offline.\n\nImprovements:\n- The issuance and use of the DFZ have been made more user-friendly.\n- The design has been modernized.",
   "playUrl": "https://play.google.com/store/apps/details?id=de.kba.ikfz&hl=en&gl=us",
   "privacyPolicy": "https://www.kba.de/DE/Service/Hinweise/Datenschutz/datenschutz_node.html",
   "versionHistory": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-01",
+      "changes": "With this update, the digital driving licence (DF) is available in the app:\n- The DF is updated automatically.\n- At present, the DF is only valid in combination with an ID card or passport.\n\nVerification function for DF and DFZ:\n- The verification function allows documents to be presented.\n- Using a QR code, documents can be temporarily transferred on site and offline.\n\nImprovements:\n- The issuance and use of the DFZ have been made more user-friendly.\n- The design has been modernized."
+    },
     {
       "version": "1.3.3",
       "date": "2026-09-23",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/i-kfz/de.kba.ikfz",
+    "checkedAt": "2026-12-16T12:31:27.156Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "i-Kfz APK Download - Official Vehicle Registration App",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-10T15:48:07.590Z"
+  "fetchedAt": "2026-12-16T12:31:26.859Z"
 }

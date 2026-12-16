@@ -20,21 +20,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphagYjiE4IBeblCZ0QEgZo1EeCDLZcCSdoef9FlRutOPGSGXF3j8BeEJWmQ-ZIZPEGyM-UTnhxjfE4AHTDHOdAF2QKoLyYU"
   ],
   "video": "",
-  "score": 4.9,
-  "ratings": 569,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.7",
+  "score": 4.6,
+  "ratings": 963,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.11",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 27, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "Mejoramos la navegación de los retos y del álbum, el acceso al Mercado de fichajes y el control de la flecha en Haz campeón al Málaga. Encuentra al jugador muestra las fotos de los futbolistas durante las tiradas. El reto de 20.000 goles se abrirá en su estreno oficial.",
+  "updated": "2026-12-13",
+  "recentChanges": "Reducimos el uso de datos al consultar Goles 20.000, las insignias y el estado de Premium.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ligamultiplica.app&hl=en&gl=us",
   "privacyPolicy": "https://ligamultiplica.com/privacidad",
   "versionHistory": [
+    {
+      "version": "1.0.11",
+      "date": "2026-12-13",
+      "changes": "Reducimos el uso de datos al consultar Goles 20.000, las insignias y el estado de Premium."
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-12",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:46:43.579Z"
+  "fetchedAt": "2026-12-16T12:32:35.792Z"
 }

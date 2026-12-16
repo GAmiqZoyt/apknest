@@ -23,20 +23,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=A60URtUeWwk",
   "score": 4.4,
-  "ratings": 1088,
+  "ratings": 1110,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.4.1",
+  "version": "3.5.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 27, 2026",
-  "updated": "2026-11-30",
-  "recentChanges": "Improvements\n* Scanner Settings now shows the finish or printing options of the game you pick in &quot;Active Game&quot;, instead of always &quot;Normal&quot; and &quot;Foil&quot;.\n* Yu-Gi-Oh!: Scanner Settings now lets you choose between &quot;Unlimited&quot; and &quot;1st Edition&quot;, and bulk-scanned cards are saved with the edition you chose.\n \nFixes\n* Yu-Gi-Oh!: Bulk-scanned cards printed in both &quot;1st Edition&quot; and &quot;Unlimited&quot; now save correctly and no longer show a foil star.",
+  "updated": "2026-12-10",
+  "recentChanges": "NEW: Collection Value Chart\n \nChoose a time range from 7 days up to All Time, with prices from your selected marketplace.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ccc.tcgsorted&hl=en&gl=us",
   "privacyPolicy": "https://tcgsorted.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.5.0",
+      "date": "2026-12-10",
+      "changes": "NEW: Collection Value Chart\n \nChoose a time range from 7 days up to All Time, with prices from your selected marketplace."
+    },
     {
       "version": "3.4.1",
       "date": "2026-11-30",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sorted-tcg-collection-manager/com.ccc.tcgsorted",
+    "checkedAt": "2026-12-16T12:39:16.877Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Sorted: TCG Collection Manager APK for Android",
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:14.622Z"
+  "fetchedAt": "2026-12-16T12:39:16.498Z"
 }

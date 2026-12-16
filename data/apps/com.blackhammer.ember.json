@@ -26,19 +26,24 @@
   "video": "https://www.youtube.com/embed/aqwcCwsNj0Y?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.128",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.130",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-10",
-  "recentChanges": "- 새 동료 리아민과 피도란스가 추가되었습니다.\n- 9장 스토리 던전이 추가되었습니다.\n- 메인 미션에 스토리 미션이 추가되었습니다.\n- 파견 콘텐츠가 추가되었습니다.\n- 주간 이벤트 패스를 구매할 수 있습니다.\n- 미니게임 이벤트가 추가되었습니다.\n- 채팅이 실시간으로 표시됩니다.\n- 첫 접속 시 로그인 화면에서 멈추던 현상을 수정했습니다.\n- 그 밖의 화면과 편의 기능을 개선하고 오류를 수정했습니다.",
+  "updated": "2026-12-15",
+  "recentChanges": "- 토벌전에 전투 스킵과 연속 도전 결과 화면이 추가되었습니다.\n- 메인 보스 자동 도전에 패배 시 계속 도전 설정이 추가되었습니다.\n- 자동 단조에 전투력이 오르는 장비를 보관하는 설정이 추가되었습니다.\n- 광고 제거 이용 시 남은 광고 보상을 한 번에 받을 수 있습니다.\n- 퀘스트와 패스 보상을 모두 받기로 한 번에 받을 수 있습니다.\n- 전투 카메라 확대를 끌 수 있는 설정이 추가되었습니다.\n- 골드 시간권에 획득량 증가 효과가 적용됩니다.\n- 기사단 집합 화면을 개선했습니다.\n- 그 밖의 화면과 편의 기능을 개선하고 오류를 수정했습니다.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.blackhammer.ember&hl=en&gl=us",
   "privacyPolicy": "https://blackhammerco.com/rule.html",
   "versionHistory": [
+    {
+      "version": "1.0.130",
+      "date": "2026-12-15",
+      "changes": "- 토벌전에 전투 스킵과 연속 도전 결과 화면이 추가되었습니다.\n- 메인 보스 자동 도전에 패배 시 계속 도전 설정이 추가되었습니다.\n- 자동 단조에 전투력이 오르는 장비를 보관하는 설정이 추가되었습니다.\n- 광고 제거 이용 시 남은 광고 보상을 한 번에 받을 수 있습니다.\n- 퀘스트와 패스 보상을 모두 받기로 한 번에 받을 수 있습니다.\n- 전투 카메라 확대를 끌 수 있는 설정이 추가되었습니다.\n- 골드 시간권에 획득량 증가 효과가 적용됩니다.\n- 기사단 집합 화면을 개선했습니다.\n- 그 밖의 화면과 편의 기능을 개선하고 오류를 수정했습니다."
+    },
     {
       "version": "1.0.128",
       "date": "2026-12-10",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:56:54.202Z"
+  "fetchedAt": "2026-12-16T12:42:10.244Z"
 }
