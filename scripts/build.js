@@ -74,8 +74,12 @@ const assetVer = (f) => { try { return crypto.createHash('md5').update(fs.readFi
 const JS_V = assetVer('app.js');
 // Self-hosted font + the whole stylesheet inlined into each page: the page can
 // draw immediately, with no extra connections (fastest on slow mobile networks).
+const FONT_DIR = path.join(ROOT, 'node_modules', '@fontsource-variable', 'plus-jakarta-sans');
+const HAS_FONT = fs.existsSync(path.join(FONT_DIR, 'wght.css'));
+if (!HAS_FONT) console.warn('! Font package missing (run: npm install @fontsource-variable/plus-jakarta-sans) — using system font.');
 const FONT_CSS = (() => {
-  const css = fs.readFileSync(path.join(ROOT, 'node_modules', '@fontsource-variable', 'plus-jakarta-sans', 'wght.css'), 'utf8');
+  if (!HAS_FONT) return '';
+  const css = fs.readFileSync(path.join(FONT_DIR, 'wght.css'), 'utf8');
   const ranges = {};
   for (const m of css.matchAll(/plus-jakarta-sans-(latin(?:-ext)?)-wght-normal\.woff2[\s\S]*?unicode-range:\s*([^;]+);/g)) ranges[m[1]] = m[2];
   return ['latin-ext', 'latin'].filter((k) => ranges[k]).map((k) =>
@@ -120,7 +124,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? abs(
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+${HAS_FONT ? '<link rel="preload" href="/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>' : ''}
 <style>${INLINE_CSS}</style>
 ${head}
 </head>
@@ -149,7 +153,7 @@ ${body}
       <p class="muted">${esc(S.tagline)}. We never host or modify app files — every download link goes to Google Play or a trusted mirror that verifies the developer's original signature.</p>
     </div>
     <div><h2 class="foot-h">Browse</h2>${config.categories.map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join('')}</div>
-    <div><h2 class="foot-h">Site</h2><a href="/latest/">Latest updates</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/dmca/">DMCA / Removal</a><a href="/privacy/">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a></div>
+    <div><h2 class="foot-h">Site</h2><a href="/latest/">Latest updates</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/dmca/">DMCA / Removal</a><a href="/privacy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/disclaimer/">Disclaimer</a></div>
   </div>
   <div class="wrap copy muted">© ${YEAR} ${esc(S.name)}. All app names, logos and trademarks belong to their respective owners.</div>
 </footer>
@@ -709,6 +713,29 @@ function staticPages() {
     contact: ['Contact', `<p>Questions, corrections or partnership ideas? Email us at <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a>.</p>`],
     dmca: ['DMCA & removal requests', `<p>${esc(S.name)} does not host any APK files. We show publicly available app information and link to Google Play and third-party mirrors.</p><p>If you are a developer or rights holder and want your app removed from ${esc(S.name)}, email <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a> with the app's package name and proof of ownership. We remove listings within 48 hours.</p>`],
     privacy: ['Privacy policy', `<p>We don't require accounts and don't collect personal information directly. We use cookies for analytics${S.adsenseClient ? ' and advertising (Google AdSense). Google may use cookies to show ads based on your visits to this and other sites; you can opt out at <a href="https://adssettings.google.com" rel="nofollow">adssettings.google.com</a>' : ''}.</p><p>Links to third-party sites (Google Play, mirrors) are governed by their own privacy policies.</p><p>Contact: <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a></p>`],
+    'terms-of-service': ['Terms of Service', `<p class="muted">Last updated: ${new Date().toISOString().slice(0, 10)}</p>
+<p>These terms apply to your use of ${esc(S.name)} (${esc(S.url.replace(/^https?:\/\//, ''))}). By using the site, you agree to them.</p>
+<h2>What we provide</h2>
+<p>${esc(S.name)} is a free information site about Android apps and games. We show public app details (name, developer, version, requirements, screenshots), write guides and descriptions, and link to Google Play and third-party mirror sites where you can get the original app.</p>
+<p>We do not host, upload, modify or distribute any app files. Every download happens on another website, under that website's own terms.</p>
+<h2>Your responsibility</h2>
+<ul>
+<li>You install apps at your own risk. Before installing an APK, check that it is the original file from the real developer, and only install apps you trust.</li>
+<li>Installing apps from outside Google Play may be restricted by your device, your network or the app's own license. It is up to you to follow the rules that apply to you.</li>
+<li>Do not use the site to break any law, harm other people, or overload or attack the site.</li>
+</ul>
+<h2>Accuracy</h2>
+<p>App information is collected automatically and updated daily, and some descriptions are written with the help of AI. We try to keep everything correct, but details such as versions, ratings, prices and features can change at any time. Always check the app's official page before relying on it.</p>
+<h2>Third-party websites</h2>
+<p>Links to Google Play, mirror sites and other websites are provided for convenience. We do not control those sites and are not responsible for their content, files, ads or privacy practices.</p>
+<h2>Trademarks and removal requests</h2>
+<p>App names, logos and screenshots belong to their owners and are shown only to identify the apps. If you are a developer or rights holder and want a listing changed or removed, see our <a href="/dmca/">DMCA / Removal</a> page.</p>
+<h2>No warranty</h2>
+<p>The site is provided "as is", without any warranty. To the extent the law allows, ${esc(S.name)} is not liable for any loss or damage caused by using the site or any app you find through it.</p>
+<h2>Changes</h2>
+<p>We may update these terms. The date at the top shows the latest version. If you keep using the site after a change, you accept the updated terms.</p>
+<h2>Contact</h2>
+<p>Questions about these terms: <a href="mailto:${esc(S.contactEmail)}">${esc(S.contactEmail)}</a></p>`],
     disclaimer: ['Disclaimer', `<p>All app names, logos, screenshots and trademarks are the property of their respective owners and are shown for identification only. ${esc(S.name)} is not affiliated with Google or any app developer.</p><p>We only list free apps and never link to modified, cracked or pirated files.</p><p>${esc(S.name)} (at ${esc(S.url.replace(/^https?:\/\//, ''))}) is not affiliated with other websites using a similar name. If you found "mod" or "unlocked" downloads under a similar name elsewhere, they are not from us.</p>`],
   };
   for (const [slug, [title, html]] of Object.entries(pages)) {
@@ -719,7 +746,7 @@ function staticPages() {
 
 function sitemap(apps, extra = []) {
   const subs = config.categories.flatMap((c) => genresOf(c, apps).filter((g) => g.count >= SUB_MIN).map((g) => `/category/${c.slug}/${g.slug}/`));
-  const urls = ['/', ...config.categories.map((c) => `/category/${c.slug}/`), ...subs, '/latest/', ...extra, ...apps.map(appUrl), '/about/', '/contact/', '/dmca/', '/privacy/'];
+  const urls = ['/', ...config.categories.map((c) => `/category/${c.slug}/`), ...subs, '/latest/', ...extra, ...apps.map(appUrl), '/about/', '/contact/', '/dmca/', '/privacy/', '/terms-of-service/', '/disclaimer/'];
   const lastmod = Object.fromEntries(apps.map((a) => [appUrl(a), a.updated]));
   writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${abs(u)}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>`);
   writeFile('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('/sitemap.xml')}\n`);
@@ -755,8 +782,8 @@ for (const a of apps) { const k = slugify(a.developer || ''); DEV_COUNT.set(k, (
 fs.rmSync(DIST, { recursive: true, force: true });
 copyDir(path.join(ROOT, 'public'), DIST);
 // self-hosted font files
-{
-  const fdir = path.join(ROOT, 'node_modules', '@fontsource-variable', 'plus-jakarta-sans', 'files');
+if (HAS_FONT) {
+  const fdir = path.join(FONT_DIR, 'files');
   fs.mkdirSync(path.join(DIST, 'fonts'), { recursive: true });
   for (const k of ['latin', 'latin-ext']) fs.copyFileSync(path.join(fdir, `plus-jakarta-sans-${k}-wght-normal.woff2`), path.join(DIST, 'fonts', `pjs-${k}.woff2`));
 }
