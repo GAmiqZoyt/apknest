@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 933468,
+  "ratings": 934552,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.8.1-release",
+  "version": "7.8.4-release",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://ypfsapcjpro01.blob.core.windows.net/files-pcj-pro-terms/general_terms_and_conditions-3_1.html#Privacy",
   "versionHistory": [
     {
+      "version": "7.8.4-release",
+      "date": "2026-12-10",
+      "changes": "- Se corrigieron errores y se realizaron cambios que garantizan estabilidad.\nEstamos en constante desarrollo, trabajando en mejoras y nuevas funcionalidades.\nPor sugerencias y consultas podés escribirnos a app@ypf.com"
+    },
+    {
       "version": "7.8.1-release",
       "date": "2026-11-24",
       "changes": "- Se corrigieron errores y se realizaron cambios que garantizan estabilidad.\nEstamos en constante desarrollo, trabajando en mejoras y nuevas funcionalidades.\nPor sugerencias y consultas podés escribirnos a app@ypf.com"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ypf-app/com.ypf.jpm",
+    "checkedAt": "2026-12-17T07:32:13.977Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "YPF App APK - Download Original Official Version",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:02:41.678Z"
+  "fetchedAt": "2026-12-17T07:32:13.668Z"
 }

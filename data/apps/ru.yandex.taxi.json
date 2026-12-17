@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 14943896,
+  "ratings": 14957547,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.107.1",
+  "version": "5.108.1",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 25, 2011",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "recentChanges": "It&#39;s time to update the app! We fixed a few bugs and made some minor improvements to make it a bit faster, but you won&#39;t see any visual changes.",
   "playUrl": "https://play.google.com/store/apps/details?id=ru.yandex.taxi&hl=en&gl=us",
   "privacyPolicy": "https://yandexgo.com/legal/confidential/",
   "versionHistory": [
+    {
+      "version": "5.108.1",
+      "date": "2026-12-15",
+      "changes": "It&#39;s time to update the app! We fixed a few bugs and made some minor improvements to make it a bit faster, but you won&#39;t see any visual changes."
+    },
     {
       "version": "5.107.1",
       "date": "2026-12-05",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/yandex-go-taxi-food-delivery/ru.yandex.taxi",
+    "checkedAt": "2026-12-17T07:33:54.252Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Yandex Go APK for Android - Free Download",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:57:12.424Z"
+  "fetchedAt": "2026-12-17T07:33:53.967Z"
 }

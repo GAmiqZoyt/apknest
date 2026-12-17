@@ -25,19 +25,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.0.0",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 13, 2026",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.joybar.emojibattery.emojiwidget.statusbar&hl=en&gl=us",
   "privacyPolicy": "https://docs.google.com/document/d/e/2PACX-1vRSVDe9fYsUAeporeaEGhBsbCSACHDT6Twxkpkb_t-kef0UGU8CXU5bEzAJNdBTrhg5o5gY2x4Q18ha/pub",
   "versionHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-03",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-15T20:37:53.051Z"
+  "fetchedAt": "2026-12-17T07:34:37.951Z"
 }

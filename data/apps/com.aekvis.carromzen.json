@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100+",
   "minInstalls": 100,
-  "version": "1.1.0",
+  "version": "2.0.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 29, 2026",
-  "updated": "2026-11-29",
-  "recentChanges": "Carrom Zen is here.\n• Play a friend online: share one link on WhatsApp and you&#39;re in the same game\n• Pass the phone: play 2 players on one device\n• Play the computer at three levels\n• Classic Indian carrom rules, real board physics, no ads",
+  "updated": "2026-12-16",
+  "recentChanges": "Carrom Zen is now a full app, built to feel smooth.\n• Smoother shots and aiming\n• A livelier break and more natural bounces\n• Opens faster and plays offline from the first launch\n• Friends can still join from a link, in the app or in any browser\nStill no ads, ever.\nYour name and settings start fresh once with this update.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.aekvis.carromzen&hl=en&gl=us",
   "privacyPolicy": "https://aekvis.com/privacy/carrom-zen/",
   "versionHistory": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-16",
+      "changes": "Carrom Zen is now a full app, built to feel smooth.\n• Smoother shots and aiming\n• A livelier break and more natural bounces\n• Opens faster and plays offline from the first launch\n• Friends can still join from a link, in the app or in any browser\nStill no ads, ever.\nYour name and settings start fresh once with this update."
+    },
     {
       "version": "1.1.0",
       "date": "2026-11-29",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:59.490Z"
+  "fetchedAt": "2026-12-17T07:38:02.985Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/QK9BgWQKmQs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 729592,
+  "ratings": 729789,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.184.0",
+  "version": "3.185.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 18, 2013",
   "updated": "2026-12-11",
-  "recentChanges": "Працюємо в режимі різдвяних ельфів — готуємо для вас сюрпризи до свят. Ну і заразом підкручуємо гвинтики, щоб додаток працював як годинник!",
+  "recentChanges": "З першими морозами грудень приніс вам адвент-календар, щоб кожен день до Різдва був сповнений передчуттям дива. Заходьте в додаток і відкривайте нову комірку із сюрпризами.\nТакож для бізнес-абонентів ми додали можливість налаштовувати ліміти в роумінгу.\nА от негаразди не вписуються у святкову атмосферу, тому ми гарненько попрацювали, щоб вони більше не з&#39;являлися в додатку",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kyivstar.mykyivstar&hl=en&gl=us",
   "privacyPolicy": "https://kyivstar.ua/about/important-data/mk-terms-of-conditions",
   "versionHistory": [
+    {
+      "version": "3.185.3",
+      "date": "2026-12-11",
+      "changes": "З першими морозами грудень приніс вам адвент-календар, щоб кожен день до Різдва був сповнений передчуттям дива. Заходьте в додаток і відкривайте нову комірку із сюрпризами.\nТакож для бізнес-абонентів ми додали можливість налаштовувати ліміти в роумінгу.\nА от негаразди не вписуються у святкову атмосферу, тому ми гарненько попрацювали, щоб вони більше не з&#39;являлися в додатку"
+    },
     {
       "version": "3.184.0",
       "date": "2026-11-19",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/my-kyivstar-mobile-services/com.kyivstar.mykyivstar",
+    "checkedAt": "2026-12-17T07:27:26.644Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "My Kyivstar APK: Manage Mobile and Home Services Easily",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:53:14.833Z"
+  "fetchedAt": "2026-12-17T07:27:26.032Z"
 }

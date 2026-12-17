@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/C_eT4GRKDLsAgCl6jZ0skfkHiekhK9ezG4i_Ffypz0PbKJiTZwJwMETLTrrTXm0hb7hj6uP8Lbm310gMzfutGQ"
   ],
   "video": "https://www.youtube.com/embed/KzD2OAt0dSY?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 3.2,
-  "ratings": 578,
+  "score": 3.3,
+  "ratings": 669,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.0.6",
+  "version": "2.0.7",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 1, 2026",
-  "updated": "2026-12-04",
+  "updated": "2026-12-15",
   "recentChanges": "Bug fixes and improvements based on the current features.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.biblewatch.app&hl=en&gl=us",
   "privacyPolicy": "https://www.mybibledrama.com/drama-privacy",
   "versionHistory": [
+    {
+      "version": "2.0.7",
+      "date": "2026-12-15",
+      "changes": "Bug fixes and improvements based on the current features."
+    },
     {
       "version": "2.0.6",
       "date": "2026-12-04",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:50:52.313Z"
+  "fetchedAt": "2026-12-17T07:32:04.685Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 7582,
+  "ratings": 7884,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.4.1",
+  "version": "1.4.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 19, 2026",
-  "updated": "2026-12-02",
+  "updated": "2026-12-17",
   "recentChanges": "Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=io.heseri.rock&hl=en&gl=us",
   "privacyPolicy": "https://heseri.io/PrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "1.4.2",
+      "date": "2026-12-17",
+      "changes": "Bug fixes"
+    },
     {
       "version": "1.4.1",
       "date": "2026-12-02",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:27:20.876Z"
+  "fetchedAt": "2026-12-17T07:22:06.408Z"
 }

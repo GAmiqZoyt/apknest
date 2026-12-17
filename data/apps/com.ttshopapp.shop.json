@@ -25,7 +25,7 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "45.5.21",
+  "version": "47.5.5",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ttshopapp.shop&hl=en&gl=us",
   "privacyPolicy": "https://www.tiktok.com/legal/tiktok-shop-privacy-policy",
   "versionHistory": [
+    {
+      "version": "47.5.5",
+      "date": "2026-12-10",
+      "changes": "Squashed bugs for better experience."
+    },
     {
       "version": "45.5.21",
       "date": "2026-11-27",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:31:05.314Z"
+  "fetchedAt": "2026-12-17T07:25:50.860Z"
 }

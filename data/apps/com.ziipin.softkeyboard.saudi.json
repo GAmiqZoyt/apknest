@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/Fdc4-5ys36w?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 675305,
+  "ratings": 676169,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "3.24.252",
+  "version": "3.24.253",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://saudi-ime.badambiz.com/policy",
   "versionHistory": [
     {
+      "version": "3.24.253",
+      "date": "2026-12-08",
+      "changes": "إصلاح بعض الأخطاء وتحسين استقرار التطبيق."
+    },
+    {
       "version": "3.24.252",
       "date": "2026-12-08",
       "changes": "إصلاح بعض الأخطاء وتحسين استقرار التطبيق."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%D8%AA%D9%85%D8%A7%D9%85-%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/com.ziipin.softkeyboard.saudi",
+    "checkedAt": "2026-12-17T07:30:31.471Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Tammam Arabic Keyboard APK | Download Official App",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:46:42.684Z"
+  "fetchedAt": "2026-12-17T07:30:30.676Z"
 }

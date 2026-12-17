@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 27355,
+  "ratings": 27369,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.19.4",
+  "version": "1.20.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 9, 2025",
-  "updated": "2026-12-09",
-  "recentChanges": "",
+  "updated": "2026-12-15",
+  "recentChanges": "This version contains bug fixes and tweaks to improve the Pluxee experience!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pluxeegroup.consumers.global&hl=en&gl=us",
   "privacyPolicy": "https://www.pluxeegroup.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.20.1",
+      "date": "2026-12-15",
+      "changes": "This version contains bug fixes and tweaks to improve the Pluxee experience!"
+    },
     {
       "version": "1.19.4",
       "date": "2026-12-09",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:40:02.146Z"
+  "fetchedAt": "2026-12-17T07:32:29.064Z"
 }

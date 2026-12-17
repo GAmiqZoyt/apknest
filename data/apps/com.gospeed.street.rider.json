@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 2254,
+  "ratings": 2327,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.12",
-  "androidVersion": "7.0",
+  "version": "1.0.15",
+  "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 4, 2026",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "recentChanges": "- fixed bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gospeed.street.rider&hl=en&gl=us",
   "privacyPolicy": "https://softaio.netlify.app/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.15",
+      "date": "2026-12-15",
+      "changes": "- fixed bugs"
+    },
     {
       "version": "1.0.12",
       "date": "2026-12-07",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:40:58.332Z"
+  "fetchedAt": "2026-12-17T07:38:56.969Z"
 }

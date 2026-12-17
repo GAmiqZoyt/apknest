@@ -20,20 +20,25 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 3791,
+  "ratings": 3814,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.3.0",
+  "version": "4.4.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Apr 21, 2026",
-  "updated": "2026-10-26",
+  "updated": "2026-12-12",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ecocash.superapp&hl=en&gl=us",
   "privacyPolicy": "https://ecocash.co.zw/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "4.4.0",
+      "date": "2026-12-12",
+      "changes": ""
+    },
     {
       "version": "4.3.0",
       "date": "2026-10-26",
@@ -41,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-17T07:31:14.968Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download EcoCash Super App APK for Android",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:55:05.144Z"
+  "fetchedAt": "2026-12-17T07:31:14.555Z"
 }

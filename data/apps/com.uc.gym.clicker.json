@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/d_21LdCvnjE?vq=large&rel=0&autohide=1&showinfo=0&start=2",
   "score": 4.7,
-  "ratings": 185235,
+  "ratings": 186313,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.0.87",
+  "version": "1.0.90",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 15, 2024",
-  "updated": "2026-12-11",
-  "recentChanges": "+ new character",
+  "updated": "2026-12-16",
+  "recentChanges": "+ Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.uc.gym.clicker&hl=en&gl=us",
   "privacyPolicy": "https://unicornstudio.online/policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.90",
+      "date": "2026-12-16",
+      "changes": "+ Fix bugs"
+    },
     {
       "version": "1.0.87",
       "date": "2026-12-09",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-11T16:41:11.475Z"
+  "fetchedAt": "2026-12-17T07:37:47.393Z"
 }

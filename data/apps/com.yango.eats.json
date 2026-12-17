@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 3993,
+  "ratings": 4028,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "26.46.0",
+  "version": "26.48.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.yango.eats&hl=en&gl=us",
   "privacyPolicy": "https://yango.com/legal/yango_privacy_notice",
   "versionHistory": [
+    {
+      "version": "26.48.0",
+      "date": "2026-12-10",
+      "changes": "Just a solid, helpful update full of perfomance improvement and bug fixes."
+    },
     {
       "version": "26.46.0",
       "date": "2026-11-25",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:42:51.661Z"
+  "fetchedAt": "2026-12-17T07:34:38.668Z"
 }

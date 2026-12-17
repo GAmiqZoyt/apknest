@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "0.4.73",
+  "version": "0.4.74",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 20, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "This Carrom board game update fixes an issue that could cause a crash when closing the chat or gift panel during a disc pool match.",
+  "updated": "2026-12-15",
+  "recentChanges": "Carrom Mehfil now matches opponent difficulty to the room you choose in Carrom, Disc Pool and Freestyle. Across 12 rooms, the challenge builds from simple shots in beginner rooms to bank shots and combinations in advanced rooms.",
   "playUrl": "https://play.google.com/store/apps/details?id=carrom.board.pool.disc.mehfil.cricket.ice.hockey.multiplayer.game.free.wifi.doubles.freestyle.classic.practice.striker.offline.friends.local&hl=en&gl=us",
   "privacyPolicy": "https://seansheaton-oss.github.io/game-privacy-policies/carrom-mehfil/",
   "versionHistory": [
+    {
+      "version": "0.4.74",
+      "date": "2026-12-15",
+      "changes": "Carrom Mehfil now matches opponent difficulty to the room you choose in Carrom, Disc Pool and Freestyle. Across 12 rooms, the challenge builds from simple shots in beginner rooms to bank shots and combinations in advanced rooms."
+    },
     {
       "version": "0.4.73",
       "date": "2026-12-11",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:56.428Z"
+  "fetchedAt": "2026-12-17T07:37:11.275Z"
 }

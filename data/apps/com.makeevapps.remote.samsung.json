@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 589,
+  "ratings": 592,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.makeevapps.remote.samsung&hl=en&gl=us",
   "privacyPolicy": "https://makeevapps.com/samsungtvremote/about/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "1.4.3",
+      "date": "2026-12-15",
+      "changes": "📺 Easily control your compatible Smart TV\n⌨️ Type search queries and passwords faster\n🚀 Launch your favorite TV apps in one tap\n🏠 Seamlessly switch between multiple TVs"
+    },
     {
       "version": "1.4.2",
       "date": "2026-12-15",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:28:36.861Z"
+  "fetchedAt": "2026-12-17T07:23:22.642Z"
 }

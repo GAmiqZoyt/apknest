@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbg10_TVqn4_L1blhmlbtIGHeAURwW5TSywljHnFup-ltlioilUmTGMricgwFaeVc7wR8Pt0BpQclRu8qxouogEE-u8MkDN",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb1q1utED5DqJXBjd8zGJ-clrjVAtELxPc8i1LR7P0w3oOScaiMl_fNot9H0sHeL78Pxuge7FvZZ4D-19BWoCgqsBdv4iw",
   "headerImage": "https://play-lh.googleusercontent.com/nQrN7vFIbtD46tMRT6LkWjfmGr7Xz6TYihwz-lZBg3yxiE8csH_bpvJvCp5yQAGA84CCgEmGz1rVwkzinBgunw",
   "screenshots": [
     "https://play-lh.googleusercontent.com/6VJikS256UsYSad6mBTmPsZJTAqqIaHQnAsixE4JC9qjPxL5ZQ_MEPNcOGgGoEwfnNIqweLuhjA9ad_SRKdRUA",
@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/lgw0sJN987G8-bsFB-AjxGS54Py3sOVO8LEc6kelwY0Z3LLBjqA2AM8SnopRVLBovAFsbp3GE1cXp3zdCnUd"
   ],
   "video": "",
-  "score": 5,
-  "ratings": 28288,
+  "score": 4.9,
+  "ratings": 33672,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1150",
+  "version": "1.1160",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=line.tangle.twist.away.puzzle&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/privacy-policy-blankzonet",
   "versionHistory": [
+    {
+      "version": "1.1160",
+      "date": "2026-12-11",
+      "changes": "Fix Bugs"
+    },
     {
       "version": "1.1150",
       "date": "2026-12-03",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:40:36.037Z"
+  "fetchedAt": "2026-12-17T07:38:54.753Z"
 }

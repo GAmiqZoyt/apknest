@@ -21,21 +21,26 @@
     "https://play-lh.googleusercontent.com/ye61aK9JNBPKXGEhBHnk4UOMfZK9Tm3OrkgAu8AJcv1wt902Yx4kE0y2bSyq6rq3tvtZSWhhrGtGQp2RnhaZ"
   ],
   "video": "",
-  "score": 3.8,
-  "ratings": 62311,
+  "score": 3.7,
+  "ratings": 62651,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "0.1.29",
+  "version": "0.1.30",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 21, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC58.fashion.arena.dressup.game&hl=en&gl=us",
   "privacyPolicy": "https://sprigame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.1.30",
+      "date": "2026-12-15",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.1.29",
       "date": "2026-12-09",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:41:47.735Z"
+  "fetchedAt": "2026-12-17T07:37:51.907Z"
 }

@@ -1,9 +1,9 @@
 {
   "appId": "com.bitklog.wolon",
   "slug": "wolon-wake-on-lan-ssh-widget",
-  "title": "WolOn: Wake on LAN, SSH Widget",
-  "summary": "Wake on LAN (WoL): turn on your PC or NAS remotely, shut down via SSH. Widgets.",
-  "description": "Wake on LAN (WoL) from your phone: turn on your PC, NAS or media server remotely, at home over Wi-Fi or from anywhere over the Internet. When you're done, shut it down remotely with an SSH command. One tap from the app or straight from a home screen widget.\n\n✨ Trusted by 100,000+ users in 170 countries, and available on Google Play for more than 10 years.\n\n🚀 WAKE ON LAN (WoL)\n• Send the WoL magic packet over LAN (Wi-Fi) or WAN (Internet, through your router)\n• Wake devices through a VPN tunnel\n• SecureOn password support\n• Choose how many packets each wake sends, for devices that need a nudge\n• See whether each device came online after the wake\n\n📱 HOME SCREEN WIDGETS\n• One-tap WoL widgets with a live online/offline status\n• SSH widgets that run a command in one tap\n\n💻 REMOTE SSH COMMANDS\n• Shut down, restart or run any command on your Windows, Linux or macOS computer, server or NAS\n• Password or SSH key login; generate or import RSA, ECDSA 256/384/521 and Ed25519 keys\n• Credentials are encrypted on your device\n\n⏰ SCHEDULES AND MONITORING\n• Schedule Wake on LAN once, every few minutes, hourly, daily, on chosen weekdays or monthly, with several schedules per device\n• Device monitor: get an alert when a device goes offline, and wake it up automatically\n\n🤖 AUTOMATION\n• Tasker, MacroDroid, Locale and Automate plug-in to wake devices and run SSH commands\n• Wake your PC when you get home, at a set time, on an SMS or call, or from Google Home or Alexa through your automation app\n\n🔍 NETWORK SCAN\n• Find the devices on your local network and add them with their IP and MAC address in one tap\n\n🔒 PRIVACY AND SECURITY\n• App lock with a 6-digit PIN, fingerprint or face unlock\n• Cloud backup and sync of your devices, SSH keys, schedules and settings, encrypted on your phone before upload\n\n♻️ SAVE ENERGY\nKeep your computers off until you need them: wake them up remotely, then shut them down with SSH when you're done.\n\n💎 PLANS\n• Free: up to 5 devices, Wake on LAN/WAN, WoL widgets and network scan\n• PRO: a one-time purchase for unlimited devices, SSH commands, schedules, device monitor, automation\n• MAX: everything in PRO, plus encrypted cloud backup and sync across your devices\nCompare the plans: https://wolon.app/#plans\n\nℹ️ Wake on LAN is a networking standard that turns on a computer with a network message. It has to be enabled in your computer's BIOS/UEFI and network adapter settings. The step-by-step guides at https://wolon.app/help walk you through it.\n\n🌐 Website, guides and contact: https://wolon.app",
+  "title": "WolOn - Wake on LAN Widgets",
+  "summary": "Wake on LAN: turn on your PC or NAS in one tap, shut it down remotely via SSH",
+  "description": "Wake on LAN (WoL) from your phone - turn on your PC, NAS or media server remotely, at home over Wi-Fi or from anywhere over the Internet. When you're done, shut it down remotely with an SSH command. One tap from the app or straight from a home screen widget.\n\n✨ Trusted by 100,000+ users in 170 countries, and available on Google Play for more than 10 years.\n\n🚀 Wake on LAN (WoL)\n• Send the WoL magic packet over LAN (Wi-Fi) or WAN (Wake on WAN over the Internet, through your router or VPN)\n• Wake devices through a VPN tunnel\n• SecureOn password support\n• Choose how many packets each wake sends, for devices that need a nudge\n• Online status - see whether each device came online after the wake\n\n📱 Home Screen Widgets\n• One-tap WoL widgets with a live online/offline status\n• SSH widgets that run a command in one tap\n\n💻 Remote Shutdown and SSH Commands\n• Shut down, restart or run any command on your Windows, Linux or macOS computer, server or NAS\n• Password or SSH key login; generate RSA, ECDSA 256/384/521 and Ed25519 keys\n• All credentials encrypted on your device\n\n⏰ Schedules and Monitoring\n• Schedule Wake on LAN once, every few minutes, hourly, daily, on chosen weekdays or monthly\n• Device monitor - get an alert when a device goes offline, and wake it up automatically\n\n🤖 Automation\n• Tasker, MacroDroid, Locale and Automate plug-in to wake devices and run SSH commands\n• Wake your PC when you get home, at a set time, on an SMS or call, or from Google Home or Alexa through your automation app\n\n🔍 Network Scan\n• Find the devices on your local network and add them with their IP and MAC address in one tap\n\n🔒 Extra Privacy and Security\n• App lock with a 6-digit PIN, fingerprint or face unlock\n• Cloud backup and sync of your devices, SSH keys, schedules and settings, encrypted on your phone before upload\n\n♻️ Save Energy\nKeep your devices off until you need them: wake them up remotely, then shut them down with SSH when you're done.\n\nℹ️ Wake on LAN is a networking standard that turns on a computer with a network message. It has to be enabled in your computer's BIOS/UEFI and network adapter settings. The step-by-step guides at https://wolon.app/help walk you through it.\n\n🌐 Website, guides and contact: https://wolon.app",
   "developer": "Darkside Dev",
   "developerWebsite": "https://wolon.app",
   "genre": "Tools",
@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 7496,
+  "ratings": 7508,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "4.2.0",
@@ -145,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-12T15:42:28.640Z"
+  "fetchedAt": "2026-12-17T07:38:57.703Z"
 }

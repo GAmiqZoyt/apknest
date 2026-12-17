@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 4579,
+  "ratings": 4600,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.8",
+  "version": "1.1.9",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 19, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "- NEW Nuvio and Stremio integrations\n- NEW Wallpaper plugins and feeds\n- NEW Festive moods for Christmas and more\n- NEW Media keys like Play/Pause as button actions\n- NEW Estonian\n- Improved New clouds and softer weather scenes\n- Improved More natural colours from your wallpaper\n- Fixed the remote not responding after a restart on some TVs\n- Fixed system settings not opening on Fire TV\n- Fixed the screensaver closing on Pause or Next\n- Fixed Apple clips from Aerial Views not playing",
+  "updated": "2026-12-14",
+  "recentChanges": "- NEW Philips Hue and Home Assistant integrations to control your lights\n- Improved All designs show widgets, media rows and status icons\n- Fixed Nuvio Continue watching missing your own shows\n- Fixed the same show appearing several times in Continue watching\n- Fixed uninstalled apps staying in Continue watching\n- Fixed the screensaver not starting over radio apps\n- Fixed the widget area sticking to the next row\n- Fixed volume hold stepping back once at full or zero volume",
   "playUrl": "https://play.google.com/store/apps/details?id=com.klevico.monet&hl=en&gl=us",
   "privacyPolicy": "https://www.monetlauncher.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.1.9",
+      "date": "2026-12-14",
+      "changes": "- NEW Philips Hue and Home Assistant integrations to control your lights\n- Improved All designs show widgets, media rows and status icons\n- Fixed Nuvio Continue watching missing your own shows\n- Fixed the same show appearing several times in Continue watching\n- Fixed uninstalled apps staying in Continue watching\n- Fixed the screensaver not starting over radio apps\n- Fixed the widget area sticking to the next row\n- Fixed volume hold stepping back once at full or zero volume"
+    },
     {
       "version": "1.1.8",
       "date": "2026-12-08",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:27:41.773Z"
+  "fetchedAt": "2026-12-17T07:22:29.019Z"
 }

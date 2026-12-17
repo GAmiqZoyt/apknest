@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 1168825,
+  "ratings": 1169679,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "9.21.0",
+  "version": "9.22.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 17, 2017",
-  "updated": "2026-12-06",
+  "updated": "2026-12-15",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ftband.mono&hl=en&gl=us",
   "privacyPolicy": "https://monobank.ua/doc/umovy.html",
   "versionHistory": [
+    {
+      "version": "9.22.1",
+      "date": "2026-12-15",
+      "changes": ""
+    },
     {
       "version": "9.21.0",
       "date": "2026-12-06",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-17T07:27:24.743Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "monobank – Modern Digital Bank APK | Free Download",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:53:16.360Z"
+  "fetchedAt": "2026-12-17T07:27:24.423Z"
 }

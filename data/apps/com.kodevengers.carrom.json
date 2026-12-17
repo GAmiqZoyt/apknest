@@ -1,11 +1,11 @@
 {
   "appId": "com.kodevengers.carrom",
   "slug": "carrom-studio",
-  "title": "Carrom Studio",
-  "summary": "Realistic carrom with true-to-life physics. Play offline vs AI or a friend.",
-  "description": "Carrom Studio brings the classic wooden carrom board to your phone, with physics tuned to feel like the real thing. Line up the striker, pull back, and flick. Every coin slides, spins and rebounds just as it would on a real board.\n\nTHREE WAYS TO PLAY\n• Carrom: the classic game. Pocket your nine coins and cover the red queen.\n• Disc Pool: no queen, just pure skill. First to pocket all nine of your pucks wins.\n• Freestyle: every piece scores. Red is worth 50, white 20 and black 10. First to 160 wins.\n\nPLAY YOUR WAY\n• Versus AI: take on a computer opponent with three difficulty levels. Easy is relaxed, while Hard plays precise bank shots and queen strategy.\n• 2 players: pass and play with a friend on one device.\n• Practice: perfect your aim alone, with an optional aiming guide.\n• Match length: play a single board, or a full match first to 15 or 25 points.\n\nREAL BOARD FEEL\n• Physics engine tuned against real carrom play: friction, rebounds and multi-coin collisions behave naturally.\n• Precise pull-back aiming with a power indicator. Drag back to the striker to cancel a shot.\n• Natural sound effects from real wooden recordings: coin clacks, rail hits, the striker sliding on the baseline and the drop into the pocket.\n• Detailed wooden board with realistic coins and striker.\n• Subtle motion trails, pocket effects and haptic feedback.\n\nA PROPER MATCH EXPERIENCE\n• Shot clock for every turn, with a ticking countdown in the final seconds.\n• Scoreboard showing each player's pocketed coins, turn banner and live timer.\n• Personalise your player name.\n• Track your wins, losses and practice stats.\n\nPLAY ANYWHERE, NO STRINGS ATTACHED\n• Works fully offline, with no internet connection needed.\n• No ads, no tracking and no account required.\n\nWhether you grew up playing carrom with family or you're discovering it for the first time, Carrom Studio brings the real board feel to your phone. Download now and take your first shot.",
+  "title": "Carrom Board Offline: 2 Player",
+  "summary": "Carrom board game offline: play vs AI or 2 player. Disc pool, freestyle. No ads!",
+  "description": "Play the classic carrom board game offline, the way it feels on a real wooden board. Carrom Studio is a carrom board game with real physics: play vs AI, play 2 player on one phone, or practise alone. No internet, no ads, no account.\n\nTHREE CARROM GAMES IN ONE\n• Carrom: the classic Indian carrom board game. Pocket your nine coins and cover the red queen.\n• Disc Pool: no queen, just skill. First to pocket all nine pucks wins.\n• Freestyle: every coin scores. Red 50, white 20, black 10. First to 160 wins.\n\nPLAY OFFLINE YOUR WAY\n• Carrom vs computer: three AI levels, from a relaxed Easy to a Hard AI that plays bank shots and queen strategy.\n• 2 player carrom: pass and play with a friend or family on one device.\n• Practice: train your aim alone, with an optional aiming guide.\n• 60 carrom puzzles plus a daily puzzle, and a career ladder of AI opponents.\n• Learn in seconds: a hands-on tutorial teaches the striker, aim and power.\n\nREAL CARROM BOARD FEEL\n• Physics tuned against real carrom: friction, rebounds and multi-coin collisions.\n• Precise pull-back aiming with a power indicator.\n• Sounds recorded from real wooden boards: coin clacks, rail hits, the pocket drop.\n• Detailed wooden carrom board, realistic coins and striker, with haptic feedback.\n\nA PROPER MATCH\n• Shot clock with a countdown, scoreboard and live timer.\n• Single board or full match to 15 or 25 points.\n• Track your wins, streaks and stats. Your progress is saved on your phone.\n\nNO WIFI NEEDED\n• Works fully offline, anywhere: on a train, on a flight or at home.\n• No ads, no tracking, no account.\n\nWhether you grew up playing carrom board with family in India, Pakistan or Bangladesh, or you're new to the game, Carrom Studio brings the real board to your phone. Download and take your first shot.",
   "developer": "Imran Munawar",
-  "developerWebsite": "",
+  "developerWebsite": "https://kodevengers.com",
   "genre": "Board",
   "genreId": "GAME_BOARD",
   "categories": [
@@ -26,24 +26,42 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.0.0",
+  "version": "1.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 24, 2026",
-  "updated": "2026-11-25",
-  "recentChanges": "",
+  "updated": "2026-12-07",
+  "recentChanges": "• Fixed: your progress, stats and settings now save properly\n• Easy AI is gentler for new players\n• Shot clock now warns you before time runs out\n• Freestyle scores fit better on screen",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kodevengers.carrom&hl=en&gl=us",
   "privacyPolicy": "https://soomro09.github.io/carrom-studio-privacy/",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-07",
+      "changes": "• Fixed: your progress, stats and settings now save properly\n• Easy AI is gentler for new players\n• Shot clock now warns you before time runs out\n• Freestyle scores fit better on screen"
+    },
     {
       "version": "1.0.0",
       "date": "2026-11-25",
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.kodevengers.ludo",
+    "com.kodevengers.thulla",
+    "com.kodevengers.bloomgrid",
+    "com.kodevengers.twirlout",
+    "com.kodevengers.jigsaw_puzzle_vibes",
+    "com.kodevengers.splittab",
+    "com.kodevengers.fasttrack",
+    "com.kodevengers.pdftool",
+    "com.kodevenger.english_novel",
+    "com.kodvenger.habitly",
+    "com.kodevenger.recorder",
+    "com.kodevenger.file_remover"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -135,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:42:52.092Z"
+  "fetchedAt": "2026-12-17T07:36:58.775Z"
 }

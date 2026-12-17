@@ -9,7 +9,8 @@
   "genre": "Communication",
   "genreId": "COMMUNICATION",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/-Bm0-kPKh4ehWGmA8lndXL-JeYCVOcG2-vxaekD0yyz7gR3f9GxQU4psTQFnM8MgR0g2KfFF1c5k0ysI7B-2Aw",
   "headerImage": "https://play-lh.googleusercontent.com/8fVk3RNdbRXhQ82Q9jCLXtbOKVTRQFWk6vF2mmbm7BwBC9kOSvmtDrHvtfidYPW3RTliADVccSWi1NL-i2EU3Q",
@@ -25,20 +26,25 @@
   ],
   "video": "https://www.youtube.com/embed/XZzaZE_ameI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 5561918,
+  "ratings": 5564067,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "104.4.5262.91890",
+  "version": "105.0.5290.91908",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 8, 2010",
-  "updated": "2026-12-10",
-  "recentChanges": "Thanks for choosing Opera! This version introduces a visual refresh of the product, rolling out in stages to ensure the design works well before reaching everyone. If you’re seeing the new look, we’d love to hear your thoughts!\n\nMore changes/additions:\n- Chromium 156\n- Appearance settings: New font setting allowing custom system fonts\n- Live score improvements\n- Latest Chromium security updates (2026-12-10)",
+  "updated": "2026-12-11",
+  "recentChanges": "Thanks for choosing Opera! This version introduces pinning support in the tab gallery. Long-press a tab or group and select &quot;Pin&quot; to keep it at the top, and use the new jump button to get back to your pinned tabs from anywhere in the gallery.\n\nMore changes/additions:\n- Chromium 158",
   "playUrl": "https://play.google.com/store/apps/details?id=com.opera.browser&hl=en&gl=us",
   "privacyPolicy": "https://www.opera.com/privacy",
   "versionHistory": [
+    {
+      "version": "105.0.5290.91908",
+      "date": "2026-12-11",
+      "changes": "Thanks for choosing Opera! This version introduces pinning support in the tab gallery. Long-press a tab or group and select &quot;Pin&quot; to keep it at the top, and use the new jump button to get back to your pinned tabs from anywhere in the gallery.\n\nMore changes/additions:\n- Chromium 158"
+    },
     {
       "version": "104.4.5262.91890",
       "date": "2026-12-10",
@@ -147,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:46:30.306Z"
+  "fetchedAt": "2026-12-17T07:37:29.523Z"
 }

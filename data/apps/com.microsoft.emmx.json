@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1657650,
+  "ratings": 1660543,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "158.0.4370.61",
+  "version": "159.0.4402.56",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 29, 2017",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "recentChanges": "Welcome to Microsoft Edge! Here’s what’s new in this release:\n• Fixed some bugs and improved stability and performance.\nUpgrade now to enjoy a smarter, faster, and more productive Microsoft Edge.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.microsoft.emmx&hl=en&gl=us",
   "privacyPolicy": "https://go.microsoft.com/fwlink/?LinkId=521839",
   "versionHistory": [
+    {
+      "version": "159.0.4402.56",
+      "date": "2026-12-14",
+      "changes": "Welcome to Microsoft Edge! Here’s what’s new in this release:\n• Fixed some bugs and improved stability and performance.\nUpgrade now to enjoy a smarter, faster, and more productive Microsoft Edge."
+    },
     {
       "version": "158.0.4370.61",
       "date": "2026-12-07",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/microsoft-edge-preview/com.microsoft.emmx",
+    "checkedAt": "2026-12-17T07:31:13.296Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Microsoft Edge APK for Android - Free Download",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:46:41.966Z"
+  "fetchedAt": "2026-12-17T07:31:12.587Z"
 }

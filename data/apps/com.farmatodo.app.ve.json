@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 265735,
+  "ratings": 267107,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "6.5.64",
+  "version": "6.5.69",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 25, 2025",
-  "updated": "2026-12-08",
-  "recentChanges": "",
+  "updated": "2026-12-15",
+  "recentChanges": "Ajustes y mejoras generales",
   "playUrl": "https://play.google.com/store/apps/details?id=com.farmatodo.app.ve&hl=en&gl=us",
   "privacyPolicy": "https://www.farmatodo.com.ve/legal/politicas-de-privacidad",
   "versionHistory": [
+    {
+      "version": "6.5.69",
+      "date": "2026-12-15",
+      "changes": "Ajustes y mejoras generales"
+    },
     {
       "version": "6.5.64",
       "date": "2026-12-08",
@@ -47,7 +52,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/farmatodo/com.farmatodo.app.ve",
+    "checkedAt": "2026-12-17T07:29:07.951Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Farmatodo Venezuela APK Download for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:07.400Z"
+  "fetchedAt": "2026-12-17T07:29:07.350Z"
 }

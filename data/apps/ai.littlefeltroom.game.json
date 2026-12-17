@@ -23,20 +23,25 @@
   ],
   "video": "https://www.youtube.com/embed/5BCqYDquxzs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 2407,
+  "ratings": 2756,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.48",
+  "version": "1.0.49",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 3, 2026",
   "updated": "2026-12-16",
-  "recentChanges": "Improved how the shop loads prices from Google Play and refreshes after reconnecting.\nPolished room visuals and reward animations.",
+  "recentChanges": "Thank you for your support!\nThis version brings bug fixes and performance optimizations\nto make your daily use more stable and comfortable.",
   "playUrl": "https://play.google.com/store/apps/details?id=ai.littlefeltroom.game&hl=en&gl=us",
   "privacyPolicy": "https://littlefeltroom.vergame.com.ai/site/littlefeltroom/html/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.49",
+      "date": "2026-12-16",
+      "changes": "Thank you for your support!\nThis version brings bug fixes and performance optimizations\nto make your daily use more stable and comfortable."
+    },
     {
       "version": "1.0.48",
       "date": "2026-12-16",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:35:28.497Z"
+  "fetchedAt": "2026-12-17T07:33:33.938Z"
 }

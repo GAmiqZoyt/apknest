@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/5Od0aOse1wc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 13458697,
+  "ratings": 13465045,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "5.4.0",
+  "version": "5.5.0",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.einnovation.temu&hl=en&gl=us",
   "privacyPolicy": "https://www.temu.com/privacy-and-cookie-policy.html",
   "versionHistory": [
+    {
+      "version": "5.5.0",
+      "date": "2026-12-15",
+      "changes": ""
+    },
     {
       "version": "5.4.0",
       "date": "2026-12-15",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:24:57.541Z"
+  "fetchedAt": "2026-12-17T07:19:41.667Z"
 }

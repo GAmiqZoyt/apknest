@@ -32,7 +32,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-09",
+  "updated": "2026-12-17",
   "recentChanges": "Bổ sung tính năng smartOTP sử dụng cho liên kết Khách hàng và Dịch vụ điện.\nBổ sung bảo mật với các điện thoại không an toàn.\nHiệu chỉnh và cải thiện hiệu năng.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.evn.cskh.vn&hl=en&gl=us",
   "privacyPolicy": "https://www.evn.com.vn/vi-vn/app-cskh-chinh-sach-bao-ve-du-lieu-ca-nhan-kh",
@@ -44,7 +44,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/evn-cskh/com.evn.cskh.vn",
+    "checkedAt": "2026-12-17T07:29:31.373Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "EVN CSKH APK - Official Vietnam Electricity App",
@@ -141,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:25.167Z"
+  "fetchedAt": "2026-12-17T07:29:31.086Z"
 }

@@ -9,7 +9,8 @@
   "genre": "Communication",
   "genreId": "COMMUNICATION",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/jQAmlGUkuJGc4TjZs2OEUeB5Gy3dCpKCWqfgVmab5NvM_43oed2qhVhrlEajccjJV6VkDFCEXws_6t6StKKLTY4",
   "headerImage": "https://play-lh.googleusercontent.com/hEYE6vDV-tU_SaQLspaRilSA1fwoQ_yMOrSgN2zd_JcLNdUXk5ZmsD3o4WT-KDG_I9UiJmKyALRg3mSKqHh9",
@@ -25,20 +26,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 6629815,
+  "ratings": 6632215,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "162.0",
+  "version": "162.0.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 21, 2010",
-  "updated": "2026-12-04",
+  "updated": "2026-12-14",
   "recentChanges": "-Firefox now includes stronger protection against fingerprinting in Standard Enhanced Tracking Protection.\n-Fixed an issue where Firefox was not switching between light and dark theme to match the device if the setting changed while Firefox was still open.\n-Fixed long-pressing an image inside a link not showing the image&#39;s description.\n-Links can now be saved straight into a tab group without opening them first. Long-press any link, choose Open in tab group, and pick a group or create a new one.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=en&gl=us",
   "privacyPolicy": "https://www.mozilla.org/privacy/firefox/",
   "versionHistory": [
+    {
+      "version": "162.0.1",
+      "date": "2026-12-14",
+      "changes": "-Firefox now includes stronger protection against fingerprinting in Standard Enhanced Tracking Protection.\n-Fixed an issue where Firefox was not switching between light and dark theme to match the device if the setting changed while Firefox was still open.\n-Fixed long-pressing an image inside a link not showing the image&#39;s description.\n-Links can now be saved straight into a tab group without opening them first. Long-press any link, choose Open in tab group, and pick a group or create a new one."
+    },
     {
       "version": "162.0",
       "date": "2026-12-04",
@@ -150,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:49:33.061Z"
+  "fetchedAt": "2026-12-17T07:37:28.811Z"
 }

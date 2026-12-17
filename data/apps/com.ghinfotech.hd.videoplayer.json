@@ -28,24 +28,35 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.4",
+  "version": "1.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 16, 2026",
-  "updated": "2026-11-22",
-  "recentChanges": "• Smaller, smoother app — faster to download and start\n• Videos without previews now show a film icon and file type (MKV, AVI, etc.)\n• Fixed a crash when leaving the player with a very large video library\n• Improved visibility of the OK button in the Cast device picker\n• Better full-screen playback on phones with a notch\n• Video trimming supports more audio formats (AC3, DTS)\n• General stability improvements",
+  "updated": "2026-12-17",
+  "recentChanges": "1.7",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ghinfotech.hd.videoplayer&hl=en&gl=us",
   "privacyPolicy": "https://ghtodolist.web.app/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.7",
+      "date": "2026-12-17",
+      "changes": "1.7"
+    },
     {
       "version": "1.4",
       "date": "2026-11-22",
       "changes": "• Smaller, smoother app — faster to download and start\n• Videos without previews now show a film icon and file type (MKV, AVI, etc.)\n• Fixed a crash when leaving the player with a very large video library\n• Improved visibility of the OK button in the Cast device picker\n• Better full-screen playback on phones with a notch\n• Video trimming supports more audio formats (AC3, DTS)\n• General stability improvements"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.ghinfotech.hd.videoplayer",
+    "com.ghinfotech.status.video.image.downloader",
+    "com.ghinfotech.financialcalculator",
+    "com.ghinfotech.downloader",
+    "com.dailyplanner.todolistapp"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-09T07:29:55.035Z"
@@ -146,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:02:57.603Z"
+  "fetchedAt": "2026-12-17T07:37:36.107Z"
 }

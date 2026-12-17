@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 130417,
+  "ratings": 130669,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.8.5",
+  "version": "1.8.6",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 27, 2020",
-  "updated": "2026-11-19",
-  "recentChanges": "• Telegram v13.2.2 ga yangilandi",
+  "updated": "2026-12-13",
+  "recentChanges": "• Telegram v13.4.6 ga yangilandi",
   "playUrl": "https://play.google.com/store/apps/details?id=org.aka.messenger&hl=en&gl=us",
   "privacyPolicy": "https://akamessenger.org/privacy.html?",
   "versionHistory": [
+    {
+      "version": "1.8.6",
+      "date": "2026-12-13",
+      "changes": "• Telegram v13.4.6 ga yangilandi"
+    },
     {
       "version": "1.8.5",
       "date": "2026-11-19",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/aka/org.aka.messenger",
+    "checkedAt": "2026-12-17T07:28:26.220Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download aka APK for Android - Free Messaging App",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:53:45.651Z"
+  "fetchedAt": "2026-12-17T07:28:25.878Z"
 }

@@ -1,0 +1,156 @@
+{
+  "appId": "uy.bondi.app",
+  "slug": "ahivoy-buses-in-uruguay",
+  "title": "AhiVoy: Buses in Uruguay",
+  "summary": "Live buses, timetables and STM card balance. Montevideo, Canelones, Maldonado.",
+  "description": "AhiVoy is an independent app and does not represent any government entity. It is not the official app of the STM or the Intendencia de Montevideo, and it is not affiliated with the Intendencia de Montevideo, the Intendencia de Canelones, the MTOP or the bus companies.\n\nAhiVoy shows you where your bus is and when it will reach your stop. It covers STM city and suburban buses in Montevideo, Ciudad de la Costa, Las Piedras and the rest of the metropolitan area, plus the Maldonado, Punta del Este, San Carlos and Paysandú lines.\n\n🚌 Live buses\nTap a stop to see where the buses on each line are, with GPS positions that refresh every few seconds. You also see them when you plan a trip or look up a line's route.\n\n📍 Get anywhere by bus\nTell us where you're going and we'll show you how to get there by bus, with transfers, journey time and fare. During the trip we'll tell you when to get off.\n\n🕐 Timetables and stops\nCheck the bus timetable at every stop, which lines call there and where they're heading. Find the nearest stop in one tap.\n\n💳 STM card: balance and top-up\nAdd your STM card to check your balance, top it up from the app and see your fare for your card type. Balances and top-ups are handled by the Intendencia de Montevideo.\n\n🏙️ Every line\nCity lines run by CUTCSA, COETC, UCOT and COME, suburban lines across the metropolitan area such as COPSA, in Maldonado the CODESA and Maldonado Turismo lines, and in Paysandú the COPAY lines.\n\n🔌 Works offline\nTimetables and routes are saved on your phone, so most features keep working without an internet connection.\n\n🌙 Light and dark mode\n\n📣 No annoying ads\nAhiVoy is free and never interrupts you with annoying ads while you look for your bus. A subscription removes all ads and adds leave-now alerts and widgets for your favourite stops.\n\nAhiVoy does not represent any government entity and is not affiliated with these sources.\nOfficial sources of the information\nSTM timetables by stop (Intendencia de Montevideo):\nhttps://catalogodatos.gub.uy/dataset/horarios-de-omnibus-urbanos-por-parada-stm\nSTM stops and routes (Intendencia de Montevideo):\nhttps://catalogodatos.gub.uy/dataset/transporte-colectivo-paradas-puntos-de-control-y-recorridos-de-omnibus\nLive STM bus locations (Intendencia de Montevideo):\nhttps://api.montevideo.gub.uy/\nSTM fares (Intendencia de Montevideo):\nhttps://montevideo.gub.uy/tipo/area-tematica/sistema-de-transporte-metropolitano/tarifas-del-transporte-colectivo-urbano\nSTM card balance and top-up (Intendencia de Montevideo):\nhttps://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm\nSuburban bus routes (MTOP):\nhttps://catalogodatos.gub.uy/dataset/ministerio-de-transporte-y-obras-publicas-recorridos-omnibus-suburbanos\nSuburban and intercity bus timetables (MTOP):\nhttps://catalogodatos.gub.uy/dataset/ministerio-de-transporte-y-obras-publicas-horarios-de-omnibus-en-lineas-interdepartamentales\nMetropolitan line fares (MTOP):\nhttps://www.gub.uy/ministerio-transporte-obras-publicas/sites/ministerio-transporte-obras-publicas/files/2025-12/2653.pdf\nCanelones departmental line fares (Intendencia de Canelones):\nhttps://www.imcanelones.gub.uy/noticias/tarifas-actualizadas-boletos-las-lineas-departamentales\nAhiVoy does not represent any government entity and is not affiliated with these sources.\n\nThe Maldonado and Paysandú lines use data from their operators: CODESA, Maldonado Turismo, Micro Ltda, Guscapar and COPAY.",
+  "developer": "Impedance",
+  "developerWebsite": "https://ahivoy.uy",
+  "genre": "Maps & Navigation",
+  "genreId": "MAPS_AND_NAVIGATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Qsw3w90oWdNlvkHXu4q_ldBQTOsyn8tUy269T25I08-QABjMJ4gXZ6SNLQ8IRGa3pZBtBj2L0-YCJkQmrLdjKg",
+  "headerImage": "https://play-lh.googleusercontent.com/uYCNZ7siAbeZpgecl4RaHAu3iwGzBL9_lrHCG2TLot0gDG6ogMdi6S28C-Fc-t2plFUUYhpCMXXqIUVEErb3",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/HfZZBpL_0SC2YipbouLjDBLuYL0jExGAAnm4FfvKLlarM3XdN99mu39NJyAgtUqy_YiYh3bxoe-GGzzq8IBQ",
+    "https://play-lh.googleusercontent.com/s_V-yrsDLGm9AuByt1fehRONBdumUalMEYAc_RGbHSX5b80QyBGMitDq6P_UHuQEBZq3Q1BUnR7YsprED8c_",
+    "https://play-lh.googleusercontent.com/Hg1FwxYOjmxug1D_oVidTjvgl7Y_mfrOOOeC_zdCQQJGO60H4OS6kaKp5IaqogMr_GGmyPTAF1U_k1CVengJ",
+    "https://play-lh.googleusercontent.com/3SJX-KrRE4ILif2pyc1rLC_UlXupwjmdj7fWXgW_Clyd0VpopAAzAVE9ZkW_R-t9C84SILAx2k_4leZ52kow",
+    "https://play-lh.googleusercontent.com/nBYX9Ip1g9oAmCy8RxrpxX7aKHSJ2Iv1MVEvmNiLdtCqkeAE9hgXn8_ln50BJuG7qjSjttebdvkH6gQIVgXWZA",
+    "https://play-lh.googleusercontent.com/eK0zVpfc643QNDKpmPKknD--roLhyLgOvmUuBAfC3u_gHTulptgG-q3FNcwEvhouP8Fq2kdXxxZWuOSA9TmE"
+  ],
+  "video": "",
+  "score": 4.9,
+  "ratings": 765,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "70.21",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jun 23, 2026",
+  "updated": "2026-12-10",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=uy.bondi.app&hl=en&gl=us",
+  "privacyPolicy": "https://ahivoy.uy/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "70.21",
+      "date": "2026-12-10",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ahivoy/uy.bondi.app",
+    "checkedAt": "2026-12-17T07:27:47.273Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "AhiVoy: Buses in Uruguay APK for Android",
+    "metaDescription": "Download AhiVoy: Buses in Uruguay APK to track live buses, check timetables, and manage your STM card. Free navigation app for Android.",
+    "intro": [
+      "AhiVoy: Buses in Uruguay is a helpful navigation application created by Impedance for people who rely on public transportation. Designed for commuters in areas like Montevideo, Canelones, Maldonado, and Paysandú, it helps users easily find transit options, view live bus locations, and check schedules for their daily travel.",
+      "This independent tool stands out by offering helpful features like offline functionality for saved timetables and routes, journey planning with fare details, and STM card balance checking and top-ups. It gives you a clear way to see bus stops near you and track vehicles with GPS updates."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Bus Tracking",
+        "text": "Tap a bus stop to watch vehicle positions on various lines with GPS updates that refresh every few seconds."
+      },
+      {
+        "title": "Journey Planning",
+        "text": "Enter your destination to see route instructions, necessary transfers, expected travel time, fare information, and alerts for when to get off."
+      },
+      {
+        "title": "Timetables and Stops",
+        "text": "Find nearby stops instantly and view scheduled times, destinations, and passing lines for each location."
+      },
+      {
+        "title": "STM Card Management",
+        "text": "Add your STM card to check your current balance, complete top-ups directly, and view applicable fares."
+      },
+      {
+        "title": "Works Offline",
+        "text": "Routes and timetables are saved right on your mobile device, allowing most features to function even without an internet connection."
+      },
+      {
+        "title": "Display Customization",
+        "text": "Choose between convenient light and dark viewing modes depending on your preference and lighting conditions."
+      }
+    ],
+    "benefits": [
+      "Track your bus in real time using frequent GPS location updates.",
+      "Easily check your STM card balance and add funds on the go.",
+      "Save timetables and routes to view them without an internet connection.",
+      "Plan complete trips with instructions on transfers, fares, and journey times.",
+      "Switch between light and dark visual modes for comfortable reading."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Check when your bus will reach your regular stop so you do not have to wait outside for too long."
+      },
+      {
+        "title": "Navigating New Areas",
+        "text": "Plan a route to an unfamiliar destination in Montevideo or Maldonado, complete with transfer instructions and stop notifications."
+      },
+      {
+        "title": "Managing Transit Credit",
+        "text": "Quickly check your STM card balance and top it up before heading out to catch your ride."
+      }
+    ],
+    "pros": [
+      "Provides live GPS locations for city and suburban buses",
+      "Includes offline access to saved routes and timetables",
+      "Allows users to check STM card balance and top up",
+      "Offers clear journey planning with fare and transfer details"
+    ],
+    "cons": [
+      "Contains ads in the free version",
+      "Offers in-app purchases for additional features",
+      "Not an official government or municipal application"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is AhiVoy: Buses in Uruguay free to download and use?",
+        "a": "Yes, the app is free to use and includes basic transit features without disruptive interruptions while searching for buses."
+      },
+      {
+        "q": "Is it safe to install the AhiVoy APK?",
+        "a": "Yes, downloading the original, unmodified APK file is safe for your Android device."
+      },
+      {
+        "q": "Does the app require an internet connection to work?",
+        "a": "While live bus tracking requires internet access, timetables and routes are saved locally so most features work offline."
+      },
+      {
+        "q": "What regions are covered by the app?",
+        "a": "It covers Montevideo, Ciudad de la Costa, Las Piedras, Canelones, Maldonado, Punta del Este, San Carlos, and Paysandú."
+      },
+      {
+        "q": "Can I check my STM card balance inside the app?",
+        "a": "Yes, you can add your STM card to check your balance and complete top-ups."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Is this an official government app?",
+        "a": "No, AhiVoy is an independent application and is not affiliated with the STM, Intendencia de Montevideo, Intendencia de Canelones, or MTOP."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "70.21",
+    "writtenAt": "2026-12-17T07:53:10.017Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-17",
+  "fetchedAt": "2026-12-17T07:27:46.642Z"
+}

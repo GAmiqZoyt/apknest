@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 2740,
+  "ratings": 2797,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.28",
+  "version": "1.0.29",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 9, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC56.crafty.blox.world&hl=en&gl=us",
   "privacyPolicy": "https://tappygame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "1.0.29",
+      "date": "2026-12-15",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "1.0.28",
       "date": "2026-12-09",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-12T15:44:54.027Z"
+  "fetchedAt": "2026-12-17T07:39:02.818Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/2vkCPWzG9bc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 2.8,
-  "ratings": 146599,
+  "ratings": 146670,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.6.406",
+  "version": "1.6.407",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 10, 2016",
-  "updated": "2026-10-25",
+  "updated": "2026-12-15",
   "recentChanges": "We are constantly working towards improving our app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.KuraimiBank&hl=en&gl=us",
   "privacyPolicy": "https://kuraimibank.com/en/pages/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.6.407",
+      "date": "2026-12-15",
+      "changes": "We are constantly working towards improving our app."
+    },
     {
       "version": "1.6.406",
       "date": "2026-10-25",
@@ -49,7 +54,10 @@
     "com.remotecobapp",
     "wallet.mfloos.com.mflooswallet"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-17T07:30:23.995Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Kuraimi Jawal APK: Official Banking App for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:48.282Z"
+  "fetchedAt": "2026-12-17T07:30:23.693Z"
 }

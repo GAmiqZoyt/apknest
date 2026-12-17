@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/c3325TS41RGxPrceokAkfaOO69ZsiZOA5cISdr5LMKTn3KVfK5h8aLdRne7BPmc4t7MjwfJ8JGi7zE9XH_EfzQ"
   ],
   "video": "",
-  "score": 4.8,
-  "ratings": 2399,
+  "score": 4.9,
+  "ratings": 2478,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 27, 2026",
-  "updated": "2026-12-07",
-  "recentChanges": "- Fix Bugs btn click",
+  "updated": "2026-12-14",
+  "recentChanges": "- Fix some bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.car.crash.simulation.game.destruction&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/universe-game-labs/policy",
   "versionHistory": [
+    {
+      "version": "1.0.9",
+      "date": "2026-12-14",
+      "changes": "- Fix some bugs"
+    },
     {
       "version": "1.0.8",
       "date": "2026-12-07",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:40:55.340Z"
+  "fetchedAt": "2026-12-17T07:38:56.233Z"
 }

@@ -22,8 +22,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
+  "installs": "5,000+",
+  "minInstalls": 5000,
   "version": "1.9.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -46,7 +46,20 @@
       "changes": "Optimisation"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.appsci.tenwords",
+    "com.hellotalk.aigrammar",
+    "com.atistudios.mondly.bg",
+    "com.funeasylearn.phrasebook.german",
+    "com.funeasylearn.phrasebook.english",
+    "org.letmespeak",
+    "com.strukturedkaos.languatalkapp",
+    "com.atistudios.italk.tr",
+    "com.cambly.cambly.kids",
+    "com.atistudios.ispeak.en",
+    "tv.englishclub.b2c",
+    "com.gymglish.ggmobile"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -144,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-11T16:47:21.252Z"
+  "fetchedAt": "2026-12-17T07:38:52.531Z"
 }

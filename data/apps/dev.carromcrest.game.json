@@ -4,7 +4,7 @@
   "title": "Carrom Crest",
   "summary": "Real carrom physics, epic story across 21 lands, and online play with friends.",
   "description": "Line up your striker, feel the board, and take the shot. Carrom Crest brings the classic carrom board to your phone with real physics, beautiful 3D tables and an epic story to play through, alone, against the computer, or with friends anywhere in the world.\n\n★ PLAY WITH FRIENDS, ONLINE OR ON WI-FI\n• Online rooms: share a 6-digit code and play with friends anywhere with internet.\n• Wi-Fi rooms: on the same Wi-Fi or hotspot, a 5-digit code works with no internet at all.\n• 2, 3 or 4 players. Play one on one, team up two against two, or go three-way for points.\n• Watch your friend's striker and aim move live as they play.\n• Pass and play on one phone with 2 or 4 players, or team up with a computer partner.\n\n★ REAL CARROM, REAL PHYSICS\n• Every coin slides, collides and rebounds naturally. No canned animations.\n• Precise slingshot aiming with a power meter, vibration feedback and an optional compass guide.\n• Cut shots, rebounds off the cushion and clean pockets all feel the way they should.\n• Glossy 3D tables with real-wood boards, or switch to a crisp classic 2D view.\n\n★ AN EPIC STORY: THE SHATTERED CREST\n• The Great Crest kept the peace over the First Board, until it was broken.\n• Travel across 21 lands, each with its own painted world and original music.\n• Face the Keeper who guards each shard at the table, and win the shards back one by one.\n• Every victory brings colour back to a land lost to the Stillness.\n\n★ CHALLENGE THE COMPUTER\n• Easy, Medium and Hard opponents that plan real shots, including bank shots.\n• The computer calls the queen in Pro Rules.\n\n★ MODES FOR EVERY PLAYER\n• Carrom: the classic game of whites, blacks and the queen.\n• Freestyle: every coin scores, so pocket anything for points.\n• Disc Pool: no queen. Clear all your colour before your opponent does.\n• Pro Rules: open colours, cushion-shot openings and strict queen rules for experts.\n• Quick, Short and Classic match lengths.\n• Practice freely, solve trick-shot challenges and take on a new daily challenge.\n\n★ LEARN IN MINUTES, MASTER FOR YEARS\n• A short tutorial and a clear in-game rules guide.\n• Queen and cover, fouls, penalties and board scoring are all explained simply.\n\n★ MAKE THE TABLE YOURS\n• Build your own player card with a sigil, banner and title.\n• Earn eight titles, from Wanderer to Crestbearer, each harder than the last.\n• Win coins and Crest Cash, earn XP and level up.\n• One Rewards page for your login week, champion chest, daily gifts and missions.\n• Daily bonus, lucky spin and free gifts.\n• Watch & earn: optional short ads for bonus coins, Crest Cash, an extra spin or an early gift.\n• Unlock new boards, frames, coin sets and strikers.\n\n★ NO SIGN-UP NEEDED\n• Start playing straight away. Your progress is saved on your device.\n• Play offline anytime. Online rooms need an internet connection; Wi-Fi rooms don't.\n\nCarrom Crest is free to play and contains ads: optional videos for bonus coins, Crest Cash and other rewards, and a short ad after each match. Matches against the computer can be played for in-game coins. Coins and Crest Cash are earned in the game and have no real-money value.\n\nGrab your striker. The board is waiting.",
-  "developer": "suhaanrbr",
+  "developer": "Suwexa Gaming",
   "developerWebsite": "https://suhaanrbr.github.io",
   "genre": "Board",
   "genreId": "GAME_BOARD",
@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100+",
   "minInstalls": 100,
-  "version": "2.0.4",
+  "version": "2.0.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
-  "offersIAP": false,
+  "offersIAP": true,
   "released": "Nov 22, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "• Brand-new Rewards page: login week, champion chest, daily gifts and missions in one place\n• Watch &amp; earn: optional short ads for coins, Crest Cash, an extra spin or an early gift\n• Fairer bets: top bets now grow with your opponent&#39;s difficulty\n• Two lands rebuilt: Ysmeera and Solmira\n• New app icon and opening card\n• Cleaner menus, a smaller download and fixes",
+  "updated": "2026-12-16",
+  "recentChanges": "• Crest Duel: pick a land, stake your coins and climb in Crest points\n• Friends&#39; Table: 2 to 4 phones at one online table, with rematches\n• Friend list: see who is playing and invite them in one tap\n• Optional Google sign-in keeps your progress safe if you change phones\n• New look for Home, World Tour, Collection, Store and Rewards\n• A fresh win card and a new way into each match\n• Optional reminders, off until you want them\n• 3D tables rebuilt to run smoother, and fixes\n•  New Profile look.",
   "playUrl": "https://play.google.com/store/apps/details?id=dev.carromcrest.game&hl=en&gl=us",
   "privacyPolicy": "https://suhaanrbr.github.io/carrom-crest-privacy",
   "versionHistory": [
+    {
+      "version": "2.0.6",
+      "date": "2026-12-16",
+      "changes": "• Crest Duel: pick a land, stake your coins and climb in Crest points\n• Friends&#39; Table: 2 to 4 phones at one online table, with rematches\n• Friend list: see who is playing and invite them in one tap\n• Optional Google sign-in keeps your progress safe if you change phones\n• New look for Home, World Tour, Collection, Store and Rewards\n• A fresh win card and a new way into each match\n• Optional reminders, off until you want them\n• 3D tables rebuilt to run smoother, and fixes\n•  New Profile look."
+    },
     {
       "version": "2.0.4",
       "date": "2026-12-09",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:43:00.212Z"
+  "fetchedAt": "2026-12-17T07:37:06.924Z"
 }

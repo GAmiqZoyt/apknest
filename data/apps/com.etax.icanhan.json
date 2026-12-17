@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/6QzX0jLzIsmpjGda-vC_7VMVaEVeQQxHRC3dVgmw4gFg1uTraubkj4x_76XN2y2oe-iV00xDBY_fD9bfG34M_g"
   ],
   "video": "",
-  "score": 2.6,
-  "ratings": 16876,
+  "score": 2.5,
+  "ratings": 17109,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.9.5",
+  "version": "3.9.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 10, 2025",
-  "updated": "2026-12-10",
-  "recentChanges": "- Phiên bản mới cải thiện hiệu năng, tối ưu trải nghiệm và khắc phục một số lỗi để ứng dụng hoạt động ổn định hơn.",
+  "updated": "2026-12-15",
+  "recentChanges": "Nâng cấp chức năng Quên mật khẩu: Bổ sung thông tin email.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.etax.icanhan&hl=en&gl=us",
   "privacyPolicy": "https://mcanhan.gdt.gov.vn/ICanhan/jsp/Policy.jsp",
   "versionHistory": [
+    {
+      "version": "3.9.6",
+      "date": "2026-12-15",
+      "changes": "Nâng cấp chức năng Quên mật khẩu: Bổ sung thông tin email."
+    },
     {
       "version": "3.9.5",
       "date": "2026-12-10",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/etax-mobile/com.etax.icanhan",
+    "checkedAt": "2026-12-17T07:29:26.147Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download eTax Mobile APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:19.069Z"
+  "fetchedAt": "2026-12-17T07:29:25.800Z"
 }

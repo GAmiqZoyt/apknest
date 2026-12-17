@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 9451565,
+  "ratings": 9453780,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "11.37.1+7102139",
+  "version": "11.38.0+7102688",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-15",
-  "recentChanges": "Added a setting to choose who can see your highlights.\nRedesigned plan details to make starting and managing plans easier.\nBug fixes and performance improvements.",
+  "recentChanges": "Schedule solo plan start date.\nEasily see which Bible books offer audio versions.\nBug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sirma.mobile.bible.android&hl=en&gl=us",
   "privacyPolicy": "https://www.bible.com/privacy",
   "versionHistory": [
+    {
+      "version": "11.38.0+7102688",
+      "date": "2026-12-15",
+      "changes": "Schedule solo plan start date.\nEasily see which Bible books offer audio versions.\nBug fixes and performance improvements."
+    },
     {
       "version": "11.37.1+7102139",
       "date": "2026-12-04",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:40:24.666Z"
+  "fetchedAt": "2026-12-17T07:35:02.364Z"
 }

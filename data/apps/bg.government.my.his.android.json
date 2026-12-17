@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-13",
+  "updated": "2026-12-11",
   "recentChanges": "Версията надгражда еЗдраве като показва на потребителя конкретната сума, заплатена от НЗОК за извършената дейност. Сумата за всяка дейност може да бъде видяна в детайлите на електронния документ. Обобщена информация за заплатените от НЗОК средства е налична в модул „Финансов профил“, който е достъпен от категория „Здраве“. Той съдържа данни за общото финансиране, сумите по различните дейности и процентния дял на всяка дейност. Информацията е налична като обща сума, по години или по месеци.",
   "playUrl": "https://play.google.com/store/apps/details?id=bg.government.my.his.android&hl=en&gl=us",
   "privacyPolicy": "https://his.bg/bg/reservation-policy2",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%D0%B5%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5/bg.government.my.his.android",
+    "checkedAt": "2026-12-17T07:35:24.315Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "еЗдраве APK Download - Official Health App",
@@ -147,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:43:52.303Z"
+  "fetchedAt": "2026-12-17T07:35:23.498Z"
 }

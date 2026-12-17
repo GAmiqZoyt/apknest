@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/_f9pUySVH1hSmXvH5mcXmqwO0SMXhoHoVe0cy9ZoLN1q7tqqstt6Ew48vnx5T-Hamax9RbbcmhJRCBZTFLRlbA"
   ],
   "video": "",
-  "score": 2.8,
-  "ratings": 7284,
+  "score": 3,
+  "ratings": 9242,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "0.10.4",
+  "version": "0.11.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=br.gov.caixa.superapp&hl=en&gl=us",
   "privacyPolicy": "https://www.caixa.gov.br/privacidade/aviso-de-privacidade/Paginas/default.aspx",
   "versionHistory": [
+    {
+      "version": "0.11.0",
+      "date": "2026-12-10",
+      "changes": "Uma nova experiência para facilitar sua vida com a CAIXA!\n\nO Novo App CAIXA chega com um novo padrão visual e a proposta de reunir, progressivamente, todos os produtos e serviços da CAIXA em um único lugar, com acesso pelo seu CPF e uma única senha.\n\nVocê já pode abrir uma conta, realizar um Pix, consultar seus benefícios e contar com atendimento dentro do app, de forma 100% digital. E essa experiência continua em expansão, com novas funcionalidades para facilitar cada vez mais o seu dia a dia."
+    },
     {
       "version": "0.10.4",
       "date": "2026-11-23",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:29:56.017Z"
+  "fetchedAt": "2026-12-17T07:24:41.979Z"
 }

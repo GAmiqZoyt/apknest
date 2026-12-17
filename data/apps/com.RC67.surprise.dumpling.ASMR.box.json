@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 53299,
+  "ratings": 53421,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "0.4.0",
+  "version": "0.4.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 28, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC67.surprise.dumpling.ASMR.box&hl=en&gl=us",
   "privacyPolicy": "https://namigamenamigame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.4.2",
+      "date": "2026-12-14",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.4.0",
       "date": "2026-12-09",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:41:09.253Z"
+  "fetchedAt": "2026-12-17T07:37:46.653Z"
 }

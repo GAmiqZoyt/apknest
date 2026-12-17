@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 5761,
+  "ratings": 5794,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.4.6",
+  "version": "4.4.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 10, 2015",
-  "updated": "2026-11-20",
-  "recentChanges": "- Bug fixes and improvement",
+  "updated": "2026-12-15",
+  "recentChanges": "- Change Khmer name of Junior Account\n- Minor bug fixes and improvement",
   "playUrl": "https://play.google.com/store/apps/details?id=com.prasac.ibanking.prasacmbanking&hl=en&gl=us",
   "privacyPolicy": "https://www.kbprasacbank.com.kh/en/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.4.7",
+      "date": "2026-12-15",
+      "changes": "- Change Khmer name of Junior Account\n- Minor bug fixes and improvement"
+    },
     {
       "version": "4.4.6",
       "date": "2026-11-20",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:44:20.850Z"
+  "fetchedAt": "2026-12-17T07:35:57.796Z"
 }

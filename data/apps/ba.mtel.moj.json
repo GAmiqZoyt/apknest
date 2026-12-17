@@ -20,24 +20,30 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphastHUuea7KIZKzsT-Nrfw5vsVW9yg90o5EGV2BRh1NyBYXJofe5z04QS-sSxfRmxd5Iqb1K-htpI00-o4RvmpLYznW14cH",
     "https://play-lh.googleusercontent.com/pcsb/AEecphZPibB3dN10Rdhav9oLMN_JyivNEvTMRttZm15EulgOReI6cFSlus7Z-_l3MFhWwwIho6eOpBwNlHtTgBvC0x7NAKtlU4E",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbgI0_E7yZhMr0xpo0Tv0K4PGzv7u82Xhth0i3cvTomS_kKc8IxON7c-lagp6Dgx5mrC0Z_MjCOKeG1eDqVxmc-AE0-NVT9",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphb9DJ2yW49ctGoAyMJ69ZznGl9758vX_b-qabaQ1qVrrKhAqkrNj8u4CTS3nJuFFTZm6I9cB5BNHMQS8FoPjcYS53EnWw"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb9DJ2yW49ctGoAyMJ69ZznGl9758vX_b-qabaQ1qVrrKhAqkrNj8u4CTS3nJuFFTZm6I9cB5BNHMQS8FoPjcYS53EnWw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaw_QwSsRhXregXmF1rn71mOSgn8wJWhwVn6qEbFC-D2NsLWAo6CfhIOFXgFXORGpF0BTnaEK7u25la-LLRt4za6eRxOHCr"
   ],
   "video": "",
   "score": 4,
-  "ratings": 710,
+  "ratings": 742,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.0",
+  "version": "3.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 16, 2018",
-  "updated": "2026-11-26",
-  "recentChanges": "Novo ažuriranje donosi pregled svih uvezanih usluga na početnom ekranu, bržu prijavu brojem telefona i povezivanje mobilnih, kućnih, porodičnih i poslovnih usluga na jedan nalog. Tu su i Posebno za tebe opcije, jednokratne i automatske dopune, pregled računa i plaćanje bez provizije, brža aktivacija roming, internet i tarifnih opcija, plaćanje parkinga, TV usluge, liste kanala i videoteka, kao i digitalni servisi i podrška na jednom mjestu.",
+  "updated": "2026-12-16",
+  "recentChanges": "Moj m:tel aplikacija sada je prilagođena tabletima, preklopnim (foldable) uređajima i većim ekranima. Na širim ekranima navigacija je smještena sa lijeve strane, sadržaj je raspoređen u više kolona, a liste i detalji prikazuju se jedni pored drugih – za pregledniji rad i manje skrolovanja. Uz to, donosimo manja poboljšanja i ispravke.",
   "playUrl": "https://play.google.com/store/apps/details?id=ba.mtel.moj&hl=en&gl=us",
   "privacyPolicy": "https://mtel.ba/binary/565/",
   "versionHistory": [
+    {
+      "version": "3.1",
+      "date": "2026-12-16",
+      "changes": "Moj m:tel aplikacija sada je prilagođena tabletima, preklopnim (foldable) uređajima i većim ekranima. Na širim ekranima navigacija je smještena sa lijeve strane, sadržaj je raspoređen u više kolona, a liste i detalji prikazuju se jedni pored drugih – za pregledniji rad i manje skrolovanja. Uz to, donosimo manja poboljšanja i ispravke."
+    },
     {
       "version": "3.0",
       "date": "2026-11-26",
@@ -45,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/moj-m-tel/ba.mtel.moj",
+    "checkedAt": "2026-12-17T07:34:53.254Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Moj m:tel APK for Android - Free Download",
@@ -146,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:59:43.763Z"
+  "fetchedAt": "2026-12-17T07:34:52.963Z"
 }

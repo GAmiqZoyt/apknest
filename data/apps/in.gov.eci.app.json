@@ -1,0 +1,155 @@
+{
+  "appId": "in.gov.eci.app",
+  "slug": "ecinet",
+  "title": "ECINET",
+  "summary": "Official Election Commission of India App for Voter Registration and Elections.",
+  "description": "ECINET brings the Election Commission of India's services together in a single, easy-to-use app. Whether you're a voter looking for information or an official carrying out poll duties, you'll find what you need here. Citizens can check voter registration, electoral rolls, polling station locations and live election updates. Officials get secure, role-based access verified through their mobile number, so each person sees only the tools that matter to their job. This keeps work faster, cleaner and better coordinated at every level of election administration.\n\nECINET is organised into modules. Here's what each one does.\n\nFor voters\n\nVoter Services – Register as a voter, check your name in the electoral roll, find your polling station and stay updated on your constituency.\n\nKnow Your Candidate – See everyone who has filed a nomination, open their details and read their affidavits, including any criminal cases. Search by name and know exactly who you're voting for, right from your phone.\n\nVoter Turnout – Follow phase-wise polling percentages through the day. The figures are the authenticated numbers published by the ECI, so you're looking at the real thing.\n\nAccessibility (PwD Services) – Built for persons with disabilities. Share a few basic details through the app or the call service, and a booth level officer comes home to finish the rest. Your voter ID is then sent to your address.\n\ncVIGIL – Spot a Model Code of Conduct or expenditure violation? Capture a live photo or video. Each report is time-stamped and carries the exact location automatically, so teams can reach the spot and act before the trail goes cold. For other complaints, use the ECI website or call 1950 (State) or 1800111950 (National Contact Centre).\n\nFor officials\n\nObserver – General, Expenditure and Police Observers get real-time information on their constituency and can send observation reports to the ECI instantly. All cVIGIL cases in their area are visible, and they can add inputs once the Field Unit has filed its action-taken report.\n\ncVIGIL Investigator – For Flying Squads and Static Surveillance teams. Pick up assigned citizen complaints (with GPS coordinates to find the spot), investigate, report Suo-Motu cases, and submit the status report with evidence to the Returning Officer.\n\ncVIGIL Monitor – Senior officials keep an eye on cVIGIL cases and flag pending ones to push action along.\n\ncVIGIL Decider – Review cases sent in by investigators and act on them from a phone or system – Drop, Decide or Escalate, once the Field Unit's report is in.\n\nCandidate – Filed your nomination, permission or media certification through ENCORE? Track the status and updates of every application in one place.\n\nNodal Officer – Officers from Fire, Revenue, PWD and Police get permission requests pushed to them automatically. Respond with an objection or no-objection, add comments and attachments, and send it on to the Returning Officer. Requests are sorted into New, Overdue and Replied so nothing slips through.",
+  "developer": "Election Commission of India",
+  "developerWebsite": "https://eci.gov.in",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/SMwlkNQa4oIIApMvZIN_FD3mUbRDjmmAV36f7cN-G3OG0e5nVAbdbXB4kJ96gewHcBlZWu5TZkV6LYyauaSeOA",
+  "headerImage": "https://play-lh.googleusercontent.com/D0H0auP1K4qqaclnPlE921Kdt5KrZ0ma9D8sKfnOks7wnYe546ncLx-hNgk1iCoRxk23k4RnUSCwEtXshfZKEQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/uxCKted3XzmkyFUzQuL8cQQhobvsmFBfFEw_5-cARPQNnHLvSpRpcUcCgFdEGoS24J81pvTenlhHGiCl82Br4w",
+    "https://play-lh.googleusercontent.com/2ckZsv1vyJArQrWrEAHTaSoqWKRgHf7GaKXp1U3JEDnzrnjZGCbKZk1ulcrnGfYy4BsN1qoWWEF1zBKYop3K7A",
+    "https://play-lh.googleusercontent.com/3ku_3eDU6x3q-L-6kBXprqMmF0kEan1NwrodTGSQP4E8e_GdiEqSXM1WxO7hdG5Imz5qgR6wgD1iAqZY8DrvnA",
+    "https://play-lh.googleusercontent.com/0o2tad-05rY4wvFpvKYqtVxIAQQuOb3rG9S0sLBGYnnnSwcm9yhMeB3fNZFtwmatiYOuaRoHXlCs8q2BuVqZs8g",
+    "https://play-lh.googleusercontent.com/PW5EgKiXe7cM-PXGvV5F5v3LAITA21ThoX-yPDEAMHRQPeoSE4FJd05Fy-ygsGww_8bdq9blaq0G-9nGMOJW",
+    "https://play-lh.googleusercontent.com/JLt5vmIkpKrYIJAz2IBpkFCifXZMjmFKZZgqul3snLvBngIBaA8Xc4cA98Pxa35wg4PYXcKum3L6Fzr-FnO3jA",
+    "https://play-lh.googleusercontent.com/p74UI26xVKiun1aKAu8X3YGkuiTFoGUngQSn5nVFuxUOS4ac2yFt3IYjZR-NP7uYA2u12YwNO1Ggy0Znodll",
+    "https://play-lh.googleusercontent.com/0DT_IkdGSSnF4nlR24WRBFJjnKuEbDWrZwKiusQ3Jo8MPeDF4JzqDHeB1Q1ffbHLRWlHwaYCQfG33HsJBk4Y"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 54429,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "v1.10.2",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Sep 9, 2026",
+  "updated": "2026-12-14",
+  "recentChanges": "1) Some changes.",
+  "playUrl": "https://play.google.com/store/apps/details?id=in.gov.eci.app&hl=en&gl=us",
+  "privacyPolicy": "https://results.eci.gov.in/privacy/index.html",
+  "versionHistory": [
+    {
+      "version": "v1.10.2",
+      "date": "2026-12-14",
+      "changes": "1) Some changes."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ecinet/in.gov.eci.app",
+    "checkedAt": "2026-12-17T07:24:01.128Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "ECINET APK - Download Official Election App",
+    "metaDescription": "Download ECINET APK for secure voter registration, live polling updates, and election services from the Election Commission of India.",
+    "intro": [
+      "ECINET is an official productivity application created by the Election Commission of India. It serves as a centralized platform designed for everyday citizens as well as election administration staff, bringing all essential electoral processes into a single mobile space.",
+      "The application stands out by offering dedicated modules for different users. Citizens can easily manage their voter information and track elections, while authorized officials receive secure, role-based tool access to streamline administrative tasks."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Voter Services",
+        "text": "Users can register as voters, look up their names in the electoral rolls, locate polling stations, and follow constituency news."
+      },
+      {
+        "title": "Candidate Information",
+        "text": "Search through candidate names to view filed nominations, personal details, and official affidavits directly on your phone."
+      },
+      {
+        "title": "Voter Turnout Tracking",
+        "text": "Check authentic, phase-wise polling percentages published directly by the ECI throughout election days."
+      },
+      {
+        "title": "Accessibility Support",
+        "text": "Persons with disabilities can submit basic information to request a home visit from a booth level officer for voter registration assistance."
+      },
+      {
+        "title": "cVIGIL Reporting",
+        "text": "Capture live photos or videos of code or expenditure violations with automated time and location stamps for quick response."
+      },
+      {
+        "title": "Official Workflows",
+        "text": "Provides role-specific tools for observers, flying squads, investigators, and nodal officers to handle permits, reports, and complaints efficiently."
+      }
+    ],
+    "benefits": [
+      "Access all essential Election Commission services in one convenient place.",
+      "Verify official voter registration and polling station details quickly.",
+      "Stay informed with real-time, authenticated voting percentages.",
+      "Report election code violations securely with automatic location tagging.",
+      "Track the status of candidate nominations and application updates."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Voter Details",
+        "text": "A citizen can quickly verify their electoral roll status and find their assigned polling station ahead of election day."
+      },
+      {
+        "title": "Reporting Violations",
+        "text": "An observant voter can snap a photo of a model code violation through cVIGIL, automatically attaching GPS data for field teams."
+      },
+      {
+        "title": "Managing Official Duties",
+        "text": "Election officials and nodal staff can review permission requests, monitor pending cases, and coordinate administrative tasks securely."
+      }
+    ],
+    "pros": [
+      "Official application directly from the Election Commission of India",
+      "Completely free to use with no hidden in-app purchases",
+      "Contains no advertisements",
+      "Includes dedicated accessibility services for persons with disabilities",
+      "Provides role-based secure access for election administration officials"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to run",
+      "Some features are restricted strictly to verified election officials",
+      "Internet connection required for live updates and reporting"
+    ],
+    "whatsNew": "This version includes minor updates and general improvements to overall app performance.",
+    "faqs": [
+      {
+        "q": "Is ECINET free to download?",
+        "a": "Yes, the app is completely free to download and use."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "No, ECINET does not contain any advertisements."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, there are no paid features or in-app purchases within the application."
+      },
+      {
+        "q": "Is this application safe to install?",
+        "a": "Yes, it is the official and original application released by the Election Commission of India."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device must be running Android 8.0 or a newer version to install and run this app."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "The application is designed primarily for mobile phones to support personal voter tasks and mobile official duties."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "v1.10.2",
+    "writtenAt": "2026-12-17T07:43:30.804Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-17",
+  "fetchedAt": "2026-12-17T07:23:59.330Z"
+}

@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
+  "installs": "100,000+",
+  "minInstalls": 100000,
   "version": "1.0.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/petit-planet-gamota/com.HoYoverse.PlanetVn",
+    "checkedAt": "2026-12-17T07:30:03.218Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Petit Planet-Gamota APK for Android Free Download",
@@ -139,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:35.946Z"
+  "fetchedAt": "2026-12-17T07:30:02.853Z"
 }

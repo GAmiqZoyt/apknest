@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 2309295,
+  "ratings": 2313806,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.13.0",
+  "version": "2.13.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,13 +39,21 @@
   "privacyPolicy": "http://www.gauthmath.com/policy",
   "versionHistory": [
     {
+      "version": "2.13.1",
+      "date": "2026-12-09",
+      "changes": "Small updates to optimize the user experience! Try it out now and discover the changes!"
+    },
+    {
       "version": "2.13.0",
       "date": "2026-12-09",
       "changes": "Small updates to optimize the user experience! Try it out now and discover the changes!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/gauth-ai-study-companion/com.education.android.h.intelligence",
+    "checkedAt": "2026-12-17T07:29:34.980Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Gauth AI Study Companion APK",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:54:29.221Z"
+  "fetchedAt": "2026-12-17T07:29:34.699Z"
 }

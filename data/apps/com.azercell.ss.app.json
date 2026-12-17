@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 163188,
+  "ratings": 163467,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "5.4.1",
+  "version": "5.4.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.azercell.ss.app&hl=en&gl=us",
   "privacyPolicy": "https://cdn.azercell.com/kabinetim/privacy/v2/privacy-en.html",
   "versionHistory": [
+    {
+      "version": "5.4.2",
+      "date": "2026-12-11",
+      "changes": "Minor performance improvements"
+    },
     {
       "version": "5.4.1",
       "date": "2026-11-25",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:39:27.334Z"
+  "fetchedAt": "2026-12-17T07:32:47.615Z"
 }

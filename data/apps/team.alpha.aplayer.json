@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 4910,
+  "ratings": 4911,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.0.0",
+  "version": "4.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 6, 2020",
   "updated": "2026-12-16",
-  "recentChanges": "- Meet the new Pro Lifetime plan.\n- Introducing aPlayer Links, now with their own badge.\n- Redesigned upgrade screen and onboarding screen.\n- Fixed purchases with slow payment methods not being activated.\n- Bug fixes and stability improvements.",
+  "recentChanges": "- Improved casting.\n- Connect directly to aPlayer Receiver from mobile.\n- Improved restore purchases.",
   "playUrl": "https://play.google.com/store/apps/details?id=team.alpha.aplayer&hl=en&gl=us",
   "privacyPolicy": "https://aplayer.co/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.0.1",
+      "date": "2026-12-16",
+      "changes": "- Improved casting.\n- Connect directly to aPlayer Receiver from mobile.\n- Improved restore purchases."
+    },
     {
       "version": "4.0.0",
       "date": "2026-12-04",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:25:33.185Z"
+  "fetchedAt": "2026-12-17T07:20:15.673Z"
 }

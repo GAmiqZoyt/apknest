@@ -24,10 +24,10 @@
   ],
   "video": "https://www.youtube.com/embed/DR095atq7KE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.1,
-  "ratings": 56694,
+  "ratings": 56999,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.46.2",
+  "version": "3.46.3",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=be.bpost.mybpost&hl=en&gl=us",
   "privacyPolicy": "https://www.bpost.be/site/en/privacy",
   "versionHistory": [
+    {
+      "version": "3.46.3",
+      "date": "2026-12-11",
+      "changes": "Tracking and managing your parcels and registred mail is now easier thanks to this update. We listened to you and fixed defects you reported us. Fan of My bpost? Give your rating in the Store!"
+    },
     {
       "version": "3.46.2",
       "date": "2026-11-27",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:41:50.549Z"
+  "fetchedAt": "2026-12-17T07:34:06.673Z"
 }

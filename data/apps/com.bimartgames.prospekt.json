@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.18",
+  "version": "1.0.20",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 16, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "• New: TRAFFIC POLICE job in Pereval – drive the police BMW or Sportaj YP, catch speeders with the radar, chase, fine or let them go, tow the car to the impound lot and earn $300-400\n• New: TAXI job in Pereval – take orders on your phone, pick up passengers and earn money\n• New: SELL YOUR CAR at Prospekt Motors – inspection, bargaining and instant cash\n• Fixes and improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "• New: MANUAL gearbox – choose AUTOMATIC or MANUAL in SETTINGS &gt; CONTROLS: H-pattern shifter, clutch, engine start-stop\n• New: CONTROLS tab in settings – control type, gearbox, button layout, analog pedal and crash damage in one place\n• New: ANALOG PEDAL with sensitivity sliders\n• Handbrake button is always visible\n• Taxi orders are off in police cars\n• Fixed stutter during races and in Pereval",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bimartgames.prospekt&hl=en&gl=us",
   "privacyPolicy": "https://prospekt.bimartstudio.com/gizlilik",
   "versionHistory": [
+    {
+      "version": "1.0.20",
+      "date": "2026-12-15",
+      "changes": "• New: MANUAL gearbox – choose AUTOMATIC or MANUAL in SETTINGS &gt; CONTROLS: H-pattern shifter, clutch, engine start-stop\n• New: CONTROLS tab in settings – control type, gearbox, button layout, analog pedal and crash damage in one place\n• New: ANALOG PEDAL with sensitivity sliders\n• Handbrake button is always visible\n• Taxi orders are off in police cars\n• Fixed stutter during races and in Pereval"
+    },
     {
       "version": "1.0.18",
       "date": "2026-12-12",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:39:46.161Z"
+  "fetchedAt": "2026-12-17T07:32:56.670Z"
 }

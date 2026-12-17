@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "50+",
   "minInstalls": 50,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "recentChanges": "Bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=vasithwam.carrom&hl=en&gl=us",
   "privacyPolicy": "https://vasithwam.in/privacy/carrom.html",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-13",
+      "changes": "Bug fixes and improvements."
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-11",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T16:43:01.676Z"
+  "fetchedAt": "2026-12-17T07:37:02.476Z"
 }

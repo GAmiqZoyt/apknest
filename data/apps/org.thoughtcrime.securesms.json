@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 2955526,
+  "ratings": 2955779,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "8.38.5",
+  "version": "8.39.5",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 25, 2010",
-  "updated": "2026-12-15",
-  "recentChanges": "★ Now you can add any sticker to your list of favorites so it’s easy to find.",
+  "updated": "2026-12-16",
+  "recentChanges": "★ Your top stickers now have a place to remain stuck. Add any sticker to your list of favorites so it&#39;s easy to stick with the ones you love.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&hl=en&gl=us",
   "privacyPolicy": "https://signal.org/privacy",
   "versionHistory": [
+    {
+      "version": "8.39.5",
+      "date": "2026-12-16",
+      "changes": "★ Your top stickers now have a place to remain stuck. Add any sticker to your list of favorites so it&#39;s easy to stick with the ones you love."
+    },
     {
       "version": "8.38.5",
       "date": "2026-12-10",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:28:51.027Z"
+  "fetchedAt": "2026-12-17T07:23:34.457Z"
 }

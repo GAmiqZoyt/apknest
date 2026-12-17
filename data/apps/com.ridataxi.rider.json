@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "5.98.8",
+  "version": "5.108.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 16, 2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ridataxi.rider&hl=en&gl=us",
   "privacyPolicy": "https://rida.app/legal/rider_privacy_notice",
   "versionHistory": [
+    {
+      "version": "5.108.0",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "5.98.8",
       "date": "2026-11-16",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/rida-taxi-moto-rides/com.ridataxi.rider",
+    "checkedAt": "2026-12-17T07:35:33.906Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Rida Taxi & Moto Rides APK",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:43:56.994Z"
+  "fetchedAt": "2026-12-17T07:35:33.641Z"
 }

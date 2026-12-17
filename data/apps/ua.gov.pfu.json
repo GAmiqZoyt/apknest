@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 8433,
+  "ratings": 8454,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.1",
+  "version": "3.0.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 13, 2019",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=ua.gov.pfu&hl=en&gl=us",
   "privacyPolicy": "https://www.pfu.gov.ua/polityka-konfidentsijnosti",
   "versionHistory": [
+    {
+      "version": "3.0.2",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "3.0.1",
       "date": "2026-12-03",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%D0%BF%D0%B5%D0%BD%D1%81%D1%96%D0%B9%D0%BD%D0%B8%D0%B9-%D1%84%D0%BE%D0%BD%D0%B4/ua.gov.pfu",
+    "checkedAt": "2026-12-17T07:27:13.982Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Пенсійний фонд APK Download",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:53:13.944Z"
+  "fetchedAt": "2026-12-17T07:27:12.953Z"
 }

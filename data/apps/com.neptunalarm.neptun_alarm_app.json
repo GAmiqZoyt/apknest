@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/URQZKEUzjD0innFKU4ZelKIacbTsD4vjnxLxZo2Nqnm294Huy2Xw5EdQXGuFIgHFJjcjZgzJ7jFSL3HhB3X0qA"
   ],
   "video": "",
-  "score": 4.7,
-  "ratings": 37086,
+  "score": 4.8,
+  "ratings": 37450,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.3.9",
+  "version": "3.3.12",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 22, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "• The power-cut schedule on your lock screen: turn it on in “Power cuts” → the bell → “Power on the lock screen”.\n• Minor fixes.",
+  "updated": "2026-12-16",
+  "recentChanges": "• A new “Power” screen: a yellow card shows at once whether the power is on, and for how long.\n• Today&#39;s and tomorrow&#39;s schedule. With no connection I show the last saved one.\n• The places you already added move over by themselves.\n• Drones on the map move along their course again; marks with no course no longer clutter the map.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.neptunalarm.neptun_alarm_app&hl=en&gl=us",
   "privacyPolicy": "https://neptun.in.ua/privacy",
   "versionHistory": [
+    {
+      "version": "3.3.12",
+      "date": "2026-12-16",
+      "changes": "• A new “Power” screen: a yellow card shows at once whether the power is on, and for how long.\n• Today&#39;s and tomorrow&#39;s schedule. With no connection I show the last saved one.\n• The places you already added move over by themselves.\n• Drones on the map move along their course again; marks with no course no longer clutter the map."
+    },
     {
       "version": "3.3.9",
       "date": "2026-12-10",
@@ -49,7 +54,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%D0%BA%D0%B0%D1%80%D1%82%D0%B0-%D1%82%D1%80%D0%B8%D0%B2%D0%BE%D0%B3-dron-alerts/com.neptunalarm.neptun_alarm_app",
+    "checkedAt": "2026-12-17T07:27:11.726Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Ukraine Alert Map APK for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:53:09.334Z"
+  "fetchedAt": "2026-12-17T07:27:11.156Z"
 }

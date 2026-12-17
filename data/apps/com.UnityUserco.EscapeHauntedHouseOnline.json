@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/QtN1FOvEipctY6ajyfDHxSdkhfAzjKzunb8cBDPnttsDryZhtLCw_tj5ooPlncN0Q4WrNYXLdQMf9qCT5ao4WA"
   ],
   "video": "https://www.youtube.com/embed/VmZ90L3hqyM?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.1,
-  "ratings": 68059,
+  "score": 4.2,
+  "ratings": 68441,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.8.1",
+  "version": "1.8.11",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 14, 2023",
-  "updated": "2026-12-09",
-  "recentChanges": "1.8.1 IS HERE!\n⭐ Player enemy mode: play as Granny or Grandpa\n⭐ Grandpa joins, with his shotgun and rage mode\n⭐ Co-op revives, daily quests, potion quests and streaks\n⭐ Leaderboards, player profiles and levels\n⭐ New achievements, pets, item camos and skins\n⭐ Halloween mode, seed system and revamped lava mode\n⭐ Whole new UI, room filters and more servers\n✅ Car escape, well and stairs fixes\n✅ Elevator no longer gets stuck\n✅ Voice chat and iOS crash fixes",
+  "updated": "2026-12-14",
+  "recentChanges": "- Fixed issue with ad rewarded UI issue\n- Fixed an issue with reconnection in lobby where you get stuck in the loading screen\n- Fixed an issue where customization for controls UI doesn&#39;t get saved\n- Fixed some small UI bugs\n- Fixed laggy player room list\n- Fixed room list sometimes being empty",
   "playUrl": "https://play.google.com/store/apps/details?id=com.UnityUserco.EscapeHauntedHouseOnline&hl=en&gl=us",
   "privacyPolicy": "https://cursedhousemultiplayer.com/GMM1-privacy-android",
   "versionHistory": [
+    {
+      "version": "1.8.11",
+      "date": "2026-12-14",
+      "changes": "- Fixed issue with ad rewarded UI issue\n- Fixed an issue with reconnection in lobby where you get stuck in the loading screen\n- Fixed an issue where customization for controls UI doesn&#39;t get saved\n- Fixed some small UI bugs\n- Fixed laggy player room list\n- Fixed room list sometimes being empty"
+    },
     {
       "version": "1.8.1",
       "date": "2026-12-09",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-11T16:45:57.425Z"
+  "fetchedAt": "2026-12-17T07:38:26.343Z"
 }

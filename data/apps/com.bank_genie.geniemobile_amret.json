@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 2647,
+  "ratings": 2691,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.0.56",
+  "version": "2.0.57",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 15, 2023",
-  "updated": "2026-12-09",
-  "recentChanges": "Introducing Transaction Voice Notifications!\nGet voice alerts when receiving money, making fund transfer and QR payment.",
+  "updated": "2026-12-15",
+  "recentChanges": "Fix bug &amp; Improvement",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bank_genie.geniemobile_amret&hl=en&gl=us",
   "privacyPolicy": "https://www.amret.com.kh/en/privacy-policy-for-amret-mobile-banking",
   "versionHistory": [
+    {
+      "version": "2.0.57",
+      "date": "2026-12-15",
+      "changes": "Fix bug &amp; Improvement"
+    },
     {
       "version": "2.0.56",
       "date": "2026-12-09",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:44:23.823Z"
+  "fetchedAt": "2026-12-17T07:35:58.518Z"
 }

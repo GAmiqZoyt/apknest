@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 488222,
+  "ratings": 490243,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.99.0",
+  "version": "1.100.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=uz.uzum.app&hl=en&gl=us",
   "privacyPolicy": "https://legal.uzum.uz/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.100.0",
+      "date": "2026-12-11",
+      "changes": "Yangi yil aksiyasi bilan bayramlarga tayyorgarlik ko’ramiz: uyimizni bezatamiz, yaqinlarimiz uchun sovg’alar va bayramona kayfiyat yaratadigan barcha narsalarni tanlaymiz.\nIlovani ham yaxshiladik: sharhlarni avtomatik tarjima qilish funksiyasini qo’shdik, dizayn va navigatsiyani takomillashtirdik. Ilovaga kirib ko’ring!"
+    },
     {
       "version": "1.99.0",
       "date": "2026-12-04",
@@ -55,7 +60,10 @@
     "uz.uzum.tezkor.courier",
     "uz.solutionslab.paymart_vendor"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-17T07:28:07.836Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Uzum Market APK: Shop Online for Goods and Food",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:53:39.500Z"
+  "fetchedAt": "2026-12-17T07:28:07.452Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 280074,
+  "ratings": 280224,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.1.69",
+  "version": "5.1.79",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=share.sharekaro.pro&hl=en&gl=us",
   "privacyPolicy": "https://web.sharekaro.app/t/privacy.html",
   "versionHistory": [
+    {
+      "version": "5.1.79",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "5.1.69",
       "date": "2026-11-24",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/share-karo-file-transfer-app/share.sharekaro.pro",
+    "checkedAt": "2026-12-17T07:31:21.563Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ShareKaro Lite APK: Fast File Sharing for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:02:34.620Z"
+  "fetchedAt": "2026-12-17T07:31:20.989Z"
 }
