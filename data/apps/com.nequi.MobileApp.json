@@ -22,10 +22,10 @@
   ],
   "video": "https://www.youtube.com/embed/06Tca6YvwF4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 4211127,
+  "ratings": 4219060,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "7.2.0",
+  "version": "7.2.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -37,13 +37,21 @@
   "privacyPolicy": "https://www.nequi.com.co/legal-web/tratamiento-de-datos-personales-nequi",
   "versionHistory": [
     {
+      "version": "7.2.1",
+      "date": "2026-12-10",
+      "changes": ""
+    },
+    {
       "version": "7.2.0",
       "date": "2026-11-27",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:49:16.170Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Nequi Colombia APK: Financial Management Made Easy",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:44:52.625Z"
+  "fetchedAt": "2026-12-18T06:49:15.703Z"
 }

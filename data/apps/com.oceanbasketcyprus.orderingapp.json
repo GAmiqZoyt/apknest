@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "6.0.24",
+  "version": "6.0.25",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 2, 2026",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.oceanbasketcyprus.orderingapp&hl=en&gl=us",
   "privacyPolicy": "https://cyprus.oceanbasket.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "6.0.25",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "6.0.24",
       "date": "2026-12-03",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:51:02.782Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Ocean Basket Cyprus APK Download | Official Food App",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:45:22.971Z"
+  "fetchedAt": "2026-12-18T06:51:02.431Z"
 }

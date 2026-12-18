@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 9873,
+  "ratings": 9893,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.12.42",
+  "version": "2.15.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 21, 2021",
-  "updated": "2026-10-11",
+  "updated": "2026-12-15",
   "recentChanges": "* Βελτιώσεις στη διεπαφή της εφαρμογής και στη διαχείριση εσωτερικών σφαλμάτων.",
   "playUrl": "https://play.google.com/store/apps/details?id=gr.gov.myhealth&hl=en&gl=us",
   "privacyPolicy": "https://myhealth.gov.gr/privacy/",
   "versionHistory": [
+    {
+      "version": "2.15.1",
+      "date": "2026-12-15",
+      "changes": "* Βελτιώσεις στη διεπαφή της εφαρμογής και στη διαχείριση εσωτερικών σφαλμάτων."
+    },
     {
       "version": "2.12.42",
       "date": "2026-10-11",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:53:23.158Z"
+  "fetchedAt": "2026-12-18T06:55:11.953Z"
 }

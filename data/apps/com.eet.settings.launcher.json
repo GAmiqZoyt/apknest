@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 12171,
+  "ratings": 12399,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.6.9",
+  "version": "1.7.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.eet.settings.launcher&hl=en&gl=us",
   "privacyPolicy": "https://settingshome.com/privacy/",
   "versionHistory": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-14",
+      "changes": "Bug fixes and stability improvements"
+    },
     {
       "version": "1.6.9",
       "date": "2026-12-05",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:19:26.462Z"
+  "fetchedAt": "2026-12-18T06:36:17.948Z"
 }

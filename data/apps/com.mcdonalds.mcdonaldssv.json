@@ -1,7 +1,7 @@
 {
   "appId": "com.mcdonalds.mcdonaldssv",
   "slug": "mcdelivery-el-salvador",
-  "title": "McDelivery El Salvador",
+  "title": "McDonald's El Salvador",
   "summary": "McDonald's Mesoamerica",
   "description": "Welcome to the latest update of the McDelivery El Salvador app! We have improved the interface to give you a more convenient experience with the new update.\nIn this exciting change, we will offer the same quality of home service and a new browsing experience in the app.\nDownload the McDelivery El Salvador app and immerse yourself in a new era of convenience and delights. Your home ordering experience has never been so authentic and delicious as now!\nFast and scheduled delivery:\nDo you want your food delivered as soon as possible or do you prefer to schedule it for later or a special occasion? You decide, we make it possible.\nGeolocation:\nAdding different delivery addresses is simpler with our map. Enjoy McDonald's delivery at your favorite location!\nNew personalized home:\nExplore our new home screen, where you'll find everything you need at a glance. View your orders in progress at home, explore your favorite products, stay up to date with the latest promotions and review your latest orders.\nRenewed and intuitive interface:\nDiscover our improved interface for an easier and faster way to place McDonald's delivery orders. Customize your orders easily and save your favorite products for a unique experience every time you choose us.\nCustom profile with avatar choice:\nSpice up your profile with adorable McDonald's characters! Now you can choose your own avatar, selecting from iconic characters to reflect your unique style. Make your in-app presence more fun by featuring your favorite McDonald's character. Choose the avatar that best represents your personality in each order!\nDownload the latest update of McDelivery El Salvador and live the new era of the McDonald's experience. Placing your favorite order at home has never been so easy and exciting!",
   "developer": "McDonald's Mesoamérica",
@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 1301,
+  "ratings": 1311,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.11.0",
+  "version": "4.11.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 21, 2018",
-  "updated": "2026-11-28",
+  "updated": "2026-12-12",
   "recentChanges": "correcciones de errores, mejoras de rendimiento",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mcdonalds.mcdonaldssv&hl=en&gl=us",
   "privacyPolicy": "https://mcdonaldsdigital.com/GML/public/app/sv/politicas-de-privacidad-express",
   "versionHistory": [
+    {
+      "version": "4.11.2",
+      "date": "2026-12-12",
+      "changes": "correcciones de errores, mejoras de rendimiento"
+    },
     {
       "version": "4.11.0",
       "date": "2026-11-28",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:50:04.650Z"
+  "fetchedAt": "2026-12-18T06:53:03.421Z"
 }

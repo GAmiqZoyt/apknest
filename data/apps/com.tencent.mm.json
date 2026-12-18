@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 2.9,
-  "ratings": 5843293,
+  "ratings": 5840231,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "Varies with device",
-  "androidVersion": "Varies with device",
+  "version": "8.0.80",
+  "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 30, 2011",
-  "updated": "2026-10-14",
+  "updated": "2026-12-15",
   "recentChanges": "What&#39;s New in WeChat V8.0.80\n- Minor bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tencent.mm&hl=en&gl=us",
   "privacyPolicy": "https://www.wechat.com/mobile/htdocs/en/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "8.0.80",
+      "date": "2026-12-15",
+      "changes": "What&#39;s New in WeChat V8.0.80\n- Minor bug fixes."
+    },
     {
       "version": "Varies with device",
       "date": "2026-11-25",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:32:39.722Z"
+  "fetchedAt": "2026-12-18T06:56:13.616Z"
 }

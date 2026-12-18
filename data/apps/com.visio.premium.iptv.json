@@ -25,17 +25,22 @@
   "ratings": 68,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.9.14",
+  "version": "2.11.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 20, 2026",
-  "updated": "2026-10-29",
-  "recentChanges": "App texts are translated again everywhere. The screen no longer goes to sleep during playback. Live channels resume on their own when the server drops the stream. Fixed remote-control navigation on Android TV.",
+  "updated": "2026-12-10",
+  "recentChanges": "New: catch-up TV, multi-screen, PIN parental control, history, fixed resume playback, autoplay next episode, list, grid or mosaic channel views, custom channel order, sleep timer, reminders and recordings from the TV guide, similar programs, downloads, speed test, play any stream URL, local files, backup and restore. Some advanced features are part of Premium.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.visio.premium.iptv&hl=en&gl=us",
   "privacyPolicy": "https://www.cybernet.host/privacy_visio.html",
   "versionHistory": [
+    {
+      "version": "2.11.0",
+      "date": "2026-12-10",
+      "changes": "New: catch-up TV, multi-screen, PIN parental control, history, fixed resume playback, autoplay next episode, list, grid or mosaic channel views, custom channel order, sleep timer, reminders and recordings from the TV guide, similar programs, downloads, speed test, play any stream URL, local files, backup and restore. Some advanced features are part of Premium."
+    },
     {
       "version": "2.9.14",
       "date": "2026-10-29",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:23:06.666Z"
+  "fetchedAt": "2026-12-18T06:42:46.589Z"
 }

@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.48.0",
+  "version": "1.49.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 27, 2024",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "recentChanges": "Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=ee.ria.eesti.app&hl=en&gl=us",
   "privacyPolicy": "https://www.ria.ee/mobiilirakenduse-eestiee-uldised-privaatsustingimused",
   "versionHistory": [
+    {
+      "version": "1.49.0",
+      "date": "2026-12-15",
+      "changes": "Bug fixes and performance improvements"
+    },
     {
       "version": "1.48.0",
       "date": "2026-12-07",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:50:22.111Z"
+  "fetchedAt": "2026-12-18T06:53:12.022Z"
 }

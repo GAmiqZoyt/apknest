@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 206885,
+  "ratings": 207269,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.48.11",
+  "version": "1.48.13",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 15, 2019",
   "updated": "2026-12-10",
-  "recentChanges": "In this version, we have:\n— Optimized UI performance on several screens\n— Improved overall stability and performance",
+  "recentChanges": "In this release, we made minor tech improvements and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.taxif.passenger&hl=en&gl=us",
   "privacyPolicy": "https://taxif.com/en/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.48.13",
+      "date": "2026-12-10",
+      "changes": "In this release, we made minor tech improvements and bug fixes."
+    },
     {
       "version": "1.48.11",
       "date": "2026-12-10",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:56:57.060Z"
+  "fetchedAt": "2026-12-18T07:00:35.245Z"
 }

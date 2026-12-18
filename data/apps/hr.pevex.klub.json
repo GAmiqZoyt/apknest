@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.16",
+  "version": "1.0.18",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-09",
+  "updated": "2026-12-15",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=hr.pevex.klub&hl=en&gl=us",
   "privacyPolicy": "https://www.pevex.hr/privatnost-i-sigurnost",
   "versionHistory": [
+    {
+      "version": "1.0.18",
+      "date": "2026-12-15",
+      "changes": ""
+    },
     {
       "version": "1.0.16",
       "date": "2026-11-09",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pevex-aplikacija-za-kupce/hr.pevex.klub",
+    "checkedAt": "2026-12-18T06:50:30.714Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "PEVEX aplikacija za kupce APK Download for Android",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:45:11.788Z"
+  "fetchedAt": "2026-12-18T06:50:30.304Z"
 }

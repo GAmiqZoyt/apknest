@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=lClzSbjuCZM",
   "score": 4.9,
-  "ratings": 475,
+  "ratings": 490,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "32",
+  "version": "33",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 20, 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "recentChanges": "- Bug fixes and other improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.valasmedia.crossword&hl=en&gl=us",
   "privacyPolicy": "https://valas.media/privacy",
   "versionHistory": [
+    {
+      "version": "33",
+      "date": "2026-12-15",
+      "changes": "- Bug fixes and other improvements."
+    },
     {
       "version": "32",
       "date": "2026-12-11",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:51:27.215Z"
+  "fetchedAt": "2026-12-18T06:53:54.724Z"
 }

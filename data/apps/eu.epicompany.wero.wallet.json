@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 56319,
+  "ratings": 56594,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.45",
+  "version": "1.0.46-hotfix1",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=eu.epicompany.wero.wallet&hl=en&gl=us",
   "privacyPolicy": "https://wero-wallet.eu/privacy-center",
   "versionHistory": [
+    {
+      "version": "1.0.46-hotfix1",
+      "date": "2026-12-11",
+      "changes": "What’s new in this update:\n\n• We’ve made small tweaks and bug fixes to keep everything running smoothly"
+    },
     {
       "version": "1.0.45",
       "date": "2026-11-10",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:32:17.440Z"
+  "fetchedAt": "2026-12-18T06:54:03.804Z"
 }

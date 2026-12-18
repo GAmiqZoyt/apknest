@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.1,
-  "ratings": 16352,
+  "ratings": 16661,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.8.6-prod",
+  "version": "2.8.7-prod",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 3, 2025",
-  "updated": "2026-12-04",
+  "updated": "2026-12-16",
   "recentChanges": "- Show your tickets and passes faster, even in low-signal areas.\n- Quick checkout: mobile wallet and qvik payments are now available from the cart.\n- More flexible refund experience.\n- Seat change alerts for passengers with seat reservations.\n- Push notifications with key trip details for passengers traveling with a point-to-point ticket.\n- Refined seat selection from the seat map and pass purchasing.\n- Bug fixes for even smoother performance.",
   "playUrl": "https://play.google.com/store/apps/details?id=hu.mav.emmapp&hl=en&gl=us",
   "privacyPolicy": "https://www.mavcsoport.hu/mav-szemelyszallitas/bemutatkozas/altalanos-informaciok",
   "versionHistory": [
+    {
+      "version": "2.8.7-prod",
+      "date": "2026-12-16",
+      "changes": "- Show your tickets and passes faster, even in low-signal areas.\n- Quick checkout: mobile wallet and qvik payments are now available from the cart.\n- More flexible refund experience.\n- Seat change alerts for passengers with seat reservations.\n- Push notifications with key trip details for passengers traveling with a point-to-point ticket.\n- Refined seat selection from the seat map and pass purchasing.\n- Bug fixes for even smoother performance."
+    },
     {
       "version": "2.8.6-prod",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/m%C3%A1v/hu.mav.emmapp",
+    "checkedAt": "2026-12-18T06:56:41.313Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download MÁVPlusz APK for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:55:14.096Z"
+  "fetchedAt": "2026-12-18T06:56:40.626Z"
 }

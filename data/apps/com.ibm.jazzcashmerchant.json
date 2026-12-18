@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 143987,
+  "ratings": 144196,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.2.47",
+  "version": "1.2.48",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 28, 2021",
   "updated": "2026-12-17",
-  "recentChanges": "- Product Enhancements &amp; Security Improvements",
+  "recentChanges": "What’s New\n\n- Location permission is now mandatory to log in to the JazzCash Business App.\n- ⁠Enable location services on your device to access the app.\n- Improved security through location based verification.\n\nUpdate your app to the latest version for an enhanced experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ibm.jazzcashmerchant&hl=en&gl=us",
   "privacyPolicy": "https://www.jazzcash.com.pk/tc/",
   "versionHistory": [
+    {
+      "version": "1.2.48",
+      "date": "2026-12-17",
+      "changes": "What’s New\n\n- Location permission is now mandatory to log in to the JazzCash Business App.\n- ⁠Enable location services on your device to access the app.\n- Improved security through location based verification.\n\nUpdate your app to the latest version for an enhanced experience."
+    },
     {
       "version": "1.2.47",
       "date": "2026-12-17",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:20:01.074Z"
+  "fetchedAt": "2026-12-18T06:36:59.554Z"
 }

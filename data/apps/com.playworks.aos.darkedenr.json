@@ -21,19 +21,24 @@
   "video": "https://www.youtube.com/embed/q3vs-d6he6s?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
-  "version": "1.0.4",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.0.5",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 26, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "다크에덴R 정식 론칭!",
+  "updated": "2026-12-16",
+  "recentChanges": "1. 게임 개선 사항 적용\n2. 버그 수정",
   "playUrl": "https://play.google.com/store/apps/details?id=com.playworks.aos.darkedenr&hl=en&gl=us",
   "privacyPolicy": "http://de-op.playworks.co.kr:9091/api/darkedenm/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-16",
+      "changes": "1. 게임 개선 사항 적용\n2. 버그 수정"
+    },
     {
       "version": "1.0.4",
       "date": "2026-12-09",
@@ -134,5 +139,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:57:01.712Z"
+  "fetchedAt": "2026-12-18T07:02:21.966Z"
 }

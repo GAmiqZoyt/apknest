@@ -1,0 +1,142 @@
+{
+  "appId": "de.twokit.video.tv.cast.browser.firetv",
+  "slug": "tv-cast-for-fire-tv",
+  "title": "TV Cast for Fire TV",
+  "summary": "Browser for Fire TV to stream webvideos, online movies, livestreams in HD",
+  "description": "Upgrade your Fire TV to watch webvideos, online movies, livestreams and live-tv shows directly on your biggest screen with the no#1 web video streamer. You don't need a difficult media server. Mp4, m3u8, hls livestreams, video over https and of course Full HD are supported.\n\n\n*** This app only works with a Amazon Fire TV or Fire TV Stick ***\n\n\nWith Video & TV Cast you can browse through the web and stream or cast any video you want on your Fire TV. Just navigate to your favorite website and send the embedded video with a single tap to your Fire TV. The discovered video will be shown below the browser. A tap on the video link will send it to your Fire TV immediately. \n\n\n>>> IMPORTANT NOTES, PLEASE READ\n\n* NOT SUPPORTED Videos: Flash video, Google Play movies, Netflix, Amazon and HBO and other DRM protected videos web-videos, online-movies, livestreams and live-tv shows.\n\n* Please test your websites and videos in the free edition! If casting fails, upgrading will NOT make it work magically.\n\n* The app does NOT mirror your full Android device, it just pushes the video part of a website to your Fire TV. \n\n* To play mp4, m3u8 or other videofiles directly on Fire TV just enter or paste the full video-url in the browser address bar.\n\n* Sometimes it is necessary to play the video on your Android device before the link gets detected for casting.\n\n* If you use Android 5.0 or later, please make sure to install the latest official Google WebView Update from the Play Store: https://play.google.com/store/apps/details?id=com.google.android.webview\n\n* If the connection does not work, please try to restart your Android device, Fire TV and wifi router.\n\n* If a specific web-video, online-movie, livestream or live-tv show does not cast, please check our FAQ or send the website and video link to info@video-tv-cast.com by using the report feature in the app. We will try to add support for your video as soon as possible. Leaving negative Play Store reviews without any information about your issue will not give us a chance to help you.\n\n* Security Note: For your safety Video & TV cast only needs minimal Android permissions to work. Unlike others we do NOT access your identity data, accounts, device id, phone status, gps location or contacts. Please always check the required app permissions before you trust and install any Android app.\n\n* Refunds: Only within 24 hours after purchase. Please submit the Google Purchase ID.\n\n\n>>>  QUICK START GUIDE\n\n1) Wait some seconds until the red icon in the menu bar changes to a filled white icon. If your Fire TV is not found, please restart the app.\n\n2) Google your favorite video (e.g. on youtube) or enter the video-url directly in the browser address bar by tapping on the pen icon in the menu bar.\n\n3) Wait some seconds until the video link (mp4, m3u8, etc.) is shown below the browser. If \"No videolink found to cast\" stays, please play the video locally in the browser first and open it in fullscreen mode, then wait some seconds.\n\n4) After the link is detected tap on \"Tap here to cast\" below the browser and casting will start. \n\n5) Enjoy your web-video, online-movie, livestream or live-tv show and share our app on Twitter or Facebook :)\n\n\n>>> A MESSAGE FROM THE DEVELOPERS\n\nIf you have suggestions or discover any problems with Video & TV Cast, please let us know at info@video-tv-cast.com. We will help you as soon as we can.\n\nIf you like the app, please support us by giving a 5-star rating on Google Play. Thank you for all your support!\n\nDisclaimer: This app is not affiliated with Amazon, Fire TV or any other trademark mentioned here. This app was not created or endorsed by Amazon.",
+  "developer": "2kit consulting",
+  "developerWebsite": "https://video-tv-cast.com",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/kYbmRWaZkZ6pWGS3fJbryiyQcWZwH7K5kZwFKUHWewF9ymwbzjG09QFPDPAHKqewY5x4tiLKEmZvNhgJVY-i-A",
+  "headerImage": "https://play-lh.googleusercontent.com/zTGMUQ1bSFW_7XupGLKFFlDHsz3LDIFyiANYhHjqDwhET94gc2e4kcfxp5JO21D8fdkAzzPndVWf2qpexKegeQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/mVT-2zk2aqpw5zNs3qLufOj4lgwUzvYE9ZPf1VaF9TpHW8jPHBj98KsdVQq8hNHVl5F4-_0tOkB5c1hnsW2Gi04",
+    "https://play-lh.googleusercontent.com/BJBVyvfK_GNchLV_xHqx5X3c8OdwkXR-hKqkOuRXoCEsVtevx6zpVs-nNHJAN4Dpdog0OU6v1QkJcOrCu2sVsg",
+    "https://play-lh.googleusercontent.com/R3XVGlnzlxSgieTVZUejRaHlBB8Cjqb3S3DOQQ-Mu3oB7b41TsgN5y7IE2mXCONQh1p-t5XwbQjNDhsOwR56q-w",
+    "https://play-lh.googleusercontent.com/2jAFFZOHjBWE9EXTdDd7XuQfCanC-YMhchU7mzpFVJCnCwUx8HChVJVY9xx9Ah9wZ_kjrlhoC6pITrVZbOGa",
+    "https://play-lh.googleusercontent.com/MYYVMRvOPcw11O8LVptwkvKXFwKswDU5wC5v7pf82iNHge45hT7Dtmbp_lP9ll09nf5SWzRtJZV4HExJGuMX",
+    "https://play-lh.googleusercontent.com/sZ_hZIT5YZE9L7yX5aKsIG_hu-ideaa3MRbqsPWSGqMYknwvdtAjwidHWT8-TPeabXw-u1RM93_5IcYmsiru8pA",
+    "https://play-lh.googleusercontent.com/hQOVv7Zm0RF9FLHPMuFyvfs-6CWBKHGtFnaRfZ1TegTUi_8hA57-Xn0dmgvPV2ziYDDnDKvOfB6jcWCL70_t3Q",
+    "https://play-lh.googleusercontent.com/2jAFFZOHjBWE9EXTdDd7XuQfCanC-YMhchU7mzpFVJCnCwUx8HChVJVY9xx9Ah9wZ_kjrlhoC6pITrVZbOGa"
+  ],
+  "video": "",
+  "score": 3.8,
+  "ratings": 11437,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "2.49",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jan 22, 2016",
+  "updated": "2026-10-16",
+  "recentChanges": "- Bugfixes\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services.",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.firetv&hl=en&gl=us",
+  "privacyPolicy": "http://video-tv-cast.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "2.49",
+      "date": "2026-10-16",
+      "changes": "- Bugfixes\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "TV Cast for Fire TV APK Download - Official App",
+    "metaDescription": "Easily stream web videos and livestreams to your Amazon Fire TV with the TV Cast for Fire TV app. Download the original APK for a smooth viewing experience.",
+    "intro": [
+      "TV Cast for Fire TV is an entertainment utility designed for users who want to view online movies, web videos, and livestreams directly on their living room television. Developed by 2kit consulting, this app acts as a bridge between your mobile device and your Amazon Fire TV hardware.",
+      "The application simplifies the process of sending web content to your television screen. Instead of relying on complex media servers, you can navigate the web using the built-in browser and send supported video formats to your Fire TV with a single tap."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Direct Web Streaming",
+        "text": "Browse the internet using the integrated browser to find your favorite videos and stream them straight to your Fire TV."
+      },
+      {
+        "title": "Wide Format Support",
+        "text": "The app handles common streaming formats like MP4, HLS, and m3u8 streams, ensuring you can enjoy high-definition content."
+      },
+      {
+        "title": "Simple Navigation",
+        "text": "The interface is built for efficiency; once a video link is detected, a simple tap allows you to push the media to the big screen."
+      },
+      {
+        "title": "Direct URL Entry",
+        "text": "Users can paste a direct video link into the address bar to initiate playback immediately without searching."
+      },
+      {
+        "title": "Privacy Focused",
+        "text": "The application requests minimal permissions and does not access your sensitive personal information, contacts, or location."
+      }
+    ],
+    "benefits": [
+      "Turn your Fire TV into a powerful web streamer without extra hardware.",
+      "Enjoy high-quality HD video content from your web browser.",
+      "Benefit from a straightforward, user-friendly interface.",
+      "Protect your privacy with an app that minimizes data access requirements."
+    ],
+    "useCases": [
+      {
+        "title": "Casual Movie Nights",
+        "text": "Quickly find and cast online movies or web-based video content to enjoy on your large TV screen."
+      },
+      {
+        "title": "Livestream Viewing",
+        "text": "Watch your favorite live broadcasts or streaming events directly from the web on your Fire TV."
+      },
+      {
+        "title": "Quick Media Sharing",
+        "text": "Easily pull up a video URL on your phone and display it for friends and family to see on the television."
+      }
+    ],
+    "pros": [
+      "Supports Full HD streaming.",
+      "No complicated media server setup required.",
+      "Respects user privacy with minimal permission requests.",
+      "Simple, one-tap casting mechanism."
+    ],
+    "cons": [
+      "Does not support DRM-protected content like Netflix or Amazon Prime.",
+      "Cannot mirror your entire Android device display.",
+      "Requires an Amazon Fire TV or Fire TV Stick to function."
+    ],
+    "whatsNew": "The latest version of the app includes routine bugfixes to improve overall stability and performance.",
+    "faqs": [
+      {
+        "q": "Is TV Cast for Fire TV free to use?",
+        "a": "Yes, there is a free edition available. You can test your websites and videos to ensure they work before considering any in-app purchases."
+      },
+      {
+        "q": "Is the app safe to install?",
+        "a": "Yes, the app is safe. It requires only the essential permissions needed for casting and does not access your identity, contacts, or GPS location."
+      },
+      {
+        "q": "Does this work on standard Android TV?",
+        "a": "No, this app is specifically designed to work only with Amazon Fire TV or Fire TV Stick devices."
+      },
+      {
+        "q": "Can I watch Netflix through this app?",
+        "a": "No, the app does not support DRM-protected videos, which includes services like Netflix, Google Play Movies, or Amazon content."
+      },
+      {
+        "q": "What should I do if my video is not casting?",
+        "a": "First, try playing the video locally on your Android device first. If it still fails, ensure your devices are on the same Wi-Fi network and restart your router and Fire TV."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.49",
+    "writtenAt": "2026-12-18T07:14:59.128Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:59:01.063Z"
+}

@@ -2,7 +2,7 @@
   "appId": "com.studiosoolter.screenmirroring.miracast.apps",
   "slug": "screen-mirroring-tv-miracast",
   "title": "Screen Mirroring - TV Miracast",
-  "summary": "Mirror screen, live streams and movies to Roku, Chromecast, Fire TV, &amp; more",
+  "summary": "Screen mirroring &amp; TV cast to Roku, Chromecast, Fire TV, &amp; more",
   "description": "Screen Mirroring - Cast To TV, Helps you mirror your screen effortlessly\n\nLooking to share your phone's screen on your TV?  Screen Mirroring - TV Cast To TV offers a seamless and stable screen mirroring experience, letting you enjoy everything from photos and videos to mobile games and live streams on the big screen.  Simply connect your Android device to your Smart TV and experience the ultimate in screen sharing convenience.\n\nWhy Choose Screen Mirroring App?\n\n* Effortless Setup: Quickly and easily mirror your screen with just a few taps. Our intuitive interface makes screen mirroring simple for everyone.\n* Broad Compatibility: Supports a wide range of Smart TVs (LG, Samsung, Sony, TCL, Xiaomi, Hisense, etc.), Chromecast, Amazon Fire TV, Roku, and more.  Check your device's compatibility for the best experience.\n* High-Quality Streaming: Enjoy smooth, high-quality mirroring for videos, photos, music, and more.  Stream movies from your phone to your TV with ease, enjoying a cinematic experience from the comfort of your couch.\n* Enhanced Mobile Gaming: Take your mobile gaming to the next level! Mirror your gameplay onto your TV for an immersive, large-screen experience.\n* Built-in Shortcuts:  Quickly access YouTube, photos, videos, your web browser, audio files, and Google Drive directly within the app for instant screen sharing.\n* Convenient Web Browsing: Browse the web on your TV with our integrated browser.  Stream content from your favorite websites without the need for additional apps.\n* Remote Control Functionality: Control your mirrored content directly from your phone with our handy remote control feature.\n* Secure and Stable Connection:  Enjoy uninterrupted screen mirroring with a secure and stable connection. (Ensure your VPN is off before connecting.)\n\nPerfect for:\n\n* Entertainment:  Watch movies, videos, and photos on the big screen.\n* Gaming:  Enjoy an enhanced gaming experience on your TV.\n* Presentations: Share presentations and documents wirelessly.\n* Family Sharing:  View photos and videos with loved ones on a larger display.\n\nHow to Mirror Your Screen:\n\n1. Ensure your TV and phone are connected to the same Wi-Fi network.\n2. Open the Screen Mirroring - Cast To TV app.\n3. Select your TV from the list of available devices.\n4. Start mirroring and enjoy!\n\nDownload Screen Mirroring - Cast To TV for FREE today and transform your TV into an extension of your phone!\n\nContact: contact@sooltr.com",
   "developer": "Sooltr LLC",
   "developerWebsite": "https://screenmirroring.io/",
@@ -12,7 +12,7 @@
     "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/IDqzpoEp4xC3thbmZ9np82qo8nvyNpIBqhpgDSWJYokRuKDzvBv5iBhoRXMhZAolpP_RlH35gxwuPwRAFrXPwoQ",
-  "headerImage": "https://play-lh.googleusercontent.com/Wusdc91ygFIuSHv5TbiaOKVSjk8zWt91_y0MlpIB60_cDCK3qDdUcuJpOre53dEhk5msXUg27K1iNj6EiWTB1Q",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphbJenYXMlFv0IgxMbMdzj-ZIeVAIl6cU2t0lQ176YsYIAqFfazlrO6Oycfghq39bdjf7uMlMQ4mM7VI_FetUiWeSgUREg",
   "screenshots": [
     "https://play-lh.googleusercontent.com/dv-MyJwZtaNg-Nism0Y0U5wpq4oc8QRdS-qW2nERQ8sT2XPTvADRPNelUiruQElItmHmT5-89TCo9idfdtn0",
     "https://play-lh.googleusercontent.com/q7wNK0T37SOAVtZ5GcGEKpN-3xmfGxEWAETqbUVIWC8gYdHn-eyCDHQL96nKTxDz77c-yrTUFfjXD4AoSsvnCg",
@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/YWfg83hFAOM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 773101,
+  "ratings": 787755,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "4.0.0.330",
+  "version": "4.0.0.332",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 2, 2020",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "recentChanges": "- Bug fixes.\n- Performance improvements.\n- Cast to TV improvements.\n- Cast for Chromecast improvements.\n- Roku Remote TV",
   "playUrl": "https://play.google.com/store/apps/details?id=com.studiosoolter.screenmirroring.miracast.apps&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/studiosoolter/home",
   "versionHistory": [
+    {
+      "version": "4.0.0.332",
+      "date": "2026-12-15",
+      "changes": "- Bug fixes.\n- Performance improvements.\n- Cast to TV improvements.\n- Cast for Chromecast improvements.\n- Roku Remote TV"
+    },
     {
       "version": "4.0.0.330",
       "date": "2026-12-11",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:57:23.762Z"
+  "fetchedAt": "2026-12-18T06:59:03.388Z"
 }

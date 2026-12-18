@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 491044,
+  "ratings": 491114,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2026.24.0",
+  "version": "2026.24.1",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 16, 2011",
   "updated": "2026-12-15",
-  "recentChanges": "NEW:\n- An artist&#39;s albums, singles and EPs now show before their popular tracks.\n- Browse your photo libraries, view photos and videos full screen, and play them as a slideshow.\n- List cards on profiles show who can see each list.\n- Live TV plays without conversion when your device can decode the channel, with a new Live TV Direct Play setting to turn it off.\n- Long titles that don&#39;t fit now scroll in a continuous loop instead of sliding out of view.\n\nMuch more, see https://l.plex.tv/h9HDtkm",
+  "recentChanges": "FIXES:\n- Changing a setting while a channel or video is starting no longer shows an error\n- Chapter names no longer show up as subtitles on MP4 videos with chapters.\n- Coming back to a video that had been paused for a long time showed an error instead of letting you press play.\n- Dolby TrueHD movies played too fast, stuttered and kept rebuffering when the server converted the video.\n- Fixed Live TV channels losing their sound after an ad.\n\nMuch more, see https://l.plex.tv/h9HDtkm",
   "playUrl": "https://play.google.com/store/apps/details?id=com.plexapp.android&hl=en&gl=us",
   "privacyPolicy": "https://plex.tv/legal",
   "versionHistory": [
+    {
+      "version": "2026.24.1",
+      "date": "2026-12-15",
+      "changes": "FIXES:\n- Changing a setting while a channel or video is starting no longer shows an error\n- Chapter names no longer show up as subtitles on MP4 videos with chapters.\n- Coming back to a video that had been paused for a long time showed an error instead of letting you press play.\n- Dolby TrueHD movies played too fast, stuttered and kept rebuffering when the server converted the video.\n- Fixed Live TV channels losing their sound after an ad.\n\nMuch more, see https://l.plex.tv/h9HDtkm"
+    },
     {
       "version": "2026.24.0",
       "date": "2026-12-07",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:22:25.352Z"
+  "fetchedAt": "2026-12-18T06:41:08.634Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 34850,
+  "ratings": 34905,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.43.2",
+  "version": "1.43.3",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-27",
+  "updated": "2026-12-15",
   "recentChanges": "En esta nueva versión, hemos perfeccionado funcionalidades de la aplicación para mejorar tu experiencia de compra. ¡Actualiza tu Ripley App y disfruta al máximo de estas",
   "playUrl": "https://play.google.com/store/apps/details?id=cl.ripley.rapp&hl=en&gl=us",
   "privacyPolicy": "https://ripley.zendesk.com/hc/es-419/articles/360046230294-15-Privacidad-y-protecci%C3%B3n-de-datos",
   "versionHistory": [
+    {
+      "version": "1.43.3",
+      "date": "2026-12-15",
+      "changes": "En esta nueva versión, hemos perfeccionado funcionalidades de la aplicación para mejorar tu experiencia de compra. ¡Actualiza tu Ripley App y disfruta al máximo de estas"
+    },
     {
       "version": "1.43.2",
       "date": "2026-11-27",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:49:02.033Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Ripley: Compras Online APK",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:44:47.464Z"
+  "fetchedAt": "2026-12-18T06:49:01.706Z"
 }

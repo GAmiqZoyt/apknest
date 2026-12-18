@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 34267,
+  "ratings": 34376,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.112",
+  "version": "2.113",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 17, 2021",
-  "updated": "2026-12-10",
-  "recentChanges": "Seguimos mejorando la app para que disfrutes de una navegación más fluida, incluimos mejoras en la experiencia de nuestra sección de ofertas para que continúes aprovechando los descuentos disponibles en nuestra red de comercios aliados y continúes haciendo tu vida cada vez más addi.",
+  "updated": "2026-12-17",
+  "recentChanges": "En esta versión mejoramos las recomendaciones del Marketplace para que encuentres más fácil lo que te gusta, y la app ahora funciona más rápido y fluida. Todo para que tu vida sea cada vez más addi.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.addimobile&hl=en&gl=us",
   "privacyPolicy": "https://co.addi.com/pp",
   "versionHistory": [
+    {
+      "version": "2.113",
+      "date": "2026-12-17",
+      "changes": "En esta versión mejoramos las recomendaciones del Marketplace para que encuentres más fácil lo que te gusta, y la app ahora funciona más rápido y fluida. Todo para que tu vida sea cada vez más addi."
+    },
     {
       "version": "2.112",
       "date": "2026-12-10",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:49:19.362Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Addi Shop APK: Buy Now, Pay Later App",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:44:54.905Z"
+  "fetchedAt": "2026-12-18T06:49:18.944Z"
 }

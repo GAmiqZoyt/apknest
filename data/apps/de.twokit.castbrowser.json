@@ -1,0 +1,147 @@
+{
+  "appId": "de.twokit.castbrowser",
+  "slug": "tv-cast-for-chromecast-castbrowser",
+  "title": "TV Cast for Chromecast",
+  "summary": "Browser for Chromecast to stream webvideos, online movies, IPTV &amp; HD livestreams",
+  "description": "Video & TV Cast is the TOP Browser App for video streaming with 10,000,000 users on Android + iOS\n\n\nUpgrade your Chromecast Player to watch webvideos, online movies, IPTV, livestreams and live-tv shows directly on your biggest screen with the no#1 web video streamer. Mp4, m3u8, hls livestreams, video over https and of course Full HD are supported.\n\n\n*** This app only works with all Chromecast devices from Google and Google Cast / Android TV powered device ***\n\n\nWith Video & TV Cast you can browse through the web and stream or cast the World Cup or any video you want on your Chromecast Player. Just navigate to your favorite website and send the embedded video with a single tap to your Chromecast. The discovered video will be shown below the browser. A tap on the video link will send it to your Chromecast Player immediately. \n\n\n>>> IMPORTANT NOTES, PLEASE READ\n\n* NOT SUPPORTED Videos: Flash video, Google Play movies, Netflix, Amazon and HBO and other DRM protected videos web-videos, online-movies, IPTV, livestreams and live-tv shows.\n\n* Please test your websites and videos in the free edition! If casting fails, upgrading will NOT make it work magically.\n\n* The app does NOT mirror your full Android device, it just pushes the video part of a website to your Chromecast. \n\n* To play mp4, m3u8 or other videofiles directly on Chromecast just enter or paste the full video-url in the browser address bar.\n\n* Sometimes it is necessary to play the video on your Android device before the link gets detected for casting.\n\n* If the connection does not work, please try to restart your Android device, Chromecast and wifi router.\n\n* If a specific web-video, online-movie, IPTV, livestream or live-tv show does not cast, please check our FAQ or send the website and video link to info@video-tv-cast.com by using the report feature in the app. We will try to add support for your video as soon as possible. Leaving negative Play Store reviews without any information about your issue will not give us a chance to help you.\n\n* Security Note: For your safety Video & TV cast only needs minimal Android permissions to work. Unlike others we do NOT access your identity data, accounts, device id, phone status, gps location or contacts. Please always check the required app permissions before you trust and install any Android app.\n\n* Refunds: Only within 24 hours after purchase. Please submit the Google Purchase ID.\n\n\n>>>  QUICK START GUIDE\n\n1) Wait some seconds until the red icon in the menu bar changes to a filled white icon. If your Chromecast is not found, please restart the app.\n\n2) Google your favorite video (e.g. on youtube) or enter the video-url directly in the browser address bar by tapping on the pen icon in the menu bar.\n\n3) Wait some seconds until the video link (mp4, m3u8, etc.) is shown below the browser. If \"No videolink found to cast\" stays, please play the video locally in the browser first and open it in fullscreen mode, then wait some seconds.\n\n4) After the link is detected tap on \"Tap here to cast\" below the browser and casting will start. To stop casting, please tap on the cast icon in the menu bar.\n\n5) Enjoy your web-video, online-movie, IPTV, livestream or live-tv show and share our app on Twitter or Facebook :)\n\n\n>>> A MESSAGE FROM THE DEVELOPERS\n\nIf you have suggestions or discover any problems with Video & TV Cast, please let us know at info@video-tv-cast.com. We will help you as soon as we can.\n\nIf you like the app, please support us by giving a 5-star rating on Google Play or purchasing one of the addons. Thank you for all your support.\n\nDisclaimer: This app is not affiliated with Google or any other trademark mentioned here. Chromecast is a trademark of Google LLC.",
+  "developer": "2kit consulting",
+  "developerWebsite": "https://video-tv-cast.com",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/kisc0HcupRO_yPAGRRmhR6ocCVRGvJH848jpvlKvCvOqRkJB_U2oAWTKvqE0FidGZH0gzUfyOf9pao5y6uVf",
+  "headerImage": "https://play-lh.googleusercontent.com/ow5_LN6CHlnL1tcia_GVhUm_-yyEiSmR2l94v_Ztpq7IOMQrhPLgl1liWH3z-zpC25bEspuhylzCum_vALMPiA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/eNTsH5pXRKTE313dAekqb1K_H-X4g2o401ahF0fMeGx0y5O3Y7Vyog-JyKcfHMeiSUUMXJQdDDw2Xc8EkqY_lg",
+    "https://play-lh.googleusercontent.com/cvsU2cxWqdoWyc-oqs_Hb6f0dEfG8XntokbPLU_xGjkmaXMD06Rsnc_beO_XOzLSkfPpE_BRnez3hPrJSSKL",
+    "https://play-lh.googleusercontent.com/lI47OoYsqfQV34byLe3i9P79MbS1fqCRBVKYQ2RopIzqL5oinzkMCVr1tIeQs3bRNo89VGAI_4wBOIKoQjGASQ",
+    "https://play-lh.googleusercontent.com/V-BPkS0addL6WituBEF6Xlc_htjFedCPi-djvOdhhD2jmCzuY1e2KdUNOQiWaSH2kP701W5d_OpuT9zp50Vubg",
+    "https://play-lh.googleusercontent.com/3pecyzWjKqeCnw3bovbg62VLFrNTHDCbySSmzUBLnWYyswId3S5ZnKBXll6U3DgLCrqRWdH6eIaO4XwwKTvhrF8",
+    "https://play-lh.googleusercontent.com/H4Dpf0ZwMTmIcbRh_qWcQNxVNgHI8DyulzHrVDMdCN8WsK1pF6K8uXiJtsxdk2G9pQTyu77UsMob_H-GHNWD",
+    "https://play-lh.googleusercontent.com/MM37Mv-kEV8kQzdZ5r9FPZnFHr3Om2BOjHLYHC2NRi4XF1iz-Etuu9ESlJvKF2CdBHUDkMee09EuTEyIehUnOg",
+    "https://play-lh.googleusercontent.com/V-BPkS0addL6WituBEF6Xlc_htjFedCPi-djvOdhhD2jmCzuY1e2KdUNOQiWaSH2kP701W5d_OpuT9zp50Vubg"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 46782,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "2.82",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jun 27, 2015",
+  "updated": "2026-08-20",
+  "recentChanges": "- Bugfixes and small improvements\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services.",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.twokit.castbrowser&hl=en&gl=us",
+  "privacyPolicy": "http://video-tv-cast.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "2.82",
+      "date": "2026-08-20",
+      "changes": "- Bugfixes and small improvements\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "TV Cast for Chromecast APK | Download Free for Android",
+    "metaDescription": "Easily stream web videos, movies, and livestreams to your TV with TV Cast for Chromecast. Download the official app on ApkNest.",
+    "intro": [
+      "TV Cast for Chromecast is a browser-based application designed to help you send web-based media from your phone to your television. It is built specifically for users who want to watch online videos, movies, and live broadcasts on a larger display.",
+      "Developed by 2kit consulting, this tool simplifies the casting process. Instead of mirroring your entire phone screen, the app focuses on detecting video content directly from web pages and sending that specific stream to your connected Google Cast or Android TV device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Direct Web Streaming",
+        "text": "Browse the internet within the app to find and play videos, movies, and live streams on your television."
+      },
+      {
+        "title": "Wide Format Compatibility",
+        "text": "The app supports various video formats including mp4, m3u8, and hls streams for versatile viewing."
+      },
+      {
+        "title": "Simple Casting Interface",
+        "text": "Once a video is detected on a website, you can begin casting it to your screen with a single tap."
+      },
+      {
+        "title": "Full HD Support",
+        "text": "Enjoy your favorite online content in high definition directly on your supported TV device."
+      },
+      {
+        "title": "Custom URL Casting",
+        "text": "If you have a direct video link, you can paste it into the browser address bar to stream it immediately."
+      },
+      {
+        "title": "Privacy Focused",
+        "text": "The app requests minimal permissions and does not access your sensitive personal data like contacts, location, or device identity."
+      }
+    ],
+    "benefits": [
+      "Watch web content on a larger TV screen.",
+      "Easy to use interface for quick casting.",
+      "Does not require full screen mirroring.",
+      "Compatible with Google Cast and Android TV devices.",
+      "High quality video playback support."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming Online Media",
+        "text": "Easily pull up your favorite web videos and move them from your mobile browser to the living room TV."
+      },
+      {
+        "title": "Watching Live Events",
+        "text": "Use the app to cast live broadcasts or streaming events directly to your television set."
+      },
+      {
+        "title": "Viewing Direct Video Links",
+        "text": "Paste specific video URLs to bypass website navigation and jump straight to playback on your TV."
+      }
+    ],
+    "pros": [
+      "Very easy to set up and navigate",
+      "Does not collect unnecessary personal data",
+      "Supports a wide range of video formats",
+      "Reliable performance for web-based streams"
+    ],
+    "cons": [
+      "Cannot cast DRM protected content like Netflix",
+      "Does not support full screen mirroring",
+      "Some websites may require local playback before detection"
+    ],
+    "whatsNew": "The latest version includes minor bug fixes and general performance improvements for a smoother experience.",
+    "faqs": [
+      {
+        "q": "Is TV Cast for Chromecast free?",
+        "a": "Yes, there is a free edition available for testing and basic streaming."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it requests minimal device permissions and does not access personal information like contacts or location."
+      },
+      {
+        "q": "Does it work with Android TV?",
+        "a": "Yes, the app is compatible with Google Cast and Android TV powered devices."
+      },
+      {
+        "q": "Can I stream Netflix with this app?",
+        "a": "No, this app does not support videos protected by DRM, including Netflix, Amazon, or Google Play movies."
+      },
+      {
+        "q": "What should I do if a video does not cast?",
+        "a": "Try playing the video locally in the app browser first, or restart your Android device, TV, and router."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.82",
+    "writtenAt": "2026-12-18T07:11:48.004Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:59:07.230Z"
+}

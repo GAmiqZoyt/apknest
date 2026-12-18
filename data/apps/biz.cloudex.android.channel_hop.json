@@ -1,0 +1,147 @@
+{
+  "appId": "biz.cloudex.android.channel_hop",
+  "slug": "channelhop-live-tv-worldwide",
+  "title": "ChannelHop - Live TV Worldwide",
+  "summary": "Watch live TV from official broadcaster streams by country, language and genre",
+  "description": "ChannelHop brings together live TV that broadcasters, and the streaming services they work with, publish free on the internet. News, sports, movies, music, kids, weather and more from around the world: pick a country, language or genre, tap a channel and it plays. No sign-up needed.\n\nOFFICIAL STREAMS ONLY\nThe public iptv-org database mixes broadcasters' own streams with third-party re-broadcasts. ChannelHop lists a stream only when it comes from the channel's own website domain, an official streaming service or the broadcaster's content delivery network. Re-broadcasts and adult channels are left out.\nChannelHop does not host, record or relay video and is not affiliated with any broadcaster. Rights holders can ask for removal in Settings → For rights holders.\n\nKEY FEATURES\n\n■ Find channels fast\nFilter by country, language and genre (news, sports, movies, music, kids, weather, documentary, shopping and more), search by name and sort the list. The New filter shows channels added in the last two weeks.\n\n■ Discover something new\n• Hop: one tap plays a random channel, skipping ones known not to work\n• Featured genre shelves, and a world map to pick a country\n• TV Passport: collect a stamp for each country you watch and earn badges\n• For you: picks based on what you watch, plus a shelf for the language you're learning\n\n■ Radio\nListen to radio stations from around the world, held to the same official-stream rules as TV.\n\n■ AI search and translation\nDescribe what you feel like watching and AI finds matching channels, or translate program info into your language. Uses your own Google Gemini API key; nothing is sent until you tap.\n\n■ Dead channels hidden automatically\nChannelHop checks that each stream really plays from your device, so region locks are judged as you see them. On Wi-Fi every channel is checked daily, and only streams that keep failing are hidden. If a channel won't play, it tries its other streams, tells you why and suggests similar channels.\n\n■ Favorites and history\nUnlimited favorites in your own order, recently watched channels, and hiding channels you don't want. Export and import them anytime.\n\n■ Easy player\n• Change channels with buttons, a sideways swipe or a channel number\n• Choose quality, audio track, subtitles and picture size\n• Drag down to minimize, up for full screen, pinch to zoom\n• Reconnects automatically and jumps back to live\n\n■ Mini player and Chromecast\nKeep watching in a small bar while you browse, or cast to your TV.\n\n■ More\n• Android TV and Google TV support with remote control\n• Now and next programs, and a Guide tab by country\n• Sleep timer and a quality limit on mobile data\n• Light and dark appearance, tablet and landscape layouts\n• Available in 40 languages\n\nPREMIUM (ONE-TIME PURCHASE)\nWatching, finding, favorites, automatic checks, the player, the mini player and Chromecast are free, forever. Premium unlocks the extras below with one purchase. It is NOT a subscription, with no trial and no limits.\n• Multi-view: 2 to 4 channels at once; sound comes from the one you tap\n• Picture-in-picture when you go home, and audio with the screen off\n• Full 48-hour guide, guide grid, program reminders and keyword alerts\n• AI picks for now, AI translation of the full guide, and AI that explains what's on screen\n• Android Auto: favorites, recents and radio in your car\n• Favorite groups, home screen widget and channel shortcuts\n• Kids mode with PIN, and hiding genres\n• Sleep timer that stops when the program ends, and color themes\n\nPRIVACY\nNo account. Favorites and history stay on your device. AI features send what you type, program info or a video frame to Google's Gemini API with your key, only when you use them. Crash reports are sent to fix bugs.\n\nPLEASE NOTE\n• Channels and availability are up to each broadcaster; some are unavailable at certain hours or in some regions, and not every national channel is included.",
+  "developer": "CloudEx Inc.",
+  "developerWebsite": "https://channelhop.cloud-ex.biz/",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/7pSIuJn6QLcM3Myf-hn6yVBG9NmDjKkJQAz_ApqFk_p4-0tXFDIiPcG4gTzcbanjdU5cVZOzXE2kRu0jxXaAzQ",
+  "headerImage": "https://play-lh.googleusercontent.com/88dTkcVdgRBSwJxKU-Q_Jr9lr_yTe-b5xhvE9DKTdqL5OYdSi3zXr0xVv1BAV51Kcu838yUgp-l3k5LYAokrEqQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/lXDH7jnBeKg70yh5LbxCgCqSJePo9bYWky2kjdvfOcJVcHgSMQiIM23CGwp1EXUmURJQc-7Dr3Wd1vdb0lhHGw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZd5RLahKvSbFq7-5KRCTIBoUxeB3ebnKcAZIQ8YjnCl8STyKmMF45JJvOsL3qyrhXxoIm10bSDKJI5UigMHZtzV6nlDHaM",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha4p_5JWifkOR55LvSU0tNfZIii3Dn077Ju0fTc2AI0g3x2UThVKM3NVTjP3TDA5Z9V648qRD0j4T3MbYe0-vN-PxGfpQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYRDD-4mcuZtMAoHe9fKf5o1NesI1HWdIO4t08QBW9F2HBnILFoUUZhEXVx1ll3xQMq7JQXv3sCc61ZIKVv0QJ4fS_xqg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha8_RHSQM1NYcIi0rTgGAYDnCdzMJl4PhUvkctzfP8d-jqGef-VKMyF2SqhfyA--gIo6ckplNE84ZDNJsWRp8TNpUaILjU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaPCJEuFPCGhC9-D9JQUcI8EzaAmzB-KUFabnfs3L6no8O1oyzOvYjxW6YzNoHmnw3ZjsBYtpfLe5DiKEYb-zhD_hFY0A",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYJf6bRv8txDlkMQbfbTw7GtyklmRQ0ov-WS1b4jUTT9F-WkIxrBnqztfG6C6ciw62YkCvLZ_r5neBfj9bDEXWIM8IwbPo",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbRnmheDSuYx-aZquK4JGr2SBHW6VNCTQOiFWXRAiQf5b1Kr7igjIUR1j1o2ZDC-czyerMky7QOqxeMjqlJ8kDEOc_PSA"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.3.2",
+  "androidVersion": "8.0",
+  "contentRating": "Teen",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 9, 2026",
+  "updated": "2026-12-16",
+  "recentChanges": "Improvements &amp; bug fixes\n\n• Fixed a rare crash when pressing the play button on headphones or in the notification",
+  "playUrl": "https://play.google.com/store/apps/details?id=biz.cloudex.android.channel_hop&hl=en&gl=us",
+  "privacyPolicy": "https://channelhop.cloud-ex.biz/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.3.2",
+      "date": "2026-12-16",
+      "changes": "Improvements &amp; bug fixes\n\n• Fixed a rare crash when pressing the play button on headphones or in the notification"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "ChannelHop - Live TV Worldwide APK for Android",
+    "metaDescription": "Discover official live TV and radio streams from around the world. Download ChannelHop to watch news, sports, and entertainment on your Android device.",
+    "intro": [
+      "ChannelHop is an entertainment app that gathers live TV and radio broadcasts from official sources across the globe. Designed for users who want a central place to access content by country, language, or genre, this app provides a straightforward viewing experience without requiring any account sign-ups.",
+      "The app distinguishes itself by focusing exclusively on official broadcaster streams. By prioritizing content directly from network domains and service providers, it ensures a reliable and legitimate experience. It also includes useful navigation tools like a world map, genre shelves, and helpful AI integration to help you discover programs you actually enjoy."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Worldwide Channel Access",
+        "text": "Browse live television and radio from various countries, searchable by language, genre, and name to find what you want quickly."
+      },
+      {
+        "title": "Reliable Official Streams",
+        "text": "The app only lists content sourced from official broadcaster websites and streaming services, ensuring you watch from legitimate providers."
+      },
+      {
+        "title": "Smart Discovery Tools",
+        "text": "Use the hop feature for random discovery, explore genre-based shelves, or let the app suggest channels based on your personal viewing habits."
+      },
+      {
+        "title": "Advanced Player Options",
+        "text": "The built-in player supports Chromecast, picture-in-picture, and simple gesture controls for zoom, volume, and channel switching."
+      },
+      {
+        "title": "Automatic Quality Checks",
+        "text": "The app regularly verifies that streams are active and hides broken links, providing suggestions for similar content if a channel fails to load."
+      },
+      {
+        "title": "Device Versatility",
+        "text": "Fully compatible with Android TV and Google TV, allowing you to use your standard remote control for a traditional television experience."
+      }
+    ],
+    "benefits": [
+      "No registration or account setup is required to start watching.",
+      "Easily cast your favorite programs directly to your big screen.",
+      "Save your preferred channels for quick access in your own list.",
+      "Stay entertained with curated picks based on your interests.",
+      "Enjoy a lightweight app that respects your privacy."
+    ],
+    "useCases": [
+      {
+        "title": "Language Learning",
+        "text": "Use the language-specific shelves to immerse yourself in foreign broadcasts and improve your listening skills."
+      },
+      {
+        "title": "Home Entertainment",
+        "text": "Install it on your smart TV to browse international news, movies, and sports directly from your couch."
+      },
+      {
+        "title": "Travel and Discovery",
+        "text": "Use the world map to explore local broadcasts from different countries to keep up with global events."
+      }
+    ],
+    "pros": [
+      "Focus on official, high-quality streams",
+      "Excellent support for Android TV and Chromecast",
+      "No forced account creation",
+      "Helpful stream monitoring hides broken links"
+    ],
+    "cons": [
+      "Availability of specific channels depends on the broadcasters themselves",
+      "Some advanced features require a one-time payment",
+      "Not all national channels worldwide are included"
+    ],
+    "whatsNew": "The latest update improves overall stability and fixes an issue where the app would occasionally close when using playback controls.",
+    "faqs": [
+      {
+        "q": "Is ChannelHop free to use?",
+        "a": "Yes, finding channels, watching live streams, and using basic playback features are free forever."
+      },
+      {
+        "q": "Is the app safe to download?",
+        "a": "Yes, the app is safe to use and prioritizes user privacy by storing your history and favorites locally on your device."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, ChannelHop is fully compatible with Android TV and Google TV and supports standard remote controls."
+      },
+      {
+        "q": "Do I need to sign up for an account?",
+        "a": "No, you do not need to register or provide personal details to start using the app."
+      },
+      {
+        "q": "Can I cast content to my TV?",
+        "a": "Yes, the app includes built-in support for casting your streams to a Chromecast-enabled device."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.3.2",
+    "writtenAt": "2026-12-18T07:19:26.757Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:59:35.764Z"
+}

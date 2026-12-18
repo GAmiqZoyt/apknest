@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 22224,
+  "ratings": 22286,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.5.1",
-  "androidVersion": "6.0",
+  "version": "1.5.2",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 24, 2023",
-  "updated": "2026-08-06",
-  "recentChanges": "*Scan the QR code to enjoy a smoother screen mirroring &amp; cast experience\nStream audio/video/photo from AirPlay clients\nAirplay &amp; screen mirroring to Android TV within taps!",
+  "updated": "2026-12-17",
+  "recentChanges": "- Scan the QR code for smoother screen mirroring and casting.\n- Stream audio, videos, and photos from AirPlay-enabled devices.\n- Send content or mirror your screen to Android TV via AirPlay in just a few taps.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.boost.airplay.receiver&hl=en&gl=us",
   "privacyPolicy": "https://www.boostvision.tv/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-17",
+      "changes": "- Scan the QR code for smoother screen mirroring and casting.\n- Stream audio, videos, and photos from AirPlay-enabled devices.\n- Send content or mirror your screen to Android TV via AirPlay in just a few taps."
+    },
     {
       "version": "1.5.1",
       "date": "2026-08-06",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:57:29.949Z"
+  "fetchedAt": "2026-12-18T06:58:59.531Z"
 }

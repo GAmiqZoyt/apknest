@@ -23,10 +23,10 @@
   ],
   "video": "https://www.youtube.com/embed/OYAGT4SHajY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 80616,
+  "ratings": 82060,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "26.41",
+  "version": "26.44",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,13 +38,21 @@
   "privacyPolicy": "https://lider.cl/supermercado/info/privacidad",
   "versionHistory": [
     {
+      "version": "26.44",
+      "date": "2026-12-10",
+      "changes": ""
+    },
+    {
       "version": "26.41",
       "date": "2026-12-02",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/lider-app/cl.walmart.liderapp",
+    "checkedAt": "2026-12-18T06:48:59.330Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Lider App APK for Android - Download Official Shopping App",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:44:48.576Z"
+  "fetchedAt": "2026-12-18T06:48:58.876Z"
 }

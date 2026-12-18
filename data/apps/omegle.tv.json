@@ -23,10 +23,10 @@
   ],
   "video": "https://www.youtube.com/embed/MJ2NmsygZ6M?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 721849,
+  "ratings": 722528,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "605120",
+  "version": "605122",
   "androidVersion": "6.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=omegle.tv&hl=en&gl=us",
   "privacyPolicy": "https://ome.tv/privacy/",
   "versionHistory": [
+    {
+      "version": "605122",
+      "date": "2026-12-14",
+      "changes": "- Improved user safety\n- Enhanced age verification\n- Enhanced content moderation\n- The CSAE Policy has been expanded and clarified in the Terms of Use available on the login and settings screens"
+    },
     {
       "version": "605120",
       "date": "2026-12-03",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:37:54.527Z"
+  "fetchedAt": "2026-12-18T06:53:28.388Z"
 }

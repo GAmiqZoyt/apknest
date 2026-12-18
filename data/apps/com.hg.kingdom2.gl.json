@@ -27,17 +27,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.00.28",
+  "version": "1.00.34",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-11-09",
-  "recentChanges": "全新視覺升级正式版本上線",
+  "updated": "2026-12-15",
+  "recentChanges": "跨服地圖、全新玩法登場；部分功能優化。",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hg.kingdom2.gl&hl=en&gl=us",
   "privacyPolicy": "https://kingdom2.hantogames.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.00.34",
+      "date": "2026-12-15",
+      "changes": "跨服地圖、全新玩法登場；部分功能優化。"
+    },
     {
       "version": "1.00.28",
       "date": "2026-11-09",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:54:55.478Z"
+  "fetchedAt": "2026-12-18T06:56:19.795Z"
 }

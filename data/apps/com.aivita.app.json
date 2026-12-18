@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
+  "installs": "5,000+",
+  "minInstalls": 5000,
   "version": "1.0.25",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/aivita/com.aivita.app",
+    "checkedAt": "2026-12-18T06:52:11.178Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "AIVITA: AI Health Coach APK for Android",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:45:55.000Z"
+  "fetchedAt": "2026-12-18T06:52:10.838Z"
 }

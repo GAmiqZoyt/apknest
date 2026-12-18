@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.3.1",
+  "version": "1.3.2",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 19, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "This update of AltID includes:\n- Optimized performance in the app, which makes your health insurance card open instantly.",
+  "updated": "2026-12-15",
+  "recentChanges": "This update of AltID includes:\n- Fixed an issue where links did not open correctly on certain Android devices.",
   "playUrl": "https://play.google.com/store/apps/details?id=dk.digst.altid&hl=en&gl=us",
   "privacyPolicy": "https://digst.dk/altid/privatlivspolitik",
   "versionHistory": [
+    {
+      "version": "1.3.2",
+      "date": "2026-12-15",
+      "changes": "This update of AltID includes:\n- Fixed an issue where links did not open correctly on certain Android devices."
+    },
     {
       "version": "1.3.1",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/altid/dk.digst.altid",
+    "checkedAt": "2026-12-18T06:51:51.628Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download AltID APK - Official Danish Digital ID App",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:45:49.536Z"
+  "fetchedAt": "2026-12-18T06:51:51.328Z"
 }

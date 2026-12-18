@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/eslC76Rj6ceYou2JyWI3-u_F2PHf6k_1GxufZAsAuf7ppL5ChWwCxAEhw-ZGEXhHor0JQwH61fM4g6J1YwcRhA"
   ],
   "video": "https://www.youtube.com/embed/AvTHzulkm7M?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 3.8,
-  "ratings": 160,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.1.31",
+  "score": 3.9,
+  "ratings": 197,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.1.32",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "- Fixed an issue where the in-game timer kept running while a stage was loading.\n- Other stability improvements.",
+  "updated": "2026-12-15",
+  "recentChanges": "• Skill Deal bulk purchase now grants the reward selected in each slot\n• Character owned effects now apply even when the character is not equipped\n• Fixed an incorrect screen briefly appearing when first opening Ranking or Scout\n• Stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cookapps.roaddefense&hl=en&gl=us",
   "privacyPolicy": "https://purplecowgames.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.1.32",
+      "date": "2026-12-15",
+      "changes": "• Skill Deal bulk purchase now grants the reward selected in each slot\n• Character owned effects now apply even when the character is not equipped\n• Fixed an incorrect screen briefly appearing when first opening Ranking or Scout\n• Stability improvements"
+    },
     {
       "version": "1.1.31",
       "date": "2026-12-11",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:56:53.469Z"
+  "fetchedAt": "2026-12-18T07:02:18.947Z"
 }

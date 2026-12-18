@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.20",
+  "version": "1.0.22",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 16, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "• New: MANUAL gearbox – choose AUTOMATIC or MANUAL in SETTINGS &gt; CONTROLS: H-pattern shifter, clutch, engine start-stop\n• New: CONTROLS tab in settings – control type, gearbox, button layout, analog pedal and crash damage in one place\n• New: ANALOG PEDAL with sensitivity sliders\n• Handbrake button is always visible\n• Taxi orders are off in police cars\n• Fixed stutter during races and in Pereval",
+  "updated": "2026-12-17",
+  "recentChanges": "Fixed a crash that could prevent the game from opening after the previous update. The police station now appears beside the checkpoint in Pereval for all vehicles.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bimartgames.prospekt&hl=en&gl=us",
   "privacyPolicy": "https://prospekt.bimartstudio.com/gizlilik",
   "versionHistory": [
+    {
+      "version": "1.0.22",
+      "date": "2026-12-17",
+      "changes": "Fixed a crash that could prevent the game from opening after the previous update. The police station now appears beside the checkpoint in Pereval for all vehicles."
+    },
     {
       "version": "1.0.20",
       "date": "2026-12-15",
@@ -55,7 +60,11 @@
       "changes": "• Online: everyone in the room now sees your car wash (shutter, foam, brushes)\n• Online: cars no longer collide with each other, so you can keep your line\n• Car wash prices lowered: express 50 $, detailing 200 $\n• Car wash yards are now fenced with village houses around them\n• 3 new speed cameras (80 km/h) on the Geniş road and the western road\n• Dirt now covers the whole car, wheels and tyres get washed too"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.bimartgames.prospekt",
+    "com.bimartstudio.domino365",
+    "com.bimartgames.driftbakulegends"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/prospekt/com.bimartgames.prospekt",
     "checkedAt": "2026-12-13T14:39:46.470Z"
@@ -159,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:32:56.670Z"
+  "fetchedAt": "2026-12-18T07:00:26.897Z"
 }

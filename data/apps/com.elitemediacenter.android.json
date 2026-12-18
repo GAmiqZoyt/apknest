@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "5+",
   "minInstalls": 5,
-  "version": "2.1.5",
+  "version": "2.2.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 24, 2026",
-  "updated": "2026-11-25",
-  "recentChanges": "• Show pages open instantly and fill in as they load. Resume from Continue Watching right away.\n• Clearer messages when the server is slow, instead of &quot;check your internet.&quot;\n• Home banner now fits wide phones, and tablets.\n• Search now works from the Movies and TV Shows pages.\n• TV: profile codes use the remote&#39;s arrow buttons, a refreshed &quot;Who&#39;s watching?&quot; screen, and the full top menu fits on screen.\n• Simpler rewind and fast-forward buttons.\n• Kids accounts can&#39;t remove adults from a device.",
+  "updated": "2026-12-08",
+  "recentChanges": "What&#39;s new in 2.2.3:\n• Home, Movies, TV Shows, and Settings always visible on phones\n• New player settings: Quality, Subtitles, Audio, subtitle timing\n• Choose 4K or HD when you press Play (if media has different versions)\n• Movies in parts play on automatically\n• Request movies and shows from the app\n• Sort and filter, including your Watchlist\n• Manage your kids&#39; accounts in the app\n• Easier to read title pages\n• Fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.elitemediacenter.android&hl=en&gl=us",
   "privacyPolicy": "https://elite.us.com/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.3",
+      "date": "2026-12-08",
+      "changes": "What&#39;s new in 2.2.3:\n• Home, Movies, TV Shows, and Settings always visible on phones\n• New player settings: Quality, Subtitles, Audio, subtitle timing\n• Choose 4K or HD when you press Play (if media has different versions)\n• Movies in parts play on automatically\n• Request movies and shows from the app\n• Sort and filter, including your Watchlist\n• Manage your kids&#39; accounts in the app\n• Easier to read title pages\n• Fixes and improvements"
+    },
     {
       "version": "2.1.5",
       "date": "2026-11-25",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:57:04.750Z"
+  "fetchedAt": "2026-12-18T06:59:43.334Z"
 }

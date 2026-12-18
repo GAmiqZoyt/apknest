@@ -1,0 +1,142 @@
+{
+  "appId": "de.twokit.video.tv.cast.browser.roku",
+  "slug": "tv-cast-for-roku",
+  "title": "TV Cast for Roku",
+  "summary": "Browser + Remote for Roku to stream webvideos, online movies and livestreams",
+  "description": "Upgrade your Roku Stick, Roku Box and Roku TV to watch webvideos, online movies, livestreams and live-tv shows directly on your biggest screen with the no#1 web video streamer. Mp4, m3u8, hls livestreams, video over https and of course Full HD are supported.\n\nControl your Roku with the integrated Roku Remote.\n\n\n*** This app only works with a Roku streaming device ***\n\n\nWith Video & TV Cast you can browse through the web and stream or cast any video you want on your Roku. Just navigate to your favorite website and send the embedded video with a single tap to your Roku. The discovered video will be shown below the browser. A tap on the video link will send it to your Roku immediately. \n\n\n>>> IMPORTANT NOTES, PLEASE READ\n\n* SUPPORTED Roku Players: Roku TV, Roku Streaming Stick, Roku Express, Roku Premiere, Roku Ultra, Roku 2, Roku 3, Roku 4, Roku HD (2500), Roku LT (2400+2450) Player, Telstra TV. Please make sure that firmware 5.1 or later is installed.\n\n* NOT SUPPORTED Roku Players: Roku classic models (N1000, N1050, N1100, N1101), Roku 2000, 2050, 2100, Now TV Stick & Box, Sky Ticket Stick.\n\n* NOT SUPPORTED Videos: Flash video, Google Play movies, Netflix, Amazon and HBO and other DRM protected videos web-videos, online-movies, livestreams and live-tv shows.\n\n* Please test your websites and videos in the free edition! If casting fails, upgrading will NOT make it work magically.\n\n* The app does NOT mirror your full Android device, it just pushes the video part of a website to your Roku. \n\n* To play mp4, m3u8 or other videofiles directly on Roku just enter or paste the full video-url in the browser address bar.\n\n* Sometimes it is necessary to play the video on your Android device before the link gets detected for casting.\n\n* If the connection does not work, please try to restart your Android device, Roku and wifi router.\n\n* Security Note: For your safety Video & TV cast only needs minimal Android permissions to work. Unlike others we do NOT access your identity data, accounts, device id, phone status, gps location or contacts. Please always check the required app permissions before you trust and install any Android app.\n\n* Refunds: Only within 24 hours after purchase. Please submit the Google Purchase ID.\n\n\n>>>  QUICK START GUIDE\n\n1) Wait some seconds until the red icon in the menu bar changes to a filled white icon. If your Roku is not found, please restart the app.\n\n2) Google your favorite video (e.g. on youtube) or enter the video-url directly in the browser address bar by tapping on the pen icon in the menu bar.\n\n3) Wait some seconds until the video link (mp4, m3u8, etc.) is shown below the browser. If \"No videolink found to cast\" stays, please play the video locally in the browser first and open it in fullscreen mode, then wait some seconds.\n\n4) After the link is detected tap on \"Tap here to cast\" below the browser and casting will start. \n\n5) Enjoy your web-video, online-movie, livestream or live-tv show and share our app on Youtube, Twitter and Facebook.\n\n\n>>> A MESSAGE FROM THE DEVELOPERS\n\nIf you have suggestions or discover any problems with Video & TV Cast, please let us know at info@video-tv-cast.com. We will help you as soon as we can.\n\nDisclaimer: This app is not affiliated with Roku or any other trademark mentioned here. ROKU, the ROKU Logo, STREAMING STICK, ROKU TV, ROKU POWERED, the ROKU POWERED Logo, ROKU READY, the ROKU READY Logo, \"STOP DREAMING. START STREAMING.\", \"HAPPY STREAMING\", \"THERE'S A TON OF ENTERTAINMENT IN THIS LITTLE BOX,\" and \"NOW THIS IS TV\" are trademarks and/or registered trademarks of Roku, Inc. in the United States and other countries.",
+  "developer": "2kit consulting",
+  "developerWebsite": "https://video-tv-cast.com",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/xsnWF_dm4HdhGsfOQO5ZTAi3e-LyWhFwMW5BlUHbhOrUWaKmJAE0bDhNu0C8sUHFsPcyXlNrK_OyfKeX4XQ3bQ",
+  "headerImage": "https://play-lh.googleusercontent.com/oCoL39L1TAeu27i48bPJN8PvACr4sxka6AfTOQumLSGZVjSjvbsDQp1TUQjYIu2feCME8P-dtmcgnQZIdXr2",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/y9fJ-MFP2DTmzHxNxTSQdi8ITPz3cRs5QLcHvPf1kPx8wawoDy7xoPIJnrXb3GGFvrwdEQVDkVmMVwfoWVEaDw",
+    "https://play-lh.googleusercontent.com/Iff_XmG6z9qkxFk9NMY1_kzX4Jj-TOiif7BI6eC7yIQGvk2b48fu5PPPWNE8d5N_vIwp_lRx3u9Fxn1ZNVidqQ",
+    "https://play-lh.googleusercontent.com/hX8OTLLqLTFvWbR9-har7mnsdG1yENchnPL8xHxkdcU2aWyJFXvnEcUViaBM4MdlYvFdVbHeVW_HpZbpI-nKwrQ",
+    "https://play-lh.googleusercontent.com/-dDQVHYkbq9JVSjO9UFP1t3erDcd0CvvV6BFF5xeektHqy4i3Ly3jnmF8a6o9atHJzph4lx28jRn9vTkMAaF",
+    "https://play-lh.googleusercontent.com/ho1OR7ZUcjTjt4q2kyEhtpJ_NLJ-Jm_rar6rFceHABThZbRj8vn0oAoBWIF-YaOr8SnKvAjmaXGNmpDRIm60JQ",
+    "https://play-lh.googleusercontent.com/rpRmfwgoX3S7PELpAhm1qIIo4MM5_FIttwj97ZS9qIEqVX67rplRXlS1HTvc1jMq1KAWCT8yn4ZO0OqiT_BdvQ",
+    "https://play-lh.googleusercontent.com/d9nQiKfq32ocKvbYederlDsDEaESV5BPJ1ue__DKWiF1q0FilZyzzLrkuUmcVhIaP0etSkDLK0UcfheVoeJmsA",
+    "https://play-lh.googleusercontent.com/-dDQVHYkbq9JVSjO9UFP1t3erDcd0CvvV6BFF5xeektHqy4i3Ly3jnmF8a6o9atHJzph4lx28jRn9vTkMAaF"
+  ],
+  "video": "",
+  "score": 4.1,
+  "ratings": 17130,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "2.49",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jan 20, 2016",
+  "updated": "2026-08-26",
+  "recentChanges": "- Bugfixes and small improvements\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services.",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.roku&hl=en&gl=us",
+  "privacyPolicy": "http://video-tv-cast.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "2.49",
+      "date": "2026-08-26",
+      "changes": "- Bugfixes and small improvements\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download TV Cast for Roku APK - Official Latest Version",
+    "metaDescription": "Easily stream web videos and livestreams to your Roku device with TV Cast for Roku. Download the official APK for a seamless viewing experience.",
+    "intro": [
+      "TV Cast for Roku, developed by 2kit consulting, is an entertainment tool designed for users who want to watch web-based video content on their television. It acts as a bridge between your Android device and your Roku streaming player, allowing you to move videos from your small screen to your living room display.",
+      "This application simplifies the process of browsing the web and identifying playable video files. It functions by detecting embedded video links within websites and sending them directly to your Roku device, offering a practical solution for viewing online media on a larger screen."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Integrated Remote",
+        "text": "The app includes a built-in remote control feature, allowing you to manage your Roku device directly from your phone interface."
+      },
+      {
+        "title": "Broad Web Support",
+        "text": "You can browse various websites to find and cast your preferred online movies, web videos, and live TV shows."
+      },
+      {
+        "title": "Direct File Streaming",
+        "text": "The application supports popular video formats like MP4 and M3U8, and you can cast them by entering the direct URL into the browser bar."
+      },
+      {
+        "title": "Full HD Capability",
+        "text": "The streamer is designed to support high-definition video playback, ensuring you get clear quality on your Roku-connected TV."
+      },
+      {
+        "title": "Simple Connection",
+        "text": "Once connected to the same network, the app automatically identifies your Roku device, making the setup process straightforward."
+      }
+    ],
+    "benefits": [
+      "Enjoy your favorite online videos on the big screen.",
+      "Control your Roku box without needing the physical remote.",
+      "Easily cast live streams and web content with a single tap.",
+      "Minimalist permission requirements for better privacy."
+    ],
+    "useCases": [
+      {
+        "title": "Watching Online Content",
+        "text": "Easily pull up a specific web video on your phone browser and send it to your Roku TV for comfortable viewing."
+      },
+      {
+        "title": "Streaming Live Shows",
+        "text": "Cast live television broadcasts and web events directly to your Roku setup without complex hardware cables."
+      },
+      {
+        "title": "Direct URL Playback",
+        "text": "If you have a direct link to an MP4 or M3U8 video file, you can paste it into the app to launch it on your TV."
+      }
+    ],
+    "pros": [
+      "User-friendly interface for browsing",
+      "Does not require unnecessary device permissions",
+      "Useful integrated remote control function",
+      "Compatible with a wide range of Roku devices"
+    ],
+    "cons": [
+      "Does not support DRM-protected content like Netflix or Amazon Prime",
+      "Requires a stable local network connection to function properly",
+      "Cannot mirror the entire Android screen interface"
+    ],
+    "whatsNew": "The latest version of the app includes general bug fixes and minor performance improvements to ensure smoother operation.",
+    "faqs": [
+      {
+        "q": "Is TV Cast for Roku free to use?",
+        "a": "Yes, the app is free to download and includes a free edition for testing your websites and videos."
+      },
+      {
+        "q": "Is this app safe?",
+        "a": "The developer states that the app requires only minimal Android permissions and does not access sensitive data like your contacts, location, or identity."
+      },
+      {
+        "q": "Does this work with my Roku model?",
+        "a": "It supports most Roku devices including Roku TV, Streaming Stick, Express, Premiere, and Ultra. Please check the list of incompatible classic models before installing."
+      },
+      {
+        "q": "Can I watch Netflix or Amazon Prime through this app?",
+        "a": "No, this app does not support DRM-protected videos such as those found on Netflix, Amazon, HBO, or Google Play Movies."
+      },
+      {
+        "q": "Does the app mirror my phone screen?",
+        "a": "No, the app specifically targets and pushes only the video content from the browser, rather than mirroring your entire Android interface."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.49",
+    "writtenAt": "2026-12-18T07:14:40.909Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:58:56.540Z"
+}

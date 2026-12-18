@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.1,
-  "ratings": 359,
+  "ratings": 361,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "26.11.13",
+  "version": "26.12.09",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 21, 2022",
   "updated": "2026-12-10",
-  "recentChanges": "Accessibility and consistency improvements across the app.",
+  "recentChanges": "Minor bugfixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=is.island.app&hl=en&gl=us",
   "privacyPolicy": "https://island.is/s/stafraent-island/personuverndarstefna-island-is",
   "versionHistory": [
+    {
+      "version": "26.12.09",
+      "date": "2026-12-10",
+      "changes": "Minor bugfixes."
+    },
     {
       "version": "26.11.13",
       "date": "2026-12-10",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%C3%ADsland-is-digital-iceland/is.island.app",
+    "checkedAt": "2026-12-18T06:57:10.455Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Ísland.is - Digital Iceland APK",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:55:35.701Z"
+  "fetchedAt": "2026-12-18T06:57:09.739Z"
 }

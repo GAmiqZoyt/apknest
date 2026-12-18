@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/qlA_OlSbdzk?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 75280,
+  "ratings": 75690,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.17",
+  "version": "3.18",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 21, 2024",
-  "updated": "2026-12-07",
+  "updated": "2026-12-17",
   "recentChanges": "Bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.controlla.rokuremoteapp&hl=en&gl=us",
   "privacyPolicy": "https://www.controlla-tv.com/",
   "versionHistory": [
+    {
+      "version": "3.18",
+      "date": "2026-12-17",
+      "changes": "Bug fixes and improvements"
+    },
     {
       "version": "3.17",
       "date": "2026-12-07",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:23:10.309Z"
+  "fetchedAt": "2026-12-18T06:42:55.012Z"
 }

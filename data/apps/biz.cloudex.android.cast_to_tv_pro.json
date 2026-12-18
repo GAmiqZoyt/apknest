@@ -1,0 +1,151 @@
+{
+  "appId": "biz.cloudex.android.cast_to_tv_pro",
+  "slug": "cast-to-tv-pro-chromecast",
+  "title": "Cast to TV Pro - Chromecast",
+  "summary": "Send phone photos, videos and music to a Chromecast or DLNA smart TV on Wi‑Fi.",
+  "description": "Cast to TV Pro sends the photos, videos and music on your phone to a Chromecast (including Google TV and Android TV) or a DLNA smart TV on the same Wi‑Fi. No cables, no sign-up.\n\nKEY FEATURES\n\n■ Chromecast and DLNA TVs\nTVs on your Wi‑Fi are found automatically — tap one to connect. Works with most DLNA / UPnP smart TVs and recorders. Add a TV by IP address if it doesn't appear. Roku support is experimental.\n\n■ Photos and slideshows\nPlay photos as a slideshow every 3 to 30 seconds. iPhone HEIC photos are converted and portrait shots appear the right way up.\n\n■ Videos and music\nPause, seek, skip and change the playback speed from your phone; videos resume where you left off. Play albums with shuffle and repeat. Formats the TV may not play are flagged first.\n\n■ Queue, playlists and favorites\nEverything you send lines up in the queue — drag to reorder. Save it as a playlist, or resend from favorites and recent items.\n\n■ Subtitles\nShow .srt / .vtt files on the TV, with automatic text encoding and a timing shift (Chromecast and DLNA TVs with external subtitle support).\n\n■ AI features (your own Gemini API key)\nTranslate subtitles, make subtitles and a summary from a video's speech (up to 10 min), build a playlist for a mood, or let AI arrange a slideshow. Data is sent only when you tap, straight to Google with your key. Works within the Gemini free tier.\n\n■ Remote, widget and tile\nControl playback and TV volume from the Remote tab or your phone's volume buttons, and from the notification, a home screen widget or a Quick Settings tile.\n\n■ Send from other apps\nShare from your gallery or file app to play now, start a slideshow or add to the queue.\n\n■ Try it without a TV\nDemo mode sends samples to a pretend TV on screen. Illustrated guides and a connection check help when the TV doesn't show up.\n\n■ Premium\n• Web videos: find the video on a web page in the built-in browser and send it to the TV\n• Screen mirroring: show your screen in a TV or PC web browser. When sent to the connected TV (experimental), your phone's sound goes too (Android 10+)\n• Links and IPTV: cast a stream address or your own M3U channel list\n• NAS and PC: play media from a DLNA / UPnP media server\n• Photo frame: keep photos playing and stop at a set time\n• Sleep timer, 4K photos and color themes\n\nFREE AND PREMIUM\nCasting, slideshows, the queue, playlists, subtitles, the AI features and the remote are free with no limits. Premium is a one-time purchase, not a subscription, and Restore purchase brings it back on a new phone.\n\nPRIVACY\nPhotos and videos go straight from your phone to the TV over your Wi‑Fi and are never uploaded to our servers. No account needed. Only when you use an AI feature is what it needs (subtitle text, a video's audio, small photo copies, song titles) sent to Google's Gemini API with your key.\n\nPERMISSIONS\nNotifications are asked when you connect, and media access when you open that list; without them you can still use the file picker or Share. The microphone permission is asked only to send phone sound while mirroring (Android needs it to capture device audio; the mic is not recorded).\n\nGOOD TO KNOW\n• Put your phone and TV on the same Wi‑Fi. Guest networks often keep devices apart.\n• With a VPN on, the TV may not be found or may not play.\n• DRM-protected streaming videos can't be sent by any cast app.\n• Videos aren't converted. MP4 (H.264 + AAC) plays on almost every TV.",
+  "developer": "CloudEx Inc.",
+  "developerWebsite": "https://casttotvpro.cloud-ex.biz/",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/uWsiQjysK8XouuA6mZZucYQn5Nem2Hy5nMYFryj0f2AH88j5rlgCSNL6IMWG73GFuA1JaQNMhZSszeQO6gKmPg",
+  "headerImage": "https://play-lh.googleusercontent.com/GmxrQseMytpKT2E4VcQLmywRA_uR2SL0HsZot3dnJguuf63p-od6wfaTgzBYm7ye_ffII9X73Ll9r3Vy6DnCnQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/3h9sjrx8wLs0C91DSIcUldc6ZXOmxK_ZQKhUQR2tlX79JtXywfnCNaV7CqRA1lWBnJORkBPSKV4VWNGQjKvH6mY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYptGI39X9etLvQAF01AmYvoFdCeorMAsaVpy1zcFe_TIdp6lp0DLJJrSwnWrXBslkFvrko7a8ZrQQUiyBMrevGJ4GNv2w",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbMREXj7_uVSAerhPLVETj78snP29RONoKg5cJu76gGbAXai093RZaDqPD9KTmnQZZexhbzPWwpQT_F1z-3c05us6gB1Q",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbXT7IgwObaisKClfRk5nXditnTOhxxUOmv-3oftLX-lEvf9iHexE1JaVI3sjLGCnK1S4wK5pvlc6Sri_mgs5hh0qv4VfE",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha3QPyqTHrAKVQNLOvCptUg2E3f2AoXsuA-wPYhMXce7CpeiJh08ci8Qq7CulkcgkLnqIhCDc8OBqbNZtCCGlFxRwuEZybQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphafYd28p62m8azg2LCxCOi6ukDnZh9jQhlg3jVqAgccsfnXze_E_lGLM9ERTMYuKBXfBZXtT3PsPjapUGbBDH_--VtwzA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbXFMXqLE5_V-uQ2m8kP8_mbOyyZs-rnP10D7ATwARysD3UQgCHyq_o_WA8kpjbGtEBzh0i-tIzHBTvGZ9a2AxSGz5CoQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbnbQ0FUhbGlldrTBNcPHZZs2ubMsF4ZHvUwlfiZyvM5ZVwtJCuoS41nwF8srBIYrCz9jKieXPSCZjbU5neyD7OOy97xw"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "500+",
+  "minInstalls": 500,
+  "version": "1.2.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 19, 2026",
+  "updated": "2026-12-10",
+  "recentChanges": "What&#39;s new\n\n• Added AI features: create and translate subtitles, summarize videos and build playlists (uses your own Gemini API key)\n• Added playlists, favorites, recently sent items, playback speed and subtitle timing\n• Added casting from URLs, IPTV and NAS, a photo frame, and phone audio for screen mirroring (Premium)\n• Added a Quick Settings tile, a demo mode to try without a TV and illustrated guides",
+  "playUrl": "https://play.google.com/store/apps/details?id=biz.cloudex.android.cast_to_tv_pro&hl=en&gl=us",
+  "privacyPolicy": "https://casttotvpro.cloud-ex.biz/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-10",
+      "changes": "What&#39;s new\n\n• Added AI features: create and translate subtitles, summarize videos and build playlists (uses your own Gemini API key)\n• Added playlists, favorites, recently sent items, playback speed and subtitle timing\n• Added casting from URLs, IPTV and NAS, a photo frame, and phone audio for screen mirroring (Premium)\n• Added a Quick Settings tile, a demo mode to try without a TV and illustrated guides"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Cast to TV Pro - Chromecast APK for Android",
+    "metaDescription": "Easily cast your photos, videos, and music to your TV using Cast to TV Pro. Download the original APK to start streaming over Wi-Fi without cables.",
+    "intro": [
+      "Cast to TV Pro is a versatile media player designed for users who want to stream content directly from their Android device to a television. Whether you have a Chromecast, Android TV, or a DLNA-compatible smart TV, this app allows you to share your local files wirelessly on the big screen.",
+      "The app distinguishes itself by offering a robust set of tools, including queue management, subtitle support, and unique AI integration for those who provide their own Gemini API key. It connects devices on the same Wi-Fi network without requiring account registrations or complex configurations."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Broad Compatibility",
+        "text": "Automatically discovers Chromecast, Android TV, and DLNA devices on your local network for instant connection."
+      },
+      {
+        "title": "Flexible Media Handling",
+        "text": "Manage your library with queues, custom playlists, and a favorites system that lets you reorder or resend content easily."
+      },
+      {
+        "title": "Advanced Subtitle Support",
+        "text": "Display SRT or VTT subtitle files on your TV with automatic encoding detection and timing adjustments."
+      },
+      {
+        "title": "AI-Powered Tools",
+        "text": "Use your own Gemini API key to translate subtitles, generate video summaries, or automatically organize your photo slideshows."
+      },
+      {
+        "title": "Convenient Controls",
+        "text": "Control your media using phone buttons, a dedicated notification remote, a home screen widget, or a Quick Settings tile."
+      },
+      {
+        "title": "Integrated Sharing",
+        "text": "Send files directly from your device's gallery or file management apps to initiate playback or add items to your queue."
+      }
+    ],
+    "benefits": [
+      "Enjoy your phone's media on a larger television screen.",
+      "No cables or account sign-ups are required for basic use.",
+      "Easily manage playback with playlists and repeat features.",
+      "Access your media from any file source on your phone.",
+      "Use AI to enhance your viewing experience with your own API key."
+    ],
+    "useCases": [
+      {
+        "title": "Family Photo Slideshows",
+        "text": "Project your vacation photos on the living room TV with custom timing settings for an effortless slideshow experience."
+      },
+      {
+        "title": "Personalized Music Playlists",
+        "text": "Build a queue of your favorite music albums and play them through your home theater system with shuffle and repeat options."
+      },
+      {
+        "title": "Movie Night Subtitles",
+        "text": "Display your own subtitle files on the TV screen and sync the timing perfectly for a comfortable movie-watching experience."
+      }
+    ],
+    "pros": [
+      "Simple, user-friendly interface.",
+      "Supports a wide variety of smart TVs.",
+      "No account sign-up needed.",
+      "Includes helpful demo mode to test functionality."
+    ],
+    "cons": [
+      "Requires devices to be on the same Wi-Fi network.",
+      "Some advanced features require a one-time purchase.",
+      "DRM-protected content cannot be streamed."
+    ],
+    "whatsNew": "The latest version introduces AI features like video summarization and playlist building, plus playback speed controls, subtitle timing adjustments, and new casting options for URLs and NAS.",
+    "faqs": [
+      {
+        "q": "Is this app free to use?",
+        "a": "Yes, many core features such as casting, playlist management, and the remote are free to use without limits."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, the app processes media locally on your Wi-Fi and does not upload your private photos or videos to developer servers."
+      },
+      {
+        "q": "Does it work with Android TV?",
+        "a": "Yes, the app is fully compatible with Android TV, Google TV, and Chromecast devices."
+      },
+      {
+        "q": "What is the requirement for AI features?",
+        "a": "To use the AI tools, you must provide your own Gemini API key."
+      },
+      {
+        "q": "Do I need to be on the same Wi-Fi as my TV?",
+        "a": "Yes, your phone and your smart TV must be connected to the same Wi-Fi network to detect each other."
+      },
+      {
+        "q": "Can I use this with a VPN enabled?",
+        "a": "It is not recommended, as VPNs can prevent the app from finding your TV on the network."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "1.2.0",
+    "writtenAt": "2026-12-18T07:21:12.987Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:59:18.828Z"
+}

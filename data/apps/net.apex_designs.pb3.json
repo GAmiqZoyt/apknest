@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/31t1_vfxiTQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 79181,
+  "ratings": 114286,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.2",
+  "version": "3.0.3",
   "androidVersion": "9",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "• Bug fixes",
+  "updated": "2026-12-17",
+  "recentChanges": "• Added control layout customization\n• Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=net.apex_designs.pb3&hl=en&gl=us",
   "privacyPolicy": "https://www.apex-designs.net/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "3.0.3",
+      "date": "2026-12-17",
+      "changes": "• Added control layout customization\n• Bug fixes"
+    },
     {
       "version": "3.0.2",
       "date": "2026-12-16",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:21:03.231Z"
+  "fetchedAt": "2026-12-18T06:38:13.217Z"
 }

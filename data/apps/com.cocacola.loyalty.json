@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "4.0.1",
+  "version": "4.0.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 16, 2024",
-  "updated": "2026-12-02",
+  "updated": "2026-12-16",
   "recentChanges": "Small performance improvements, UI tweaks, and bug fixes across the app. Update for the best experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cocacola.loyalty&hl=en&gl=us",
   "privacyPolicy": "https://cokerewards.ge/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.0.2",
+      "date": "2026-12-16",
+      "changes": "Small performance improvements, UI tweaks, and bug fixes across the app. Update for the best experience."
+    },
     {
       "version": "4.0.1",
       "date": "2026-12-02",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:52:13.677Z"
+  "fetchedAt": "2026-12-18T06:54:34.456Z"
 }

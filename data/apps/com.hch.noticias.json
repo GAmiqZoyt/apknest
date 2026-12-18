@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 704,
+  "ratings": 730,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.1.2",
+  "version": "4.1.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 23, 2025",
-  "updated": "2026-11-28",
-  "recentChanges": "Nuevo: sorteos en Participa. Inscríbete desde la app, revisa las bases de cada sorteo y corrige tus datos hasta el cierre. La fecha de Inicio y la hora de las noticias se actualizan solas, Buscar ya no se traba al abrir y arreglamos otros errores.",
+  "updated": "2026-12-11",
+  "recentChanges": "Nuevo: al cerrar HCH TV, el en vivo se queda abajo y puedes seguir leyendo las noticias. Toca «HCH TV» para volver a verlo en grande o ciérralo con la X. En los sorteos de Participa se ve el logo de quien regala el premio, la identidad ya no se cambia después de inscribirte y, si una inscripción no se puede enviar, la app te pide intentarlo de nuevo en un minuto. Corregimos cierres en Android y otros errores.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hch.noticias&hl=en&gl=us",
   "privacyPolicy": "https://hch.tv/politica-de-privacidad/",
   "versionHistory": [
+    {
+      "version": "4.1.4",
+      "date": "2026-12-11",
+      "changes": "Nuevo: al cerrar HCH TV, el en vivo se queda abajo y puedes seguir leyendo las noticias. Toca «HCH TV» para volver a verlo en grande o ciérralo con la X. En los sorteos de Participa se ve el logo de quien regala el premio, la identidad ya no se cambia después de inscribirte y, si una inscripción no se puede enviar, la app te pide intentarlo de nuevo en un minuto. Corregimos cierres en Android y otros errores."
+    },
     {
       "version": "4.1.2",
       "date": "2026-11-28",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:54:16.164Z"
+  "fetchedAt": "2026-12-18T06:55:58.432Z"
 }

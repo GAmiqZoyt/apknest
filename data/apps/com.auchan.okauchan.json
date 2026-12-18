@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 53462,
+  "ratings": 53749,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "v4.3.1",
+  "version": "v4.3.5",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 17, 2022",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "recentChanges": "Apró hibajavítások",
   "playUrl": "https://play.google.com/store/apps/details?id=com.auchan.okauchan&hl=en&gl=us",
   "privacyPolicy": "https://auchan.hu/adatvedelem",
   "versionHistory": [
+    {
+      "version": "v4.3.5",
+      "date": "2026-12-16",
+      "changes": "Apró hibajavítások"
+    },
     {
       "version": "v4.3.1",
       "date": "2026-12-11",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/okauchan/com.auchan.okauchan",
+    "checkedAt": "2026-12-18T06:56:28.324Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "OkAuchan APK: Official Shopping and Loyalty App",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:55:12.613Z"
+  "fetchedAt": "2026-12-18T06:56:28.024Z"
 }

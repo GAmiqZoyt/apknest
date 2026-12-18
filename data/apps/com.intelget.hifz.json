@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 6487,
+  "ratings": 7209,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.10",
+  "version": "1.0.11",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 16, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "- New: listen to a reciter, with a repeater and downloads for offline listening.\n- New: a step-by-step memorisation path: listen, read, recite, then link.\n- New: day streaks, badges, challenges and a khatm plan with your own end date.\n- New tests: recite from a random place, complete several ayat, and «Explain the difference» for similar ayat.\n- Tap a mistaken word to hear it.\n- Faster, more accurate live following.\n- The app now also speaks Turkish and French.",
+  "updated": "2026-12-16",
+  "recentChanges": "- The Mushaf now uses the King Fahd Complex font.\n- New: hints when you stop in the wrong place or miss a qalqala.\n- Waqf and tanween marks now show in recitation results, as in the Mushaf.\n- Pick a surah or juz from a single row.\n- Option for the 1405 Mushaf page numbers.\n- Smoother on slower phones, plus fixes for issues you reported.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.intelget.hifz&hl=en&gl=us",
   "privacyPolicy": "https://misbarquran.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.11",
+      "date": "2026-12-16",
+      "changes": "- The Mushaf now uses the King Fahd Complex font.\n- New: hints when you stop in the wrong place or miss a qalqala.\n- Waqf and tanween marks now show in recitation results, as in the Mushaf.\n- Pick a surah or juz from a single row.\n- Option for the 1405 Mushaf page numbers.\n- Smoother on slower phones, plus fixes for issues you reported."
+    },
     {
       "version": "1.0.10",
       "date": "2026-12-02",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:49.930Z"
+  "fetchedAt": "2026-12-18T07:01:52.720Z"
 }

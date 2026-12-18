@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/Yfyu7rBvhyGRnPEkbxks6vPD7UpuEkN9_S6TAXTQvs0dyy6Gl1sKanxGMv1jjmfzk37hSSh8zFky44oKJ5oqXg"
   ],
   "video": "",
-  "score": 5,
-  "ratings": 1561,
+  "score": null,
+  "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.9",
+  "version": "1.0.10",
   "androidVersion": "8.1",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-10",
-  "recentChanges": "",
+  "updated": "2026-12-11",
+  "recentChanges": "버그 및 오류 수정\n편의성 개선",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nexon.overgeared&hl=en&gl=us",
   "privacyPolicy": "https://m.nexon.com/terms/07",
   "versionHistory": [
+    {
+      "version": "1.0.10",
+      "date": "2026-12-11",
+      "changes": "버그 및 오류 수정\n편의성 개선"
+    },
     {
       "version": "1.0.9",
       "date": "2026-12-10",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:57:02.486Z"
+  "fetchedAt": "2026-12-18T07:02:22.713Z"
 }

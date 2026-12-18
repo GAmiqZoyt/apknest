@@ -23,7 +23,7 @@
   ],
   "video": "https://www.youtube.com/watch?v=A60URtUeWwk",
   "score": 4.4,
-  "ratings": 1110,
+  "ratings": 1143,
   "installs": "100,000+",
   "minInstalls": 100000,
   "version": "3.5.0",
@@ -48,7 +48,13 @@
       "changes": "Improvements\n* Scanner Settings now shows the finish or printing options of the game you pick in &quot;Active Game&quot;, instead of always &quot;Normal&quot; and &quot;Foil&quot;.\n* Yu-Gi-Oh!: Scanner Settings now lets you choose between &quot;Unlimited&quot; and &quot;1st Edition&quot;, and bulk-scanned cards are saved with the edition you chose.\n \nFixes\n* Yu-Gi-Oh!: Bulk-scanned cards printed in both &quot;1st Edition&quot; and &quot;Unlimited&quot; now save correctly and no longer show a foil star."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.ccc.tcgsorted",
+    "pt.tscg.pokemanager",
+    "pt.tscg.yugiohmanager",
+    "pt.tscg.mtgmanager",
+    "com.dragonshield.fabmanager"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/sorted-tcg-collection-manager/com.ccc.tcgsorted",
     "checkedAt": "2026-12-16T12:39:16.877Z"
@@ -153,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-16T12:39:16.498Z"
+  "fetchedAt": "2026-12-18T07:00:36.795Z"
 }

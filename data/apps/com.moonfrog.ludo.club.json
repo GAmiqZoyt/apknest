@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/tjJfuyYTJRg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 2006328,
+  "ratings": 2006489,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.6.74",
+  "version": "2.6.75",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.moonfrog.ludo.club&hl=en&gl=us",
   "privacyPolicy": "https://moonfroglabs.com/privacy-policy-2/",
   "versionHistory": [
+    {
+      "version": "2.6.75",
+      "date": "2026-12-15",
+      "changes": "To make our game better for you, we frequently update it. This update includes:\n&gt; General bug fixes and performance improvements"
+    },
     {
       "version": "2.6.74",
       "date": "2026-12-11",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:34:43.251Z"
+  "fetchedAt": "2026-12-18T06:53:01.231Z"
 }

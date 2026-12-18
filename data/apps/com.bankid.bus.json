@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 55502,
+  "ratings": 55523,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.50.0",
+  "version": "7.50.1",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 14, 2011",
-  "updated": "2026-10-29",
-  "recentChanges": "* Accessibility enhancements for TalkBack users\n* We continuously improve the BankID app. Update to ensure that you don&#39;t miss anything.",
+  "updated": "2026-12-14",
+  "recentChanges": "We continuously improve the BankID app. Update to ensure that you don&#39;t miss anything.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bankid.bus&hl=en&gl=us",
   "privacyPolicy": "https://www.bankid.com/policy-statement",
   "versionHistory": [
+    {
+      "version": "7.50.1",
+      "date": "2026-12-14",
+      "changes": "We continuously improve the BankID app. Update to ensure that you don&#39;t miss anything."
+    },
     {
       "version": "7.50.0",
       "date": "2026-10-29",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:47:38.699Z"
+  "fetchedAt": "2026-12-18T07:01:00.038Z"
 }

@@ -23,20 +23,25 @@
   ],
   "video": "https://www.youtube.com/embed/z_xpH54EAf4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 995100,
+  "ratings": 997978,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.43.1.0",
+  "version": "3.45.0.7",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 20, 2020",
   "updated": "2026-12-10",
-  "recentChanges": "La versione più recente risolve vari problemi tecnici e migliora le prestazioni dell&#39;app",
+  "recentChanges": "È disponibile IT-Wallet su IO! Attivalo in app con la tua Carta d&#39;Identità Elettronica (CIE) per aggiungere nuovi documenti digitali: attestato di residenza, titoli di studio, Tessera sanitaria e Patente di guida, valida anche come documento di riconoscimento. Puoi inoltre far verificare i documenti dal vivo tramite codice QR e presto accedere ai servizi digitali pubblici e privati. IT‑Wallet è un sistema ufficiale e sicuro, sviluppato secondo standard europei per proteggere i tuoi dati.",
   "playUrl": "https://play.google.com/store/apps/details?id=it.pagopa.io.app&hl=en&gl=us",
   "privacyPolicy": "https://io.italia.it/app-content/tos_privacy.html",
   "versionHistory": [
+    {
+      "version": "3.45.0.7",
+      "date": "2026-12-10",
+      "changes": "È disponibile IT-Wallet su IO! Attivalo in app con la tua Carta d&#39;Identità Elettronica (CIE) per aggiungere nuovi documenti digitali: attestato di residenza, titoli di studio, Tessera sanitaria e Patente di guida, valida anche come documento di riconoscimento. Puoi inoltre far verificare i documenti dal vivo tramite codice QR e presto accedere ai servizi digitali pubblici e privati. IT‑Wallet è un sistema ufficiale e sicuro, sviluppato secondo standard europei per proteggere i tuoi dati."
+    },
     {
       "version": "3.43.1.0",
       "date": "2026-11-27",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/io-l-app-dei-servizi-pubblici/it.pagopa.io.app",
+    "checkedAt": "2026-12-18T06:58:32.497Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "IO, l'app dei servizi pubblici APK - Download for Android",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:56:23.287Z"
+  "fetchedAt": "2026-12-18T06:58:32.147Z"
 }

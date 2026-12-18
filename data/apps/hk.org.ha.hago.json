@@ -1,0 +1,148 @@
+{
+  "appId": "hk.org.ha.hago",
+  "slug": "ha-go",
+  "title": "HA Go",
+  "summary": "\"HA Go\": One-stop app for easy management of one’s own healthcare at fingertips.",
+  "description": "\"HA Go\" is a new one-stop app developed by the Hospital Authority (HA) integrating several HA apps with new useful features and functions. HA Go facilitates patients to manage healthcare more effectively at their fingertips.  The following examples are features now covered by \"HA Go\" :   \n•     My Appointments \nPatient can review upcoming appointments and attendance records in the past one year.  \n \n•     BookHA (Book Specialist Outpatient Clinic)  \nHA Go provides a platform for the public to submit application for Specialist Outpatient Clinic (SOPC) new case appointment.  It covers the specialties of Anaesthesiology (Pain Clinic), Cardiothoracic Surgery, Clinical Oncology, Ear, Nose and Throat, Eye, Gynaecology, Medicine, Neurosurgery, Obstetrics, Orthopaedics & Traumatology, Paediatrics, and Surgery. \n \n•     Pay HA \nHA Go provides another platform for patients to pay fees and charges.  The mobile application would also provide the information of bills.  This platform would also offer other payment options, including \"Scan and Pay\" and \"Barcode for convenience stores\".  \n \n•     Rehab  \nPatient on rehabilitation programme can follow instruction and carry out exercises prescribed and designed by therapists anywhere anytime at home or in community at their own choice. Programme is available in form of multimedia materials including videos and games. \n \n•     Medication \nThis platform helps patients find their dispensing records, drug information and allergy records. \n \n•    My Measurement\nThis feature helps patients manage their self-measurement records. Patients can input up to 15 types of health data manually, including body weight, body mass index, blood pressure, pulse, blood glucose, body temperature, dizziness scale, menstrual chart, pain scale, peritoneal dialysis, uterine contraction timer, joint range of movement, oxygen saturation, respiratory rate and step count. The feature also integrates with the Health Connect App to facilitate patients to import self-measurement records at My Measurement.\nPatients can choose which kinds of data to retrieve:\n-         Body Weight\n-         Blood Pressure\n-         Pulse\n-         Blood Glucose\n-         Body Temperature\n-         Oxygen Saturation\n-         Respiratory Rate\n-         Step Count\nPatients can change the permission anytime at their device settings.\nMy Measurement shows the inputted data in history view and charts view, helping patients trace their health trends. The health data is used to help patients manage their own health. All health data or information inputted by or provided by patients shall be for the patients’ own reference and record only. Such data is not intended for clinical use, and Hospital Authority assumes no responsibility to provide any medical diagnosis or treatment based on the data inputted by patient. The inputted measurement data is securely stored in the Hospital Authority Database for two years for review and editing. The health data will not be sent to any third party and will never be used for advertisement purposes. \n \n•     My Health Info \nPatients can receive the health information and instructions prescribed by health care professionals in the form of e-pamphlets, videos, or soundtracks via this platform. The soundtrack player has repetition control, and the soundtracks can be played inside the app or in the background. The health information on this platform is provided by the Hospital Authority. \n \nMore new features in HA Go will be available in the near future. \n\"HA Go\" is available in Chinese and English.",
+  "developer": "Hospital Authority",
+  "developerWebsite": "https://www2.ha.org.hk/hago",
+  "genre": "Medical",
+  "genreId": "MEDICAL",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/rkFaVjTeWYxNSDlbVCvH22E2YRurCqDEcsKNMlT6NITRoLjShOUkutdyqonWEf_sHOil8EFEzmY2YStXtQL3ulI",
+  "headerImage": "https://play-lh.googleusercontent.com/EfzdRaYVfqpQg7_DjWWrCjm8kBKP4ekHy1Ym6o39YuVMM31QkkH_pomgwswVXmoB0UlRgvkA7ktGLbyY33lxPuw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/YFcv4UncsM00mux4XLXaaB66s9ADD3MoskP6P4oFaOCX7vLQY_mELNHVwNdaiX81elotvMR__ebYh7g3myzK",
+    "https://play-lh.googleusercontent.com/o93NsS7hnM1onc1zZau9Hfm_bkj9FvwwphzmANaS5OQJHGE7gN0ytXcBUAMD4BnaahaaKdoe6X8m9U52NICOjw",
+    "https://play-lh.googleusercontent.com/YreIcwVk-qzFigJnTXe2CqrxR96ZoxAEhq-oxcXcdtJKpagXEx3eoexMssS3FMmDZfbaEHDFH4QiZ1XzFNZt",
+    "https://play-lh.googleusercontent.com/u1L2R1woa9stqEiiNOwPGaoqopHzp5bPqGWEkDVCe37w0i57OtN3MGNQSKilDCsh6MGIXmkr91jZ9tXaKXAKKDU",
+    "https://play-lh.googleusercontent.com/JW_6Ec1QCq3XEkkZWX_Xkhr_9OU3BldeZwoaFhJNExEczxvMkbzwaaYP4t1cpTcvx0WK8JXC85TvymZ5LNt-fA",
+    "https://play-lh.googleusercontent.com/st1QB7c0phSl4_AZ3mGREKtaiCB95PBXXH9oL6g0yRL7DGkL_CDCfr5KLtYB6CZKJSkR8S0R_a0BEdrdiVeNBw"
+  ],
+  "video": "",
+  "score": 4.1,
+  "ratings": 20835,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "2.45.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 11, 2019",
+  "updated": "2026-12-04",
+  "recentChanges": "-\tLayout improvements and minor problem fix",
+  "playUrl": "https://play.google.com/store/apps/details?id=hk.org.ha.hago&hl=en&gl=us",
+  "privacyPolicy": "https://www2.ha.org.hk/hago/en/about-ha-go/terms-and-conditions/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "2.45.0",
+      "date": "2026-12-04",
+      "changes": "-\tLayout improvements and minor problem fix"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ha-go/hk.org.ha.hago",
+    "checkedAt": "2026-12-18T06:56:12.383Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "HA Go APK: Manage Your Hospital Authority Care Easily",
+    "metaDescription": "Download the official HA Go app to manage appointments, pay medical bills, track personal health data, and access rehab exercises from your phone.",
+    "intro": [
+      "HA Go is an official mobile application developed by the Hospital Authority designed to help patients in Hong Kong conveniently manage their healthcare needs. It acts as a central hub for various medical administrative tasks and personal health tracking, making it easier for users to stay on top of their treatments and clinic visits.",
+      "What makes this app stand out is its comprehensive approach to patient care, combining administrative features like bill payments and appointment scheduling with practical wellness tools. It serves as an all-in-one resource for viewing medication records, following professional rehabilitation instructions, and monitoring vital signs, all within one secure interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Appointment Management",
+        "text": "Review all upcoming clinic appointments and view your attendance history from the past year in one place."
+      },
+      {
+        "title": "Specialist Clinic Booking",
+        "text": "Easily submit applications for new specialist outpatient clinic appointments across a wide variety of medical departments."
+      },
+      {
+        "title": "Integrated Payments",
+        "text": "Check your outstanding medical bills and pay them directly through the app using convenient options like scan-and-pay or barcode generation for convenience stores."
+      },
+      {
+        "title": "Rehabilitation Support",
+        "text": "Follow custom exercise programs prescribed by therapists using multimedia guides, including instructional videos and interactive games."
+      },
+      {
+        "title": "Medication Records",
+        "text": "Access your personal drug information, dispensing history, and any documented allergies whenever you need to check them."
+      },
+      {
+        "title": "Health Measurement Tracking",
+        "text": "Log up to 15 types of health metrics, such as blood pressure or weight, and view trends through charts to monitor your health progress."
+      }
+    ],
+    "benefits": [
+      "Centralizes all your public hospital medical data in one secure app.",
+      "Reduces the need for paperwork by handling payments and bookings digitally.",
+      "Helps you stay consistent with home-based rehabilitation exercises.",
+      "Allows you to share your self-measurement data with your care team.",
+      "Provides reliable health instructions directly from medical professionals."
+    ],
+    "useCases": [
+      {
+        "title": "Scheduling Specialist Care",
+        "text": "Instead of calling or visiting a clinic, patients can submit their new case requests for specialist services directly via their mobile device."
+      },
+      {
+        "title": "Daily Health Monitoring",
+        "text": "Users can log blood glucose or pulse readings daily to track their health trends over time and identify patterns to discuss with their doctor."
+      },
+      {
+        "title": "At-Home Recovery",
+        "text": "Patients recovering from an injury can use the app to watch therapist-approved exercise videos, ensuring they perform movements correctly at home."
+      }
+    ],
+    "pros": [
+      "Official app developed by the Hospital Authority.",
+      "Completely free to use with no hidden in-app purchases.",
+      "Clean interface with no advertisements.",
+      "Supports both English and Chinese languages.",
+      "Securely stores medical records and personal health data."
+    ],
+    "cons": [
+      "Requires a relatively recent Android version (8.0 or higher).",
+      "Measurement data is for personal record-keeping only and is not meant to replace clinical diagnosis."
+    ],
+    "whatsNew": "The latest update includes general layout improvements and fixes for minor performance issues.",
+    "faqs": [
+      {
+        "q": "Is the HA Go app free?",
+        "a": "Yes, the app is completely free to download and use."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is developed and managed by the official Hospital Authority, and it does not use your data for advertising or share it with third parties."
+      },
+      {
+        "q": "Does the app require a constant internet connection?",
+        "a": "Yes, you need an internet connection to sync your appointments, pay bills, and access the latest health information."
+      },
+      {
+        "q": "Can I use this on Android TV?",
+        "a": "The app is optimized for mobile phones, so it is not officially supported or intended for use on Android TV devices."
+      },
+      {
+        "q": "Will this work on devices without Google Play Services?",
+        "a": "While the app can be installed, features that rely on Google's Health Connect for data syncing may not function properly on devices that do not support Google services."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.45.0",
+    "writtenAt": "2026-12-18T07:14:31.979Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:56:12.004Z"
+}

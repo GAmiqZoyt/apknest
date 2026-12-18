@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 2614,
+  "ratings": 2664,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.1.1",
+  "version": "2.2.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 14, 2025",
-  "updated": "2026-11-25",
-  "recentChanges": "Game Mode\n- New Game Mode: Chaotic Bosses\n\nSystem &amp; QoL\n- Main Menu &amp; Lobby Chat\n- Special Characters in Chat\n- Auto Skip Toggle\n- Eye Care Mode:\n- Character Block Option\n- Anti-Toxicity Toggles\n- Bond Page Sorting\n- Random Preset System\n- More Preset Slots",
+  "updated": "2026-12-10",
+  "recentChanges": "System:\n- Optimized the patching system.\n- Added support for Live 2D character.\n- New Ascension system supporting characters with multiple Ascension paths, as well as A4-tier characters.\n- Added a new preview feature in the Gacha menu, allowing you to check out character&#39;s animations, voice lines, etc.\n\nContent:\n- Artverse #5: Featuring Sollyz, Fern &amp; Meena, Gao Ling, and Mui (Demoness).\n- Season Pass: Pyork the Pork\n- The winning young wolf from the Sainua Contest has arrived in the Event Shop!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.haabiz.slapthemup&hl=en&gl=us",
   "privacyPolicy": "https://slapthemup.com/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.0",
+      "date": "2026-12-10",
+      "changes": "System:\n- Optimized the patching system.\n- Added support for Live 2D character.\n- New Ascension system supporting characters with multiple Ascension paths, as well as A4-tier characters.\n- Added a new preview feature in the Gacha menu, allowing you to check out character&#39;s animations, voice lines, etc.\n\nContent:\n- Artverse #5: Featuring Sollyz, Fern &amp; Meena, Gao Ling, and Mui (Demoness).\n- Season Pass: Pyork the Pork\n- The winning young wolf from the Sainua Contest has arrived in the Event Shop!"
+    },
     {
       "version": "2.1.1",
       "date": "2026-11-25",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-12T15:50:56.616Z"
+  "fetchedAt": "2026-12-18T07:01:14.974Z"
 }

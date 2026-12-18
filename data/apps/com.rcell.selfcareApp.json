@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 2882,
+  "ratings": 2897,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.3.3",
+  "version": "3.4.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 2, 2023",
-  "updated": "2026-11-15",
-  "recentChanges": "Bug fixes",
+  "updated": "2026-12-08",
+  "recentChanges": "New sign-in page design.\nBug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.rcell.selfcareApp&hl=en&gl=us",
   "privacyPolicy": "https://rcell.me/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "3.4.0",
+      "date": "2026-12-08",
+      "changes": "New sign-in page design.\nBug fixes and performance improvements."
+    },
     {
       "version": "3.3.3",
       "date": "2026-11-15",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:59:55.077Z"
+  "fetchedAt": "2026-12-18T07:02:34.052Z"
 }

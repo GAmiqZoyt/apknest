@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 87537,
+  "ratings": 87561,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "19.7.0",
+  "version": "19.8.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 20, 2017",
   "updated": "2026-12-11",
-  "recentChanges": "This update includes improved messaging for users who have and have not selected paperless settings.\n\nApp performance has also been enhanced to deliver a faster, more reliable experience.\n\nAdditionally, analytics have been built into more processes across the app to help identify the most-used areas. This will help us prioritise future improvements.",
+  "recentChanges": "This release includes a major upgrade to the app’s dark mode settings. It improves usability and accessibility throughout the app.\n\nThis release also makes the app more stable and reliable. Improved monitoring will help us detect and resolve issues quickly.",
   "playUrl": "https://play.google.com/store/apps/details?id=uk.gov.hmrc.ptcalc&hl=en&gl=us",
   "privacyPolicy": "https://www.gov.uk/government/publications/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you",
   "versionHistory": [
+    {
+      "version": "19.8.0",
+      "date": "2026-12-11",
+      "changes": "This release includes a major upgrade to the app’s dark mode settings. It improves usability and accessibility throughout the app.\n\nThis release also makes the app more stable and reliable. Improved monitoring will help us detect and resolve issues quickly."
+    },
     {
       "version": "19.7.0",
       "date": "2026-10-27",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-17T07:24:34.615Z"
+  "fetchedAt": "2026-12-18T06:45:15.478Z"
 }

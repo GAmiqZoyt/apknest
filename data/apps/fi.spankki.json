@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 69827,
+  "ratings": 69975,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.43.1",
+  "version": "2.44.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 29, 2013",
   "updated": "2026-12-09",
-  "recentChanges": "We&#39;re continuously working to improve your experience and make our app even better. To ensure you always have access to the latest features and improvements, we recommend keeping automatic updates enabled.",
+  "recentChanges": "You can easily manage the payment limits for your accounts directly in S-mobiili. Make sure the limits are suitable for your daily needs.",
   "playUrl": "https://play.google.com/store/apps/details?id=fi.spankki&hl=en&gl=us",
   "privacyPolicy": "https://www.s-pankki.fi/fi/tietosuoja/",
   "versionHistory": [
+    {
+      "version": "2.44.0",
+      "date": "2026-12-09",
+      "changes": "You can easily manage the payment limits for your accounts directly in S-mobiili. Make sure the limits are suitable for your daily needs."
+    },
     {
       "version": "2.43.1",
       "date": "2026-11-11",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-14T15:51:15.722Z"
+  "fetchedAt": "2026-12-18T06:53:53.222Z"
 }

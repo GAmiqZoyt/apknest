@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/_Pmmcqh5AVg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 127722,
+  "ratings": 128215,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.1.11",
+  "version": "4.1.12",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "http://www.next.co.uk/privacy",
   "versionHistory": [
     {
+      "version": "4.1.12",
+      "date": "2026-12-09",
+      "changes": "We&#39;ve been working behind the scenes on bug fixes and performance updates to give you a smoother shopping experience with us at NEXT."
+    },
+    {
       "version": "4.1.11",
       "date": "2026-12-09",
       "changes": "We&#39;ve been working behind the scenes on bug fixes and performance updates to give you a smoother shopping experience with us at NEXT."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/next-fashion-homeware/uk.co.next.android",
+    "checkedAt": "2026-12-18T06:58:04.377Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Next: Fashion & Clothing Store APK - Official Shopping App",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:56:06.623Z"
+  "fetchedAt": "2026-12-18T06:58:03.673Z"
 }

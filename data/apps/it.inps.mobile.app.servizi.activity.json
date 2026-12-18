@@ -1,0 +1,149 @@
+{
+  "appId": "it.inps.mobile.app.servizi.activity",
+  "slug": "inps-mobile",
+  "title": "INPS Mobile",
+  "summary": "INPS Mobile allows you to interact with some services on the website.",
+  "description": "INPS Mobile allows you to interact with some online services on the website www.inps.it. INPS is always closer to you with different communication methods.\n\nServices with authentication: Contribution Account Statement; Mailbox; Domestic Work Employer Account Statement; Status of Public Employees Management practices; Payment of redemptions, reunions and annuities; Domestic Workers Payment; Company Social Security Drawer; Consultation of ANF Applications for Domestic Workers; Result of Pension Applications; Consultation of ANF Applications Separate Management; Pension payslip; Application Status; Payment Status and Payslips; INPS Responds; Pension Certificate (ObisM model); Single Certification; Transferable quota; Red East consultation; Notification Management; Results of Agricultural Unemployment Questions; My Pension (Forecast for workers); Nest Bonus; NASpI Question Results; Birth Award; CIP - Social Security Information Consultation; Consultation of ANF Applications for Direct Payments for Companies; Citizenship Income/Pension Consultation; ISEE simulator for citizenship income/pension; Verbal Verification of Civil Disability; Management 730/4; ISEE consultation; Single and universal allowance for dependent children; Domestic Work; Durc Online\n\nServices without authentication: Domestic Work Contribution Calculation Simulation; INPS Responds; Head Office Counters, Transparent Administration\n\n\nThe display of services has been reorganized allowing the user different types of access, including the possibility of browsing based on the type of user or topic. \nThe main view allows you to view the latest news, access the Institute's social networks, save your favorite services, allowing direct navigation to specific services.\n\nThe user can view the complete list of available services even without entering the credentials required for some of the services available in the INPS mobile app. \nMust log in with PIN/SPID/CIE only when choosing to use a service with authentication.\n\nThis version uses a new user interface, designed specifically for the use of the new features.\nThe navigation system is of the 'Tab Bar' type and updated to app usability standards.\n\nFurther news:\n\n- a tutorial has been integrated that guides the user in using the new graphical interface upon first access\n- the services have been categorized by theme, by type of user \n- the possibility of viewing the Institute's social channels has been added\n- you can view news and press releases \n- the ability to authenticate with SPID has been added\n- it is possible to create a list of favorite services;\n- it is possible to search for services by name;\n- it is possible to report technical problems.\n\nINPS mobile is an official app of the National Institute of Social Security, the Italian government's social security body, developed for all types of INPS users (workers, families, pensioners, unemployed/unemployed and suspended workers), which gives access to numerous consultation and documentation sending services. \nThis app is intended for all Italian citizens (residents in Italy and elsewhere) to be able to use the Institute's services on the move.\n\nAccessibility statement: https://form.agid.gov.it/view/8410b560-7cbf-11ef-a539-31fd2d4dc2c5",
+  "developer": "Istituto Nazionale Previdenza Sociale",
+  "developerWebsite": "http://www.inps.it",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/nB_SYCVzArkWj0Z2JXXsmxujNr__0NfcBU0zl4JzWhNtIATXS1wib7NOENmQo0LSwX4G0I9a9we8Tx-i0XMs5Q",
+  "headerImage": "https://play-lh.googleusercontent.com/zUW6G9tNKmtqzvX6rTqTx8kB8shqr42dmM-CY3ptDe_ZSFpSDbcYHo_2jMzdAfN9TDNRpi7XiJraEuN7bkt-GA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/_NJHt_GKwFIB_ouze-jWtAIKWgFOb0EGoMYFJ4lhbPSUrdQqnrZuWroGdzzqTcstA9aCeCSRecGiJsnwYkfjDA",
+    "https://play-lh.googleusercontent.com/aPOZ7Y971A8uHKJxqn9Nah72RiuH1XUhzQOD5abk6yiQ-wLfgdxph2GBBZLgBunATyVDgrdBvBnIsBCs7vmL3A",
+    "https://play-lh.googleusercontent.com/nkGUNfLCO3zBgHHLzSSB_DcLPsMnqV7w98eDGrRpzMCEWhsW4-gl_Eo2Ahre5KANqtDNKZioG3jgP1rYpte8",
+    "https://play-lh.googleusercontent.com/3OujwG8d5x9Om3IeszCPUx7xczgybwwiRMvITNZApCDJDRrJWqLuzxn200eeEIQWiI8PEzZVaQrgJ8dMXGaC_w",
+    "https://play-lh.googleusercontent.com/Vz3x2LnwEJRTCOBDLIvFnJLLdhsXZsyYVbi6TitypoueyYejJPmg31m4sCLmyRpGtZeCsFLMllgwt6YuPgIKvg",
+    "https://play-lh.googleusercontent.com/zbuq4w3xXG6EbUx86_i4jCSk3yS1FFnVfSkoI5in_lE3i6PjshOMqU11ZbzOVl5GY-k-CjyEOxEuocgr6Wn4wA",
+    "https://play-lh.googleusercontent.com/inuPG8qOgiclehZD_JtI5jrFMQxa_6lcUKNOWoJDKywtvf1QMxFL4nGHG1Sr4ytEmbcl4QHwRS_eZF0LvF5ICw",
+    "https://play-lh.googleusercontent.com/ABbiY6zIXwhcTvF1yW8PvQlKJmI4j0SVZ4mPsnrQO4RGXtTSb4NGDYiOkUTuJzGwVBQF8PhVxzWE0QJmZZHQZw"
+  ],
+  "video": "",
+  "score": 3.5,
+  "ratings": 36608,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Oct 1, 2021",
+  "updated": "2026-12-15",
+  "recentChanges": "• Introdotta l’evoluzione del servizio di prenotazione appuntamento all’interno del servizio Sportelli di Sede\n• Bug fix e miglioramenti di performance",
+  "playUrl": "https://play.google.com/store/apps/details?id=it.inps.mobile.app.servizi.activity&hl=en&gl=us",
+  "privacyPolicy": "https://www.inps.it/it/it/privacy.html",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-15",
+      "changes": "• Introdotta l’evoluzione del servizio di prenotazione appuntamento all’interno del servizio Sportelli di Sede\n• Bug fix e miglioramenti di performance"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "INPS Mobile APK: Official Social Security Services App",
+    "metaDescription": "Access Italian social security services on the go with INPS Mobile. Check pensions, benefits, and applications securely from your Android device.",
+    "intro": [
+      "INPS Mobile is the official application from Italy's National Institute of Social Security. It is designed to help workers, families, retirees, and job seekers manage their social security documents and requests directly from their smartphones, no matter where they are located.",
+      "The app simplifies how you interact with the Institute by providing a clear, tab-based navigation system. Whether you need to look up information without logging in or perform secure tasks requiring authentication, the app offers a streamlined way to access government social services on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Service Access",
+        "text": "Browse a wide range of services including pension status, unemployment benefit results, family allowances, and birth bonuses."
+      },
+      {
+        "title": "Flexible Authentication",
+        "text": "Access public information freely, and use your SPID, CIE, or PIN to securely sign in when you need to access personal account details."
+      },
+      {
+        "title": "Organized Navigation",
+        "text": "Find exactly what you need with services categorized by user type and topic, plus a convenient search bar for quick access."
+      },
+      {
+        "title": "Personalized Experience",
+        "text": "Save your most frequently used services to a favorites list for quick navigation every time you open the app."
+      },
+      {
+        "title": "Stay Informed",
+        "text": "Read the latest official news and press releases directly from the Institute and connect to their social media channels."
+      },
+      {
+        "title": "Integrated Support",
+        "text": "Get guidance on how to use the app through an included tutorial and report any technical issues directly if they arise."
+      }
+    ],
+    "benefits": [
+      "Manage your social security matters remotely.",
+      "Easily switch between different service categories.",
+      "Quick access to important government news and updates.",
+      "Secure authentication using standard Italian digital IDs."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Pension Status",
+        "text": "Pensioners can quickly review their payslips, certificates, and payment history without visiting a physical office."
+      },
+      {
+        "title": "Applying for Benefits",
+        "text": "Families can manage applications for allowances or social bonuses while on the move."
+      },
+      {
+        "title": "Managing Employment Data",
+        "text": "Workers can consult their contribution statements or check the status of unemployment benefit requests."
+      }
+    ],
+    "pros": [
+      "Free to use with no hidden costs or in-app purchases.",
+      "Official government app ensuring data accuracy.",
+      "Clear, modern user interface with easy navigation.",
+      "No advertisements to clutter your experience."
+    ],
+    "cons": [
+      "Many detailed features require specific Italian digital identity credentials.",
+      "Some complex administrative tasks are still best handled through the main website."
+    ],
+    "whatsNew": "The latest update improves the appointment booking system for local offices and includes general performance enhancements and bug fixes.",
+    "faqs": [
+      {
+        "q": "Is INPS Mobile free to use?",
+        "a": "Yes, it is a completely free official app provided by the Italian government."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, it is the official application from the National Institute of Social Security."
+      },
+      {
+        "q": "Do I need to be in Italy to use it?",
+        "a": "No, it is intended for all Italian citizens, including those residing abroad."
+      },
+      {
+        "q": "Can I use this on any Android device?",
+        "a": "The app requirements vary depending on your specific device model."
+      },
+      {
+        "q": "Do I need to log in to see all services?",
+        "a": "No, you can view a list of all available services and access public information without logging in, but authentication is required for personal data access."
+      },
+      {
+        "q": "Does it contain ads?",
+        "a": "No, there are no advertisements or in-app purchases in this official app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-18T07:11:55.994Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:58:44.997Z"
+}

@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.0.14",
-  "androidVersion": "6.0",
+  "version": "1.0.15",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 15, 2026",
-  "updated": "2026-10-31",
-  "recentChanges": "Compatibility update for newer Android versions.",
+  "updated": "2026-12-15",
+  "recentChanges": "- You can now sign up without SMS verification code.\n- Sign in with your Google or Apple account.\n- Sign in with an email link without a password.\n- Easier recovery of existing accounts.\n- Smoother registration and sign-in.\n- Security and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=fi.zeesam.mobile&hl=en&gl=us",
   "privacyPolicy": "https://zeesam-platform-backend.web.app/zeesam_privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.15",
+      "date": "2026-12-15",
+      "changes": "- You can now sign up without SMS verification code.\n- Sign in with your Google or Apple account.\n- Sign in with an email link without a password.\n- Easier recovery of existing accounts.\n- Smoother registration and sign-in.\n- Security and stability improvements."
+    },
     {
       "version": "1.0.14",
       "date": "2026-10-31",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:56:56.429Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ZEESAM APK: Simplify Your Daily Payments",
@@ -134,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:55:25.577Z"
+  "fetchedAt": "2026-12-18T06:56:56.111Z"
 }

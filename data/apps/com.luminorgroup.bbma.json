@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "5.5.0-prod",
+  "version": "5.6.0-prod",
   "androidVersion": "12",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 30, 2026",
-  "updated": "2026-11-17",
-  "recentChanges": "See what’s new in Luminor Bloom:\n- Onboard with a grey passport. If you have a grey passport, you can now join Luminor Bloom digitally in Estonia and Latvia.\n- Manage your card limits. Set your limits and see how much you’ve used. Available for all cards.\n- Chat with customer support. Send and receive messages directly in the app. \n- Close your savings account. Send a closure request directly in the app.",
+  "updated": "2026-12-15",
+  "recentChanges": "We&#39;ve added new features to make everyday banking easier:\n- Track your physical card delivery, update your personal details when ordering a card, and enjoy improved card management\n- If you&#39;re self-employed, you can now join Luminor Bloom and open your account fully online\n- Update your phone number directly in the app\n- Apply for a home loan or other available loans in Lithuania and view your loan agreement details in the app once your loan is paid out",
   "playUrl": "https://play.google.com/store/apps/details?id=com.luminorgroup.bbma&hl=en&gl=us",
   "privacyPolicy": "https://luminor.ee/privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.6.0-prod",
+      "date": "2026-12-15",
+      "changes": "We&#39;ve added new features to make everyday banking easier:\n- Track your physical card delivery, update your personal details when ordering a card, and enjoy improved card management\n- If you&#39;re self-employed, you can now join Luminor Bloom and open your account fully online\n- Update your phone number directly in the app\n- Apply for a home loan or other available loans in Lithuania and view your loan agreement details in the app once your loan is paid out"
+    },
     {
       "version": "5.5.0-prod",
       "date": "2026-11-17",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:30:33.413Z"
+  "fetchedAt": "2026-12-18T06:53:09.633Z"
 }

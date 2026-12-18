@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 1.6,
-  "ratings": 5917,
+  "ratings": 5928,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.16.1",
+  "version": "3.16.2",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 27, 2019",
-  "updated": "2026-12-03",
-  "recentChanges": "Denne version indeholder bl.a. forbedringer til måden du afholder videokonsultationer. Fx kan du nu følge status på din videokonsultation fra låseskærmen, eller når du går ud af Min Læge-appen og over i andre apps.",
+  "updated": "2026-12-16",
+  "recentChanges": "Denne version indeholder mindre fejlrettelser.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.trifork.minlaege&hl=en&gl=us",
   "privacyPolicy": "https://minlaegeapp.dk/app-texts/persondatapolitik/",
   "versionHistory": [
+    {
+      "version": "3.16.2",
+      "date": "2026-12-16",
+      "changes": "Denne version indeholder mindre fejlrettelser."
+    },
     {
       "version": "3.16.1",
       "date": "2026-12-03",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/min-l%C3%A6ge/com.trifork.minlaege",
+    "checkedAt": "2026-12-18T06:52:00.584Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Min Læge APK: Download Official Health App for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:45:51.191Z"
+  "fetchedAt": "2026-12-18T06:51:59.925Z"
 }

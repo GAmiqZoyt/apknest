@@ -1,0 +1,147 @@
+{
+  "appId": "de.twokit.video.tv.cast.browser.samsung",
+  "slug": "tv-cast-for-samsung-tv",
+  "title": "TV Cast for Samsung TV",
+  "summary": "Browser for Samsung TV to stream webvideos, online movies and livestreams in HD",
+  "description": "Upgrade your Samsung Smart TV and Blu-ray Player to watch webvideos, online movies, livestreams and live-tv shows directly on your biggest screen with the no#1 web video streamer. No additional streaming box required. Mp4, m3u8, hls livestreams, video over https and of course Full HD are supported.\n\n\n*** This app works with all Samsung Smart TV models from 2010 (C series) to 2017 (new M/MU/Q series) and Blu-ray Player with Smart Hub or VEWD (formerly Opera TV) ***\n\n\nWith Video & TV Cast you can browse through the web and stream or cast the World Cup or any video you want on your Samsung TV and Blu-ray Player. Just navigate to your favorite website and send the embedded video with a single tap to your Samsung TV / Blu-ray Player. The discovered video will be shown below the browser. A tap on the video link will send it to your Samsung TV / Blu-ray Player immediately. \n\n\n>>> IMPORTANT NOTES, PLEASE READ\n\n* To enable video casting please open the Samsung App Store on your TV or Blu-ray Player, browse to the videos category and install the free 'TV Cast' companion app.\n\n* Please enter the ip-address of your Android device by using the number pad and up/down/left/right keys on your Samsung Remote.\n\n* NOT SUPPORTED Videos: Flash video, Google Play movies, Netflix, Amazon and HBO and other DRM protected videos web-videos, online-movies, livestreams and live-tv shows.\n\n* Please test your websites and videos in the free edition! If casting fails, upgrading will NOT make it work magically.\n\n* The app does NOT mirror your full Android device, it just pushes the video part of a website to your Samsung TV or Blu-ray Player. \n\n* To play mp4, m3u8 or other videofiles directly on Samsung TV or Blu-ray Player just enter or paste the full video-url in the browser address bar.\n\n* Sometimes it is necessary to play the video on your Android device before the link gets detected for casting.\n\n* If the connection does not work, please try to restart your Android device, Samsung TV / Blu-ray Player and wifi router.\n\n* If a specific web-video, online-movie, livestream or live-tv show does not cast, please check our FAQ or send the website and video link to info@video-tv-cast.com by using the report feature in the app. We will try to add support for your video as soon as possible. Leaving negative Play Store reviews without any information about your issue will not give us a chance to help you.\n\n* Security Note: For your safety Video & TV cast only needs minimal Android permissions to work. Unlike others we do NOT access your identity data, accounts, device id, phone status, gps location or contacts. Please always check the required app permissions before you trust and install any Android app.\n\n* Refunds: Only within 24 hours after purchase. Please submit the Google Purchase ID.\n\n\n>>>  QUICK START GUIDE\n\n1) Launch the free receiver app 'TV Cast' on the Samsung Smart Hub or VEWD (formerly Opera TV). You can find it in the videos category or by search for 'TV Cast'.\n\n2) Open Video & TV Cast on your Android device, tap on the connect button and get your ip address.\n\n3) Enter the ip address in the TV app.\n\n4) Start casting by pressing \"tap here to cast\".\n\n5) Enjoy your web-video, online-movie, livestream or live-tv show and share our app on Twitter or Facebook :)\n\n\n>>> A MESSAGE FROM THE DEVELOPERS\n\nIf you have suggestions or discover any problems with Video & TV Cast, please let us know at info@video-tv-cast.com. We will help you as soon as we can.\n\nIf you like the app, please support us by giving a 5-star rating on Google Play or purchasing one of the addons. Thank you for all your support!\n\nDisclaimer: This app is not affiliated with Samsung or any other trademark mentioned here.",
+  "developer": "2kit consulting",
+  "developerWebsite": "https://video-tv-cast.com",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/HpvJJ9WeeB1Aq5_8pCVHkuy7tb3rJzlokppP6ViUcQ0W88Art6xpUQ8aaEQQ_jL1JZ3uZL1QQiSHq2SWLWzOhg",
+  "headerImage": "https://play-lh.googleusercontent.com/N_iOHFyUlMGv-wopseMISKrTTZmIq8bflfiIKv40U-lVvGhzUbANaIZ-VvFaEoeLGHmS0XipQ13t9ga1f7QHoA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/VoHrJ1dz0k_QXOIbhH7NXFyaW2QIRpI_kviX1QUlx1UB_qRrT04qTu_fbJmg2Kxr0ZjLiLSkNWeNT50GpaTTTg",
+    "https://play-lh.googleusercontent.com/5Pr70qh8_ZSmoUOhUhEBBDxaX8WU0difmcx1AxQFOu6NDSyOURWsimvas7QVZr7izwe9H48QG2MHXqDVPBEN",
+    "https://play-lh.googleusercontent.com/XISuBgcyF9I2vpAlbUzxuQgBpipSiHxcvGLVHZyp2-UmZnurbmT28dD6eOqwQXyErqZ0HzL5rmVktCcbuM23dg",
+    "https://play-lh.googleusercontent.com/iP-femJtjcdYBI0se-CEmSlC0I9UDqAcD3ioXRxNecK537XoZUfEN5J93Nd2Khjp9eyfDG1ytEjaTBXoBJVo",
+    "https://play-lh.googleusercontent.com/VPHEFxq3Au7O1RIb08KsucNzBjkVpqP9G2Geoxnop0nBx8FlQPNX8gHX-p3PcQ3YcoSsh_EtGYLd4Be1ufNM",
+    "https://play-lh.googleusercontent.com/fMXEeb2TaRdWGzEhY0E9RZTV9Jz-4iLYQnMzaQ3a_tzfcLMqbTPZMPC1vP7AL1owiHo0G3fdHFEbp9x4Lpjxfw",
+    "https://play-lh.googleusercontent.com/iRLCg60GYwyLbwUnQFzfu4aSCFGwg3SuxnNwtS8GTnnVXRWLcgTjyI9Xwu2uV_FVbl7sSDkfSk-UUhS42heVCQ",
+    "https://play-lh.googleusercontent.com/iP-femJtjcdYBI0se-CEmSlC0I9UDqAcD3ioXRxNecK537XoZUfEN5J93Nd2Khjp9eyfDG1ytEjaTBXoBJVo"
+  ],
+  "video": "",
+  "score": 4,
+  "ratings": 76035,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "2.69",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Nov 5, 2015",
+  "updated": "2026-08-23",
+  "recentChanges": "- Bugfixes\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services.",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.samsung&hl=en&gl=us",
+  "privacyPolicy": "http://video-tv-cast.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "2.69",
+      "date": "2026-08-23",
+      "changes": "- Bugfixes\n\nPlease rate us on Google Play == It‘s very quick and will help us improve this app to provide you with better features and services."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "TV Cast for Samsung TV APK - Download for Android",
+    "metaDescription": "Easily stream web videos and livestreams to your Samsung Smart TV or Blu-ray player. Download the original TV Cast for Samsung TV APK for free.",
+    "intro": [
+      "TV Cast for Samsung TV is an entertainment app designed to help you view online videos and live streams on your television screen. It acts as a bridge between your Android device and your Samsung Smart TV or Blu-ray player, allowing you to enjoy your favorite web content without needing extra hardware boxes.",
+      "The application stands out by turning your mobile phone or tablet into a browser that sends web video directly to your television. It is built to support a wide range of Samsung models produced between 2010 and 2017, making it a reliable choice for users who want to utilize their Smart Hub or VEWD interface for streaming."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Web Browser Casting",
+        "text": "Browse the web directly from your Android device and send embedded videos to your TV with a single tap."
+      },
+      {
+        "title": "Format Compatibility",
+        "text": "Supports various streaming formats including MP4, HLS, and M3U8, as well as video over HTTPS in full HD."
+      },
+      {
+        "title": "Broad Device Support",
+        "text": "Compatible with Samsung Smart TVs from the 2010 C series up to the 2017 M, MU, and Q series models."
+      },
+      {
+        "title": "Direct Streaming",
+        "text": "Paste video URLs directly into the browser address bar to play compatible files on your television immediately."
+      },
+      {
+        "title": "Minimal Permissions",
+        "text": "The app is designed with user privacy in mind, requiring only the essential permissions needed to function without accessing personal data like contacts or GPS."
+      }
+    ],
+    "benefits": [
+      "Watch your favorite online videos on a large screen without extra hardware.",
+      "Experience high-definition video quality directly from the web.",
+      "Easy setup process using a simple IP address connection.",
+      "Compatible with a wide range of older Samsung Smart TV and Blu-ray models.",
+      "Maintains privacy by not collecting personal device information."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming Online Events",
+        "text": "Cast live events or sports broadcasts from your browser to your living room TV for a better viewing experience."
+      },
+      {
+        "title": "Playing Web Videos",
+        "text": "Easily share clips you found online with friends and family by casting them directly to the big screen."
+      },
+      {
+        "title": "Using Blu-ray Players",
+        "text": "Extend the functionality of your existing Samsung Blu-ray player by adding smart streaming capabilities."
+      }
+    ],
+    "pros": [
+      "Simple and intuitive user interface",
+      "No additional streaming hardware required",
+      "Excellent support for a wide variety of Samsung models",
+      "Focuses on privacy and minimal permissions"
+    ],
+    "cons": [
+      "Does not support DRM-protected content like Netflix or Amazon",
+      "Requires a separate companion app installed on the TV",
+      "Does not mirror the entire Android screen"
+    ],
+    "whatsNew": "The latest version includes minor bug fixes to improve overall app performance.",
+    "faqs": [
+      {
+        "q": "Is TV Cast for Samsung TV free to use?",
+        "a": "Yes, it is free to download and use for testing your websites and videos."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, the app is designed to be secure and only requests the minimal permissions necessary to stream videos."
+      },
+      {
+        "q": "Does this work on all Android devices?",
+        "a": "The app requires Android 7.0 or higher to function correctly."
+      },
+      {
+        "q": "Can I watch Netflix or Amazon Prime with this app?",
+        "a": "No, the app does not support DRM-protected content such as Netflix, Amazon, or Google Play movies."
+      },
+      {
+        "q": "Does this app mirror my whole phone screen?",
+        "a": "No, it only pushes the specific video part of a website to your TV or player, rather than mirroring your entire Android device."
+      },
+      {
+        "q": "How do I connect the app to my TV?",
+        "a": "Install the free 'TV Cast' companion app on your Samsung TV via the App Store, then enter the IP address shown on your Android device into the TV app."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.69",
+    "writtenAt": "2026-12-18T07:11:09.145Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T06:58:54.291Z"
+}

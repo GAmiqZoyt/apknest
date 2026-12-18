@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/dUYLlXlCdqg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 2926,
+  "ratings": 2953,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.4.2",
+  "version": "3.4.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 12, 2023",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "recentChanges": "Added a Support Ticket feature, allowing users to submit support requests and track their reported issues directly through the application.",
   "playUrl": "https://play.google.com/store/apps/details?id=net.rayyaanbayaan.app&hl=en&gl=us",
   "privacyPolicy": "https://rayyaan-bayaan.net/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.4.3",
+      "date": "2026-12-13",
+      "changes": "Added a Support Ticket feature, allowing users to submit support requests and track their reported issues directly through the application."
+    },
     {
       "version": "3.4.2",
       "date": "2026-12-02",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:54:53.045Z"
+  "fetchedAt": "2026-12-18T07:01:54.246Z"
 }

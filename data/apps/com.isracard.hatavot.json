@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 37773,
+  "ratings": 37844,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "11.1.1",
@@ -31,7 +31,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 20, 2018",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "recentChanges": "This version is a game-changer, and we are just getting started!\n\nEverything you know, now simpler and easier:\n\n• Smart Home Screen: An all-card overview (total charges, last 5 transactions, loans, spending breakdown) plus detailed views per card\n\n• New Navigation Bar: &quot;Quick Actions&quot; button for instant access\n\n• New Travel Category: Everything you need to check and manage before and during trips abroad, in one place\n\n• Performance improvements and bug fixes for a smoother experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.isracard.hatavot&hl=en&gl=us",
   "privacyPolicy": "https://www.isracard.co.il/pages/legal/legal-privacy/private",
@@ -52,7 +52,10 @@
     "com.americanexpress.android",
     "il.co.isracard.MobileDashboard"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:58:18.541Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ישראכרט - ארנקים, אשראי והטבות APK",
@@ -148,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:41:12.516Z"
+  "fetchedAt": "2026-12-18T06:58:18.216Z"
 }

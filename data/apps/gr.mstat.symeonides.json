@@ -23,17 +23,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.48.6",
+  "version": "1.49.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-14",
   "recentChanges": "We improved the user experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=gr.mstat.symeonides&hl=en&gl=us",
   "privacyPolicy": "https://www.marksandspencercyprus.com/ms-rewards-app-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.49.0",
+      "date": "2026-12-14",
+      "changes": "We improved the user experience."
+    },
     {
       "version": "1.48.6",
       "date": "2026-12-02",
@@ -41,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:51:01.163Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download M&S Rewards | Cyprus APK for Android",
@@ -134,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:45:24.433Z"
+  "fetchedAt": "2026-12-18T06:51:00.778Z"
 }

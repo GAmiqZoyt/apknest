@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 2517698,
+  "ratings": 2556702,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "16.1.0",
+  "version": "16.2.0",
   "androidVersion": "6.0",
   "contentRating": "Rated for 12+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 2, 2023",
-  "updated": "2026-12-11",
-  "recentChanges": "",
+  "updated": "2026-12-17",
+  "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.larus.wolf&hl=en&gl=th",
   "privacyPolicy": "https://www.dola.com/legal/privacy/en",
   "versionHistory": [
+    {
+      "version": "16.2.0",
+      "date": "2026-12-17",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "16.1.0",
       "date": "2026-12-10",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-12T15:50:31.396Z"
+  "fetchedAt": "2026-12-18T07:01:13.403Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/NR7Mdbe2oUg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 330736,
+  "ratings": 330802,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.5.570",
-  "androidVersion": "6.0",
+  "version": "1.5.582",
+  "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 6, 2020",
-  "updated": "2026-12-08",
-  "recentChanges": "[Optimizations and Adjustments]\n1. Optimized the UI display for the Faction Vote results.\n2. Optimized the [Grand] Collectible Selection Tokens to include the limited Supreme Glory of Oakvale Season 6 Collectible (Tokens). (Varies by City Stage.)\n\n[Fixed Content]\n1. Fixed an issue where using an International Relocator during Time-Limited Events, such as The Strongest Leader, could cause total event points to be calculated incorrectly.",
+  "updated": "2026-12-15",
+  "recentChanges": "[New Content]\n1. Added a feature to switch display modes. Go to Settings - Options to choose between a fixed display mode, or one that switches automatically.\n\n[Optimizations and Adjustments]\n1. Optimized the feature that shares the attributes of Super Weapon Modifications, Associate Gear, Babe Collectibles, and Enforcer Ascension. A feature to compare attributes was also added.\n2. Optimized the Hell Event - Hellcat Investment Challenge. You can now earn points through training.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.yottagames.gameofmafia&hl=en&gl=us",
   "privacyPolicy": "https://www.phantixgames.com/en/article/privacy_policy",
   "versionHistory": [
+    {
+      "version": "1.5.582",
+      "date": "2026-12-15",
+      "changes": "[New Content]\n1. Added a feature to switch display modes. Go to Settings - Options to choose between a fixed display mode, or one that switches automatically.\n\n[Optimizations and Adjustments]\n1. Optimized the feature that shares the attributes of Super Weapon Modifications, Associate Gear, Babe Collectibles, and Enforcer Ascension. A feature to compare attributes was also added.\n2. Optimized the Hell Event - Hellcat Investment Challenge. You can now earn points through training."
+    },
     {
       "version": "1.5.570",
       "date": "2026-12-08",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T15:59:49.810Z"
+  "fetchedAt": "2026-12-18T07:02:32.548Z"
 }

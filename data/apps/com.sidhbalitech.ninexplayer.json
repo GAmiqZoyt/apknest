@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 7066,
+  "ratings": 7072,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.1.8",
+  "version": "4.1.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 2, 2024",
   "updated": "2026-12-07",
-  "recentChanges": "Bug fixes",
+  "recentChanges": "Google chrome cast issue fixed",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sidhbalitech.ninexplayer&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/9xplayer-privacy-policy/home?authuser=1",
   "versionHistory": [
+    {
+      "version": "4.1.9",
+      "date": "2026-12-07",
+      "changes": "Google chrome cast issue fixed"
+    },
     {
       "version": "4.1.8",
       "date": "2026-11-13",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:22:50.912Z"
+  "fetchedAt": "2026-12-18T06:42:27.123Z"
 }

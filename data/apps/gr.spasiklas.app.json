@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.4.1",
+  "version": "1.5.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 20, 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "recentChanges": "Bug fixes and speed improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=gr.spasiklas.app&hl=en&gl=us",
-  "privacyPolicy": "https://www.minoandesign.gr/spasiklas/privacy/",
+  "privacyPolicy": "https://spasiklas.app/privacy/",
   "versionHistory": [
+    {
+      "version": "1.5.1",
+      "date": "2026-12-16",
+      "changes": "Bug fixes and speed improvements."
+    },
     {
       "version": "1.4.1",
       "date": "2026-12-11",
@@ -49,7 +54,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:55:25.491Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Σπασίκλας – Κουίζ Γνώσεων APK for Android | ApkNest",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T16:03:41.158Z"
+  "fetchedAt": "2026-12-18T06:55:24.397Z"
 }

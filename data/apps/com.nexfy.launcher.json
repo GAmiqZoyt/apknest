@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 26, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "- Version 2.0.0 is live!\n- [UPDATE] Redesigned the user interfaces for Settings and other dialogs.\n- [NEW] Added Prayer Times (Ezan) and Religious Days Calendar.\n- [NEW] Added &quot;Who Will Win Football Championship&quot; and &quot;Next Goal&quot; widgets.\n- [NEW] Added IGDB game wallpapers, selectable by game category and artwork/image type.\n- [NEW] Added a Licenses section.\n- [NEW] Added the Management Notification System.\n- [FIX] Resolved stability issues and bugs caused by the Management Notification System.",
+  "updated": "2026-12-15",
+  "recentChanges": "- Version 2.0.1 is live!\n- [FIX] Fixed broken slider controller focus in Settings.\n- [FIX] Fixed parental control PIN protection.\n- [FIX] Fixed PIN dialog behavior in parental control settings.\n- [NEW] Integrated the IGDB background provider.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nexfy.launcher&hl=en&gl=us",
   "privacyPolicy": "https://docs.google.com/document/d/1qNE4jPXXUUN2Mj_97Km5nSHRJwen6eObO2YR9Qw2yr0/edit?usp=sharing",
   "versionHistory": [
+    {
+      "version": "2.0.1",
+      "date": "2026-12-15",
+      "changes": "- Version 2.0.1 is live!\n- [FIX] Fixed broken slider controller focus in Settings.\n- [FIX] Fixed parental control PIN protection.\n- [FIX] Fixed PIN dialog behavior in parental control settings.\n- [NEW] Integrated the IGDB background provider."
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-12",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:22:42.149Z"
+  "fetchedAt": "2026-12-18T06:42:14.489Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/x1SUbViLh88?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 247672,
+  "ratings": 247670,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.73.0",
+  "version": "8.73.1",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "May 30, 2012",
-  "updated": "2026-12-11",
-  "recentChanges": "Addressed and fixed bugs to enhance your experience. Thank you for your feedback!",
+  "updated": "2026-12-16",
+  "recentChanges": "Several bugs have been addressed to improve overall functionality. Please update to the latest version for an enhanced experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.icomvision.bsc.tbc&hl=en&gl=us",
   "privacyPolicy": "https://www.tbcbank.ge/web/en/web/guest/privacy-policy",
   "versionHistory": [
+    {
+      "version": "8.73.1",
+      "date": "2026-12-16",
+      "changes": "Several bugs have been addressed to improve overall functionality. Please update to the latest version for an enhanced experience"
+    },
     {
       "version": "8.73.0",
       "date": "2026-12-11",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:52:15.963Z"
+  "fetchedAt": "2026-12-18T06:54:30.564Z"
 }

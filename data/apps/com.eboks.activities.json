@@ -20,20 +20,25 @@
   ],
   "video": "https://www.youtube.com/embed/fFqM3M-g2Mk?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 60674,
+  "ratings": 60691,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.5.10",
+  "version": "5.6.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 11, 2011",
   "updated": "2026-12-11",
-  "recentChanges": "Thank you for using e-Boks.\n\nWe’ve added e-Boks ID and Age Credential to your new e-Wallet—your secure digital identities for mobile.\n\ne-Boks ID: Fast, secure logins for external services.\nAge Credential: Confirm your age while staying anonymous.\n\nUse them online or in person for package pickups, nightlife, or age-restricted purchases.\n\nActivate them in your e-Wallet today to get started.",
+  "recentChanges": "Thank you for using e-Boks. We’ve listened to your feedback and are excited to introduce several major improvements.\n\n- Dark mode: enjoy a more comfortable reading experience, including dark mode for supported documents.\n- Improved document viewing: full-screen reading, better landscape viewing and easier access to attachments and actions.\n- Refreshed design: visual improvements throughout the app and updated navigation icons for better accessibility.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.eboks.activities&hl=en&gl=us",
   "privacyPolicy": "https://private.e-boks.com/danmark/da/privatlivspolitik/",
   "versionHistory": [
+    {
+      "version": "5.6.1",
+      "date": "2026-12-11",
+      "changes": "Thank you for using e-Boks. We’ve listened to your feedback and are excited to introduce several major improvements.\n\n- Dark mode: enjoy a more comfortable reading experience, including dark mode for supported documents.\n- Improved document viewing: full-screen reading, better landscape viewing and easier access to attachments and actions.\n- Refreshed design: visual improvements throughout the app and updated navigation icons for better accessibility."
+    },
     {
       "version": "5.5.10",
       "date": "2026-11-03",
@@ -41,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/e-boks-dk/com.eboks.activities",
+    "checkedAt": "2026-12-18T06:52:04.649Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download e-Boks.dk APK",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T16:01:11.499Z"
+  "fetchedAt": "2026-12-18T06:52:04.289Z"
 }

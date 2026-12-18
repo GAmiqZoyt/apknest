@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/hXyoN-pHU0U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 6265164,
+  "ratings": 6266389,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "30.3",
+  "version": "30.4.1",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Feb 16, 2017",
   "updated": "2026-12-11",
-  "recentChanges": "We’ve made shopping smoother with a new pinch-to-zoom feature for product images and helpful swipe cues to explore them more easily. You can now also view your delivery OTP directly on your order details page, and we’ve improved the checkout experience to ensure your payments go through more reliably.",
+  "recentChanges": "We’ve updated your shopping experience with clearer price history details on product pages and helpful new guidance when requesting returns or exchanges. You’ll also notice smoother navigation and faster loading times as you browse through your favorite deals and store collections.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.meesho.supply&hl=en&gl=us",
   "privacyPolicy": "https://meesho.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "30.4.1",
+      "date": "2026-12-11",
+      "changes": "We’ve updated your shopping experience with clearer price history details on product pages and helpful new guidance when requesting returns or exchanges. You’ll also notice smoother navigation and faster loading times as you browse through your favorite deals and store collections."
+    },
     {
       "version": "30.3",
       "date": "2026-12-04",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:23:47.705Z"
+  "fetchedAt": "2026-12-18T06:44:04.330Z"
 }

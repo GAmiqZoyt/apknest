@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 328,
+  "ratings": 333,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.7",
+  "version": "1.1.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 16, 2024",
-  "updated": "2026-11-04",
-  "recentChanges": "Actualización de autoexpedibles en marchamo.",
+  "updated": "2026-12-11",
+  "recentChanges": "- Pago de Marchamo más ágil y estable.\n- Mejoras en la emisión de pólizas.\n- Ajustes de rendimiento y corrección de errores.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.grupoins.appclientes&hl=en&gl=us",
   "privacyPolicy": "https://www.grupoins.com/acuerdos-y-condiciones-de-uso/",
   "versionHistory": [
+    {
+      "version": "1.1.9",
+      "date": "2026-12-11",
+      "changes": "- Pago de Marchamo más ágil y estable.\n- Mejoras en la emisión de pólizas.\n- Ajustes de rendimiento y corrección de errores."
+    },
     {
       "version": "1.1.7",
       "date": "2026-11-04",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-18T06:49:30.419Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "INS Móvil APK - Download Official Android App",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:44:58.157Z"
+  "fetchedAt": "2026-12-18T06:49:30.062Z"
 }

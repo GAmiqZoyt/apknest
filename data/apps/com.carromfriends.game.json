@@ -45,7 +45,10 @@
       "changes": "Update, bugfix"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.casual.match.tile.game",
+    "com.carromfriends.game"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -141,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:36:55.791Z"
+  "fetchedAt": "2026-12-18T07:00:30.725Z"
 }
