@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 1248206,
+  "ratings": 1252487,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.5.2",
+  "version": "3.6.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 6, 2023",
-  "updated": "2026-12-07",
+  "updated": "2026-12-17",
   "recentChanges": "- Optimize connection quality for faster and more stable connections\n- Fix known issues and continuously enhance the user experience",
   "playUrl": "https://play.google.com/store/apps/details?id=app.jumpjumpvpn.jumpjumpvpn&hl=en&gl=us",
   "privacyPolicy": "https://jumpjump.io/#/privacyterms/index",
   "versionHistory": [
+    {
+      "version": "3.6.1",
+      "date": "2026-12-17",
+      "changes": "- Optimize connection quality for faster and more stable connections\n- Fix known issues and continuously enhance the user experience"
+    },
     {
       "version": "3.5.2",
       "date": "2026-12-07",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:36:30.724Z"
+  "fetchedAt": "2026-12-19T06:28:55.045Z"
 }

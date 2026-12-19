@@ -26,7 +26,7 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 16179,
+  "ratings": 16201,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "2.1.0",
@@ -46,7 +46,20 @@
       "changes": "- Complete redesign of the download manager for improved reliability and stability.\n- Ability to pause and resume downloads at any time.\n- Added localized system notifications for download progress and status.\n- Added an option to configure episode autoplay (never, until the end of the current season, or through all remaining seasons).\n- Replaced all icons with LucideIcons.\n- ... full changelog on Discord"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.ajaxsystems",
+    "org.xbmc.kodi",
+    "ar.tvplayer.tv",
+    "com.marquee.mobile",
+    "tv.sweet.player",
+    "video.laminar.tv.chaupal.android",
+    "com.collegehumor.chdropout",
+    "com.sightsound",
+    "com.moviesanywhere.goo",
+    "com.streamisrael",
+    "com.phlox.tvwebbrowser",
+    "com.ammo.runtime"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/zen-iptv-player/app.zeniptv.mobile",
     "checkedAt": "2026-12-09T07:29:56.555Z"
@@ -147,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:37:36.429Z"
+  "fetchedAt": "2026-12-19T06:14:16.470Z"
 }

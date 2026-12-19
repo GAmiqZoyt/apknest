@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.2",
+  "version": "1.1.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-02",
-  "recentChanges": "不具合の修正",
+  "updated": "2026-12-04",
+  "recentChanges": "・カジュアルマッチ実装\n・大会機能の改修\n・不具合の修正",
   "playUrl": "https://play.google.com/store/apps/details?id=com.aiming.hololive.mahjong&hl=en&gl=us",
   "privacyPolicy": "https://aiming-inc.com/ja/privacy/",
   "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-04",
+      "changes": "・カジュアルマッチ実装\n・大会機能の改修\n・不具合の修正"
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-02",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96%E9%BA%BB%E9%9B%80-%E3%83%9B%E3%83%AD%E3%81%98%E3%82%83%E3%82%93/com.aiming.hololive.mahjong",
+    "checkedAt": "2026-12-19T06:22:07.514Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ホロライブ麻雀 -ホロじゃん- APK for Android",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:56:46.879Z"
+  "fetchedAt": "2026-12-19T06:22:06.952Z"
 }

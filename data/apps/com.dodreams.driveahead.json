@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/bRLk9_pFLfs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 1608417,
+  "ratings": 1608155,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.1.34",
+  "version": "5.1.36",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 7, 2015",
-  "updated": "2026-11-30",
-  "recentChanges": "Update 5.1.34\nSUPER ABILITIES ARE HERE!\n• Every car now has unique Traits to unlock, and abilities to upgrade at every car level!\n• Charge up, then double-tap to freeze, throw bombs, cling to walls, hop and more!\n• Your Super charge now carries over between rounds\n• Pick your Favorites! They show up more often in Star Arena and 2P\n• New winter season: get the Sauna Cart in the Pro Pass!\n• Lapland Rally daily missions and a festive Aurora Star Arena event\n• Bug fixes and smoother battles",
+  "updated": "2026-12-17",
+  "recentChanges": "Update 5.1.36\nA small update with some quick fixes:\n• Fixed Chinese text that showed up incorrectly.\n• Fixed Star Roads that kept their old progress after the timer ran out. They now start fresh, so claim your earned prizes in time!\n• Cars are positioned better in the Garage when they appear.\n• Cars are placed correctly in the car selection screen in certain events.\n• Small visual fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dodreams.driveahead&hl=en&gl=us",
   "privacyPolicy": "https://www.dodreams.com/termsofserviceprivacypolicy",
   "versionHistory": [
+    {
+      "version": "5.1.36",
+      "date": "2026-12-17",
+      "changes": "Update 5.1.36\nA small update with some quick fixes:\n• Fixed Chinese text that showed up incorrectly.\n• Fixed Star Roads that kept their old progress after the timer ran out. They now start fresh, so claim your earned prizes in time!\n• Cars are positioned better in the Garage when they appear.\n• Cars are placed correctly in the car selection screen in certain events.\n• Small visual fixes"
+    },
     {
       "version": "5.1.34",
       "date": "2026-11-30",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:49:38.576Z"
+  "fetchedAt": "2026-12-19T06:34:09.621Z"
 }

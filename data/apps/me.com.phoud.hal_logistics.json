@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 2460,
+  "ratings": 2461,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "18.6.6",
+  "version": "18.6.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 2, 2019",
-  "updated": "2026-12-01",
-  "recentChanges": "- Improve the UI of login and registration system",
+  "updated": "2026-12-18",
+  "recentChanges": "- Improved the Claim feature for a better user experience.\n- Added the ability to view transfer slips directly in compensation cards.\n- Added a close button when viewing transfer slips.\n- Displayed claimant information in compensation cards.\n- Fixed an issue with parcel photos not appearing in the claim gallery.",
   "playUrl": "https://play.google.com/store/apps/details?id=me.com.phoud.hal_logistics&hl=en&gl=us",
   "privacyPolicy": "https://halexpress.la/privacy",
   "versionHistory": [
+    {
+      "version": "18.6.7",
+      "date": "2026-12-18",
+      "changes": "- Improved the Claim feature for a better user experience.\n- Added the ability to view transfer slips directly in compensation cards.\n- Added a close button when viewing transfer slips.\n- Displayed claimant information in compensation cards.\n- Fixed an issue with parcel photos not appearing in the claim gallery."
+    },
     {
       "version": "18.6.6",
       "date": "2026-12-01",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/hal-express-laos/me.com.phoud.hal_logistics",
+    "checkedAt": "2026-12-19T06:24:37.045Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download HAL Express APK for Android",
@@ -134,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:58:00.057Z"
+  "fetchedAt": "2026-12-19T06:24:36.437Z"
 }

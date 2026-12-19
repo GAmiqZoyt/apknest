@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 2.8,
-  "ratings": 480,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.1.0",
+  "ratings": 527,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 30, 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-17",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ezt.scanner3d.cubegame&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/eztechapps/home",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-17",
+      "changes": ""
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-08",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/cube-solver-cube-scanner/com.ezt.scanner3d.cubegame",
+    "checkedAt": "2026-12-19T06:24:46.900Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Cube Solver - Cube Scanner APK for Android",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:36:01.578Z"
+  "fetchedAt": "2026-12-19T06:24:46.560Z"
 }

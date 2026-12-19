@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/VHyHl6E7MnE9B-FdwV0VPnrqL0KGcGhTl5VRYHL9fYI6tYAZoXev-k1Y7sSQHSxLeav7BKEIEQQ_MpZ1W16gh0s"
   ],
   "video": "",
-  "score": 4,
-  "ratings": 4025,
+  "score": 4.1,
+  "ratings": 4035,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.6.8",
+  "version": "3.6.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 24, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "• Fixed an issue where some live streams could fail to load.\n• Improved video size/zoom control with clearer icons.",
+  "updated": "2026-12-17",
+  "recentChanges": "Stream reliability improvements: automatic server switching when a source is blocked, plus security hardening.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mnetplayer.app&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/privacy-policy-for-mnet-player/home",
   "versionHistory": [
+    {
+      "version": "3.6.9",
+      "date": "2026-12-17",
+      "changes": "Stream reliability improvements: automatic server switching when a source is blocked, plus security hardening."
+    },
     {
       "version": "3.6.8",
       "date": "2026-12-09",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:29:54.794Z"
+  "fetchedAt": "2026-12-19T06:33:04.488Z"
 }

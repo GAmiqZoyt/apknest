@@ -2,8 +2,8 @@
   "appId": "com.beedrogames.mandabusca",
   "slug": "manda-busca-kite-fighting",
   "title": "Manda Busca: Kite Fighting",
-  "summary": "Fly, let out, and cut down rival kites in the neighborhood sky. Online and offline!",
-  "description": "Manda Busca is a real kite fight: fly your kite, try, give line at the right time and cut your opponent's line before they cut yours.\n\n★ CUT AND TRIM\nPull, give line, deflect and try. Each cut is decided by the physics of the line, not by luck. Cut? Run to trim the fallen kite before the others!\n\n★ GAME MODES\n• 1v1 Duel: the first to cut 5 wins and climbs the ranking.\n\n• Elimination: teams in the sky, the first team to reach 50 cuts wins.\n\n• Offline play against the neighborhood kids, whenever you want.\n\n★ ONLINE\nEnter the server rooms and fight with real players in the Neighborhood, Mountain and Beach. Elimination queues and ranked with divisions.\n\n★ YOUR COLLECTION\nEarn PCoins by playing, buy ready-made kites at the vendor's shop, equip reels, and complete the weekly challenge and pass.\n\nGo get them!",
+  "summary": "Online kite game: give it line, cut it, and fly kites in the neighborhood sky!",
+  "description": "Manda Busca is an online kite game made by people who grew up on the rooftop. Launch your kite, let out the line at the right time, and cut your opponent's line before they cut yours.\n\n★ REAL-TIME ONLINE KITES\nEnter a room and battle with kite flyers from all over Brazil in the neighborhood, on the beach, and in the mountains. Each map has its own wind and its own way of fighting.\n\n★ CUT AND TRIM\nThe cut is determined by the physics of the line, not luck: angle, speed, and the timing of letting out or pulling the line. Cut? Trim the fallen kite before someone else catches it.\n\n★ RANKED DUEL\nFace off against another kite flyer in a 1v1 and climb the ranks: Iron, Bronze, Silver, Gold, Emerald, Diamond, Amethyst, Challenger, and, at the very top, King of the Sky.\n\n★ TEAM ELIMINATION\nGather your group in 2v2, 3v3, or 5v5 and compete in the sky team against team. Assemble your clan and invite your friends.\n\n★ YOUR KITE COLLECTION\nKites: Ray, Fish, Carioca, Paulista, Bico, and many others, with colors, lines, and reels to customize them to your liking.\n\n★ ALSO WITHOUT INTERNET\nNo signal? Train alone in offline mode and return to online sharp.\n\nDownload Manda Busca, launch your kite, and show who's boss in the sky. Manda Busca!",
   "developer": "Beedro Games",
   "developerWebsite": "",
   "genre": "Action",
@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.33",
+  "version": "1.0.34",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "🪁 Atualização 1.0.33 — a maior até agora!\n\n• Ranqueado: os pontos só contam no fim da partida\n• Perfil novo: histórico, estatísticas, conquistas e inventário\n• Fim de partida com animação de vitória/derrota\n• Celular: três jeitos de jogar e o botão PULAR de volta\n• Telas ajustadas para tablet\n• Loja e inventário mais claros\n• Relo com linha longa mais justo\n• Corrigido um travamento na abertura (Android 15/16)\n\nBons voos!",
+  "updated": "2026-12-18",
+  "recentChanges": "Novidades da 1.0.34!\n• Combate novo: o relo se ganha na técnica (serrada, entrada e direção)\n• Marimba: pegue pipas mandadas no modo livre\n• Ranqueado com ACEITAR e prêmios em Gudes para o top 100\n• Fim das travadas no meio da briga\n• Telas novas: loja do Valdir, perfil, amigos, chat, ranking, opções e passe\n• Vitória nova no fim da partida\n• Grupo entra junto na sala\n• Login do Google com o motivo do erro e botão para abrir o Play Games\nE muitas correções.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.beedrogames.mandabusca&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/mandabusca-privacidade",
   "versionHistory": [
+    {
+      "version": "1.0.34",
+      "date": "2026-12-18",
+      "changes": "Novidades da 1.0.34!\n• Combate novo: o relo se ganha na técnica (serrada, entrada e direção)\n• Marimba: pegue pipas mandadas no modo livre\n• Ranqueado com ACEITAR e prêmios em Gudes para o top 100\n• Fim das travadas no meio da briga\n• Telas novas: loja do Valdir, perfil, amigos, chat, ranking, opções e passe\n• Vitória nova no fim da partida\n• Grupo entra junto na sala\n• Login do Google com o motivo do erro e botão para abrir o Play Games\nE muitas correções."
+    },
     {
       "version": "1.0.33",
       "date": "2026-12-11",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:46:46.785Z"
+  "fetchedAt": "2026-12-19T06:34:23.495Z"
 }

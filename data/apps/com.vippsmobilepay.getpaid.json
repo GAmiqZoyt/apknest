@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2026.48.0",
+  "version": "2026.51.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 12, 2024",
-  "updated": "2026-11-27",
-  "recentChanges": "Customers can now pay for shopping baskets by scanning a QR code. We’ve also refreshed the app’s look and improved the QR payment experience.",
+  "updated": "2026-12-16",
+  "recentChanges": "Get a clearer picture of your sales with the new Sales overview. Choose a period to see totals, best-selling items and sales by item or group. We’ve also made small visual and usability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vippsmobilepay.getpaid&hl=en&gl=us",
   "privacyPolicy": "https://help.vippsmobilepay.com/en-NO/terms-and-privacy",
   "versionHistory": [
+    {
+      "version": "2026.51.0",
+      "date": "2026-12-16",
+      "changes": "Get a clearer picture of your sales with the new Sales overview. Choose a period to see totals, best-selling items and sales by item or group. We’ve also made small visual and usability improvements."
+    },
     {
       "version": "2026.48.0",
       "date": "2026-11-27",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T16:01:08.261Z"
+  "fetchedAt": "2026-12-19T06:33:02.084Z"
 }

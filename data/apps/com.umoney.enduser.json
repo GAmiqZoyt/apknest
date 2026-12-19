@@ -21,10 +21,10 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 18942,
+  "ratings": 19070,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.0.61",
+  "version": "5.0.62",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -36,13 +36,21 @@
   "privacyPolicy": "https://policy.umoney.com.la/privacy",
   "versionHistory": [
     {
+      "version": "5.0.62",
+      "date": "2026-12-14",
+      "changes": ""
+    },
+    {
       "version": "5.0.61",
       "date": "2026-12-04",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/umoney-your-money-buddy/com.umoney.enduser",
+    "checkedAt": "2026-12-19T06:24:29.672Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Umoney - Your Money Buddy APK for Android Free",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:57:54.899Z"
+  "fetchedAt": "2026-12-19T06:24:29.430Z"
 }

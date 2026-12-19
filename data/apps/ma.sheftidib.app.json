@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 133,
+  "ratings": 161,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.2.0",
+  "version": "2.2.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 29, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "التطبيق ولّى أسرع ومرتاح كثر، وصلحنا شي مشاكل صغار.",
+  "updated": "2026-12-18",
+  "recentChanges": "إصلاح الدخول بـ Google، والميكرو الخارجي (USB / Bluetooth) ولّا خدام.",
   "playUrl": "https://play.google.com/store/apps/details?id=ma.sheftidib.app&hl=en&gl=us",
   "privacyPolicy": "https://sheftidib.ma/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.1",
+      "date": "2026-12-18",
+      "changes": "إصلاح الدخول بـ Google، والميكرو الخارجي (USB / Bluetooth) ولّا خدام."
+    },
     {
       "version": "2.2.0",
       "date": "2026-12-14",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:36:47.549Z"
+  "fetchedAt": "2026-12-19T06:28:33.093Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/yR--4gmSViI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 1714933,
+  "ratings": 1716139,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.1.1",
+  "version": "5.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 16, 2018",
   "updated": "2026-12-16",
-  "recentChanges": "v5.1.1\n- New language: Vietnamese.\n- New &quot;Domed&quot; theme for the 2x2, 3x3, Tower Cube, 4x4, 5x5, Pyraminx, Skewb, Ivy Cube and Dino Cube.\n- The &quot;Frame&quot; theme is now available on the Skewb, Ivy Cube and Dino Cube.\n- Skewb Diamond and Ivy Cube: if the position you entered is impossible, the app instantly explains why and highlights the pieces involved on the 3D puzzle.\n- Improved solver response time.\n- Smoother timer from one scramble to the next with a custom theme.",
+  "recentChanges": "v5.2.0\nNew puzzle: the 3x3 mirror cube, in Solve, Timer and Patterns.\nScan your mirror cube with the camera: six photos are enough, and the app works out the solution.\nFour patterns to make on the 3x3 mirror cube.\nCustomize your 3x3 mirror cube: pick its color, with a plain or brushed metal finish.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.jeffprod.cubesolver&hl=en&gl=us",
   "privacyPolicy": "https://lolagre.com/en/privacy/",
   "versionHistory": [
+    {
+      "version": "5.2.0",
+      "date": "2026-12-16",
+      "changes": "v5.2.0\nNew puzzle: the 3x3 mirror cube, in Solve, Timer and Patterns.\nScan your mirror cube with the camera: six photos are enough, and the app works out the solution.\nFour patterns to make on the 3x3 mirror cube.\nCustomize your 3x3 mirror cube: pick its color, with a plain or brushed metal finish."
+    },
     {
       "version": "5.1.1",
       "date": "2026-11-11",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:47:28.030Z"
+  "fetchedAt": "2026-12-19T06:19:54.630Z"
 }

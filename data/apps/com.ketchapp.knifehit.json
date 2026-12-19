@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/OU-BTFRKuDF0cVc8ALtoeDXrd6DDvcM8-ghf9n6cIIebys0gIdqKqzYw2gUGFRDRwJMgJVVuky2wYf9bvwgnhQ"
   ],
   "video": "https://www.youtube.com/embed/o7XB4_HgBoI?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.3,
-  "ratings": 1183534,
+  "score": 4.2,
+  "ratings": 1183494,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.8.34",
+  "version": "1.8.35",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ketchapp.knifehit&hl=en&gl=us",
   "privacyPolicy": "https://legal.ubi.com/privacypolicy",
   "versionHistory": [
+    {
+      "version": "1.8.35",
+      "date": "2026-12-10",
+      "changes": "Minor bug fixes"
+    },
     {
       "version": "1.8.34",
       "date": "2026-09-08",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-12T16:01:25.283Z"
+  "fetchedAt": "2026-12-19T06:33:03.754Z"
 }

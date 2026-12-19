@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 300,
+  "ratings": 326,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "0.3.0",
+  "version": "0.3.1",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 19, 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-18",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.MadReality.DudeBadDay&hl=en&gl=us",
   "privacyPolicy": "https://freeplay.io/games/android/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "0.3.1",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "0.3.0",
       "date": "2026-12-09",
@@ -48,7 +53,18 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.gameoverflow.seaplayground",
+    "com.freeplay.crazyoffice",
+    "com.freeplaysultanov.shootit",
+    "com.MadReality.DudeBadDay",
+    "com.microminimice.idleballescape",
+    "com.freeplay.twerk",
+    "com.RastleksGames.TheShootout",
+    "com.LuB.DeliveryConstruct",
+    "freeplay.crowdrun.com",
+    "com.snakeattack.game"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/dude-s-bad-day-ragdoll-smash/com.MadReality.DudeBadDay",
     "checkedAt": "2026-12-09T12:55:19.897Z"
@@ -144,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:46:50.109Z"
+  "fetchedAt": "2026-12-19T06:31:21.938Z"
 }

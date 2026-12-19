@@ -1,9 +1,9 @@
 {
   "appId": "com.myptv.android",
   "slug": "myptv-smart-iptv-player",
-  "title": "MyPTV Smart IPTV Player",
-  "summary": "IPTV player for M3U &amp; Xtream &amp; Stalker Portal. Stream your own content easily.",
-  "description": "MyPTV Smart IPTV Player is a powerful and user-friendly media player designed to stream content from your own IPTV sources. With the Premium version, you unlock advanced capabilities including Timeshifting, Recording, and the Multiview option, allowing you to pause live streams, record your favorite content, and watch up to 4 channels simultaneously.\n\nIMPORTANT:\nMyPTV does NOT provide any content, channels, or playlists. Users must supply their own legally obtained content.\n\nFeatures:\n• Support for M3U playlists\n• Xtream Codes API integration\n• MAC Stalker Portal\n• Fast and smooth streaming experience\n• User-friendly interface\n• Favorites and history support\n• High-quality video playback\n• Timeshifting and Recording\n• Multiview (upto 4 Channels)\n• Android TV and mobile support\n\nWith MyPTV, you can easily load your own IPTV playlists and enjoy a seamless streaming experience across your devices.\n\nDisclaimer:\nMyPTV is only a media player and does not host or distribute any media content. Users are responsible for the content they access. We do not endorse streaming of copyrighted material without permission.\n\nNote:\nPlease ensure you have valid rights to access the content you stream.",
+  "title": "MyPTV: M3U, Xtream IPTV Player",
+  "summary": "Fast M3U, M3U8, Xtream &amp; Stalker player with EPG, Multi-View &amp; Android TV sync",
+  "description": "MyPTV Smart IPTV Player is a fast, modern media player built to stream your personal playlists across Android phones, tablets, Android TV, and Google TV. Load your own M3U, M3U8, Xtream Codes API, or Stalker Portal sources and enjoy smooth 4K playback with automatic cross-device synchronization.\nKey Streaming & Playback Features:\n• Universal Playlist Support: Easily add and manage multiple M3U, M3U8, Xtream Codes, and Stalker Portal playlists.\n• Multi-View (Up to 4 Screens): Watch up to four live streams simultaneously on a single screen—ideal for sports and news.\n• Full EPG (TV Guide) Integration: Browse schedules with XMLTV EPG support, channel logos, and instant program previews.\n• Offline Downloads: Download movies and series episodes from your VOD lists to watch offline anytime.\n• Timeshift & Recording: Pause live streams or record broadcasts directly to your storage.\n• Built for Android TV & Mobile: Navigate effortlessly with D-pad remote control support, direct channel number input, and Picture-in-Picture (PiP) mode.\n• Subtitles & Audio Tracks: Switch audio languages and load online subtitles via OpenSubtitles integration.\n• Cloud Sync & Organization: Hide, reorder, group favorites, and auto-sync watch history across all your devices.\nDisclaimer: MyPTV Smart IPTV Player is strictly a media player application. It does not provide, host, or sell any TV channels, playlists, or media content. Users must supply their own legally acquired playlists or streams and are solely responsible for the content they access.",
   "developer": "TaKo Studios",
   "developerWebsite": "https://my-ptv.com",
   "genre": "Entertainment",
@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 293,
+  "ratings": 298,
   "installs": "10,000+",
   "minInstalls": 10000,
   "version": "Varies with device",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": true,
   "released": "May 7, 2026",
-  "updated": "2026-12-06",
+  "updated": "2026-12-17",
   "recentChanges": "* Download movies and episodes to watch offline.\n* Online Subtitles via OpenSubtitles account.\n* Organize Channels - Show/Hide and Re-order in one place.\n* Channel Numbers - Every channel list is now numbered, you can enter channel number from a keyboard or a remote and switch directly.\n* Organize your favorites and Channels and auto sync to all your devices\n* Refreshed Modern Design - updated some screens to match Modern interface\n* Some bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.myptv.android&hl=en&gl=us",
   "privacyPolicy": "https://my-ptv.com/privacy",
@@ -147,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:32:49.667Z"
+  "fetchedAt": "2026-12-19T06:33:11.505Z"
 }

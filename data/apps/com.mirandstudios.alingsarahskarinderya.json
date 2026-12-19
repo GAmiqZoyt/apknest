@@ -23,22 +23,27 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphZnPHvj2fcCOA0nHsaN6AxUU37kqCClpkJrz1J_xGIbbNFiHlQqf6-L-6n7n1xZ3BKKTMxvb9J-mZHDdtQVdfxuq6Vr0zJD",
     "https://play-lh.googleusercontent.com/pcsb/AEecphYMWp9IXVQAZUw0peChAHhorRfqNBVc5KMWGPvp3iEYDmiWVjBIsuZ5rihFibHkMQYcQRzdgZ0dkAaqykgWwYe9xIe0WWUa"
   ],
-  "video": "",
+  "video": "https://www.youtube.com/embed/0_W3lggNwfQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.28.0",
+  "version": "1.29.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "New: cities now open by stars. Every 60 stars opens the next city on the food trip, so you no longer need all 100 days. Puerto Princesa is a special city of its own, and Bohol is coming soon on the map.",
+  "updated": "2026-12-17",
+  "recentChanges": "Getting the Story Book ready: true karinderya stories from players, opening soon before Day 1 of every city. Chinese: more characters now show correctly. Small fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mirandstudios.alingsarahskarinderya&hl=en&gl=us",
   "privacyPolicy": "https://mirandstudios.com/legal/aling-sarahs-karinderya/privacy/",
   "versionHistory": [
+    {
+      "version": "1.29.2",
+      "date": "2026-12-17",
+      "changes": "Getting the Story Book ready: true karinderya stories from players, opening soon before Day 1 of every city. Chinese: more characters now show correctly. Small fixes."
+    },
     {
       "version": "1.28.0",
       "date": "2026-12-11",
@@ -170,5 +175,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:36:02.994Z"
+  "fetchedAt": "2026-12-19T06:33:15.415Z"
 }

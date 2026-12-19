@@ -26,20 +26,25 @@
   ],
   "video": "https://www.youtube.com/embed/edJm0731K3o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 692950,
+  "ratings": 692929,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "6.6 build 030",
+  "version": "6.6 build 031",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 11, 2012",
-  "updated": "2026-12-01",
-  "recentChanges": "- You can now add shortcuts and small widgets like weather, battery or notification count to Smart Search \n- Live preview for home animations \n- Renewed icon loading system: faster, lighter on memory and with sharper icons \n- Improved page scrolling and support for the Google Discover panel \n- App shortcuts are now correctly skinned by Icon Pack Studio \n- Various bug fixes and improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "- New liquid glass edge light, colored by your wallpaper\n- New alphabetical index on the App page scroll bar\n- You can now drag widgets in and out of Widget Stacks\n- Redesigned Share your home screen\n- New preview of category transition effects\n- New icons for Smart Launcher actions\n- Smart Widgets are added in one tap at the right size\n- Better performance for the rain effect\n- More reliable Widget Stacks and DAVx5 calendar selection\n- Updated translations\n- Various bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=ginlemon.flowerfree&hl=en&gl=us",
   "privacyPolicy": "https://www.smartlauncher.net/privacy",
   "versionHistory": [
+    {
+      "version": "6.6 build 031",
+      "date": "2026-12-15",
+      "changes": "- New liquid glass edge light, colored by your wallpaper\n- New alphabetical index on the App page scroll bar\n- You can now drag widgets in and out of Widget Stacks\n- Redesigned Share your home screen\n- New preview of category transition effects\n- New icons for Smart Launcher actions\n- Smart Widgets are added in one tap at the right size\n- Better performance for the rain effect\n- More reliable Widget Stacks and DAVx5 calendar selection\n- Updated translations\n- Various bug fixes and improvements"
+    },
     {
       "version": "6.6 build 030",
       "date": "2026-12-01",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:44:24.959Z"
+  "fetchedAt": "2026-12-19T06:34:20.549Z"
 }

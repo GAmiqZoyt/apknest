@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 2.8,
-  "ratings": 388277,
+  "ratings": 388312,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "3.244.1",
+  "version": "3.244.2",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 25, 2012",
-  "updated": "2026-11-17",
+  "updated": "2026-12-16",
   "recentChanges": "We are always working hard to improve your experience on the Ryanair app. In this release, we have improved usability issues and fixed general bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ryanair.cheapflights&hl=en&gl=us",
   "privacyPolicy": "https://www.ryanair.com/ie/en/corporate/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.244.2",
+      "date": "2026-12-16",
+      "changes": "We are always working hard to improve your experience on the Ryanair app. In this release, we have improved usability issues and fixed general bugs."
+    },
     {
       "version": "3.244.1",
       "date": "2026-11-17",
@@ -136,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:34:27.804Z"
+  "fetchedAt": "2026-12-19T06:27:15.122Z"
 }

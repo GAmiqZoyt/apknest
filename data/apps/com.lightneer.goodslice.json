@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 79138,
+  "ratings": 79137,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.10.0",
+  "version": "1.11.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 29, 2020",
   "updated": "2026-12-14",
-  "recentChanges": "Your slicing session feels better than ever.\n✨ Smoother gameplay on every device\n🍋 Same satisfying cuts, zero interruptions\nJump back in and start slicing!",
+  "recentChanges": "A freshly sliced update! :cherries:\n• Bonus levels now come every 5 levels instead of every 10\n• Fixed the settings X opening the music player instead of closing\n• Haptics now switch on with the first tap",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lightneer.goodslice&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-14",
+      "changes": "A freshly sliced update! :cherries:\n• Bonus levels now come every 5 levels instead of every 10\n• Fixed the settings X opening the music player instead of closing\n• Haptics now switch on with the first tap"
+    },
     {
       "version": "1.10.0",
       "date": "2026-11-23",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:46:09.537Z"
+  "fetchedAt": "2026-12-19T06:32:41.976Z"
 }

@@ -11,13 +11,13 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/eTe-1alZUzpfI89yOGcsvSn-XqETRXaXXegaZpbh2Rx86DvLUYxRnhjapmYEdFQ7mHfWePNnzDNHNaGbuLZcEw",
-  "headerImage": "https://play-lh.googleusercontent.com/6qIjo1g1_Bm5jj_saSDpCwKfnNDW5z1_hF9fqMdZAjrvYb7zDMG-EM_Nvv2awt2bl87AKAFj0W5rvsy61N7kEw",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ6wDzY5o9A6p6mGP4y2DJo3anEV6lKsiTjbzP9ZAXxOfzSsiplFXij2aOWtGT_sAdZullYmM7UPk7piJ--4IjlbgnteEA",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYclbsHPHWTCIPsHccK-PpUnMp0T80cY8uZBv3VDuVVG1JzfGSdpT4E50uYDnCS9TdorrtrwGFm4qEW1UpsZj4EJq_1kX_p",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/y7rJ4qNb4cL2SI4P6XQ-iauoDgHLs3t77vh2paJ2KjpRyCBxli4r2d3ZYLSgL9E453jsAnS8WeXAKAndVF6Gpg",
-    "https://play-lh.googleusercontent.com/E0yA5EsUsBh3ThYcOOmFCMdn0lUdJMpI6nQAsVznSv3cTANa_2_4qp7ePgYL60bZGQ6_Tp4tNoCqm5iK__ygtA",
-    "https://play-lh.googleusercontent.com/V3pRnkvWc6JQaUytocW2TzYQJrKiD5YHoKlVTTaz6UP8q7gZmfbBUVx_yifiFRbn1jPIMh_HRitxci5afUKt",
-    "https://play-lh.googleusercontent.com/OsiDzfPO0XJYEGJvak_otGCMtQep1EVM1pctTO81op6k0zHUkmJ6ZAs3eSRhtuDcNiKl4mT-WIy3sMUE7Zux",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZl0aKG0BrWJEazUxP_ZggIg-S1c-2R_KHPcpks0HrRq1cmJV5foz9SweTGlTJBeI4xQ5XJ0JSAkmlHpHbjIhUxi5Pbnsg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbzSYx1kyDCULir6GGRvohzra1T64Bt0wB6VmZnemXQ2y5sMHdqBfClz1MtLDRXYug2r6UmaKFlGUo8PJoVseQaJnBP2g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZRzZameTbtABJ_0kpsEMIv644FqC4vboRPBOpPGS59N5wZd2iKyZuX4qYIwh6NQyEdbX-gm33X3VxmWNxTgZjHSAY31A",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbsJEQrZjd20QpHBcvw32igfgjkqV6Pzw3bG0RhM_wx0cYLDEIU2V59R2CXVY68-v1OrcYf4wU4A934LW7f_aPJBpfFYmE",
     "https://play-lh.googleusercontent.com/TenA-birDaG39AMypaLBMbwvGg-8_eHyOicJWJOKUCd0a5Ws-kw9je-nt0D0XG-UKc9VA2BFkThJEPOFU5fvOA",
     "https://play-lh.googleusercontent.com/yc6Qf8PNXJqgWyAj5pnpr2uWDt7tUqsW4LNoLsQkC-rAopiX64cw1mQoaviM9W_u8XGnafC9ya2YEKZsAQYD",
     "https://play-lh.googleusercontent.com/Jbz8ztbpetHZDt-t502RdnJdOpiDPjFPbHTy3W5ZIXcMd-_1tBGjLZCbqI_eDTczjaVXyoMCyYyy0x-2UZK0eg",
@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 237936,
+  "ratings": 237938,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "26.23.0.46079989777",
+  "version": "26.24.0.48894119349",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.premise.android.prod&hl=en&gl=us",
   "privacyPolicy": "https://tos.premise.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "26.24.0.48894119349",
+      "date": "2026-12-14",
+      "changes": "We’ve fixed a few things behind the scenes to keep Premise running smoothly. Here are a couple updates you’ll find in the latest release:\n\nImproved user experience\nPerformance improvements \nLocalization updates \nBug fixes"
+    },
     {
       "version": "26.23.0.46079989777",
       "date": "2026-12-14",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:35:08.407Z"
+  "fetchedAt": "2026-12-19T06:27:39.897Z"
 }

@@ -3,7 +3,7 @@
   "slug": "dream-launcher",
   "title": "dream Launcher",
   "summary": "Your modern launcher, newsreader, movie guide and button mapper",
-  "description": "Use this launcher as a standalone app or set it as the default launcher for your Android TV or Google TV. \n\n• Customizable Dashboard – Personalize your home screen layout and style\n\n• Spotlight View – Replace annoying ads with useful and interesting information\n\n• News Reader – Follow your favorite news sources (RSS) right from your home screen\n\n• Movies & Shows – Discover recommendations from your installed streaming apps\n\n• App Management – Display apps as banners, round, or square icons. Reorder them manually or let the smart order sort by last or most used\n\n• Button Mapper – Remap keys on your remote control to start your favorite apps or system commands\n\n• Built for Personalization – Continuously improved and expanded with new features\n\nAccessibility Service:\nThis app uses the accessibility service for optional features such as capturing key events to enable remote control shortcuts and to allow setting the app as your default launcher.\nAll processing happens locally on your device. No personal data, actions, or screen content are transmitted, stored, or shared externally.\nBy default, the accessibility service is disabled. You will be guided to enable it if you choose to use the app as your default launcher.\n\nPremium Version:\nSome advanced features require a premium upgrade, available via in-app purchase.",
+  "description": "Use this launcher as a standalone app or set it as the default launcher for your Android TV or Google TV.\n\n• Customizable Dashboard – Personalize your home screen layout and style, and show your Trakt lists right on the dashboard\n\n• Sidebar & Menu – Optimized menu layout plus a left sidebar with profile selection, quick access to your last used apps and more\n\n• Profiles & Kids Mode – Create profiles with PIN protection and time restrictions\n\n• Trakt Integration – Log in with trakt.tv to see your history, watchlist, favorites and trending titles, and add or remove items from your watchlist\n\n• Spotlight View – Replace annoying ads with useful and interesting information\n\n• News Reader – Follow your favorite news sources (RSS) right from your home screen\n\n• Movies & Shows – Discover recommendations from your installed streaming apps\n\n• Gallery – Browse your images and videos, stored locally on your device only (no cloud)\n\n• Screensaver – Show your images, videos or Trakt posters while your TV is idle\n\n• App Management – Display apps as banners, round, or square icons. Reorder them manually or let the smart order sort by last or most used\n\n• Autostart – Launch an app automatically on system start or when your VPN is connected\n\n• Button Mapper – Remap keys on your remote control to start your favorite apps or system commands\n\n• System – Switch to your HDMI source on start and see your network status (cable, Wi-Fi with signal strength, VPN) in the top menu\n\n• Built for Personalization – Continuously improved and expanded with new features\n\nAccessibility Service:\nThis app uses the accessibility service for optional features such as capturing key events to enable remote control shortcuts and to allow setting the app as your default launcher.\nAll processing happens locally on your device. No personal data, actions, or screen content are transmitted, stored, or shared externally.\nBy default, the accessibility service is disabled. You will be guided to enable it if you choose to use the app as your default launcher.\n\nPremium Version:\nSome advanced features require a premium upgrade, available via in-app purchase.",
   "developer": "dream-apps.de",
   "developerWebsite": "https://dream-launcher.de",
   "genre": "Personalization",
@@ -12,33 +12,38 @@
     "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/6LmXqvP8lsJOw00rwSNgT01N5YyY6J1cBom2JqXIA2j8gxDliPkmzHWzibqUyj9RC4_XbEnZCoaQQCn-EWiiOg",
-  "headerImage": "https://play-lh.googleusercontent.com/OehS7I0mpBsPkybDC33AFC9fbqItDllx9gJvzv6P0Gu1M-9lEw9JfFQ9xzdzk2YX2nikxeiXOdqjUaovfD0Zo5M",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphbDeOtbjReesV9cueiwjXxoVG1tGbsmpHrsRTBVn6PAyTo6pfe2d8KWORiWdtQ2le8dUayol9etYRf7un5eR126AHpdXw",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/l85ND301D1R4ywaujjQzoy_C5ZZ8gj0TOpCOfq-QR0U85YD3m68EumHYc4uc0F38V9v06XDWo3h9S4cb3NUsVw",
-    "https://play-lh.googleusercontent.com/MfcRsMRQ7uVM5Ns72wFxyEXrO7tCSS1J-vaLr-KHVDxTd1rnx4uCiOTu7s-JqxUKPWpG0jzz3AOV4WwFP2Bl",
-    "https://play-lh.googleusercontent.com/YLs6TRFYsV1gz-QV-dbDKLn1gKfFA6xN0qhugfdtAI3wuq3ogdU1Y7iDP3YfoulFUmRR6WdfDPNmyCtLkgnq--I",
-    "https://play-lh.googleusercontent.com/l85ND301D1R4ywaujjQzoy_C5ZZ8gj0TOpCOfq-QR0U85YD3m68EumHYc4uc0F38V9v06XDWo3h9S4cb3NUsVw",
-    "https://play-lh.googleusercontent.com/MfcRsMRQ7uVM5Ns72wFxyEXrO7tCSS1J-vaLr-KHVDxTd1rnx4uCiOTu7s-JqxUKPWpG0jzz3AOV4WwFP2Bl",
-    "https://play-lh.googleusercontent.com/YLs6TRFYsV1gz-QV-dbDKLn1gKfFA6xN0qhugfdtAI3wuq3ogdU1Y7iDP3YfoulFUmRR6WdfDPNmyCtLkgnq--I",
-    "https://play-lh.googleusercontent.com/l85ND301D1R4ywaujjQzoy_C5ZZ8gj0TOpCOfq-QR0U85YD3m68EumHYc4uc0F38V9v06XDWo3h9S4cb3NUsVw",
-    "https://play-lh.googleusercontent.com/MfcRsMRQ7uVM5Ns72wFxyEXrO7tCSS1J-vaLr-KHVDxTd1rnx4uCiOTu7s-JqxUKPWpG0jzz3AOV4WwFP2Bl"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYSvylWoL6H8rAthhUEKVpw-5Tuf9YumYkwN3u0d8zE-ZPQ_6kOXoneqlE9csDf_obiq_4UeYMbnXdxJBp4eaZTU_xFbQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZlLSOy7kH1f0gw6Y-MdEva_gsAU6Z5O7bD0Gfe43UMNLznz8ZCkHySqPa8LhDvAEF3Xpvkf28rlyM2fODZDe4cYWBoVQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbEw0ZqaE366IMu3YeyJgBW_fv5nwTaBecs1QbGFowO9wwzY0EznefPsTRwncmsyn9BC4DMeAQnjRa9L3T6Hpt6GLVPtPI",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaQg4xCbJBUS8-ZNe9Gtqy2oNknYvcjD9u5nEv0h-e8wdvKsr5iVJuKdJY8_IliLHVLLfaxI03AoHaopM62g_ObYnXm14s",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaIEmtCkEUXEwj9VvDIH2u4bv198S5CHf9vRMzJDAyvcElcTBTP3VmYI5EJ3VM8xBKi7Px8lMTDepFU1dDrDWQEBo0935E",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphasKanz81oTvLeoXiZufHE817VQmUF7fq2qQEMmrpXr5gMm9h7-I_AWSPJFVHfMzriQda3_iApyp6rnSydUTuB--x1TFW8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYSvylWoL6H8rAthhUEKVpw-5Tuf9YumYkwN3u0d8zE-ZPQ_6kOXoneqlE9csDf_obiq_4UeYMbnXdxJBp4eaZTU_xFbQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZlLSOy7kH1f0gw6Y-MdEva_gsAU6Z5O7bD0Gfe43UMNLznz8ZCkHySqPa8LhDvAEF3Xpvkf28rlyM2fODZDe4cYWBoVQ"
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 184,
+  "ratings": 185,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 22, 2026",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "recentChanges": "Your favorite launcher, newsreader and movie guide just got a little better.",
   "playUrl": "https://play.google.com/store/apps/details?id=de.cyberdream.tv.launcher&hl=en&gl=us",
   "privacyPolicy": "https://dream-apps.de/ds-launcher",
   "versionHistory": [
+    {
+      "version": "2.0.1",
+      "date": "2026-12-16",
+      "changes": "Your favorite launcher, newsreader and movie guide just got a little better."
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-14",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:41:47.332Z"
+  "fetchedAt": "2026-12-19T06:16:25.042Z"
 }

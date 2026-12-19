@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
-  "version": "2.7.0",
+  "installs": "500+",
+  "minInstalls": 500,
+  "version": "2.7.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 26, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "New in 2.7.0:\n• New name and icon: Smart File Manager is now Findly.\n• A fresh new look, a floating tab bar and simpler Settings.\n• Works on tablets and in landscape.\n• 6 new smart collections: Bank, Medical, Insurance, Warranties, Certificates, Contracts.\n• PDF reader: select and copy text, tap links, night mode, smoother zoom.\n• Drag to select many files at once; compact photo grid.\n• Installed apps show their real size, data included.\nYour files never leave your phone.",
+  "updated": "2026-12-13",
+  "recentChanges": "Fixes in 2.7.1:\n• Typing in search no longer freezes the app.\n• Big PDFs zoom smoothly without closing the app.\n• Closing a PDF is instant.\n• Uses less memory on phones with little RAM.\nYour files never leave your phone.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ram.findanything&hl=en&gl=us",
   "privacyPolicy": "https://sriramb257.github.io/FindAnything-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.7.1",
+      "date": "2026-12-13",
+      "changes": "Fixes in 2.7.1:\n• Typing in search no longer freezes the app.\n• Big PDFs zoom smoothly without closing the app.\n• Closing a PDF is instant.\n• Uses less memory on phones with little RAM.\nYour files never leave your phone."
+    },
     {
       "version": "2.7.0",
       "date": "2026-12-10",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:46:18.305Z"
+  "fetchedAt": "2026-12-19T06:30:53.235Z"
 }

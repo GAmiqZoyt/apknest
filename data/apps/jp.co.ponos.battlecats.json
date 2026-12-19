@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/4f1isV9fqMY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 249929,
+  "ratings": 249975,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "16.1.0",
+  "version": "16.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-11",
-  "recentChanges": "[16.1.0]\n■戦闘中に端末が振動する機能の改修\n一部のステージで設定されている特定の敵の出現時にも端末が振動するようになりました\n※振動非対応の端末は対象外となります\n\n■キャラクターに進化形態を追加\n一部のキャラクターに第3形態進化を追加しました\n\n■キャラクターに本能を追加\n一部のキャラクターに本能、超本能を追加しました\n\n■レジェンドストーリーの追加\n新マップの追加\n既存マップの高難易度ステージレベルを解放\n\n■その他\nユーザーランク報酬を追加\nにゃんコンボを追加\n軽微な機能改善\n\n■不具合の修正",
+  "updated": "2026-12-16",
+  "recentChanges": "[16.1.1]\n■不具合の修正\n\n[16.1.0]\n■戦闘中に端末が振動する機能の改修\n一部のステージで設定されている特定の敵の出現時にも端末が振動するようになりました\n※振動非対応の端末は対象外となります\n\n■キャラクターに進化形態を追加\n一部のキャラクターに第3形態進化を追加しました\n\n■キャラクターに本能を追加\n一部のキャラクターに本能、超本能を追加しました\n\n■レジェンドストーリーの追加\n新マップの追加\n既存マップの高難易度ステージレベルを解放\n\n■その他\nユーザーランク報酬を追加\nにゃんコンボを追加\n軽微な機能改善\n\n■不具合の修正",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.co.ponos.battlecats&hl=en&gl=us",
   "privacyPolicy": "https://ponosgames.com/reg/policy/index.html",
   "versionHistory": [
+    {
+      "version": "16.1.1",
+      "date": "2026-12-16",
+      "changes": "[16.1.1]\n■不具合の修正\n\n[16.1.0]\n■戦闘中に端末が振動する機能の改修\n一部のステージで設定されている特定の敵の出現時にも端末が振動するようになりました\n※振動非対応の端末は対象外となります\n\n■キャラクターに進化形態を追加\n一部のキャラクターに第3形態進化を追加しました\n\n■キャラクターに本能を追加\n一部のキャラクターに本能、超本能を追加しました\n\n■レジェンドストーリーの追加\n新マップの追加\n既存マップの高難易度ステージレベルを解放\n\n■その他\nユーザーランク報酬を追加\nにゃんコンボを追加\n軽微な機能改善\n\n■不具合の修正"
+    },
     {
       "version": "16.1.0",
       "date": "2026-12-11",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E5%A4%A7%E6%88%A6%E4%BA%89/jp.co.ponos.battlecats",
+    "checkedAt": "2026-12-19T06:22:13.522Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download The Battle Cats APK | Official Game for Android",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:56:50.416Z"
+  "fetchedAt": "2026-12-19T06:22:12.680Z"
 }

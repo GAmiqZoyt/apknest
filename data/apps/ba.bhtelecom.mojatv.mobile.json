@@ -23,17 +23,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "4.0.5-14.0",
+  "version": "4.1.0-14.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-04",
-  "recentChanges": "Minor bug fixes and improvements",
+  "updated": "2026-12-17",
+  "recentChanges": "• Storage &amp; Data: see the space used and manage downloads\n• Notifications: easier to read, now with images\n• Playback: resumes more reliably after you unlock your phone\n• Downloads and channel reordering: more reliable\n• Crash fixes and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=ba.bhtelecom.mojatv.mobile&hl=en&gl=us",
   "privacyPolicy": "https://www.bhtelecom.ba/politika-zastite-licnih-podataka/",
   "versionHistory": [
+    {
+      "version": "4.1.0-14.0",
+      "date": "2026-12-17",
+      "changes": "• Storage &amp; Data: see the space used and manage downloads\n• Notifications: easier to read, now with images\n• Playback: resumes more reliably after you unlock your phone\n• Downloads and channel reordering: more reliable\n• Crash fixes and stability improvements"
+    },
     {
       "version": "4.0.5-14.0",
       "date": "2026-12-04",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:43:18.995Z"
+  "fetchedAt": "2026-12-19T06:33:36.626Z"
 }

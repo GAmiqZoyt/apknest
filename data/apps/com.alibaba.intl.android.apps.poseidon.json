@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/lFSXRBACxo4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 3082747,
+  "ratings": 3082953,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "26.43.2",
+  "version": "26.44.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&hl=en&gl=us",
   "privacyPolicy": "http://rule.alibaba.com/rule/detail/2034.htm",
   "versionHistory": [
+    {
+      "version": "26.44.0",
+      "date": "2026-12-15",
+      "changes": "Includes bug fixes and performance improvements."
+    },
     {
       "version": "26.43.2",
       "date": "2026-12-14",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:50:13.016Z"
+  "fetchedAt": "2026-12-19T06:24:43.534Z"
 }

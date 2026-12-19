@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "10.11.2",
+  "version": "10.12.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 6, 2018",
-  "updated": "2026-12-06",
-  "recentChanges": "Bug fixes and stability improvements.",
+  "updated": "2026-12-14",
+  "recentChanges": "Bug fixes and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.clockster.manager&hl=en&gl=us",
   "privacyPolicy": "https://app.clockster.com/privacy",
   "versionHistory": [
+    {
+      "version": "10.12.0",
+      "date": "2026-12-14",
+      "changes": "Bug fixes and stability improvements"
+    },
     {
       "version": "10.11.2",
       "date": "2026-12-06",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:48:26.769Z"
+  "fetchedAt": "2026-12-19T06:33:59.386Z"
 }

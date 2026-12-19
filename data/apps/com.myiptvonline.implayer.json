@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 6236,
+  "ratings": 6249,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.3.0",
+  "version": "4.4.0",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 20, 2019",
   "updated": "2026-12-16",
-  "recentChanges": "- Re-design of the MultiView feature:\n- Added ability to use NAS for timeshit \n- Added ability to use the channel logo as the background color for EPG (under EPG Customization)\n- Added ability to use the channel logo as a app glow background (under EPG Customization)\n- Added general “Tips &amp; Tricks” row to the Home section\n- You can now change playlists directly from the groups list in EPG view\n- General improvements and bug fixes",
+  "recentChanges": "- EPG processing and update improvements\n    - App should feel much lighter and faster\n    - This should fix app crashes while updating the playlist on certain devices\n- Added ability to control how many days of EPG are saved\n- App performance update\n    - This update includes multiple app performance improvements across different sections\n- General improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.myiptvonline.implayer&hl=en&gl=us",
   "privacyPolicy": "https://implayer.tv/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "4.4.0",
+      "date": "2026-12-16",
+      "changes": "- EPG processing and update improvements\n    - App should feel much lighter and faster\n    - This should fix app crashes while updating the playlist on certain devices\n- Added ability to control how many days of EPG are saved\n- App performance update\n    - This update includes multiple app performance improvements across different sections\n- General improvements and bug fixes"
+    },
     {
       "version": "4.3.0",
       "date": "2026-12-05",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:42:32.442Z"
+  "fetchedAt": "2026-12-19T06:16:44.833Z"
 }

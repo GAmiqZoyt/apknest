@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/J-xsg9iM8NQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 15473,
+  "ratings": 16400,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.2.8",
+  "version": "1.2.9",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 1, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "- We fixed some bugs and optimized the game so you can play more comfortably.",
+  "updated": "2026-12-18",
+  "recentChanges": "- We fixed bugs and improved optimization and stability so you can play more comfortably.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mobirix.hamdoku&hl=en&gl=us",
   "privacyPolicy": "https://policy.mobirix.com/personal",
   "versionHistory": [
+    {
+      "version": "1.2.9",
+      "date": "2026-12-18",
+      "changes": "- We fixed bugs and improved optimization and stability so you can play more comfortably."
+    },
     {
       "version": "1.2.8",
       "date": "2026-12-09",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/hamdoku-sudoku-logic-puzzle/com.mobirix.hamdoku",
+    "checkedAt": "2026-12-19T06:22:11.249Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Hamdoku: Sudoku Logic Puzzle APK",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:42:12.545Z"
+  "fetchedAt": "2026-12-19T06:22:10.922Z"
 }

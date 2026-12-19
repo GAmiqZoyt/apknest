@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 369686,
+  "ratings": 369827,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "48.0.3",
+  "version": "48.2.3",
   "androidVersion": "6.0",
   "contentRating": "Rated for 12+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 5, 2023",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "recentChanges": "Quickly find and tag your friends in comments.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ss.android.ugc.tiktok.lite&hl=en&gl=jp",
   "privacyPolicy": "https://www.tiktok.com/legal/page/row/privacy-policy/en",
   "versionHistory": [
+    {
+      "version": "48.2.3",
+      "date": "2026-12-18",
+      "changes": "Quickly find and tag your friends in comments."
+    },
     {
       "version": "48.0.3",
       "date": "2026-12-01",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tiktok-lite-app/com.ss.android.ugc.tiktok.lite",
+    "checkedAt": "2026-12-19T06:21:21.049Z"
+  },
   "region": "jp",
   "content": {
     "seoTitle": "TikTok Lite APK: Download Official Version for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:42:01.437Z"
+  "fetchedAt": "2026-12-19T06:21:20.029Z"
 }

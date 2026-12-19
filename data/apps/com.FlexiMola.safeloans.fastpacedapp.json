@@ -21,9 +21,9 @@
   ],
   "video": "https://www.youtube.com/embed/ANzpzGVksvo?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.8,
-  "ratings": 2836,
-  "installs": "500,000+",
-  "minInstalls": 500000,
+  "ratings": 2838,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
   "version": "1.0.10",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
@@ -41,7 +41,12 @@
       "changes": "1.Optimize the details of commonly used functions to enhance user experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.resultadosfutbol.mobile",
+    "wit.android.bcpBankingApp.millennium",
+    "com.astropaycard.android",
+    "com.mychime.waveremit.app"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-15T20:37:03.318Z"
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:37:02.919Z"
+  "fetchedAt": "2026-12-19T06:28:42.539Z"
 }

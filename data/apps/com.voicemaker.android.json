@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 171577,
+  "ratings": 171845,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.54.0.0",
+  "version": "2.55.0.0",
   "androidVersion": "6.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 3, 2021",
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "recentChanges": "Solve some known issues for a smoother experience~",
   "playUrl": "https://play.google.com/store/apps/details?id=com.voicemaker.android&hl=en&gl=us",
   "privacyPolicy": "https://www.voicemaker.media/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.55.0.0",
+      "date": "2026-12-18",
+      "changes": "Solve some known issues for a smoother experience~"
+    },
     {
       "version": "2.54.0.0",
       "date": "2026-11-24",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:48:20.798Z"
+  "fetchedAt": "2026-12-19T06:33:57.963Z"
 }

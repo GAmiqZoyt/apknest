@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/watch?v=Cyc8F3UW3tA",
   "score": 3.3,
-  "ratings": 8209,
+  "ratings": 8208,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "3.5.9",
@@ -45,7 +45,13 @@
       "changes": "We fixed some bugs and improved the game performance for a smoother and better experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.ChickMania.GameOfInfluencer",
+    "com.ChickMania.CryptoLetters",
+    "com.ChickMania.Carrom",
+    "com.ChickMania.Gomat",
+    "com.ChickMania.Jackaro"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -145,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:37:04.722Z"
+  "fetchedAt": "2026-12-19T06:31:19.094Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/DskshGvbWcI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.4,
-  "ratings": 10778,
+  "ratings": 10785,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.2.75",
+  "version": "5.2.76",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 11, 2012",
-  "updated": "2026-12-02",
-  "recentChanges": "",
+  "updated": "2026-12-17",
+  "recentChanges": "🔐 Your security, now made simpler.\nYou can now set up your own password and enjoy faster, more secure access to the Mobicom App with Passkey.\nTake control of your number security and enjoy a safer login experience.\nUpdate the app and explore the new security features!",
   "playUrl": "https://play.google.com/store/apps/details?id=mn.mobicom.onemediastore&hl=en&gl=us",
   "privacyPolicy": "https://www.mobicom.mn/single-service/253",
   "versionHistory": [
+    {
+      "version": "5.2.76",
+      "date": "2026-12-17",
+      "changes": "🔐 Your security, now made simpler.\nYou can now set up your own password and enjoy faster, more secure access to the Mobicom App with Passkey.\nTake control of your number security and enjoy a safer login experience.\nUpdate the app and explore the new security features!"
+    },
     {
       "version": "5.2.75",
       "date": "2026-12-02",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:35:49.578Z"
+  "fetchedAt": "2026-12-19T06:27:59.034Z"
 }

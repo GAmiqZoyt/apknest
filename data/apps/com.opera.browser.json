@@ -26,20 +26,25 @@
   ],
   "video": "https://www.youtube.com/embed/XZzaZE_ameI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 5564067,
+  "ratings": 5564931,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "105.0.5290.91908",
+  "version": "105.1.5290.92006",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 8, 2010",
-  "updated": "2026-12-11",
-  "recentChanges": "Thanks for choosing Opera! This version introduces pinning support in the tab gallery. Long-press a tab or group and select &quot;Pin&quot; to keep it at the top, and use the new jump button to get back to your pinned tabs from anywhere in the gallery.\n\nMore changes/additions:\n- Chromium 158",
+  "updated": "2026-12-17",
+  "recentChanges": "Thanks for choosing Opera! This version introduces pinning support in the tab gallery. Long-press a tab or group and select &quot;Pin&quot; to keep it at the top, and use the new jump button to get back to your pinned tabs from anywhere in the gallery.\n\nMore changes/additions:\n- Chromium 158\n- Latest Chromium security updates (2026-12-17)",
   "playUrl": "https://play.google.com/store/apps/details?id=com.opera.browser&hl=en&gl=us",
   "privacyPolicy": "https://www.opera.com/privacy",
   "versionHistory": [
+    {
+      "version": "105.1.5290.92006",
+      "date": "2026-12-17",
+      "changes": "Thanks for choosing Opera! This version introduces pinning support in the tab gallery. Long-press a tab or group and select &quot;Pin&quot; to keep it at the top, and use the new jump button to get back to your pinned tabs from anywhere in the gallery.\n\nMore changes/additions:\n- Chromium 158\n- Latest Chromium security updates (2026-12-17)"
+    },
     {
       "version": "105.0.5290.91908",
       "date": "2026-12-11",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-17T07:37:29.523Z"
+  "fetchedAt": "2026-12-19T06:31:03.297Z"
 }

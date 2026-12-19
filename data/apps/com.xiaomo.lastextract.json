@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/embed/i75H4xvooZI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 47346,
+  "ratings": 47732,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.0.47",
+  "version": "0.0.50",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 8, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "- Bug fixes",
+  "updated": "2026-12-17",
+  "recentChanges": "Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.xiaomo.lastextract&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "0.0.50",
+      "date": "2026-12-17",
+      "changes": "Bug fixes"
+    },
     {
       "version": "0.0.47",
       "date": "2026-12-08",
@@ -135,5 +140,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:45:00.857Z"
+  "fetchedAt": "2026-12-19T06:31:28.638Z"
 }

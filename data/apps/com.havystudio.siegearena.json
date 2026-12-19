@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/AJA0_xV0Yvg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.5,
-  "ratings": 1693,
+  "ratings": 1711,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.15.1",
+  "version": "1.16.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 9, 2025",
   "updated": "2026-12-15",
-  "recentChanges": "- New Army Tournament - a recurring event\n- New calendar event &quot;Pogrom&quot;\n- New campaign chapter\n- New heroes\n- Various improvements and bug fixes",
+  "recentChanges": "- Clan Wars\n- New campaign chapter\n- New hero\n- Various improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.havystudio.siegearena&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.16.0",
+      "date": "2026-12-15",
+      "changes": "- Clan Wars\n- New campaign chapter\n- New hero\n- Various improvements and bug fixes"
+    },
     {
       "version": "1.15.1",
       "date": "2026-12-03",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:46:18.927Z"
+  "fetchedAt": "2026-12-19T06:32:52.288Z"
 }

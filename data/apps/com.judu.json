@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.10.0",
+  "version": "1.11.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 3, 2026",
-  "updated": "2026-11-21",
-  "recentChanges": "Track public transport arrival times in real time more seamlessly.\nEnjoy easier access to the Park &amp; Ride service – find parking lots on the map or in the list.",
+  "updated": "2026-12-15",
+  "recentChanges": "Tap a bus or trolleybus on the map to see its real-time arrival times at stops.\nYou can now choose whether to issue invoices to individuals or legal entities.\nAssign custom names to your payment cards.\nEasily keep track of your ticket validity.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.judu&hl=en&gl=us",
   "privacyPolicy": "https://judu.lt/privatumo-politika/",
   "versionHistory": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-15",
+      "changes": "Tap a bus or trolleybus on the map to see its real-time arrival times at stops.\nYou can now choose whether to issue invoices to individuals or legal entities.\nAssign custom names to your payment cards.\nEasily keep track of your ticket validity."
+    },
     {
       "version": "1.10.0",
       "date": "2026-11-21",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:31:54.368Z"
+  "fetchedAt": "2026-12-19T06:25:29.572Z"
 }

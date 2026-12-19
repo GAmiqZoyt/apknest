@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 7522,
+  "ratings": 8009,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.16",
+  "version": "1.0.17",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 6, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "Endgame: new top parts for five cars, tournaments up to 2800 hp and 16 top tournaments on the board. Tournament prizes follow the power limit: the top pays the most. Crash fixes and safer saves when the battery dies.",
+  "updated": "2026-12-18",
+  "recentChanges": "New: the gallery – a photo session on a car lift in 6 locations, save or share your photos – and your collection in a multi-storey car park. Burnouts: brake and gas together in the free ride and the test drive. Creator tournaments: a win counts for its class and the prize follows your form. Fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dynoracer.game&hl=en&gl=us",
   "privacyPolicy": "https://dynoracer.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.17",
+      "date": "2026-12-18",
+      "changes": "New: the gallery – a photo session on a car lift in 6 locations, save or share your photos – and your collection in a multi-storey car park. Burnouts: brake and gas together in the free ride and the test drive. Creator tournaments: a win counts for its class and the prize follows your form. Fixes."
+    },
     {
       "version": "1.0.16",
       "date": "2026-12-15",
@@ -164,5 +169,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:50:50.179Z"
+  "fetchedAt": "2026-12-19T06:28:21.877Z"
 }

@@ -22,17 +22,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "19.5.11",
+  "version": "19.5.14",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 23, 2019",
-  "updated": "2026-12-08",
-  "recentChanges": "• Smega Services: send and receive money, view transactions\n• Airtime Transfer\n• Biometric security\n• BetWay deposits\n• Loyalty points and gift campaigns (Smega Bucks, Pasela)\n• New Prepaid Fibre offers\n• Clearer eligibility checks for Fast Connect and Volume plans\n• Instant Bills: clearer company names and validation\n• Improved Smega Pay stability\n• Performance, security and bug fixes\n\nThank you for using the BTC Mobile App.",
+  "updated": "2026-12-19",
+  "recentChanges": "fixing smega",
   "playUrl": "https://play.google.com/store/apps/details?id=com.btc.MOBILEAPPS&hl=en&gl=us",
   "privacyPolicy": "https://btc.bw/terms-conditions-for-online-portal",
   "versionHistory": [
+    {
+      "version": "19.5.14",
+      "date": "2026-12-19",
+      "changes": "fixing smega"
+    },
     {
       "version": "19.5.11",
       "date": "2026-12-08",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-13T14:43:39.937Z"
+  "fetchedAt": "2026-12-19T06:33:38.944Z"
 }

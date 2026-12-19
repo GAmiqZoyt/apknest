@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/31t1_vfxiTQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 114286,
+  "ratings": 133375,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.3",
+  "version": "3.0.4",
   "androidVersion": "9",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "• Added control layout customization\n• Bug fixes",
+  "updated": "2026-12-18",
+  "recentChanges": "• Added zoom, roll and vignette options to photo mode\n• DRS improved to increase sharpness on some devices\n• Better camera movement in first person in vehicles\n• Increased music bitrate\n• Various tweaks and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=net.apex_designs.pb3&hl=en&gl=us",
   "privacyPolicy": "https://www.apex-designs.net/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "3.0.4",
+      "date": "2026-12-18",
+      "changes": "• Added zoom, roll and vignette options to photo mode\n• DRS improved to increase sharpness on some devices\n• Better camera movement in first person in vehicles\n• Increased music bitrate\n• Various tweaks and bug fixes"
+    },
     {
       "version": "3.0.3",
       "date": "2026-12-17",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-18T06:38:13.217Z"
+  "fetchedAt": "2026-12-19T06:14:46.771Z"
 }

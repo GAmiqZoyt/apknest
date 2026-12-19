@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "3.0.0",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "3.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 2, 2023",
   "updated": "2026-12-10",
-  "recentChanges": "We&#39;ve improved and optimized app performance, fixed several annoying bugs, and added Kyrgyz language support to make the app even more convenient to use!",
+  "recentChanges": "We have updated and improved VisaDirect transfers, enhanced the mechanism for account and card statements, and implemented a demo mode that allows you to explore the app&#39;s features without registration. We have also improved the app&#39;s overall stability and reliability.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kompanion.mobilebank&hl=en&gl=us",
   "privacyPolicy": "https://www.kompanion.kg/file_7/",
   "versionHistory": [
+    {
+      "version": "3.0.1",
+      "date": "2026-12-10",
+      "changes": "We have updated and improved VisaDirect transfers, enhanced the mechanism for account and card statements, and implemented a demo mode that allows you to explore the app&#39;s features without registration. We have also improved the app&#39;s overall stability and reliability."
+    },
     {
       "version": "3.0.0",
       "date": "2026-12-10",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-19T06:24:15.668Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Kompanion Business APK for Android",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:57:46.061Z"
+  "fetchedAt": "2026-12-19T06:24:13.564Z"
 }

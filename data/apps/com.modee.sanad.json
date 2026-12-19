@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/TcwESzV1OlIkFylt4PlJGOK97DlPTYyrPqeE_wbIXIk5zaZNOAcc6RouzGkq5Mr9CMO6eRsaj8qW_NR8B9lg"
   ],
   "video": "",
-  "score": 4.7,
-  "ratings": 80212,
+  "score": 4.6,
+  "ratings": 81951,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "7.3.8",
+  "version": "7.3.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 11, 2020",
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "recentChanges": "- Enjoy an updated “My Current Applications” section with enhanced feature coverage.\n- Access updated financial services for the Jordanian Armed Forces Department.\n- Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.modee.sanad&hl=en&gl=us",
   "privacyPolicy": "https://sanad.gov.jo/AR/Pages/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9",
   "versionHistory": [
+    {
+      "version": "7.3.9",
+      "date": "2026-12-10",
+      "changes": "- Enjoy an updated “My Current Applications” section with enhanced feature coverage.\n- Access updated financial services for the Jordanian Armed Forces Department.\n- Bug fixes"
+    },
     {
       "version": "7.3.8",
       "date": "2026-12-02",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sanad/com.modee.sanad",
+    "checkedAt": "2026-12-19T06:22:17.209Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Sanad APK for Android - Official Jordan eGov App",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:56:52.629Z"
+  "fetchedAt": "2026-12-19T06:22:16.925Z"
 }

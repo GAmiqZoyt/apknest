@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 122,
+  "ratings": 126,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.3.6",
+  "version": "2.3.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 5, 2025",
   "updated": "2026-12-07",
-  "recentChanges": "New Contribute Section , replacing Profile , \nHelp MoMove Grow it&#39;s businesses using Contribute \n\nSenegal : Transport Details reworked\n\nNew Map Available",
+  "recentChanges": "New Reworked Explore Page, including more of the Map\nBug Fixes and Optimizations",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mur.mo_move_flutter&hl=en&gl=us",
   "privacyPolicy": "https://momove.app/privacy",
   "versionHistory": [
+    {
+      "version": "2.3.7",
+      "date": "2026-12-07",
+      "changes": "New Reworked Explore Page, including more of the Map\nBug Fixes and Optimizations"
+    },
     {
       "version": "2.3.6",
       "date": "2026-12-07",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:34:37.572Z"
+  "fetchedAt": "2026-12-19T06:27:29.381Z"
 }

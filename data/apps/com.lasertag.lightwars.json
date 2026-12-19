@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/VAi9Hciz-kU?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.7,
-  "ratings": 819,
+  "ratings": 2036,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.0.1",
+  "version": "8.0.2",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone 10+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 12, 2024",
-  "updated": "2026-12-17",
-  "recentChanges": "• More reliable connections to our servers.\n• Clearer messages when servers are busy or your phone can&#39;t be verified.\n• Bug fixes and performance improvements.",
+  "updated": "2026-12-18",
+  "recentChanges": "Quality-of-life improvements, performance tuning and bug fixes to keep your matches smooth.\n\n• Magazines now refill automatically when you run dry\n• New SAFETY settings: turn off haptics or hide bright flashes\n• Play safely: look around and keep space clear while you play\n\nThanks for playing Light Wars!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lasertag.lightwars&hl=en&gl=us",
   "privacyPolicy": "https://lightwarsar.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "8.0.2",
+      "date": "2026-12-18",
+      "changes": "Quality-of-life improvements, performance tuning and bug fixes to keep your matches smooth.\n\n• Magazines now refill automatically when you run dry\n• New SAFETY settings: turn off haptics or hide bright flashes\n• Play safely: look around and keep space clear while you play\n\nThanks for playing Light Wars!"
+    },
     {
       "version": "8.0.1",
       "date": "2026-12-17",
@@ -164,5 +169,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-18T06:40:44.957Z"
+  "fetchedAt": "2026-12-19T06:14:55.404Z"
 }

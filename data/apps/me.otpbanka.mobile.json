@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/bziAp5Fg8BnN342kb4Pmfc2pbRgbGFw0QqGGXTIF7oTjesalLuhCi-KCUaQXNV2aZ5WuMEvfyQ1OiJSPmCcl"
   ],
   "video": "",
-  "score": 2.6,
-  "ratings": 209,
+  "score": 2.5,
+  "ratings": 225,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.5.2",
+  "version": "1.5.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 5, 2025",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "recentChanges": "- Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=me.otpbanka.mobile&hl=en&gl=us",
   "privacyPolicy": "https://www.ckb.me/ckbgoprivacypolicy",
   "versionHistory": [
+    {
+      "version": "1.5.3",
+      "date": "2026-12-16",
+      "changes": "- Bug fixes and performance improvements"
+    },
     {
       "version": "1.5.2",
       "date": "2026-12-13",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:36:10.506Z"
+  "fetchedAt": "2026-12-19T06:28:09.814Z"
 }

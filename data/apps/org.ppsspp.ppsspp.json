@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/10_i9cQdQA0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 1795257,
+  "ratings": 1795413,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "v2.0",
+  "version": "v2.0.1",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 10, 2012",
   "updated": "2026-12-16",
-  "recentChanges": "PPSSPP 2.0:\n- PSP firmware support: the XMB, UMD Video and PS1 games\n- Rebuilt video playback, more accurate graphics, audio and CPU\n- Reworked ad hoc multiplayer, more games connect\n- Refreshed UI with reorganized, searchable settings\n- TV mode: game on a second display, controls on the phone\n- Smoother save states\n- Many game fixes and crash fixes",
+  "recentChanges": "Followup to 2.0, which added XMB support and much more.\nPPSSPP 2.0.1:\n- Fixed slowdowns from 2.0 on many phones\n- AYN devices: no more black screen from TV mode\n- Cheats and RetroAchievements from older versions work again\n- PS1 EBOOTs launch from the XMB, and ISOs show up in its game list\n- New field of view and aspect ratio settings\n- Many game fixes and crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp&hl=en&gl=us",
   "privacyPolicy": "http://www.ppsspp.org/privacy.html",
   "versionHistory": [
+    {
+      "version": "v2.0.1",
+      "date": "2026-12-16",
+      "changes": "Followup to 2.0, which added XMB support and much more.\nPPSSPP 2.0.1:\n- Fixed slowdowns from 2.0 on many phones\n- AYN devices: no more black screen from TV mode\n- Cheats and RetroAchievements from older versions work again\n- PS1 EBOOTs launch from the XMB, and ISOs show up in its game list\n- New field of view and aspect ratio settings\n- Many game fixes and crash fixes"
+    },
     {
       "version": "v2.0",
       "date": "2026-12-09",
@@ -164,5 +169,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:48:44.676Z"
+  "fetchedAt": "2026-12-19T06:20:56.651Z"
 }

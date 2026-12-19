@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/WGL0-BJz_4g?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 7859,
+  "ratings": 7858,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "5.46",
@@ -45,7 +45,10 @@
       "changes": "Solved some minor bugs"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.HolydayStudios.Firestone",
+    "com.HolydayStudios.HolydayCityTycoon1"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -137,5 +140,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:44:14.678Z"
+  "fetchedAt": "2026-12-19T06:31:19.820Z"
 }

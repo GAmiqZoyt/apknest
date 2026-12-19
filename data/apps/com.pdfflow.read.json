@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 959,
+  "ratings": 965,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.pdfflow.read&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/pdf-flow-privacypolicy/home",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-11-24",
+      "changes": ""
+    },
     {
       "version": "1.1.0",
       "date": "2026-11-24",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:47:45.160Z"
+  "fetchedAt": "2026-12-19T06:20:04.916Z"
 }

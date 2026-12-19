@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.20.2",
+  "version": "1.22.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 3, 2026",
   "updated": "2026-12-07",
-  "recentChanges": "Neu:\n- Adressvorschläge im Checkout.\n- Lampenberater auf Produktseiten.\n- Aktionsgutscheine.\n\nVerbessert:\n- Sternenbasierte Bewertungsfilter.\n- Besseres Gutschein-Layout und Preise.\n- Hinweis bei Mengenänderungen.\n\nBehoben:\n- Scroll-Probleme im Warenkorb.\n- Layout- und Button-Styling.\n- Checkout-Abstürze behoben.\n- App-Link-Weiterleitung.",
+  "recentChanges": "Neu:\n- Kundenkarten zu digitalen Wallets hinzugefügt.\n- Zahlungsmethoden Swish und Bezahlung bei Abholung integriert.\nVerbessert:\n- Schnellere Ladezeiten und flüssigere Bildschirmübergänge.\n- Optimierte Anzeige von Rabattprozenten und Countdown-Timern.\nBehoben:\n- Abstürze und Blockierungen bei schneller Navigation behoben.\n- Fehler beim Scrollen, Layout und Übersetzungen korrigiert.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.xxxlutz.app&hl=en&gl=us",
   "privacyPolicy": "https://www.xxxlutz.at/c/privacy",
   "versionHistory": [
+    {
+      "version": "1.22.0",
+      "date": "2026-12-07",
+      "changes": "Neu:\n- Kundenkarten zu digitalen Wallets hinzugefügt.\n- Zahlungsmethoden Swish und Bezahlung bei Abholung integriert.\nVerbessert:\n- Schnellere Ladezeiten und flüssigere Bildschirmübergänge.\n- Optimierte Anzeige von Rabattprozenten und Countdown-Timern.\nBehoben:\n- Abstürze und Blockierungen bei schneller Navigation behoben.\n- Fehler beim Scrollen, Layout und Übersetzungen korrigiert."
+    },
     {
       "version": "1.20.2",
       "date": "2026-12-07",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:39:14.986Z"
+  "fetchedAt": "2026-12-19T06:33:19.869Z"
 }

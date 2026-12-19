@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100+",
   "minInstalls": 100,
-  "version": "1.1.1",
+  "version": "1.1.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 4, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "What&#39;s new:\n• Light theme, or follow the system setting\n• Same-name subtitles load automatically; image subtitles, two subtitles at once\n• Pinch to zoom, frame by frame, chapters, audio sync, keyboard and remote control\n• WebDAV and DLNA media servers; cast with subtitles and resume where you left off\n• Sort lists either way, drag to reorder the queue\n• Video playlists, recycle bin, search everything, add any folder, play right inside the vault\n• Home screen widget and shortcuts",
+  "updated": "2026-12-16",
+  "recentChanges": "What&#39;s new:\n• Tap repeatedly on the left or right side to keep skipping back or forward; the controls no longer pop up\n• Smoother seeking: no more flashing loading circle after a skip\n• Bug fixes and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=video.player.allplayer&hl=en&gl=us",
   "privacyPolicy": "https://parsestudio9.com/privacy-allplayer.html",
   "versionHistory": [
+    {
+      "version": "1.1.2",
+      "date": "2026-12-16",
+      "changes": "What&#39;s new:\n• Tap repeatedly on the left or right side to keep skipping back or forward; the controls no longer pop up\n• Smoother seeking: no more flashing loading circle after a skip\n• Bug fixes and stability improvements"
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-12",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:37:33.846Z"
+  "fetchedAt": "2026-12-19T06:14:18.730Z"
 }

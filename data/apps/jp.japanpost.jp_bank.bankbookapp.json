@@ -1,0 +1,152 @@
+{
+  "appId": "jp.japanpost.jp_bank.bankbookapp",
+  "slug": "app-bankbookapp",
+  "title": "ゆうちょ通帳アプリ-銀行・通帳アプリ",
+  "summary": "You can check your account balance, deposit and withdrawal details, etc. just by using the app without leaving your home.",
+  "description": "■Main Functions\n• Check current balance\n• Check deposit and withdrawal details\n• Transaction authentication\n• Deposit and withdrawal of secured fixed-amount savings and secured time deposits\n• Purchase and redemption of investment trusts\n• Opening a government bond account and purchasing individual government bonds\n• Switching to a passbook-less comprehensive account (Japan Post Bank Direct+)\n• Sending money to Japan Post Bank and other financial institutions\n• Kotora remittance\n• International remittance\n• ATM deposits and withdrawals\n• Payment by payment slip (regular payment)\n• Payment of various fees (Pay-easy)\n• Tax and public fund payment (QR code)\n• Change of remittance limit\n• Change of address and phone number\n• ATM biometric authentication\n• Check outstanding balance of overdraft service and make repayments at any time, etc.\n\n■Notes\n• Customers using Japan Post Bank's comprehensive accounts (regular savings and regular time deposits) can use this app.\n*Not available for transfer accounts and corporate accounts, etc.\n\n* When registering, you will need your account number, name in Katakana, date of birth, ATM card PIN, and phone number (*).\n* For identity verification, a verification code will be sent to the phone number registered to your account. If your registered phone number is a landline, you will receive a call via automated voice message; if it is a mobile phone, you will receive an SMS (Short Message Service) notification. Please register in an environment where you can receive notifications. You can change your registered phone number at a Japan Post Bank ATM. If your old phone number is registered, please change it beforehand. If you use the Japan Post Bank Authentication App for identity verification, you do not need to enter your ATM card PIN or verification code. Also, if you registered your account using a counter tablet or the Japan Post Bank Procedure App, you can skip some steps in the app registration process.\n\n* Never share your verification code with anyone.\n\n* You can log in using a passcode (4 digits), pattern authentication, or biometric authentication (face/fingerprint).\n\n* You can register up to two accounts in the app.\n* This is only possible if the account names are the same.\n\n* You can perform transactions such as money transfers by setting up authentication in advance.\n\n* If you are using Japan Post Bank Direct, setting up authentication will switch to app-based authentication. One-time password authentication using tokens, etc., will no longer be possible and cannot be reverted.\n\n* If you enter your cash card PIN incorrectly a certain number of times during registration, you will need to go to a branch to have the \"PIN Incorrect Count Reset\" procedure performed.\n\n* If you cancel or reapply for Japan Post Bank Direct, you will need to re-register with the app.\n\n* You will no longer be able to view statements from before re-registration.\n\n* You cannot register with the app between 23:55 and 00:05 the following day.\n\n* The app is free to use. However, you will be responsible for communication charges incurred during download and use.\n\n* QR Code is a registered trademark of DENSO WAVE INCORPORATED.\n\n■Contact Information\napp_inquiry.ii@jp-bank.jp\n\n■The \"Japan Post Bank Passbook App\" is recommended for people who:\n・Are looking for a bank app that makes it easy to check deposit and withdrawal details and balances\n・Find it troublesome to update a paper passbook at an ATM\n・Want a bank app that allows for quick transfers and balance inquiries\n・Want to check their balance without a cash card using a bank app\n・Are looking for a bank app that supports Kotara remittances\n・Want a simple bank app\n・Want to use a bank app that makes deposit and withdrawal management easy\n・Want to complete money transfers using the app with internet banking functionality\n・Are looking for a passbook app that allows them to manage their money by viewing deposit and withdrawal details\n・Want a bank app that supports Kotara I want to send a message to the recipient when using the remittance function.\n- I want to use a bank app that not only allows me to check my balance but also manage my deposits with graphs.\n- I want to deposit and withdraw money at ATMs without using my cash card.\n- I want to view my deposit and withdrawal details with a passbook app.\n- I want to use internet banking to transfer money to my online savings account.\n- I want a bank app that makes deposit management easy.\n- I want to keep track of my monthly expenses with a bank app.\n- I want a bank app that allows me to check my bank account balance anywhere.\n- I want a bank app that lets me see my balance and details at a glance.\n- I'm looking for a bank app from a bank with a large number of ATMs.\n- I'm looking for a bank app that allows for smooth internet banking operations such as transfers.\n- I want to be able to check my bank balance anytime. I want a passbook app that I can view my bank statements in.\n- I have a post office nearby and often use Japan Post Bank ATMs.\n- I want to use the Japan Post Bank app along with my main bank's online banking app.\n- I want to be able to check my balance at home using the internet banking function.\n- I'm looking for a passbook app that can also manage expenses based on past deposit and withdrawal statements.\n- I want to make bank transfers using internet banking without going to an ATM.\n- I want to manage my expenses using the deposit and withdrawal statements in a passbook app to save money.\n- I want a bank app that allows me to send money using my phone number.\n- I want to review my deposit and withdrawal statements and keep a record of my monthly income.\n- I'm looking for a bank app that allows me to check my bank balance at home.\n- I want to check the deposit and withdrawal statements in a passbook app and reduce my spending. - I'm looking for a banking app that lets me check my balance anytime.\n- I want to use Kotara Remittance, which doesn't require a bank account number.\n",
+  "developer": "ゆうちょ銀行",
+  "developerWebsite": "https://www.jp-bank.japanpost.jp/",
+  "genre": "Finance",
+  "genreId": "FINANCE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/glzrgL7gxgCaFS94L_WmPgMTK7dO1spjfy0sxKGckuI1JYUinJEQLEHOZmJ8vtEB10YOjBRnepoMCF9h2teYyw",
+  "headerImage": "https://play-lh.googleusercontent.com/T1kIwDRCFvXgkrlAVb9Ek5caU-yHMaFUyJ-AGFy1bOgdwXJmB80s9-mFqwD3Q7bLwqmIW7YhzGmyjhboSCma",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/3pcFGO5cRBiRWiaNZ3x3ie1YzJJj5S2zQk1T9-8W6QdHQAZxJYHODuOroMH1nHy3C0oKdCGGZSSigDBKXV_8lA",
+    "https://play-lh.googleusercontent.com/1YB6Tmd0of_VwQ79gZwZUrjMDQr64f-9zo8PLRDB5DwxHzqoVC6tUc-nK2S5juLDMR4ljTBcobsBn3cYYnLM4Q",
+    "https://play-lh.googleusercontent.com/Q6e7LYsFEspka9HdJ5Zxqr3Usg6BZhstB7vt07NLGOSPJBtFliaTezKWSnG-6VwTwkuhBVycamIV6l5lGGxnkw",
+    "https://play-lh.googleusercontent.com/tDzZqlxjky-52zriBkKQ_AXVdq4uvM06ggWtHCw1b9a14RA5naVUXKzy5svbSPTBq6nEA5afdN_ME-Cj2_44L0k",
+    "https://play-lh.googleusercontent.com/2StuFrmRVMF77ry_C-fg68P0HgWr0qyzWuGHs-45l0MLiyX29p9pmEBj8ISUaL7PofaBLgFD1rn0VjbL-uZNUg",
+    "https://play-lh.googleusercontent.com/ydTgDTko2zcDl325WRu_3oQLLsnPInTVo37gjnwDo_lgbKlj0NdfHE1jJxS0kh_OWm1sx0bKjyaGtH3917usYwo"
+  ],
+  "video": "https://www.youtube.com/watch?v=w9CTAv-856c",
+  "score": 3,
+  "ratings": 23702,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "24.0.0",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-08-19",
+  "recentChanges": "外部サービスへのリンクを追加しました。",
+  "playUrl": "https://play.google.com/store/apps/details?id=jp.japanpost.jp_bank.bankbookapp&hl=en&gl=us",
+  "privacyPolicy": "http://www.jp-bank.japanpost.jp/policy/privacy/pcy_prv_statement.html",
+  "versionHistory": [
+    {
+      "version": "24.0.0",
+      "date": "2026-08-19",
+      "changes": "外部サービスへのリンクを追加しました。"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-19T06:21:43.605Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "ゆうちょ通帳アプリ-銀行・通帳アプリ APK",
+    "metaDescription": "Download the official ゆうちょ通帳アプリ-銀行・通帳アプリ APK for free. Easily check your balance, manage transactions, and handle banking from home.",
+    "intro": [
+      "The ゆうちょ通帳アプリ-銀行・通帳アプリ is an official finance tool developed by Japan Post Bank. It helps you manage your money, check balances, and view deposit or withdrawal history straight from your mobile device without needing to visit a physical branch.",
+      "This app is ideal for Japan Post Bank comprehensive account holders who want a simpler way to handle daily banking tasks. It eliminates the hassle of updating paper passbooks at ATMs and lets you complete transfers, pay bills, and monitor your finances in one convenient place."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Balance and Statement Checking",
+        "text": "View your current account balance and check detailed deposit and withdrawal histories at any time."
+      },
+      {
+        "title": "Money Transfers",
+        "text": "Send funds to Japan Post Bank, other financial institutions, or use Kotara and international remittance options."
+      },
+      {
+        "title": "Bill and Tax Payments",
+        "text": "Handle regular payment slips, Pay-easy fees, and tax or public fund payments easily using QR codes."
+      },
+      {
+        "title": "Savings and Investments",
+        "text": "Manage secured fixed-amount savings, time deposits, investment trusts, and individual government bonds."
+      },
+      {
+        "title": "Account Management",
+        "text": "Update your address, phone number, change remittance limits, or switch to a passbook-less comprehensive account."
+      },
+      {
+        "title": "Secure Login",
+        "text": "Access your account safely using a four-digit passcode, pattern authentication, or biometric face and fingerprint login."
+      }
+    ],
+    "benefits": [
+      "Check your bank balance without needing a physical cash card.",
+      "Avoid the trouble of updating paper passbooks at ATM machines.",
+      "Complete money transfers and pay bills from home.",
+      "Register up to two accounts with the same name.",
+      "Enjoy completely free software with no hidden in-app purchases."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Daily Balances",
+        "text": "Quickly log in using your fingerprint or passcode in the morning to verify your latest account balance before shopping."
+      },
+      {
+        "title": "Paying Utility Bills",
+        "text": "Settle various fees and payment slips using Pay-easy features directly from your phone instead of waiting in line."
+      },
+      {
+        "title": "Sending Money",
+        "text": "Transfer funds to family or other financial institutions seamlessly using the built-in remittance tools."
+      }
+    ],
+    "pros": [
+      "Free to download and use with no ads",
+      "No in-app purchases required",
+      "Supports biometric authentication for quick access",
+      "Replaces physical paper passbooks"
+    ],
+    "cons": [
+      "Only available for Japan Post Bank comprehensive account holders",
+      "Cannot be registered during maintenance hours between 23:55 and 00:05",
+      "Requires proper phone number verification setup"
+    ],
+    "whatsNew": "Added links to external services in the latest update.",
+    "faqs": [
+      {
+        "q": "Is the ゆうちょ通帳アプリ-銀行・通帳アプリ free to use?",
+        "a": "Yes, the app is free to use, though you are responsible for any communication charges incurred during download and use."
+      },
+      {
+        "q": "Does the app contain ads or in-app purchases?",
+        "a": "No, it contains no advertisements and has no in-app purchases."
+      },
+      {
+        "q": "What accounts are supported?",
+        "a": "It is available for customers using Japan Post Bank's comprehensive accounts, but it is not available for transfer accounts or corporate accounts."
+      },
+      {
+        "q": "How many accounts can I register?",
+        "a": "You can register up to two accounts in the app, provided the account names are the same."
+      },
+      {
+        "q": "Can I register at any time of day?",
+        "a": "No, registration is not possible between 23:55 and 00:05 the following day."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 9 or higher to run properly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "24.0.0",
+    "writtenAt": "2026-12-19T06:42:59.022Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-19",
+  "fetchedAt": "2026-12-19T06:21:43.181Z"
+}

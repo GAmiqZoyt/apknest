@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 47242,
+  "ratings": 47721,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.7",
+  "version": "1.8",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "May 4, 2026",
-  "updated": "2026-11-10",
-  "recentChanges": "fix error &amp; anr",
+  "updated": "2026-12-17",
+  "recentChanges": "fix the problem\nfix the error",
   "playUrl": "https://play.google.com/store/apps/details?id=com.BS.Toolskit&hl=en&gl=us",
   "privacyPolicy": "https://bstools55.blogspot.com/p/privacy-police.html",
   "versionHistory": [
+    {
+      "version": "1.8",
+      "date": "2026-12-17",
+      "changes": "fix the problem\nfix the error"
+    },
     {
       "version": "1.7",
       "date": "2026-11-10",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/bs-tools-ml-script-injector/com.BS.Toolskit",
+    "checkedAt": "2026-12-19T06:29:18.258Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "BS Tools - ML Script Injector APK",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:37:27.473Z"
+  "fetchedAt": "2026-12-19T06:29:18.009Z"
 }

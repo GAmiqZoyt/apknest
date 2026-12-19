@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/LUgV_9JzTJQcDP92Od56EXheT6z3CoygKAuVFbvMGHz_L4n-rMy7AiRIxwzYSwfmbRIDijoO9nF5isVjehKPsVI"
   ],
   "video": "",
-  "score": 4.3,
-  "ratings": 21753,
+  "score": 4.2,
+  "ratings": 22087,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.11.2",
+  "version": "3.11.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 23, 2020",
-  "updated": "2026-12-10",
-  "recentChanges": "Оптимизирована работа приложения",
+  "updated": "2026-12-15",
+  "recentChanges": "Перерегистрация автомобиля, вторичка. Добавлена услуга доставки СТС и гос. номера по городу ОШ",
   "playUrl": "https://play.google.com/store/apps/details?id=com.portal.tunduk&hl=en&gl=us",
   "privacyPolicy": "https://portal.tunduk.kg/privacy",
   "versionHistory": [
+    {
+      "version": "3.11.3",
+      "date": "2026-12-15",
+      "changes": "Перерегистрация автомобиля, вторичка. Добавлена услуга доставки СТС и гос. номера по городу ОШ"
+    },
     {
       "version": "3.11.2",
       "date": "2026-12-10",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tunduk/com.portal.tunduk",
+    "checkedAt": "2026-12-19T06:24:04.092Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Tunduk APK for Android",
@@ -153,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:57:45.341Z"
+  "fetchedAt": "2026-12-19T06:24:03.504Z"
 }

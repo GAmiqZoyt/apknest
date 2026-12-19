@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 2521,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "00.11.08_29ccf773_261201",
+  "ratings": 2587,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "00.11.51_ec15c09d_261211",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 28, 2026",
   "updated": "2026-12-11",
-  "recentChanges": "Added a new wallpaper feature.",
+  "recentChanges": "1. New Christmas wallpapers are now available.\n2. View your history and save your favorites.\n3. Switch between TV inputs.\n4. Rename apps on your home screen.\n5. Improved performance.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tcl.launcher.player.browser.capybaba&hl=en&gl=us",
   "privacyPolicy": "https://capybaba.io/policy/launcher/privacy/en.html",
   "versionHistory": [
+    {
+      "version": "00.11.51_ec15c09d_261211",
+      "date": "2026-12-11",
+      "changes": "1. New Christmas wallpapers are now available.\n2. View your history and save your favorites.\n3. Switch between TV inputs.\n4. Rename apps on your home screen.\n5. Improved performance."
+    },
     {
       "version": "00.11.08_29ccf773_261201",
       "date": "2026-12-01",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:41:32.438Z"
+  "fetchedAt": "2026-12-19T06:16:20.524Z"
 }

@@ -26,17 +26,22 @@
   "ratings": 15,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.8.0",
+  "version": "1.10.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 18, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "",
+  "updated": "2026-12-18",
+  "recentChanges": "The Drive AI now speaks your language.\n\n• Use the app in English, Japanese, Korean, Spanish, German or French. It follows your phone&#39;s language, or pick one in Settings.\n• Files and tables in chat show as cards you can open, select and download.\n• Plan cards list each step, and Today lets you pause, resume or stop plans.\n• Clearer Today and Devices, smoother onboarding and buttons.\n• Fixes: no more duplicate sent messages, and missing shared phone folders are back.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bigyankarki.thedriveai&hl=en&gl=us",
   "privacyPolicy": "https://thedrive.ai/privacy",
   "versionHistory": [
+    {
+      "version": "1.10.0",
+      "date": "2026-12-18",
+      "changes": "The Drive AI now speaks your language.\n\n• Use the app in English, Japanese, Korean, Spanish, German or French. It follows your phone&#39;s language, or pick one in Settings.\n• Files and tables in chat show as cards you can open, select and download.\n• Plan cards list each step, and Today lets you pause, resume or stop plans.\n• Clearer Today and Devices, smoother onboarding and buttons.\n• Fixes: no more duplicate sent messages, and missing shared phone folders are back."
+    },
     {
       "version": "1.8.0",
       "date": "2026-12-04",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T14:46:16.843Z"
+  "fetchedAt": "2026-12-19T06:30:54.663Z"
 }

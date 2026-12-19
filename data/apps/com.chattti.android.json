@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 1890,
+  "ratings": 1891,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.15.261",
+  "version": "2.16.263",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 31, 2023",
-  "updated": "2026-10-29",
-  "recentChanges": "What&#39;s new in the current release:\n\n- Bug fixes and performance improvements for a faster, smoother experience\n\nWe are constantly evolving for you,\nChattti team.",
+  "updated": "2026-12-13",
+  "recentChanges": "- Added reactions. Express yourself with a single tap\n- Refreshed the call interface\n- Fixed some bugs along the way and made Chattti a little more reliable",
   "playUrl": "https://play.google.com/store/apps/details?id=com.chattti.android&hl=en&gl=us",
   "privacyPolicy": "https://chattti.com/ch_privacy_policy",
   "versionHistory": [
+    {
+      "version": "2.16.263",
+      "date": "2026-12-13",
+      "changes": "- Added reactions. Express yourself with a single tap\n- Refreshed the call interface\n- Fixed some bugs along the way and made Chattti a little more reliable"
+    },
     {
       "version": "2.15.261",
       "date": "2026-10-29",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-13T14:33:30.221Z"
+  "fetchedAt": "2026-12-19T06:33:13.141Z"
 }
