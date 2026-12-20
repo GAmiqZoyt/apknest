@@ -24,7 +24,7 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 32811,
+  "ratings": 33037,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "8.6",
@@ -33,7 +33,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 11, 2010",
-  "updated": "2026-12-07",
+  "updated": "2026-12-16",
   "recentChanges": "You can now join Posten Rewards! Get points for sending and receiving parcels",
   "playUrl": "https://play.google.com/store/apps/details?id=no.posten.sporing.controller&hl=en&gl=us",
   "privacyPolicy": "https://www.posten.no/en/privacy-policy-posten-app",
@@ -45,7 +45,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/posten/no.posten.sporing.controller",
+    "checkedAt": "2026-12-20T06:30:20.883Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Posten APK Download - Official Free Android App",
@@ -145,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:46.291Z"
+  "fetchedAt": "2026-12-20T06:30:20.646Z"
 }

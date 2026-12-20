@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/5M7J1OapU5STxv5kpDbgtnJACq7NzcW8qJBQPFhn4Ns_mGT9Usvt7e_L8vT97rxB1LmgPHojMJ7DtgIV1af67w"
   ],
   "video": "",
-  "score": 4.1,
-  "ratings": 5057,
+  "score": 4.2,
+  "ratings": 5164,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.6",
-  "androidVersion": "6.0",
+  "version": "1.0.7",
+  "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 12, 2025",
-  "updated": "2026-09-30",
-  "recentChanges": "Improved UI/UX",
+  "updated": "2026-12-15",
+  "recentChanges": "Cleanup junk files, downloads &amp; more\nNew speaker cleaning feature\nIn-app updates",
   "playUrl": "https://play.google.com/store/apps/details?id=com.totalcleaner.android&hl=en&gl=us",
   "privacyPolicy": "https://www.totalcleaner.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.7",
+      "date": "2026-12-15",
+      "changes": "Cleanup junk files, downloads &amp; more\nNew speaker cleaning feature\nIn-app updates"
+    },
     {
       "version": "1.0.6",
       "date": "2026-09-30",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:28.065Z"
+  "fetchedAt": "2026-12-20T06:37:49.819Z"
 }

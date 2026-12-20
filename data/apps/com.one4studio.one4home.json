@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/v3OpoS5rd_w?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 2411,
+  "ratings": 2476,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.5.295",
+  "version": "0.5.308",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 14, 2026",
-  "updated": "2026-12-13",
-  "recentChanges": "• Foldables can use different Home layouts on each screen. Try Minimal on the cover and Grid inside.\n• Google Discover reconnects when you switch Spaces. If the companion is up to date, a failed connection no longer prompts a reinstall.\n• Automatic wallpaper changes recheck your settings before applying.\n• Home skips unnecessary widget repairs at startup.\n• Includes the Discover retry, widget settings and Home swipe improvements from 606.",
+  "updated": "2026-12-18",
+  "recentChanges": "• Fixed Today page cards losing Liquid Glass surface and smearing on scroll [Studio › Home › Surface]\n• Opened folder icons now show their live glass surface instantly [Studio › Home › Folders]\n• Fixed overlapping Drawer category bubbles and added live glass to the Rooms rail [Studio › Drawer › Layout]\n• Smoother Tiles scrolling, 120Hz scroll boost, accurate Adjust Wallpaper preview, persistent Hide nav bar &amp; crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.one4studio.one4home&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/one4home/privacy",
   "versionHistory": [
+    {
+      "version": "0.5.308",
+      "date": "2026-12-18",
+      "changes": "• Fixed Today page cards losing Liquid Glass surface and smearing on scroll [Studio › Home › Surface]\n• Opened folder icons now show their live glass surface instantly [Studio › Home › Folders]\n• Fixed overlapping Drawer category bubbles and added live glass to the Rooms rail [Studio › Drawer › Layout]\n• Smoother Tiles scrolling, 120Hz scroll boost, accurate Adjust Wallpaper preview, persistent Hide nav bar &amp; crash fixes"
+    },
     {
       "version": "0.5.295",
       "date": "2026-12-13",
@@ -165,5 +170,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:36.335Z"
+  "fetchedAt": "2026-12-20T06:37:59.204Z"
 }

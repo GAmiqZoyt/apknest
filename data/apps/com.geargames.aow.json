@@ -24,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/cLXpuXoZl2w?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 480205,
+  "ratings": 480407,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.11.26",
+  "version": "6.12.3",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 22, 2018",
-  "updated": "2026-12-14",
-  "recentChanges": "Fixed:\n- Battle desync when Psion&#39;s ability was active\n- Incorrect labels and item factions in the Store and Black Market\n- Incorrect headings, labels, filters, and banner text in the Store and promotions window\n- &quot;null&quot; in translated chat messages\n- Scorpion&#39;s voiceover updated\n- Images can now be sent and viewed in support chat\n- Incorrect display of captured points under the fog of war",
+  "updated": "2026-12-18",
+  "recentChanges": "Fixed bugs:\n- Capture circles disappearing from containers and control points in the fog of war\n- Private chat opening without the message feed or input field\n- Tournament placement in the Profile not updating until the game was restarted\n- Incorrect text and faction identification for Shop items\n- Added holographic displays of containers and control points shortly before they appear.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.geargames.aow&hl=en&gl=us",
   "privacyPolicy": "https://gear-games.com/privacy/",
   "versionHistory": [
+    {
+      "version": "6.12.3",
+      "date": "2026-12-18",
+      "changes": "Fixed bugs:\n- Capture circles disappearing from containers and control points in the fog of war\n- Private chat opening without the message feed or input field\n- Tournament placement in the Profile not updating until the game was restarted\n- Incorrect text and faction identification for Shop items\n- Added holographic displays of containers and control points shortly before they appear."
+    },
     {
       "version": "6.11.26",
       "date": "2026-12-03",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/art-of-war-3-rts-strategy-game/com.geargames.aow",
+    "checkedAt": "2026-12-20T06:29:52.189Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Art of War 3: RTS Strategy Game APK",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-17T07:35:46.963Z"
+  "fetchedAt": "2026-12-20T06:29:51.923Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/kyHnv52L17o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 488,
+  "ratings": 513,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "2.16.2",
+  "version": "2.17.1",
   "androidVersion": "12",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 6, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "New in 2.16.2:\n• A double tap now runs your double-tap gesture anywhere on an animated theme, also on things in the scene that answer taps.\n• Weather effects use less battery and memory: settled frost, snow and rain no longer keep redrawing the screen.\n• The high-quality fold animation uses less battery in the background.",
+  "updated": "2026-12-16",
+  "recentChanges": "New in 2.17.1:\n• Weather forecasts now come from MET Norway.\n• Fixed the home screen sometimes freezing with an animated theme.\n• Fixed the circles&#39; glass flashing blue when swiping home screens.\n• Backups with custom themes always restore, even older ones with a damaged picture.\n• Fixed a too-light blur behind the apps menu on animated themes.\n• The rating request waits a little longer.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ringside.launcher&hl=en&gl=us",
   "privacyPolicy": "https://shumsoftware.com/#/products/ringside/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.17.1",
+      "date": "2026-12-16",
+      "changes": "New in 2.17.1:\n• Weather forecasts now come from MET Norway.\n• Fixed the home screen sometimes freezing with an animated theme.\n• Fixed the circles&#39; glass flashing blue when swiping home screens.\n• Backups with custom themes always restore, even older ones with a damaged picture.\n• Fixed a too-light blur behind the apps menu on animated themes.\n• The rating request waits a little longer."
+    },
     {
       "version": "2.16.2",
       "date": "2026-12-12",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:37.052Z"
+  "fetchedAt": "2026-12-20T06:38:02.123Z"
 }

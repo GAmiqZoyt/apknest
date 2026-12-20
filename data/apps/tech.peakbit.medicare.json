@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
-  "version": "1.1.2",
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.1.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-11",
-  "recentChanges": "",
+  "updated": "2026-12-17",
+  "recentChanges": "Hibajavítások és teljesítménybeli fejlesztések.",
   "playUrl": "https://play.google.com/store/apps/details?id=tech.peakbit.medicare&hl=en&gl=us",
   "privacyPolicy": "https://online.medicare-group.hu/mobile-app/documents/html/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.4",
+      "date": "2026-12-17",
+      "changes": "Hibajavítások és teljesítménybeli fejlesztések."
+    },
     {
       "version": "1.1.2",
       "date": "2026-12-11",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:55:17.261Z"
+  "fetchedAt": "2026-12-20T06:39:08.811Z"
 }

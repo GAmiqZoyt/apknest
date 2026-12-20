@@ -2,7 +2,7 @@
   "appId": "exo.vpn.app",
   "slug": "exo-vpn-for-android",
   "title": "Exo VPN for Android",
-  "summary": "Free VPN for Android with one-tap connection and server location selection",
+  "summary": "VPN for Android with one-tap connection and server location selection",
   "description": "Exo VPN is a free VPN for compatible Android phones and tablets. Connect with one tap, choose from the available VPN server locations and disconnect whenever you need. The VPN tunnel is encrypted between your device and the VPN endpoint.\n\nDownload Exo VPN from its official Google Play listing. The Android app contains ads.\n\nChoosing a VPN for your Android device\nTry the available locations on your own network to find an option that works for your connection. Speed and availability depend on network conditions, the selected location and service availability. Results may differ between Wi-Fi and mobile data.\n\nApp features\n• Start and stop a connection from the main screen\n• View connecting, connected and disconnected states\n• Select a connection location from the available list\n• Change the interface language from the app menu\n• Access support and privacy information\n\nGetting started\n1. Install Exo VPN from Google Play and open the app.\n2. Select an available location if needed.\n3. Tap the connect button. On your first connection, Android may ask you to allow a VPN connection. Check the app name and accept the request.\n4. Check the connection status in Exo VPN. Use the app's connection control when you want to disconnect.\n\nHow the VPN works\nExo VPN uses Android's VpnService to create a VPN tunnel between your device and a VPN server. The tunnel connection is encrypted from your device to the VPN endpoint. This service supports the app's core VPN connection functionality.\n\nUsing your network\nAn active internet connection is required. Connection speed and availability depend on your internet connection, network conditions, the selected location and service availability.\n\nIf a connection cannot be established, check that your device has internet access. Review any other active VPN connection and then try Exo VPN again. Results may differ between Wi-Fi and mobile data. If the issue continues, send your device model, Android version and a description of the problem to support.\n\nDevice compatibility\nCheck installation availability on the Google Play page using the device you plan to use. App compatibility depends on the Android version and device specifications.\n\nPrivacy and support\nThis app contains ads. Read the Data safety section on Google Play and the Exo VPN privacy policy for information about data use and sharing.\nhttps://exovpn.net/privacy/\nSupport\ncontact@exovpn.net",
   "developer": "Exo VPN",
   "developerWebsite": "https://exovpn.net",
@@ -19,8 +19,8 @@
     "https://play-lh.googleusercontent.com/QQli7HgUHBNQcsS7SPT_t0n2UgQf0ZnpEdMWZz05hJ6vjQZMEl8NAfitQKc2W5_y0TSmyYwQfqtBmn0BJOMnOA"
   ],
   "video": "",
-  "score": 4.9,
-  "ratings": 128479,
+  "score": 4.8,
+  "ratings": 135526,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "6",
@@ -141,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:53:50.839Z"
+  "fetchedAt": "2026-12-20T06:27:50.839Z"
 }

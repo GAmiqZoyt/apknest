@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/5qVeY2nRfc0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.9,
-  "ratings": 611,
+  "ratings": 617,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "3.6.10",
+  "version": "4.0.20",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 13, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "- ¡Revancha! Al terminar una partida, voten para jugar otra en la misma mesa, hasta una serie de 3.\n- Desafía a un amigo a un 1 pa&#39; 1. \n- Frente a Frente: compara tu récord con cada amigo, como pareja y como rivales.\n- Mi Círculo y Pareja de la semana: mira cómo vas contra tus amigos y con quién mejor juegas.\n- Jugaste con ellos: agrega como amigo a quien acabas de conocer en la mesa.\n- Mejoras de diseño, velocidad y estabilidad, y corrección de errores.",
+  "updated": "2026-12-20",
+  "recentChanges": "-mejoras visuales",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mesa28native&hl=en&gl=us",
   "privacyPolicy": "https://www.lsndigitallabs.com/privacy",
   "versionHistory": [
+    {
+      "version": "4.0.20",
+      "date": "2026-12-20",
+      "changes": "-mejoras visuales"
+    },
     {
       "version": "3.6.10",
       "date": "2026-12-15",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:39:40.214Z"
+  "fetchedAt": "2026-12-20T06:32:37.604Z"
 }

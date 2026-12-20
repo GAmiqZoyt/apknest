@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 14536,
+  "ratings": 14546,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "26.2618.142",
+  "version": "26.2621.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,13 +38,21 @@
   "privacyPolicy": "http://www.telekom.mk/pravni-napomeni.nspx",
   "versionHistory": [
     {
+      "version": "26.2621.3",
+      "date": "2026-12-02",
+      "changes": "Application improvements and bug fixes.\nMagenta Moments Redesign"
+    },
+    {
       "version": "26.2618.142",
       "date": "2026-12-02",
       "changes": "Application improvements and bug fixes.\nMagenta Moments Redesign"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/telekom-mk/com.telekom.telekommk",
+    "checkedAt": "2026-12-20T06:29:58.391Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Telekom MK APK - Download Official Android App",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:37.972Z"
+  "fetchedAt": "2026-12-20T06:29:58.011Z"
 }

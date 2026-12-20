@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 5899,
+  "ratings": 5905,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.5.2",
@@ -41,8 +41,17 @@
       "changes": "Minor changes."
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.verisure.securitasdirect.owa",
+    "com.scotiabank.cca.mobile",
+    "com.factorialhr.factorialapp",
+    "com.deliveryhero.pedidosyapartner",
+    "com.libere"
+  ],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-20T06:29:12.600Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Billetera Móvil APK for Android - Manage Finances Easily",
@@ -143,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:22.219Z"
+  "fetchedAt": "2026-12-20T06:29:12.270Z"
 }

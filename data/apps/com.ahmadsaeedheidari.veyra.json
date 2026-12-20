@@ -1,0 +1,160 @@
+{
+  "appId": "com.ahmadsaeedheidari.veyra",
+  "slug": "veyra-screen-recorder",
+  "title": "Veyra: Screen Recorder",
+  "summary": "Screen recorder with audio, facecam, quick retakes, and a built-in video editor.",
+  "description": "Veyra is an HD screen recorder for Android with audio, optional facecam, and a built-in video editor. Record gameplay, make a step-by-step tutorial, or show a bug in action. If you miss a step or line, use Retake to restart the current unsaved recording. Edit the clip you keep before sharing.\n\nRecord gameplay and tutorials with audio\nChoose microphone audio, internal audio, both, or silent recording. Use the microphone to narrate a walkthrough or add facecam for reactions. Internal audio works on compatible devices and only with apps and games that allow capture. Set your recording resolution, frame rate, and countdown before you start.\n\nControl your screen capture\nStart recording in Veyra or from the optional floating controls. Pause and resume, or record a selected area of your screen. Take a screenshot with your on-screen drawings, then preview and crop it before saving.\n\nEdit screen recordings on your phone\nTrim, split, and combine clips. Add text, music, voice-over, or transitions. Preview your project and export a new copy while keeping the original. Find recordings, screenshots, and exports in the Library.\n\nRecord audio or go live\nUse the built-in microphone recorder for audio-only recordings. To live stream, connect to a custom RTMP or RTMPS destination using your server URL and stream key.\n\nScreen recording and editing work without an account. Veyra requires Android 10 or later. Available recording quality depends on your device.",
+  "developer": "SnapSugarAI",
+  "developerWebsite": "",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/8SPwi7XI43Lmug9_ETYkYiQcmjWOVi8ujNTb45fBdIwhwfxPSrE-kii4wAUpPrVonJMF92Ewp4EVUb-YoNdaYw",
+  "headerImage": "https://play-lh.googleusercontent.com/k9ARSqx39Yz75dI44LM2R2vSH6jioX5B0oUSbVUo8piXexaNYB2rKUDg9z_chSFOcnmLurBvIwNwKyODayLuXQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/hPu8ytujLJk176bWuSMESr0YSvMidzg8oHAHwvfJhX5-5A_mjrVgR1v0bh9IQYqAE4QGHVf3YCJtaDFUtqmpEqQ",
+    "https://play-lh.googleusercontent.com/qieEiVXNA7zXdaaOTrp0LK54GQsmOeQC_r57Za-LiScKiBPUiO_UNZ3tighjFXFJEi86wl6geJOrAGFJkstEMw",
+    "https://play-lh.googleusercontent.com/p76hDMuRkRwN6XT7psvhGAG8DEpitlGIC8qYTOklqhMzQTZmDRk2M5AlOoiUvGZ6PlcXZ6-e67-jdXEmNqIceA",
+    "https://play-lh.googleusercontent.com/IGSHlsMVtUIV8YLWOjN5hwVbMm3tpAfYP8YpHqSdrrZwcQy_26bBRmUeBJE9bg9KRzBCtfwnNUXmtyB3KXvkbrI",
+    "https://play-lh.googleusercontent.com/ebLZeXm4GvB5MTZyIbIJBpNLf2yLBtq8UA0nS2RsimS-Qqv9g1no8WPLwv8Vct65G5bHT2p7bebsDQRxXBTy",
+    "https://play-lh.googleusercontent.com/XCDY5x6Q4aTvOjskdilwjZYKW_cWbs3EHGmoivjuISG6jFnFTR6R91O_K-UKgw4dam_l2ICkbr_pxIX9sgAEq1M",
+    "https://play-lh.googleusercontent.com/v07zv2GHH_NOrbVWujgbr78xCAApEi2EZrkufZy49AVdgEP92sBo27xTLCTRccFwF6hzo4tone5rtB2wMwzZcQ",
+    "https://play-lh.googleusercontent.com/KkcZ-ly3AroUhQhD-oMMytp-OKwy0sOp-lPZJZExNnK6BWZQbrglC8UXQ6-ToXx2jTTiU1Bb7yj0--RBX6xf"
+  ],
+  "video": "https://www.youtube.com/embed/DBkquBmLgLU?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": null,
+  "ratings": 0,
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.1.4",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 13, 2026",
+  "updated": "2026-12-02",
+  "recentChanges": "• Record without overlay permission. The floating button is optional.\n• Recover interrupted recordings when recovery data survives, even if the temporary video is missing.\n• The timer starts after the first video frame is written. See a hint if audio is on and no signal is detected.\n• Recording better follows your FPS limit. Playback shows saved resolution and average FPS.\n• Veyra warns when storage runs low and stops to save the recording if space gets too low.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.ahmadsaeedheidari.veyra&hl=en&gl=us",
+  "privacyPolicy": "https://veyra-privacy-policy.vercel.app",
+  "versionHistory": [
+    {
+      "version": "1.1.4",
+      "date": "2026-12-02",
+      "changes": "• Record without overlay permission. The floating button is optional.\n• Recover interrupted recordings when recovery data survives, even if the temporary video is missing.\n• The timer starts after the first video frame is written. See a hint if audio is on and no signal is detected.\n• Recording better follows your FPS limit. Playback shows saved resolution and average FPS.\n• Veyra warns when storage runs low and stops to save the recording if space gets too low."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Veyra: Screen Recorder APK - Safe Free Download",
+    "metaDescription": "Download Veyra: Screen Recorder APK for free. Capture videos with audio, facecam, and edit clips easily on Android 10 and newer devices.",
+    "intro": [
+      "Welcome to ApkNest, where you can safely download original and free Android applications. Veyra: Screen Recorder by SnapSugarAI is a handy video tool designed for anyone wanting to capture their mobile screen with audio and optional facecam. Whether you are recording mobile games, creating helpful guides, or demonstrating software bugs, this application provides a straightforward way to record and manage your mobile display.",
+      "What makes Veyra stand out is its combination of recording tools and a built-in video editor all in one place. You can choose to use the app without an account, control recordings with an optional floating button, and even recover interrupted captures if recovery data remains. With helpful warnings for low storage space and smooth frame rate handling, it is built to make mobile recording simple and reliable."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Audio Options",
+        "text": "Choose to record in silence, capture microphone audio for voiceovers, use internal audio on compatible devices, or record both at the same time."
+      },
+      {
+        "title": "Built-in Video Editor",
+        "text": "Trim, split, and combine your clips directly on your phone. You can also add music, text, transitions, and voice-overs before exporting a new copy."
+      },
+      {
+        "title": "Facecam Support",
+        "text": "Add a facecam overlay to your screen capture to show your personal reactions while recording gameplay or tutorials."
+      },
+      {
+        "title": "Quick Retake Function",
+        "text": "If you make a mistake or miss a line during recording, use the retake feature to quickly restart the current unsaved session."
+      },
+      {
+        "title": "Screenshot Tools",
+        "text": "Capture screenshots with on-screen drawings, then easily preview and crop them before saving the image to your library."
+      },
+      {
+        "title": "Live Streaming Ready",
+        "text": "Connect to a custom RTMP or RTMPS destination using a server URL and stream key to broadcast your content live."
+      },
+      {
+        "title": "Storage and Recovery Protection",
+        "text": "The app warns you when storage space gets too low and automatically stops to save your recording. It can also recover interrupted sessions if temporary files are missing."
+      }
+    ],
+    "benefits": [
+      "No user account is required to start recording and editing.",
+      "Completely free to use with no hidden in-app purchases.",
+      "Keep your original footage safe while exporting edited copies.",
+      "Control recordings easily without needing the floating button overlay.",
+      "Monitor your saved resolution and average frame rate after recording."
+    ],
+    "useCases": [
+      {
+        "title": "Recording Mobile Gameplay",
+        "text": "Capture your favorite gaming moments along with internal game audio and your own commentary using the microphone or facecam."
+      },
+      {
+        "title": "Creating Step-by-Step Tutorials",
+        "text": "Demonstrate how to use apps or solve mobile issues by recording your screen and editing the video before sharing it with others."
+      },
+      {
+        "title": "Reporting Technical Bugs",
+        "text": "Show software glitches in action by recording the exact steps that caused the problem on your phone screen."
+      },
+      {
+        "title": "Live Streaming Events",
+        "text": "Connect directly to a custom streaming destination using your server URL and stream key to broadcast live."
+      }
+    ],
+    "pros": [
+      "No ads and no in-app purchases",
+      "Built-in video editing tools are included",
+      "Supports audio recording from microphone or internal sources",
+      "Includes a helpful recovery feature for interrupted recordings",
+      "Optional floating control button for easy recording access"
+    ],
+    "cons": [
+      "Requires Android 10 or later",
+      "Internal audio recording only works on compatible devices and supported apps",
+      "Available recording quality depends on your specific phone hardware"
+    ],
+    "whatsNew": "The latest version allows recording without overlay permission, improves FPS limits, adds recovery options for interrupted sessions, and includes low storage warnings to protect your files.",
+    "faqs": [
+      {
+        "q": "Is Veyra: Screen Recorder free to download?",
+        "a": "Yes, this app is completely free to download from ApkNest without any cost or in-app purchases."
+      },
+      {
+        "q": "Is the APK file safe to install?",
+        "a": "Yes, ApkNest provides original, unmodified, and safe application files for direct installation."
+      },
+      {
+        "q": "Do I need to create an account to use it?",
+        "a": "No, both screen recording and editing functions work completely without requiring an account."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Veyra requires Android 10 or a newer version to run properly on your mobile device."
+      },
+      {
+        "q": "Can I record internal audio on any device?",
+        "a": "Internal audio recording is only available on compatible devices and works strictly with apps and games that permit audio capture."
+      },
+      {
+        "q": "Does it include advertisements?",
+        "a": "No, the application does not contain any advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.4",
+    "writtenAt": "2026-12-20T07:02:45.831Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-20",
+  "fetchedAt": "2026-12-20T06:36:25.324Z"
+}

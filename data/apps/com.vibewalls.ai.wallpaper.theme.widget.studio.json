@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 5089,
+  "ratings": 5231,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.1.08",
+  "version": "1.1.10",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 24, 2025",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "recentChanges": "fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vibewalls.ai.wallpaper.theme.widget.studio&hl=en&gl=us",
   "privacyPolicy": "https://api-wallpaper.imstool.com/client/h5/privacy?api_key=20002000&is_new=true&client-lang=en",
   "versionHistory": [
+    {
+      "version": "1.1.10",
+      "date": "2026-12-15",
+      "changes": "fix bugs"
+    },
     {
       "version": "1.1.08",
       "date": "2026-12-08",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:05.651Z"
+  "fetchedAt": "2026-12-20T06:39:57.702Z"
 }

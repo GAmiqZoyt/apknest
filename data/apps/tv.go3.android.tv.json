@@ -28,7 +28,7 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.39-(596)-ee",
+  "version": "1.39.1-(603)-ee",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=tv.go3.android.tv&hl=en&gl=us",
   "privacyPolicy": "https://go3.tv/page/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.39.1-(603)-ee",
+      "date": "2026-12-08",
+      "changes": "This update includes:\n- Bug fixes and other improvements"
+    },
     {
       "version": "1.39-(596)-ee",
       "date": "2026-12-08",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:50:39.444Z"
+  "fetchedAt": "2026-12-20T06:38:50.733Z"
 }

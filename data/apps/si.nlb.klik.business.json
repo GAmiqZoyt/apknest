@@ -25,7 +25,7 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=si.nlb.klik.business&hl=en&gl=us",
   "privacyPolicy": "https://www.nlb.si/osebno/pravna-obvestila/varstvo-osebnih-podatkov",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-15",
+      "changes": "The new version of Klik Business supports banking service orders and push notifications. This update also includes minor improvements and bug fixes."
+    },
     {
       "version": "1.1.0",
       "date": "2026-11-16",
@@ -49,7 +54,10 @@
     "co.infinum.nlb.pro",
     "co.infinum.nlb"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-20T06:34:14.069Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "NLB Klik Business APK for Android - Official Finance App",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:41:34.276Z"
+  "fetchedAt": "2026-12-20T06:34:13.625Z"
 }

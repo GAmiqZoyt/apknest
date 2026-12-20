@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
+  "installs": "50,000+",
+  "minInstalls": 50000,
   "version": "1.0.1",
   "androidVersion": "11",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-20T06:35:07.971Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download nap nap APK - Official Lifestyle App",
@@ -146,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:42:07.248Z"
+  "fetchedAt": "2026-12-20T06:35:07.747Z"
 }

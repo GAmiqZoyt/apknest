@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.9",
+  "version": "2.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 24, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "- New head office from garage level 4, walk inside\n- 6 chassis on display in the pool yard\n- Auto service up to 80%, rain Auto/On/Off\n- Fixes for LED/strobe lights and branch pool camera\n- Buy a chassis, then order seats and body from the coachbuilder\n- Realistic front doors, passengers board and alight\n- Rival bus companies on every route\n- All routes open, optional realistic mode\n- Slower 1x game speed",
+  "updated": "2026-12-19",
+  "recentChanges": "- New: build your own branch pools (roads, parking, workshop, platform)\n- Branch capacity follows the bus parking you build\n- Accidents and fires on the road, insurance and fleet safety\n- Facilities per bus: snacks, USB, meals, toilet at the coachbuilder\n- Dashboard: calendar, events and passenger reviews\n- Telolet horn up to 1 minute\n- French language\n- Many bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.idbsstudio.busmanager&hl=en&gl=us",
   "privacyPolicy": "https://idbsstudio.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.2",
+      "date": "2026-12-19",
+      "changes": "- New: build your own branch pools (roads, parking, workshop, platform)\n- Branch capacity follows the bus parking you build\n- Accidents and fires on the road, insurance and fleet safety\n- Facilities per bus: snacks, USB, meals, toilet at the coachbuilder\n- Dashboard: calendar, events and passenger reviews\n- Telolet horn up to 1 minute\n- French language\n- Many bug fixes"
+    },
     {
       "version": "1.9",
       "date": "2026-12-12",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:47:16.283Z"
+  "fetchedAt": "2026-12-20T06:38:43.354Z"
 }

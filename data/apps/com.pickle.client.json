@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/z6X26YARCwtIFm1kdn2Tv4HW1l3KYHRrls_oDUfmE20hrQZNgjX0rmWQ69fTdrBU5JhsbZCUizKIEkaNYXjJcg"
   ],
   "video": "",
-  "score": 4.9,
-  "ratings": 152296,
+  "score": 4.8,
+  "ratings": 192112,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1.27",
+  "version": "1.1.29",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 19, 2026",
-  "updated": "2026-12-14",
+  "updated": "2026-12-20",
   "recentChanges": "Bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pickle.client&hl=en&gl=us",
   "privacyPolicy": "https://pickle.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.29",
+      "date": "2026-12-20",
+      "changes": "Bug fixes and improvements."
+    },
     {
       "version": "1.1.27",
       "date": "2026-12-14",
@@ -49,7 +54,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pickle-your-personal-ai-agent/com.pickle.client",
+    "checkedAt": "2026-12-20T06:34:52.893Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Pickle: Your personal AI agent APK",
@@ -150,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:41:55.532Z"
+  "fetchedAt": "2026-12-20T06:34:52.580Z"
 }

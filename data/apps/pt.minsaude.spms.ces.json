@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 15910,
+  "ratings": 15924,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "6.13.0",
+  "version": "6.14.0",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 19, 2017",
-  "updated": "2026-11-13",
-  "recentChanges": "A aplicação SNS 24 foi totalmente renovada para oferecer uma experiência mais simples, rápida e acessível. \nNesta versão, destaca-se:\n\n• Disponibilização das Notificações\n• Disponibilização das Sessões Ativas\n• Disponibilização dos Contactos de Emergência \n• Disponibilização do estado da inscrição do usuário \n• Disponibilização de conteúdos informativos\n• Disponibilização do modo escuro\n• Disponibilização e Gestão Integrada de Utilizadores Associados",
+  "updated": "2026-12-17",
+  "recentChanges": "A aplicação SNS 24 foi totalmente renovada para oferecer uma experiência mais simples, rápida e acessível. \nNesta versão, destaca-se:\n\n• Disponibilização das autorizações para Dados e Investigação\n• Melhorias na Triagem Digital \n• Disponibilização das Notificações\n• Disponibilização das Sessões Ativas\n• Disponibilização dos Contactos de Emergência \n• Disponibilização do estado da inscrição do utente \n• Disponibilização e Gestão Integrada de Utilizadores Associados",
   "playUrl": "https://play.google.com/store/apps/details?id=pt.minsaude.spms.ces&hl=en&gl=us",
   "privacyPolicy": "https://www.sns24.gov.pt/pt/politica-privacidade-da-app-sns-24/",
   "versionHistory": [
+    {
+      "version": "6.14.0",
+      "date": "2026-12-17",
+      "changes": "A aplicação SNS 24 foi totalmente renovada para oferecer uma experiência mais simples, rápida e acessível. \nNesta versão, destaca-se:\n\n• Disponibilização das autorizações para Dados e Investigação\n• Melhorias na Triagem Digital \n• Disponibilização das Notificações\n• Disponibilização das Sessões Ativas\n• Disponibilização dos Contactos de Emergência \n• Disponibilização do estado da inscrição do utente \n• Disponibilização e Gestão Integrada de Utilizadores Associados"
+    },
     {
       "version": "6.13.0",
       "date": "2026-11-13",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-16T12:39:19.820Z"
+  "fetchedAt": "2026-12-20T06:32:17.169Z"
 }

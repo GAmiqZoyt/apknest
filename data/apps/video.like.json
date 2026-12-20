@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 11379486,
+  "ratings": 11379764,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "5.68.1",
+  "version": "5.69.0",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 26, 2017",
-  "updated": "2026-12-02",
+  "updated": "2026-12-17",
   "recentChanges": "Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=video.like&hl=en&gl=us",
   "privacyPolicy": "https://mobile.like.video/live/page-about/policy.html",
   "versionHistory": [
+    {
+      "version": "5.69.0",
+      "date": "2026-12-17",
+      "changes": "Bug fixes and performance improvements"
+    },
     {
       "version": "5.68.1",
       "date": "2026-12-02",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:56:58.483Z"
+  "fetchedAt": "2026-12-20T06:39:33.209Z"
 }

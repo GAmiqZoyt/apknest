@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 24, 2026",
-  "updated": "2026-11-16",
-  "recentChanges": "Endurbætur á tilkynningum og villuleiðréttingar.",
+  "updated": "2026-12-15",
+  "recentChanges": "Lagfæringar og endurbætur á greiðslum.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.upsell.smarikid&hl=en&gl=us",
   "privacyPolicy": "https://smarikid.is/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-15",
+      "changes": "Lagfæringar og endurbætur á greiðslum."
+    },
     {
       "version": "1.1.0",
       "date": "2026-11-16",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:55:27.001Z"
+  "fetchedAt": "2026-12-20T06:39:11.221Z"
 }

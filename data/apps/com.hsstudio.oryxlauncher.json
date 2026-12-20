@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/acw6_y2QsYHAjiZ79T0xatZCWrrVpT-O4PnUj71r0ekyX5loQ2mcSYbOKjRY2lrjoKpIkYRZW_HSqgvzAJlB"
   ],
   "video": "https://www.youtube.com/embed/Dx8ELbk_t1I?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.6,
-  "ratings": 63,
+  "score": 4.1,
+  "ratings": 69,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.2.11",
+  "version": "1.2.14",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "What&#39;s new in 1.2.11\n• All apps, your way: choose Rows, a Background colour and See-through, up to Clear for just your wallpaper. All free, and nothing changes until you pick.\n• Uninstall apps right from Oryx: hold an app and tap Uninstall.\n• Tap the glowing HS Studio mark in Settings to see our other apps.",
+  "updated": "2026-12-18",
+  "recentChanges": "• All apps opens and closes more smoothly on lower-powered phones, and opening an app&#39;s shortcut no longer makes Oryx freeze when the phone is slow to respond.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hsstudio.oryxlauncher&hl=en&gl=us",
   "privacyPolicy": "https://hitensoni.com/oryx/privacy/",
   "versionHistory": [
+    {
+      "version": "1.2.14",
+      "date": "2026-12-18",
+      "changes": "• All apps opens and closes more smoothly on lower-powered phones, and opening an app&#39;s shortcut no longer makes Oryx freeze when the phone is slow to respond."
+    },
     {
       "version": "1.2.11",
       "date": "2026-12-14",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:38.510Z"
+  "fetchedAt": "2026-12-20T06:38:00.666Z"
 }

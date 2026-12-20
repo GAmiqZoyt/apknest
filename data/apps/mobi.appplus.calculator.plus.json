@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 22001,
+  "ratings": 22002,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "3.0.1-3",
@@ -41,7 +41,20 @@
       "changes": "Version 3.0.1-3:\n- FlexCalc is now available on iOS.\n- Improved touch accuracy.\n- Drag values to replace, insert, or reuse them.\n- Move the cursor inside numbers for more precise edits.\n- Added calculation history, with an option to turn it on or off in Settings.\n- Added shortcuts for faster input and editing."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.james.SmartCalculator",
+    "app.lifetech.calculator",
+    "apps.r.calculator",
+    "com.math.photo.scanner.equation.formula.calculator",
+    "calculator.currencyconverter.tipcalculator.unitconverter",
+    "cz.hipercalc",
+    "com.cozi.androidfree",
+    "com.google.android.calculator",
+    "com.miui.calculator",
+    "com.sec.android.app.popupcalculator",
+    "calc.gallery.lock",
+    "me.twentyfour.www"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -141,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:58:34.701Z"
+  "fetchedAt": "2026-12-20T06:37:04.197Z"
 }

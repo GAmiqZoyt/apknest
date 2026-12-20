@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/DxV63Qr2zio?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 17755,
+  "ratings": 17799,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "34.6",
+  "version": "34.7",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.InternityLabs.Launcher.WinX&hl=en&gl=us",
   "privacyPolicy": "https://www.internitylabs.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "34.7",
+      "date": "2026-12-14",
+      "changes": "This update improves widget compatibility and fixes taskbar positioning."
+    },
     {
       "version": "34.6",
       "date": "2026-12-06",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:40.858Z"
+  "fetchedAt": "2026-12-20T06:38:04.337Z"
 }

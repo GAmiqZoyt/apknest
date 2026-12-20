@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 36635,
+  "ratings": 36662,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "6.56",
+  "version": "6.57",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 20, 2012",
-  "updated": "2026-12-07",
-  "recentChanges": "- Guardians can now link their debit cards to their minor&#39;s accounts instantly.\n- Introducing the new Transfer to Wallet feature for Speed Transfer Egypt\n- We&#39;ve simplified the address fields on the Personal Details Update screen for a smoother experience.\n- Bugs Fixes &amp; Security Improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "1. You can now view your unsettled prepaid card transactions directly in mBanking app.\n2. Minor Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ducont.muscatbank&hl=en&gl=us",
   "privacyPolicy": "https://www.bankmuscat.om/en/pages/privacy.aspx",
   "versionHistory": [
+    {
+      "version": "6.57",
+      "date": "2026-12-15",
+      "changes": "1. You can now view your unsettled prepaid card transactions directly in mBanking app.\n2. Minor Bug fixes and performance improvements."
+    },
     {
       "version": "6.56",
       "date": "2026-12-07",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-20T06:30:46.068Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Bank Muscat Mobile Banking APK for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:39:01.712Z"
+  "fetchedAt": "2026-12-20T06:30:45.781Z"
 }

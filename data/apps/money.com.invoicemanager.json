@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/oRdcFqDq6x4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 61389,
+  "ratings": 61411,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.130.0",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 30, 2021",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "recentChanges": "發票沒開獎，換發票載具開給你！\n免費抽總價值近30萬元好禮，快更新領取抽獎券！",
   "playUrl": "https://play.google.com/store/apps/details?id=money.com.invoicemanager&hl=en&gl=us",
   "privacyPolicy": "https://www.money.com.tw/policy",
@@ -55,7 +55,16 @@
       "changes": "1125 發票開獎，不論有沒有中發票\n發票載具都保證讓你 100% 中獎\n快下載更新，體驗看看吧！"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.money.marmotinvoice",
+    "com.money.shinli",
+    "com.money.moneykeeper",
+    "fintech.com.invoice",
+    "money.com.invoicemanager",
+    "money.com.e_magazine",
+    "money.com.cwinvoice",
+    "com.lib.cwmoney"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-12T15:48:32.290Z"
@@ -159,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:33:44.916Z"
+  "fetchedAt": "2026-12-20T06:38:16.214Z"
 }

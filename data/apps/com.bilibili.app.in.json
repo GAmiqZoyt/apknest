@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 113433,
+  "ratings": 113662,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.10.0",
+  "version": "6.11.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.bilibili.app.in&hl=en&gl=us",
   "privacyPolicy": "https://www.bilibili.com/blackboard/protocal/international_privacy.html",
   "versionHistory": [
+    {
+      "version": "6.11.0",
+      "date": "2026-12-15",
+      "changes": "We made some improvements and squashed a few bugs."
+    },
     {
       "version": "6.10.0",
       "date": "2026-12-01",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:33:40.294Z"
+  "fetchedAt": "2026-12-20T06:28:15.721Z"
 }

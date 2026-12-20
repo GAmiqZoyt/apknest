@@ -2,8 +2,8 @@
   "appId": "com.boss0102.app",
   "slug": "boss0102-football-manager",
   "title": "Boss0102: Football Manager",
-  "summary": "Football management in the spirit of 2001/02. Free, no ads, plays offline.",
-  "description": "Boss 01/02 is a football management game in the spirit of the great management classics of the early 2000s. You are the manager: pick a club, build your squad, set your tactics and take it through the season, one match day at a time.\n\nBUILT FOR DEPTH\n• A detailed match engine with live commentary: every pass, tackle and shot is simulated.\n• Match View: watch your matches on a 2D pitch, as highlights or in full, with a replay at full time.\n• Transfers, loans, contracts and wages, negotiated with clubs and players who have minds of their own.\n• Leagues, cups and continental competitions in their real formats, with promotion, relegation and play-offs.\n• Young players coming through, ageing stars, injuries, suspensions, board expectations and job offers.\n• Nine seasons to start from: 1965/66, 1977/78, 1984/85, 1993/94, 2001/02, 2002/03, 2010/11, 2025/26 and 2026/27.\n\nYOUR GAME, YOUR RULES\n• Game Rules let you play it the original way or switch on modern extras.\n• A Database Editor and an In-Game Editor to make the game your own.\n• Several managers can share one device and take turns (hot seat).\n• Play in English, French, German, Italian, Spanish, Portuguese, Dutch, Danish, Norwegian, Swedish, Chinese or Turkish.\n\nPLAYS OFFLINE\nEverything runs on your phone or tablet. No account needed, no ads, no in-app purchases. Your saved games stay on your device. If you want, Cloud Saves keeps one game for you to carry on with on another device.\n\nWORLD RANKING\nYour career earns manager points season after season. Reach the 100 best careers of all players and you can enter the World Ranking, shown in the game's Hall of Fame, under any name you choose.\n\nBoss 01/02 is updated often. Feedback is welcome at dev@boss93.com.\n\nBoss 01/02 is an independent project.",
+  "summary": "Football management in the spirit of 2001/02. Plays offline.",
+  "description": "Boss 01/02 is a football management game in the spirit of the great management classics of the early 2000s. You are the manager: pick a club, build your squad, set your tactics and take it through the season, one match day at a time.\n\nBUILT FOR DEPTH\n• A detailed match engine with live commentary: every pass, tackle and shot is simulated.\n• Match View: watch your matches on a 2D pitch, as highlights or in full, with a replay at full time.\n• Transfers, loans, contracts and wages, negotiated with clubs and players who have minds of their own.\n• Leagues, cups and continental competitions in their real formats, with promotion, relegation and play-offs.\n• Young players coming through, ageing stars, injuries, suspensions, board expectations and job offers.\n• Nine seasons to start from: 1965/66, 1977/78, 1984/85, 1993/94, 2001/02, 2002/03, 2010/11, 2025/26 and 2026/27.\n\nYOUR GAME, YOUR RULES\n• Game Rules let you play it the original way or switch on modern extras.\n• A Database Editor and an In-Game Editor to make the game your own.\n• Several managers can share one device and take turns (hot seat).\n• Play in English, French, German, Italian, Spanish, Portuguese, Dutch, Danish, Norwegian, Swedish, Polish, Croatian, Greek, Turkish, Chinese (Simplified and Traditional) or Thai.\n\nPLAYS OFFLINE\nEverything runs on your phone or tablet. No account needed, no ads, no in-app purchases. Your saved games stay on your device. If you want, Cloud Saves keeps one game for you to carry on with on another device.\n\nWORLD RANKING\nYour career earns manager points season after season. Reach the 100 best careers of all players and you can enter the World Ranking, shown in the game's Hall of Fame, under any name you choose.\n\nBoss 01/02 is updated often. Feedback is welcome at dev@boss93.com.\n\nBoss 01/02 is an independent project.",
   "developer": "Boss Football Games",
   "developerWebsite": "https://boss0102.com",
   "genre": "Sports",
@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYKpYW9Ne7dbnDqbdeyrxg6FsvwIJN4yk_EmrpMv-HwMyyYubmvaEriRihNYwYZxzzy-tcPq6CcfHSn7PkR54m7E2qGDvk"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
+  "score": 4.8,
+  "ratings": 955,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "0.1.18",
+  "version": "0.1.19",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 25, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "Boss 01/02 0.1.18:\n- Trophy Cabinet: everything you win, in every career on your device\n- Stadium view: your ground, its works, and new stadiums to ask the board for\n- Auto Continue presses Continue Game for you\n- Smoother 2D match, and a Return To Match button\n- Easier Squad Numbers, Penalty Takers and Captains on phones\n- Five substitutes from 2022/23\n- Select Start Season with two or more leagues\n- Squads start a new game rested\n- Many fixes to titles, play-offs and transfers",
+  "updated": "2026-12-18",
+  "recentChanges": "Boss 01/02 0.1.19:\n- Now in Polish, Thai, Croatian, Greek and Traditional Chinese\n- Achievements: 40 medals to earn in the Trophy Cabinet\n- Teach any player a new position from Training\n- My Team: save your own line-ups\n- Text Size for phones, and match sounds in Game Settings\n- Retirements as in real football, and ask a player for one more season\n- Fixed the 2D pitch freezing and the Squad boxes not answering on some Android devices\n- Many fixes to history, names and labels",
   "playUrl": "https://play.google.com/store/apps/details?id=com.boss0102.app&hl=en&gl=us",
   "privacyPolicy": "https://boss0102.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "0.1.19",
+      "date": "2026-12-18",
+      "changes": "Boss 01/02 0.1.19:\n- Now in Polish, Thai, Croatian, Greek and Traditional Chinese\n- Achievements: 40 medals to earn in the Trophy Cabinet\n- Teach any player a new position from Training\n- My Team: save your own line-ups\n- Text Size for phones, and match sounds in Game Settings\n- Retirements as in real football, and ask a player for one more season\n- Fixed the 2D pitch freezing and the Squad boxes not answering on some Android devices\n- Many fixes to history, names and labels"
+    },
     {
       "version": "0.1.18",
       "date": "2026-12-16",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:57:20.321Z"
+  "fetchedAt": "2026-12-20T06:32:25.997Z"
 }

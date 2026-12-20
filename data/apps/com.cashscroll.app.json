@@ -1,0 +1,149 @@
+{
+  "appId": "com.cashscroll.app",
+  "slug": "com-cashscroll-app",
+  "title": "캐시스크롤",
+  "summary": "Earn points by watching your regular short-form content, and receive even bigger rewards if you meet your viewing goals! A new short-form habit with Cashscroll.",
+  "description": "Earn by watching short-form content, and earn more by exercising self-control!\n\nJoin CashScroll for daily short-form viewing as a habit.\n\nCashScroll is an app that connects your daily short-form viewing to rewards and helps you build healthy viewing habits.\n\n■ Watch short-form content as usual and collect boxes\n\nIf you watch videos as usual on supported short-form apps, you can earn reward boxes based on your viewing activity. Collect boxes in your daily life without any complicated missions.\n\n■ Open collected boxes and receive points\n\nBoxes acquired today can be opened starting the next day. Open the boxes and accumulate points according to the reward conditions.\n\n■ Stick to your viewing goals and get Golden Boxes\n\nSet your own goals for how much short-form content you will watch each day. If you stick to your set goals, you can receive bigger rewards through Golden Boxes. Experience the joy of sticking to your self-set goals rather than just watching a lot blindly.\n\n■ See your short-form viewing habits at a glance\n\nYou can check how many short-form videos you watched today and how much time you spent on them. Build your own viewing habits by reviewing your viewing history and goal achievement status.\n\n■ Recommended for:\n\n- Those who frequently watch short-form content\n\n- Those who want to collect small rewards in their daily lives\n\n- Those curious about how much short-form content they watch\n\n- Those who want to improve their habit of watching short-form content unconsciously\n\n- Those who want to consistently achieve self-set goals\n\nAdding the joy of collecting to the joy of watching.\n\nStart a new short-form habit with Cashscroll.\n\n[Accessibility Service Guide]\n\nCashscroll uses the Android Accessibility API to detect whether short-form content is watched, as well as the viewing time and frequency. This feature operates only after the user has explicitly consented and configured permissions, and it does not transmit video content or screen images to the server. Users can stop the automatic detection feature or disable accessibility permissions at any time.\n\n[Service Inquiries]\n\nEmail: support@cashscroll.app\n\nWebsite: https://cashscroll.app",
+  "developer": "캐시스크롤",
+  "developerWebsite": "https://cashscroll.app",
+  "genre": "Lifestyle",
+  "genreId": "LIFESTYLE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbq6SzCZWbvAUp6TXc1M0Cj1mdHJFsRC72iJ3sZCfvwgdXACvgm9xS0vU-_japM_sZvWexmIQMVnrKcadNvLJm3VB0n8A",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZF_nFQhefGr46MOXI2QRGLhlrDUu2PgveYhmhs0odg9A06z3wdRqaO_Is1vCm80T79wcYmY0EYcP4JMPh2IKaE_gVwhVA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYjXV2TAZ6FGKaD2RV4iQ6lLs4eRlhTVSKDXP-cX9quDK9VQtSIys63TqNRqUnmVD1iRc_200HJola7FbPj6iu_vTvKZw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYKMJpLhjko_WKdocwl6Uy7RZ6JME08BP1ieRQnunUU76a8BwrE4iq11my-DS60G5hvf0q3s3OpCmhO58lUfRQwqN0iF9uB",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphap8ax8IqQZ7aD6G4Bec2tGOKzZVV2pEY19KUbtXyMswxfmqz_2uFX2tiIH2l63N2QH4_OqJqMd9EDWYVs3J1H7wGgtm0g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbXhpw-V6V0tgp4pYJq8eiyK216QZsh_jVORgd0Sh3TC-t12N2WVT3pFrU6FUEO778FZzqEXVdilHMWSCfz1gA7f93XqAo",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYjXV2TAZ6FGKaD2RV4iQ6lLs4eRlhTVSKDXP-cX9quDK9VQtSIys63TqNRqUnmVD1iRc_200HJola7FbPj6iu_vTvKZw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYKMJpLhjko_WKdocwl6Uy7RZ6JME08BP1ieRQnunUU76a8BwrE4iq11my-DS60G5hvf0q3s3OpCmhO58lUfRQwqN0iF9uB",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphap8ax8IqQZ7aD6G4Bec2tGOKzZVV2pEY19KUbtXyMswxfmqz_2uFX2tiIH2l63N2QH4_OqJqMd9EDWYVs3J1H7wGgtm0g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbXhpw-V6V0tgp4pYJq8eiyK216QZsh_jVORgd0Sh3TC-t12N2WVT3pFrU6FUEO778FZzqEXVdilHMWSCfz1gA7f93XqAo"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.0",
+  "androidVersion": "8.0",
+  "contentRating": "Mature 17+",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-12-18",
+  "recentChanges": "• 카카오 로그인 후 가입 상태를 확인하는 과정을 개선했어요.\n• 홈에서 시청 감지와 상자 자동 획득 상태를 따로 확인할 수 있어요.\n• 상자 개봉 결과를 받지 못했을 때 앱이 자동으로 다시 확인하는 기능을 추가했어요.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.cashscroll.app&hl=en&gl=us",
+  "privacyPolicy": "https://cashscroll.app/legal/app-privacy.html",
+  "versionHistory": [
+    {
+      "version": "1.0",
+      "date": "2026-12-18",
+      "changes": "• 카카오 로그인 후 가입 상태를 확인하는 과정을 개선했어요.\n• 홈에서 시청 감지와 상자 자동 획득 상태를 따로 확인할 수 있어요.\n• 상자 개봉 결과를 받지 못했을 때 앱이 자동으로 다시 확인하는 기능을 추가했어요."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/%EC%BA%90%EC%8B%9C%EC%8A%A4%ED%81%AC%EB%A1%A4/com.cashscroll.app",
+    "checkedAt": "2026-12-20T06:35:18.601Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "캐시스크롤 APK - Free Lifestyle App for Android",
+    "metaDescription": "Download the official 캐시스크롤 APK for Android. Earn points and rewards while watching short-form content and building better viewing habits.",
+    "intro": [
+      "캐시스크롤 is a lifestyle application created for Android users who frequently watch short-form videos. If you want to turn your daily viewing habits into a rewarding experience while keeping your screen time in check, this app helps you track and benefit from your viewing activity.",
+      "The app stands out by connecting your everyday entertainment with a reward system. Instead of watching mindlessly, you can collect boxes based on your watch time, set personal viewing goals, and unlock larger rewards when you successfully stick to your limits."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Earn Reward Boxes",
+        "text": "Collect reward boxes naturally simply by watching short-form videos on supported apps without completing complex tasks."
+      },
+      {
+        "title": "Open Boxes for Points",
+        "text": "Accumulate points by opening the boxes you collected the previous day according to the standard reward conditions."
+      },
+      {
+        "title": "Golden Boxes for Goals",
+        "text": "Set daily viewing goals for yourself and receive much larger rewards through Golden Boxes when you meet those targets."
+      },
+      {
+        "title": "Habit Tracking",
+        "text": "View your daily video count and total time spent watching at a glance to better understand your media habits."
+      },
+      {
+        "title": "Accessibility Support",
+        "text": "The app uses the Android Accessibility API with your explicit consent to accurately detect your viewing time and frequency."
+      }
+    ],
+    "benefits": [
+      "Turn your daily short-form video consumption into tangible points.",
+      "Build healthier viewing habits by setting and achieving personal limits.",
+      "Enjoy simple reward collection without complicated rules or missions.",
+      "Review your daily viewing history and time spent easily."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Entertainment",
+        "text": "Earn small rewards effortlessly while enjoying your usual short-form content during downtime."
+      },
+      {
+        "title": "Habit Improvement",
+        "text": "Keep your screen time in check by setting strict daily viewing goals and earning Golden Boxes."
+      },
+      {
+        "title": "Time Tracking",
+        "text": "Monitor exactly how many videos you watch each day and how much time you spend on them."
+      }
+    ],
+    "pros": [
+      "Free to download and use with no in-app purchases required",
+      "Encourages healthier self-control over short-form content",
+      "Straightforward reward system based on normal viewing activity",
+      "Clear overview of daily viewing history and statistics"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher to install and run",
+      "Contains advertisements during use",
+      "Requires accessibility permissions to track viewing activity properly"
+    ],
+    "whatsNew": "The latest update improves the Kakao login status check, lets you view the viewing detection and box acquisition status separately on the home screen, and adds automatic retries for unreceived box opening results.",
+    "faqs": [
+      {
+        "q": "Is 캐시스크롤 free to download?",
+        "a": "Yes, the app is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or higher to install and run the application."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "Yes, the app contains advertisements as part of the service."
+      },
+      {
+        "q": "How does the app track my viewing?",
+        "a": "It uses the Android Accessibility API to detect your viewing frequency and time, but only after you explicitly grant permission."
+      },
+      {
+        "q": "Can I get bigger rewards?",
+        "a": "Yes, by setting daily viewing goals and sticking to them, you can receive Golden Boxes with larger rewards."
+      },
+      {
+        "q": "When can I open my collected boxes?",
+        "a": "Reward boxes that you acquire during the day can be opened starting the next day."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0",
+    "writtenAt": "2026-12-20T06:59:42.285Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-20",
+  "fetchedAt": "2026-12-20T06:35:18.006Z"
+}

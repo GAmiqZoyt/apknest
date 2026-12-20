@@ -1,0 +1,144 @@
+{
+  "appId": "no.fieldata.trv",
+  "slug": "min-trv",
+  "title": "Min TRV",
+  "summary": "TRV",
+  "description": "«Min TRV» er en app som viser når avfallet tømmes for deg som bor i Trondheim kommune. Den erstatter app-en «Tømmeplan Trondheim» som skal avsluttes.\nApp-en gir deg oversikt over datoer og type avfall som skal tømmes for eiendommen du velger. Varsling dagen før tømmedag er standardoppsettet, men kan endres i innstillingene. Det er også mulig å velge hvilke avfallstyper du ønsker varsling for.\nDu kan abonnere på tømmeplan for flere eiendommer. Eiendom velges ved å søke på adresse.",
+  "developer": "Fieldata AS",
+  "developerWebsite": "https://www.trv.no",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaKuMer0A5TnFetEf1xGLCW0JBQpRHqWQmI-xD5hQ6F50CQDlDEIl0MzQHCFXlJ7Vm6MGJx8PBHUONc0FNg7ceyJapAaHc",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphba4T3621bzS_v6m_jR5oZn7c4WgWxhHNGaiKRiuAITmGVjqfVF43jpn9xLytIB2Wv04W8eQpYKkoQiAzRwa-Zb85cAY8TV",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZJb2kfUldq-SSIdSqjvNuFmwF6_Ti827C_AGmXCXxsY6FQlZiglvPjGI4T0tNxmTTJCIMOXiCYkVBOyn5OXnrLH8juFDY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYsRrudwSKggvu0ybb0mQarq_zlanFTxbL_-Hh3sGD3BucpkBOKMKIQnqEvKye-h_1iEHOjStrJ_AG0QH_MuPKiENtqnacp",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphau2MpceDU3g4ggPVY2d7hKJ8me1Bq5Ivnb4Qzf683OcPxvBI4WZzFJshufK85T55wco2pveh7ZZ664z4-Z-HCQahwjX8w",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphalXhdkAek_2rbRJw6EwNVLQHQSixC9eUTk0z2PxtyN8-s56FfEe8Q6ica1Is5MOSAdXG5FLsMnQSQyPJ_dzgWsJPUhRfY"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "26.12.72",
+  "androidVersion": "5.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-12-07",
+  "recentChanges": "Logo-størrelse til «TRV» er likt på mørk &amp; lys modus\nOverlay på statusbar når man byttet mellom mørk &amp; lys modus\nKorrigert markørfargen i søkefeltet i mørk modus",
+  "playUrl": "https://play.google.com/store/apps/details?id=no.fieldata.trv&hl=en&gl=us",
+  "privacyPolicy": "https://trv.no/personvern/",
+  "versionHistory": [
+    {
+      "version": "26.12.72",
+      "date": "2026-12-07",
+      "changes": "Logo-størrelse til «TRV» er likt på mørk &amp; lys modus\nOverlay på statusbar når man byttet mellom mørk &amp; lys modus\nKorrigert markørfargen i søkefeltet i mørk modus"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-20T06:30:31.138Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Min TRV APK for Android - Free Download",
+    "metaDescription": "Download the original Min TRV app for Android to easily check waste collection schedules and get helpful reminders in Trondheim.",
+    "intro": [
+      "Min TRV is a helpful tool designed for residents living within the Trondheim municipality. If you want to keep track of when your garbage is collected, this application serves as the official replacement for the older Tømmeplan Trondheim app.",
+      "Developed by Fieldata AS, the tool makes it very simple to stay organized. You can search for your specific address, view upcoming waste collection dates, and choose exactly which types of trash you want to be reminded about."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Waste Collection Schedule",
+        "text": "View upcoming dates and specific waste types scheduled for pickup at your chosen property."
+      },
+      {
+        "title": "Helpful Reminders",
+        "text": "Receive standard notifications the day before your scheduled collection day, which you can adjust in the settings."
+      },
+      {
+        "title": "Customizable Alerts",
+        "text": "Choose precisely which waste categories you wish to receive notifications for."
+      },
+      {
+        "title": "Multiple Properties",
+        "text": "Subscribe to collection schedules for more than one property by searching for different addresses."
+      },
+      {
+        "title": "Easy Address Search",
+        "text": "Quickly find and select your property by typing your residential address into the search field."
+      }
+    ],
+    "benefits": [
+      "Never miss a garbage collection day again with built-in reminders.",
+      "Easily manage waste schedules for multiple properties in one place.",
+      "Tailor your notification preferences to match only the trash types you care about.",
+      "Enjoy a smooth interface with fixes for both light and dark display modes."
+    ],
+    "useCases": [
+      {
+        "title": "Tracking Home Garbage Pickup",
+        "text": "Residents in Trondheim can check exactly which bin to put out and when the truck will arrive."
+      },
+      {
+        "title": "Managing Multiple Locations",
+        "text": "Property owners or those helping family members can monitor schedules for more than one address."
+      },
+      {
+        "title": "Setting Up Custom Reminders",
+        "text": "Users can configure notifications to alert them the day before specific waste types are collected."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden costs",
+      "Contains no advertisements or in-app purchases",
+      "Simple address-based property selection",
+      "Replaces the older Tømmeplan Trondheim app"
+    ],
+    "cons": [
+      "Only relevant for people living in the Trondheim municipality",
+      "Requires Android 5.0 or newer to run"
+    ],
+    "whatsNew": "The latest update improves the logo size consistency across both dark and light modes, fixes status bar overlays, and corrects the search field marker color in dark mode.",
+    "faqs": [
+      {
+        "q": "Is Min TRV free to download and use?",
+        "a": "Yes, the app is completely free with no in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, it does not contain any advertisements."
+      },
+      {
+        "q": "Is it safe to install this APK from ApkNest?",
+        "a": "Yes, ApkNest only provides original, unmodified, and safe application files."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device needs to run Android 5.0 or a newer version to install this app."
+      },
+      {
+        "q": "Can I track multiple addresses?",
+        "a": "Yes, you can subscribe to collection schedules for several properties by searching for their addresses."
+      },
+      {
+        "q": "Does it work outside Trondheim?",
+        "a": "The app is specifically built for residents living in the Trondheim municipality."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.12.72",
+    "writtenAt": "2026-12-20T07:01:59.930Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-20",
+  "fetchedAt": "2026-12-20T06:30:30.783Z"
+}

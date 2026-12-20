@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/dWjTO8BOsUM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 3638143,
+  "ratings": 3641036,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "16.32.0",
+  "version": "16.33.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-09",
-  "recentChanges": "We&#39;re always working to make The Weather Channel app the best experience for our users. This update includes performance improvements and bug fixes. A fresh front of improvements is moving in.🌦️\n\nQuestions? Contact us at android.support@weather.com",
+  "updated": "2026-12-17",
+  "recentChanges": "We’re always working to make The Weather Channel app the best experience for our users. This update includes radar and performance improvements plus bug fixes across the app. Clear skies ahead.🌦️\n\nQuestions? Contact us at android.support@weather.com",
   "playUrl": "https://play.google.com/store/apps/details?id=com.weather.Weather&hl=en&gl=us",
   "privacyPolicy": "https://weather.com/en-US/twc/privacy-policy",
   "versionHistory": [
+    {
+      "version": "16.33.0",
+      "date": "2026-12-17",
+      "changes": "We’re always working to make The Weather Channel app the best experience for our users. This update includes radar and performance improvements plus bug fixes across the app. Clear skies ahead.🌦️\n\nQuestions? Contact us at android.support@weather.com"
+    },
     {
       "version": "16.32.0",
       "date": "2026-12-09",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:58:35.424Z"
+  "fetchedAt": "2026-12-20T06:37:04.951Z"
 }

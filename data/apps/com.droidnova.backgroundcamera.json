@@ -1,0 +1,154 @@
+{
+  "appId": "com.droidnova.backgroundcamera",
+  "slug": "background-video-recorder",
+  "title": "Background Video Recorder",
+  "summary": "Record video in background — screen off, lock mode, one-tap controls.",
+  "description": "🎥 Background Video Recorder — Record with Screen Off & While Using Other Apps\n\nBackground Video Recorder helps you record videos smoothly even when the app is closed, while using other apps, or when your screen is off / phone is locked (device support may vary). It’s built for reliable recording, easy controls, and powerful storage management — all in one clean app.\n\nThis app is designed for legitimate use cases like lectures, interviews, work documentation, field recordings, content capture, and personal memories — with transparent recording behavior (recording runs with a persistent notification when required by Android).\n\n⭐ Key Features\n✅ Background & Lock Screen Recording\n\nRecord video in the background\n\nContinue recording after closing the app\n\nRecord even when the screen is off / device is locked (supported devices)\n\n🎛️ Full Recording Controls\n\nChoose Front / Back camera\n\nSelect Video quality (HD / FHD / UHD / 4K where supported)\n\nSet duration / timer\n\nOptional small preview while recording\n\n⚡ One-Tap Start / Stop (Fast Access)\n\nQuick start/stop with one tap\n\nSupports quick tiles, widgets, and shortcuts (device supported)\n\nEasy controls to stop recording instantly\n\n🧩 Smooth Recording + File Chunk Option\n\nOptional file chunk recording for long videos\n(helps reduce the risk of losing the entire recording if an issue occurs)\n\nBetter stability for long background recordings\n\n🗂️ Powerful Video Manager + Recycle Bin\n\nView videos inside the app\n\nPlay with your phone’s player or any other video player\n\nShare, rename, delete, and save permanently to device\n\nRecycle Bin to restore deleted videos\n\nBetter storage management & cleanup tools\n\n🔐 Privacy & Security Tools\n\nLock videos for extra privacy\n\nToggle Audio ON/OFF (where supported)\n\nOption to customize app icon & name (optional)\n\n🛠️ Extra Tools\n\nRepair corrupted videos (supported devices only)\n\nChange save folder location (supported devices)\n\nWorks with sharing flows for apps like WhatsApp and Instagram (device/app dependent)\n\n💎 Ads + Premium (In-App Purchases)\n\nThis app contains ads to support development. We also offer optional in-app purchases that may include features like an ad-free experience and/or premium tools (depending on your selected plan).\n\n🔒 Privacy Note\n\nYour recordings are stored locally on your device. We do not upload your videos to external servers unless you choose to share/export them.\n\n⚠️ Important\n\nBackground recording behavior can vary by Android version and device brand due to system restrictions and battery optimizations. Please use responsibly and follow local laws and privacy rules.",
+  "developer": "HyroNova",
+  "developerWebsite": "https://background-video-recorde-3d116.web.app",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/y8tzNZbhh08Wi8n8H5R6i5mfD7IjR-u3OyDohg5JrBPw0qTCcgHheWXDfNKnwQ1DRuQ6Osj5HBXfSrMBl3ZoNw",
+  "headerImage": "https://play-lh.googleusercontent.com/YRePNiE4XIY0gc0R0Dy9XHGGyCrTw3p5jXz0KDAqghkx9sXzW_4VV2241KhuiPtCP7raGI-eqGxGD_V3xUpbcA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/oIva_WA5ry3vnAYIQK2DJgxypPjIGw4Jic6q6RySUQs-yWsu6s6z74SHh40eVw_ZyZWQ_89HyTMWqUsBwbs",
+    "https://play-lh.googleusercontent.com/MozlaPqj77nJerqdMFCGZSP3cDrU22PSqYdRpq_RPqkZt8zboiRlmW9lNxqIbmrHVz4nJv2ot99AP6YcO-oN",
+    "https://play-lh.googleusercontent.com/A3feqk08A9fk2tZnWuI3k939hheVNZYxIgoc_Wtct-8ngEMI0gzUxgQHHtsqqv3NNkS9pAtw2vMm8y0o00kmPA",
+    "https://play-lh.googleusercontent.com/uRw57wIBgZpxPRvLryx4v1jnr7Su96P1VUC9UKxvzucwpkUvu8cASogAfF1NkBrJwcYUPB1peOgi4ZMHIGh19sk",
+    "https://play-lh.googleusercontent.com/OXkt6pbJbus4GQo14fwSJjDwF49R6iSAP72ID-AzjWsYh_PegIxV0PTKG8P6x-mlc2DCmVz_xMMTB8S0eqlY_wA",
+    "https://play-lh.googleusercontent.com/hhINPU8gGjlpcp1de3RJGcY779uHplVTYErP4pacOL7WRGQ-Y06qel7kpIQTM2yK_ZUs5H23MaYe9lo5j55HqA",
+    "https://play-lh.googleusercontent.com/iN4-MYcLixGVC4-FZrNLQrSS0M7XoEX_YY-KiqfukRYMfQaJAFs2XLqLPIUA7Wr2Ek6R0DBW0Xhr0TzJ8RkfJg",
+    "https://play-lh.googleusercontent.com/fP51Ee3lxZL-AEhtn2eIBzDhnfJ_CxAqaUxOz2TODnoNVU3P1hjmIREqp-G8wbhwXXb2eWnSYzmKRb2bWcm99Xk"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 2917,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "2.4.2",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jul 4, 2024",
+  "updated": "2026-12-15",
+  "recentChanges": "• Fixed a crash in Tools on Android 11 and older\n• Bug fixes and improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.droidnova.backgroundcamera&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/d/1t4DBkw4fC93WZHoBDmcFpWGR5Po9lXmT/p/1ewW7-TI_Y26PlQlm1fl1aeu-iZGXx2OJ/edit",
+  "versionHistory": [
+    {
+      "version": "2.4.2",
+      "date": "2026-12-15",
+      "changes": "• Fixed a crash in Tools on Android 11 and older\n• Bug fixes and improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/background-camera-recording/com.droidnova.backgroundcamera",
+    "checkedAt": "2026-12-20T06:36:03.354Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Background Video Recorder APK",
+    "metaDescription": "Download Background Video Recorder APK for Android. Record videos while your screen is off or while using other apps.",
+    "intro": [
+      "Background Video Recorder developed by HyroNova is a handy tool in the Video Players and Editors category that lets you capture videos smoothly. It is designed for anyone who needs to record while using other apps, after closing the application, or even when the device screen is locked and turned off.",
+      "With a solid 4.4 rating from over 2,900 ratings and more than 500,000 installs, this application provides reliable recording and straightforward storage management. It keeps your files stored locally on your device for privacy while offering easy controls like one-tap starting and stopping."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Background Recording",
+        "text": "Continue recording videos even when the app is closed, your screen is turned off, or your device is locked on supported devices."
+      },
+      {
+        "title": "Camera and Quality Options",
+        "text": "Choose between your front and back cameras and select your preferred video quality, including HD, FHD, UHD, and 4K where supported."
+      },
+      {
+        "title": "Quick Controls",
+        "text": "Start and stop recordings instantly with one tap using quick tiles, widgets, shortcuts, or an optional small preview."
+      },
+      {
+        "title": "File Management",
+        "text": "Organize your recordings with an in-app video manager, use file chunks for long recordings, and recover deleted clips using the recycle bin."
+      },
+      {
+        "title": "Privacy Tools",
+        "text": "Lock your videos for extra security, toggle audio on or off where supported, and customize the app icon and name if desired."
+      },
+      {
+        "title": "Extra Utilities",
+        "text": "Repair corrupted videos on supported devices, change your save folder location, and easily share your files to other apps."
+      }
+    ],
+    "benefits": [
+      "Record videos discreetly with the screen turned off or locked.",
+      "Manage and organize captured media safely inside the built-in video manager.",
+      "Prevent complete data loss during long recordings using file chunk options.",
+      "Keep personal files private with local storage and video locking tools.",
+      "Easily start recordings using quick widgets and shortcuts."
+    ],
+    "useCases": [
+      {
+        "title": "Lectures and Classes",
+        "text": "Capture long educational sessions smoothly while keeping your phone in your pocket or bag."
+      },
+      {
+        "title": "Work Documentation",
+        "text": "Record field work, interviews, and professional meetings reliably without holding your phone active."
+      },
+      {
+        "title": "Personal Memories",
+        "text": "Capture spontaneous everyday moments and personal video content effortlessly."
+      }
+    ],
+    "pros": [
+      "Allows video recording while using other apps or with the screen off",
+      "Includes a helpful recycle bin to restore deleted videos",
+      "Local storage keeps your personal recordings private",
+      "Provides quality options up to 4K on supported devices"
+    ],
+    "cons": [
+      "Background recording behavior can vary depending on device brand and Android version",
+      "Contains advertisements to support development",
+      "Some advanced features require optional in-app purchases"
+    ],
+    "whatsNew": "The latest version fixes a crash in the Tools section on Android 11 and older devices, along with general bug fixes and improvements.",
+    "faqs": [
+      {
+        "q": "Is Background Video Recorder free?",
+        "a": "Yes, it is available as a free app on ApkNest with advertisements and optional in-app purchases for additional features."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, ApkNest provides original and unmodified APK files, ensuring a safe installation for your Android device."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "The app requires Android 8.0 or higher to run properly."
+      },
+      {
+        "q": "Where are my recorded videos stored?",
+        "a": "Your recordings are stored locally directly on your device storage for privacy."
+      },
+      {
+        "q": "Can I record with the screen turned off?",
+        "a": "Yes, the app supports recording when your screen is off or locked, though device support may vary."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "Yes, the app contains ads to support ongoing development, with optional in-app purchases available to remove them."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.4.2",
+    "writtenAt": "2026-12-20T06:53:42.027Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-20",
+  "fetchedAt": "2026-12-20T06:36:02.773Z"
+}

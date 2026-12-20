@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1156391,
+  "ratings": 1156322,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "v9-388",
+  "version": "v9-389",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 6, 2014",
-  "updated": "2026-12-09",
-  "recentChanges": "bug fixes and performance improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "- bug fixes and performance improvements\n- fix couting issue in prayers coutner\n- add new location auto-update feature for more accurate prayer times and adhan",
   "playUrl": "https://play.google.com/store/apps/details?id=net.alkafeel.mcb&hl=en&gl=us",
   "privacyPolicy": "https://hmomen.com/privacy",
   "versionHistory": [
+    {
+      "version": "v9-389",
+      "date": "2026-12-15",
+      "changes": "- bug fixes and performance improvements\n- fix couting issue in prayers coutner\n- add new location auto-update feature for more accurate prayer times and adhan"
+    },
     {
       "version": "v9-388",
       "date": "2026-12-09",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:55:47.614Z"
+  "fetchedAt": "2026-12-20T06:39:18.559Z"
 }

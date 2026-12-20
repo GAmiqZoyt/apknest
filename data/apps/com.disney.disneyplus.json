@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 5205920,
+  "ratings": 5208928,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "26.22.0+rc3-2026.12.02",
+  "version": "26.23.1+rc1-2026.12.17",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 8, 2019",
-  "updated": "2026-12-03",
+  "updated": "2026-12-17",
   "recentChanges": "We&#39;ve been fixing things up. A bug fix here! An update there! We hope you find your streaming experience even better.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.disney.disneyplus&hl=en&gl=us",
   "privacyPolicy": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "26.23.1+rc1-2026.12.17",
+      "date": "2026-12-17",
+      "changes": "We&#39;ve been fixing things up. A bug fix here! An update there! We hope you find your streaming experience even better."
+    },
     {
       "version": "26.22.0+rc3-2026.12.02",
       "date": "2026-12-03",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/disneyplus-app/com.disney.disneyplus",
+    "checkedAt": "2026-12-20T06:27:56.982Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Disney+ APK for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:38:54.428Z"
+  "fetchedAt": "2026-12-20T06:27:56.345Z"
 }

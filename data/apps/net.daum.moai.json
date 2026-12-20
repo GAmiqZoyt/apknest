@@ -24,8 +24,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
+  "installs": "100,000+",
+  "minInstalls": 100000,
   "version": "1.0.2",
   "androidVersion": "10",
   "contentRating": "Everyone",
@@ -44,7 +44,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/eeumcube/net.daum.moai",
+    "checkedAt": "2026-12-20T06:34:56.281Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download EeumCube APK for Android",
@@ -145,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:41:56.241Z"
+  "fetchedAt": "2026-12-20T06:34:55.992Z"
 }

@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.7.0",
+  "version": "1.7.2",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 25, 2026",
-  "updated": "2026-11-30",
+  "updated": "2026-12-17",
   "recentChanges": "Discover the official BENU App – your smart way to shop at your pharmacy. \n\nReserve your meds in advance, reward your purchases, save money, unlock exclusive benefits, and more.\n\nWhether you visit BENU regularly or manage ongoing treatments, the BENU App is designed to make your pharmacy experience smoother, smarter, and more rewarding.  Download the app today and start making every visit to BENU count!",
   "playUrl": "https://play.google.com/store/apps/details?id=rs.benu&hl=en&gl=us",
   "privacyPolicy": "https://benu.rs/politika-privatnosti-programa-lojalnosti-benu-plus",
   "versionHistory": [
+    {
+      "version": "1.7.2",
+      "date": "2026-12-17",
+      "changes": "Discover the official BENU App – your smart way to shop at your pharmacy. \n\nReserve your meds in advance, reward your purchases, save money, unlock exclusive benefits, and more.\n\nWhether you visit BENU regularly or manage ongoing treatments, the BENU App is designed to make your pharmacy experience smoother, smarter, and more rewarding.  Download the app today and start making every visit to BENU count!"
+    },
     {
       "version": "1.7.0",
       "date": "2026-11-30",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/benu-apoteka/rs.benu",
+    "checkedAt": "2026-12-20T06:33:32.845Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "BENU Apoteka Serbia APK for Android",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:41:05.485Z"
+  "fetchedAt": "2026-12-20T06:33:32.254Z"
 }

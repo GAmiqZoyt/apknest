@@ -14,31 +14,36 @@
   "icon": "https://play-lh.googleusercontent.com/Pumgh2NriKD4bN-Y_pTL-AHW2ae8WJdjg6Y8vCkBl6RLtJiuG35svAqXTLdc830Q_Dl15QNiQgZX4L2Uwwb6jw",
   "headerImage": "https://play-lh.googleusercontent.com/wlWp35p5zJaOVUBrfpQVd7a0bEP4jNLNXSwMi6QDWR9WWfYNY8ec5xLXfQPheLhyGXIF9XpzyYti_P383St9",
   "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYr4SCtp7GLCtRpxvpitlUb_uxgocM65BhHEUZlUBxiZ-hAtNCYWSKwR1qQtT3RTJZrnt0KUdTyEJlbudWCv67pbZemN2U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbV5ETl0GVoqCMfznOPWRUoBWw-W6LB6yHrAhkOBUAmq5y0YsxouVKDw2kFLEIgwRJBr7dKZB5IOV-JIBpxWJMWTmo1uew",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY6YN6QddRC-70HBTFumL4pz8GGVLisC2Kq3XXJUbE46spS7UfA10ghfA7cU7qISG1GX3txz-oweEFObR0-ggraJsvRM6Y",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbyieGhxhDtc0P4mlgQWEDIvt1oQnwghsTnpS0tnsrtgEj2dO-228AS9a8TIdBW5-pLr8v38bz0-xWOBfw1lmc2okDn_oqB",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha7_W0amVQALkgzQoJYZp1J1E-W-tT-TCgAG_JDwObWlZf1KI1rrPNREa3aLLQc4EQWogu2AJF2oVOxuvqLYbP7j6WBrg",
     "https://play-lh.googleusercontent.com/Xzvaaw8GV-T_rr_1_-rWFkfQkz8GbHbhhqsyRVHJt9Y_mRIAHWn_9mnjv9UB1YrGtUkazngXjUWl2xBez7uuSQ",
     "https://play-lh.googleusercontent.com/K3e6jXKIMbDHRl4-BvqgYfhgGk7_DGYk4vFcAzcN6axzF9lznG3_rHgZbzL3uh_CYaQP4q5JQwZfyM2DpFAkBx8",
-    "https://play-lh.googleusercontent.com/VYOLaE5qZ1Mq0AE33f8o8Kmo66wAccxL4S9vCAJE2a5X68KaTgwwTmuNTuS8kZzPizs1iu9KBBBVdrTRUJBA",
-    "https://play-lh.googleusercontent.com/rRNgSzQ7CZCZKnhSNNc8tLjT8kV-7ROtkQnIN2e098hDyIAKzvIR4P_56iKkObKNpjSf48v5ZWAOdoogrP7m",
-    "https://play-lh.googleusercontent.com/Xzvaaw8GV-T_rr_1_-rWFkfQkz8GbHbhhqsyRVHJt9Y_mRIAHWn_9mnjv9UB1YrGtUkazngXjUWl2xBez7uuSQ",
-    "https://play-lh.googleusercontent.com/K3e6jXKIMbDHRl4-BvqgYfhgGk7_DGYk4vFcAzcN6axzF9lznG3_rHgZbzL3uh_CYaQP4q5JQwZfyM2DpFAkBx8",
-    "https://play-lh.googleusercontent.com/VYOLaE5qZ1Mq0AE33f8o8Kmo66wAccxL4S9vCAJE2a5X68KaTgwwTmuNTuS8kZzPizs1iu9KBBBVdrTRUJBA",
-    "https://play-lh.googleusercontent.com/rRNgSzQ7CZCZKnhSNNc8tLjT8kV-7ROtkQnIN2e098hDyIAKzvIR4P_56iKkObKNpjSf48v5ZWAOdoogrP7m"
+    "https://play-lh.googleusercontent.com/VYOLaE5qZ1Mq0AE33f8o8Kmo66wAccxL4S9vCAJE2a5X68KaTgwwTmuNTuS8kZzPizs1iu9KBBBVdrTRUJBA"
   ],
   "video": "",
   "score": null,
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "4.4.9",
+  "version": "4.6.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 21, 2022",
-  "updated": "2026-11-20",
-  "recentChanges": "Fix portrait requirement so all devices can download the app.",
+  "updated": "2026-12-18",
+  "recentChanges": "We’ve improved security.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gledenorway.b2b&hl=en&gl=us",
   "privacyPolicy": "https://send.glede.app/privacy",
   "versionHistory": [
+    {
+      "version": "4.6.0",
+      "date": "2026-12-18",
+      "changes": "We’ve improved security."
+    },
     {
       "version": "4.4.9",
       "date": "2026-11-20",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/glede/com.gledenorway.b2b",
+    "checkedAt": "2026-12-20T06:30:25.222Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Glede APK Download for Android - Official App",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:38:55.120Z"
+  "fetchedAt": "2026-12-20T06:30:24.720Z"
 }

@@ -23,20 +23,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=A60URtUeWwk",
   "score": 4.4,
-  "ratings": 1143,
+  "ratings": 1171,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.5.0",
+  "version": "3.5.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 27, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "NEW: Collection Value Chart\n \nChoose a time range from 7 days up to All Time, with prices from your selected marketplace.",
+  "updated": "2026-12-18",
+  "recentChanges": "Happy holidays from Sorted!\nThis update adds a banner to the Shop with our holiday shipping schedule:\n• Closed Dec 24–27, shipping resumes Dec 28\n• Closed Dec 31–Jan 3, shipping resumes Jan 4\nThe Shop stays open the whole time, so you can still order sealed product and accessories over the break. Orders will ship as soon as we&#39;re back.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ccc.tcgsorted&hl=en&gl=us",
   "privacyPolicy": "https://tcgsorted.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.5.1",
+      "date": "2026-12-18",
+      "changes": "Happy holidays from Sorted!\nThis update adds a banner to the Shop with our holiday shipping schedule:\n• Closed Dec 24–27, shipping resumes Dec 28\n• Closed Dec 31–Jan 3, shipping resumes Jan 4\nThe Shop stays open the whole time, so you can still order sealed product and accessories over the break. Orders will ship as soon as we&#39;re back."
+    },
     {
       "version": "3.5.0",
       "date": "2026-12-10",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-18T07:00:36.795Z"
+  "fetchedAt": "2026-12-20T06:32:15.565Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 738,
+  "ratings": 770,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.3.4",
+  "version": "3.3.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 8, 2024",
-  "updated": "2026-12-14",
-  "recentChanges": "ViiTor Translate\n\n**What&#39;s New:**\n• Optimized screen translation for smoother recognition and display.\n• Added Traditional Chinese support.\n• Added &quot;Slowest&quot; subtitle refresh mode, showing only final translations.\n• Moved subtitle options to each feature&#39;s settings page.\n• Fixed known issues for better stability.",
+  "updated": "2026-12-18",
+  "recentChanges": "ViiTor Translate\n\n**What&#39;s New:**\n\n• New YouTube video translation: paste a link to view translated subtitles while watching.\n• Smoother screenshot translation: faster response and auto-hides the floating ball to avoid blocking text.\n• Better new feature guide: quick onboarding for new features.\n• Bug fixes: improved translation stability and smoother experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ilivedata.viitor&hl=en&gl=us",
   "privacyPolicy": "https://www.ilivedata.com/agreement/privacy-agreement-android.html",
   "versionHistory": [
+    {
+      "version": "3.3.7",
+      "date": "2026-12-18",
+      "changes": "ViiTor Translate\n\n**What&#39;s New:**\n\n• New YouTube video translation: paste a link to view translated subtitles while watching.\n• Smoother screenshot translation: faster response and auto-hides the floating ball to avoid blocking text.\n• Better new feature guide: quick onboarding for new features.\n• Bug fixes: improved translation stability and smoother experience."
+    },
     {
       "version": "3.3.4",
       "date": "2026-12-03",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:13.773Z"
+  "fetchedAt": "2026-12-20T06:37:36.853Z"
 }

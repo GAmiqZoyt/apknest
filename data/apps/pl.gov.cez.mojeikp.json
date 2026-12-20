@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 149847,
+  "ratings": 150629,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.7.0",
+  "version": "3.7.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=pl.gov.cez.mojeikp&hl=en&gl=us",
   "privacyPolicy": "https://pacjent.gov.pl/polityka-prywatnosci-aplikacji-mojeikp",
   "versionHistory": [
+    {
+      "version": "3.7.1",
+      "date": "2026-12-15",
+      "changes": "New features:\n• Health Measurements\n• Map of emergency departments showing the number of patients waiting and estimated wait times\n• Prevention – Share with others\n• Information about the e-DiLO card\n• Option to add periods of unavailability when scheduling appointments\n\nAdditional improvements:\n• Improvements to the 10 For Health survey\n• Fixes to health resort referral statuses\n• Improved app stability and performance"
+    },
     {
       "version": "3.7.0",
       "date": "2026-12-15",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-16T12:38:46.397Z"
+  "fetchedAt": "2026-12-20T06:32:06.312Z"
 }

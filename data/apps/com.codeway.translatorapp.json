@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 26032,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.4.0",
+  "ratings": 30472,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.4.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 21, 2026",
-  "updated": "2026-11-23",
+  "updated": "2026-12-10",
   "recentChanges": "Welcome to Live Translator! Translate text, voice, and photos in 130+ languages — including real-time two-way conversations.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.codeway.translatorapp&hl=en&gl=us",
   "privacyPolicy": "https://storage.googleapis.com/static-livetranslator-co/privacy-en.html",
   "versionHistory": [
+    {
+      "version": "1.4.1",
+      "date": "2026-12-10",
+      "changes": "Welcome to Live Translator! Translate text, voice, and photos in 130+ languages — including real-time two-way conversations."
+    },
     {
       "version": "1.4.0",
       "date": "2026-11-23",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:58:59.216Z"
+  "fetchedAt": "2026-12-20T06:37:23.031Z"
 }

@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 86436,
+  "ratings": 86466,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.39.2",
+  "version": "4.40.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 1, 2019",
-  "updated": "2026-12-09",
+  "updated": "2026-12-18",
   "recentChanges": "improved the app so transfers and payments go through faster",
   "playUrl": "https://play.google.com/store/apps/details?id=kz.tsb.app24&hl=en&gl=us",
   "privacyPolicy": "https://mobileapp.jusan.kz/webapp/web-mobile/ui/privacy",
   "versionHistory": [
+    {
+      "version": "4.40.0",
+      "date": "2026-12-18",
+      "changes": "improved the app so transfers and payments go through faster"
+    },
     {
       "version": "4.39.2",
       "date": "2026-12-09",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T15:57:16.923Z"
+  "fetchedAt": "2026-12-20T06:39:36.371Z"
 }

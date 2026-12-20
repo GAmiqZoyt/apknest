@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 2824,
+  "ratings": 2860,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.7.3",
+  "version": "3.7.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://menavpn1.com/privacy-policy-of-menavpn/",
   "versionHistory": [
     {
+      "version": "3.7.6",
+      "date": "2026-12-14",
+      "changes": "We&#39;ve squashed some bugs and improved performance to enhance your experience! 🚀 Keep your app updated for the best experience."
+    },
+    {
       "version": "3.7.3",
       "date": "2026-12-10",
       "changes": "We&#39;ve squashed some bugs and improved performance to enhance your experience! 🚀 Keep your app updated for the best experience."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mena-vpn-uae-ksa-oman/com.app.vpn.vpninuae",
+    "checkedAt": "2026-12-20T06:30:44.551Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Mena VPN: UAE, KSA, Oman APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:39:00.248Z"
+  "fetchedAt": "2026-12-20T06:30:44.173Z"
 }

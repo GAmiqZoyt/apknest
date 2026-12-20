@@ -26,8 +26,8 @@
   "video": "https://www.youtube.com/embed/U_lCZ7-khYI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
+  "installs": "100,000+",
+  "minInstalls": 100000,
   "version": "1.0.36",
   "androidVersion": "7.1",
   "contentRating": "Teen",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/the-serena-villa-files/com.storytaco.pc14mclient",
+    "checkedAt": "2026-12-20T06:35:30.872Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "The Serena Villa Files APK Download for Android",
@@ -146,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:42:09.547Z"
+  "fetchedAt": "2026-12-20T06:35:30.551Z"
 }

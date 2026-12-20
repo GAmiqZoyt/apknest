@@ -5,7 +5,7 @@
   "summary": "Max it, your all-in-one app: Orange, Orange Money, the shop and much more",
   "description": "Lu bees ak Max it!\n\nA redesigned app to be simpler, faster, and tailored to your needs. An optimized experience to make your daily use easier, with simplified processes and smoother access to your services. Whether you're an Orange customer or not, Max it is there for you every day.\n\nWhat's new:\nSimple Mode / Advanced Mode: Choose the interface that suits you best for a personalized browsing experience! Smooth Navigation: Glide from one section to another with a single gesture. Voice Guidance: Speak to Max it and let Tontoo guide you through your essential transactions. Max Store: Access our partners' services all in one place with convenient mini-apps. Simplified Orange Money Registration: Open your account in just 3 quick steps! Transfer with Reason: Easily add a reason to your money transfers for greater clarity. Organized Merchants & Billers: Finding your favorite services has never been easier! Simplified Pass Purchase: Top up your mobile credit and buy your passes in a flash. Visual Usage Tracker: See your phone usage details at a glance. Quick Search: Find your services in just a few clicks. Enhanced Favorites: Save your favorite contacts, merchants, and cards for instant access during transactions.\nYour Orange Offers\nTop up credit and buy passes for yourself or your loved ones. Enjoy exclusive 5G offers. Activate your options: roaming, international passes, etc. Track your usage in real time: calls, SMS, internet. Home internet: fiber offers, Flybox passes, usage tracking, and claims.\nYour Orange Money account\nTransfer money to Senegal and WAEMU countries at the lowest market rates. Scan and pay for your purchases using QR codes. Pay your water, electricity, and other bills with our many partners. Track your balance and transaction history in real time.\n\nYour Orange Bank digital bank\nTik Tak Loan: Borrow from 5,000 to 500,000 FCFA* anytime. Tik Tak Savings: Save at your own pace, gross rate 3.5% excluding tax.\n\nYour online store\nBest prices on phones and mobile accessories. Netflix, PlayStation, and many other e-gift cards.\n\nYour TV content\nLocal and international content, live, pay-per-view on Max it TV. Don't miss any of the best football leagues available.\nGreat deals, exclusive offers, and Ibou and Tontoo always there 24/7. *The loan approval and amount are at the sole discretion of Orange Bank.",
   "developer": "Orange Sénégal",
-  "developerWebsite": "https://www.orange.sn/2/particuliers/1/26/orange-et-moi-263.html",
+  "developerWebsite": "https://www.orange.sn/max-it",
   "genre": "Productivity",
   "genreId": "PRODUCTIVITY",
   "categories": [
@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/embed/3xljkxPZ_OQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 54800,
+  "ratings": 54935,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "22.2.12",
+  "version": "22.3.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 29, 2017",
-  "updated": "2026-12-09",
+  "updated": "2026-12-18",
   "recentChanges": "Améliorations et corrections de bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.orange.myorange.osn&hl=en&gl=us",
   "privacyPolicy": "https://orange.sn/conditions-generales/cgu-donnees-personnelles-maxit",
   "versionHistory": [
+    {
+      "version": "22.3.0",
+      "date": "2026-12-18",
+      "changes": "Améliorations et corrections de bugs"
+    },
     {
       "version": "22.2.12",
       "date": "2026-12-09",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:40:44.270Z"
+  "fetchedAt": "2026-12-20T06:33:16.150Z"
 }

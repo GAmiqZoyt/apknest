@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 6540945,
+  "ratings": 6541518,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "6.58.2",
+  "version": "6.57.3",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=sg.bigo.live&hl=en&gl=us",
   "privacyPolicy": "https://activity.bigo.tv/live/about/policy.html",
   "versionHistory": [
+    {
+      "version": "6.57.3",
+      "date": "2026-12-15",
+      "changes": "The lastest version contains bug fixes and performance improvements"
+    },
     {
       "version": "6.58.2",
       "date": "2026-12-15",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:24:35.716Z"
+  "fetchedAt": "2026-12-20T06:31:29.091Z"
 }

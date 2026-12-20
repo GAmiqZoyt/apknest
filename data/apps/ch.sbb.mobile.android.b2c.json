@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 33143,
+  "ratings": 33152,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "12.61.0.201.master",
-  "androidVersion": "8.0",
+  "version": "12.62.0.202.master",
+  "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Mar 7, 2011",
   "updated": "2026-12-08",
-  "recentChanges": "·  Redemption of percentage and fixed-amount coupons for international travel.\n·  Graphical seat reservation for the Montreux–Bernese Oberland Railway.\n·  General bug fixes.",
+  "recentChanges": "• General bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=ch.sbb.mobile.android.b2c&hl=en&gl=us",
   "privacyPolicy": "https://www.sbb.ch/en/meta/legallines/datenschutz.html",
   "versionHistory": [
+    {
+      "version": "12.62.0.202.master",
+      "date": "2026-12-08",
+      "changes": "• General bug fixes."
+    },
     {
       "version": "12.61.0.201.master",
       "date": "2026-11-17",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:33:27.315Z"
+  "fetchedAt": "2026-12-20T06:28:04.716Z"
 }

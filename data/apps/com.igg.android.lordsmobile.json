@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/pcKTotjdD7Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 9181464,
+  "ratings": 9182698,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "2.211",
+  "version": "2.214",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 21, 2016",
-  "updated": "2026-11-27",
-  "recentChanges": "#New Event: Kingdom Reckoning\n．1 vs 1 Kingdom Clash mode. Complete quests to earn points\n．The winning Kingdom wins Gem Lodes. Defeated Kingdom gets merged into the winner 72h after the battle ends\n#New Trial Event: Guild Expedition-Desert Storm\n．Reduced no. of guilds per group to 4\n．Duration reduced to 60m\n．Healing cost/time reduced by 90%\n．No re-entry after leaving. Troops, Traps, and Castle Wall will be restored upon leaving",
+  "updated": "2026-12-17",
+  "recentChanges": "#New Monster Hunting Event: [Sandsea Challenge]\n．Can deploy 8 Hero teams each round\n．Compete with other players on the Total Damage Ranking for rewards\n\n#New [Guild Expedition - Desert Storm] Mode: \n．[Relay Charge]: Earn additional Pioneer Points when your guild occupies the required number of Relay Camps during the Battle Phase. Points will be deducted if your occupied Relay Camps later fall below the requirement\n．Relay Camps do not grant first-occupation points in this mode",
   "playUrl": "https://play.google.com/store/apps/details?id=com.igg.android.lordsmobile&hl=en&gl=us",
   "privacyPolicy": "https://policies.igg.com/privacy_policy",
   "versionHistory": [
+    {
+      "version": "2.214",
+      "date": "2026-12-17",
+      "changes": "#New Monster Hunting Event: [Sandsea Challenge]\n．Can deploy 8 Hero teams each round\n．Compete with other players on the Total Damage Ranking for rewards\n\n#New [Guild Expedition - Desert Storm] Mode: \n．[Relay Charge]: Earn additional Pioneer Points when your guild occupies the required number of Relay Camps during the Battle Phase. Points will be deducted if your occupied Relay Camps later fall below the requirement\n．Relay Camps do not grant first-occupation points in this mode"
+    },
     {
       "version": "2.211",
       "date": "2026-11-27",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:33:28.043Z"
+  "fetchedAt": "2026-12-20T06:28:07.545Z"
 }

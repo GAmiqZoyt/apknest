@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 93978,
+  "ratings": 94124,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.20.0",
@@ -45,8 +45,15 @@
       "changes": "¡Nuevo diseño! Ahora encuentra todo más fácil en la sección Inicio.\n Realizamos optimizaciones frecuentes para que disfrutes una mejor experiencia. ¡Actualízate hoy!"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.millicomni.mitienda",
+    "ni.tv.tigosports",
+    "ni.com.tigosports"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mi-tigo-nicaragua/ni.telefonica.mimovistar",
+    "checkedAt": "2026-12-20T06:29:17.951Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Mi Tigo Nicaragua APK",
@@ -142,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:20.775Z"
+  "fetchedAt": "2026-12-20T06:29:17.686Z"
 }

@@ -25,24 +25,40 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.1.4",
+  "version": "2.1.5",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 24, 2025",
-  "updated": "2026-11-20",
-  "recentChanges": "What’s New in Version 2.1.4\n• Passport renewal now available via MyGOV Malaysia\n• MyNotifikasi updates\n• MCMC NADI location check\n• Performance improvements &amp; bug fixes\nUpdate to version 2.1.4 now to enjoy these new features! ✨",
+  "updated": "2026-12-18",
+  "recentChanges": "New Services:\n* PDRM Volunteer Smartphone Patrol (VSP) Phase 2 – Share crime tips, report suspicious activity &amp; home-absence alerts\n* PDRM eReporting – View and print police reports for non-criminal cases or cases requiring no further investigation\n* JKM eBantuan – Check details of welfare assistance received\n* ePPN PSUK Penang – Check and repay Penang State student loans",
   "playUrl": "https://play.google.com/store/apps/details?id=my.gov.onegovappstore.jdn&hl=en&gl=us",
   "privacyPolicy": "https://mygov.miniapp.malaysia.gov.my/ms-MY/privacy",
   "versionHistory": [
+    {
+      "version": "2.1.5",
+      "date": "2026-12-18",
+      "changes": "New Services:\n* PDRM Volunteer Smartphone Patrol (VSP) Phase 2 – Share crime tips, report suspicious activity &amp; home-absence alerts\n* PDRM eReporting – View and print police reports for non-criminal cases or cases requiring no further investigation\n* JKM eBantuan – Check details of welfare assistance received\n* ePPN PSUK Penang – Check and repay Penang State student loans"
+    },
     {
       "version": "2.1.4",
       "date": "2026-11-20",
       "changes": "What’s New in Version 2.1.4\n• Passport renewal now available via MyGOV Malaysia\n• MyNotifikasi updates\n• MCMC NADI location check\n• Performance improvements &amp; bug fixes\nUpdate to version 2.1.4 now to enjoy these new features! ✨"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "my.gov.onegovappstore.niise",
+    "my.gov.onegovappstore.mitiapp",
+    "my.gov.onegovappstore.MyGovNetCARE",
+    "my.gov.onegovappstore.pbc.responsrakyat",
+    "my.gov.onegovappstore.dosm.kalkulator",
+    "my.gov.onegovappstore.kpdn.eCOSS",
+    "my.gov.onegovappstore.jdn",
+    "my.gov.perak.etanah",
+    "my.gov.onegovappstore.emacs25",
+    "my.gov.onegovappstore.japen"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/mygov-malaysia/my.gov.onegovappstore.jdn",
     "checkedAt": "2026-12-11T16:36:22.772Z"
@@ -139,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:33:45.070Z"
+  "fetchedAt": "2026-12-20T06:38:18.341Z"
 }

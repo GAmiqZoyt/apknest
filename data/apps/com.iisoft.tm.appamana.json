@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYMmcj6dxyJ1ZL3DZ1wUjymUF3dsXGKG-M-5NN13KKUp1_jVteXqeXihZwm-in8oA5jzK1ZeykLG1pPp-4M8nRpN2oYWQ"
   ],
   "video": "",
-  "score": 4.4,
-  "ratings": 9402,
+  "score": 4.5,
+  "ratings": 9482,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.1.0",
+  "version": "3.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.iisoft.tm.appamana&hl=en&gl=us",
   "privacyPolicy": "https://docs.google.com/document/d/16dptxH8AXV-zH8uUkhWEhhF-KYOmtAF1/edit?usp=drive_link&ouid=109769903399439029207&rtpof=true&sd=true",
   "versionHistory": [
+    {
+      "version": "3.2.0",
+      "date": "2026-12-10",
+      "changes": "- Redesigned interfaces to improve the user experience\n- Bug fixes"
+    },
     {
       "version": "3.1.0",
       "date": "2026-12-10",
@@ -59,7 +64,10 @@
     "com.football433",
     "com.jumia.android"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-20T06:29:26.473Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "AmanaTa APK: Secure Money Transfers in Niger",
@@ -160,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:25.902Z"
+  "fetchedAt": "2026-12-20T06:29:26.168Z"
 }

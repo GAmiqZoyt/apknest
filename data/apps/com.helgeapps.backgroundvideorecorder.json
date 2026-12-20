@@ -1,0 +1,151 @@
+{
+  "appId": "com.helgeapps.backgroundvideorecorder",
+  "slug": "background-video-recorder-backgroundvideorecorder",
+  "title": "Background Video Recorder",
+  "summary": "Easily and continuously record videos when app is in the background (BVR)",
+  "description": "Application to record video in the background using a widget, quick settings button at the notification panel or floating window which appears on the top of all other applications.\n\nPrivacy:\nAll your recorded videos will be saved only on your local device. We never make backup copies of your videos (the application doesn't have and doesn't connect to the servers)\n\nFeatures:\n- Background video recording - you can continue recording when the application is minimized and use other applications at the same time that do not use the camera.\n- Timestamp (datetime overlay) directly on your records (optional), also you can set custom additional subtitle.\n- Loop Recording - auto deletion of old video files when there is not enough space for new videos (you can set max space usage for all videos).\n- Widgets - start recording directly from the home screen without launching the application.\n- Schedule recording with a timer\n- Separate launcher icon to start recording without launching the application.\n- Floating window with recording control buttons on top of all applications.\n- Automatic orientation (landscape and portrait) for video recording in background.\n- Automatic change of day or night video mode.\n- Recording to the internal memory of the phone or to an external SD card at any folder you select.\n- Video files blocking function from overwriting during loop recording.\n- Camera selection - you can use any camera for recording (rear/front), but only some devices allow you to select a camera with a wide angle lens.\n- Share/upload a selected video to other applications.\n- Photo creation function.\n- Video screen that allows you to select a video to watch using any video playback the application, the option to delete selected videos manually.",
+  "developer": "Helge Apps",
+  "developerWebsite": "https://helgeapps.github.io/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/aq_IKtc-ZDsIH9upF6p3g2MTYqk9lo0yCWs7XeQGemSWVJZGzdZ9X2o_OzzB7ctZOV0QlmDxPpAYc02i_lja",
+  "headerImage": "https://play-lh.googleusercontent.com/c8jt5FZUyt_koXHiZZtPu9Yt0Lgl6I_9WYhAOpK-7Yft7MWdrAUVKpFc3dzYX5oQlsEpmDW2_2wo6pzwecpQYw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/voHR-uVEkaabP-Icg74n-daNMI_H_71iy-LgUPTIfAN8AvFLRUgZaNS-2o0Z6470JXmMrQ3My88c1-sgTD3L",
+    "https://play-lh.googleusercontent.com/bIbDhfr3M3rzVQFWL0ML95bZnjZDJRSx-0QizbP5hdfEZCNsQDyv6S8cw8gusiEM_JO6m4aSXXlAUnNDTUlT",
+    "https://play-lh.googleusercontent.com/z3-gDgJua62sczv3RpQDgaV-nlHNjuG6jhiUuqlhneulsQxjfpb1NZ_ROXqtd_D1V2Sq7gUCCNfxJ8o2CxlHyw",
+    "https://play-lh.googleusercontent.com/fi0PZZOtHIP76eb2qiBp4Ta5nAbvNGizZZ0xPt_ZtgIP4UVFShEfNVGkebN6CCo2-6hySzZZ1FDl2bbG3CHinw",
+    "https://play-lh.googleusercontent.com/lBUCz9YMTKhBmGtWZX_7FOBjxvSH0pJV52g9STTHM7Rtbrz0CTHuweM_XinHY5GKxDwyFLAZsH72DsqZJaJnaA",
+    "https://play-lh.googleusercontent.com/KcI4URdckkzRCrmkEsw7V5p7cqaL02eVP39eApL0fVH7NE8-tSVCf01v_rzblqAa6tk4AWd3My8sc_8XirBoMA",
+    "https://play-lh.googleusercontent.com/kQOewEcZ9bGnRxKuumj3xKM5dpbaKw70ubmMLere3hyl-E2M8M0qdN9TUCJ6t3b6g_IcCBopNXofCWiUu4PWwg",
+    "https://play-lh.googleusercontent.com/voHR-uVEkaabP-Icg74n-daNMI_H_71iy-LgUPTIfAN8AvFLRUgZaNS-2o0Z6470JXmMrQ3My88c1-sgTD3L"
+  ],
+  "video": "https://www.youtube.com/embed/1iAFWitIgCs?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.4,
+  "ratings": 11596,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "1.1.25",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Nov 24, 2023",
+  "updated": "2026-10-12",
+  "recentChanges": "Fixes an issue where unsupported video resolutions could be selected in the settings on some devices.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.helgeapps.backgroundvideorecorder&hl=en&gl=us",
+  "privacyPolicy": "https://droidcoolapps.org.ua/background_video_recorder/privacy_policy.html",
+  "versionHistory": [
+    {
+      "version": "1.1.25",
+      "date": "2026-10-12",
+      "changes": "Fixes an issue where unsupported video resolutions could be selected in the settings on some devices."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Background Video Recorder APK",
+    "metaDescription": "Download Background Video Recorder APK for Android. Record videos quietly in the background while using other apps.",
+    "intro": [
+      "Background Video Recorder, developed by Helge Apps, is a practical tool designed to help you capture videos while your device is minimized. It is ideal for users who want to record moments seamlessly without keeping the main application open on their screen.",
+      "The app has achieved a solid reputation with over a million installs and an average rating of 4.4 from thousands of reviews. It offers multiple convenient ways to start recording, including home screen widgets, a floating window, and quick settings buttons."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Background Recording",
+        "text": "Keep recording video even when the app is minimized, allowing you to use other applications that do not require the camera at the same time."
+      },
+      {
+        "title": "Convenient Widgets",
+        "text": "Start recording immediately from your home screen or through a dedicated launcher icon without needing to open the full app interface."
+      },
+      {
+        "title": "Floating Control Window",
+        "text": "Use a handy floating window equipped with recording controls that stays visible on top of any other apps you are currently using."
+      },
+      {
+        "title": "Scheduled Recording",
+        "text": "Set up a timer to automatically start recording your videos at a specific time that suits your needs."
+      },
+      {
+        "title": "Loop Recording & Storage",
+        "text": "Automatically delete older files when storage runs low by setting a maximum space limit, and save recordings to your internal memory or an external SD card."
+      },
+      {
+        "title": "Custom Timestamps",
+        "text": "Optionally add date and time overlays directly onto your recorded videos, along with custom subtitles."
+      }
+    ],
+    "benefits": [
+      "Record videos discreetly while multitasking on your phone.",
+      "Save storage space automatically with loop recording limits.",
+      "Choose between front and rear cameras depending on your device.",
+      "Easily organize and watch your saved videos using any video player.",
+      "Keep your data secure since files are saved strictly on your local device."
+    ],
+    "useCases": [
+      {
+        "title": "Multitasking Capture",
+        "text": "Record an event or activity while simultaneously checking messages or browsing the web on your phone."
+      },
+      {
+        "title": "Timed Recordings",
+        "text": "Set a timer in advance to begin capturing footage at a precise moment without manual intervention."
+      },
+      {
+        "title": "Quick Access Situations",
+        "text": "Use the home screen widget or floating buttons to start capturing video instantly when unexpected moments happen."
+      }
+    ],
+    "pros": [
+      "Allows uninterrupted video recording while using other apps",
+      "Offers flexible saving options to internal memory or SD cards",
+      "Includes helpful widgets and quick settings buttons",
+      "Keeps all recordings private on your local device"
+    ],
+    "cons": [
+      "Contains advertisements during use",
+      "Offers in-app purchases for additional features",
+      "Some camera lens options may not be supported on all device models"
+    ],
+    "whatsNew": "The latest version fixes an issue where unsupported video resolutions could occasionally be selected in the settings on certain devices.",
+    "faqs": [
+      {
+        "q": "Is Background Video Recorder free?",
+        "a": "Yes, the app is free to download and use, though it contains ads and optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, downloading the official, unmodified APK provides a secure experience. Furthermore, the app does not connect to external servers, ensuring your videos stay private on your local device."
+      },
+      {
+        "q": "Can I use external storage for my videos?",
+        "a": "Yes, you can choose to save your recordings to your phone's internal memory or to any folder on an external SD card."
+      },
+      {
+        "q": "How do I start recording without opening the app?",
+        "a": "You can use the home screen widgets, the quick settings button in your notification panel, a separate launcher icon, or the floating control window."
+      },
+      {
+        "q": "Does the app support loop recording?",
+        "a": "Yes, loop recording automatically deletes old video files when space runs low, and you can set a maximum storage limit for all videos."
+      },
+      {
+        "q": "Can I add timestamps to my videos?",
+        "a": "Yes, you can optionally include a date and time overlay directly on your recordings, plus any custom subtitles you prefer."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.25",
+    "writtenAt": "2026-12-20T06:49:02.026Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-20",
+  "fetchedAt": "2026-12-20T06:36:24.616Z"
+}

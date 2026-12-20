@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/HgmA1zXge04ZS1OlJNxZ6U4DtPyj0W3q5Ha0EGnh5lU75uV6c8BDew2PLjPB5rNTPdRvczDIyYkRpdpogtAfJw"
   ],
   "video": "",
-  "score": 4.3,
-  "ratings": 292,
+  "score": 4.4,
+  "ratings": 297,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.3.1",
+  "version": "1.3.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 23, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "• Proofreading is smoother and more polished, with subtle animations, haptic feedback and a drag-to-open suggestions panel\n• Bug fixes and improvements",
+  "updated": "2026-12-15",
+  "recentChanges": "Fixed signing in on some Android devices. If your browser doesn&#39;t open apps from links (such as Firefox Focus), or you&#39;ve turned off &quot;Open supported links&quot; for Kagi Translate, you&#39;d finish signing in and end up on the website instead of back in the app. Signing in now should take you back to the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kagi.translate&hl=en&gl=us",
   "privacyPolicy": "https://kagi.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.3.2",
+      "date": "2026-12-15",
+      "changes": "Fixed signing in on some Android devices. If your browser doesn&#39;t open apps from links (such as Firefox Focus), or you&#39;ve turned off &quot;Open supported links&quot; for Kagi Translate, you&#39;d finish signing in and end up on the website instead of back in the app. Signing in now should take you back to the app."
+    },
     {
       "version": "1.3.1",
       "date": "2026-12-10",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:09.395Z"
+  "fetchedAt": "2026-12-20T06:37:31.699Z"
 }

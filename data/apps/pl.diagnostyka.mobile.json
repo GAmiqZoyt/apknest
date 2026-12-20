@@ -2,8 +2,8 @@
   "appId": "pl.diagnostyka.mobile",
   "slug": "diagnostyka-wiecej-niz-wynik",
   "title": "Diagnostyka - więcej niż wynik",
-  "summary": "Quick notifications and checking test results - convenient as never before!",
-  "description": "Monitor your health quickly and conveniently with the Diagnostyka app! It always has your test results and tools to support preventive care at your fingertips.\n\nThe app features:\n\n• Secure account verification via mObywatel or mojeID.\n• Login using a PIN or biometrics to protect your data.\n• Complete history of test results from the last 10 years (for verified users).\n• Push notifications when new results are available.\n• Ability to save and share results in PDF format.\n• Free and professional interpretation of test results in an accessible format thanks to Labplus.\n• A dashboard with quick access to the app's most important features.\n• Prophylactometer - a tool that shows your preventive care level and helps you maintain regular tests.\n• LiDia Assistant - a chat that, based on symptoms, suggests which tests are worth getting done.\n• A store with a wide range of packages and individual tests.\n• BMI calculator - a simple way to monitor your weight and fitness.\n• A search engine for Diagnostyka Collection Points in your area.\n\nYou can read the current terms and conditions of the app at: https://diag.pl/pacjent/regulaminy-aplikacji/\n\nThe mobile app does not diagnose and does not replace the services of a physician. It does not constitute medical advice, diagnosis, or treatment. If you experience any concerning symptoms or before making any health-related decisions, consult your doctor.",
+  "summary": "Quick notifications and checking test results - more convenient than ever!",
+  "description": "Monitor your health quickly and conveniently with the Diagnostyka app! It always has your test results and tools to support preventive care at your fingertips.\n\nThe app features:\n\n• Secure account verification via mObywatel or mojeID.\n• Login using a PIN or biometrics to protect your data.\n• Complete history of test results from the last 10 years (for verified users).\n• Push notifications when new results are available.\n• Ability to save and share results in PDF format.\n• Free and professional interpretation of test results in an accessible format thanks to Labplus.\n• A dashboard with quick access to the app's most important features.\n• Prophylactometer - a tool that shows your preventive care level and helps you maintain regular tests.\n• LiDia Assistant - a chat that, based on symptoms, suggests which tests are worth getting.\n• A store with a wide range of packages and individual tests.\n• BMI calculator - a simple way to monitor your weight and fitness.\n• A search engine for Diagnostyka Collection Points in your area.\n\nYou can read the current terms and conditions of the app at: https://diag.pl/pacjent/regulaminy-aplikacji/\n\nThe mobile app does not diagnose and does not replace the services of a physician. It does not constitute medical advice, diagnosis, or treatment. If you experience any concerning symptoms or before making any health-related decisions, consult your doctor.",
   "developer": "Diagnostyka Digital Hub",
   "developerWebsite": "",
   "genre": "Medical",
@@ -37,7 +37,7 @@
   "updated": "2026-10-26",
   "recentChanges": "Co nowego w wersji 2.5:\n• Terminy badań w Profilaktometrze - sprawdzisz, kiedy zbliża się Twój termin powtórzenia badań, wyznaczony na podstawie Twoich wyników.\n• Poprawki techniczne - usprawniliśmy działanie aplikacji, jej stabilność i szybkość wczytywania danych.",
   "playUrl": "https://play.google.com/store/apps/details?id=pl.diagnostyka.mobile&hl=en&gl=us",
-  "privacyPolicy": "https://diag.pl/pacjent/aktualny-regulamin-aplikacji-mobilnej/",
+  "privacyPolicy": "https://diag.pl/pacjent/polityka-prywatnosci-diagnostyka-aplikacja-mobilna/",
   "versionHistory": [
     {
       "version": "2.5.0",
@@ -150,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-16T12:38:56.151Z"
+  "fetchedAt": "2026-12-20T06:32:08.620Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 2107,
+  "ratings": 2111,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.1.0",
+  "version": "8.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jun 15, 2021",
-  "updated": "2026-12-09",
-  "recentChanges": "¡Nueva versión de ManejaSV!\n• Nuevo diseño más claro y fácil de usar.\n• Modo oscuro: elige claro, oscuro o el del sistema en Mi cuenta.\n• Perfil de conductor: indica tu tipo de licencia y tu etapa de preparación para recomendarte qué estudiar.\n• Ranking renovado.\n• Lectura por voz de preguntas, respuestas y explicación.\n• Tu progreso se guarda en tu cuenta.\n• Mejoras de rendimiento y correcciones.",
+  "updated": "2026-12-16",
+  "recentChanges": "Mejoras de diseño y estabilidad, y corrección de errores menores.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.manejasv.examendemanejoelsalvador&hl=en&gl=us",
   "privacyPolicy": "https://manejasv.com/politicas.html",
   "versionHistory": [
+    {
+      "version": "8.2.0",
+      "date": "2026-12-16",
+      "changes": "Mejoras de diseño y estabilidad, y corrección de errores menores."
+    },
     {
       "version": "8.1.0",
       "date": "2026-12-09",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-14T15:50:12.565Z"
+  "fetchedAt": "2026-12-20T06:38:49.994Z"
 }

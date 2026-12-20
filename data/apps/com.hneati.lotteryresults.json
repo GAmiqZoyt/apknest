@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 6437,
+  "ratings": 6460,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1148",
+  "version": "1150",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Mar 20, 2020",
-  "updated": "2026-12-05",
-  "recentChanges": "Bug fixes",
+  "updated": "2026-12-17",
+  "recentChanges": "Bug fixes\n26120401",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hneati.lotteryresults&hl=en&gl=us",
   "privacyPolicy": "https://www.kotipathi.lk/privacy",
   "versionHistory": [
+    {
+      "version": "1150",
+      "date": "2026-12-17",
+      "changes": "Bug fixes\n26120401"
+    },
     {
       "version": "1148",
       "date": "2026-12-05",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sri-lanka-lottery-results/com.hneati.lotteryresults",
+    "checkedAt": "2026-12-20T06:27:29.899Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Sri Lanka Lottery Results APK Download",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:47:39.784Z"
+  "fetchedAt": "2026-12-20T06:27:29.627Z"
 }

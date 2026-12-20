@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 19038,
+  "ratings": 19063,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.9.8",
+  "version": "2.9.72",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 21, 2021",
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "recentChanges": "Updated the Android app with native support for Android 17.\nSupport for Wallpaper Engine 2.9 Features\nAdded shadow mapping with a shadow quality option.\nReplaced the playlist duration picker to fix a crash on certain Android 15 devices.\nFixed several rare crashes and rendering issues.",
   "playUrl": "https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient&hl=en&gl=us",
   "privacyPolicy": "https://www.wallpaperengine.io/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.9.72",
+      "date": "2026-12-18",
+      "changes": "Updated the Android app with native support for Android 17.\nSupport for Wallpaper Engine 2.9 Features\nAdded shadow mapping with a shadow quality option.\nReplaced the playlist duration picker to fix a crash on certain Android 15 devices.\nFixed several rare crashes and rendering issues."
+    },
     {
       "version": "2.9.8",
       "date": "2026-12-10",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T15:59:51.783Z"
+  "fetchedAt": "2026-12-20T06:39:47.451Z"
 }

@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 12761,
+  "ratings": 12813,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.4.0-prod",
+  "version": "3.4.1-prod",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 31, 2021",
-  "updated": "2026-10-15",
-  "recentChanges": "• The sign-up process has been further simplified — faster start, fewer steps.\n• You can add your TWINT account to confirm selected TWINT transactions when an additional security check is required, provided your bank supports this.\n• IMPORTANT: For support inquiries, please contact your bank. It is your primary point of contact for all customer matters.",
+  "updated": "2026-11-03",
+  "recentChanges": "• Minor improvements and optimizations.\n• IMPORTANT: For support inquiries, please contact your bank. It is your primary point of contact for all customer matters.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sixgroup.debixplus&hl=en&gl=us",
   "privacyPolicy": "https://www.six-group.com/de/site/debix-plus/terms-of-use.html",
   "versionHistory": [
+    {
+      "version": "3.4.1-prod",
+      "date": "2026-11-03",
+      "changes": "• Minor improvements and optimizations.\n• IMPORTANT: For support inquiries, please contact your bank. It is your primary point of contact for all customer matters."
+    },
     {
       "version": "3.4.0-prod",
       "date": "2026-10-15",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:33:22.080Z"
+  "fetchedAt": "2026-12-20T06:28:01.130Z"
 }

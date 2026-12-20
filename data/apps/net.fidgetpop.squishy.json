@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 12818,
+  "ratings": 15725,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.0.14",
+  "version": "0.0.16",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 20, 2026",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=net.fidgetpop.squishy&hl=en&gl=us",
   "privacyPolicy": "https://feelbit.net/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "0.0.16",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "0.0.14",
       "date": "2026-12-16",
@@ -65,7 +70,18 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "net.fidgetpop.squishy",
+    "net.gamebitapp.chess",
+    "net.gamebitapp.hiddencat",
+    "net.gamebitapp.color",
+    "net.gamebitapp.match",
+    "net.gamebitapp.brain",
+    "net.gamebitapp.nonogram",
+    "net.gamebitapp.archer",
+    "net.gamebitapp.shogi",
+    "net.gamebitapp.xiangqi"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/fidgetpop-lock-screen-toys/net.fidgetpop.squishy",
     "checkedAt": "2026-12-12T15:48:13.700Z"
@@ -162,5 +178,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:29:23.097Z"
+  "fetchedAt": "2026-12-20T06:28:11.377Z"
 }
