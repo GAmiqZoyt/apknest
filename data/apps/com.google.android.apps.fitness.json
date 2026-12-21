@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 689087,
+  "ratings": 689089,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "Varies with device",
@@ -57,7 +57,10 @@
     "com.google.android.apps.nbu.files",
     "com.google.android.apps.subscriptions.red"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/google-fit-activity-tracking/com.google.android.apps.fitness",
+    "checkedAt": "2026-12-21T07:32:41.281Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Google Fit: Activity Tracking APK Download",
@@ -155,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:39:58.443Z"
+  "fetchedAt": "2026-12-21T07:32:40.807Z"
 }

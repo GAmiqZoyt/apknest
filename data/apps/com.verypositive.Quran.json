@@ -28,17 +28,22 @@
   "ratings": 11978,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.8.8(3)",
+  "version": "5.8.9(1)",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 30, 2011",
-  "updated": "2026-12-07",
-  "recentChanges": "Bugs fixes",
+  "updated": "2026-12-18",
+  "recentChanges": "What&#39;s new in this update:\n• Balanced audio volume across all reciters for a smoother listening experience.\n• Bug fixes and performance improvements to search and weekly goals.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.verypositive.Quran&hl=en&gl=us",
   "privacyPolicy": "https://quranapp.org/privacy",
   "versionHistory": [
+    {
+      "version": "5.8.9(1)",
+      "date": "2026-12-18",
+      "changes": "What&#39;s new in this update:\n• Balanced audio volume across all reciters for a smoother listening experience.\n• Bug fixes and performance improvements to search and weekly goals."
+    },
     {
       "version": "5.8.8(3)",
       "date": "2026-12-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/the-holy-quran-english/com.verypositive.Quran",
+    "checkedAt": "2026-12-21T07:33:33.819Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "The Holy Quran - English APK Download for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:39:22.374Z"
+  "fetchedAt": "2026-12-21T07:33:33.419Z"
 }

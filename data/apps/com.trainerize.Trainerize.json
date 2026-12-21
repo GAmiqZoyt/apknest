@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 13623,
+  "ratings": 13655,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.20.0",
+  "version": "8.20.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 4, 2014",
-  "updated": "2026-12-07",
+  "updated": "2026-12-16",
   "recentChanges": "Bug fixes and performance updates.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.trainerize.Trainerize&hl=en&gl=us",
   "privacyPolicy": "https://www.trainerize.com/privacy/",
   "versionHistory": [
+    {
+      "version": "8.20.4",
+      "date": "2026-12-16",
+      "changes": "Bug fixes and performance updates."
+    },
     {
       "version": "8.20.0",
       "date": "2026-12-07",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/trainerize/com.trainerize.Trainerize",
+    "checkedAt": "2026-12-21T07:33:13.008Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ABC Trainerize APK for Android",
@@ -152,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:17.380Z"
+  "fetchedAt": "2026-12-21T07:33:12.388Z"
 }

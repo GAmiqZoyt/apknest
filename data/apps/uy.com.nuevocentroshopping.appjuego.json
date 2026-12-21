@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.0.3",
+  "version": "1.0.5",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-05",
-  "recentChanges": "Mejoras de alcance y performance",
+  "updated": "2026-12-14",
+  "recentChanges": "Mejoras en el rendimiento del dispositivo",
   "playUrl": "https://play.google.com/store/apps/details?id=uy.com.nuevocentroshopping.appjuego&hl=en&gl=us",
   "privacyPolicy": "https://nuevocentroshopping.com.uy/",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-14",
+      "changes": "Mejoras en el rendimiento del dispositivo"
+    },
     {
       "version": "1.0.3",
       "date": "2026-12-05",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:02:26.457Z"
+  "fetchedAt": "2026-12-21T07:36:49.530Z"
 }

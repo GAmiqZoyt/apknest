@@ -1,0 +1,154 @@
+{
+  "appId": "com.kyperionstudio.ac3play",
+  "slug": "ac3play-ac3-eac3-video-player",
+  "title": "Ac3play: AC3 EAC3 Video Player",
+  "summary": "AC3 EAC3 video player: lift quiet dialogue, fix audio delay, no file access",
+  "description": "Ac3play is an AC3 EAC3 video player for videos stored on your phone, with AC3 audio support built in. It restores sound to supported AC3, E-AC3 and TrueHD tracks that may play silently in other players, with playback and processing on your device.\n\nWHY IT HELPS\nA movie or lecture that plays with no sound, or with voices far quieter than the music, is frustrating when the file is already on your phone. Ac3play is built for that moment: open the file, check which audio track is playing, lift the dialogue and correct the timing. Everything stays on the device, so there is nothing to sign in to and nothing to wait for.\n\nPLAY LOCAL VIDEOS\nOpen MKV, MP4, WebM, M4V, MOV, AVI and TS/M2TS files from a file picker, or use Android’s “Open with” option from a file manager, browser download or messaging app. Add a folder using the system folder picker. Ac3play does not request storage permission. AC3 is supported by open-source audio decoders, the same across phones. E-AC3 also works without relying on a separate decoder supplied by your device.\n\nCLEARER DIALOGUE AND AUDIO CONTROLS\nMultichannel 5.1 and 7.1 audio is mixed down to stereo, with the center dialogue channel raised. Tap Clear voice for a +4 dB dialogue lift in one step. A limiter at −1 dBFS helps prevent loud scenes from distorting. Pro adds stronger Clear voice up to +12 dB, Night mode for steadier volume, and a choice of downmix formula. The standard audio delay range is ±100 ms in 50 ms steps; Pro extends it to ±500 ms in 10 ms steps. The setting is remembered per file. These controls correct sync without changing the video and stay close to playback, with no separate conversion step.\n\nTRACKS AND PLAYBACK\nAs an AC3 EAC3 video player, Ac3play shows exactly which track is playing and why.\nThe Tracks screen provides an inspector for every video and audio track in a file. Check codec, channel layout, language, decoder and status: Playing, Ready, Fallback or Unsupported. If a track cannot be decoded, Ac3play can select another automatically and explain why. The inspector warns that very high-bitrate HEVC 10-bit video may stutter on weaker phones. Set playback speed from 0.25× to 2× with natural voices, or up to 3× with Pro. Adjust volume up to 150%, use brightness and volume swipes, and seek with ±10-second buttons or a double-tap. Picture-in-picture, resume from where you stopped and a Continue watching list help you pick up later. The inspector makes the selected audio path visible.\n\nPRO OPTIONS\nPro includes stronger Clear voice adjustment, wider and finer audio sync, playback speeds above 2×, more library folders and inspector report export. Per-folder profiles apply voice, delay and speed settings to videos in a folder. Pro is available as a one-off Lifetime purchase or a subscription. Some Pro tools can be unlocked for an hour by watching a short video.\n\nPRIVACY AND LIMITS\nNo account is needed and videos are not uploaded; files are processed only on the phone. The video screen never shows ads, though the library screen may display a banner. Audio plays only while Ac3play is open; background playback is not available yet. DTS and DTS-HD audio are not supported yet. Very high-bitrate HEVC 10-bit files may stutter on less capable phones. Support depends on the audio and video tracks in the file.\n\nOPEN-SOURCE COMPONENTS\nAc3play uses FFmpeg libraries under LGPL v2.1 or later and AndroidX Media3 under Apache 2.0. Licence information is available in Settings.\n\nWHAT TO EXPECT\n- Local video playback with AC3, E-AC3 and TrueHD audio decoding.\n- Stereo dialogue lift, per-file sync adjustment and track inspection.\n- DTS and DTS-HD are not supported yet; background playback is not available.",
+  "developer": "Kyperion Studio",
+  "developerWebsite": "",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZrW0wAE2my9PpTa0UPa-_MOrSWwGT41EOjEzUlhNFdCrF-OrseFM0JjdfzYaY-U3YN-Wj1nZIyDg170FrfHoUhcfyYDyQr",
+  "headerImage": "https://play-lh.googleusercontent.com/4AzrmQxwmovA65ClcTln5r9m11EN6xBUiqEAzxO1oVkjSsZ8994H-SEmIh5lwe9mKADot4E-BpT3AXiA9io_S78",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/WO-laQDUkWHY7RGuIyOD9OfLpPMRYB4cApauUk2Mc71aAxY4gtzi8zXo_E3tnompLTinsa32XDpnKl3N-RhjmTU",
+    "https://play-lh.googleusercontent.com/lZHvlD2yiYRZbuADcRCnpS769Isf7oy718vQIs-2EMgKwzzLsj1JJp6PWZywJNZ0uYzRV6T8MxJMNfPEWkch",
+    "https://play-lh.googleusercontent.com/plsp8t7f6JF3CTMO1nOCTgewF97POrdwEAXjZKGpXvlpjTlDR2nVuQWjcO3wKt4jm0M0SYACNQ-yf3Ns6tyX",
+    "https://play-lh.googleusercontent.com/w4mqWJhIUe72V2hzb_5CxdUTbDSndIqZxDZ2KweVK38UPorhQcZWjRXQD3nlPgsi7nsAehON3gJYVn6KW-lfzQ",
+    "https://play-lh.googleusercontent.com/9-JF_h6ChQhDGrUDpseVObIzUH5kk1xwZ4_ikbcQaal-v3bxrFS0YtjVhgmEsfBnAMEk1hd5IPlpf5OrcFjaCA",
+    "https://play-lh.googleusercontent.com/0LD4O8etXyRgeNbHgl0w_6dusv-fAEGvW9aiBj-aSxcV5_0m0EULvaGmX5rdz03tvOP_3DdO3HnymqLQehKvyQ",
+    "https://play-lh.googleusercontent.com/hQ8Qk2Qjw6-hCXMG6xc7DMGaqk_uOrgcABB4d-wKi04Rre1B9xxihv_dbaXTeryQ2eePT72NNfOteun1EARvvlA",
+    "https://play-lh.googleusercontent.com/X2mNipka1ZPU-qxaMY0IrFDQ-UJRDU6m8e-iglE7UXAD6Y_GnL8UM6hJdaXnbRQkRV9OPmK1TlZHT3DgbcPTvA"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.0.2",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Dec 8, 2026",
+  "updated": "2026-12-12",
+  "recentChanges": "New app icon with a coloured background, easier to spot on light and dark home screens.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.kyperionstudio.ac3play&hl=en&gl=us",
+  "privacyPolicy": "https://ac3play.kyperionstudio.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-12",
+      "changes": "New app icon with a coloured background, easier to spot on light and dark home screens."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ac3play-ac3-eac3-video-player/com.kyperionstudio.ac3play",
+    "checkedAt": "2026-12-21T07:18:34.126Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Ac3play APK Download for Android",
+    "metaDescription": "Download Ac3play: AC3 EAC3 Video Player for Android. Fix quiet dialogue, sync audio, and play local videos securely without signing in.",
+    "intro": [
+      "Ac3play: AC3 EAC3 Video Player is a handy video application developed by Kyperion Studio for Android 7.0 and newer devices. It is designed for anyone who wants to play locally stored video files that have AC3, E-AC3, or TrueHD audio tracks which might otherwise play silently on standard media players.",
+      "The application helps users easily handle audio issues by lifting quiet dialogue, correcting timing delays, and mixing multichannel sound down to stereo right on the device. With no storage permission required and no account setup needed, it offers a straightforward way to watch videos stored directly on your phone."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Built-in AC3 Support",
+        "text": "Plays supported AC3, E-AC3, and TrueHD audio tracks that usually remain silent in other players, processing everything directly on your phone."
+      },
+      {
+        "title": "Clear Voice Controls",
+        "text": "Mixes 5.1 and 7.1 multichannel audio down to stereo while raising the center dialogue channel to make speech much easier to hear."
+      },
+      {
+        "title": "Detailed Track Inspector",
+        "text": "Inspects every video and audio track to check the codec, channel layout, language, decoder, and current status."
+      },
+      {
+        "title": "Playback Speed Adjustment",
+        "text": "Lets you set playback speeds ranging from 0.25x to 2x with natural-sounding voices, alongside volume boosts up to 150 percent."
+      },
+      {
+        "title": "Handy Gestures and Controls",
+        "text": "Offers brightness and volume swipes, plus and minus ten-second skip buttons, double-tap seeking, and picture-in-picture mode."
+      },
+      {
+        "title": "Per-File Sync Settings",
+        "text": "Adjusts audio delay and remembers your preferred settings for each individual file so you do not have to fix it twice."
+      }
+    ],
+    "benefits": [
+      "Fixes silent or quiet dialogue in videos stored on your phone.",
+      "Processes all files locally on your device without needing an account.",
+      "Does not request storage permissions to open and play your local files.",
+      "Automatically selects workable tracks if a specific decoder fails.",
+      "Keeps the video screen completely free of advertisements."
+    ],
+    "useCases": [
+      {
+        "title": "Watching Lectures and Movies",
+        "text": "Great for playing downloaded videos where background music or sound effects completely drown out the people speaking."
+      },
+      {
+        "title": "Fixing Audio Sync Issues",
+        "text": "Helps correct timing mismatches between the video and the audio track without altering the actual video file."
+      },
+      {
+        "title": "Inspecting Media Files",
+        "text": "Allows you to check detailed codec, language, and channel layout information for any video stored on your mobile device."
+      }
+    ],
+    "pros": [
+      "No sign-in or account creation required.",
+      "Processes files locally to protect your privacy.",
+      "Includes a built-in limiter to prevent loud audio scenes from distorting.",
+      "Ad-free viewing experience on the main video playback screen."
+    ],
+    "cons": [
+      "DTS and DTS-HD audio formats are not supported yet.",
+      "Background audio playback is currently unavailable while the app is closed.",
+      "Very high-bitrate HEVC 10-bit files may stutter on less powerful phones."
+    ],
+    "whatsNew": "The latest version features a brand new app icon with a coloured background, making it much easier to spot on both light and dark home screens.",
+    "faqs": [
+      {
+        "q": "Is Ac3play free to download and use?",
+        "a": "Yes, it is a free app available to install, with optional in-app purchases and optional tools available."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it processes videos entirely on your device and does not require you to sign in or upload your personal files."
+      },
+      {
+        "q": "Does Ac3play require storage permission?",
+        "a": "No, the application does not request storage permission, allowing you to open files using a file picker or system sharing options."
+      },
+      {
+        "q": "Does it support DTS audio tracks?",
+        "a": "DTS and DTS-HD audio formats are not supported at this time."
+      },
+      {
+        "q": "Can audio play in the background?",
+        "a": "Audio plays only while Ac3play is actively open, as background playback is not available yet."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 7.0 or higher to run properly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.2",
+    "writtenAt": "2026-12-21T07:54:16.157Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-21",
+  "fetchedAt": "2026-12-21T07:18:33.698Z"
+}

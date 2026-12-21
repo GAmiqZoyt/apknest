@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.5.0.2",
+  "version": "1.5.0.3",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 7, 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "recentChanges": "Loans\n• Loan refinancing is now available in the app.\n• Loan insurance is now available above the standard limit.\n• Improved loan term change.\nPayments\n• Redesigned payments: search and new categories to find the right service faster.\nCards\n• Redesigned card order screen.\n• Clearer card closure flow with expired, blocked and error states.\n• Expired and closed virtual cards can now be deleted.\nBug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.IpotekaMobile.v2&hl=en&gl=us",
   "privacyPolicy": "https://www.ipotekabank.uz/politika-konfidentsialnosti-mobilnogo-prilozheniya-.php",
   "versionHistory": [
+    {
+      "version": "1.5.0.3",
+      "date": "2026-12-17",
+      "changes": "Loans\n• Loan refinancing is now available in the app.\n• Loan insurance is now available above the standard limit.\n• Improved loan term change.\nPayments\n• Redesigned payments: search and new categories to find the right service faster.\nCards\n• Redesigned card order screen.\n• Clearer card closure flow with expired, blocked and error states.\n• Expired and closed virtual cards can now be deleted.\nBug fixes and stability improvements."
+    },
     {
       "version": "1.5.0.2",
       "date": "2026-12-15",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:28:17.360Z"
+  "fetchedAt": "2026-12-21T07:28:04.493Z"
 }

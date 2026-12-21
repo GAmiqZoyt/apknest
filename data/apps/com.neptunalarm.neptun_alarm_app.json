@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 37450,
+  "ratings": 37785,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.3.12",
+  "version": "3.5.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 22, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "• A new “Power” screen: a yellow card shows at once whether the power is on, and for how long.\n• Today&#39;s and tomorrow&#39;s schedule. With no connection I show the last saved one.\n• The places you already added move over by themselves.\n• Drones on the map move along their course again; marks with no course no longer clutter the map.",
+  "updated": "2026-12-21",
+  "recentChanges": "• Switch between the map and power outage schedules from the center of the navigation bar.\n• Find map layers, location controls and saved places in the menu, leaving more space for the map.\n• Fixed duplicate markers after reconnecting.\n• Reduced redundant requests when loading ads.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.neptunalarm.neptun_alarm_app&hl=en&gl=us",
   "privacyPolicy": "https://neptun.in.ua/privacy",
   "versionHistory": [
+    {
+      "version": "3.5.1",
+      "date": "2026-12-21",
+      "changes": "• Switch between the map and power outage schedules from the center of the navigation bar.\n• Find map layers, location controls and saved places in the menu, leaving more space for the map.\n• Fixed duplicate markers after reconnecting.\n• Reduced redundant requests when loading ads."
+    },
     {
       "version": "3.3.12",
       "date": "2026-12-16",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:27:11.156Z"
+  "fetchedAt": "2026-12-21T07:27:26.979Z"
 }

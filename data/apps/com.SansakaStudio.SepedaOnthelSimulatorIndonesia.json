@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.1.7",
+  "version": "1.1.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 17, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "",
+  "updated": "2026-12-21",
+  "recentChanges": "• Performa saat mulai balapan mabar ditingkatkan.\n• Tampilan sepeda dan lingkungan saat replay serta ekspor video mabar diperbaiki.\n• Penanganan unduhan aset setelah tutorial diperbaiki.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.SansakaStudio.SepedaOnthelSimulatorIndonesia&hl=en&gl=us",
   "privacyPolicy": "https://sansakastudio.biz.id/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.8",
+      "date": "2026-12-21",
+      "changes": "• Performa saat mulai balapan mabar ditingkatkan.\n• Tampilan sepeda dan lingkungan saat replay serta ekspor video mabar diperbaiki.\n• Penanganan unduhan aset setelah tutorial diperbaiki."
+    },
     {
       "version": "1.1.7",
       "date": "2026-12-17",
@@ -186,5 +191,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:25:23.824Z"
+  "fetchedAt": "2026-12-21T07:23:16.877Z"
 }

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphZW0osRX9ss4GLqA3__9VcmOn_6m69GnV2mxdOESXpZ30Zsu_eEtNC3Oaz5cJTdu-GrXk6-KrDoZEgPiLpw-xmKhVuSZQs"
   ],
   "video": "",
-  "score": 4.8,
-  "ratings": 5596,
+  "score": 4.9,
+  "ratings": 5888,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.0.5",
+  "version": "2.0.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 6, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "Watch live games and challenge strong players. More reliable return to the table after a lost connection, and bug fixes.",
+  "updated": "2026-12-17",
+  "recentChanges": "More reliable return to your game, a new setting for messages at the table, and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.combe.dominoaz&hl=en&gl=us",
   "privacyPolicy": "https://mtqqjqdbijwhkkauzole.supabase.co/storage/v1/object/public/site/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.0.6",
+      "date": "2026-12-17",
+      "changes": "More reliable return to your game, a new setting for messages at the table, and bug fixes."
+    },
     {
       "version": "2.0.5",
       "date": "2026-12-09",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:33:00.265Z"
+  "fetchedAt": "2026-12-21T07:30:46.412Z"
 }

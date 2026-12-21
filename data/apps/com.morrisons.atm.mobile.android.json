@@ -28,7 +28,7 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "v0.489.2",
+  "version": "v0.490.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.morrisons.atm.mobile.android&hl=en&gl=us",
   "privacyPolicy": "https://my.morrisons.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "v0.490.1",
+      "date": "2026-12-14",
+      "changes": "1. User experience improvements\n2. Minor bug fixes and improvements\n3. Messaging improvements"
+    },
     {
       "version": "v0.489.2",
       "date": "2026-12-14",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:24:40.715Z"
+  "fetchedAt": "2026-12-21T07:22:39.980Z"
 }

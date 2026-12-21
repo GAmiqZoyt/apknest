@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 241931,
+  "ratings": 242198,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.4.60",
+  "version": "6.4.70",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 16, 2013",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "recentChanges": "This update contains stability improvements and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hellotalk&hl=en&gl=us",
   "privacyPolicy": "https://www.hellotalk.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "6.4.70",
+      "date": "2026-12-18",
+      "changes": "This update contains stability improvements and bug fixes."
+    },
     {
       "version": "6.4.60",
       "date": "2026-12-04",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/hellotalk-learn-languages/com.hellotalk",
+    "checkedAt": "2026-12-21T07:35:23.616Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "HelloTalk - Learn Languages APK Download",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:39:58.842Z"
+  "fetchedAt": "2026-12-21T07:35:23.180Z"
 }

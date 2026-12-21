@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/ElXg37X9tgqBdhzyRn5qE1eags2oUTf4WjuBw-zYdm-U4I1nujsgBwefMBpEB_Bw7c2ISz9xhoi-Op2ILGkDJQ"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
+  "score": 3.2,
+  "ratings": 887,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 11, 2024",
-  "updated": "2026-12-12",
-  "recentChanges": "Fixed switching between children and between schools.\nFixed the PIN screen getting stuck after a cancelled security check.",
+  "updated": "2026-12-15",
+  "recentChanges": "გავაუმჯობესეთ ავტორიზაცია ნელი ინტერნეტის დროს.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lms.ejournal&hl=en&gl=us",
   "privacyPolicy": "https://onlineschool.emis.ge/privacy_policy",
   "versionHistory": [
+    {
+      "version": "2.0.2",
+      "date": "2026-12-15",
+      "changes": "გავაუმჯობესეთ ავტორიზაცია ნელი ინტერნეტის დროს."
+    },
     {
       "version": "2.0.1",
       "date": "2026-12-12",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T16:03:36.647Z"
+  "fetchedAt": "2026-12-21T07:37:31.463Z"
 }

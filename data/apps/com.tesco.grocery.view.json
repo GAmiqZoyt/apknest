@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 240588,
+  "ratings": 241034,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "26.20.1",
+  "version": "26.20.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.tesco.grocery.view&hl=en&gl=us",
   "privacyPolicy": "https://www.tesco.com/help/privacy-and-cookies/privacy-centre/privacy-policy-information/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "26.20.2",
+      "date": "2026-12-11",
+      "changes": "You can now pay with Google Pay when shopping on Whoosh, F&amp;F Clothing and Marketplace.\nWe’ve also made some fixes and improvements to the app."
+    },
     {
       "version": "26.20.1",
       "date": "2026-12-01",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:24:34.159Z"
+  "fetchedAt": "2026-12-21T07:22:34.898Z"
 }

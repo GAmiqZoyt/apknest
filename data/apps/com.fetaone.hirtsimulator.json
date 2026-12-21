@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphbGTcpS5B36Z86JdySI3vysCzX2jFrS0-oJjdFwCIzz4kB5LZLSwxaHmVyi4efXbt5cVat6kw7kAk6-clA8z0J7kwgH5Jk"
   ],
   "video": "",
-  "score": 5,
-  "ratings": 11565,
-  "installs": "500,000+",
-  "minInstalls": 500000,
-  "version": "1.0.7",
+  "score": 4.8,
+  "ratings": 18581,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "1.0.8.1",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 3, 2026",
-  "updated": "2026-12-13",
-  "recentChanges": "🧥 FİYAKA clothing store is open: coats, leather jackets, hats, glasses, shoes. Try them on before you buy!\n🏁 Bike races: join when Hüsam calls and ride 2 laps against 5 rivals. Results are in your Notebook.\n🐕 Kör Rüstem has a new look, and his dog now runs and barks.\n📶 Money from jobs done offline is queued and confirmed once you reconnect.\n☁️ The game tells you when Google sign-in is busy.\n🐛 Fixed truck, wheelie and heist bugs.",
+  "updated": "2026-12-19",
+  "recentChanges": "- Stronger server infrastructure for a faster, more stable game.\n- Progress saving is more efficient; purchases are processed instantly.\n- Fixed delivery items staying in hand after Ece&#39;s shift ends.\n- Unfinished jobs now close properly after fainting or a new day.\n- Carried items are hidden while driving.\n- Fixed the camera clipping into walls in home scenes.\n- Various bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fetaone.hirtsimulator&hl=en&gl=us",
   "privacyPolicy": "https://legal.feta-one.com/games/hirt-simulator/privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.8.1",
+      "date": "2026-12-19",
+      "changes": "- Stronger server infrastructure for a faster, more stable game.\n- Progress saving is more efficient; purchases are processed instantly.\n- Fixed delivery items staying in hand after Ece&#39;s shift ends.\n- Unfinished jobs now close properly after fainting or a new day.\n- Carried items are hidden while driving.\n- Fixed the camera clipping into walls in home scenes.\n- Various bug fixes."
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-13",
@@ -165,5 +170,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T06:51:15.847Z"
+  "fetchedAt": "2026-12-21T07:26:34.060Z"
 }

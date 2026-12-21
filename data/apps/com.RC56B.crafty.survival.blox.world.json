@@ -20,21 +20,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphbAyluuzym0GTlZicsM45cY0uj2yuIt6VdgXeKUDd6rQn2ivAyhcSPDpbOIr_8dRBsYew_gLGZCqZUuhn3h4gGmM3XEDw"
   ],
   "video": "",
-  "score": 3,
-  "ratings": 634,
+  "score": 3.1,
+  "ratings": 754,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.0.046",
+  "version": "0.0.048",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 26, 2026",
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC56B.crafty.survival.blox.world&hl=en&gl=us",
   "privacyPolicy": "https://sprigame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.0.048",
+      "date": "2026-12-18",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.0.046",
       "date": "2026-12-14",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T16:03:59.033Z"
+  "fetchedAt": "2026-12-21T07:37:44.575Z"
 }

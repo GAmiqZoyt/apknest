@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 58926,
+  "ratings": 59242,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.273.0",
+  "version": "2.273.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 29, 2023",
-  "updated": "2026-12-16",
-  "recentChanges": "Send money using a phone number!\nSending money to other UKRSIBBANK customers is now even easier! Simply select a contact from your phonebook. No more long card numbers, just a few taps and you&#39;re done!\nMake receiving money just as easy! Give your consent to use your phone number for transfers so your friends and family can easily send you money. We&#39;ve made sure the experience is convenient and gives you peace of mind, while keeping you in control.",
+  "updated": "2026-12-17",
+  "recentChanges": "We’ve made several improvements and optimizations to ensure faster, more stable, and smoother app performance.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ukrsibbank.uso.android&hl=en&gl=us",
   "privacyPolicy": "https://ukrsibbank.com/povidomlennia-pro-zakhyst-personalnykh-danykh/",
   "versionHistory": [
+    {
+      "version": "2.273.1",
+      "date": "2026-12-17",
+      "changes": "We’ve made several improvements and optimizations to ensure faster, more stable, and smoother app performance."
+    },
     {
       "version": "2.273.0",
       "date": "2026-12-16",
@@ -158,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:27:17.162Z"
+  "fetchedAt": "2026-12-21T07:27:35.966Z"
 }

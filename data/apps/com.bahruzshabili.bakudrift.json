@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.0.25",
+  "version": "1.0.28",
   "androidVersion": "8.0",
-  "contentRating": "Everyone",
+  "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 22, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "New in 1.0.25:\n• Night mode is back: pick day or night\n• Police impound lots, lower fines\n• Analog pedals: press gas a little or a lot (Settings)\n• Pass other cars really close without bumping\n• New &quot;No Ads&quot; pack\n• No full-screen ads during gameplay\n• No ads while you stream or record the screen\n• Fixes and smoother play",
+  "updated": "2026-12-19",
+  "recentChanges": "New in 1.0.28:\n• Get out of the car and walk the city\n• Street fights: punch, kick, jump\n• Hospital and ambulances\n• Start and stop the engine with the key\n• New siren sounds in the garage\n• Your car&#39;s spot on the map and a green arrow\n• Fixed hits not counting in Survive\n• Lighter city and fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bahruzshabili.bakudrift&hl=en&gl=us",
   "privacyPolicy": "https://13ahruz.github.io/baku-drift/privacy.html?app=avtosh",
   "versionHistory": [
+    {
+      "version": "1.0.28",
+      "date": "2026-12-19",
+      "changes": "New in 1.0.28:\n• Get out of the car and walk the city\n• Street fights: punch, kick, jump\n• Hospital and ambulances\n• Start and stop the engine with the key\n• New siren sounds in the garage\n• Your car&#39;s spot on the map and a green arrow\n• Fixed hits not counting in Survive\n• Lighter city and fixes"
+    },
     {
       "version": "1.0.25",
       "date": "2026-12-16",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:32:57.387Z"
+  "fetchedAt": "2026-12-21T07:30:44.231Z"
 }

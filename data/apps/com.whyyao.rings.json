@@ -23,21 +23,26 @@
     "https://play-lh.googleusercontent.com/BM42t1gH7JKOba2DT7NtbwY2l5klE-ieFbJQ42eCStd3hqMCp53M_ybg-SCFY9uW6Do_ErJWmkhc9luVhzoRQSM"
   ],
   "video": "",
-  "score": 4.4,
-  "ratings": 85,
+  "score": 4.2,
+  "ratings": 87,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "2.6.0",
+  "version": "3.0.1",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 13, 2024",
-  "updated": "2026-11-04",
-  "recentChanges": "- Guided Breathing: pick Relax, Box or Sleep\n- Workouts moved to the Summary tab",
+  "updated": "2026-12-14",
+  "recentChanges": "- Fixes a crash on launch for some people who changed their Move or Steps goal type.\n- Trends: every tile now uses its own time window, says when it is still waiting for data, and has an info sheet that explains the numbers.\n- Screens load faster while Health Connect history syncs in the background.\n- Better translations in 11 languages.\n- Fixes and polish across the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.whyyao.rings&hl=en&gl=us",
   "privacyPolicy": "https://ruoxinyou.github.io/rice-studio/rings/privacy",
   "versionHistory": [
+    {
+      "version": "3.0.1",
+      "date": "2026-12-14",
+      "changes": "- Fixes a crash on launch for some people who changed their Move or Steps goal type.\n- Trends: every tile now uses its own time window, says when it is still waiting for data, and has an info sheet that explains the numbers.\n- Screens load faster while Health Connect history syncs in the background.\n- Better translations in 11 languages.\n- Fixes and polish across the app."
+    },
     {
       "version": "2.6.0",
       "date": "2026-11-04",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/rings-fitness-tracking-hub/com.whyyao.rings",
+    "checkedAt": "2026-12-21T07:33:14.535Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Rings: Fitness Tracking Hub APK - Download for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:18.873Z"
+  "fetchedAt": "2026-12-21T07:33:14.233Z"
 }

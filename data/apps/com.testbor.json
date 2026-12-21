@@ -1,0 +1,148 @@
+{
+  "appId": "com.testbor",
+  "slug": "ziyoly",
+  "title": "Ziyoly",
+  "summary": "Har bir o‘quvchi uchun zamonaviy va shaxsiy ta'lim platformasi",
+  "description": "Ziyoly bilim olishni oson, qiziqarli va samarali qiladi. Diagnostik baholash orqali bilim darajangizni aniqlang, siz uchun tavsiya etilgan mavzularni o‘rganing, interaktiv mashqlarni bajaring va rivojlanishingizni batafsil statistika orqali kuzatib boring.\n\n📚 Bir ilovada barcha fanlar\n• Matematika\n• Ingliz tili\n• Mantiqiy fikrlash\n• Tanqidiy fikrlash\n\n3 000 dan ortiq mavzu va milliarddan ortiq interaktiv mashqlar orqali bilimlaringizni bosqichma-bosqich rivojlantiring.\n\n🎯 Diagnostik baholash\nO‘quv jarayonini diagnostik testdan boshlang. Natijalar asosida bilim darajangiz aniqlanadi va siz uchun mos o‘quv yo‘li tavsiya etiladi.\n\n✍️ Interaktiv mashqlar\nBilimlaringizni turli formatdagi topshiriqlar orqali mustahkamlang.\n• Bir yoki bir nechta javobli testlar\n• Bo‘sh joyni to‘ldirish\n• Moslashtirish va saralash\n• Formula va hisoblash topshiriqlari\n• Rasmli savollar\n• Ochiq javobli topshiriqlar\n• Va boshqa interaktiv mashqlar\n\n🎥 Video tushuntirishlar\nHar bir mavzuni sodda va tushunarli video darslar orqali o‘rganing. Murakkab mavzularni istalgan vaqtda qayta ko‘rib chiqing.\n\n📊 Natijalaringizni kuzating\nBilimlaringiz qanday rivojlanayotganini batafsil statistikalar orqali kuzatib boring.\n• Kunlik hisobotlar\n• O‘zlashtirish darajasi\n• O‘sish dinamikasi\n• Smart Score\n• Shaxsiy progress\n\n🏆 Maqsad va yutuqlar\nKunlik maqsadlarni bajaring, yutuqlarni qo‘lga kiriting, reytinglarda ishtirok eting va muntazam o‘rganish odatini shakllantiring.\n\n👨‍👩‍👧 Ota-onalar uchun\nFarzandingizning o‘quv jarayoni, faolligi va natijalarini bir ilova orqali qulay kuzatib boring.\n\nNima uchun Ziyoly?\n✓ Individual o‘quv yo‘li\n✓ Diagnostik baholash tizimi\n✓ Interaktiv mashqlar va testlar\n✓ Video tushuntirishlar\n✓ Smart Score orqali bilim darajasini baholash\n✓ Batafsil statistika va hisobotlar\n✓ Muntazam yangilanadigan kontent\n✓ Qulay va zamonaviy interfeys\n\nZiyoly — matematika, ingliz tili, mantiqiy va tanqidiy fikrlash fanlarini o‘rganish, test ishlash, bilimlarni mustahkamlash va natijalarni kuzatish uchun yaratilgan zamonaviy ta'lim platformasi.\n\nBilim olishni yangi bosqichga olib chiqing. Bugunoq Ziyoly ilovasini yuklab oling va o‘rganishni boshlang!\n\nFokus rejimi\nOta-ona farzandi o‘quv topshiriqlarini bajarguncha qaysi ilovalardan foydalanishni cheklashni tanlaydi. Bu ixtiyoriy rejim uchun ruxsat berilganda, Ziyoly Android maxsus imkoniyatlar xizmatidan (AccessibilityService API) foydalanadi. Xizmat tanlangan ilova ochilganini aniqlaydi va topshiriqlar bajarilguncha unga kirishni vaqtincha cheklaydi. Qaysi ilova ochilgani haqidagi ma’lumot faqat telefonda qayta ishlanadi. Ota-ona o‘z PIN-kodi bilan rejimni vaqtincha to‘xtatishi yoki o‘chirishi mumkin.\n\nFocus mode\nParents can choose apps to restrict until their child completes learning tasks. With your permission, Ziyoly uses the Android AccessibilityService API to detect when a selected app opens and temporarily block access to it. Information about which app is open is processed only on the phone. Parents can pause or turn off Focus mode with their PIN.",
+  "developer": "Ziyoly Ta'lim platformasi",
+  "developerWebsite": "https://testbor.com",
+  "genre": "Education",
+  "genreId": "EDUCATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/3gFguLLQg-h8qX4qCpEMTz35jkaT6QewzProkiiQv6LDUKchMvjgGx8gKO_eiqEUASpXxhJEy0dhpzy-IoY3gQ",
+  "headerImage": "https://play-lh.googleusercontent.com/UI4D7hK0eguEzgiioWFyI3jfie53ddCtRJIov9X8x-DtmVu-78y8ThM3GjX9AmOh2GRD5weocXK56VTPUaNXyg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/OI6D8Y1ulJqu0VFl2hlx8uXDw-y8HZ3o2wvGKr-vFLR2mpZnkFS2qT212uVr632JllUkoIqMkMmwFpjFhU1_P_0",
+    "https://play-lh.googleusercontent.com/v9V3Zp04W-CnwekaGa7y-ZmvisBH6I4wsMI-6zFMRh2HmJk1I8EWlxaK-hSNE3IXmyIpXG9zn-4wsEn3W66M_A",
+    "https://play-lh.googleusercontent.com/MtGmwwtq9tJNeaaQUl01erjJnELfiupLJKtE3FOvOU8xZ-gH6CSP-iB3EVzo9MmQrWCGtG5gbQP2K3WOMUQOvw",
+    "https://play-lh.googleusercontent.com/VTdVxNZbj_HC7TFfNTej0siEc7i3wNLNESXVWfYXtMFVnxlUDZeaFVeYocJGjmOPavicBvtJV39k3vUtrHj2mA",
+    "https://play-lh.googleusercontent.com/yKzYNMeqYCG1R6xLvph_liI0UQ3im2K2qjWLH9F05kT8xj3p4X1WCgyvcJjdO4aU4czJQK7MoO_YZHnSAOnWfg",
+    "https://play-lh.googleusercontent.com/AduR1sl9f5OMrtPYmViqgDca8gFFJs5a3bWhBiLkkN3y3Zp4aEjtM-wHf9lhHoVUOOZAIYECMeVxtH4EAv7M",
+    "https://play-lh.googleusercontent.com/YJLDNjpLYyK7M_nZrc03-ve7l0o-A7h_Obv9aRNe3UQVVjD_iSqjm0OFUtnxZvL5h9G3wO0KCKqbzu26CHfKrQ",
+    "https://play-lh.googleusercontent.com/ThswMf30sxpGf14gED1kx2AgfLFGHTvaXUJ_pTMT75b0muzpXnATuo5pI9U-CrzllT0h3pMuiT-dpIW99cq5_A"
+  ],
+  "video": "",
+  "score": 5,
+  "ratings": 5010,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "2.3.2",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 12, 2024",
+  "updated": "2026-12-13",
+  "recentChanges": "Ba&#39;zi xato va kamchiliklar tuzatildi, ilova barqarorligi oshirildi",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.testbor&hl=en&gl=us",
+  "privacyPolicy": "https://testbor.com/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "2.3.2",
+      "date": "2026-12-13",
+      "changes": "Ba&#39;zi xato va kamchiliklar tuzatildi, ilova barqarorligi oshirildi"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ziyoly/com.testbor",
+    "checkedAt": "2026-12-21T07:28:08.499Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download Ziyoly APK",
+    "metaDescription": "Download the official Ziyoly app for Android to learn math, English, logic, and critical thinking with interactive exercises and video lessons.",
+    "intro": [
+      "Ziyoly is a modern and personal educational platform created by Ziyoly Ta'lim platformasi. Designed to make learning easy, engaging, and effective, it helps learners of all kinds develop their knowledge in a structured environment.",
+      "The platform covers subjects like mathematics, English, logical thinking, and critical thinking. With thousands of topics and interactive tasks, it provides a comprehensive learning journey right on your mobile device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Diagnostic Assessment",
+        "text": "Begin your learning journey with diagnostic tests that evaluate your current skill level and recommend a tailored study path."
+      },
+      {
+        "title": "Interactive Exercises",
+        "text": "Reinforce your knowledge through various formats such as multiple-choice questions, fill-in-the-blanks, matching, sorting, and formula calculations."
+      },
+      {
+        "title": "Video Explanations",
+        "text": "Understand every topic clearly through simple video lessons that you can rewatch whenever you need to review complex concepts."
+      },
+      {
+        "title": "Detailed Statistics",
+        "text": "Track your progress with daily reports, achievement levels, growth dynamics, Smart Score metrics, and personal statistics."
+      },
+      {
+        "title": "Parental Control and Focus Mode",
+        "text": "Parents can guide learning by temporarily restricting access to selected phone apps until study tasks are completed."
+      }
+    ],
+    "benefits": [
+      "Enjoy a completely free learning experience with no in-app purchases or ads.",
+      "Build consistent study habits by completing daily goals and earning achievements.",
+      "Study multiple subjects including math and English in one convenient place.",
+      "Monitor educational progress easily using detailed daily and weekly reports."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Skill Building",
+        "text": "Students can practice math, logic, and English daily through short exercises and track their personal improvement over time."
+      },
+      {
+        "title": "Parental Monitoring",
+        "text": "Parents can keep track of their child's learning activities and use Focus mode to ensure tasks are finished without digital distractions."
+      },
+      {
+        "title": "Targeted Review",
+        "text": "Learners can revisit difficult topics using video explanations and interactive tests to strengthen weak areas."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or hidden costs",
+      "Covers multiple core subjects like math, logic, and English",
+      "Includes diagnostic testing to create personalized study paths",
+      "Offers helpful parental tools and focus mode capabilities"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer to operate",
+      "Focus mode requires specific device accessibility permissions to function"
+    ],
+    "whatsNew": "Some bugs and flaws were fixed to improve overall app stability and performance.",
+    "faqs": [
+      {
+        "q": "Is the Ziyoly app free to download and use?",
+        "a": "Yes, Ziyoly is completely free and contains no ads or in-app purchases."
+      },
+      {
+        "q": "What Android version is required to run Ziyoly?",
+        "a": "The application requires Android 7.0 or a later version to install and run properly."
+      },
+      {
+        "q": "Does Ziyoly include video lessons?",
+        "a": "Yes, every topic features simple and clear video explanations to help you understand complex material."
+      },
+      {
+        "q": "How does Focus mode work for parents?",
+        "a": "Parents can select apps to restrict until learning tasks are finished, using a PIN to manage the mode."
+      },
+      {
+        "q": "What subjects can I study on this platform?",
+        "a": "You can study mathematics, English, logical thinking, and critical thinking."
+      },
+      {
+        "q": "Can I track my learning progress?",
+        "a": "Yes, the app provides daily reports, Smart Score metrics, and personal progress statistics."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.3.2",
+    "writtenAt": "2026-12-21T07:48:27.263Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-21",
+  "fetchedAt": "2026-12-21T07:28:08.208Z"
+}

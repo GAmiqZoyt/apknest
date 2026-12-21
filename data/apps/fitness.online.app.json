@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/j2PgzPz92Ls?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 83503,
+  "ratings": 83572,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.30.0",
+  "version": "2.31.0",
   "androidVersion": "8.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 26, 2018",
-  "updated": "2026-11-16",
-  "recentChanges": "• Workout Plan Results: a new detailed report after completing a workout plan, featuring statistics, progress charts, performance analysis and personalized AI insights. Save your results and share them with friends.\n• Messages: fixed unread message display and improved chat loading speed.\n• Fixed minor bugs and potential app crashes.",
+  "updated": "2026-12-15",
+  "recentChanges": "• Custom Workout Plans: you can now adjust rest time directly on the exercise screen.\n• Workout Log: copying a set from history now includes its comment along with weight and reps. Remove the comment with one tap.\n• AI Assistant: smarter and better at understanding your requests. Quick action buttons and chat history remain available after you reach the message limit.\n• Notifications: a new switch in app settings lets you turn push notifications on or off.",
   "playUrl": "https://play.google.com/store/apps/details?id=fitness.online.app&hl=en&gl=us",
   "privacyPolicy": "https://fitnessonline.app/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "2.31.0",
+      "date": "2026-12-15",
+      "changes": "• Custom Workout Plans: you can now adjust rest time directly on the exercise screen.\n• Workout Log: copying a set from history now includes its comment along with weight and reps. Remove the comment with one tap.\n• AI Assistant: smarter and better at understanding your requests. Quick action buttons and chat history remain available after you reach the message limit.\n• Notifications: a new switch in app settings lets you turn push notifications on or off."
+    },
     {
       "version": "2.30.0",
       "date": "2026-11-16",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fitness-app-gym-workout-plan/fitness.online.app",
+    "checkedAt": "2026-12-21T07:32:44.442Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Fitness App: Gym Workout Plan APK for Android",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:08.667Z"
+  "fetchedAt": "2026-12-21T07:32:44.123Z"
 }

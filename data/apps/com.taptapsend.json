@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 372856,
+  "ratings": 373869,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.109.0",
+  "version": "2.110.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.taptapsend&hl=en&gl=us",
   "privacyPolicy": "https://www.taptapsend.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.110.0",
+      "date": "2026-12-16",
+      "changes": "Bug fixes and minor improvements."
+    },
     {
       "version": "2.109.0",
       "date": "2026-12-08",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:33:16.325Z"
+  "fetchedAt": "2026-12-21T07:30:52.289Z"
 }

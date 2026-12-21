@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1128855,
+  "ratings": 1128804,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "22.26.0",
+  "version": "22.27.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 21, 2012",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.babbel.mobile.android.en&hl=en&gl=us",
   "privacyPolicy": "https://www.babbel.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "22.27.0",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "22.26.0",
       "date": "2026-12-09",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/babbel-learn-languages/com.babbel.mobile.android.en",
+    "checkedAt": "2026-12-21T07:35:21.987Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Babbel - Learn Languages APK | Official App",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:39:57.388Z"
+  "fetchedAt": "2026-12-21T07:35:21.632Z"
 }

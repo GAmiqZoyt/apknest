@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 511301,
+  "ratings": 512737,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "17.5.0",
+  "version": "17.6.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://www.viacomcbsprivacy.com/en/policy",
   "versionHistory": [
     {
+      "version": "17.6.0",
+      "date": "2026-12-09",
+      "changes": "Time for a little touch-up! We’ve made some improvements to the Paramount+ app and now it’s even easier to stream your favorites. Make sure you have the latest update and start streaming today."
+    },
+    {
       "version": "17.5.0",
       "date": "2026-11-24",
       "changes": "Time for a little touch-up! We’ve made some improvements to the Paramount+ app and now it’s even easier to stream your favorites. Make sure you have the latest update and start streaming today."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/paramount/com.cbs.ca",
+    "checkedAt": "2026-12-21T07:30:12.637Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Paramount+ APK Download for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:02:43.162Z"
+  "fetchedAt": "2026-12-21T07:30:12.262Z"
 }

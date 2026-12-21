@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/lD821YQpfOD1oIQKjcv4pMBQt_qjX90P9K7rBRSn5RrGwL_sjoEAedCW4yUHWYtZhoBlAdOGx_tTfwnzfFb2jw"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 288307,
+  "score": 4.1,
+  "ratings": 289297,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.3.0",
+  "version": "2.3.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 14, 2023",
-  "updated": "2026-11-20",
-  "recentChanges": "- Cập nhật giao diện trang chủ.\n- Bổ sung hiển thị, xuất trình vé điện tử xe khách; hiển thị Giấy chứng nhận giáo viên dạy thực hành lái xe.\n- Bổ sung chức năng ẩn Phiếu lý lịch tư pháp; hủy tích hợp thông tin tình trạng hôn nhân và giấy chứng nhận về đất đai.\n- Cập nhật dịch vụ công hộ chiếu, căn cước, cấp con dấu mới và các thủ tục liên thông.\n- Hoàn thiện chức năng đăng ký, gia hạn chứng thư số.\n- Sửa lỗi, cải thiện độ ổn định và bảo mật.",
+  "updated": "2026-12-12",
+  "recentChanges": "- Bổ sung chức năng cung cấp thông tin cho cơ quan nhà nước về sổ tiêm chủng, cơ sở tiêm chủng, cơ sở kinh doanh dược và cơ sở khám bệnh, chữa bệnh.\n- Bổ sung tiện ích thanh toán.\n- Cập nhật giao diện quản lý liên kết.\n- Sửa lỗi, cải thiện độ ổn định và bảo mật.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vnid&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/vneid-chinh-sach/home",
   "versionHistory": [
+    {
+      "version": "2.3.1",
+      "date": "2026-12-12",
+      "changes": "- Bổ sung chức năng cung cấp thông tin cho cơ quan nhà nước về sổ tiêm chủng, cơ sở tiêm chủng, cơ sở kinh doanh dược và cơ sở khám bệnh, chữa bệnh.\n- Bổ sung tiện ích thanh toán.\n- Cập nhật giao diện quản lý liên kết.\n- Sửa lỗi, cải thiện độ ổn định và bảo mật."
+    },
     {
       "version": "2.3.0",
       "date": "2026-11-20",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:29:21.577Z"
+  "fetchedAt": "2026-12-21T07:28:40.928Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 6518,
+  "ratings": 6531,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "7.1.9",
+  "version": "7.2.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 18, 2017",
-  "updated": "2026-12-14",
-  "recentChanges": "• Word-by-word translation is now enabled by default, with Bengali selected and included.\n• Verse translations are available when word-by-word is turned off. Tap a verse to view your selected translations.\n• Updated the app icon for a clearer, more polished look.\n• Improved Durood-e-Taj audio playback with synchronized line highlighting, seeking, and millisecond timing.\n• Edit bookmark notes directly; unsaved changes are discarded when you close the editor.",
+  "updated": "2026-12-20",
+  "recentChanges": "• View and switch between up to five selected tafsirs in the Reader.\n• Fixed Kolkata Print page downloads and navigation from the Para list.\n• Fixed Quran audio downloads, local saving, and offline playback.\n• Improved audio download error handling for network and storage failures.\n• Improved verse highlighting and scrolling in Arabic-only mode.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.drmiaji.kanzulimaan&hl=en&gl=us",
   "privacyPolicy": "https://drmiaji.github.io/WebViewTemplate/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "7.2.2",
+      "date": "2026-12-20",
+      "changes": "• View and switch between up to five selected tafsirs in the Reader.\n• Fixed Kolkata Print page downloads and navigation from the Para list.\n• Fixed Quran audio downloads, local saving, and offline playback.\n• Improved audio download error handling for network and storage failures.\n• Improved verse highlighting and scrolling in Arabic-only mode."
+    },
     {
       "version": "7.1.9",
       "date": "2026-12-14",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:39:38.328Z"
+  "fetchedAt": "2026-12-21T07:34:05.655Z"
 }

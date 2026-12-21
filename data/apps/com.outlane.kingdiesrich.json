@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/fYtcrPeWOkRBj6sVTweb6XuPOUI8ZWH4VWUEZu3xKzvsoT6ApW4Iz7tdT2Bar4jSHMZdwDkSJOoHC6pzIGVWpZk"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 10187,
+  "score": 4.6,
+  "ratings": 12590,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.1.0",
+  "version": "3.1.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 12, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "• All 5 sets reworked\n• Bosses in halls you have passed give shards again\n• The Hall of Fame fits every screen\n• New sounds and effects, many fixes",
+  "updated": "2026-12-17",
+  "recentChanges": "• Guard rework: walls, Bastions and cannons you control\n• 13 new legendaries and 4 new sets, all with Immortal animations\n• Themed tournament weeks, starting with the Wild Tide\n• Tournament medals and personal records\n• A new gold coin: smaller numbers, same value\n• Campaign rebalance, new effects and sounds, bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.outlane.kingdiesrich&hl=en&gl=us",
   "privacyPolicy": "https://kingdiesrich.com/privacy-android",
   "versionHistory": [
+    {
+      "version": "3.1.0",
+      "date": "2026-12-17",
+      "changes": "• Guard rework: walls, Bastions and cannons you control\n• 13 new legendaries and 4 new sets, all with Immortal animations\n• Themed tournament weeks, starting with the Wild Tide\n• Tournament medals and personal records\n• A new gold coin: smaller numbers, same value\n• Campaign rebalance, new effects and sounds, bug fixes"
+    },
     {
       "version": "2.1.0",
       "date": "2026-12-10",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:03:20.351Z"
+  "fetchedAt": "2026-12-21T07:37:21.946Z"
 }

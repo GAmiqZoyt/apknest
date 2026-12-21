@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 79258,
+  "ratings": 80928,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "22.0",
+  "version": "22.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 4, 2019",
-  "updated": "2026-12-05",
-  "recentChanges": "• Tasmee: a new, more accurate recitation engine\n• New encyclopedias: Angels, Prophets, Mothers of the Believers, Companions, Scholars, Great Commanders, with Sunnah and Knowledge &amp; Da&#39;wah sheets\n• Live TV and Quran Radio pages\n• Download reciters from the player, with the size shown first\n• Hadith check suggests as you type\n• Fatwa answers laid out like the website\n• Colours match the iPhone app; Tools page reorganised\n• Fixes in the reader, audio and worship tracker",
+  "updated": "2026-12-15",
+  "recentChanges": "• New: Quiz Competition and the Store\n• Tasmee: more accurate on real voices; you can share a misjudged ayah&#39;s recording (with consent)\n• Reciter downloads continue in the background; download-all fixes\n• Stop button on the mini player; verse tracking stays right after seeking\n• Live TV channels play more smoothly\n• Smoother pinch zoom and auto-scroll in the reader\n• Faster startup, search and page loading\n• More reliable athan",
   "playUrl": "https://play.google.com/store/apps/details?id=org.goldenquran.freesoft&hl=en&gl=us",
   "privacyPolicy": "https://goldenquran.org/privacy/",
   "versionHistory": [
+    {
+      "version": "22.2",
+      "date": "2026-12-15",
+      "changes": "• New: Quiz Competition and the Store\n• Tasmee: more accurate on real voices; you can share a misjudged ayah&#39;s recording (with consent)\n• Reciter downloads continue in the background; download-all fixes\n• Stop button on the mini player; verse tracking stays right after seeking\n• Live TV channels play more smoothly\n• Smoother pinch zoom and auto-scroll in the reader\n• Faster startup, search and page loading\n• More reliable athan"
+    },
     {
       "version": "22.0",
       "date": "2026-12-05",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:39:32.963Z"
+  "fetchedAt": "2026-12-21T07:33:56.359Z"
 }

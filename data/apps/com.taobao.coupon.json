@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 2465,
+  "ratings": 2478,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.1.0",
+  "version": "6.1.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 27, 2019",
-  "updated": "2026-12-11",
-  "recentChanges": "1.优化速卖通商品界面\n2.优化app性能",
+  "updated": "2026-12-15",
+  "recentChanges": "1.我的中 添加拼多多授权功能\n2.优化拼多多分享逻辑\n3.修复已知的问题",
   "playUrl": "https://play.google.com/store/apps/details?id=com.taobao.coupon&hl=en&gl=us",
   "privacyPolicy": "https://github.com/worldlsj/helloWorld/issues/31",
   "versionHistory": [
+    {
+      "version": "6.1.2",
+      "date": "2026-12-15",
+      "changes": "1.我的中 添加拼多多授权功能\n2.优化拼多多分享逻辑\n3.修复已知的问题"
+    },
     {
       "version": "6.1.0",
       "date": "2026-12-11",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-15T20:29:02.669Z"
+  "fetchedAt": "2026-12-21T07:37:51.046Z"
 }

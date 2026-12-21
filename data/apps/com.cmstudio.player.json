@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 28, 2026",
-  "updated": "2026-11-29",
-  "recentChanges": "",
+  "updated": "2026-12-20",
+  "recentChanges": "• Major stability fixes: reduced ANRs, background service crashes, and memory errors\n• Optimized video &amp; thumbnail buffers for smoother playback on low-RAM devices\n• Redesigned Preferences and Player Layout with icon tiles &amp; updated default controls\n• New colorful level-by-level volume &amp; brightness gesture slider with smooth animation\n• Better resume, audio track &amp; boost persistence, plus auto-hiding status tags",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cmstudio.player&hl=en&gl=us",
   "privacyPolicy": "https://creativemindstudios7.blogspot.com/2026/02/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-20",
+      "changes": "• Major stability fixes: reduced ANRs, background service crashes, and memory errors\n• Optimized video &amp; thumbnail buffers for smoother playback on low-RAM devices\n• Redesigned Preferences and Player Layout with icon tiles &amp; updated default controls\n• New colorful level-by-level volume &amp; brightness gesture slider with smooth animation\n• Better resume, audio track &amp; boost persistence, plus auto-hiding status tags"
+    },
     {
       "version": "1.0.1",
       "date": "2026-11-29",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-20T06:20:25.234Z"
+  "fetchedAt": "2026-12-21T07:18:27.103Z"
 }

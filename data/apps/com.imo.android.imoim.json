@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 9112731,
+  "ratings": 9113259,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "2026.10.1041",
+  "version": "2026.11.1041",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.imo.android.imoim&hl=en&gl=us",
   "privacyPolicy": "https://imo.im/privacy",
   "versionHistory": [
+    {
+      "version": "2026.11.1041",
+      "date": "2026-12-11",
+      "changes": "- Switch between audio and video anytime during group calls—no need to hang up and redial.\n- You can now delete blocked call records."
+    },
     {
       "version": "2026.10.1041",
       "date": "2026-12-03",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:25:32.533Z"
+  "fetchedAt": "2026-12-21T07:23:28.602Z"
 }

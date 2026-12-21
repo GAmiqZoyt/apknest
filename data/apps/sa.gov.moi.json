@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 338548,
+  "ratings": 338715,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.1.5",
+  "version": "4.1.6",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 24, 2016",
-  "updated": "2026-12-09",
-  "recentChanges": "",
+  "updated": "2026-12-17",
+  "recentChanges": "Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=sa.gov.moi&hl=en&gl=us",
   "privacyPolicy": "https://www.absher.sa/wps/portal/individuals/static/footer/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.1.6",
+      "date": "2026-12-17",
+      "changes": "Bug fixes"
+    },
     {
       "version": "4.1.5",
       "date": "2026-12-09",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:26:22.694Z"
+  "fetchedAt": "2026-12-21T07:24:18.141Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 44950,
+  "ratings": 45234,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.9.1.5416",
+  "version": "6.9.6.5587",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 4, 2025",
-  "updated": "2026-12-11",
-  "recentChanges": "- Improved homepage experience\n- Optimized Rewards features\n- Optimized QR code scanning features\nOPay Business is dedicated to supporting your business. Update your OPay Business app and discover more features now! We look forward to your feedback.",
+  "updated": "2026-12-17",
+  "recentChanges": "- Optimized transfer features\n- Added multi-account management for Paybill\n- Optimized QR code scanning features\nOPay Business is dedicated to supporting your business. Update your OPay Business app and discover more features now! We look forward to your feedback.",
   "playUrl": "https://play.google.com/store/apps/details?id=team.opay.pay.merchant.service&hl=en&gl=us",
   "privacyPolicy": "https://mkt.opayweb.com/proh5?code=1714579651361382402&id=165",
   "versionHistory": [
+    {
+      "version": "6.9.6.5587",
+      "date": "2026-12-17",
+      "changes": "- Optimized transfer features\n- Added multi-account management for Paybill\n- Optimized QR code scanning features\nOPay Business is dedicated to supporting your business. Update your OPay Business app and discover more features now! We look forward to your feedback."
+    },
     {
       "version": "6.9.1.5416",
       "date": "2026-12-11",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:30:16.488Z"
+  "fetchedAt": "2026-12-21T07:37:54.649Z"
 }

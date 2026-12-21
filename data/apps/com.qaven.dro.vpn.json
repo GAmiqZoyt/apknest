@@ -22,8 +22,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
+  "installs": "100,000+",
+  "minInstalls": 100000,
   "version": "0.2.1124",
   "androidVersion": "8.0",
   "contentRating": "Teen",
@@ -42,7 +42,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/qavendro-vpn/com.qaven.dro.vpn",
+    "checkedAt": "2026-12-21T07:29:15.359Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Qavendro VPN APK - Free Connection Tool",
@@ -133,5 +136,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T07:01:51.963Z"
+  "fetchedAt": "2026-12-21T07:29:15.081Z"
 }

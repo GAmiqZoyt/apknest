@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
+  "installs": "500+",
+  "minInstalls": 500,
   "version": "1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/urdu-keyboard-%E2%80%93-easy-typing/com.urdu.keyboard.easy.typing",
+    "checkedAt": "2026-12-21T07:34:29.001Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Urdu Keyboard – Easy Typing APK for Android",
@@ -141,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:39:48.147Z"
+  "fetchedAt": "2026-12-21T07:34:28.495Z"
 }

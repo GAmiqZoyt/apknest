@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/9g1ZeBv35vA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 2923549,
+  "ratings": 2923878,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "Varies with device",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 26, 2010",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "recentChanges": "New! We&#39;ve launched food and nutrient insights that show you how the food you just logged contributes to today&#39;s goals. Log a food from the search screen or your history to see it in action.\n\nFixed: The accessibility text for the Weight Log Wednesday card was missing instruction on how to dismiss the card, but that&#39;s been fixed.\n\nHappy holidays from the MFP team. Stay tuned for more improvements and time-saving, goal-supporting features in 2027.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.myfitnesspal.android&hl=en&gl=us",
   "privacyPolicy": "https://www.myfitnesspal.com/privacy-policy",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/myfitnesspal-calorie-counter/com.myfitnesspal.android",
+    "checkedAt": "2026-12-21T07:32:51.272Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "MyFitnessPal APK: Calorie Counter & Diet Tracker",
@@ -141,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:10.838Z"
+  "fetchedAt": "2026-12-21T07:32:50.769Z"
 }

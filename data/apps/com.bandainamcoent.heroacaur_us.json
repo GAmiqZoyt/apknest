@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/B4FCd790Lag?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.6,
-  "ratings": 2049,
+  "ratings": 2217,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.0.6",
+  "version": "2.0.7",
   "androidVersion": "12",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 27, 2026",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "recentChanges": "Fixed minor bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_us&hl=en&gl=us",
   "privacyPolicy": "https://legal.bandainamcoent.co.jp/privacy/",
   "versionHistory": [
+    {
+      "version": "2.0.7",
+      "date": "2026-12-15",
+      "changes": "Fixed minor bugs."
+    },
     {
       "version": "2.0.6",
       "date": "2026-12-07",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:03:21.811Z"
+  "fetchedAt": "2026-12-21T07:37:23.407Z"
 }

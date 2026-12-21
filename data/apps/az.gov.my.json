@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 12359,
+  "ratings": 12411,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.0.623",
+  "version": "2.0.625",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 11, 2021",
-  "updated": "2026-12-13",
-  "recentChanges": "New in mygov:\n• Improved AI chatbot\n• More healthcare services\n• Easier tracking of application results and border crossing information\n• Clearer information in transport services\n• More convenient and secure payments\n• Refreshed design and categories\n• Faster and more reliable app",
+  "updated": "2026-12-18",
+  "recentChanges": "We made some improvements and fixed bugs in the application.",
   "playUrl": "https://play.google.com/store/apps/details?id=az.gov.my&hl=en&gl=us",
   "privacyPolicy": "https://my.gov.az/en/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "2.0.625",
+      "date": "2026-12-18",
+      "changes": "We made some improvements and fixed bugs in the application."
+    },
     {
       "version": "2.0.623",
       "date": "2026-12-13",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:32:41.142Z"
+  "fetchedAt": "2026-12-21T07:30:29.759Z"
 }

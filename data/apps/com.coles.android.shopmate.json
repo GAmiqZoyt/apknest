@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 33504,
+  "ratings": 33841,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.89.0",
+  "version": "6.91.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.coles.android.shopmate&hl=en&gl=us",
   "privacyPolicy": "https://www.coles.com.au/privacy",
   "versionHistory": [
+    {
+      "version": "6.91.2",
+      "date": "2026-12-15",
+      "changes": "This is what’s new in our latest update:\n\nWe’ve made some minor improvements and bug fixes.\n\nHave a question or suggestion? Drop us a line at\ncolesapp.feedback@coles.com.au."
+    },
     {
       "version": "6.89.0",
       "date": "2026-11-11",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-17T07:32:18.367Z"
+  "fetchedAt": "2026-12-21T07:30:07.848Z"
 }

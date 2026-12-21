@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/60WKis7st5w?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 2164526,
+  "ratings": 2166052,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.9.8",
+  "version": "2.9.9",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 25, 2015",
   "updated": "2026-12-16",
-  "recentChanges": "- Unique Victory Screens for Each Level: Every level now features its own custom win screen—don&#39;t rush to hit &quot;Next&quot;! Win the game and enjoy the moment!\n- Full Tablet &amp; Multi-Window Support.\n- Fixed a bug where black and white pieces appeared the same color.\n- Fixed rare app freezes.",
+  "recentChanges": "- New Puzzles: 200 brand-new chess puzzles (Mate in 1, 2, 3, and 4 moves) with an improved level selector.\n- New Tournament Mode (Premium): Battle through 4 knockout stages to earn stars and big GP rewards!\n- Game Points (GP) &amp; Daily Rewards: Earn GP from clean wins and daily check-ins - redeem them for 30 days of Premium or Tournament entries!\n- Unique Victory Screens: Every level features a custom win screen - enjoy the moment!\n- Full Tablet &amp; Multi-Window Support.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.jetstartgames.chess&hl=en&gl=us",
   "privacyPolicy": "https://chess-prince.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.9.9",
+      "date": "2026-12-16",
+      "changes": "- New Puzzles: 200 brand-new chess puzzles (Mate in 1, 2, 3, and 4 moves) with an improved level selector.\n- New Tournament Mode (Premium): Battle through 4 knockout stages to earn stars and big GP rewards!\n- Game Points (GP) &amp; Daily Rewards: Earn GP from clean wins and daily check-ins - redeem them for 30 days of Premium or Tournament entries!\n- Unique Victory Screens: Every level features a custom win screen - enjoy the moment!\n- Full Tablet &amp; Multi-Window Support."
+    },
     {
       "version": "2.9.8",
       "date": "2026-10-30",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-17T07:28:40.286Z"
+  "fetchedAt": "2026-12-21T07:28:16.280Z"
 }

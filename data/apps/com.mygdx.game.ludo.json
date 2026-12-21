@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 11112,
+  "ratings": 11135,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.4.0",
+  "version": "6.5.1",
   "androidVersion": "8.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jun 11, 2022",
-  "updated": "2026-12-14",
-  "recentChanges": "- Multiplayer and chat improvements.\n- Settings and dialog polish.\n- Jump effects and haptics.\n- Ads optimizations.",
+  "updated": "2026-12-16",
+  "recentChanges": "Online rooms stabilization.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mygdx.game.ludo&hl=en&gl=us",
   "privacyPolicy": "https://www.termsfeed.com/live/dc4258c0-fea6-4edb-b704-a5490e5f9393",
   "versionHistory": [
+    {
+      "version": "6.5.1",
+      "date": "2026-12-16",
+      "changes": "Online rooms stabilization."
+    },
     {
       "version": "6.4.0",
       "date": "2026-12-14",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:35:39.538Z"
+  "fetchedAt": "2026-12-21T07:26:11.944Z"
 }

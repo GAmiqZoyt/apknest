@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-27",
-  "recentChanges": "Corregimos algunos errores y mejoramos la estabilidad de la app.",
+  "updated": "2026-12-17",
+  "recentChanges": "Mejoramos la experiencia de uso y la estabilidad de la aplicación para que puedas usar BIOFARMA Finanzas con mayor fluidez. ¡Gracias por elegirnos!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.biofarmafinanzas.app&hl=en&gl=us",
   "privacyPolicy": "https://www.biofarma-team.com/ve/user_policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-17",
+      "changes": "Mejoramos la experiencia de uso y la estabilidad de la aplicación para que puedas usar BIOFARMA Finanzas con mayor fluidez. ¡Gracias por elegirnos!"
+    },
     {
       "version": "1.0.3",
       "date": "2026-11-27",
@@ -43,17 +48,12 @@
   ],
   "similarIds": [
     "com.astropaycard.android",
+    "com.facebank2.mobile",
     "br.com.nextar.nexapp",
-    "com.coinidentifyer.ai",
-    "com.bitcoin.mwallet",
-    "eu.qonto.qonto",
+    "com.zaful",
     "com.libere",
-    "io.sesterce.androidapp",
-    "com.themoneytool.app",
-    "com.jojdevx.expense.tracker",
-    "com.kyte",
-    "com.budget.cloud",
-    "com.fin.plan"
+    "com.grabrfi",
+    "com.kyte"
   ],
   "mirrorLinks": {
     "apkpure": null,
@@ -158,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:28:56.307Z"
+  "fetchedAt": "2026-12-21T07:28:27.066Z"
 }

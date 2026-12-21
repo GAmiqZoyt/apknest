@@ -22,7 +22,7 @@
   ],
   "video": "https://www.youtube.com/embed/OLcZgWjIEbs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 66596,
+  "ratings": 66594,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "26.15.1",
@@ -43,7 +43,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/map-my-fitness-workout-trainer/com.mapmyfitness.android2",
+    "checkedAt": "2026-12-21T07:33:02.837Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Map My Fitness Workout Tracker APK",
@@ -135,5 +138,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-14T16:00:14.412Z"
+  "fetchedAt": "2026-12-21T07:33:02.235Z"
 }

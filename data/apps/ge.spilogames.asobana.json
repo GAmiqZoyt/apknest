@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/xv42tkUe9RDwY3YfBI-Ahv6vq0aSJPVxnDOWwDAXRp8kspsXYMjZmlKOVf4HR9KkOFfzfjf7QFSReZigg1Uq",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaF8vNItryqM84M0d7C_8GhqpTSBvc-BeOSZx27CI31HIIwAa-NZma3iZqVFj8fggf253A3zMjaH7hs9vQctaiu1zh59HbD",
   "headerImage": "https://play-lh.googleusercontent.com/_AtGFAHXT9B-kjOA_U9RBgc_HasVMvubAwn9TDy_2gi-37GVI1MuoOfsBp5bJuLyi9UGSd62rtdg87RW4q0wFhk",
   "screenshots": [
     "https://play-lh.googleusercontent.com/SmQPRn6in4LJDR5MMDtzrbQsIueKF70FOszW2P8JKzl3drhdZdciF8T1Whxm2j8td6_fB2b6Kp-10ik8MWyr",
@@ -23,19 +23,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "5,000+",
-  "minInstalls": 5000,
-  "version": "1.8.1",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.9.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 26, 2026",
-  "updated": "2026-12-13",
-  "recentChanges": "ახალ ვერსიაში:\n- გასწორდა შეცდომა, რის გამოც თამაში ზოგ ტელეფონზე მოულოდნელად იხურებოდა.",
+  "updated": "2026-12-18",
+  "recentChanges": "ახალ ვერსიაში:\n- ახალი მთავარი ეკრანი სამი თამაშით: მოგზაურობა, ყველა სიტყვა და გამოიცანი.\n- ყველა სიტყვა: ერთ ბორბალში ბევრი სიტყვა იმალება, იპოვე ყველა. 500 დაფა ბუნების ფოტოებზე.\n- გამოიცანი: დამალული სიტყვა 6 ცდაში. 5, 6 ან 7 ასო, რამდენი სიტყვაც გინდა, მინიშნებებით.\n- ახალი ლოგო.\n- უფრო მსუბუქი ეკრანები და შეცდომების გასწორება.",
   "playUrl": "https://play.google.com/store/apps/details?id=ge.spilogames.asobana&hl=en&gl=us",
   "privacyPolicy": "https://spilogames.ge/en/asobana/privacy/",
   "versionHistory": [
+    {
+      "version": "1.9.0",
+      "date": "2026-12-18",
+      "changes": "ახალ ვერსიაში:\n- ახალი მთავარი ეკრანი სამი თამაშით: მოგზაურობა, ყველა სიტყვა და გამოიცანი.\n- ყველა სიტყვა: ერთ ბორბალში ბევრი სიტყვა იმალება, იპოვე ყველა. 500 დაფა ბუნების ფოტოებზე.\n- გამოიცანი: დამალული სიტყვა 6 ცდაში. 5, 6 ან 7 ასო, რამდენი სიტყვაც გინდა, მინიშნებებით.\n- ახალი ლოგო.\n- უფრო მსუბუქი ეკრანები და შეცდომების გასწორება."
+    },
     {
       "version": "1.8.1",
       "date": "2026-12-13",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-14T16:03:38.117Z"
+  "fetchedAt": "2026-12-21T07:37:32.187Z"
 }

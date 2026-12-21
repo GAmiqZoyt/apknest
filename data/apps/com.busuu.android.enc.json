@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1266994,
+  "ratings": 1269404,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "32.52.2(1831291)",
+  "version": "32.53.0(1835651)",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.busuu.android.enc&hl=en&gl=us",
   "privacyPolicy": "https://www.busuu.com/privacy",
   "versionHistory": [
+    {
+      "version": "32.53.0(1835651)",
+      "date": "2026-12-15",
+      "changes": "No time to learn a language? Juggling work, studies, gym, family, friends and other hobbies?\nTake the stress out of learning languages with a personalised and adaptive Study Plan that fits around your life.\nSet your goals and your schedule\nGenerate a plan based on your availability\nWork towards an estimated completion date, in small, achievable steps\nLearning a language has never been simpler."
+    },
     {
       "version": "32.52.2(1831291)",
       "date": "2026-12-09",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/busuu-learn-speak-languages/com.busuu.android.enc",
+    "checkedAt": "2026-12-21T07:35:17.272Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Busuu: Learn & Speak Languages APK Download",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:39:56.645Z"
+  "fetchedAt": "2026-12-21T07:35:16.897Z"
 }

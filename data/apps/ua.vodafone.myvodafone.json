@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/hOZXcTL16qY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 702347,
+  "ratings": 702818,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.7.2",
+  "version": "4.7.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 1, 2017",
   "updated": "2026-12-15",
-  "recentChanges": "Updated the app to make your experience even more convenient.",
+  "recentChanges": "We’ve improved the app’s performance and fixed bugs to make using My Vodafone even more convenient.",
   "playUrl": "https://play.google.com/store/apps/details?id=ua.vodafone.myvodafone&hl=en&gl=us",
   "privacyPolicy": "https://my.vodafone.ua/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.7.3",
+      "date": "2026-12-15",
+      "changes": "We’ve improved the app’s performance and fixed bugs to make using My Vodafone even more convenient."
+    },
     {
       "version": "4.7.2",
       "date": "2026-12-03",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:27:29.370Z"
+  "fetchedAt": "2026-12-21T07:27:37.512Z"
 }

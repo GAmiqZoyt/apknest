@@ -24,10 +24,10 @@
   ],
   "video": "https://www.youtube.com/embed/2vkCPWzG9bc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 2.8,
-  "ratings": 146670,
+  "ratings": 146769,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.6.407",
+  "version": "1.6.406",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.KuraimiBank&hl=en&gl=us",
   "privacyPolicy": "https://kuraimibank.com/en/pages/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.6.406",
+      "date": "2026-12-15",
+      "changes": "We are constantly working towards improving our app."
+    },
     {
       "version": "1.6.407",
       "date": "2026-12-15",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:30:23.693Z"
+  "fetchedAt": "2026-12-21T07:29:11.323Z"
 }
