@@ -9,7 +9,8 @@
   "genre": "Business",
   "genreId": "BUSINESS",
   "categories": [
-    "android-tv"
+    "android-tv",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/SXZWx5m3_oF2AxOg9V4YUW2Z3Tz0mADTPi75ulcoxkCQpxwGZU0xF0i5nbkpqkD_pvne2si9Dkh9EAQEyJGdeQ",
   "headerImage": "https://play-lh.googleusercontent.com/_8Ze6ONtnjquAR0UvFrwHJmzDWvrYov8RPMR0sts8ufqVB6s9-PIEwieciAKF0l3UstTvpoSel20DxkFBmHlT2k",
@@ -22,10 +23,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 5443226,
+  "ratings": 5448769,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "582.0.0.65.208",
+  "version": "583.0.0.66.102",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.facebook.pages.app&hl=en&gl=us",
   "privacyPolicy": "https://www.facebook.com/about/privacy/",
   "versionHistory": [
+    {
+      "version": "583.0.0.66.102",
+      "date": "2026-12-15",
+      "changes": ""
+    },
     {
       "version": "582.0.0.65.208",
       "date": "2026-12-15",
@@ -152,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T07:02:23.499Z"
+  "fetchedAt": "2026-12-22T07:52:31.655Z"
 }

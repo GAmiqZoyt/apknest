@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.4.0",
+  "version": "2.5.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 12, 2025",
-  "updated": "2026-11-27",
-  "recentChanges": "Version 2.4.0:\n* Information about the courier who is delivering or has handed over the shipment, and the option to rate them\n* Photos of lockers and their locations when selecting from the map – making them easier to find\n* Other improvements to the user interface and the app performance",
+  "updated": "2026-12-17",
+  "recentChanges": "Version 2.5.0:\n* Improvements to the user interface and the app performance",
   "playUrl": "https://play.google.com/store/apps/details?id=com.speedy.sky_mobile&hl=en&gl=us",
   "privacyPolicy": "https://www.speedy.bg/bg/gdpr",
   "versionHistory": [
+    {
+      "version": "2.5.0",
+      "date": "2026-12-17",
+      "changes": "Version 2.5.0:\n* Improvements to the user interface and the app performance"
+    },
     {
       "version": "2.4.0",
       "date": "2026-11-27",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:35:18.951Z"
+  "fetchedAt": "2026-12-22T07:42:27.142Z"
 }

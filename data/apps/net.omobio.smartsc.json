@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 81153,
+  "ratings": 81341,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "5.4.1",
+  "version": "5.5.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 30, 2016",
-  "updated": "2026-12-07",
-  "recentChanges": "- SmartVIP Reward Categories: Easily browse, filter, and discover deals and rewards by categories.\n- Physical SIM to eSIM Switch: Eligible users can now switch to eSIM directly within the app.\n- Smart Traveller SIM: Track your active Traveller SIM data, minutes, and validity.\n- Performance improvements and bug fixes.",
+  "updated": "2026-12-17",
+  "recentChanges": "- Christmas Themes: Personalize your SmartNas experience with seasonal themes.\n- Dark Mode: Switch between Light, Dark, or Auto mode to match your device settings.\n- Homepage Enhancement: Discover partner offers, rewards, and merchandise at a glance.\n- User Experience Improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=net.omobio.smartsc&hl=en&gl=us",
   "privacyPolicy": "https://www.smart.com.kh/about/privacy-notice",
   "versionHistory": [
+    {
+      "version": "5.5.0",
+      "date": "2026-12-17",
+      "changes": "- Christmas Themes: Personalize your SmartNas experience with seasonal themes.\n- Dark Mode: Switch between Light, Dark, or Auto mode to match your device settings.\n- Homepage Enhancement: Discover partner offers, rewards, and merchandise at a glance.\n- User Experience Improvements."
+    },
     {
       "version": "5.4.1",
       "date": "2026-12-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/smartnas/net.omobio.smartsc",
+    "checkedAt": "2026-12-22T07:43:03.470Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "SmartNas APK for Android - Free Mobile App Download",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:35:53.622Z"
+  "fetchedAt": "2026-12-22T07:43:03.112Z"
 }

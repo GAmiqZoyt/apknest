@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 42080,
+  "ratings": 42086,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "3.6.1.15935",
@@ -31,7 +31,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 18, 2019",
-  "updated": "2026-12-08",
+  "updated": "2026-12-21",
   "recentChanges": "- We have fixed some minor things that you probably won&#39;t notice, but hopefully still will give you a better experience in the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=dk.dsb.nda.android&hl=en&gl=us",
   "privacyPolicy": "https://www.dsb.dk/om-dsb/virksomheden/forretningsbetingelser/persondata/privatlivspolitik/",
@@ -48,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/dsb-app/dk.dsb.nda.android",
+    "checkedAt": "2026-12-22T07:45:16.259Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download DSB APK",
@@ -149,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:33:53.699Z"
+  "fetchedAt": "2026-12-22T07:45:15.513Z"
 }

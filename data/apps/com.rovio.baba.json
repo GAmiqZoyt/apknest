@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/dSg_iqQpKYA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 6318395,
+  "ratings": 6318365,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "26.8.1",
@@ -45,8 +45,22 @@
       "changes": "Celebrate The Angry Birds Movie 3 with exclusive content in Angry Birds 2! Fuzzy joined the flock straight from the big screen as flock’s newest protector. Dive into movie-inspired Hat Events and complete the epic new &quot;Angryverse&quot; sticker album to unlock amazing, unique stories. Update now and sling into cinematic action!"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.rovio.baba",
+    "com.rovio.angrybirdsfriends",
+    "com.rovio.dream",
+    "com.rovio.BadPiggies",
+    "com.rovio.abm3",
+    "com.rovio.abcasual",
+    "com.rovio.angrybirdstransformers",
+    "com.rovio.ABstellapop",
+    "com.rovio.blast",
+    "com.rovio.rush"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/angry-birds-2-game/com.rovio.baba",
+    "checkedAt": "2026-12-22T07:47:57.522Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Angry Birds 2 APK Download for Android",
@@ -148,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:36:04.591Z"
+  "fetchedAt": "2026-12-22T07:47:56.913Z"
 }

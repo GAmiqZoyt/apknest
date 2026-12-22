@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/UXKorS0WUKE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.9,
-  "ratings": 597292,
+  "ratings": 597939,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.866.2",
+  "version": "1.868.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://playsimple.in/privacy",
   "versionHistory": [
     {
+      "version": "1.868.0",
+      "date": "2026-12-08",
+      "changes": "Alert: Please update to the latest build to be eligible for video rewards!"
+    },
+    {
       "version": "1.866.2",
       "date": "2026-12-08",
       "changes": "Alert: Please update to the latest build to be eligible for video rewards!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/word-trip-word-puzzle-game/in.playsimple.wordtrip",
+    "checkedAt": "2026-12-22T07:49:33.584Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Word Trip - Word Puzzle Game APK Download",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:42:50.633Z"
+  "fetchedAt": "2026-12-22T07:49:33.204Z"
 }

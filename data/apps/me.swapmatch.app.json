@@ -2,8 +2,8 @@
   "appId": "me.swapmatch.app",
   "slug": "swapmatch-swap-sell-give",
   "title": "SwapMatch: Swap, Sell & Give",
-  "summary": "Swap, buy or ask for things from people nearby. Send an offer and meet up.",
-  "description": "SwapMatch is a local swap app for second-hand things. Trade what you don't use for something you want, buy preloved items from people nearby, or ask for things they give away. No haggling in sale groups.\n\nSEE WHAT'S NEARBY\n• Scroll a feed of real items from people around you\n• Open the map and see items as photo pins near you\n• Like the items you love to save them for later\n\nTHREE WAYS TO GET AN ITEM\n• Swap: offer one of your things for theirs. Add some cash if the values don't match.\n• Buy: some items have a price. Agree with the owner and pick it up.\n• Ask: some items are given away. Ask the owner and it can be yours.\n\nIT'S A SWAP!\nPick what you want and what you offer, then send your offer. When the owner says yes, you see \"It's a swap!\" and agree where to meet. A simple barter, face to face.\n\nADD YOUR THINGS\nTake a few photos, add a title and choose how you want to pass it on: swap, sell or give away. Clothes, kids' things, home items, tech, bikes, hobby gear — anything that deserves a second life.\n\nNEW IN YOUR TOWN?\nWe're growing town by town. If there are no items near you yet, add one or two and be the first.\n\nEvery swap keeps a good thing in use.",
+  "summary": "Swap, buy or get free things from people nearby. Send an offer and meet up.",
+  "description": "SwapMatch is a local app to swap, sell and give away second-hand things. Trade what you don't use for something you want, buy preloved items from people nearby, or get things they give away for free.\n\nSEE WHAT'S NEARBY\n• Scroll a feed of real items from people around you\n• Open the map and see items as photo pins near you\n• Like the items you love to save them for later\n\nTHREE WAYS TO GET AN ITEM\n• Swap: offer one of your things for theirs. Add some cash if the values don't match.\n• Buy: some items have a price. Agree with the owner and pay when you meet.\n• Free: some items are given away. Send a request and it can be yours.\n\nIT'S A SWAP!\nPick what you want and what you offer, then send your offer. When the owner says yes, you see \"It's a swap!\" and agree where to meet. A simple barter, face to face.\n\nADD YOUR THINGS\nTake a few photos, add a title and choose what to do with it: swap, sell or give it away. Clothes, kids' things, home items, tech, bikes, hobby gear — anything that deserves a second life.\n\nNEW IN YOUR TOWN?\nWe're growing town by town. If there are no items near you yet, add one or two and be the first.\n\nEvery item you swap, sell or give away stays in use.",
   "developer": "SwapMatch Team",
   "developerWebsite": "https://swapmatch.me",
   "genre": "Lifestyle",
@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.5.0",
+  "version": "1.5.2",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 10, 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=me.swapmatch.app&hl=en&gl=us",
   "privacyPolicy": "https://swapmatch.me/pages/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-17",
+      "changes": ""
+    },
     {
       "version": "1.5.0",
       "date": "2026-12-11",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:36:17.712Z"
+  "fetchedAt": "2026-12-22T07:53:45.719Z"
 }

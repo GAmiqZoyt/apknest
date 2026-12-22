@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 999448,
+  "ratings": 999424,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.5.18",
@@ -43,7 +43,20 @@
       "changes": "• Use Psiphon with a keyboard or TV remote: every control shows a focus ring, and Select turns the connection on or off.\n• Smoother slide-to-connect.\n• If Psiphon can&#39;t reconnect on its own after an update, it tells you to open the app.\n• Clearer error messages.\n• Fixes for the daily Free time limit and the connection status shown in the app."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "app.jumpjumpvpn.jumpjumpvpn",
+    "com.potatovpn.free.proxy.wifi",
+    "io.privado.android",
+    "io.publer",
+    "com.tunnelbear.android",
+    "com.privateinternetaccess.android",
+    "free.vpn.unblock.proxy.turbovpn",
+    "com.browsec.vpn",
+    "ch.protonvpn.android",
+    "hotspotshield.android.vpn",
+    "com.fast.free.unblock.thunder.vpn",
+    "com.pandavpn.androidproxy"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -141,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-20T06:38:26.533Z"
+  "fetchedAt": "2026-12-22T07:52:30.223Z"
 }

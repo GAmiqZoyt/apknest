@@ -26,10 +26,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 4128892,
+  "ratings": 4138241,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.101.66",
+  "version": "1.101.67",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,6 +40,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=en&gl=us",
   "privacyPolicy": "https://brave.com/privacy/",
   "versionHistory": [
+    {
+      "version": "1.101.67",
+      "date": "2026-12-18",
+      "changes": "In this release we:\n- Simplified the UX to add a website as an Android homescreen shortcut. Initially this will not be available to all users. It will be rolled out in phases.\n- Made improvements to the NTP top sites widget.\n- Fixed issues with the picture-in-picture player.\n- Made several general stability improvements.\n- Upgraded to Chromium 159.\nHave questions, comments, or suggestions for future releases? Visit the Brave Community (https://community.brave.com) to let us know."
+    },
     {
       "version": "1.101.66",
       "date": "2026-12-18",
@@ -52,7 +57,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/brave-browser-private-ads-block/com.brave.browser",
+    "checkedAt": "2026-12-22T07:42:31.185Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Brave Private Browser APK",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:30:59.680Z"
+  "fetchedAt": "2026-12-22T07:42:30.443Z"
 }

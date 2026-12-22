@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 260632,
+  "ratings": 261818,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "7.6.8",
+  "version": "7.6.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 28, 2024",
-  "updated": "2026-12-11",
+  "updated": "2026-12-21",
   "recentChanges": "Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fastsave.musicplayer&hl=en&gl=us",
   "privacyPolicy": "https://fastsave.app/p/privacy.html",
   "versionHistory": [
+    {
+      "version": "7.6.9",
+      "date": "2026-12-21",
+      "changes": "Bug fixes and performance improvements"
+    },
     {
       "version": "7.6.8",
       "date": "2026-12-11",
@@ -163,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:29:24.180Z"
+  "fetchedAt": "2026-12-22T07:42:08.510Z"
 }

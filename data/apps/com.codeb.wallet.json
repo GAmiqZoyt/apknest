@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "2026.13.135",
+  "version": "2026.13.168",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 2, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "Renewing a card now renews all its formats in one step. Clearer message when you cancel the phone unlock while adding a document. Clearer reasons when a document reading is refused. Clearer message when an issuer declines a document, and readable names for document details. Reliability improvements.",
+  "updated": "2026-12-17",
+  "recentChanges": "New: read a German health card (eGK) in the passport and ID card reader – personal and insurance data, and after the card&#39;s PIN the protected data in plain words. Its certificates are also checked after scanning the printed lines. &quot;Try a demo card&quot; works on more phones. After opening an account you are offered a password. One-occasion cards remove themselves once expired. Card fields have plain names. Wallet Companion by Talao (a test service) now works out of the box. Reliability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.codeb.wallet&hl=en&gl=us",
   "privacyPolicy": "https://myeudi.app/en/privacy.html",
   "versionHistory": [
+    {
+      "version": "2026.13.168",
+      "date": "2026-12-17",
+      "changes": "New: read a German health card (eGK) in the passport and ID card reader – personal and insurance data, and after the card&#39;s PIN the protected data in plain words. Its certificates are also checked after scanning the printed lines. &quot;Try a demo card&quot; works on more phones. After opening an account you are offered a password. One-occasion cards remove themselves once expired. Card fields have plain names. Wallet Companion by Talao (a test service) now works out of the box. Reliability improvements."
+    },
     {
       "version": "2026.13.135",
       "date": "2026-12-14",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:34:15.891Z"
+  "fetchedAt": "2026-12-22T07:53:30.573Z"
 }

@@ -1,0 +1,143 @@
+{
+  "appId": "tv.plex.labs.dash",
+  "slug": "plex-dash",
+  "title": "Plex Dash",
+  "summary": "A beautiful tool for obsessive Plex Media Server admins.",
+  "description": "★★ You'll need a Plex Media Server and an active Plex Pass to use this app ★★\n★★ From the same people who brought you the Plex app ★★\n★★ PS - If you’re new to Plex, download the Plex app first ★★\n\nPop quiz, hotshot: how many streams is your Plex Media Server dishing out RIGHT NOW? What’s your most-watched movie in the past month? Is that CPU you picked up from a sketchy eBay vendor up to the task? More importantly, are you sure that’s the best poster for Speed (1994)?\n\nPlex Dash is a tool created by obsessive Plex Media Server admins for obsessive Plex Media Server admins. Get real-time status of playbacks, DVR recordings, Sync conversions, and more. Monitor bandwidth and server resources with sexy graphs. Dig deeper and learn about top items or individual user history. Fix up artwork. Refresh libraries. Inspect nerdy media details. If it all goes south, check out the raw server logs.\n\nMASTER YOUR MEDIAVERSE\nWho’s streaming what right now? Plex Dash answers in spades. Gorgeous Now Playing tiles keep you apprised of all the latest shenanigans, across all of your servers. Put that giant iPad to great use by duct-taping it to the wall (landscape, duh); lean back, pet your hairless cat, and keep an eye on your empire.\n\nDIVE UNDER THE HOOD\nServer up to something? DVR recording? Media Optimizer doing its… optimizing? You get a chonky lightning bolt to make sure this doesn’t go unnoticed.\n\nONE-HANDED CURATION\nBrowse and change artwork from the palm of your hand while checking out at your local co-op. It’s like that other swipey app, but with less risk of disease.",
+  "developer": "Plex, Inc.",
+  "developerWebsite": "https://www.plex.tv/plex-labs/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/_dTkeWspRaRoq_InDsD3c843ek7LgN2-9Kt5rahNLhEhrVsGrKRm5xvT_zXAfgHRmWs-Fe0Njx4lBUqSqyD-zw",
+  "headerImage": "https://play-lh.googleusercontent.com/YihuOfQp8MHEgfrNle7PBARVRaf1BhCFclfwZrm5sJI9ix_uyZLngE7vV1pXyRYTvW4bepD7SkRbnEmYOFjSCg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/_mSWnmE5nm27jXP4ojbtD34HSyCaBR9i3zXzT1_ubrX1eJwhlFxQf2mKQ4Z9St0U2Jo4nsfjjTtDMIaGkaeoKzs",
+    "https://play-lh.googleusercontent.com/rHgoX-yz1xTzAewcJ-GSwwCRX92UmjwfCJA5NVOZsgtFtYSuwZiNwJ4z1PqjtBUy3_RIErXOykW7wxiAJ-4JND4",
+    "https://play-lh.googleusercontent.com/8Qhb5OLRWCCUaJ7KTs6GCwK2UuYh5_nvzRcd1wmqud0Gifo1LjDVA2TVkFjIW3peQxJzmwyT2USIJwJIES5v",
+    "https://play-lh.googleusercontent.com/DtP3Qh-ltJpfb41ODXdXWvsNYl5vG7kBi3W8L9oNsKu7CjCpQtJcO04AKIsUG9ihuaqHA77z91r4cfDxUig5qQ",
+    "https://play-lh.googleusercontent.com/gidRPrJFVOSXeaPaOLQsBrRb_l6gajSXWlKSSPSONlA8p7fbCVi0ykfzwGo-2FuEXaRPjH5Gt5WEMyWYpxMv",
+    "https://play-lh.googleusercontent.com/pJxiiaUKeCjykuxLipWRgY7yUuo0ia4-a_1gbVPacUX6gQDR89YPd_2Tq3ceYWwYe8BoQ62a9y6lL4vr_4Jf",
+    "https://play-lh.googleusercontent.com/NtTkZfDWqlnHoFNoHRgH3On7aOD4o8u3-Ube225hQXrX4sljCdJK19WBIvxBXmG-PfeGUzokPRKY3VhSUVKXAg0",
+    "https://play-lh.googleusercontent.com/lSBzN69xNw24I9_4NsRL3g2Rd5A5IP189tCMC10gu0xEJncNrCxenI-cngl3n5LcG9NCt1m6vEvoX1OijjNK"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 4889,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "2.1.1",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Apr 16, 2020",
+  "updated": "2024-04-15",
+  "recentChanges": "*Added*\n\n- Show setting descriptions on Library and Server settings pages.\n\n*Fixed*\n\n- Item details could fail to load in some cases.\n- Media Details menu item was missing on tracks from the Now Playing screen.\n- Search results posters could be misaligned.\n- In some cases, background art could be missing on details screens.\n- In some cases, incorrect byte sizes could be shown.\n- Update translations.",
+  "playUrl": "https://play.google.com/store/apps/details?id=tv.plex.labs.dash&hl=en&gl=us",
+  "privacyPolicy": "https://plex.tv/privacy",
+  "versionHistory": [
+    {
+      "version": "2.1.1",
+      "date": "2024-04-15",
+      "changes": "*Added*\n\n- Show setting descriptions on Library and Server settings pages.\n\n*Fixed*\n\n- Item details could fail to load in some cases.\n- Media Details menu item was missing on tracks from the Now Playing screen.\n- Search results posters could be misaligned.\n- In some cases, background art could be missing on details screens.\n- In some cases, incorrect byte sizes could be shown.\n- Update translations."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Download Plex Dash APK for Android - Manage Your Server",
+    "metaDescription": "Monitor and manage your Plex Media Server with Plex Dash. Track real-time playback, server resources, and library details in this clean Android app.",
+    "intro": [
+      "Plex Dash is a dedicated management tool developed by Plex, Inc. designed specifically for users who operate their own Plex Media Server. It acts as a command center for your media environment, providing a streamlined way to track server activity and library content directly from your Android device.",
+      "The app distinguishes itself by offering a visually rich dashboard that turns server administration into an engaging experience. With a 4.4-star rating and over 100,000 installs, it is a proven utility for enthusiasts who want to keep a close eye on their media library and server performance."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-time Monitoring",
+        "text": "View current playback streams, DVR recordings, and active media conversions across your servers at a glance."
+      },
+      {
+        "title": "Server Resource Tracking",
+        "text": "Keep tabs on your server's hardware performance with detailed graphs covering bandwidth usage and system resources."
+      },
+      {
+        "title": "Library Curation",
+        "text": "Browse your media collection and easily update posters or artwork directly from your phone while on the go."
+      },
+      {
+        "title": "Deep Inspection",
+        "text": "Dive into technical media details, check individual user history, and refresh your libraries whenever necessary."
+      },
+      {
+        "title": "Detailed Diagnostics",
+        "text": "Access raw server logs to troubleshoot issues and understand exactly what your server is doing in the background."
+      }
+    ],
+    "benefits": [
+      "Manage your media empire from a single handheld device.",
+      "Identify and fix issues with your server in real time.",
+      "Keep your library organized with quick artwork updates.",
+      "Monitor server health with clear, visual graphs.",
+      "Track user activity and popular content trends effortlessly."
+    ],
+    "useCases": [
+      {
+        "title": "Remote Monitoring",
+        "text": "Quickly check if your server is running smoothly or see what others are streaming while you are away from home."
+      },
+      {
+        "title": "Library Cleanup",
+        "text": "Use your commute to scroll through your movies and update any incorrect posters or missing metadata."
+      },
+      {
+        "title": "System Troubleshooting",
+        "text": "If a recording fails or a stream buffers, use the dashboard to identify the bottleneck or check server logs for errors."
+      }
+    ],
+    "pros": [
+      "User-friendly and aesthetically pleasing interface",
+      "Comprehensive real-time statistics",
+      "Easy to manage multiple servers",
+      "No advertisements or in-app purchases"
+    ],
+    "cons": [
+      "Requires an active Plex Pass subscription to function",
+      "Needs an existing Plex Media Server setup",
+      "Not intended for people who are new to the Plex ecosystem"
+    ],
+    "whatsNew": "The latest update adds setting descriptions to library and server pages, while fixing various bugs related to item details, search result alignment, and interface display issues.",
+    "faqs": [
+      {
+        "q": "Is Plex Dash free to use?",
+        "a": "The app is free to download, but you must have a Plex Media Server and an active Plex Pass subscription to use it."
+      },
+      {
+        "q": "Is it safe to download this APK?",
+        "a": "Yes, Plex Dash is an official application from Plex, Inc. and is safe to use."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, this app is compatible with Android TV and Fire TV devices."
+      },
+      {
+        "q": "Do I need the main Plex app to use this?",
+        "a": "If you are new to Plex, it is recommended to download the main Plex app first to set up your server and account."
+      },
+      {
+        "q": "Can I use this to watch movies?",
+        "a": "No, Plex Dash is designed for server management, monitoring, and administration rather than for media playback."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "2.1.1",
+    "writtenAt": "2026-12-22T08:21:22.470Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-22",
+  "fetchedAt": "2026-12-22T07:52:09.993Z"
+}

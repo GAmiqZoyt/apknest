@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-03",
-  "recentChanges": "- Pautkan Touch ’n Go eWallet melalui Profil atau Tebus Ganjaran untuk menebus mata ganjaran sebagai kredit eWallet.\n- Pilih minat semasa mendaftar akaun dan kemas kini pilihan itu melalui profil.\n- Senarai program kini memaparkan semua kawasan secara lalai. Penapis negeri dan parlimen disusun mengikut abjad, dan kod parlimen dipaparkan di sebelah nama.\n- Nama yang mengandungi simbol `@` seperti pada MyKad kini diterima. Pengesahan nama yang dikunci tidak diulang semasa mengemas kini profil.",
+  "updated": "2026-12-18",
+  "recentChanges": "- Pengumuman dipaparkan di Utama dalam kad seragam dengan poster dan tarikh yang lebih jelas.\n- Apabila diaktifkan oleh Ibu Pejabat, kod QR kehadiran bertukar secara automatik mengikut tempoh yang ditetapkan.\n- Program tanpa pendaftaran menggunakan aliran imbasan QR dengan kira detik; kod yang luput memerlukan imbasan baharu.\n- Aplikasi meminta kemas kini apabila versi minimum ditetapkan oleh Ibu Pejabat dan versi lebih baharu tersedia di stor.",
   "playUrl": "https://play.google.com/store/apps/details?id=my.sahabatmadani.member&hl=en&gl=us",
   "privacyPolicy": "https://www.sahabatmadani.gov.my/privasi",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-18",
+      "changes": "- Pengumuman dipaparkan di Utama dalam kad seragam dengan poster dan tarikh yang lebih jelas.\n- Apabila diaktifkan oleh Ibu Pejabat, kod QR kehadiran bertukar secara automatik mengikut tempoh yang ditetapkan.\n- Program tanpa pendaftaran menggunakan aliran imbasan QR dengan kira detik; kod yang luput memerlukan imbasan baharu.\n- Aplikasi meminta kemas kini apabila versi minimum ditetapkan oleh Ibu Pejabat dan versi lebih baharu tersedia di stor."
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-03",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T20:33:35.912Z"
+  "fetchedAt": "2026-12-22T07:53:24.971Z"
 }

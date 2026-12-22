@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Ri3gB946B7U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 429,
+  "ratings": 551,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "0.1.63",
+  "version": "0.1.76",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 21, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "• Smoother driving on phones with 90 Hz screens\n• New GRAPHICS setting: HIGH or LOW. Slower phones get LOW automatically for a smoother ride\n• More phones now get shadows\n• Remove Ads owners: 3 free nitro refills every day, no ads needed\n• Bug fixes and stability improvements",
+  "updated": "2026-12-21",
+  "recentChanges": "*San Francisco freeway: ramps, a cloverleaf and a tunnel, with busy traffic.\n*The port: containers, cranes, a train and a cargo ship. Crates fly when you hit them!\n*3 new jobs: Container Yard, Overpass and Cloverleaf.\n*Legend: purple stars in the job list; purple glow until the Legend star is won.\n*Fixes for Seattle, cops and the guide arrow.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hyperkani.getaway&hl=en&gl=us",
   "privacyPolicy": "https://hyperkani.com/Hyperkani_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "0.1.76",
+      "date": "2026-12-21",
+      "changes": "*San Francisco freeway: ramps, a cloverleaf and a tunnel, with busy traffic.\n*The port: containers, cranes, a train and a cargo ship. Crates fly when you hit them!\n*3 new jobs: Container Yard, Overpass and Cloverleaf.\n*Legend: purple stars in the job list; purple glow until the Legend star is won.\n*Fixes for Seattle, cops and the guide arrow."
+    },
     {
       "version": "0.1.63",
       "date": "2026-12-16",
@@ -181,5 +186,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:22:04.912Z"
+  "fetchedAt": "2026-12-22T07:36:25.321Z"
 }

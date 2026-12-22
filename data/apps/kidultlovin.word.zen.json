@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/Kyk4oKM0vfIyfqClWD1jG0g2HLufC5N7I2M3OrB1wnPQGucfCt6StsyVmHz8g5RhTYgYilRIf3ldQX6quQiJ44k",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZcoQOQE2QEF_frUv7XiVpuKG3mH-nU9Tmabw-Wq_ECCHUKFpF19N3UNb4NEfA8d9qNheSgznv-BBxU7fhfnsnipYtB7w",
   "headerImage": "https://play-lh.googleusercontent.com/UXKD46dlpsdfIO192LKv1MWew0nKZY-XraaODpu7krfeLwStBXsZVkZxzlRDspmvnBR56n0g4yV-cffSVRbCRcw",
   "screenshots": [
     "https://play-lh.googleusercontent.com/w1qzVKZer4OC3TUIqF5bIE2wb80VmHsP0LcOb84rHnSCxHblOG_5Fqvrr4qkcffFSUu9R_QeCFjEjGGZ6w7tkuE",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 840099,
+  "ratings": 841776,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.53.0",
+  "version": "2.54.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 31, 2023",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=kidultlovin.word.zen&hl=en&gl=us",
   "privacyPolicy": "https://oakevergames.com/pp.html",
   "versionHistory": [
+    {
+      "version": "2.54.0",
+      "date": "2026-12-17",
+      "changes": ""
+    },
     {
       "version": "2.53.0",
       "date": "2026-12-03",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/zen-word%C2%AE-relax-puzzle-game/kidultlovin.word.zen",
+    "checkedAt": "2026-12-22T07:49:32.003Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Zen Word - Relax Puzzle Game APK Download",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:42:49.199Z"
+  "fetchedAt": "2026-12-22T07:49:31.405Z"
 }

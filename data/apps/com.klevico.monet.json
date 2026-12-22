@@ -25,21 +25,26 @@
     "https://play-lh.googleusercontent.com/3aZSUPhiAl5-LDVBj8x4ULGXHjR-2_D2w7CGn1bvpZ1HPzREVBSre4b06AMtIoDUA-0oVC8GkHiWf3P9Q7PqCA"
   ],
   "video": "",
-  "score": 4.7,
-  "ratings": 4733,
+  "score": 4.6,
+  "ratings": 4767,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.9",
+  "version": "1.1.10",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 19, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "- NEW Philips Hue and Home Assistant integrations to control your lights\n- Improved All designs show widgets, media rows and status icons\n- Fixed Nuvio Continue watching missing your own shows\n- Fixed the same show appearing several times in Continue watching\n- Fixed uninstalled apps staying in Continue watching\n- Fixed the screensaver not starting over radio apps\n- Fixed the widget area sticking to the next row\n- Fixed volume hold stepping back once at full or zero volume",
+  "updated": "2026-12-20",
+  "recentChanges": "- NEW Govee integration for your lights\n- NEW Refresh rate setting\n- NEW PIN entry with the arrow keys\n- Improved Settings and long-press menus redesigned\n- Improved Widgets are added one by one next to the status bar\n- Improved New setup with a short tour\n- Improved Spacing and alignment for smaller apps\n- Fixed a crash when opening apps on some TVs\n- Fixed Monet sometimes not opening after a restart on some TVs\n- Fixed Apple clips not playing with Aerial Views 1.9.1",
   "playUrl": "https://play.google.com/store/apps/details?id=com.klevico.monet&hl=en&gl=us",
   "privacyPolicy": "https://www.monetlauncher.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.1.10",
+      "date": "2026-12-20",
+      "changes": "- NEW Govee integration for your lights\n- NEW Refresh rate setting\n- NEW PIN entry with the arrow keys\n- Improved Settings and long-press menus redesigned\n- Improved Widgets are added one by one next to the status bar\n- Improved New setup with a short tour\n- Improved Spacing and alignment for smaller apps\n- Fixed a crash when opening apps on some TVs\n- Fixed Monet sometimes not opening after a restart on some TVs\n- Fixed Apple clips not playing with Aerial Views 1.9.1"
+    },
     {
       "version": "1.1.9",
       "date": "2026-12-14",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:20:34.426Z"
+  "fetchedAt": "2026-12-22T07:36:48.766Z"
 }

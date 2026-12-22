@@ -25,17 +25,22 @@
   "ratings": 1500,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "22.3.0",
+  "version": "22.4.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 8, 2017",
-  "updated": "2026-12-07",
-  "recentChanges": "Fixes an issue for users with GrapheneOS",
+  "updated": "2026-12-17",
+  "recentChanges": "You can now download your receipt as a PDF! Logging in is a bit quicker too, and we&#39;ve fixed a few small bugs. Huge thanks to everyone who lets us know when something isn&#39;t working. Merry Christmas and happy travels!",
   "playUrl": "https://play.google.com/store/apps/details?id=no.entur&hl=en&gl=us",
   "privacyPolicy": "https://om.entur.no/personvern/",
   "versionHistory": [
+    {
+      "version": "22.4.0",
+      "date": "2026-12-17",
+      "changes": "You can now download your receipt as a PDF! Logging in is a bit quicker too, and we&#39;ve fixed a few small bugs. Huge thanks to everyone who lets us know when something isn&#39;t working. Merry Christmas and happy travels!"
+    },
     {
       "version": "22.3.0",
       "date": "2026-12-07",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-15T20:38:56.637Z"
+  "fetchedAt": "2026-12-22T07:54:06.267Z"
 }

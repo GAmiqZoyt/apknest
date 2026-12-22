@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/P276wOyK8es?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 1434922,
+  "ratings": 1435812,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.14.70",
+  "version": "3.14.80",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 14, 2017",
   "updated": "2026-12-14",
-  "recentChanges": "Your daily puzzle break has arrived!\n\n• DAILY CHALLENGE is now open to every player\n• Fixed purchases that were charged but didn&#39;t show up\n• Star animations no longer crowd the Daily Challenge puzzle screen\n• Fresh updates land every week\n\nThanks for playing! Enjoy smoother puzzling.",
+  "recentChanges": "More flow, fewer interruptions!\n\n• Gameplay affirmations are now skippable, so you can stay in the zone\n• Fixed a freeze at level completion on some devices\n• Fixed screen auto-rotate not working on some devices\n• Fixed the timer overlapping the Pets activity banner\n\nEnjoy a smoother experience. New updates every week!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.peoplefun.wordcross&hl=en&gl=us",
   "privacyPolicy": "http://www.peoplefun.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.14.80",
+      "date": "2026-12-14",
+      "changes": "More flow, fewer interruptions!\n\n• Gameplay affirmations are now skippable, so you can stay in the zone\n• Fixed a freeze at level completion on some devices\n• Fixed screen auto-rotate not working on some devices\n• Fixed the timer overlapping the Pets activity banner\n\nEnjoy a smoother experience. New updates every week!"
+    },
     {
       "version": "3.14.70",
       "date": "2026-12-14",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/wordscapes-word-puzzle-game/com.peoplefun.wordcross",
+    "checkedAt": "2026-12-22T07:49:30.165Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Wordscapes APK for Android - Relaxing Word Puzzle Game",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:42:48.481Z"
+  "fetchedAt": "2026-12-22T07:49:29.743Z"
 }

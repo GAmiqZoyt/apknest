@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/7cZuljlrgkc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 378270,
+  "ratings": 378305,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "5.1.2.g",
+  "version": "5.2.1.g",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 18, 2017",
-  "updated": "2026-11-27",
-  "recentChanges": "* New car: Alfa Romeo Giulia Quadrifoglio in the tournament showroom\n* New rims\n* Updated textures for all tires\n* Improved wheel rendering",
+  "updated": "2026-12-17",
+  "recentChanges": "* New cars (K-K5, N-Z) are now available in the exclusive showroom.\n* The size of garage assets has been reduced, resulting in lower requirements for both system memory and video memory.",
   "playUrl": "https://play.google.com/store/apps/details?id=mobi.square.sr.android&hl=en&gl=us",
   "privacyPolicy": "https://c-prime.org/legal/policy.html",
   "versionHistory": [
+    {
+      "version": "5.2.1.g",
+      "date": "2026-12-17",
+      "changes": "* New cars (K-K5, N-Z) are now available in the exclusive showroom.\n* The size of garage assets has been reduced, resulting in lower requirements for both system memory and video memory."
+    },
     {
       "version": "5.1.2.g",
       "date": "2026-11-27",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:38:18.962Z"
+  "fetchedAt": "2026-12-22T07:52:47.516Z"
 }

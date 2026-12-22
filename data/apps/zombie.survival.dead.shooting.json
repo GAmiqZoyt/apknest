@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/8NGZxH68ksI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 205799,
+  "ratings": 205875,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.107.0",
-  "androidVersion": "6.0",
+  "version": "1.108.2",
+  "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 23, 2020",
-  "updated": "2026-12-11",
-  "recentChanges": "- The HALLOWEEN Event: HELLTHORN, WITCHFLAME and PUMPKIN REAPER are back in the event rewards!\n- New Weapon: TRICK OR TREAT - Shots have a chance to summon a Lantern Ghost. The ghost continuously fires trick shots at zombies within its area of effect, then explodes, dealing massive damage in the area.\n- Fix some bugs\nHave feedbacks? Let us know at https://fb.com/ZombieHunter.VNG",
+  "updated": "2026-12-17",
+  "recentChanges": "- The GOTHIC VAMPIRE Event - Ultimate Weapon: INFERNO BREATH appeared in the Ultra Pass reward!\n- New Weapon: BLOOD BARON - Shots may open a dark gate above the target. A vampire knight on an undead horse crashes down, knocking zombies into the air, then tramples the area to deal continuous damage and slow them, before a pillar of light unleashes a massive final blast.\n- Improved game performance.\nHave feedback? Let us know at https://fb.com/ZombieHunter.VNG",
   "playUrl": "https://play.google.com/store/apps/details?id=zombie.survival.dead.shooting&hl=en&gl=us",
   "privacyPolicy": "https://deadtarget.com/",
   "versionHistory": [
+    {
+      "version": "1.108.2",
+      "date": "2026-12-17",
+      "changes": "- The GOTHIC VAMPIRE Event - Ultimate Weapon: INFERNO BREATH appeared in the Ultra Pass reward!\n- New Weapon: BLOOD BARON - Shots may open a dark gate above the target. A vampire knight on an undead horse crashes down, knocking zombies into the air, then tramples the area to deal continuous damage and slow them, before a pillar of light unleashes a massive final blast.\n- Improved game performance.\nHave feedback? Let us know at https://fb.com/ZombieHunter.VNG"
+    },
     {
       "version": "1.107.0",
       "date": "2026-11-06",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/zombie-hunter-offline-games/zombie.survival.dead.shooting",
+    "checkedAt": "2026-12-22T07:47:59.045Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Zombie Hunter: Offline Games APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-15T20:40:47.935Z"
+  "fetchedAt": "2026-12-22T07:47:58.718Z"
 }

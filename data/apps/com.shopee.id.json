@@ -24,7 +24,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 19116790,
+  "ratings": 19116181,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "3.87.12",
@@ -49,7 +49,16 @@
       "changes": "Thanks for using Shopee! We&#39;ve fixed some bugs and enhanced the performance of the app.\n\nIf you&#39;ve enjoyed shopping on Shopee, please leave us a review. Thanks!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.lazada.android",
+    "com.sc.lazada",
+    "com.grabtaxi.driver2",
+    "com.funbit.android",
+    "com.grab.merchant",
+    "com.taxsee.taxsee",
+    "com.grabtaxi.passenger",
+    "com.traveloka.android"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/shopee-id/com.shopee.id",
     "checkedAt": "2026-12-10T15:34:49.476Z"
@@ -149,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:23:06.218Z"
+  "fetchedAt": "2026-12-22T07:39:27.794Z"
 }

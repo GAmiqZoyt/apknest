@@ -1,0 +1,146 @@
+{
+  "appId": "tv.plex.photos",
+  "slug": "plex-photos",
+  "title": "Plex Photos",
+  "summary": "Your Personal Photo Library, Anytime, Anywhere",
+  "description": "Important: A Plex Media Server with access to at least one photos library is required to use this application.\n\nPlex Photos is your dedicated app for viewing your personal media photo libraries, providing a seamless and intuitive way to relive your favorite moments. Whether you're at home or on the go, Plex Photos lets you access your personal photo collection with ease.\n\nCurrently Supported Features:\n- Recommended View: Discover curated highlights from your photo library, bringing your best moments to the forefront.\n- Timeline View: Explore your photos in a chronological format, making it easy to travel back in time and revisit memories from specific dates.\n- Library View: Browse through your entire photo collection organized by folders and albums, making it simple to find and view exactly what you're looking for.\n\nBeta Release: Plex Photos is currently in Beta and will receive regular updates over the coming months. We're committed to adding new features, improving performance, and enhancing your overall experience. We value your feedback and encourage you to share your thoughts with us in the forums as we continue to develop and refine the app.",
+  "developer": "Plex, Inc.",
+  "developerWebsite": "https://www.plex.tv",
+  "genre": "Photography",
+  "genreId": "PHOTOGRAPHY",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/hiD-PiuLObUvLoc3varCi9Al9T1RYMRY7n9CZycxWLtGnIDSg3b8pGRc1q-ygLObYeo_YDjv9Y5Q2JqPGOpNsNo",
+  "headerImage": "https://play-lh.googleusercontent.com/R3Gnz9oL2marp4p49jKMfKExWsqtHy31hftP1__tSoPLPT8iIXXzhGGiigyMU-2-F6sw9Lc0u_CypiJ-5RgSFg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/-84ttY-4jmhmDweoI86IerlwNYcbm7UxqlDwkwP5KmH_FHsFYFwzrOkofLClXKvgzPR8qILUhQaODVp2_cq1",
+    "https://play-lh.googleusercontent.com/39IIWNI4SF8pcoBcAxK0ai6aUzWltmKw0ic_rjpV70BVZuN4-GYw1rLbx16IaLZkCBBoqS6VpSz_XT-lJu2Fcg",
+    "https://play-lh.googleusercontent.com/h-gBETDxB0AKOkQb6hOZcrtVWHdSgR1dKutOYbD0a2baTSlFzb3fgzaYCiD1EACtOLwU1HqZuV-ikXV2JFdTnyg",
+    "https://play-lh.googleusercontent.com/ovV1Yc-ROk4jt62L6UOMP_0jWjbhJfDAedkK7z8q7te4hxn4x5A1pOtzbMu7IZHCMXZewc5cOtZSl3R1e9AI7YU",
+    "https://play-lh.googleusercontent.com/537rSmPuOVbRZcSx1sB4qEay5pwa-oJGF4_-feoPxy43pjW_DNxpufP7kt83nCnP7LZ0BpQrSjW8hyIqvh_W",
+    "https://play-lh.googleusercontent.com/MOGeXlnSd4GUZUEACFuYK7komk1U4jZbbzRo84c0nvGaXDI6Ha3E2sYkK6SmpWyEGWe71c52ah6R0DQlqllveg",
+    "https://play-lh.googleusercontent.com/wM1xlbYrgmikZnaoM5_gSfkbk9zEaxXrm5x7zYpCiDoCzcI_h1H5QpGPhLtdJnVpfMQ_vzp_wyJLl2EHt4wR",
+    "https://play-lh.googleusercontent.com/fLVxiwbtoMK7usN1kKKRDz-4xEwks4ALgK-ElopR4I7hU1Zu3co6A0iw9WulqJXi0aL9iHIPl8S79Tf7vRePVA"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2025-06-10",
+  "recentChanges": "NEW:\n- Show album summaries when available.\n- Try the new Settings Search! It should now be easier than ever to find settings.\n\nFIXES:\n- Album title was slightly misaligned.\n- Flicker when loading high-res image in the viewer screen.\n- Hide Map view when item geolocation is invalid.\n- Images barely visible on Android 9.0 and below.\n- Improve app startup time.\n- Improved layout and design of the item details menu&quot;.\n- Infinite spinner during onboarding immediately after signing out and back in.",
+  "playUrl": "https://play.google.com/store/apps/details?id=tv.plex.photos&hl=en&gl=us",
+  "privacyPolicy": "https://plex.tv/privacy",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2025-06-10",
+      "changes": "NEW:\n- Show album summaries when available.\n- Try the new Settings Search! It should now be easier than ever to find settings.\n\nFIXES:\n- Album title was slightly misaligned.\n- Flicker when loading high-res image in the viewer screen.\n- Hide Map view when item geolocation is invalid.\n- Images barely visible on Android 9.0 and below.\n- Improve app startup time.\n- Improved layout and design of the item details menu&quot;.\n- Infinite spinner during onboarding immediately after signing out and back in."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {},
+  "region": "",
+  "content": {
+    "seoTitle": "Plex Photos APK for Android TV - Download Latest Version",
+    "metaDescription": "Download Plex Photos APK for your Android TV. Easily access and organize your personal photo library with this dedicated media viewing app.",
+    "intro": [
+      "Plex Photos is a dedicated media application designed for users who want to view their personal photo libraries stored on a Plex Media Server. It provides a simple, intuitive interface for browsing images directly on your Android-powered devices and television screens.",
+      "This application stands out by offering specialized viewing modes, such as a chronological timeline and curated highlight recommendations. It is perfect for anyone looking to turn their television into a digital photo frame or simply wanting a better way to look back at their digital memories on a large screen."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Timeline View",
+        "text": "Easily navigate through your entire collection by sorting your photos in chronological order."
+      },
+      {
+        "title": "Curated Recommendations",
+        "text": "The app highlights your best moments automatically, helping you rediscover favorite photos without manually searching."
+      },
+      {
+        "title": "Organized Library",
+        "text": "Browse through all your images using the folder and album structure that you have already set up on your server."
+      },
+      {
+        "title": "Optimized for TV",
+        "text": "The interface is built to function smoothly on Android TV and Fire TV devices for a great living room experience."
+      },
+      {
+        "title": "Searchable Settings",
+        "text": "Quickly find the configuration options you need with the newly integrated settings search function."
+      },
+      {
+        "title": "Album Summaries",
+        "text": "View brief descriptions and summaries of your photo albums to get better context for your collections."
+      }
+    ],
+    "benefits": [
+      "View your personal photo library from anywhere.",
+      "No advertisements to interrupt your viewing experience.",
+      "Organize your memories with folder and album support.",
+      "Quickly locate specific memories using the timeline view.",
+      "Enjoy a cleaner interface with constant performance improvements."
+    ],
+    "useCases": [
+      {
+        "title": "Family Gatherings",
+        "text": "Cast your favorite vacation photos to the living room television to share memories with friends and family."
+      },
+      {
+        "title": "Home Organization",
+        "text": "Easily browse through massive libraries of archived photos that are stored securely on your home server."
+      },
+      {
+        "title": "Personal Highlights",
+        "text": "Use the recommendation feature to quickly enjoy curated photos of specific events or time periods."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no in-app purchases.",
+      "No intrusive advertisements.",
+      "Tailored for Android TV and Fire TV usage.",
+      "Actively maintained with regular performance updates."
+    ],
+    "cons": [
+      "Requires an existing Plex Media Server to function.",
+      "Currently in beta, meaning some features are still being refined."
+    ],
+    "whatsNew": "The latest update introduces easier settings navigation and album summaries, while fixing display bugs like image flickering and alignment issues.",
+    "faqs": [
+      {
+        "q": "Is Plex Photos free?",
+        "a": "Yes, the app is free to download and does not contain any advertisements or hidden in-app purchases."
+      },
+      {
+        "q": "Is it safe to use?",
+        "a": "Yes, this is an official application developed by Plex, Inc."
+      },
+      {
+        "q": "Does this app work on Android TV?",
+        "a": "Yes, Plex Photos is specifically designed to work on Android TV and Fire TV devices."
+      },
+      {
+        "q": "Do I need a server to use this?",
+        "a": "Yes, you must have a Plex Media Server set up with access to at least one photo library to use this application."
+      },
+      {
+        "q": "Is this a modified or cracked app?",
+        "a": "No, this is the original, unmodified application provided by the developer."
+      }
+    ],
+    "generatedBy": "gemini-3.1-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-22T08:25:02.775Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-22",
+  "fetchedAt": "2026-12-22T07:52:09.261Z"
+}

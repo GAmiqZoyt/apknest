@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/31t1_vfxiTQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 159793,
+  "ratings": 168714,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.4",
+  "version": "3.0.5",
   "androidVersion": "9",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "• Added zoom, roll and vignette options to photo mode\n• DRS improved to increase sharpness on some devices\n• Better camera movement in first person in vehicles\n• Increased music bitrate\n• Various tweaks and bug fixes",
+  "updated": "2026-12-21",
+  "recentChanges": "• Added support for Portuguese and Indonesian\n• Added air indicator when you&#39;re underwater\n• Added option to remove old air dropped vehicles when you reach the maximum number you can spawn at once\n• Made cops a bit harder to trigger, but also a bit harder to evade\n• Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=net.apex_designs.pb3&hl=en&gl=us",
   "privacyPolicy": "https://www.apex-designs.net/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "3.0.5",
+      "date": "2026-12-21",
+      "changes": "• Added support for Portuguese and Indonesian\n• Added air indicator when you&#39;re underwater\n• Added option to remove old air dropped vehicles when you reach the maximum number you can spawn at once\n• Made cops a bit harder to trigger, but also a bit harder to evade\n• Bug fixes"
+    },
     {
       "version": "3.0.4",
       "date": "2026-12-18",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-21T07:19:18.171Z"
+  "fetchedAt": "2026-12-22T07:38:38.115Z"
 }

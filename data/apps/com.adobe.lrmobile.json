@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 3725208,
+  "ratings": 3726011,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "12.0.11",
+  "version": "12.1.02",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 14, 2015",
-  "updated": "2026-12-15",
-  "recentChanges": "- Discover one-tap edit suggestions with previews in Quick Actions for faster editing\n- Bring photos together in a collage to share moments one photo can’t capture\n- Bug fixes &amp; stability improvements",
+  "updated": "2026-12-21",
+  "recentChanges": "- Quickly find the photo you want to edit by searching for what’s in your device photos\n- New camera &amp; lens support (https://adobe.com/go/cameras)\n- Bug fixes &amp; stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile&hl=en&gl=us",
   "privacyPolicy": "http://www.adobe.com/go/privacy_policy",
   "versionHistory": [
+    {
+      "version": "12.1.02",
+      "date": "2026-12-21",
+      "changes": "- Quickly find the photo you want to edit by searching for what’s in your device photos\n- New camera &amp; lens support (https://adobe.com/go/cameras)\n- Bug fixes &amp; stability improvements"
+    },
     {
       "version": "12.0.11",
       "date": "2026-11-25",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:18:41.814Z"
+  "fetchedAt": "2026-12-22T07:34:54.428Z"
 }

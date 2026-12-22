@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 28,
+  "ratings": 29,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "3.4.8",
+  "version": "3.4.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 9, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "Fewer pauses in movies and episodes: a bigger buffer, extra connections when one can&#39;t keep up, and a picture straight away when you resume. Clear messages when a connection is too slow for a file, with other versions one press away. New Boost voices makes dialogue clearer when surround sound plays as stereo. Every version of a movie shares one resume point. Dolby Vision movies your device can&#39;t decode play as regular HDR.",
+  "updated": "2026-12-17",
+  "recentChanges": "Sound fixes and stability. Movies and episodes with DTS sound that played silent on some devices now have sound. Surround sound pass-through is now Auto, Always or Off: Auto sends Dolby to your TV or receiver and plays every other format in the app. Sports Hub remembers the channel you pick for a network. Quicker recovery when you resume a movie after a long pause, and a fix for a Live TV freeze on the TIVRA Classic player.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tivratv.tv&hl=en&gl=us",
   "privacyPolicy": "https://tivratv.com/privacy.htm",
   "versionHistory": [
+    {
+      "version": "3.4.9",
+      "date": "2026-12-17",
+      "changes": "Sound fixes and stability. Movies and episodes with DTS sound that played silent on some devices now have sound. Surround sound pass-through is now Auto, Always or Off: Auto sends Dolby to your TV or receiver and plays every other format in the app. Sports Hub remembers the channel you pick for a network. Quicker recovery when you resume a movie after a long pause, and a fix for a Live TV freeze on the TIVRA Classic player."
+    },
     {
       "version": "3.4.8",
       "date": "2026-12-12",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:21:12.125Z"
+  "fetchedAt": "2026-12-22T07:37:29.167Z"
 }

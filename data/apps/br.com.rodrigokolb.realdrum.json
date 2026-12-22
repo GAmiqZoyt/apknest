@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/JQiVLuHwHPQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 1673016,
+  "ratings": 1673188,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "11.18.15",
+  "version": "11.19.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=br.com.rodrigokolb.realdrum&hl=en&gl=us",
   "privacyPolicy": "https://www.kolbapps.com/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "11.19.1",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "11.18.15",
       "date": "2026-12-07",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-21T07:24:04.197Z"
+  "fetchedAt": "2026-12-22T07:40:26.601Z"
 }

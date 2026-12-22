@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/6bTf3CyKPMI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 161010,
+  "ratings": 161846,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.2.2",
+  "version": "4.2.3",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 23, 2024",
-  "updated": "2026-12-02",
-  "recentChanges": "Introduced Club Focuses, new objectives with unique rewards, themed around a club’s history.\nIntroduced Effective Ratings, a new way of visualising your players’ performances based on different factors.\nOverhauled many areas of the UI, including the opposition overview, squad number selector, spotlight, and the cloud save conflict screens.\nFixed an issue that prevented you from changing some instructions mid-match.\nRevamped the tutorial to provide a better onboarding experience.",
+  "updated": "2026-12-17",
+  "recentChanges": "Event modal bug fixes and general improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.invinciblesstudioltd.soccermanager2025&hl=en&gl=us",
   "privacyPolicy": "https://invinciblesstudio.com/games-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "4.2.3",
+      "date": "2026-12-17",
+      "changes": "Event modal bug fixes and general improvements."
+    },
     {
       "version": "4.2.2",
       "date": "2026-12-02",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/soccer-manager-2027-football/com.invinciblesstudioltd.soccermanager2025",
+    "checkedAt": "2026-12-22T07:50:38.625Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Soccer Manager 2027 APK - Manage Your Football Team",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:43:17.138Z"
+  "fetchedAt": "2026-12-22T07:50:38.295Z"
 }

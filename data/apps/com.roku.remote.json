@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 4830852,
+  "ratings": 4832439,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "14.3.1.12429348",
+  "version": "14.4.0.12587054",
   "androidVersion": "11",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": false,
   "released": "Mar 2, 2012",
   "updated": "2026-12-11",
-  "recentChanges": "- Minor bug fixes and performance improvements.",
+  "recentChanges": "- Minor bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.roku.remote&hl=en&gl=us",
   "privacyPolicy": "https://www.roku.com/about/privacy",
   "versionHistory": [
+    {
+      "version": "14.4.0.12587054",
+      "date": "2026-12-11",
+      "changes": "- Minor bug fixes."
+    },
     {
       "version": "14.3.1.12429348",
       "date": "2026-12-04",
@@ -50,7 +55,11 @@
       "changes": "-  Fixed a Remote Settings page refresh issue, happening on some certain devices.\n-  Other minor bug fixes and performance improvements."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.roku.web.trc",
+    "com.roku.rokuhome",
+    "com.roku.howdy"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/the-roku-app-official-app/com.roku.remote",
     "checkedAt": "2026-12-10T15:30:51.958Z"
@@ -154,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:21:16.648Z"
+  "fetchedAt": "2026-12-22T07:37:32.003Z"
 }

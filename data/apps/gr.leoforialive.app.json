@@ -5,7 +5,7 @@
   "summary": "Athens &amp; Thessaloniki: live bus arrivals, alerts, live map, metro and strikes.",
   "description": "Leoforia LIVE provides real-time vehicle locations and arrival times for every bus and trolleybus line in Athens (OASA) and every bus line in Thessaloniki (OASTH).\n\nLIVE MAP\n• Every bus and trolleybus around you on the map, with its line number\n• Tap a nearby stop to see arrivals or a bus to view its line\n\nARRIVALS AT EVERY STOP\n• How many minutes until each bus arrives, refreshed every 20 seconds\n• In Thessaloniki, live arrival times are clearly distinguished from scheduled times\n\nALERTS\n• \"Alert me when it's coming\": choose a bus and how many minutes before its arrival you'd like to be notified, with a countdown on your lock screen\n• \"Get off here\": notifies you just before you reach your stop\n• Alerts about strikes and changes to public transport services the day before they happen\n\nWIDGET AND SHORTCUTS\n• Home screen widget with live arrivals at your favourite stop\n• Long-press the app icon for nearby stops, the metro and your favourite stops\n\nEVERY LINE\n• The route on the map, with all stops in both directions\n• Live locations of vehicles on the line, including which stop each one is at\n• Full daily timetable, including the first and last departures, available even when live data is unavailable\n\nMETRO, TRAM AND STRIKES\n• Athens Metro, Line 1 (ISAP), tram and Thessaloniki Metro: current service frequency and first and last departures\n• STASY service status, engineering works and closed stations\n• Strikes and work stoppages: service status for each mode of transport\n\nEVERYDAY FEATURES\n• Nearby stops with walking distances, favourite stops and lines\n• Search by line number or area, in Greek or Latin letters (e.g. 550, Kifissia, Syntagma)\n• Stop names in Latin letters, dark theme and a Greek or English interface\n• Share it with friends on WhatsApp, Viber, Messenger, Telegram, Signal or SMS\n\nYour location is used only on your device for the map, nearby stops and the \"Get off here\" alert.\n\nLeoforia LIVE is not an official app of OASA, OASTH, OSETH or STASY.",
   "developer": "MINOANDESIGN",
-  "developerWebsite": "https://www.minoandesign.gr",
+  "developerWebsite": "https://leoforia.app",
   "genre": "Maps & Navigation",
   "genreId": "MAPS_AND_NAVIGATION",
   "categories": [
@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "5,000+",
-  "minInstalls": 5000,
-  "version": "1.5.4",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.6.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 18, 2026",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=gr.leoforialive.app&hl=en&gl=us",
   "privacyPolicy": "https://leoforia.app/privacy/",
   "versionHistory": [
+    {
+      "version": "1.6.1",
+      "date": "2026-12-19",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "1.5.4",
       "date": "2026-12-18",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-18T06:55:08.995Z"
+  "fetchedAt": "2026-12-22T07:47:17.565Z"
 }

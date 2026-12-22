@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 130837,
+  "ratings": 131397,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.80",
+  "version": "7.83",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 20, 2017",
-  "updated": "2026-12-07",
-  "recentChanges": "- Seamless registration for ACLEDA Trade App using existing customer information from ACLEDA Super App.\n- Seamless fund deposits and withdrawals between ACLEDA Super App and ACLEDA Trade App.\n- Investor ID registration and trading account opening via ACLEDA Super App with CSX integration.\n- Minor bug fixes and performance improvements.",
+  "updated": "2026-12-22",
+  "recentChanges": "- Minor bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.domain.acledabankqr&hl=en&gl=us",
   "privacyPolicy": "https://www.acledabank.com.kh/kh/eng/legal_privacy_notice",
   "versionHistory": [
+    {
+      "version": "7.83",
+      "date": "2026-12-22",
+      "changes": "- Minor bug fixes and performance improvements."
+    },
     {
       "version": "7.80",
       "date": "2026-12-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-22T07:42:54.608Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ACLEDA mobile APK Download for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:35:47.716Z"
+  "fetchedAt": "2026-12-22T07:42:54.182Z"
 }

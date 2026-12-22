@@ -6,8 +6,8 @@
   "description": "BingoPlus is a PAGCOR-licensed gaming platform made for Filipino players, bringing live bingo, local card games, perya favorites and slots together in one app.\n\nLive Bingo Hosted in Real Time\nLive bingo rooms are streamed from our studio with real hosts. Follow every draw, mark your cards and enjoy the feel of a bingo hall from home.\n\nFilipino Card Games\nClassic local card games with simple controls:\n- Tongits\n- Pusoy\n- Pusoy Dos\n- Pusoy Go\n  \nPerya Games\nCarnival classics such as Color Game, Pinoy Drop Ball and Pula Puti, hosted live.\n\nSlots and Arcade\nSlot games in a range of themes, from Filipino culture and festivals to adventure and mythology, plus arcade titles such as Mines.\n\nAccount Security\n- Licensed and regulated by PAGCOR\n- Player accounts covered by insurance\n- Two-step verification and login alerts\n- Customer support available any time\n  \nCharity Programs\nBingoPlus supports disaster relief, medical missions, food aid and classroom construction projects across the Philippines.\n\nResponsible Gaming\nThis is a real-money gaming app for players aged 21 and above. Please play responsibly and only spend what you can afford. Gambling can be addictive. Know when to stop.\n\nNational Problem Gambling Helpline (NPGH): npgh.ph\nFor player exclusion concerns: RGD_exclusion@pagcor.ph\nFor other responsible gaming concerns: RGD@pagcor.ph",
   "developer": "AB Leisure Exponent Inc.",
   "developerWebsite": "https://funning11.com/",
-  "genre": "Casual",
-  "genreId": "GAME_CASUAL",
+  "genre": "Casino",
+  "genreId": "GAME_CASINO",
   "categories": [
     "games"
   ],
@@ -19,22 +19,27 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphZ2-aI0n8o5-dbE4mBXADAu1CBgy5_fXsPvpWmMNVwD9aFZxw94aI8pBx5SwoBJ9iGnvqLgiRLmSsJwY6xP3oRxUQ3JoMI",
     "https://play-lh.googleusercontent.com/pcsb/AEecphanFRTx-TExCu2dRUJIUNOtutKWEXjwNs905RJ1mR7TBTFIHX0NnkyP5e6XCvNrFX68G_EPJJ7bxRegJoYp4deemX2aufU"
   ],
-  "video": "https://www.youtube.com/embed/t-M-hmSOujk?vq=large&rel=0&autohide=1&showinfo=0",
+  "video": "https://www.youtube.com/embed/4E4KaNfldDk?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.2,
-  "ratings": 119938,
+  "ratings": 120175,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.0.6",
+  "version": "6.0.9",
   "androidVersion": "7.0",
   "contentRating": "Rated for 18+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 21, 2022",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.intech.c66app&hl=en&gl=ph",
   "privacyPolicy": "https://funning11.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "6.0.9",
+      "date": "2026-12-21",
+      "changes": ""
+    },
     {
       "version": "6.0.6",
       "date": "2026-12-15",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-21T07:23:59.664Z"
+  "fetchedAt": "2026-12-22T07:40:22.835Z"
 }

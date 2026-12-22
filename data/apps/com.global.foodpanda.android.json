@@ -9,7 +9,8 @@
   "genre": "Food & Drink",
   "genreId": "FOOD_AND_DRINK",
   "categories": [
-    "no-play-store"
+    "no-play-store",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/AGKMvrcaU1-dQpoKzFltAXyB9cA5BE7kJ9lsKbQwOLPXJvvDUfYuETUyZCjDViASYkkWAu326waQq2IHBHGwvww",
   "headerImage": "https://play-lh.googleusercontent.com/09Tjm40YR_gKeX4oFL_pmeNxLt3F1v2YjG8Ud8oev_LujaPT7w4wfjfHVZKUGKsvXzgs8a5SNvqINeE8BzCKqQ",
@@ -24,10 +25,10 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 3583346,
+  "ratings": 3583566,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "26.49.0",
+  "version": "26.50.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.global.foodpanda.android&hl=en&gl=us",
   "privacyPolicy": "https://www.foodpanda.sg/contents/privacy.htm",
   "versionHistory": [
+    {
+      "version": "26.50.0",
+      "date": "2026-12-16",
+      "changes": "We&#39;re always working hard to optimize our app with the latest technologies and best new features. This version includes a number of UI/UX improvements as well as stability enhancements. \nEnjoy!"
+    },
     {
       "version": "26.49.0",
       "date": "2026-12-16",
@@ -145,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:29.130Z"
+  "fetchedAt": "2026-12-22T07:53:01.138Z"
 }

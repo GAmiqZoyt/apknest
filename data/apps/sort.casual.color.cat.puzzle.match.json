@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 55838,
+  "ratings": 57185,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.141",
+  "version": "1.161",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 16, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "Fix bugs",
+  "updated": "2026-12-21",
+  "recentChanges": "Fixed an issue with the encyclopedia.",
   "playUrl": "https://play.google.com/store/apps/details?id=sort.casual.color.cat.puzzle.match&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/ladanetagames-privacy",
   "versionHistory": [
+    {
+      "version": "1.161",
+      "date": "2026-12-21",
+      "changes": "Fixed an issue with the encyclopedia."
+    },
     {
       "version": "1.141",
       "date": "2026-12-04",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:35:42.865Z"
+  "fetchedAt": "2026-12-22T07:44:05.554Z"
 }

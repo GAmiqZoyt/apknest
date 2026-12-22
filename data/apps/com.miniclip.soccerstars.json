@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/JDqCI2cqgD4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 2379367,
+  "ratings": 2378832,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "37.4.0",
+  "version": "37.6.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 11, 2014",
   "updated": "2026-12-16",
-  "recentChanges": "* Introducing Flashback Season: Vikings, arriving November 23rd 2026\n   - Collect Season points playing in any tier to unlock rewards galore\n   - Buy the Galaxy Pass to take the Season to the next level for super exclusive teams and rewards",
+  "recentChanges": "* Introducing Flashback Season: Primal Predators, arriving December 9th 2026\n   - Collect Season points playing in any tier to unlock rewards galore\n   - Buy the Galaxy Pass to take the Season to the next level for super exclusive teams and rewards",
   "playUrl": "https://play.google.com/store/apps/details?id=com.miniclip.soccerstars&hl=en&gl=us",
   "privacyPolicy": "https://www.miniclip.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "37.6.0",
+      "date": "2026-12-16",
+      "changes": "* Introducing Flashback Season: Primal Predators, arriving December 9th 2026\n   - Collect Season points playing in any tier to unlock rewards galore\n   - Buy the Galaxy Pass to take the Season to the next level for super exclusive teams and rewards"
+    },
     {
       "version": "37.4.0",
       "date": "2026-11-20",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/soccer-games-soccer-stars/com.miniclip.soccerstars",
+    "checkedAt": "2026-12-22T07:50:51.836Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Soccer Stars APK - Play Online & Offline Football Games",
@@ -137,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:43:22.379Z"
+  "fetchedAt": "2026-12-22T07:50:51.468Z"
 }

@@ -26,7 +26,7 @@
   ],
   "video": "https://www.youtube.com/watch?v=cGzenys-ZQA",
   "score": 4.5,
-  "ratings": 4987805,
+  "ratings": 4989901,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "Varies with device",
@@ -46,7 +46,20 @@
       "changes": "Thanks for updating the Reddit app! We&#39;ve updated our Android app with bug fixes and changes to improve your overall experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "org.thoughtcrime.securesms",
+    "com.guppir.swipr",
+    "org.telegram.messenger",
+    "com.facebook.orca",
+    "com.discord",
+    "wp.wattpad",
+    "com.duckduckgo.mobile.android",
+    "com.zype.oftvandroid",
+    "com.skool.skoolcommunities",
+    "com.brave.browser",
+    "com.substack.app",
+    "com.instagram.barcelona"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/reddit-app/com.reddit.frontpage",
     "checkedAt": "2026-12-09T07:27:12.253Z"
@@ -147,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:17:55.570Z"
+  "fetchedAt": "2026-12-22T07:34:07.573Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 236613,
+  "ratings": 237571,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "26.41.3",
+  "version": "26.41.4",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 24, 2016",
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=ca.walmart.ecommerceapp&hl=en&gl=ca",
   "privacyPolicy": "https://www.walmartcanada.ca/privacy-notice",
   "versionHistory": [
+    {
+      "version": "26.41.4",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "26.41.3",
       "date": "2026-12-10",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/walmart-canada-online-shopping-groceries/ca.walmart.ecommerceapp",
+    "checkedAt": "2026-12-22T07:43:50.909Z"
+  },
   "region": "ca",
   "content": {
     "seoTitle": "Walmart: Grocery & Shopping APK - Download for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:36:14.461Z"
+  "fetchedAt": "2026-12-22T07:43:50.322Z"
 }

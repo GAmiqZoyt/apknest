@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/cSKpEgpQQH0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 15365,
+  "ratings": 15398,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.56.0",
+  "version": "1.57.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 20, 2021",
   "updated": "2026-12-14",
-  "recentChanges": "- New client version\n- Thanksgiving content support\n- Server stability support\n- Minor bug fixing",
+  "recentChanges": "- Christmas and New Year content\n- Joker Card Reward Track\n- Server stability support\n- Minor bug fixing",
   "playUrl": "https://play.google.com/store/apps/details?id=com.miniclip.footballbattle&hl=en&gl=us",
   "privacyPolicy": "https://www.miniclip.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.57.0",
+      "date": "2026-12-14",
+      "changes": "- Christmas and New Year content\n- Joker Card Reward Track\n- Server stability support\n- Minor bug fixing"
+    },
     {
       "version": "1.56.0",
       "date": "2026-11-17",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/football-battle-%E2%80%93-touchdown/com.miniclip.footballbattle",
+    "checkedAt": "2026-12-22T07:50:46.396Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Football Battle Touchdown APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:43:19.416Z"
+  "fetchedAt": "2026-12-22T07:50:45.785Z"
 }

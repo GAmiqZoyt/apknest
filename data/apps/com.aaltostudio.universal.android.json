@@ -3,7 +3,7 @@
   "slug": "universal-tv-remote-control-android",
   "title": "Universal TV Remote Control",
   "summary": "TV remote for Samsung, LG, Roku, Fire TV &amp; Android TV. Control it over Wi-Fi.",
-  "description": "Lost the remote again? Universal TV Remote Control turns your Android phone into a remote for the smart TVs and streaming devices you already own. It connects over Wi-Fi: no setup codes, no batteries, no searching under the sofa.\n\nWORKS WITH\n• Remote for Samsung smart TV\n• Remote for LG smart TV (webOS)\n• Remote for Android TV and Google TV, including Sony, Panasonic and other Android TV models\n• Remote for Roku streaming players and Roku TV\n• Remote for Amazon Fire TV and Fire TV Stick\n• Remote for Orange TV decoders (France)\n• Remote for TCL, Toshiba and Insignia smart TVs\n\nFEATURES\n• Power, volume, mute and channel buttons\n• D-pad and touchpad to move through menus quickly\n• Keyboard to type searches and passwords on your TV\n• Play, pause, rewind and fast-forward controls\n• Open your favourite TV apps in one tap\n• Finds compatible TVs on your Wi-Fi network automatically\n• Save several TVs and switch between rooms\n\n\n\nPerfect when your phone is in another room or your hands are full. Works with smart TVs for Samsung, LG, Apple TV, Android TV (Sony, Panasonic, TCL and more), Roku, Fire TV and other supported brands.\n\nHOW TO CONNECT\n1. Connect your phone and your TV to the same Wi-Fi network.\n2. Open the app and pick your TV from the list.\n3. If your TV shows a pairing request or PIN, accept it on screen.\n\nPREMIUM\nSome features need Premium. You can choose a weekly or yearly subscription, with a trial where offered, or a one-time lifetime purchase. Subscriptions renew automatically until you cancel them in your Google Play subscriptions.\n\nPrivacy Policy: https://universalplustv.com/privacy\nTerms of Use: https://universalplustv.com/terms\n\nDisclaimer: Universal TV Remote Control is an independent app. It is not affiliated with, endorsed by or sponsored by Samsung, LG, Sony, Panasonic, Roku, Amazon, Orange, TCL, Toshiba, Insignia or Google. All product names and trademarks belong to their respective owners and are used only to describe device compatibility.",
+  "description": "Lost the remote again? Universal TV Remote Control turns your Android phone into a remote for the smart TVs and streaming devices you already own. It connects over Wi-Fi: no setup codes, no batteries, no searching under the sofa.\n\nWORKS WITH\n• Remote for Samsung smart TV\n• Remote for LG smart TV (webOS)\n• Remote for Android TV and Google TV, including Sony, Panasonic and other Android TV models\n• Remote for Roku streaming players and Roku TV\n• Remote for Amazon Fire TV and Fire TV Stick\n• Remote for Orange TV decoders (France)\n• Remote for TCL, Toshiba and Insignia smart TVs\n\nFEATURES\n• Power, volume, mute and channel buttons\n• D-pad and touchpad to move through menus quickly\n• Keyboard to type searches and passwords on your TV\n• Play, pause, rewind and fast-forward controls\n• Open your favourite TV apps in one tap\n• Finds compatible TVs on your Wi-Fi network automatically\n• Save several TVs and switch between rooms\n\n\n\nPerfect when your phone is in another room or your hands are full. Works with smart TVs for Samsung, LG, Apple TV, Android TV (Sony, Panasonic, TCL and more), Roku, Fire TV and other supported brands.\n\nHOW TO CONNECT\n1. Connect your phone and your TV to the same Wi-Fi network.\n2. Open the app and pick your TV from the list.\n3. If your TV shows a pairing request or PIN, accept it on screen.\n\nWear OS support: control your TV from your smartwatch. Change channels, adjust the volume and pause playback without reaching for your phone.\n\nPREMIUM\nSome features need Premium. You can choose a weekly or yearly subscription, with a trial where offered, or a one-time lifetime purchase. Subscriptions renew automatically until you cancel them in your Google Play subscriptions.\n\nPrivacy Policy: https://universalplustv.com/privacy\nTerms of Use: https://universalplustv.com/terms\n\nDisclaimer: Universal TV Remote Control is an independent app. It is not affiliated with, endorsed by or sponsored by Samsung, LG, Sony, Panasonic, Roku, Amazon, Orange, TCL, Toshiba, Insignia or Google. All product names and trademarks belong to their respective owners and are used only to describe device compatibility.",
   "developer": "Aalto Studio",
   "developerWebsite": "https://universalplustv.com/",
   "genre": "Tools",
@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYh7E_KPEbrd3vo7twRmzl8o6QwWm7amP6qZihfuC8FdKsn7vkj7Iwou5Pz6V9mF1Yx9CZJ8AUQGNOc_oiKR2SYTMCmoA"
   ],
   "video": "",
-  "score": 3.9,
-  "ratings": 447,
+  "score": 4,
+  "ratings": 496,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.1.3",
-  "androidVersion": "9",
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "Bug fixes and performance improvements.",
+  "updated": "2026-12-19",
+  "recentChanges": "Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.aaltostudio.universal.android&hl=en&gl=us",
   "privacyPolicy": "https://universalplustv.com/privacy",
   "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-19",
+      "changes": "Bug fixes and stability improvements."
+    },
     {
       "version": "1.1.3",
       "date": "2026-12-18",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:21:33.919Z"
+  "fetchedAt": "2026-12-22T07:37:49.207Z"
 }

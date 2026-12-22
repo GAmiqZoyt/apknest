@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/8hebTAiEZJQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 2353753,
+  "ratings": 2352863,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.188.0",
+  "version": "4.189.0",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.vng.g6.a.zombie&hl=en&gl=us",
   "privacyPolicy": "https://deadtarget.com/",
   "versionHistory": [
+    {
+      "version": "4.189.0",
+      "date": "2026-12-16",
+      "changes": ""
+    },
     {
       "version": "4.188.0",
       "date": "2026-12-03",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/dead-target-zombie-games-3d-app/com.vng.g6.a.zombie",
+    "checkedAt": "2026-12-22T07:50:23.140Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Dead Target: Offline Games 3D APK Download",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:43:06.395Z"
+  "fetchedAt": "2026-12-22T07:50:22.430Z"
 }

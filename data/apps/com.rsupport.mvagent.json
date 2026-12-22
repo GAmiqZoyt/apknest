@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/SKCYdJnUeIw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 3340374,
+  "ratings": 3340273,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "3.11.3.3",
@@ -45,7 +45,15 @@
       "changes": "• Added support for Android 16.\n• The minimum supported version is now Android 7.0 or later.\n• Updated the ad SDK and improved stability.\n• Fixed bugs, including some help links not opening."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.rsupport.mvagent",
+    "com.rsupport.mobizentv.cast",
+    "com.rsupport.mobizentv.viewer",
+    "com.rsupport.mobizenauto",
+    "com.rsupport.mobizen.live",
+    "com.rsupport.mobizen.lg",
+    "com.rsupport.mobizen.sec"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/mobizen-screen-recorder/com.rsupport.mvagent",
     "checkedAt": "2026-12-20T06:35:50.526Z"
@@ -150,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:35:50.104Z"
+  "fetchedAt": "2026-12-22T07:52:51.603Z"
 }
