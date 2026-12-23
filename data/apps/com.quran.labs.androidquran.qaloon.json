@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 4936,
+  "ratings": 4940,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "Varies with device",
@@ -45,7 +45,14 @@
       "changes": "• Various bug fixes and improvements"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.quran.labs.androidquran",
+    "com.quran.labs.androidquran.qaloon",
+    "com.quranicaudio.app",
+    "com.quran.labs.androidquran.warsh",
+    "com.quran.labs.androidquran.naskh",
+    "com.quranicaudio.haramain"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -142,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-22T07:54:14.624Z"
+  "fetchedAt": "2026-12-23T07:34:49.098Z"
 }

@@ -3,7 +3,7 @@
   "slug": "ppsspp-psp-emulator",
   "title": "PPSSPP - PSP emulator",
   "summary": "Play PSP games on your Android device, at high definition with extra features!",
-  "description": "Play PSP games on your Android device, at high definition with extra features!\n\nPPSSPP is the original and best PSP emulator for Android. It runs a lot of PSP games very well (depending on the power of your device, not all may not run at full speed).\n\nNo games are included with this download. Use your own real PSP games and turn them into .ISO or .CSO files, or simply play free homebrew games, which are available online. Put those in /PSP/GAME on your SD card / USB storage.\n\nThis is the free version. If you want to support future development, please download PPSSPP Gold instead!\n\nSee http://www.ppsspp.org for more information, and see the forums for game compatibility information.",
+  "description": "Play PSP games on your Android device, at high definition with extra features!\n\nPPSSPP is the original and best PSP emulator for Android. It runs a lot of PSP games very well (depending on the power of your device, some may not run at full speed).\n\nNo games are included with this download. Use your own real PSP games and turn them into .ISO or .CSO files, or simply play free homebrew games, which are available online. Put those in /PSP/GAME on your SD card / USB storage.\n\nThis is the free version. If you want to support future development, please download PPSSPP Gold instead!\n\nSee http://www.ppsspp.org for more information, and see the forums for game compatibility information.",
   "developer": "Henrik Rydgård",
   "developerWebsite": "http://www.ppsspp.org",
   "genre": "Action",
@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/10_i9cQdQA0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 1795579,
+  "ratings": 1795620,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "v2.0.1",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 10, 2012",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "recentChanges": "Followup to 2.0, which added XMB support and much more.\nPPSSPP 2.0.1:\n- Fixed slowdowns from 2.0 on many phones\n- AYN devices: no more black screen from TV mode\n- Cheats and RetroAchievements from older versions work again\n- PS1 EBOOTs launch from the XMB, and ISOs show up in its game list\n- New field of view and aspect ratio settings\n- Many game fixes and crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp&hl=en&gl=us",
   "privacyPolicy": "http://www.ppsspp.org/privacy.html",
@@ -169,5 +169,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:41:18.583Z"
+  "fetchedAt": "2026-12-23T07:23:20.772Z"
 }

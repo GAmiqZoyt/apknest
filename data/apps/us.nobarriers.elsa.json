@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1031541,
+  "ratings": 1031985,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "9.2.7",
+  "version": "9.2.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 1, 2016",
-  "updated": "2026-11-19",
-  "recentChanges": "* Presentation Coach now supports all local translations\n* Microphone improvements and Bluetooth audio detection\n* Even faster scoring\n* Bug fixes and stability improvements",
+  "updated": "2026-12-18",
+  "recentChanges": "* Bug fixes, performance and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=us.nobarriers.elsa&hl=en&gl=us",
   "privacyPolicy": "https://www.elsanow.io/privacy",
   "versionHistory": [
+    {
+      "version": "9.2.8",
+      "date": "2026-12-18",
+      "changes": "* Bug fixes, performance and stability improvements"
+    },
     {
       "version": "9.2.7",
       "date": "2026-11-19",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:35:10.360Z"
+  "fetchedAt": "2026-12-23T07:34:38.201Z"
 }

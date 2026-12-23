@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/yGpdFtfwNEo?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.4,
-  "ratings": 4598,
+  "ratings": 4654,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.39",
+  "version": "2.40",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 31, 2023",
-  "updated": "2026-12-09",
-  "recentChanges": "weekly challenge\nv_2.39 724",
+  "updated": "2026-12-17",
+  "recentChanges": "You can Share Challenges in Challenger&#39;s Battle\n2.40 732",
   "playUrl": "https://play.google.com/store/apps/details?id=com.metashot.metacricket&hl=en&gl=us",
   "privacyPolicy": "https://metashot.in/policies/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.40",
+      "date": "2026-12-17",
+      "changes": "You can Share Challenges in Challenger&#39;s Battle\n2.40 732"
+    },
     {
       "version": "2.39",
       "date": "2026-12-09",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/metashot-smart-cricket/com.metashot.metacricket",
+    "checkedAt": "2026-12-23T07:31:54.744Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "MetaShot Smart Cricket APK for Android",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-17T07:36:35.604Z"
+  "fetchedAt": "2026-12-23T07:31:54.411Z"
 }

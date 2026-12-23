@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecpha1ANhxiLUB2zOkW6Qt-6lkqywS2oTgqpcGjyK3GHeLgzrsVgYVIMZJ4pTrVp-nlZ1l3UOW4RGQdd8PO2kg8NABBqQBjg"
   ],
   "video": "https://www.youtube.com/embed/kKXai2Congg?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.3,
-  "ratings": 28828,
+  "score": 4.4,
+  "ratings": 28977,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.6.3",
+  "version": "2.6.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 9, 2020",
-  "updated": "2026-12-12",
-  "recentChanges": "• FIXES: Rooms stay with their host after a trip to another app or a lost connection.",
+  "updated": "2026-12-19",
+  "recentChanges": "• CHECKPOINTS: Build obstacle courses in the Map Maker. Make a spawn on a bar a Checkpoint or the Finish: players unlock each checkpoint by catching its bar, then spawn there, and see “Finish!” when they reach the end.\n• MAP MAKER BLOCKS · MAP MAKER TOOLS · BIGGER MAPS · COLORS · STONE AND BRICK · WATER COLORS · CAMERAS · FAVORITES · ALSO NEW · FIXES",
   "playUrl": "https://play.google.com/store/apps/details?id=com.JamesWest.NoomiClone&hl=en&gl=us",
   "privacyPolicy": "https://noomiclone.dev/privacy/",
   "versionHistory": [
+    {
+      "version": "2.6.4",
+      "date": "2026-12-19",
+      "changes": "• CHECKPOINTS: Build obstacle courses in the Map Maker. Make a spawn on a bar a Checkpoint or the Finish: players unlock each checkpoint by catching its bar, then spawn there, and see “Finish!” when they reach the end.\n• MAP MAKER BLOCKS · MAP MAKER TOOLS · BIGGER MAPS · COLORS · STONE AND BRICK · WATER COLORS · CAMERAS · FAVORITES · ALSO NEW · FIXES"
+    },
     {
       "version": "2.6.3",
       "date": "2026-12-12",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-21T07:31:34.706Z"
+  "fetchedAt": "2026-12-23T07:26:50.549Z"
 }

@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 149672,
+  "ratings": 149713,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "KMP.516",
+  "version": "KMP.518",
   "androidVersion": "8.0",
   "contentRating": "Rated for 3+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 13, 2018",
-  "updated": "2026-10-29",
-  "recentChanges": "Enhanced application pending views",
+  "updated": "2026-12-18",
+  "recentChanges": "Improved Fungua limit section, improved permission handling.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.zenkafinance.microloans&hl=en&gl=ke",
   "privacyPolicy": "https://zenka.co.ke/zenka-finance-limited-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "KMP.518",
+      "date": "2026-12-18",
+      "changes": "Improved Fungua limit section, improved permission handling."
+    },
     {
       "version": "KMP.516",
       "date": "2026-10-29",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:23:26.115Z"
+  "fetchedAt": "2026-12-23T07:27:02.661Z"
 }

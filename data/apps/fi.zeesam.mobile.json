@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.0.15",
+  "version": "1.0.50",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 15, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "- You can now sign up without SMS verification code.\n- Sign in with your Google or Apple account.\n- Sign in with an email link without a password.\n- Easier recovery of existing accounts.\n- Smoother registration and sign-in.\n- Security and stability improvements.",
+  "updated": "2026-12-20",
+  "recentChanges": "• Make ZEESAM your own. Choose your favorite background.\n• Discover a refreshed design and a smoother user experience.\n• Improved sign-in and registration.\n• Easily resume an interrupted registration.\n• Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=fi.zeesam.mobile&hl=en&gl=us",
   "privacyPolicy": "https://zeesam-platform-backend.web.app/zeesam_privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.50",
+      "date": "2026-12-20",
+      "changes": "• Make ZEESAM your own. Choose your favorite background.\n• Discover a refreshed design and a smoother user experience.\n• Improved sign-in and registration.\n• Easily resume an interrupted registration.\n• Bug fixes and stability improvements."
+    },
     {
       "version": "1.0.15",
       "date": "2026-12-15",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:56:56.111Z"
+  "fetchedAt": "2026-12-23T07:24:29.077Z"
 }

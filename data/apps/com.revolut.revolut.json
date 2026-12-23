@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 4208481,
+  "ratings": 4209560,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "10.160.2",
+  "version": "10.161",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 1, 2015",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "recentChanges": "Welcome to Revolut.\n\nWe’ve made some tweaks and improvements under the hood in this version to make your Revolut experience even smoother.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.revolut.revolut&hl=en&gl=us",
   "privacyPolicy": "https://www.revolut.com/legal/privacy/",
   "versionHistory": [
+    {
+      "version": "10.161",
+      "date": "2026-12-22",
+      "changes": "Welcome to Revolut.\n\nWe’ve made some tweaks and improvements under the hood in this version to make your Revolut experience even smoother."
+    },
     {
       "version": "10.160.2",
       "date": "2026-12-15",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-20T06:29:03.894Z"
+  "fetchedAt": "2026-12-23T07:28:41.889Z"
 }

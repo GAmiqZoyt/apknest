@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.4.12",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.4.15",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 11, 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-21",
   "recentChanges": "Performance improvements and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.esnafsimulator.app&hl=en&gl=us",
   "privacyPolicy": "https://musavirlerkulubu.com.tr/meydan/gizlilik",
   "versionHistory": [
+    {
+      "version": "1.4.15",
+      "date": "2026-12-21",
+      "changes": "Performance improvements and bug fixes."
+    },
     {
       "version": "1.4.12",
       "date": "2026-12-11",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:36:26.632Z"
+  "fetchedAt": "2026-12-23T07:37:37.298Z"
 }

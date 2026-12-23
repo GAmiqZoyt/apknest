@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/phKBDNdtIpY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 1367212,
+  "ratings": 1366503,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "build-1035-bundle-play",
+  "version": "build-1039-bundle-play",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 1, 2010",
   "updated": "2026-12-13",
-  "recentChanges": "• new Blended skin option\n• workaround for DVC + BT AAC/SBC codecs silence (enables Compensate DVC volume) on Samsung OneUI 9.0\n• the current track&#39;s genre is now sent over AVRCP\n• DAPs without DVC: No Headroom Gain Reduction option is now available\n• LG Android 15+: DSD64/128 DoP support (for custom ROMs supporting that)\n• removed the implicit 1.5x gain multiplier from Low Pass parametric filters; existing presets updated to compensate\n• bug fixes, stability, and other small improvements",
+  "recentChanges": "• new List Background Blur, Details, Intensity, and Saturation options\n• new Show Top Visualization Panel option\n• new A-Z Increased Sensitivity option\n• improved volume change smoothness for Compensate DVC Volume\n• fixed AAudio Bluetooth dropouts on vivo/OPPO/OnePlus @ Android 17\n• fixed volume jumping to 100% on Nothing phones @ Android 17\n• AutoEQ presets update\n• bug fixes, stability, and other small improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer&hl=en&gl=us",
   "privacyPolicy": "https://www.iubenda.com/privacy-policy/8016901/full-legal",
   "versionHistory": [
+    {
+      "version": "build-1039-bundle-play",
+      "date": "2026-12-13",
+      "changes": "• new List Background Blur, Details, Intensity, and Saturation options\n• new Show Top Visualization Panel option\n• new A-Z Increased Sensitivity option\n• improved volume change smoothness for Compensate DVC Volume\n• fixed AAudio Bluetooth dropouts on vivo/OPPO/OnePlus @ Android 17\n• fixed volume jumping to 100% on Nothing phones @ Android 17\n• AutoEQ presets update\n• bug fixes, stability, and other small improvements"
+    },
     {
       "version": "build-1035-bundle-play",
       "date": "2026-12-13",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:36:37.660Z"
+  "fetchedAt": "2026-12-23T07:34:29.457Z"
 }

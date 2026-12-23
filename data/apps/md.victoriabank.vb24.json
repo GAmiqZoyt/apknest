@@ -28,7 +28,7 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=md.victoriabank.vb24&hl=en&gl=us",
   "privacyPolicy": "https://www.victoriabank.md/en/privacy-hub/note-informare/prelucrare-protectie-date-caracter-personal-vb24",
   "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-18",
+      "changes": "New version"
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-18",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:27:38.254Z"
+  "fetchedAt": "2026-12-23T07:29:53.016Z"
 }

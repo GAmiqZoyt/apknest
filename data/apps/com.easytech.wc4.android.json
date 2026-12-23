@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/V7w1sLkih-o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 140553,
+  "ratings": 140757,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.31.0",
+  "version": "1.31.2",
   "androidVersion": "5.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 13, 2017",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "recentChanges": "【New Mode】\nCombat Simulation-White Plan (2026/12/16)\n\n【New Defense Event】\nSevastopol (2026/12/18)\n\n【New Event】\nBattle of France (2026/12/16)\n\n【New Elite Force】\nT-90M main battle tank\n\n【New General Training】\nRommel\n\n【New Glory Mode】\nBasalt\nRhine Nocturne\nThe Silent Poem",
   "playUrl": "https://play.google.com/store/apps/details?id=com.easytech.wc4.android&hl=en&gl=us",
   "privacyPolicy": "http://www.ieasytech.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.31.2",
+      "date": "2026-12-18",
+      "changes": "【New Mode】\nCombat Simulation-White Plan (2026/12/16)\n\n【New Defense Event】\nSevastopol (2026/12/18)\n\n【New Event】\nBattle of France (2026/12/16)\n\n【New Elite Force】\nT-90M main battle tank\n\n【New General Training】\nRommel\n\n【New Glory Mode】\nBasalt\nRhine Nocturne\nThe Silent Poem"
+    },
     {
       "version": "1.31.0",
       "date": "2026-12-16",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/world-conqueror-4-ww2-strategy/com.easytech.wc4.android",
+    "checkedAt": "2026-12-23T07:31:13.714Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "World Conqueror 4-WW2 Strategy APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:44:24.346Z"
+  "fetchedAt": "2026-12-23T07:31:13.453Z"
 }

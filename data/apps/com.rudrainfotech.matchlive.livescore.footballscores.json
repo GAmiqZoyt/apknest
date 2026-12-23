@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 1700,
+  "ratings": 1777,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.4",
+  "version": "5.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.rudrainfotech.matchlive.livescore.footballscores&hl=en&gl=us",
   "privacyPolicy": "https://therudrainfotech.in/others/Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "5.8",
+      "date": "2026-12-09",
+      "changes": "• Bug fixes and stability improvements\n• Performance optimizations for a faster, smoother experience"
+    },
     {
       "version": "5.4",
       "date": "2026-12-05",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:37:13.479Z"
+  "fetchedAt": "2026-12-23T07:26:56.329Z"
 }

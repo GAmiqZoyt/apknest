@@ -26,8 +26,8 @@
   "video": "https://www.youtube.com/embed/mZWHZIgvELg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
+  "installs": "1,000+",
+  "minInstalls": 1000,
   "version": "1.6.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ludo/com.eternovatech.ludomultiplayer",
+    "checkedAt": "2026-12-23T07:32:12.164Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Ludo APK for Android Free",
@@ -146,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:36:39.350Z"
+  "fetchedAt": "2026-12-23T07:32:11.902Z"
 }

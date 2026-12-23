@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 3726011,
+  "ratings": 3726688,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "12.1.02",
+  "version": "12.1.03",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 14, 2015",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "recentChanges": "- Quickly find the photo you want to edit by searching for what’s in your device photos\n- New camera &amp; lens support (https://adobe.com/go/cameras)\n- Bug fixes &amp; stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile&hl=en&gl=us",
   "privacyPolicy": "http://www.adobe.com/go/privacy_policy",
   "versionHistory": [
+    {
+      "version": "12.1.03",
+      "date": "2026-12-22",
+      "changes": "- Quickly find the photo you want to edit by searching for what’s in your device photos\n- New camera &amp; lens support (https://adobe.com/go/cameras)\n- Bug fixes &amp; stability improvements"
+    },
     {
       "version": "12.1.02",
       "date": "2026-12-21",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:34:54.428Z"
+  "fetchedAt": "2026-12-23T07:17:09.615Z"
 }

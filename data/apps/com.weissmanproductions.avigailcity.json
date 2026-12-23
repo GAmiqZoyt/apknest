@@ -24,19 +24,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
-  "version": "1.0.6",
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "1.0.10",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-15",
-  "recentChanges": "• בכניסה הראשונה מופיע מסך קצר לתאריך לידה\n• הגרפיקה מתחילה באיכות מלאה, והאיכות האוטומטית חכמה יותר\n• בחוף וביער: שמות קטנים יותר מעל המיטות, שלט זהב למנויי VIP וכפתור השתגרות למיטה או לעמדת הקמפינג\n• אפשר להזמין חברים לשבת יחד על המיטה בחוף\n• נוסעים שיורדים מכלי שייט נוחתים על הגשר בחוף\n• תיקון המצלמה אחרי קימה ממיטה בחוף\n• שיפורי ביצועים ויציבות",
+  "updated": "2026-12-20",
+  "recentChanges": "המשחק מהיר וחלק יותר בעיר, בשכונות ובחוף\nגרפיקה קלה חדה יותר\nתיקונים ושיפורים",
   "playUrl": "https://play.google.com/store/apps/details?id=com.weissmanproductions.avigailcity&hl=en&gl=us",
   "privacyPolicy": "https://hub.avigailcity.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.10",
+      "date": "2026-12-20",
+      "changes": "המשחק מהיר וחלק יותר בעיר, בשכונות ובחוף\nגרפיקה קלה חדה יותר\nתיקונים ושיפורים"
+    },
     {
       "version": "1.0.6",
       "date": "2026-12-15",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:58:21.315Z"
+  "fetchedAt": "2026-12-23T07:25:30.801Z"
 }

@@ -24,10 +24,10 @@
   ],
   "video": "https://www.youtube.com/embed/lr_mOp8lfyE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 11242872,
+  "ratings": 11247905,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.156.0",
+  "version": "2.156.1",
   "androidVersion": "5.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=id.dana&hl=en&gl=us",
   "privacyPolicy": "https://m.dana.id/m/standalone/policy",
   "versionHistory": [
+    {
+      "version": "2.156.1",
+      "date": "2026-12-20",
+      "changes": "Fast access, secure as always 🚀\n\nUse your fingerprint or face to log in instantly.\nBugs fixed, performance improved.\n\nUpdate your DANA now!"
+    },
     {
       "version": "2.156.0",
       "date": "2026-12-11",
@@ -169,5 +174,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:39:27.098Z"
+  "fetchedAt": "2026-12-23T07:21:37.597Z"
 }

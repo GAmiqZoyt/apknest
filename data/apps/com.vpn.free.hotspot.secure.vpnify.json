@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 2578625,
+  "ratings": 2581407,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.3.1",
+  "version": "2.3.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 9, 2019",
-  "updated": "2026-12-17",
-  "recentChanges": "We have made the App faster.",
+  "updated": "2026-12-21",
+  "recentChanges": "We have made the App faster.\nFix for Games (e.g. Roblox) getting killed by &quot;Gamebooster&quot; System Feature",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify&hl=en&gl=us",
   "privacyPolicy": "https://vpnifyapp.com/privacy",
   "versionHistory": [
+    {
+      "version": "2.3.3",
+      "date": "2026-12-21",
+      "changes": "We have made the App faster.\nFix for Games (e.g. Roblox) getting killed by &quot;Gamebooster&quot; System Feature"
+    },
     {
       "version": "2.3.1",
       "date": "2026-12-08",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:24:19.049Z"
+  "fetchedAt": "2026-12-23T07:27:29.343Z"
 }

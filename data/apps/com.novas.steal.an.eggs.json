@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 2.8,
-  "ratings": 749,
+  "ratings": 904,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.2.2",
+  "version": "0.2.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.novas.steal.an.eggs&hl=en&gl=us",
   "privacyPolicy": "https://coupcoupltd.netlify.app/policy.html",
   "versionHistory": [
+    {
+      "version": "0.2.5",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "0.2.2",
       "date": "2026-12-05",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-20T06:30:51.925Z"
+  "fetchedAt": "2026-12-23T07:28:53.718Z"
 }

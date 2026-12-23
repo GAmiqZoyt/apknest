@@ -4,7 +4,7 @@
   "title": "Sigi Dolo",
   "summary": "Submit and track your registration application in Mali.",
   "description": "Sigi Dolo allows you to submit and track a vehicle registration application in Mali from your phone.\n\nEnter the owner's and vehicle's information, then attach the required supporting documents. You can save a draft and return to it later.\n\nAfter submitting, keep your application number. You can track the progress using this number or the chassis number, read messages from the registration center, and correct your application if requested.\n\nWhen the payment notice is available, you can open TrésorPay from your application. The temporary registration certificate can be downloaded as soon as it is issued.",
-  "developer": "DGPC MALI",
+  "developer": "DGT MALI",
   "developerWebsite": "",
   "genre": "Auto & Vehicles",
   "genreId": "AUTO_AND_VEHICLES",
@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.1.4",
+  "version": "0.1.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 9, 2026",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "recentChanges": "Améliorations et corrections de bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=ml.dgt.sigidolo&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/sigi-dolo-confidentialite",
   "versionHistory": [
+    {
+      "version": "0.1.5",
+      "date": "2026-12-18",
+      "changes": "Améliorations et corrections de bugs."
+    },
     {
       "version": "0.1.4",
       "date": "2026-12-16",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-19T06:26:51.055Z"
+  "fetchedAt": "2026-12-23T07:29:19.762Z"
 }

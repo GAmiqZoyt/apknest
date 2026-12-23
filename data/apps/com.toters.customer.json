@@ -9,7 +9,8 @@
   "genre": "Food & Drink",
   "genreId": "FOOD_AND_DRINK",
   "categories": [
-    "no-play-store"
+    "no-play-store",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/YatRBFK98VKWfJ_bbZLVV2B52v6ttTGAsNz-KSfX5q8F1lexDUXegZQTnJRiFtRIC4GNCZ4s0TBnnj0IGGCxbQ",
   "headerImage": "https://play-lh.googleusercontent.com/biLp4s4B4mpVvfu0SC29CEowzTZDQlXE5YZCQm63tjk5wajPoTcMOgezjqgoG7907najBZB646GX-02HfxcdlpM",
@@ -25,20 +26,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 42837,
+  "ratings": 43405,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "5.21.0603",
+  "version": "5.21.0903",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 21, 2016",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.toters.customer&hl=en&gl=us",
   "privacyPolicy": "http://www.totersapp.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "5.21.0903",
+      "date": "2026-12-22",
+      "changes": ""
+    },
     {
       "version": "5.21.0603",
       "date": "2026-12-17",
@@ -142,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:36.061Z"
+  "fetchedAt": "2026-12-23T07:35:04.232Z"
 }

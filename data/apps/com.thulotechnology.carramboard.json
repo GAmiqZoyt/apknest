@@ -24,19 +24,24 @@
   "video": "https://www.youtube.com/embed/_NCvY1OhaEQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
-  "version": "1.0.1",
+  "installs": "500+",
+  "minInstalls": 500,
+  "version": "1.1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
-  "adSupported": false,
+  "adSupported": true,
   "offersIAP": false,
   "released": "Nov 23, 2026",
-  "updated": "2026-11-24",
-  "recentChanges": "Update on analytics and UI\nFix bug and errors",
+  "updated": "2026-12-22",
+  "recentChanges": "New Freestyle mode: any coin scores, first to 160. New Practice board with no opponent. Free Long aim guide that lights the pocket. Unlock 5 new strikers as you level up, or try one free for 24 hours. Out of shots in a Trick Shot level? Watch a short video for one more shot, or double your XP after a match. Easy computer plays a little gentler.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.thulotechnology.carramboard&hl=en&gl=us",
   "privacyPolicy": "https://thulotechnology.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-22",
+      "changes": "New Freestyle mode: any coin scores, first to 160. New Practice board with no opponent. Free Long aim guide that lights the pocket. Unlock 5 new strikers as you level up, or try one free for 24 hours. Out of shots in a Trick Shot level? Watch a short video for one more shot, or double your XP after a match. Easy computer plays a little gentler."
+    },
     {
       "version": "1.0.1",
       "date": "2026-11-24",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/carrom-board-game-offline/com.thulotechnology.carramboard",
+    "checkedAt": "2026-12-23T07:33:22.359Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Carrom Board Game Offline APK",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:37:09.844Z"
+  "fetchedAt": "2026-12-23T07:33:22.114Z"
 }

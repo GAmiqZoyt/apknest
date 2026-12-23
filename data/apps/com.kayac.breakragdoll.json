@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 68728,
+  "ratings": 68870,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "0.4.3",
+  "version": "0.4.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jun 15, 2023",
-  "updated": "2026-11-27",
-  "recentChanges": "40300 (v0.4.3)\n\nbug fixed.",
+  "updated": "2026-12-18",
+  "recentChanges": "40400 (0.4.4)",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kayac.breakragdoll&hl=en&gl=us",
   "privacyPolicy": "https://kayac.games/privacy-policy",
   "versionHistory": [
+    {
+      "version": "0.4.4",
+      "date": "2026-12-18",
+      "changes": "40400 (0.4.4)"
+    },
     {
       "version": "0.4.3",
       "date": "2026-11-27",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:27:35.238Z"
+  "fetchedAt": "2026-12-23T07:18:55.741Z"
 }

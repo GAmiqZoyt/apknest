@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 821,
+  "ratings": 822,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.19.1896",
+  "version": "1.20.1898",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 13, 2022",
-  "updated": "2026-12-10",
-  "recentChanges": "Update, bugfix",
+  "updated": "2026-12-22",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.carromfriends.game&hl=en&gl=us",
   "privacyPolicy": "https://boardspired.games/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "1.20.1898",
+      "date": "2026-12-22",
+      "changes": ""
+    },
     {
       "version": "1.19.1896",
       "date": "2026-12-10",
@@ -49,7 +54,10 @@
     "com.casual.match.tile.game",
     "com.carromfriends.game"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-23T07:32:52.553Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Carrom Board: Disc Game APK for Android",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-21T07:36:29.538Z"
+  "fetchedAt": "2026-12-23T07:32:52.168Z"
 }

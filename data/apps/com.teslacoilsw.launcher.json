@@ -25,21 +25,26 @@
     "https://play-lh.googleusercontent.com/RZMgfRd2lVKTCp8sXcLNmrjBmU3riz4NyMaDeL9aoRU5cUTixZI7MnBNAR0JtXlYPHe9RO1fxpWJZseHwurI"
   ],
   "video": "",
-  "score": 3.4,
-  "ratings": 1390740,
+  "score": 3.3,
+  "ratings": 1390755,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "90700 (9.0.7)",
+  "version": "90800 (9.0.8)",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 23, 2012",
-  "updated": "2026-12-17",
-  "recentChanges": "",
+  "updated": "2026-12-22",
+  "recentChanges": "• New, rolling out gradually: Themes, AI widgets and Nova Agents\n• You can turn off these and any new beta features in Nova Settings &gt; Beta features\n• Faster start and crash fixes\n• Widgets fit their space better\n• Search finds shortcuts inside your apps\n• Icon swipe shortcuts, like Direct dial, work again\n• The Assistant button works again\n• Restoring a backup on the same phone keeps widgets\n• Better TalkBack support",
   "playUrl": "https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher&hl=en&gl=us",
   "privacyPolicy": "http://novalauncher.com/privacy/",
   "versionHistory": [
+    {
+      "version": "90800 (9.0.8)",
+      "date": "2026-12-22",
+      "changes": "• New, rolling out gradually: Themes, AI widgets and Nova Agents\n• You can turn off these and any new beta features in Nova Settings &gt; Beta features\n• Faster start and crash fixes\n• Widgets fit their space better\n• Search finds shortcuts inside your apps\n• Icon swipe shortcuts, like Direct dial, work again\n• The Assistant button works again\n• Restoring a backup on the same phone keeps widgets\n• Better TalkBack support"
+    },
     {
       "version": "90700 (9.0.7)",
       "date": "2026-12-10",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:37:02.737Z"
+  "fetchedAt": "2026-12-23T07:19:16.285Z"
 }

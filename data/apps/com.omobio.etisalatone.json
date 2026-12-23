@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 17662,
+  "ratings": 17777,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.4.1",
+  "version": "5.1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 27, 2017",
-  "updated": "2026-12-07",
-  "recentChanges": "The latest version contains bug fixes and performance improvements",
+  "updated": "2026-12-16",
+  "recentChanges": "Improved security and compatibility with newer Android devices.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.omobio.etisalatone&hl=en&gl=us",
   "privacyPolicy": "https://www.hutch.lk/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "5.1.0",
+      "date": "2026-12-16",
+      "changes": "Improved security and compatibility with newer Android devices."
+    },
     {
       "version": "4.4.1",
       "date": "2026-12-07",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:32:45.662Z"
+  "fetchedAt": "2026-12-23T07:37:20.321Z"
 }

@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/DbnSgl-ou7WzVsDQkOY7Yi1_3OScfEUh39DL50fSIrMb2ywuB_FyN23nPTfPKL302q1lxHIldP9e0qp-RRJvcg",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbjK1t0SR1WEIqvFSwCOx68lvxlwKFz73zkdksMZP6CLShrt6fzvSHm_sCBKe_YWKBIbeZl4Y20kNQWgq8575Fr2PY-jkAE",
   "headerImage": "https://play-lh.googleusercontent.com/Ptvii-mGPDiEO0N41cRk5jiuwsH5Y8OROdLz90gxnzq438uLOYGpysW8nC_SYFLFg2bKlpqCLvoA5BxgLwvo8w",
   "screenshots": [
     "https://play-lh.googleusercontent.com/pcsb/AEecphaASHtauqiXpwZqEoYCeGMP7-A0GIhxN1InAWUvrEHNfAWMmFzwsLarI1Gb8y15w7q6AjoUXr4POgzlxyGu2VnJrou8TNE",
@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Lny-7jxVEig?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 252601,
+  "ratings": 252804,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.39.0",
+  "version": "1.39.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 17, 2023",
-  "updated": "2026-12-04",
+  "updated": "2026-12-17",
   "recentChanges": "New boss in the Adventure\nHero tweaks!\nLog in to learn more!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.studion.mergearena&hl=en&gl=us",
   "privacyPolicy": "https://topapp.games/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.39.5",
+      "date": "2026-12-17",
+      "changes": "New boss in the Adventure\nHero tweaks!\nLog in to learn more!"
+    },
     {
       "version": "1.39.0",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/merge-arena-cards-heroes/com.studion.mergearena",
+    "checkedAt": "2026-12-23T07:31:10.711Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "LUDUS・PvP Merge Battle Game APK Download",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:44:25.045Z"
+  "fetchedAt": "2026-12-23T07:31:10.104Z"
 }

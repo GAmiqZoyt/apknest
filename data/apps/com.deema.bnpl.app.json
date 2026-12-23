@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/BLghy67TQq-OJtjc_OzBq2j68zUklINs6kPuLyrQWWYPm0bLUYJ-iAECcxG-u884yfhjZ4Z1oWE7Y0gzwDukXA"
   ],
   "video": "",
-  "score": 3.6,
-  "ratings": 238,
+  "score": 3.7,
+  "ratings": 245,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.5.0",
+  "version": "1.5.1",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 24, 2024",
-  "updated": "2026-12-01",
-  "recentChanges": "- Enhance search and categories experience",
+  "updated": "2026-12-16",
+  "recentChanges": "Enhance error messages",
   "playUrl": "https://play.google.com/store/apps/details?id=com.deema.bnpl.app&hl=en&gl=us",
   "privacyPolicy": "https://deema.me/privacy_policy",
   "versionHistory": [
+    {
+      "version": "1.5.1",
+      "date": "2026-12-16",
+      "changes": "Enhance error messages"
+    },
     {
       "version": "1.5.0",
       "date": "2026-12-01",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:41:25.772Z"
+  "fetchedAt": "2026-12-23T07:36:52.151Z"
 }

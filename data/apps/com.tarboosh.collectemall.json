@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/n0kZy1tF_uo?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 196588,
+  "ratings": 196615,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.52.0",
+  "version": "2.53.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.tarboosh.collectemall&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "2.53.1",
+      "date": "2026-12-18",
+      "changes": "Smoother, faster, more stable! We fixed bugs and boosted performance so you can keep collecting without interruptions. Happy collecting!"
+    },
     {
       "version": "2.52.0",
       "date": "2026-12-04",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:32:09.372Z"
+  "fetchedAt": "2026-12-23T07:35:55.003Z"
 }

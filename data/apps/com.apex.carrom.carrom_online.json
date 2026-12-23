@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.2.11",
+  "version": "1.2.13",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 25, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "What&#39;s new in 1.2.11\n• Much smoother games on budget phones that used to lag\n• Fewer freezes on budget phones, especially when an ad closes\n• Shot of the day is a real challenge now: trick shots and tight spots from real games, a new kind each day of the week\n• Remove ads for good with a one-time purchase in Settings. No subscription\n• Back shots: pull toward the middle of the board to hit coins behind your striker",
+  "updated": "2026-12-19",
+  "recentChanges": "What&#39;s new in 1.2.13\n• The app now tells you when a new version is ready, so you always have the latest fixes\n• Much smoother games on budget phones that used to lag\n• Fewer freezes on budget phones, especially when an ad closes\n• Shot of the day is a real challenge now: trick shots and tight spots from real games, a new kind each day of the week\n• Remove ads for good with a one-time purchase in Settings. No subscription",
   "playUrl": "https://play.google.com/store/apps/details?id=com.apex.carrom.carrom_online&hl=en&gl=us",
   "privacyPolicy": "https://carromhub.app/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.13",
+      "date": "2026-12-19",
+      "changes": "What&#39;s new in 1.2.13\n• The app now tells you when a new version is ready, so you always have the latest fixes\n• Much smoother games on budget phones that used to lag\n• Fewer freezes on budget phones, especially when an ad closes\n• Shot of the day is a real challenge now: trick shots and tight spots from real games, a new kind each day of the week\n• Remove ads for good with a one-time purchase in Settings. No subscription"
+    },
     {
       "version": "1.2.11",
       "date": "2026-12-15",
@@ -62,7 +67,10 @@
     "com.apex.nonogram.nonogram_online",
     "com.apex.numbers.numbers_online"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/carrom-board-online-offline/com.apex.carrom.carrom_online",
+    "checkedAt": "2026-12-23T07:33:04.749Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Carrom Board: Online & Offline APK - Download Free Game",
@@ -164,5 +172,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:36:59.513Z"
+  "fetchedAt": "2026-12-23T07:33:04.456Z"
 }

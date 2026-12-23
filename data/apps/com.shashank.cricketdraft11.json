@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "3.0.10",
+  "version": "3.0.12",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 21, 2026",
-  "updated": "2026-12-07",
-  "recentChanges": "• Sponsorships: sign brands, hit their targets, earn coins and Gems\n• Sponsor Rewards: a 50-step pass filled by your sponsors\n• Gear: bats, balls, caps and headbands with in-match boosts\n• Weekly prizes for the top 3 in every Official Ranking\n• Player Profiles and a new Kit Bag\n• Your player grows up from their own kid look\n• Real pitches and turf, new strokes and wicket moments\n• Crash and freeze fixes",
+  "updated": "2026-12-19",
+  "recentChanges": "Fix screen freeze when hitting 6 in some cases",
   "playUrl": "https://play.google.com/store/apps/details?id=com.shashank.cricketdraft11&hl=en&gl=us",
   "privacyPolicy": "https://cricket-draft-11.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.0.12",
+      "date": "2026-12-19",
+      "changes": "Fix screen freeze when hitting 6 in some cases"
+    },
     {
       "version": "3.0.10",
       "date": "2026-12-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/cricket-legacy/com.shashank.cricketdraft11",
+    "checkedAt": "2026-12-23T07:31:49.283Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Cricket Legacy APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-17T07:36:27.420Z"
+  "fetchedAt": "2026-12-23T07:31:48.912Z"
 }

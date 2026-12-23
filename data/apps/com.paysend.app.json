@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 197597,
+  "ratings": 198552,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.9.29",
+  "version": "4.9.30",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 18, 2017",
-  "updated": "2026-12-09",
-  "recentChanges": "Paysend. Money Moves. Fresh icon. QR code referral sharing. Bug fixes &amp; improvements.",
+  "updated": "2026-12-17",
+  "recentChanges": "What’s new in v4.9.30:\n• Visual polish: Updated button styles for a cleaner experience.\n• Smoother performance: Screens load and respond faster.\n• Clearer permissions: The app asks for access to your contacts, camera, or location only when a feature needs it.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.paysend.app&hl=en&gl=us",
   "privacyPolicy": "https://paysend.com/rules/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.9.30",
+      "date": "2026-12-17",
+      "changes": "What’s new in v4.9.30:\n• Visual polish: Updated button styles for a cleaner experience.\n• Smoother performance: Screens load and respond faster.\n• Clearer permissions: The app asks for access to your contacts, camera, or location only when a feature needs it."
+    },
     {
       "version": "4.9.29",
       "date": "2026-12-09",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-16T12:46:36.682Z"
+  "fetchedAt": "2026-12-23T07:34:54.154Z"
 }

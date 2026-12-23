@@ -25,27 +25,41 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 11437,
+  "ratings": 11441,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "26.19.0",
+  "version": "26.19.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-11",
-  "recentChanges": "We’ve spent some time fixing bugs and making performance improvements on the app to ensure you have a good shopping experience.",
+  "recentChanges": "You can now pay with Google Pay when shopping on Whoosh. We’ve also made some fixes and improvements to the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.puca.tesco&hl=en&gl=us",
   "privacyPolicy": "https://www.tesco.ie/groceries/en-IE/zone/privacy-and-cookie-policy",
   "versionHistory": [
+    {
+      "version": "26.19.1",
+      "date": "2026-12-11",
+      "changes": "You can now pay with Google Pay when shopping on Whoosh. We’ve also made some fixes and improvements to the app."
+    },
     {
       "version": "26.19.0",
       "date": "2026-11-12",
       "changes": "We’ve spent some time fixing bugs and making performance improvements on the app to ensure you have a good shopping experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.regions.mobbanking",
+    "ch.sbb.mobile.android.b2c",
+    "com.lidl.eci.lidlplus",
+    "com.rewardgateway.mob_04",
+    "com.ryanair.cheapflights",
+    "se.sj.android",
+    "hu.webvalto.bkkfutar",
+    "com.aerlingus.mobile"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-18T06:57:56.809Z"
@@ -151,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:57:56.425Z"
+  "fetchedAt": "2026-12-23T07:25:08.384Z"
 }

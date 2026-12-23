@@ -26,19 +26,24 @@
   "video": "https://www.youtube.com/watch?v=zoJyPtwRakk",
   "score": null,
   "ratings": 0,
-  "installs": "5,000+",
-  "minInstalls": 5000,
-  "version": "1.0.3",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.0.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 10, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "Nuevos enlaces en los números de teléfono.\nAdmite facturas en lugar de solo QR.\nOtras pequeñas mejoras.",
+  "updated": "2026-12-18",
+  "recentChanges": "-Ahora la app abre al escanear un QR desde el móvil, no va al comparador web si tiene la app instalada.\n-Ahora se pueden seleccionar varios idiomas.\n-Ahora la app admite PDFs con contraseña.\n-Pequeña mejora.",
   "playUrl": "https://play.google.com/store/apps/details?id=es.gob.cnmc.Comparador_Energia&hl=en&gl=us",
   "privacyPolicy": "https://sede.cnmc.gob.es/politica-privacidad-y-aviso-legal",
   "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-18",
+      "changes": "-Ahora la app abre al escanear un QR desde el móvil, no va al comparador web si tiene la app instalada.\n-Ahora se pueden seleccionar varios idiomas.\n-Ahora la app admite PDFs con contraseña.\n-Pequeña mejora."
+    },
     {
       "version": "1.0.3",
       "date": "2026-12-14",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:32:23.952Z"
+  "fetchedAt": "2026-12-23T07:37:16.683Z"
 }

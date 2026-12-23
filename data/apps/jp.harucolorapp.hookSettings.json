@@ -19,22 +19,27 @@
     "https://play-lh.googleusercontent.com/TVFkUTVnXGFy-Cdd7ipdNiJOmCPLGBsgbp7rTN-o7kVufaFcLB5dyJzWbgLEwwVRXZRB3izNvbMJ1C8gcvMP",
     "https://play-lh.googleusercontent.com/kngAm4u69l1B8tuK13Dr_z9yOV8Bu0wIoPYcmnBfvFYsCRlc4vM3FBLKm4ZoRaYbt_Yl5u4ffJfT0kyq4TRKAQ"
   ],
-  "video": "https://www.youtube.com/watch?v=aU-sSIBSwng",
+  "video": "https://www.youtube.com/watch?v=BUdRxCcHwDE",
   "score": null,
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.1.0",
+  "version": "1.1.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-18",
-  "recentChanges": "【新機能】\n・1日限定の「ボーナスステージ」が登場！クレジットを使い切ったときや、1日にステージを2回クリアしたときに現れます。\n無料で5回挑戦でき、クリアすると5クレジットもらえます！\n・うまくいかなかったときにコツを教えてくれるようになりました\n\n【遊びやすくなりました】\n・リングとフックを少し見やすくしました",
+  "updated": "2026-12-21",
+  "recentChanges": "【新機能】\n・1日限定の「ボーナスステージ」が登場！クレジットを使い切ったときや、1日にステージを2回クリアしたときに現れます。\n無料で5回挑戦でき、クリアすると5クレジットもらえます！\n・「やさしい」と「むずかしい」に、ステージ11・12を追加しました（全24ステージ）\n・カメラの「正面」「横」ボタンを追加しました。横から見ると、奥行きの位置が分かりやすくなります\n・「自動で横」をオンにすると、奥へ動かし始めたときに自動で横からの視点になり、クレーンが戻るときに正面へ戻ります\n・その他、細かい調整を行いました。\n\n【改善・修正】\n・リングがフックにぶつかっただけでクリアになることがある問題を修正しました。しっかり引っ掛けて持ち上げるとクリアです\n・引っ掛けて持ち上げたら、すぐにクリアになるようにしました\n・通信が不安定だったあと、動画を見てクレジットやアイテムをもらうボタンが出ないままになることがある問題を修正しました",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.harucolorapp.hookSettings&hl=en&gl=us",
-  "privacyPolicy": "https://harucolorapp.tumblr.com/post/643914369168818176/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
+  "privacyPolicy": "https://www.tumblr.com/harucolorapp/833332580544872448/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
   "versionHistory": [
+    {
+      "version": "1.1.2",
+      "date": "2026-12-21",
+      "changes": "【新機能】\n・1日限定の「ボーナスステージ」が登場！クレジットを使い切ったときや、1日にステージを2回クリアしたときに現れます。\n無料で5回挑戦でき、クリアすると5クレジットもらえます！\n・「やさしい」と「むずかしい」に、ステージ11・12を追加しました（全24ステージ）\n・カメラの「正面」「横」ボタンを追加しました。横から見ると、奥行きの位置が分かりやすくなります\n・「自動で横」をオンにすると、奥へ動かし始めたときに自動で横からの視点になり、クレーンが戻るときに正面へ戻ります\n・その他、細かい調整を行いました。\n\n【改善・修正】\n・リングがフックにぶつかっただけでクリアになることがある問題を修正しました。しっかり引っ掛けて持ち上げるとクリアです\n・引っ掛けて持ち上げたら、すぐにクリアになるようにしました\n・通信が不安定だったあと、動画を見てクレジットやアイテムをもらうボタンが出ないままになることがある問題を修正しました"
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-18",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:21:59.799Z"
+  "fetchedAt": "2026-12-23T07:26:13.145Z"
 }

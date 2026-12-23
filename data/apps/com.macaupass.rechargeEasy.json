@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 2.6,
-  "ratings": 3222,
+  "ratings": 3224,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "6.3.3",
+  "version": "6.3.4",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.macaupass.rechargeEasy&hl=en&gl=us",
   "privacyPolicy": "https://mpay.oss-cn-hongkong.aliyuncs.com/tdrmp/HelpCenter/index.html#/agreement/contract",
   "versionHistory": [
+    {
+      "version": "6.3.4",
+      "date": "2026-12-13",
+      "changes": "(1) UI updates\n(2) App performance improvements"
+    },
     {
       "version": "6.3.3",
       "date": "2026-11-06",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:26:01.427Z"
+  "fetchedAt": "2026-12-23T07:28:45.522Z"
 }

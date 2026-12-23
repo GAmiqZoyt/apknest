@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 3488,
+  "ratings": 3512,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.4.1",
+  "version": "4.4.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 7, 2022",
-  "updated": "2026-11-22",
-  "recentChanges": "Nouveautés de la version 4.4.1\n- Stabilité : correction des fermetures inattendues de l&#39;application sur certains téléphones\n- Dernier ticket de caisse : l&#39;application ne se ferme plus, et un nouvel écran s&#39;affiche quand vous n&#39;avez pas de ticket\n- Magasins : la barre de navigation ne remonte plus avec le clavier pendant la recherche\n- Corrections et améliorations de performance",
+  "updated": "2026-12-20",
+  "recentChanges": "Nouveautés de la version 4.4.2 :\n• Carte à gratter : disponible près des magasins participants, avec le magasin le plus proche et des messages plus clairs.\n• Correction de plusieurs plantages (fin de tournoi, Chkobba, Jackpot, catalogue PDF).\n• Règles des jeux en arabe et recherche de magasins corrigées.\n• Améliorations de stabilité.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.magasingeneral.mymg&hl=en&gl=us",
   "privacyPolicy": "https://mymg.tn/mobile/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.4.2",
+      "date": "2026-12-20",
+      "changes": "Nouveautés de la version 4.4.2 :\n• Carte à gratter : disponible près des magasins participants, avec le magasin le plus proche et des messages plus clairs.\n• Correction de plusieurs plantages (fin de tournoi, Chkobba, Jackpot, catalogue PDF).\n• Règles des jeux en arabe et recherche de magasins corrigées.\n• Améliorations de stabilité."
+    },
     {
       "version": "4.4.1",
       "date": "2026-11-22",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:35:38.069Z"
+  "fetchedAt": "2026-12-23T07:37:34.765Z"
 }

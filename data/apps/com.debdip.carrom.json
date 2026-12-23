@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
+  "installs": "500+",
+  "minInstalls": 500,
   "version": "1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/carrom/com.debdip.carrom",
+    "checkedAt": "2026-12-23T07:32:49.461Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Carrom APK: Play Realistic Board Games on Android",
@@ -139,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:36:55.066Z"
+  "fetchedAt": "2026-12-23T07:32:49.238Z"
 }

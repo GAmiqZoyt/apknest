@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 6636923,
+  "ratings": 6637357,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "162.0.1",
+  "version": "162.0.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 21, 2010",
   "updated": "2026-12-18",
-  "recentChanges": "-Firefox now includes stronger protection against fingerprinting in Standard Enhanced Tracking Protection.\n-Fixed an issue where Firefox was not switching between light and dark theme to match the device if the setting changed while Firefox was still open.\n-Fixed long-pressing an image inside a link not showing the image&#39;s description.\n-Links can now be saved straight into a tab group without opening them first. Long-press any link, choose Open in tab group, and pick a group or create a new one.",
+  "recentChanges": "- Fixed frequent crashes on some Android 12 devices, especially Xiaomi phones. \n- Fixed a brief flash when moving between pages on websites that use animated page transitions.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=en&gl=us",
   "privacyPolicy": "https://www.mozilla.org/privacy/firefox/",
   "versionHistory": [
+    {
+      "version": "162.0.2",
+      "date": "2026-12-18",
+      "changes": "- Fixed frequent crashes on some Android 12 devices, especially Xiaomi phones. \n- Fixed a brief flash when moving between pages on websites that use animated page transitions."
+    },
     {
       "version": "162.0.1",
       "date": "2026-12-14",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:45:36.490Z"
+  "fetchedAt": "2026-12-23T07:25:59.251Z"
 }

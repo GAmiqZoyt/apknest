@@ -25,27 +25,36 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 19771,
+  "ratings": 19775,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.82",
+  "version": "3.0.83",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 6, 2021",
-  "updated": "2026-12-02",
+  "updated": "2026-12-21",
   "recentChanges": "Bug fixes and improvements.\n\nAny feedback or help please email us 😊 support@quranly.app",
   "playUrl": "https://play.google.com/store/apps/details?id=com.quranly.app&hl=en&gl=us",
   "privacyPolicy": "https://quranly.app/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.0.83",
+      "date": "2026-12-21",
+      "changes": "Bug fixes and improvements.\n\nAny feedback or help please email us 😊 support@quranly.app"
+    },
     {
       "version": "3.0.82",
       "date": "2026-12-02",
       "changes": "Bug fixes and improvements.\n\nAny feedback or help please email us 😊 support@quranly.app"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.umrahly.app",
+    "com.fajarly.app",
+    "com.prayerly.app"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/quran-by-quranly/com.quranly.app",
     "checkedAt": "2026-12-21T07:33:42.233Z"
@@ -141,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-21T07:33:41.941Z"
+  "fetchedAt": "2026-12-23T07:34:43.291Z"
 }

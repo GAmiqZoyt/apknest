@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/dbV1Nf5ZVu0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 3642591,
+  "ratings": 3641560,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "21.0",
+  "version": "21.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 12, 2014",
-  "updated": "2026-12-11",
+  "updated": "2026-12-22",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=es.socialpoint.MonsterLegends&hl=en&gl=us",
   "privacyPolicy": "https://legal.socialpoint.es/privacy",
   "versionHistory": [
+    {
+      "version": "21.1",
+      "date": "2026-12-22",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "21.0",
       "date": "2026-12-11",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/monster-legends/es.socialpoint.MonsterLegends",
+    "checkedAt": "2026-12-23T07:33:54.022Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Monster Legends APK for Android - Free Download",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:37:22.996Z"
+  "fetchedAt": "2026-12-23T07:33:53.689Z"
 }

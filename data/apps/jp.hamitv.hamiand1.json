@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 128751,
+  "ratings": 128773,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.8.0",
+  "version": "7.8.1",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "recentChanges": "・番組画面やエピソード画面で、エピソードの一覧を並べ替えられるようになりました\n・タグの一覧から、番組・エピソードを本編のみ・放送日・配信状況などで絞り込めるようになりました\n・ホームのカテゴリメニューのUIの改善\n・タレント画面に、所属グループが表示されるようになりました\n・その他、軽微な不具合を修正しました",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.hamitv.hamiand1&hl=en&gl=us",
   "privacyPolicy": "https://tver.jp/privacypolicy",
   "versionHistory": [
+    {
+      "version": "7.8.1",
+      "date": "2026-12-18",
+      "changes": "・番組画面やエピソード画面で、エピソードの一覧を並べ替えられるようになりました\n・タグの一覧から、番組・エピソードを本編のみ・放送日・配信状況などで絞り込めるようになりました\n・ホームのカテゴリメニューのUIの改善\n・タレント画面に、所属グループが表示されるようになりました\n・その他、軽微な不具合を修正しました"
+    },
     {
       "version": "7.8.0",
       "date": "2026-12-16",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:21:31.070Z"
+  "fetchedAt": "2026-12-23T07:25:57.818Z"
 }

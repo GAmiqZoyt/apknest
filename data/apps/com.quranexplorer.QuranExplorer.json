@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 22597,
+  "ratings": 22629,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "3.2.2",
@@ -45,7 +45,11 @@
       "changes": "New in This Version has \nImproved User Experience: Enjoy smoother navigation and interaction.\nBug Fixes: Various performance improvements for a seamless app experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.quraninteractive.app",
+    "com.DuaExplorer.application",
+    "com.quranexplorer.QuranExplorer"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/quran-explorer/com.quranexplorer.QuranExplorer",
     "checkedAt": "2026-12-21T07:34:02.918Z"
@@ -141,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-21T07:34:02.610Z"
+  "fetchedAt": "2026-12-23T07:34:49.847Z"
 }

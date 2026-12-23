@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/Pkq5sBbmnPY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 88063,
+  "ratings": 88247,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.3.8",
+  "version": "3.3.11",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 21, 2023",
-  "updated": "2026-12-11",
-  "recentChanges": "- Fixed an issue where the Close button disappeared when using crafting stations via the radio\n- Bug fixes and gameplay improvements",
+  "updated": "2026-12-18",
+  "recentChanges": "- Fixed issues with the Mountains event",
   "playUrl": "https://play.google.com/store/apps/details?id=com.wasteland.heart&hl=en&gl=us",
   "privacyPolicy": "https://say.games/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.3.11",
+      "date": "2026-12-18",
+      "changes": "- Fixed issues with the Mountains event"
+    },
     {
       "version": "3.3.8",
       "date": "2026-12-11",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/wasteland-life/com.wasteland.heart",
+    "checkedAt": "2026-12-23T07:30:44.089Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Wasteland Life: Survival Idle APK",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:44:12.434Z"
+  "fetchedAt": "2026-12-23T07:30:43.492Z"
 }

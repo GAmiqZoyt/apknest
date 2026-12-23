@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 2369584,
+  "ratings": 2374544,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "0.26.0",
+  "version": "0.26.1",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ecffri.arrows&hl=en&gl=us",
   "privacyPolicy": "https://lessmore.games/datenschutzerklarung/",
   "versionHistory": [
+    {
+      "version": "0.26.1",
+      "date": "2026-12-16",
+      "changes": "- Bug fixes\nThanks for playing!"
+    },
     {
       "version": "0.26.0",
       "date": "2026-12-04",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:35:59.564Z"
+  "fetchedAt": "2026-12-23T07:24:57.089Z"
 }

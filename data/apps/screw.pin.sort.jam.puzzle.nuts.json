@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/4zMN3dIw3V0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.9,
-  "ratings": 65067,
+  "ratings": 65508,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.900",
+  "version": "4.000",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=screw.pin.sort.jam.puzzle.nuts&hl=en&gl=us",
   "privacyPolicy": "https://shinrays-studio.com/privacyPolicy",
   "versionHistory": [
+    {
+      "version": "4.000",
+      "date": "2026-12-17",
+      "changes": "-Feature update."
+    },
     {
       "version": "3.900",
       "date": "2026-11-18",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:56:20.572Z"
+  "fetchedAt": "2026-12-23T07:23:59.989Z"
 }

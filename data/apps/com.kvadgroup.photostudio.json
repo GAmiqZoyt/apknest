@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 653940,
+  "ratings": 653819,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2.16.1.5753",
+  "version": "2.16.2.5788",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.kvadgroup.photostudio&hl=en&gl=us",
   "privacyPolicy": "http://kvadgroup.com/ps_pp.txt",
   "versionHistory": [
+    {
+      "version": "2.16.2.5788",
+      "date": "2026-12-21",
+      "changes": "Add new pages to your collages and draw directly on your designs. Create and save custom AI backgrounds, then quickly reuse your recent backgrounds. Batch editing now includes smart cropping, resume after interruptions, and completion notifications. Discover themed collections with presets, effects, frames, stickers, and more. We’ve also improved stability and fixed bugs across Enhance, collages, and AI tools."
+    },
     {
       "version": "2.16.1.5753",
       "date": "2026-12-14",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:34:57.459Z"
+  "fetchedAt": "2026-12-23T07:17:15.346Z"
 }

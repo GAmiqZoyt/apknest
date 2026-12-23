@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 259050,
+  "ratings": 259054,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.13.6",
+  "version": "1.13.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 14, 2016",
   "updated": "2026-12-15",
-  "recentChanges": "Bug fixes and improvements. The groundstaff have rolled the pitch, swept the crease and tightened a few bolts on the scoreboard. New to the game? If your early run chase gets sticky, your captain will now offer Fast Track to see you home. Howzat!",
+  "recentChanges": "Bug fixes and improvements. The umpires have checked the light, the twelfth man has run out fresh gloves, and your season should go the full twenty overs without a rain delay. Need help from support? Tap the version text on the loading screen to copy your player details, ready to paste. Howzat!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sticksports.spl2&hl=en&gl=us",
   "privacyPolicy": "https://www.sticksports.com/privacy/",
   "versionHistory": [
+    {
+      "version": "1.13.7",
+      "date": "2026-12-15",
+      "changes": "Bug fixes and improvements. The umpires have checked the light, the twelfth man has run out fresh gloves, and your season should go the full twenty overs without a rain delay. Need help from support? Tap the version text on the loading screen to copy your player details, ready to paste. Howzat!"
+    },
     {
       "version": "1.13.6",
       "date": "2026-12-02",
@@ -54,7 +59,10 @@
     "air.com.sticksports.sticktennis",
     "com.sticksports.stickcricket"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/stick-cricket-super-league/com.sticksports.spl2",
+    "checkedAt": "2026-12-23T07:31:40.444Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Stick Cricket Super League APK for Android",
@@ -155,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-17T07:36:21.853Z"
+  "fetchedAt": "2026-12-23T07:31:40.115Z"
 }

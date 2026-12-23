@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYXQ4z5N2z1Tw-ceUh0370tYUUUiHLhf2Sg8FL2sKTtKAv38UMCxEdVI5x_kUfftzgXmjKOy5TTcO-eS70VgKprBKNlfJk"
   ],
   "video": "https://www.youtube.com/embed/TWcRgUIodqc?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.5,
-  "ratings": 1919,
+  "score": 4.7,
+  "ratings": 2135,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.10.6",
+  "version": "1.10.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 17, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "Luck Architect - What&#39;s New:\n- Ad buttons now say &quot;Ads unavailable&quot; when no ad can load, instead of loading forever\n- Era Focus no longer jumps to eras that have no engine\n- Endless picks and the Law of Continuity now carry over correctly after restarting the app\n- Foresight now shows what making a maxed node endless would earn\n- Performance optimizations and minor bug fixes",
+  "updated": "2026-12-20",
+  "recentChanges": "Luck Architect - What&#39;s New:\n- The game is now available in Indonesian and Thai (Beta)\n- You can keep your node orders when you start a new Reality\n- Heads chance nodes now show your total chance\n- Fixed ads that sometimes gave no reward, and the coin&#39;s result showing before it landed\n- Performance optimizations and minor bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=tech.lausiv.luckarchitect&hl=en&gl=us",
   "privacyPolicy": "https://lausiv.tech/privacy-luck.html",
   "versionHistory": [
+    {
+      "version": "1.10.7",
+      "date": "2026-12-20",
+      "changes": "Luck Architect - What&#39;s New:\n- The game is now available in Indonesian and Thai (Beta)\n- You can keep your node orders when you start a new Reality\n- Heads chance nodes now show your total chance\n- Fixed ads that sometimes gave no reward, and the coin&#39;s result showing before it landed\n- Performance optimizations and minor bug fixes"
+    },
     {
       "version": "1.10.6",
       "date": "2026-12-14",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/luck-architect-idle-clicker/tech.lausiv.luckarchitect",
+    "checkedAt": "2026-12-23T07:30:29.168Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Luck Architect APK for Android Free Download",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-16T12:43:54.142Z"
+  "fetchedAt": "2026-12-23T07:30:28.742Z"
 }

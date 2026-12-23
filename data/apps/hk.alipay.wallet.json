@@ -21,10 +21,10 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 70266,
+  "ratings": 70300,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "7.7.5.594",
+  "version": "7.7.7.521",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -35,6 +35,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=hk.alipay.wallet&hl=en&gl=us",
   "privacyPolicy": "https://render.alipay.com/p/c/180021490000000428/index.html?agreementId=HK00100009",
   "versionHistory": [
+    {
+      "version": "7.7.7.521",
+      "date": "2026-12-14",
+      "changes": "Improvements for reliability and performance"
+    },
     {
       "version": "7.7.5.594",
       "date": "2026-11-30",
@@ -136,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:56:08.248Z"
+  "fetchedAt": "2026-12-23T07:23:46.950Z"
 }

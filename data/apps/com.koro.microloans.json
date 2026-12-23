@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "KMP.516",
+  "version": "KMP.518",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-10-29",
-  "recentChanges": "Enhanced application pending views",
+  "updated": "2026-12-18",
+  "recentChanges": "Improved Fungua Limit section, improved permission handling.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.koro.microloans&hl=en&gl=us",
   "privacyPolicy": "https://koro.co.ke/koro-privacy-policy",
   "versionHistory": [
+    {
+      "version": "KMP.518",
+      "date": "2026-12-18",
+      "changes": "Improved Fungua Limit section, improved permission handling."
+    },
     {
       "version": "KMP.516",
       "date": "2026-10-29",
@@ -136,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:23:22.599Z"
+  "fetchedAt": "2026-12-23T07:26:59.238Z"
 }

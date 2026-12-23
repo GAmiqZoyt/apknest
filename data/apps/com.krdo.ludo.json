@@ -4,7 +4,7 @@
   "title": "Ludo",
   "summary": "Classic Ludo board game for 4 players. Offline, smooth animations &amp; no ads!",
   "description": "Experience the ultimate classic board game right on your phone!\n\nLudo brings the timeless tabletop favorite to life with modern Material Design 3 visuals, silky-smooth 60fps animations, and a polished user interface built for pure offline fun. Gather your friends and family around a single device and race your tokens to the center!\n\n🌟 Key Features\n4-Player Local Multiplayer: Pass and play with friends and family locally on the same device.\n\n100% Offline & Private: Zero internet required, no invasive device permissions, and no tracking cookies. Play anywhere, anytime!\n\nSmooth Cell-by-Cell Animations: Watch your tokens glide gracefully across the board with fluid step-by-step movement.\n\nDynamic Safe Zones & Capturing: Land on star safe zones to protect your pieces, or capture opponent tokens to send them back to base and earn extra turns!\n\nState Persistence: Seamlessly resume your game even after rotating your screen or minimizing the app.\n\nLight & Dark Mode Support: Automatically adapts to your system theme for a comfortable visual experience day or night.\n\n🎲 How to Play\nRoll a 6: You need a six to move a token out of your home base and onto the starting track.\n\nMove & Race: Tap your highlighted legal tokens to advance them clockwise around the 15x15 grid.\n\nCapture & Bonus: Land on an opponent's cell to capture them. Rolling a 6, capturing an opponent, or safely reaching home rewards you with an extra roll!\n\nWin the Game: Navigate all four of your tokens through your home column and into the center triangle before anyone else to claim victory!\n\nDownload Ludo today for a clean, distraction-free, and nostalgic board game experience!",
-  "developer": "MALVIYA",
+  "developer": "MALVIYAg",
   "developerWebsite": "",
   "genre": "Board",
   "genreId": "GAME_BOARD",
@@ -42,7 +42,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ludo/com.krdo.ludo",
+    "checkedAt": "2026-12-23T07:32:16.770Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Ludo APK for Android",
@@ -137,5 +140,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:36:40.967Z"
+  "fetchedAt": "2026-12-23T07:32:16.463Z"
 }

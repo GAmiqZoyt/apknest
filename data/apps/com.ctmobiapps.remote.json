@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1100,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.1.4",
+  "ratings": 1190,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.1.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 7, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "We fixed bugs and improved connection stability.",
+  "updated": "2026-12-21",
+  "recentChanges": "Fixed keyboard input issues on devices.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ctmobiapps.remote&hl=en&gl=us",
   "privacyPolicy": "https://ctmobiapps.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.1.5",
+      "date": "2026-12-21",
+      "changes": "Fixed keyboard input issues on devices."
+    },
     {
       "version": "1.1.4",
       "date": "2026-12-14",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:28:46.593Z"
+  "fetchedAt": "2026-12-23T07:37:10.708Z"
 }

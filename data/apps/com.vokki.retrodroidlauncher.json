@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 599,
+  "ratings": 600,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "3.2.5",
+  "version": "3.2.6",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 15, 2026",
-  "updated": "2026-12-19",
-  "recentChanges": "You can find the changelog; Settings&gt;Advanced&gt;What&#39;s New",
+  "updated": "2026-12-22",
+  "recentChanges": "Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vokki.retrodroidlauncher&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/retrodroid-privacy-policy/ana-sayfa",
   "versionHistory": [
+    {
+      "version": "3.2.6",
+      "date": "2026-12-22",
+      "changes": "Bug fixes"
+    },
     {
       "version": "3.2.5",
       "date": "2026-12-19",
@@ -171,5 +176,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:37:07.954Z"
+  "fetchedAt": "2026-12-23T07:19:21.423Z"
 }

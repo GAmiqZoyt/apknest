@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 21576,
+  "ratings": 21629,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "67.26.50",
@@ -45,7 +45,11 @@
       "changes": "We update Presto regularly to make your ordering experience faster, easier, and more reliable.\n\nThis version includes performance improvements, bug fixes, and small refinements for a smoother experience.\n\nUpdate now and enjoy Presto."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.prestoeat.driver",
+    "com.prestoeat.business",
+    "com.prestoeat.partner"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/presto/com.prestoeat",
     "checkedAt": "2026-12-15T20:31:31.201Z"
@@ -146,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:25:19.905Z"
+  "fetchedAt": "2026-12-23T07:28:21.308Z"
 }

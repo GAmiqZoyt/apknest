@@ -1,0 +1,152 @@
+{
+  "appId": "cmu.cleanmaster.new.app",
+  "slug": "clean-master-ultra-security",
+  "title": "Clean Master Ultra Security",
+  "summary": "Find password leaks, check WiFi, find dangerous apps with sensitive permissions",
+  "description": "The App includes main security features:\n- Check Email for password leaks\n- Check Dangerous apps for sensitive permissions like microphone and camera; this function uses permission to installed apps (\"QUERY_ALL_PACKAGES\") but requires user consent; without user consent this function will not work and the permission will not be used\n- Check if WiFi is secure\n- Check screen for dead pixels\n- Adjust brightness of the screen\n\nIMPORTANT: Real time monitoring requires additional permission. It is possible through the special use case of foreground service in a form of widget. This widget not only provides information about the need of using each app function but also checks if newly installed apps are dangerous/potentially risky and need to be checked deeper through the dangerous apps functions.",
+  "developer": "Mobilio Limited",
+  "developerWebsite": "https://cleanermasterultra.com/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Y3DzSPS4T96T9FSNusTQWj2Jcp1pbWTjIu5Y2ZeenNOkwSTaH8T-FZt_3p-URuYwnUJJtSGaxCPG_xzk9dfgBlM",
+  "headerImage": "https://play-lh.googleusercontent.com/Br_krQ7iqEmQ0Sj76r_Np7xxSoPXym43DaJLgnCWpy5unOVW0-S3OmZxobL7cxB9RvP0M0Mc79Coc3Orhq7R",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/g-54LZ6wGgM-BYq6t6h6g5LL4V2UMYcPB_D3naYItawlJfnGt88sLN2YKi2F0mjwD0NggECLNBSoL9G8xtH7NQ",
+    "https://play-lh.googleusercontent.com/nch5x0awHdnjkyGZBIRYZy46-TtQXJFkQhYGHj8ASmc7SL0KFjX5orxbwqlmqwBeMnRh1M5tAuE7RCS2jhtSHg",
+    "https://play-lh.googleusercontent.com/gm3MrCR1AzqCUbWfNE85r2hg6CBxj231IITlbM7jDyJf-i5Y0VmoZgi1k-L4R4p9n19R7p_9rwfUPLrNGG7wcg",
+    "https://play-lh.googleusercontent.com/pwa4aKBoZVSkhHcVFhXG-XpoWg_iTiho0x8rPSqeZVHNxAKfEkieRhOIjgO0qsiE8mJAjS4vhm-caPAgHmG96x4",
+    "https://play-lh.googleusercontent.com/skr2-KqhUJwBA2eqFxDyv2aJ5baV0yjpVzj0voJBoV51opV_7l3XSPQanDxB3raM84W8a3hPOQV4CBgOP0xEatE",
+    "https://play-lh.googleusercontent.com/9uCrP480TaotZOfeP7HLoQ6mjly1Bg_O8CkJ8XK-HlRksek-QHI4VpBkVqA5CMk0JOF0J02VESl3OpZnkAa5BQ"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 859187,
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "version": "0.0.09",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Dec 21, 2023",
+  "updated": "2026-06-02",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=cmu.cleanmaster.new.app&hl=en&gl=us",
+  "privacyPolicy": "https://cleanermasterultra.com/privacy-policy.html",
+  "versionHistory": [
+    {
+      "version": "0.0.09",
+      "date": "2026-06-02",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/clean-master-ultra-security/cmu.cleanmaster.new.app",
+    "checkedAt": "2026-12-23T07:29:43.779Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Clean Master Ultra Security APK",
+    "metaDescription": "Download Clean Master Ultra Security APK to check password leaks, secure your WiFi, and find risky apps with sensitive permissions on Android.",
+    "intro": [
+      "Clean Master Ultra Security by Mobilio Limited is a handy tool designed for Android users who want to keep a close eye on their device safety and privacy. With over fifty million downloads and a strong 4.4 rating from hundreds of thousands of users, this application helps you easily manage everyday digital security checks right from your phone.",
+      "What makes this app stand out is its focus on specific privacy concerns, such as checking if your email address has appeared in any password leaks. It also provides practical hardware checks, like testing your screen for dead pixels and managing display brightness, alongside continuous monitoring options through a helpful widget."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Email Leak Checker",
+        "text": "Quickly check your email addresses to find out if your personal passwords have leaked online."
+      },
+      {
+        "title": "Permission Inspector",
+        "text": "Scan your installed applications to detect potentially dangerous programs that use sensitive permissions like your camera and microphone."
+      },
+      {
+        "title": "WiFi Safety Scanner",
+        "text": "Review your current wireless network connection to ensure that the WiFi network you are using is secure."
+      },
+      {
+        "title": "Dead Pixel Tester",
+        "text": "Check your phone screen thoroughly to locate any dead pixels affecting your display quality."
+      },
+      {
+        "title": "Brightness Adjustment",
+        "text": "Easily adjust and manage your screen brightness levels directly through the tool."
+      },
+      {
+        "title": "Real-Time Widget Monitoring",
+        "text": "Use the specialized widget to keep track of app functions and automatically review newly installed apps for potential risks."
+      }
+    ],
+    "benefits": [
+      "Helps protect your privacy by identifying sensitive app permissions.",
+      "Alerts you if your email credentials have been compromised in password leaks.",
+      "Ensures your wireless connection is safe before you browse.",
+      "Lets you check your device screen quality for dead pixels.",
+      "Provides convenient real-time security updates through a handy widget."
+    ],
+    "useCases": [
+      {
+        "title": "Checking New App Permissions",
+        "text": "Whenever you download a new app, you can use the widget to ensure it does not misuse sensitive device permissions like the microphone."
+      },
+      {
+        "title": "Securing Public WiFi",
+        "text": "Before logging into accounts on an unfamiliar wireless network, you can run a quick check to see if the WiFi connection is secure."
+      },
+      {
+        "title": "Verifying Account Safety",
+        "text": "Periodically input your email address to check if your personal login details have been exposed in recent password leaks."
+      }
+    ],
+    "pros": [
+      "Trusted by over 50 million users worldwide",
+      "High overall rating of 4.4 out of 5 stars",
+      "Useful combination of privacy checks and hardware tools",
+      "Real-time monitoring widget for newly installed apps"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Offers in-app purchases",
+      "Real-time monitoring requires additional foreground service permissions"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Clean Master Ultra Security free to download?",
+        "a": "Yes, the app is free to download and use, though it does contain advertisements and in-app purchases."
+      },
+      {
+        "q": "Is it safe to install this APK?",
+        "a": "Yes, this is the original, unmodified application provided by Mobilio Limited."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "How does the app check for dangerous apps?",
+        "a": "It reviews installed programs for sensitive permissions like camera and microphone access, but this feature requires your explicit consent to function."
+      },
+      {
+        "q": "Can I check my email for password leaks?",
+        "a": "Yes, the app includes a dedicated feature to check your email for any potential password leaks."
+      },
+      {
+        "q": "How does real-time monitoring work?",
+        "a": "Real-time monitoring is handled through a special widget that checks newly installed apps to see if they need a deeper safety review."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.0.09",
+    "writtenAt": "2026-12-23T07:38:43.063Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-23",
+  "fetchedAt": "2026-12-23T07:29:43.439Z"
+}

@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 16269,
+  "ratings": 16289,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.1.0",
+  "version": "2.1.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 21, 2023",
-  "updated": "2026-10-03",
-  "recentChanges": "- Complete redesign of the download manager for improved reliability and stability.\n- Ability to pause and resume downloads at any time.\n- Added localized system notifications for download progress and status.\n- Added an option to configure episode autoplay (never, until the end of the current season, or through all remaining seasons).\n- Replaced all icons with LucideIcons.\n- ... full changelog on Discord",
+  "updated": "2026-12-15",
+  "recentChanges": "- Zen Access can be free for everyone for a limited time: a card shows it in the catalogs and the profile, with the end date of the offer.\n- Christmas logo.\n- A serie whose current episode is finished now resumes at the next episode in &quot;Continue watching&quot;.\n- &quot;Trending&quot; becomes &quot;Trending this week&quot;, based on the week&#39;s trends instead of the day&#39;s.\n- ... full changelog on Discord",
   "playUrl": "https://play.google.com/store/apps/details?id=app.zeniptv.mobile&hl=en&gl=us",
   "privacyPolicy": "https://zeniptv.app/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "2.1.2",
+      "date": "2026-12-15",
+      "changes": "- Zen Access can be free for everyone for a limited time: a card shows it in the catalogs and the profile, with the end date of the offer.\n- Christmas logo.\n- A serie whose current episode is finished now resumes at the next episode in &quot;Continue watching&quot;.\n- &quot;Trending&quot; becomes &quot;Trending this week&quot;, based on the week&#39;s trends instead of the day&#39;s.\n- ... full changelog on Discord"
+    },
     {
       "version": "2.1.0",
       "date": "2026-10-03",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:37:18.107Z"
+  "fetchedAt": "2026-12-23T07:17:04.449Z"
 }

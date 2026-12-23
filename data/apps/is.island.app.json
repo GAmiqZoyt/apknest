@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.1,
-  "ratings": 361,
+  "ratings": 364,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "26.12.09",
+  "version": "26.12.21",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 21, 2022",
-  "updated": "2026-12-10",
-  "recentChanges": "Minor bugfixes.",
+  "updated": "2026-12-21",
+  "recentChanges": "Dark mode, bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=is.island.app&hl=en&gl=us",
   "privacyPolicy": "https://island.is/s/stafraent-island/personuverndarstefna-island-is",
   "versionHistory": [
+    {
+      "version": "26.12.21",
+      "date": "2026-12-21",
+      "changes": "Dark mode, bug fixes and improvements."
+    },
     {
       "version": "26.12.09",
       "date": "2026-12-10",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:57:09.739Z"
+  "fetchedAt": "2026-12-23T07:24:36.584Z"
 }

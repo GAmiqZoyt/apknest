@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 963,
+  "ratings": 1139,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.11",
+  "version": "1.0.12",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 27, 2026",
-  "updated": "2026-12-13",
-  "recentChanges": "Reducimos el uso de datos al consultar Goles 20.000, las insignias y el estado de Premium.",
+  "updated": "2026-12-16",
+  "recentChanges": "¡Nuevos retos para demostrar cuánto sabes de fútbol!\n• Nuevo reto de Países en cadena.\n• Nuevos niveles en el Reto de Goles de 1.000, 2.000 y 5.000 goles.\n• Mejores marcas individuales para cada nivel del Reto de Goles.\n• Mejoras en tu perfil y en el registro de victorias.\n• Mejoras de rendimiento, estabilidad y privacidad.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ligamultiplica.app&hl=en&gl=us",
   "privacyPolicy": "https://ligamultiplica.com/privacidad",
   "versionHistory": [
+    {
+      "version": "1.0.12",
+      "date": "2026-12-16",
+      "changes": "¡Nuevos retos para demostrar cuánto sabes de fútbol!\n• Nuevo reto de Países en cadena.\n• Nuevos niveles en el Reto de Goles de 1.000, 2.000 y 5.000 goles.\n• Mejores marcas individuales para cada nivel del Reto de Goles.\n• Mejoras en tu perfil y en el registro de victorias.\n• Mejoras de rendimiento, estabilidad y privacidad."
+    },
     {
       "version": "1.0.11",
       "date": "2026-12-13",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:32:35.792Z"
+  "fetchedAt": "2026-12-23T07:37:18.903Z"
 }

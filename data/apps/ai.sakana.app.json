@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 148,
+  "ratings": 205,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.32.0",
+  "version": "1.36.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 24, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "New features\n\n- Edit or delete individual memories in My Fish, with confirmation before deletion.\n- Android 17 memory-limit exits are now detected the next time the app launches.\n\nImprovements\n\n- Updated the colors of composer notices and the New chat button.\n- Completion notifications now open the saved answer instead of a stale generating state.\n- Email sign-in links identify when they came from the app, enabling clearer web fallback guidance.",
+  "updated": "2026-12-22",
+  "recentChanges": "Improvements\n\nMore reliable composer, voice input, keyboard behavior, and screen scrolling.\n\nA warning now appears before opening PDF, Word, and PowerPoint files on iOS versions below 27.3.\n\nBug fixes\n\nHistory pagination now continues correctly after refreshing.",
   "playUrl": "https://play.google.com/store/apps/details?id=ai.sakana.app&hl=en&gl=us",
   "privacyPolicy": "https://chat.sakana.ai/privacy",
   "versionHistory": [
+    {
+      "version": "1.36.0",
+      "date": "2026-12-22",
+      "changes": "Improvements\n\nMore reliable composer, voice input, keyboard behavior, and screen scrolling.\n\nA warning now appears before opening PDF, Word, and PowerPoint files on iOS versions below 27.3.\n\nBug fixes\n\nHistory pagination now continues correctly after refreshing."
+    },
     {
       "version": "1.32.0",
       "date": "2026-12-09",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:41:17.660Z"
+  "fetchedAt": "2026-12-23T07:36:46.457Z"
 }

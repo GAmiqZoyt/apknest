@@ -27,17 +27,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.85",
+  "version": "1.0.86",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-09",
   "recentChanges": "To improve the user experience, we have upgraded systems and fixed app issues.",
   "playUrl": "https://play.google.com/store/apps/details?id=hk.org.empf&hl=en&gl=us",
   "privacyPolicy": "https://www.empf.org.hk/page/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.86",
+      "date": "2026-12-09",
+      "changes": "To improve the user experience, we have upgraded systems and fixed app issues."
+    },
     {
       "version": "1.0.85",
       "date": "2026-11-20",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:56:14.357Z"
+  "fetchedAt": "2026-12-23T07:23:54.972Z"
 }

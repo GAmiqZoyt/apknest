@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 14, 2026",
-  "updated": "2026-12-21",
-  "recentChanges": "- Team up with a friend in the Quick Match Open Beta and climb the weekly doubles leaderboard.\n- Host private matches with optional voice chat, watch as a spectator or fill open doubles spots with AI.\n- Scout a doubles partner in Career and build a shared ranking.\n- Practice seven drills with coaching tips and replays in How to play.\n- Attack loose short serves with a net kill.\n- Enter 64-player tournaments for free. Continue Career past Season 1 when ads are available.",
+  "updated": "2026-12-22",
+  "recentChanges": "- Hit standing smashes, drive the shuttle faster and finish points at the net.\n- Online rallies run more smoothly, and reconnecting mid-match is more reliable.\n- When region selection is available, compare ping times or let Auto pick a server.\n- Career can recover a damaged save from a backup.\n- Fixed uniforms appearing black on some Android devices.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.projecthibiya.badminton&hl=en&gl=us",
   "privacyPolicy": "https://badminton27.vercel.app/privacy/",
   "versionHistory": [
+    {
+      "version": "1.2.1",
+      "date": "2026-12-22",
+      "changes": "- Hit standing smashes, drive the shuttle faster and finish points at the net.\n- Online rallies run more smoothly, and reconnecting mid-match is more reliable.\n- When region selection is available, compare ping times or let Auto pick a server.\n- Career can recover a damaged save from a backup.\n- Fixed uniforms appearing black on some Android devices."
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-21",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-22",
-  "fetchedAt": "2026-12-22T07:39:48.081Z"
+  "fetchedAt": "2026-12-23T07:21:56.070Z"
 }

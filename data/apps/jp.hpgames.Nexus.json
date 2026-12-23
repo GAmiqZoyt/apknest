@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "androidVersion": "10",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-05",
+  "updated": "2026-12-15",
   "recentChanges": "不具合の修正",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.hpgames.Nexus&hl=en&gl=us",
   "privacyPolicy": "https://review-webassets-shinovi-nexus.marv.jp/web/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-15",
+      "changes": "不具合の修正"
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-05",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-15T20:41:21.273Z"
+  "fetchedAt": "2026-12-23T07:36:48.591Z"
 }

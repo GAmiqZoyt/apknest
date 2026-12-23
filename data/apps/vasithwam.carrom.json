@@ -26,19 +26,24 @@
   "video": "https://www.youtube.com/embed/mQXavGiC88k?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "50+",
-  "minInstalls": 50,
-  "version": "1.2.0",
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.3.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-13",
+  "updated": "2026-12-21",
   "recentChanges": "Bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=vasithwam.carrom&hl=en&gl=us",
   "privacyPolicy": "https://vasithwam.in/privacy/carrom.html",
   "versionHistory": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-21",
+      "changes": "Bug fixes and improvements."
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-13",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-23T07:33:06.196Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Carrom Board: Striker Clash APK - Free Android Game",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:37:02.476Z"
+  "fetchedAt": "2026-12-23T07:33:05.978Z"
 }

@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 5837,
+  "ratings": 5865,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.6.6",
@@ -48,7 +48,14 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.protech.ai.animaltranslator.dogtranslator",
+    "com.protechtools.allrecoveryfiles",
+    "com.protechtools.cleaner.storage.ai",
+    "com.protechtools.pdf.reader.viewer.editor",
+    "com.protechtools.drawmusic",
+    "com.protechtools.qrcodescanner"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/gps-phone-location-tracker/com.protechtools.gpstracker",
     "checkedAt": "2026-12-14T15:53:32.054Z"
@@ -149,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-22T07:45:02.883Z"
+  "fetchedAt": "2026-12-23T07:24:20.956Z"
 }
