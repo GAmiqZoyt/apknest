@@ -1,9 +1,9 @@
 {
   "appId": "com.blic.user",
   "slug": "montenegro-taxi-blic-tap-ride",
-  "title": "Montenegro Taxi Blic Tap&Ride",
-  "summary": "Book a taxi in Montenegro in seconds. Licensed local drivers, live tracking.",
-  "description": "Book a taxi in seconds with Blic Taxi — the local taxi app for Budva, Kotor, Tivat, Podgorica and the Montenegrin coast. Licensed local drivers, live GPS tracking and clear ride details, all in one simple app.\n\nVisiting Montenegro? Popular ride-hailing apps don't operate here. Blic Taxi is the local way to order a taxi from your phone — no phone calls, no roaming charges, no waving from the street.\n\nWHY RIDERS CHOOSE BLIC TAXI\n• Book a taxi in seconds — set pickup and destination on the map\n• See clear ride details before you confirm\n• Track your driver live on the map and know exactly when they arrive\n• Ride with licensed local taxi drivers\n• E-receipts for every ride — handy for business travel\n• Works in English — made for tourists and locals alike\n\nAIRPORT TAXI & TRANSFERS\nLanding at Tivat Airport (TIV) or Podgorica Airport (TGD)? Book your airport pickup in the app and ride straight to Budva, Kotor or your hotel on the coast — skip the taxi queue at arrivals.\n\nTAXI ACROSS THE COAST AND THE CAPITAL\nBudva taxi • Kotor taxi • Tivat taxi • Podgorica taxi • Herceg Novi • Bar • Ulcinj\nCity rides, beach trips, restaurants, nightlife, cruise port pickups in Kotor and day trips along the Adriatic coast — wherever you're headed, request your ride in the app.\n\nMADE FOR TRAVELERS AND LOCALS\nBlic Taxi is built for tourists visiting Montenegro and for everyone who lives here: simple booking, transparent ride information and a taxi experience without complicated steps.\n\nDownload Blic Taxi free — your next taxi in Montenegro is two taps away.",
+  "title": "Blic Taxi: Tap & Ride",
+  "summary": "Taxi &amp; transfers in Montenegro",
+  "description": "Your ride in Montenegro starts with Blic Taxi. Book local taxis and airport transfers, choose your pickup and destination, and follow your driver live on the map.\n\nWhether you're heading to work, arriving for a holiday or exploring the coast, connect with licensed local taxi drivers through one simple app.\n\nWHY CHOOSE BLIC TAXI?\n• Simple booking: choose your pickup and destination on the map.\n• Live tracking: follow your driver's approach in real time.\n• Clear ride details: review your trip information before you confirm.\n• Licensed local taxi drivers.\n• Electronic receipts for your trips.\n• Available in English for visitors and local residents.\n\nAIRPORT TAXI & TRANSFERS\nTravelling to or from Tivat Airport (TIV) or Podgorica Airport (TGD)? Request a taxi or airport transfer with Blic Taxi.\n\nGet from the airport to your hotel, apartment or next destination. When it's time to leave, use the app to request your journey back to the airport.\n\nCITY RIDES & COASTAL TRIPS\nFind your next ride in Budva, Kotor, Tivat, Podgorica, Herceg Novi, Bar and Ulcinj.\n\nFrom daily commutes and shopping trips to beach days, restaurant visits and evenings out, Blic Taxi helps you get around. Choose your destination and request a ride from your phone.\n\nHOW IT WORKS\n1. Set your pickup location.\n2. Enter your destination and review your ride details.\n3. Request your ride.\n4. Once a driver accepts, follow their approach on the map.\n\nDownload Blic Taxi and request your next ride in Montenegro.\n\nBlic Taxi. Tap & Ride.",
   "developer": "Cold Zero, Podgorica, Montenegro.",
   "developerWebsite": "https://blictaxi.app",
   "genre": "Travel & Local",
@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "2.2.22",
+  "version": "2.2.26",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 28, 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-20",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.blic.user&hl=en&gl=us",
   "privacyPolicy": "https://blictaxi.app/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.26",
+      "date": "2026-12-20",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "2.2.22",
       "date": "2026-12-15",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:28:19.482Z"
+  "fetchedAt": "2026-12-24T07:40:17.316Z"
 }

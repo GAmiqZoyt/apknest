@@ -1,0 +1,150 @@
+{
+  "appId": "info.soia.alarm",
+  "slug": "alarm-soia",
+  "title": "ALARM.SOIA",
+  "summary": "Official alerts and warnings for your county in Poland. No account, no ads.",
+  "description": "ALARM.SOIA is the official, free app of the National Headquarters of the State Fire Service of Poland (Komenda Główna Państwowej Straży Pożarnej). It receives warnings published by authorised services in the PL-CAP standard and distributed by the alarm.gov.pl server — for the counties, cities and voivodeships you choose. No account, no ads.\n\nSOURCE OF INFORMATION\nWarnings come from the Warning and Alerting System run by the National Headquarters of the State Fire Service (alarm.gov.pl). They are published only by authorised services; the sender is shown at the bottom of every message. The app is a receiver and creates no content of its own.\n\nHOW IT WORKS\nChoose up to 10 areas (a county, city or voivodeship identified by its TERYT code). Optionally, the “Where you are” feature (“Tu, gdzie jesteś” in the app) determines on the phone the county you are in — the app does not send coordinates to KG PSP. When the services publish a warning for your area, your phone receives a notification with the full message, instructions and validity period.\n\nFOUR LEVELS, FOUR NOTIFICATION CHANNELS\n• Alarm · P1 — threat to life; the alarm channel plays at full volume even when the phone is muted, with vibration and a flashing torch, until you stop it.\n• Urgent warning · P2 — serious threat, e.g. flood or fire.\n• Warning · P3 — storms, heat, strong wind, outages.\n• Information · P4 — routine messages and tests.\nYou choose which of P2–P4 notify you; the P1 alarm cannot be switched off.\n\nMORE\n• Map of warnings with area boundaries and the number of active messages, stored on the phone — works offline too.\n• History of the last 48 hours, also offline.\n• Two siren signals to listen to — alarm announcement and all-clear.\n• The Polish “Safety Guide” (MSWiA, MON, RCB, 2025) available offline.\n• Readiness screen: are notifications on, will the alarm override silent mode, has the server confirmed this phone.\n• Exercises are labelled ĆWICZENIE (exercise) and tests TEST.\n\nPRIVACY\nThe only data sent to the KG PSP server is the notification registration: the push token issued by Google (FCM), your chosen areas (with “Where you are”, also the county code determined on the phone) and levels, the platform and app version. The app does not send coordinates to KG PSP and uses location only while the app is in use — precise or approximate, depending on the permission you give. No analytics, no ads, no advertising ID. Turning off notifications in the app’s Settings removes the registration; you can also ask the Data Protection Officer to delete it. Details: privacy policy.\n\nThe app is an additional warning channel. In an emergency follow the instructions of the emergency services and competent authorities.\n\nPublisher: Komenda Główna Państwowej Straży Pożarnej. Contact: pomoc@kg.straz.gov.pl",
+  "developer": "Komenda Główna Państwowej Straży Pożarnej",
+  "developerWebsite": "https://kgpsp.github.io/alarm-soia-public/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ52QMSBXjuDoYdgtZPst2-PV8D8GZVOZMEJB4TeNvdlOz0ghHGvVu9sqDDLNYHwWGfDospmz4uPiKzEjo759QCDLyUJdY",
+  "headerImage": "https://play-lh.googleusercontent.com/f7yNIU4OnA0wEFxjf9g9HK5cupMyacHuMw_FRTjgWFCZ2n0bepu2d9P7cUrud4sksg0Cg8-wP1DuUj_rQYEu",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYP3HME9yu-N5UeRarS3su119KPfrA6KPgBqKB6xoIzxDFxu00FyRcNHBpVG2ZFcctbomDGYYs6tik8SAh3rPj9Scr8TxM",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbTRB0kXDnq9rq9Q-FGFu6qXbAM5xGIanezJM6vMAMd7LT8ovMoauJRUEOdrhrwwLvQVEo6gCgfYzNqmALOvjUJVLZzasY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha3PiETyv0ErQFWhUR0E4G97Ql1rdoqqJo4_1I6vl3SDWZxv5GZEoJgLkQVDkLi8-vZrXrP9tikZU4vFBf0FiDv1k2-SYKF",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbbB756jxICKoCOiAn8mcmLxAst3FRa6x4gEYlaKaO3BK6MW1KLzZnUPQjBCErHP8rxGrJzZpOIOxy_0gOf9Iew59iKgwZL",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphakAQi00Evw0CpkDRHmu3lfyTplQ9yNH9R-qmdVVdBzeMRv59gDxuQsSpoPPFhwo4PMXDrNDwUuAAnU5WmdFQUNE1TEjEI"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.1.15",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-12-20",
+  "recentChanges": "What&#39;s new in 1.1.15:\n• P1 and P2 air threat warnings have a new layout. Warning levels have official names.\n• The map is clearer, and the layout is better for large text.\n• If you skipped the prompt, turn on notifications in Areas or Readiness.\n• Grouped announcements use the correct capitalisation.\n• The P1 and P3 notification channels have new names.\n• The app declares fewer Android permissions.",
+  "playUrl": "https://play.google.com/store/apps/details?id=info.soia.alarm&hl=en&gl=us",
+  "privacyPolicy": "https://kgpsp.github.io/alarm-soia-public/polityka-prywatnosci",
+  "versionHistory": [
+    {
+      "version": "1.1.15",
+      "date": "2026-12-20",
+      "changes": "What&#39;s new in 1.1.15:\n• P1 and P2 air threat warnings have a new layout. Warning levels have official names.\n• The map is clearer, and the layout is better for large text.\n• If you skipped the prompt, turn on notifications in Areas or Readiness.\n• Grouped announcements use the correct capitalisation.\n• The P1 and P3 notification channels have new names.\n• The app declares fewer Android permissions."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-24T07:45:50.078Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "ALARM.SOIA APK - Official Polish Alerts",
+    "metaDescription": "Download the official ALARM.SOIA APK for reliable safety alerts and warnings in Poland. Free, ad-free, and straightforward to use.",
+    "intro": [
+      "ALARM.SOIA is an official Android tool created by the National Headquarters of the State Fire Service of Poland. It brings authorized warnings and safety notifications directly to your device for chosen regions across the country, helping residents stay informed about potential dangers.",
+      "Designed for simplicity and user privacy, the application requires no user accounts and contains zero advertisements. It acts purely as a receiver for official messages from the alarm.gov.pl server, ensuring you get authentic guidance straight from competent authorities."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Regional Monitoring",
+        "text": "Select up to 10 specific counties, cities, or voivodeships to monitor, or use the local tracking option to identify your current area without sharing personal coordinates with the fire service."
+      },
+      {
+        "title": "Four Alert Levels",
+        "text": "Receive notifications categorized from P1 life-threatening alerts that override silent modes to P2 urgent warnings, P3 weather alerts, and P4 routine messages."
+      },
+      {
+        "title": "Offline Map and History",
+        "text": "Access an interactive map showing active warning boundaries and view the past 48 hours of message history even when you do not have an active internet connection."
+      },
+      {
+        "title": "Safety Guide Included",
+        "text": "Read the official Polish Safety Guide directly within the application, available completely offline for your convenience."
+      },
+      {
+        "title": "Siren Player",
+        "text": "Listen to authentic recordings of the official alarm announcement signal and the all-clear signal whenever needed."
+      },
+      {
+        "title": "Readiness Dashboard",
+        "text": "Check your device status at a glance to confirm whether notifications are enabled, server connections are verified, and silent overrides are active."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Zero advertisements or third-party trackers.",
+      "No registration or personal account creation required.",
+      "Respects your privacy by limiting data transmission to basic notification tokens.",
+      "Functions reliably offline for message history and safety guides."
+    ],
+    "useCases": [
+      {
+        "title": "Severe Weather Tracking",
+        "text": "Get timely updates regarding approaching storms, extreme heat, strong winds, or unexpected utility outages in your chosen Polish county."
+      },
+      {
+        "title": "Emergency Preparedness",
+        "text": "Review the official safety guide while offline to learn how to respond properly during various crisis scenarios."
+      },
+      {
+        "title": "Travel Safety in Poland",
+        "text": "Keep track of local emergency announcements and warnings as you move between different cities and regions across the country."
+      }
+    ],
+    "pros": [
+      "Official source backed by the State Fire Service of Poland",
+      "No ads or tracking analytics",
+      "Works offline for maps, guides, and history",
+      "High-priority P1 alerts bypass muted phone settings"
+    ],
+    "cons": [
+      "Relevant only for individuals located in or monitoring regions within Poland",
+      "Requires Android 7.0 or newer"
+    ],
+    "whatsNew": "Version 1.1.15 introduces updated layouts for P1 and P2 air threat warnings, clearer map graphics, improved large text support, and better organized notification channels.",
+    "faqs": [
+      {
+        "q": "Is ALARM.SOIA free to download and use?",
+        "a": "Yes, the application is entirely free with no ads or in-app purchases."
+      },
+      {
+        "q": "Is this app safe and official?",
+        "a": "Yes, it is the official tool developed and published by the National Headquarters of the State Fire Service of Poland."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No account or registration is required to use the app."
+      },
+      {
+        "q": "Does the app work without an internet connection?",
+        "a": "Yes, stored map boundaries, recent message history, and the safety guide remain accessible offline."
+      },
+      {
+        "q": "Can I turn off the P1 life-threatening alarm?",
+        "a": "No, the P1 alarm channel is designed to override silent settings and cannot be switched off for safety reasons."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or a newer version to run properly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.15",
+    "writtenAt": "2026-12-24T08:08:22.284Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-24",
+  "fetchedAt": "2026-12-24T07:45:49.789Z"
+}

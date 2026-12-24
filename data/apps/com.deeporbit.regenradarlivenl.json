@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 47387,
+  "ratings": 48454,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "150.0",
+  "version": "152.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 18, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "What&#39;s new ☀️\n• Wind at a glance: the 14-day forecast shows the wind in a blue ring with a pointer for its direction.\n• New setting: turn automatic radar playback off if you prefer.\n• Fixed: light rain in the coming hours sometimes showed as dry in the graph.\nEnjoy the weather – and feel free to leave us a review!",
+  "updated": "2026-12-24",
+  "recentChanges": "What&#39;s new ☀️\n• New rain graph: one sentence tells you when the rain starts or stops, with weather icons and temperatures below it.\n• Rain alerts: get a notification shortly before rain starts at your places (Europe and the US).\n• Wind at a glance: the 14-day forecast shows the wind in a blue ring with a pointer for its direction.\nEnjoy the weather – and feel free to leave us a review!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.deeporbit.regenradarlivenl&hl=en&gl=us",
   "privacyPolicy": "https://deeporbit.ai/regenradar/regenradar-privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "152.0",
+      "date": "2026-12-24",
+      "changes": "What&#39;s new ☀️\n• New rain graph: one sentence tells you when the rain starts or stops, with weather icons and temperatures below it.\n• Rain alerts: get a notification shortly before rain starts at your places (Europe and the US).\n• Wind at a glance: the 14-day forecast shows the wind in a blue ring with a pointer for its direction.\nEnjoy the weather – and feel free to leave us a review!"
+    },
     {
       "version": "150.0",
       "date": "2026-12-18",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:34:33.067Z"
+  "fetchedAt": "2026-12-24T07:48:30.258Z"
 }

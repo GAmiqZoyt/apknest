@@ -23,14 +23,14 @@
   ],
   "video": "https://www.youtube.com/embed/d6vgiPGvPOM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 873918,
+  "ratings": 874205,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "Varies with device",
   "androidVersion": "Varies with device",
   "contentRating": "Mature 17+",
   "adSupported": false,
-  "offersIAP": false,
+  "offersIAP": true,
   "released": "May 20, 2015",
   "updated": "2026-10-08",
   "recentChanges": "0.29.1.1817\n\n– Stability and security improvements\n– Resolved startup issue on Android 4.1.1\n– Fixed crashes on devices from specific manufacturers",
@@ -44,17 +44,18 @@
     }
   ],
   "similarIds": [
-    "app.nicegram",
+    "io.publer",
+    "com.cipherchat.bonchat",
     "com.iMe.android",
-    "org.vidogram.messenger",
-    "com.trassion.infinix.xclub",
-    "com.fly.web.smart.browser",
-    "org.telegram.plus",
-    "org.vidogram.lite",
-    "the.best.gram",
-    "com.wephoneapp",
-    "com.gemtechnologies.gem4me",
-    "bulksenderwa.marketingviawa.wabulksender"
+    "com.nevix.app",
+    "org.linkmessenger.me",
+    "app.nicegram",
+    "younow.live",
+    "com.beint.zangi",
+    "org.thoughtcrime.securesms",
+    "com.messengerx",
+    "com.transsion.tecnospot",
+    "ru.ok.android"
   ],
   "mirrorLinks": {},
   "region": "",
@@ -152,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:52:27.968Z"
+  "fetchedAt": "2026-12-24T07:53:02.827Z"
 }

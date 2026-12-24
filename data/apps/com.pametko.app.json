@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "2.6",
+  "version": "2.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "Quizzes from photos, rebuilt 📷 The camera opens straight away and every page is checked: blurry, too dark, too small. Pametko reads the subject and lesson off the first page and asks if it looks like another subject. A finished quiz opens for review first, and any question can be changed or removed. Making a quiz can be stopped with Odustani. Pages added to a saved quiz are reviewed too. Editing stays above the keyboard, and Likovni says why a strip cannot be drawn.",
+  "updated": "2026-12-20",
+  "recentChanges": "🏠 New home screen: one big Igraj! and a pet that tells what is new 📸 Snap from the menu: any page becomes a quiz, and kids can make one on their own ✅ Check my homework: what is right, no ready-made answers 📚 Reading books part by part: Story, Words, Diary, with the pet explaining 🧩 The word game says right away if you are right 📖 New books: Petar Pan, Pinokio and Prosenjak stories 🐼 The pet wears its outfit on the home screen",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pametko.app&hl=en&gl=us",
   "privacyPolicy": "https://www.pametko.app/privatnost",
   "versionHistory": [
+    {
+      "version": "2.7",
+      "date": "2026-12-20",
+      "changes": "🏠 New home screen: one big Igraj! and a pet that tells what is new 📸 Snap from the menu: any page becomes a quiz, and kids can make one on their own ✅ Check my homework: what is right, no ready-made answers 📚 Reading books part by part: Story, Words, Diary, with the pet explaining 🧩 The word game says right away if you are right 📖 New books: Petar Pan, Pinokio and Prosenjak stories 🐼 The pet wears its outfit on the home screen"
+    },
     {
       "version": "2.6",
       "date": "2026-12-15",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:47:15.761Z"
+  "fetchedAt": "2026-12-24T07:57:06.963Z"
 }

@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.0.13",
+  "version": "1.0.14",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 20, 2026",
-  "updated": "2026-11-13",
+  "updated": "2026-12-18",
   "recentChanges": "The all-new NLB Klik is here!\n\nWith a modern design, simpler navigation and an improved user experience, it is now easier to view accounts and transactions, manage cards and banking products, make payments and transfers, use IPS QR and Prenesi, exchange currencies, download statements, submit online applications and sign in with biometrics.",
   "playUrl": "https://play.google.com/store/apps/details?id=rs.nlbkb.klik&hl=en&gl=us",
   "privacyPolicy": "https://www.nlbkb.rs/en/privacy-policy-and-terms-of-use",
   "versionHistory": [
+    {
+      "version": "1.0.14",
+      "date": "2026-12-18",
+      "changes": "The all-new NLB Klik is here!\n\nWith a modern design, simpler navigation and an improved user experience, it is now easier to view accounts and transactions, manage cards and banking products, make payments and transfers, use IPS QR and Prenesi, exchange currencies, download statements, submit online applications and sign in with biometrics."
+    },
     {
       "version": "1.0.13",
       "date": "2026-11-13",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-20T06:33:27.072Z"
+  "fetchedAt": "2026-12-24T07:47:35.483Z"
 }

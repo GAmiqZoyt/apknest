@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/FvA2S3Q7Yc0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 576994,
+  "ratings": 577979,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "5.24",
+  "version": "5.25",
   "androidVersion": "8.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 5, 2021",
-  "updated": "2026-12-03",
-  "recentChanges": "The Christmas Update launches on December 10:\n- New Season 28: Winter Storm.\n- New map: Hall 7.\n- New character skin in the season: Comrade Blizzard.\n- New weapon: Winchester Drum-Fed.\n- New armor set: Steel Ghillie Helmet, Steel Ghillie Vest, and Steel Ghillie Greaves.\n- New character skin: Merry Ghillie.\n- New Christmas weapon skin collection: Blizzard.\n- New Christmas gacha featuring the Snowfront Soldier and Holiday Courier skins, available from December 9.",
+  "updated": "2026-12-18",
+  "recentChanges": "- Bug fixes\n- Overall optimization",
   "playUrl": "https://play.google.com/store/apps/details?id=com.edkongames.ww2&hl=en&gl=us",
   "privacyPolicy": "http://www.edkongames.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "5.25",
+      "date": "2026-12-18",
+      "changes": "- Bug fixes\n- Overall optimization"
+    },
     {
       "version": "5.24",
       "date": "2026-12-03",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:47:17.172Z"
+  "fetchedAt": "2026-12-24T07:57:08.450Z"
 }

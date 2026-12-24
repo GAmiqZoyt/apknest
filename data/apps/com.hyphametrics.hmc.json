@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10+",
-  "minInstalls": 10,
+  "installs": "50+",
+  "minInstalls": 50,
   "version": "1.0.3.1",
   "androidVersion": "12",
   "contentRating": "Teen",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-24T07:52:21.983Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "MediaMagnitude Media Center APK Download",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T06:59:44.823Z"
+  "fetchedAt": "2026-12-24T07:52:21.393Z"
 }

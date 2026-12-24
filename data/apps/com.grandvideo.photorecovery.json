@@ -28,7 +28,7 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://photorecoverygrand.com/privacy.html",
   "versionHistory": [
     {
+      "version": "1.1.1",
+      "date": "2026-12-11",
+      "changes": ""
+    },
+    {
       "version": "1.1.0",
       "date": "2026-12-11",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/photo-recovery-grand/com.grandvideo.photorecovery",
+    "checkedAt": "2026-12-24T07:48:32.053Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Photo Recovery Grand APK for Android Free Download",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-16T12:48:08.741Z"
+  "fetchedAt": "2026-12-24T07:48:31.761Z"
 }

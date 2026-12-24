@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 87195,
+  "ratings": 87622,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.21.2",
+  "version": "2.22.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-14",
-  "recentChanges": "W tej wersji dodaliśmy możliwość płatności Google Pay dla wybranych kategorii, dzięki której za zakupy zapłacisz jeszcze szybciej i wygodniej. Możesz teraz również przesuwać ikonę asystenta Mariana, a odświeżony widok ścieżki kategorii na ekranie wyników wyszukiwania ułatwia poruszanie się po liście produktów.\nDodatkowo wprowadziliśmy drobne poprawki zwiększające wygodę i stabilność działania. Zaktualizuj aplikację i korzystaj jeszcze wygodniej każdego dnia.",
+  "recentChanges": "W tej wersji usprawniliśmy prezentację produktów i usług w koszyku oraz odświeżyliśmy widok śledzenia zamówień. Dodaliśmy również możliwość pobrania dowodu zakupu bezpośrednio z sekcji Moje zamówienia, aby zarządzanie zakupami było jeszcze wygodniejsze.\nDodatkowo wprowadziliśmy drobne poprawki zwiększające wygodę i stabilność działania. Zaktualizuj aplikację i korzystaj jeszcze wygodniej każdego dnia.",
   "playUrl": "https://play.google.com/store/apps/details?id=pl.mediaexpert.app&hl=en&gl=us",
   "privacyPolicy": "https://www.mediaexpert.pl/s,zasady-przetwarzania-danych",
   "versionHistory": [
+    {
+      "version": "2.22.0",
+      "date": "2026-12-14",
+      "changes": "W tej wersji usprawniliśmy prezentację produktów i usług w koszyku oraz odświeżyliśmy widok śledzenia zamówień. Dodaliśmy również możliwość pobrania dowodu zakupu bezpośrednio z sekcji Moje zamówienia, aby zarządzanie zakupami było jeszcze wygodniejsze.\nDodatkowo wprowadziliśmy drobne poprawki zwiększające wygodę i stabilność działania. Zaktualizuj aplikację i korzystaj jeszcze wygodniej każdego dnia."
+    },
     {
       "version": "2.21.2",
       "date": "2026-11-24",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-20T06:32:03.152Z"
+  "fetchedAt": "2026-12-24T07:45:52.143Z"
 }

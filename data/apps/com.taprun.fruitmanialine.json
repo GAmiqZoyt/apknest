@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 53046,
+  "ratings": 53061,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "16.6",
+  "version": "16.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 3, 2017",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "recentChanges": "Fixed several bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.taprun.fruitmanialine&hl=en&gl=us",
   "privacyPolicy": "http://rqtech.net/TapRunPrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "16.7",
+      "date": "2026-12-22",
+      "changes": "Fixed several bugs."
+    },
     {
       "version": "16.6",
       "date": "2026-12-15",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:29:24.924Z"
+  "fetchedAt": "2026-12-24T07:41:21.679Z"
 }

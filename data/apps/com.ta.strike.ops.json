@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/kAo4rc_GQg4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 412978,
+  "ratings": 413632,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.0.13",
+  "version": "2.0.16",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 17, 2024",
-  "updated": "2026-12-06",
-  "recentChanges": "- Improved pending in-app purchase delivery and confirmation stability\n- Improved Google Play Games cloud save reliability on reinstall and manual sign-in\n- Limited weapon skins now automatically unlock and equip the base weapon\n- Fixed abnormal weapon fire rate and improved auto-fire aiming accuracy",
+  "updated": "2026-12-22",
+  "recentChanges": "- The Christmas event is here! Play weapon-limited free-for-all matches, challenge the Christmas Butcher, and trade Stockings for limited-time rewards.\n- Enjoy sharper weapon and character visuals, smoother sniper aiming, and improved gunfire and hit effects.\n- Explore polished maps, more varied Gun Game matches, and improved Survival airdrops and Boss fights, plus fixes for respawns and rewards.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ta.strike.ops&hl=en&gl=us",
   "privacyPolicy": "https://alllfreegames.blogspot.com/2020/12/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "2.0.16",
+      "date": "2026-12-22",
+      "changes": "- The Christmas event is here! Play weapon-limited free-for-all matches, challenge the Christmas Butcher, and trade Stockings for limited-time rewards.\n- Enjoy sharper weapon and character visuals, smoother sniper aiming, and improved gunfire and hit effects.\n- Explore polished maps, more varied Gun Game matches, and improved Survival airdrops and Boss fights, plus fixes for respawns and rewards."
+    },
     {
       "version": "2.0.13",
       "date": "2026-12-06",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:42:16.043Z"
+  "fetchedAt": "2026-12-24T07:45:24.868Z"
 }

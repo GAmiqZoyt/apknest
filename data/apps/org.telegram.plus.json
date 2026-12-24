@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 886582,
+  "ratings": 886679,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "13.4.6.0",
+  "version": "13.4.6.2",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 26, 2015",
-  "updated": "2026-12-11",
-  "recentChanges": "· News settings: topics, auto-translation, archived channels and folders for &quot;Added&quot;.\n· Pinch to zoom posts in News.\n· New: option to expand collapsed quotes automatically (https://t.me/plusmods/autoExpandQuotes).\n· New: Report a problem in Plus Settings (https://t.me/plusmods/bugreport) .\n· New: Option in each section&#39;s ⋮ menu to reset only that section&#39;s settings, optionally saving a backup of the current settings first.\n• Bug fixes and minor improvements.",
+  "updated": "2026-12-23",
+  "recentChanges": "- New option: alert on start if the database exceeds a set size.\n      https://t.me/plusmods/databaseSizeAlert\n- New option: count only unmuted chats in the bottom bar &quot;Chats&quot; tab.\n      https://t.me/plusmods/countUnmutedInBottomBar\n- Smoother improved search in the chat list.\n      https://t.me/plusmods/improveChatSearch\n- Other minor bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.telegram.plus&hl=en&gl=us",
   "privacyPolicy": "https://plusmessenger.org/privacy",
   "versionHistory": [
+    {
+      "version": "13.4.6.2",
+      "date": "2026-12-23",
+      "changes": "- New option: alert on start if the database exceeds a set size.\n      https://t.me/plusmods/databaseSizeAlert\n- New option: count only unmuted chats in the bottom bar &quot;Chats&quot; tab.\n      https://t.me/plusmods/countUnmutedInBottomBar\n- Smoother improved search in the chat list.\n      https://t.me/plusmods/improveChatSearch\n- Other minor bug fixes."
+    },
     {
       "version": "13.4.6.0",
       "date": "2026-12-11",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:23:40.361Z"
+  "fetchedAt": "2026-12-24T07:54:33.711Z"
 }

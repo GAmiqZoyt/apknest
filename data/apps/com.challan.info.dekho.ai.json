@@ -3,7 +3,7 @@
   "slug": "challan-dekho",
   "title": "Challan Dekho",
   "summary": "Check traffic challans on any vehicle by its number, fast.",
-  "description": "Challan Dekho helps you check the traffic challans on a vehicle in seconds. Enter the vehicle number and see every challan against it in one place.\n\nWHAT YOU CAN DO\n• Check challans on any car, bike, scooter or commercial vehicle by its registration number\n• See pending and paid challans separately\n• Open a challan to see the offence, amount, date, place and issuing authority\n• Use the app in English or Hindi\n\nHOW TO USE\n1. Log in with your mobile number and OTP\n2. Enter the vehicle number\n3. View the challans on that vehicle\n\nMEMBERSHIP\nChecking challans in the app needs a paid membership. The price and renewal terms are shown in the app before you pay. You can cancel at any time from Settings.\n\nSOURCE OF INFORMATION\nChallan information comes from the Government of India's e-Challan system: https://echallan.parivahan.gov.in\n\nDISCLAIMER\nChallan Dekho is an independent app. It is not affiliated with, endorsed by or acting on behalf of the Government of India, the Ministry of Road Transport and Highways, Parivahan, NIC or any traffic police department. Challan Dekho does not collect challan payments. Pay your challans only on the official government portal.\n\nSUPPORT\nWrite to us at support@crafto.app",
+  "description": "Challan Dekho helps you check the traffic challans on a vehicle in seconds. Enter the vehicle number and see every challan against it in one place.\n\nWHAT YOU CAN DO\n• Check challans on any car, bike, scooter or commercial vehicle by its registration number\n• See pending and paid challans separately\n• Open a challan to see the offence, amount, date, place and issuing authority\n• Use the app in English or Hindi\n\nHOW TO USE\n1. Log in with your mobile number and OTP\n2. Enter the vehicle number\n3. View the challans on that vehicle\n\nMEMBERSHIP\nChecking challans in the app needs a paid membership. The price and renewal terms are shown in the app before you pay. You can cancel at any time from Settings.\n\nSOURCE OF INFORMATION\nChallan information comes from the Government of India's e-Challan system: https://echallan.parivahan.gov.in\n\nDISCLAIMER\nChallan Dekho is an independent app. It is not affiliated with, endorsed by or acting on behalf of the Government of India, the Ministry of Road Transport and Highways, Parivahan, NIC or any traffic police department. Challan Dekho does not collect challan payments. Pay your challans only on the official government portal.\n\nSUPPORT\nWrite to us at labs.support@primetrace.com",
   "developer": "P Labs",
   "developerWebsite": "",
   "genre": "Travel & Local",
@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.challan.info.dekho.ai&hl=en&gl=us",
   "privacyPolicy": "https://challan-check-backend.primetrace.app/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.7",
+      "date": "2026-12-23",
+      "changes": ""
+    },
     {
       "version": "1.0.6",
       "date": "2026-12-22",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-23",
-  "fetchedAt": "2026-12-23T07:20:31.648Z"
+  "fetchedAt": "2026-12-24T07:35:05.935Z"
 }

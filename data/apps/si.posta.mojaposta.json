@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.5.0",
+  "version": "3.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 9, 2024",
-  "updated": "2026-08-18",
-  "recentChanges": "Nadgradnja MojaPošta v2.5.0\n\nTa posodobitev prinaša izboljšano stabilnost in boljšo uporabniško izkušnjo.\n\n• Odpravili smo manjše napake\n• Izboljšali smo splošno delovanje aplikacije\n• Poskrbeli smo za večjo zanesljivost in varnost",
+  "updated": "2026-12-23",
+  "recentChanges": "Nadgradnja MojaPošta v3.0.1\n\nTa posodobitev prinaša izboljšano stabilnost in boljšo uporabniško izkušnjo.\n\n- Osvežen dizajn in izboljšana uporabniška izkušnja.\n- Preglednejša postavitev zaslonov in enostavnejša navigacija.\n- Izboljšano iskanje in upravljanje paketov.\n- Izboljšane funkcionalnosti zemljevida.\n- Poenostavljen postopek ustvarjanja poslovnega predala.\n- Dodana možnost dostopa do obrazca za odstop od pogodbe.\n- Druge manjše izboljšave in odprava napak.",
   "playUrl": "https://play.google.com/store/apps/details?id=si.posta.mojaposta&hl=en&gl=us",
   "privacyPolicy": "https://www.posta.si/o-nas/predstavitev/pravno-obvestilo/varstvo-osebnih-podatkov",
   "versionHistory": [
+    {
+      "version": "3.0.1",
+      "date": "2026-12-23",
+      "changes": "Nadgradnja MojaPošta v3.0.1\n\nTa posodobitev prinaša izboljšano stabilnost in boljšo uporabniško izkušnjo.\n\n- Osvežen dizajn in izboljšana uporabniška izkušnja.\n- Preglednejša postavitev zaslonov in enostavnejša navigacija.\n- Izboljšano iskanje in upravljanje paketov.\n- Izboljšane funkcionalnosti zemljevida.\n- Poenostavljen postopek ustvarjanja poslovnega predala.\n- Dodana možnost dostopa do obrazca za odstop od pogodbe.\n- Druge manjše izboljšave in odprava napak."
+    },
     {
       "version": "2.5.0",
       "date": "2026-08-18",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-20T06:34:15.286Z"
+  "fetchedAt": "2026-12-24T07:48:09.680Z"
 }

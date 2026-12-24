@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/qVZlqbhNh6c?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 366864,
+  "ratings": 367812,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.6.0",
+  "version": "1.7.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 28, 2024",
   "updated": "2026-12-21",
-  "recentChanges": "Patched some things. Broke others. (On purpose.)",
+  "recentChanges": "Introducing the Wardrobe. Your fashion sense desperately needed it.\nUnlock items and pick an outfit + aura. I expect you to collect them all, but you were going to anyway.\n\nSometimes a special tower will appear. Climb your way through to get yourself some special rewards, or because you don&#39;t have anything better to do.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.unept.leveldevil&hl=en&gl=us",
   "privacyPolicy": "https://webventures.vc/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-21",
+      "changes": "Introducing the Wardrobe. Your fashion sense desperately needed it.\nUnlock items and pick an outfit + aura. I expect you to collect them all, but you were going to anyway.\n\nSometimes a special tower will appear. Climb your way through to get yourself some special rewards, or because you don&#39;t have anything better to do."
+    },
     {
       "version": "1.6.0",
       "date": "2026-12-11",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:29:07.515Z"
+  "fetchedAt": "2026-12-24T07:47:12.742Z"
 }

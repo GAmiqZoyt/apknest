@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/ZVpRltntSGvmH3lY7j8ykkGISbVlML5JGmqnNq1dKqksPlQtv8Eg1SC8Fcuuw0raA43PEt25bgxtIPtDJofsU1A"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 1558591,
+  "score": 4.3,
+  "ratings": 1559702,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "6.14.3",
+  "version": "6.15.6",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.wejoy.weplay&hl=en&gl=us",
   "privacyPolicy": "https://weplayapp.com/protocol-yszc-android",
   "versionHistory": [
+    {
+      "version": "6.15.6",
+      "date": "2026-12-20",
+      "changes": "Optimized some interactive experience and fixed some known issues."
+    },
     {
       "version": "6.14.3",
       "date": "2026-12-20",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-23T07:22:24.618Z"
+  "fetchedAt": "2026-12-24T07:38:00.844Z"
 }

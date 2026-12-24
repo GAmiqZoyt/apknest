@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/a35ZNtliMzc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.8,
-  "ratings": 29565,
+  "ratings": 29790,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "3.67",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/screen-mirroring-roku-cast/com.airbeamtv.roku",
+    "checkedAt": "2026-12-24T07:52:44.438Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Roku Screen Mirror & Cast TV APK",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T07:00:06.054Z"
+  "fetchedAt": "2026-12-24T07:52:43.837Z"
 }

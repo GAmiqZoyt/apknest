@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/ksbD7S2J5pDmnsVap8HiXFOuE4KGueuK14LUGN6X0iOrZfY5Uc1jBfw4MEFQfZWjiZJFH6O-CAHasDI30s5X"
   ],
   "video": "",
-  "score": 4.1,
-  "ratings": 22286,
+  "score": 4,
+  "ratings": 22380,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "1.5.2",
@@ -51,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/airplay-cast-to-android-tv/com.boost.airplay.receiver",
+    "checkedAt": "2026-12-24T07:50:56.534Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "AirMirror: TV Cast & Mirror APK",
@@ -146,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T06:58:59.531Z"
+  "fetchedAt": "2026-12-24T07:50:55.938Z"
 }

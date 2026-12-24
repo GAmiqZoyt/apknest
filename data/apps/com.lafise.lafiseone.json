@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 7105,
+  "ratings": 7143,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.31.0",
+  "version": "1.32.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 31, 2025",
-  "updated": "2026-11-28",
-  "recentChanges": "Nicaragua:\n\nCalcula tu salario neto y aguinaldo, paga préstamos de otros bancos y envía a LAFISE regional.\n\nHonduras:\n\nAbona a tu tarjeta con Cashback y paga préstamos de otros bancos.\n\nDominicana:\n\nAbre certificados, calcula salario y aguinaldo, paga préstamos de otros bancos y envía al exterior.\n\nCosta Rica:\n\nAbona a tu tarjeta con Cashback y envía al exterior.\n\nPanamá:\n\nEnvía dinero, paga préstamos y tarjetas de otros bancos.\n\nEl Salvador\n\nCompra paquetes y recarga saldo desde la app.",
+  "updated": "2026-12-20",
+  "recentChanges": "Nicaragua: Ve tu salario en Mi Nómina, paga préstamos LAFISE y abre tu cuenta si vives en España.\nHonduras: Abre tu cuenta en la app si vives en España.\nDominicana: Abre certificados de depósito, ve tu salario en Mi Nómina y envía dinero a cuentas LAFISE de la región.\nCosta Rica: Valida tu identidad con Firma Digital GAUDI, añade tu Mastercard a Google Wallet y trae dinero de otros bancos.\nPanamá: Canjea puntos Cashback a tu tarjeta de crédito y envía dinero al exterior.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lafise.lafiseone&hl=en&gl=us",
   "privacyPolicy": "https://www.lafise.com/blb/lafise-digital/politicas-de-privacidad/",
   "versionHistory": [
+    {
+      "version": "1.32.0",
+      "date": "2026-12-20",
+      "changes": "Nicaragua: Ve tu salario en Mi Nómina, paga préstamos LAFISE y abre tu cuenta si vives en España.\nHonduras: Abre tu cuenta en la app si vives en España.\nDominicana: Abre certificados de depósito, ve tu salario en Mi Nómina y envía dinero a cuentas LAFISE de la región.\nCosta Rica: Valida tu identidad con Firma Digital GAUDI, añade tu Mastercard a Google Wallet y trae dinero de otros bancos.\nPanamá: Canjea puntos Cashback a tu tarjeta de crédito y envía dinero al exterior."
+    },
     {
       "version": "1.31.0",
       "date": "2026-11-28",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-20T06:29:08.560Z"
+  "fetchedAt": "2026-12-24T07:43:08.260Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/VBiCOiWaMhw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.8,
-  "ratings": 430123,
+  "ratings": 430098,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "3.1.21",
+  "version": "3.1.23",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 11, 2017",
-  "updated": "2026-11-27",
-  "recentChanges": "1. Improved various game UI and UX elements.\n2. Fixed several game issues.\n3. Adjusted and improved rewards in some packs.",
+  "updated": "2026-12-18",
+  "recentChanges": "1. League Rules: The top 8 teams will be promoted starting this season, and teams finishing 5th–8th will qualify for the Union Cup.\n2. Daily Pack added.\n3. Devil Training: New 10x and 100x training options.\n4. Rating Display: Player Quality and Team Strength can now exceed 10 stars, with new purple star icons.\n5. Updated Friends system UI and a brand-new 2027 game icon.\n6. Fixed some known issues.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gamegou.football&hl=en&gl=us",
   "privacyPolicy": "https://gamegou.tumblr.com/post/184889866644/gamegou-privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.1.23",
+      "date": "2026-12-18",
+      "changes": "1. League Rules: The top 8 teams will be promoted starting this season, and teams finishing 5th–8th will qualify for the Union Cup.\n2. Daily Pack added.\n3. Devil Training: New 10x and 100x training options.\n4. Rating Display: Player Quality and Team Strength can now exceed 10 stars, with new purple star icons.\n5. Updated Friends system UI and a brand-new 2027 game icon.\n6. Fixed some known issues."
+    },
     {
       "version": "3.1.21",
       "date": "2026-11-27",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:40:41.735Z"
+  "fetchedAt": "2026-12-24T07:54:17.109Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 4554,
+  "ratings": 4619,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.26",
+  "version": "1.27",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 2, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "fix bugs",
+  "updated": "2026-12-23",
+  "recentChanges": "- new zone\n- new pet",
   "playUrl": "https://play.google.com/store/apps/details?id=com.Steal.Eggs.Monster.Escape&hl=en&gl=us",
   "privacyPolicy": "https://h2tstudio.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.27",
+      "date": "2026-12-23",
+      "changes": "- new zone\n- new pet"
+    },
     {
       "version": "1.26",
       "date": "2026-12-16",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:27:51.052Z"
+  "fetchedAt": "2026-12-24T07:40:03.593Z"
 }

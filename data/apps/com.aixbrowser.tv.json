@@ -1,0 +1,150 @@
+{
+  "appId": "com.aixbrowser.tv",
+  "slug": "aix-tv-browser-web-video",
+  "title": "AIX TV Browser: Web & Video",
+  "summary": "Web browser for Android TV &amp; Google TV. Point, scroll and type with your phone.",
+  "description": "AIX TV Browser is a web browser for Android TV and Google TV. Use your TV remote to browse, or pair your phone to scroll through pages and type long web addresses with your phone’s keyboard. You can also watch videos on supported websites and browse media on your home NAS.\n\n• Use your phone as a touchpad and keyboard\nConnect your phone and TV to the same local network. Use your phone to scan the QR code on the TV, then confirm pairing on the TV. The touchpad runs in your phone’s browser without an extra app. Move the pointer, scroll pages or type a long URL or PIN in a supported field.\n\n• Browse your home media library\nOn your home NAS, browse the folders shared over SMB that you have permission to access. Use file names and available cover art to tell similar videos apart. Playback depends on the file format, network and server permissions.\n\n• Play videos from the web\nOn supported pages, open a video the browser detects and switch to full screen if the site allows it. When you use the built-in player, you can control playback from your paired phone. Some sites require their own account or subscription.\n\n• Add your own IPTV playlist\nEnter a direct, publicly reachable HTTPS link to an M3U playlist with your remote, or send it from your paired phone. Use a source you have permission to play. You can also listen to supported web audio and browse podcasts available in your region.\n\n• Browsing protection\nThe browser can filter some ads and tracking scripts on web pages. Coverage varies by site.\n\n• A compact browser for TV\nThe small app package suits TVs and streaming boxes with limited storage. Save sites to local bookmarks, revisit pages from your browsing history, and choose a theme and interface language.",
+  "developer": "Noyvi Tech",
+  "developerWebsite": "https://www.noyvi.com",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbj0QY2Q0tZDnCgABZrylwpuUGS0_mvf_dxZt64byvKdqsx9AQ5iAg2b1ypmaGjV6fH5krX681NIbszJfpCY5j6ARYgdg",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYwd-uQgmiemcOjetG0RTrTz7Urp99ra73TALDu6N-Crj7bxsn8ywigx6jsFwH3u0isRP4ryvOD_fwBE_ls-Ys5wjw4wQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaUDz4pevFnA7NMuXIBQJfETYLhjbt10uMT0IdGPN0RacWkocMdn855r8yVd2W1pvpaDzYeFG4G1-p_v07IdFuMXTiGew",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYP8fZ_xyJ0ezoKHNCoB6vURcRQJkH27qfkO4ICPiTyARb675gxFHY1wXOfgXYShAPPyDzEivHk3XTlyAhVAqR_aUbtCDkc",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYfkEvqqd10OemfPkuNhHEa3BuTHCMbl97didVYP3pjZGFV8H1ZcROcNzHtVR-jsFwGKLQN7jNZh0o5j59oRo4izjcDxfE",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha935XdoUpAMkhNqJuO7hzon3nmUThS-rAoWbVV2Y7eVHaXH0prskrc6LfOW7I0jwpYSPgTw_eWO_sl7vhPvGcGfyeOQw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZUQtmytmaaWFQsOX04TEz6Ho0a0wfHnxBAHRVSnLY1zD7pS88ZrG5-7E5zZZxCsje-2nMeppEvEV3qbndonOuIHKYpqA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaqCxh_EY38BY7W318CH3lcuaztRpAhvjGeqKizarVipX5Cm11IiW_7eTCF65jFSRnGX2kLzCKL8H2HamDGwtv4LmfiOQzu",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYahQjCE-JHXL_6w-7Bkrwwz__6Vf3O10BXtpwlcxw5Pfe_1WsbbhWVHLsZmRdstiZ-aNsWZkeO2pG1tsV378duvSQhJvc",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaw33up2QZ0t5HBDA07SzLp0NyfzhQYtkGSsMT3xoVC_5NDwL27L76qInwObeXIWPdhBKoW3tCtYdxFvdi1HRFbyycMuQ"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "1.0.2.0",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Nov 11, 2026",
+  "updated": "2026-11-28",
+  "recentChanges": "- Fresh Look: Updated app icon, TV banner, and interface visuals.\n- Ultra-Light &amp; Fast: Ultra-low RAM and CPU usage, fast cached startup, and smoother page loading.\n- Local SMB/NAS Share (Beta): Browse home network folders and play videos, music, and photos with resume playback.\n- Phone Remote &amp; Navigation: Enter NAS details and TV PINs from your phone, with faster touchpad and D-pad response.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.aixbrowser.tv&hl=en&gl=us",
+  "privacyPolicy": "https://www.noyvi.com/service/v2/privacy/documents/privacy?jurisdiction=GLOBAL&language=en&channel=play&privacyContract=tv-core-v1",
+  "versionHistory": [
+    {
+      "version": "1.0.2.0",
+      "date": "2026-11-28",
+      "changes": "- Fresh Look: Updated app icon, TV banner, and interface visuals.\n- Ultra-Light &amp; Fast: Ultra-low RAM and CPU usage, fast cached startup, and smoother page loading.\n- Local SMB/NAS Share (Beta): Browse home network folders and play videos, music, and photos with resume playback.\n- Phone Remote &amp; Navigation: Enter NAS details and TV PINs from your phone, with faster touchpad and D-pad response."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/aix-tv-browser-web-video/com.aixbrowser.tv",
+    "checkedAt": "2026-12-24T07:50:07.296Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "AIX TV Browser APK for Android TV",
+    "metaDescription": "Download AIX TV Browser APK to surf the web and stream videos on your Android TV. Enjoy fast performance and phone-based typing.",
+    "intro": [
+      "AIX TV Browser by Noyvi Tech is a web browsing tool built specifically for Android TV and Google TV devices. It allows users to surf the internet, watch online videos, and navigate web pages directly from their television screens.",
+      "The application stands out by letting you use your smartphone as a touchpad and keyboard, making it much easier to type web addresses or search queries. It also includes features to connect with your home network storage and organize your favorite sites."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Phone Remote & Navigation",
+        "text": "Link your phone to your TV to use it as a responsive touchpad and keyboard for typing long web addresses."
+      },
+      {
+        "title": "Local SMB and NAS Share",
+        "text": "Browse shared folders on your home network storage and play supported videos, music, and photos."
+      },
+      {
+        "title": "Web Video Player",
+        "text": "Open videos detected on supported websites and control playback using your paired smartphone."
+      },
+      {
+        "title": "IPTV Playlist Support",
+        "text": "Add direct HTTPS links to M3U playlists using your TV remote or by sending them from your phone."
+      },
+      {
+        "title": "Browsing Protection",
+        "text": "The app helps filter out certain advertisements and tracking scripts while you browse web pages."
+      },
+      {
+        "title": "Compact Storage Size",
+        "text": "Designed with a small app package to fit streaming boxes and televisions that have limited storage space."
+      }
+    ],
+    "benefits": [
+      "Type web addresses quickly using your phone's keyboard instead of the TV remote.",
+      "Access and play media files stored on your home network storage devices.",
+      "Save frequently visited web pages using local bookmarks.",
+      "Enjoy a lightweight browser that uses minimal system resources.",
+      "Filter out unwanted ads and trackers on supported websites."
+    ],
+    "useCases": [
+      {
+        "title": "Surfing the Web on the Big Screen",
+        "text": "Search for information, read articles, and visit your favorite websites directly on your television."
+      },
+      {
+        "title": "Watching Network Media",
+        "text": "Browse your home network folders to watch movies, view photos, and listen to music stored on a NAS."
+      },
+      {
+        "title": "Streaming Online Content",
+        "text": "Open videos found on supported web pages and switch to full-screen mode for comfortable viewing."
+      }
+    ],
+    "pros": [
+      "Easy phone pairing for remote typing and navigation",
+      "Lightweight app design with low RAM and CPU usage",
+      "Built-in local network media sharing support",
+      "Completely free with no in-app purchases"
+    ],
+    "cons": [
+      "Requires Android 10 or higher to install",
+      "Video playback compatibility depends on file formats and website support",
+      "Ad filtering coverage varies across different websites"
+    ],
+    "whatsNew": "The latest version brings a fresh interface look with an updated icon and TV banner, along with ultra-fast startup times and improved phone remote response.",
+    "faqs": [
+      {
+        "q": "Is AIX TV Browser free to download?",
+        "a": "Yes, the app is completely free to use with no in-app purchases required."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is an original and unmodified application provided for Android TV devices."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, it is specifically designed for Android TV and Google TV systems."
+      },
+      {
+        "q": "Can I use my phone to type URLs?",
+        "a": "Yes, you can pair your phone to the TV browser to use it as a keyboard and touchpad."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "The app does not contain ads, and it actually helps filter certain ads on web pages."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.2.0",
+    "writtenAt": "2026-12-24T08:10:41.650Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-24",
+  "fetchedAt": "2026-12-24T07:50:06.993Z"
+}

@@ -1,0 +1,154 @@
+{
+  "appId": "com.sec.android.app.sbrowser",
+  "slug": "samsung-browser",
+  "title": "Samsung Browser",
+  "summary": "The secure, private and optimized mobile web browser from Samsung",
+  "description": "Samsung Browser provides the best web browsing experience for you with Video Assistant, Dark Mode, Customize menu, Extensions such as Translator, and by protecting your privacy with Secret mode, Smart Anti-Tracking and Smart Protection.\n\nSamsung Browser with tiles and complication feature is available on Galaxy Watch devices that support Wear OS (※ Galaxy Watch 4 series and models released later)\n\n■ New Features for you\n* Supports “Split view” for efficient multi-view browsing (※ Tablet-only)\nWhen you select “Split view” from the menu, the browser window splits into left and right panes, allowing you to view two web pages side by side at the same time.\n\n* Support instant switching to open tabs via the URL bar search field\nWhen you search for a page in the URL bar, if that page is already open, you can go directly to that tab without loading a new page.\n\n■ Security & Privacy\nSamsung Browser helps you protect your security and privacy while browsing the Internet.\n\n* Smart Anti-Tracking\nIntelligently identify domains which have cross-site tracking ability and block storage (cookie) access.\n\n* Protected Browsing\nWe will warn you before you can view known malicious sites to prevent you from visiting web sites which may try to steal your data.\n\n* Content Blockers\nSamsung Browser for Android allows 3rd party apps to provide filters for content blocking, making browsing safer and more streamlined.\n\nThe following permissions are required for the app service.\nFor optional permissions, the default functionality of the service is turned on, but not allowed.\n\n[Required permissions]\nnone\n\n[Optional permissions]\nLocation: Used to provide location-based content requested by the user or location information requested by the webpage in use\nCamera: Used to provide webpage shooting function and QR code shooting function\nMicrophone: Used to provide recording function on webpage\nPhone: (Android 11) Requires access permission to check the mobile phone information in order to provide country-specific feature optimization\nNearby devices: (Android 12 or higher) To find and connect to nearby Bluetooth devices when requested by the website\nMusic and audio: (Android 13 or higher) To upload audio files on webpages\nPhotos and videos: (Android 13 or higher) To upload photos and videos on webpages\nFiles and media: (Android 12) To upload files stored in storage spaces on webpages\nStorage: (Android 11 or lower) To upload files stored in storage spaces on webpages\nNotifications: (Android 13 or higher) To display the download progress and website notifications\n\n[Wear OS Optional permissions]\nLocation: Used to provide location-based content requested by the user or location information requested by the webpage in use\nMicrophone: Used to provide recording function on webpage",
+  "developer": "Samsung Electronics Co.,  Ltd.",
+  "developerWebsite": "http://help.content.samsung.com",
+  "genre": "Communication",
+  "genreId": "COMMUNICATION",
+  "categories": [
+    "android-tv",
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/mOALIZAY5JGaI1txlkeVvluM3QTRGmTbjGZcmrjqYdlz2f7asSPko05A5xCHZ_uczulElA_kOJq2rfjgoCyN",
+  "headerImage": "https://play-lh.googleusercontent.com/sIzt5jE3KXQXuSz6753Zez-oxZu2-ePrhaTDaRq1yfvuWrzokeAIN-gPiDXoWJ5CFgVzvPliADNUgauQpstkWw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/Hjg59ZOXleRnp_qfkVQ2UcDaQQr_lw5o99ko_BKhskOJO_dBWdZJ5j8ukn9ZFHw3JBSZIi58MuCmOTlsMklf",
+    "https://play-lh.googleusercontent.com/Nt-sRarxRkai4Zrog_ECGn1xtLY1CQhF4NcIGspoNTiCuZZfg649YG69HQvL--395DXu2t9AfhBTeOstapMBmQ",
+    "https://play-lh.googleusercontent.com/KmwAXIrlaoy1DJ2m5WhN6RSaweyGCwx2pTtjHdXccen8KuP-2T9kRsAPWkJXlQqZbvdBR2wJjzHkPDTBjgjk7w",
+    "https://play-lh.googleusercontent.com/8J8VOQURm0UIR52TvCfmx7IbnyEAJuWhfOU4FoPVzqyFLxl4b6EDaKdDC1RNOObKEgHR2_QieoRxs2Wj1td4",
+    "https://play-lh.googleusercontent.com/ntkmkMGMBSUQF0xz_BpR909lyFvQylX8QoxIZeghDZJLJ8vdPQn0aK3ehfhkKRLUXiPq_6oOtdqU5XFu9vUu",
+    "https://play-lh.googleusercontent.com/4-saA4qtnUHcnILPvmSvk65PS3S27M9Njude0ITqY9So4Inu5qReCELF1bgKDDFOyUeheXezx_HntsXenDTR",
+    "https://play-lh.googleusercontent.com/NsOClxBSY4_4eo770279D-5nsxD09Xbl9FyZjaA0fMR0WHYCWfvcQE77G2Pd1yiN8eLF2oIbrzXhdMcm5FpH6g",
+    "https://play-lh.googleusercontent.com/wCJ4P1GYRb-DiPCGcyWglIctjcqAuC47eeBYX0eEMYrnNMRL7Jlm7x5hNYEeh2k-fY-Cw9ifmM6Z-vgDD_wl7y4"
+  ],
+  "video": "",
+  "score": 3.6,
+  "ratings": 5926622,
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "version": "Varies with device",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Aug 24, 2015",
+  "updated": "2026-12-22",
+  "recentChanges": "v31.0.1.8\n* Fixed bugs and improved stability",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser&hl=en&gl=us",
+  "privacyPolicy": "http://www.samsung.com/us/common/privacy.html",
+  "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-22",
+      "changes": "v31.0.1.8\n* Fixed bugs and improved stability"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/samsung-browser/com.sec.android.app.sbrowser",
+    "checkedAt": "2026-12-24T07:49:32.904Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Samsung Browser APK for Android - Free Download",
+    "metaDescription": "Download Samsung Browser APK safely and for free. Enjoy private web browsing with video assistance, dark mode, and anti-tracking features.",
+    "intro": [
+      "Samsung Browser is a secure and optimized mobile web browsing application developed by Samsung Electronics Co., Ltd. It is designed to give you a smooth experience on the internet while helping you keep your personal information private.",
+      "With over one billion installs and a strong rating, this communication app stands out by offering helpful additions like a video assistant, dark mode, and a split-view mode for tablets. It also includes tools to block unwanted tracking and protect you from harmful websites."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Video Assistant",
+        "text": "Enhances your video watching experience on the web with helpful playback controls."
+      },
+      {
+        "title": "Secret Mode",
+        "text": "Keeps your browsing private so you can surf the web without leaving traces on your device."
+      },
+      {
+        "title": "Smart Anti-Tracking",
+        "text": "Identifies domains with cross-site tracking capabilities and blocks cookie access to protect your privacy."
+      },
+      {
+        "title": "Split View",
+        "text": "Splits your tablet screen into left and right panes so you can view two web pages side by side."
+      },
+      {
+        "title": "Protected Browsing",
+        "text": "Warns you in advance before you visit known malicious sites that might try to steal your data."
+      },
+      {
+        "title": "Dark Mode",
+        "text": "Reduces eye strain by switching the browser appearance to a darker theme."
+      }
+    ],
+    "benefits": [
+      "Browse the web securely with built-in protections against malicious websites.",
+      "Keep your browsing habits private using Secret Mode and Smart Anti-Tracking.",
+      "Easily jump straight to already open tabs directly from the URL bar search field.",
+      "Enjoy a cleaner and safer browsing experience with support for content blockers.",
+      "Customize your menu and use helpful extensions like a built-in translator."
+    ],
+    "useCases": [
+      {
+        "title": "Side-by-side tablet research",
+        "text": "Use the split-view feature on your tablet to look at two different web pages at the same time."
+      },
+      {
+        "title": "Private web surfing",
+        "text": "Turn on Secret Mode when you want to browse the internet without saving your history."
+      },
+      {
+        "title": "Quick tab switching",
+        "text": "Type a page name into the URL bar to instantly switch to that open tab instead of loading a new one."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or in-app purchases",
+      "Includes robust privacy protections like anti-tracking and secret mode",
+      "Supports helpful multitasking features like split view on tablets",
+      "Compatible with content blocking apps for safer browsing"
+    ],
+    "cons": [
+      "Certain features like split view are limited to tablet devices",
+      "Some advanced functions require specific optional permissions depending on your Android version"
+    ],
+    "whatsNew": "The latest version includes bug fixes and general stability improvements to keep your browsing smooth.",
+    "faqs": [
+      {
+        "q": "Is Samsung Browser free to download and use?",
+        "a": "Yes, the app is completely free to download and does not contain any advertisements or in-app purchases."
+      },
+      {
+        "q": "Is it safe to install?",
+        "a": "Yes, ApkNest provides original and unmodified files directly from official sources, ensuring a safe installation."
+      },
+      {
+        "q": "Does this app work on Android TV and Fire TV?",
+        "a": "Yes, Samsung Browser is listed under Android TV and Fire TV categories on our site."
+      },
+      {
+        "q": "Does the app require an internet connection?",
+        "a": "Yes, you need an active internet connection to browse web pages and use online features."
+      },
+      {
+        "q": "Can I use it on my smartwatch?",
+        "a": "Yes, the app is available on Galaxy Watch devices supporting Wear OS, such as the Galaxy Watch 4 series and newer models."
+      },
+      {
+        "q": "Does it protect against malicious websites?",
+        "a": "Yes, the protected browsing feature warns you before you visit known malicious sites that may try to steal your data."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "Varies with device",
+    "writtenAt": "2026-12-24T07:57:16.956Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-24",
+  "fetchedAt": "2026-12-24T07:49:32.514Z"
+}

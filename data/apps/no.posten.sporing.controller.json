@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 33037,
+  "ratings": 33160,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "8.6",
+  "version": "8.6.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=no.posten.sporing.controller&hl=en&gl=us",
   "privacyPolicy": "https://www.posten.no/en/privacy-policy-posten-app",
   "versionHistory": [
+    {
+      "version": "8.6.1",
+      "date": "2026-12-16",
+      "changes": "You can now join Posten Rewards! Get points for sending and receiving parcels"
+    },
     {
       "version": "8.6",
       "date": "2026-12-07",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-20T06:30:20.646Z"
+  "fetchedAt": "2026-12-24T07:43:54.733Z"
 }

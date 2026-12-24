@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 4723474,
+  "ratings": 4723955,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.832.270",
+  "version": "1.842.271",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 23, 2018",
-  "updated": "2026-12-17",
-  "recentChanges": "🤖 Crop &amp; AI Expand：Upgraded crop controls and new AI Expand for effortless reframing.\n🔖 New Frames &amp; Likes：Explore fresh frame styles and save favorites to the new Like tab.\n🪄 Skin Tone Retouch：Find Skin Tone under Beautify to adjust your skin tone in one tap.\n🌟 UI Improvements：Enjoy smoother Home interactions and a better editing experience.",
+  "updated": "2026-12-23",
+  "recentChanges": "✨ Retouch: New Skin Smoothing, Matte, Teeth Whitening, and Eye effects for better portraits.\n🛠️ Photo Repair: New AI model restores old photos naturally.\n📝 Drafts Upgrade: Save multiple drafts and continue editing anytime.\n🎄 Holiday Collection: Explore new Christmas and winter stickers, templates, and elements.",
   "playUrl": "https://play.google.com/store/apps/details?id=photo.editor.photoeditor.photoeditorpro&hl=en&gl=us",
   "privacyPolicy": "https://inshot.cc/website/Polish/policy.html",
   "versionHistory": [
+    {
+      "version": "1.842.271",
+      "date": "2026-12-23",
+      "changes": "✨ Retouch: New Skin Smoothing, Matte, Teeth Whitening, and Eye effects for better portraits.\n🛠️ Photo Repair: New AI model restores old photos naturally.\n📝 Drafts Upgrade: Save multiple drafts and continue editing anytime.\n🎄 Holiday Collection: Explore new Christmas and winter stickers, templates, and elements."
+    },
     {
       "version": "1.832.270",
       "date": "2026-12-10",
@@ -55,8 +60,8 @@
     "video.downloader.videodownloader",
     "musicplayer.musicapps.music.mp3player",
     "mp3videoconverter.videotomp3.videotomp3converter",
-    "video.player.videoplayer",
     "cast.video.screenmirroring.casttotv",
+    "video.player.videoplayer",
     "ringtone.maker.mp3.cutter.audio",
     "applock.lockapps.fingerprint.password.locker",
     "gallery.hidepictures.photovault.lockgallery",
@@ -162,5 +167,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:17:06.044Z"
+  "fetchedAt": "2026-12-24T07:30:39.475Z"
 }

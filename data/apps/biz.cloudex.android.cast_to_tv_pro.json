@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "500+",
-  "minInstalls": 500,
+  "installs": "1,000+",
+  "minInstalls": 1000,
   "version": "1.2.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/cast-to-tv-pro-chromecast/biz.cloudex.android.cast_to_tv_pro",
+    "checkedAt": "2026-12-24T07:51:01.256Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Cast to TV Pro - Chromecast APK for Android",
@@ -147,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:59:18.828Z"
+  "fetchedAt": "2026-12-24T07:51:00.912Z"
 }

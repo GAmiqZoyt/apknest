@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 778560,
+  "ratings": 778559,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "8.14.0",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 27, 2016",
-  "updated": "2026-12-03",
+  "updated": "2026-12-23",
   "recentChanges": "MBC Shahid: Fresh new look on the app. Arabic Originals, exclusives, movies, live TV &amp; more!",
   "playUrl": "https://play.google.com/store/apps/details?id=net.mbc.shahid&hl=en&gl=us",
   "privacyPolicy": "https://shahid.mbc.net/ar/privacy-policy",
@@ -45,7 +45,18 @@
       "changes": "MBC Shahid: Fresh new look on the app. Arabic Originals, exclusives, movies, live TV &amp; more!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "net.mbc.shahid",
+    "net.mbc.shahidTV",
+    "wizzo.mbc.net",
+    "net.mbc.blockpuzzle",
+    "net.mbc.mbcnow",
+    "net.mbc.aceDivision",
+    "net.mbc.TacticalStrike",
+    "com.fakakees.android",
+    "com.Lychee.SnatchX",
+    "com.fitnot.madameaffafpuzzlegamembc"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/mbc-shahid/net.mbc.shahid",
     "checkedAt": "2026-12-19T06:22:27.344Z"
@@ -145,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-19T06:22:26.944Z"
+  "fetchedAt": "2026-12-24T07:54:05.927Z"
 }

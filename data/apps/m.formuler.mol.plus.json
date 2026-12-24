@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 3043,
+  "ratings": 3049,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.0.1-3049-1630fd23",
+  "version": "2.0.3-3063-8cb7dd65",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 12, 2023",
-  "updated": "2026-12-08",
-  "recentChanges": "MYTVOnline+ Premium is now available as an optional paid subscription \n\n Premium Features: \n✅ Ad-free (no third-party ads) \n✅ System Picture-in-Picutre(PiP)\n✅ [NEW] TV Guide (Grid EPG)\n\nEligible new subscribers can enjoy a 7-day free trial. \nAll other features of MYTVOnline+ remain free to use. \n\nAlso in this update: \n✅ Bug fixes and performance enhancements",
+  "updated": "2026-12-24",
+  "recentChanges": "MYTVOnline+ Premium is now available as an optional paid subscription \n\n✅ IMP: No audio playback when playing certain contents\n✅ IMP: App stability under certain conditions\n✅ Bug fixes and performance enhancements",
   "playUrl": "https://play.google.com/store/apps/details?id=m.formuler.mol.plus&hl=en&gl=us",
   "privacyPolicy": "https://www.formuler.tv/mobile-privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.0.3-3063-8cb7dd65",
+      "date": "2026-12-24",
+      "changes": "MYTVOnline+ Premium is now available as an optional paid subscription \n\n✅ IMP: No audio playback when playing certain contents\n✅ IMP: App stability under certain conditions\n✅ Bug fixes and performance enhancements"
+    },
     {
       "version": "2.0.1-3049-1630fd23",
       "date": "2026-12-08",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:19:37.505Z"
+  "fetchedAt": "2026-12-24T07:34:00.367Z"
 }

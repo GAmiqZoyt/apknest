@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 120649,
+  "ratings": 120743,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.6.1",
+  "version": "5.6.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 21, 2019",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "recentChanges": "This release includes invisible changes to the app machinery.\n\nGive us feedback if you have thoughts about how to make the app better!",
   "playUrl": "https://play.google.com/store/apps/details?id=no.vipps.bankid&hl=en&gl=us",
   "privacyPolicy": "https://bankid.no/bedrift/personvern-avtalevilkaar-og-regler/personvernerklaering-for-bankid-app",
   "versionHistory": [
+    {
+      "version": "5.6.2",
+      "date": "2026-12-21",
+      "changes": "This release includes invisible changes to the app machinery.\n\nGive us feedback if you have thoughts about how to make the app better!"
+    },
     {
       "version": "5.6.1",
       "date": "2026-12-18",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-20T06:30:35.619Z"
+  "fetchedAt": "2026-12-24T07:44:05.574Z"
 }

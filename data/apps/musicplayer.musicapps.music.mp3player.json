@@ -25,27 +25,45 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 4465202,
+  "ratings": 4465538,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.5.1.191",
+  "version": "4.6.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 9, 2017",
-  "updated": "2026-12-04",
-  "recentChanges": "",
+  "updated": "2026-12-23",
+  "recentChanges": "🌟Added support for detecting moved songs: they stay in their playlists and retain their tags and playback history even when moved to another folder\n🌟Improved the layout and playback experience on the For You page",
   "playUrl": "https://play.google.com/store/apps/details?id=musicplayer.musicapps.music.mp3player&hl=en&gl=us",
   "privacyPolicy": "https://music.inshot.dev/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "4.6.0",
+      "date": "2026-12-23",
+      "changes": "🌟Added support for detecting moved songs: they stay in their playlists and retain their tags and playback history even when moved to another folder\n🌟Improved the layout and playback experience on the For You page"
+    },
     {
       "version": "4.5.1.191",
       "date": "2026-12-04",
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "videoeditor.videorecorder.screenrecorder",
+    "video.downloader.videodownloader",
+    "photo.editor.photoeditor.photoeditorpro",
+    "mp3videoconverter.videotomp3.videotomp3converter",
+    "cast.video.screenmirroring.casttotv",
+    "video.player.videoplayer",
+    "ringtone.maker.mp3.cutter.audio",
+    "applock.lockapps.fingerprint.password.locker",
+    "gallery.hidepictures.photovault.lockgallery",
+    "sharefiles.sharemusic.shareapps.filetransfer",
+    "screen.mirroring.screenmirroring",
+    "photoeditor.photoretouch.removeobjects.retouch"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -144,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-23T07:34:31.601Z"
+  "fetchedAt": "2026-12-24T07:54:39.108Z"
 }

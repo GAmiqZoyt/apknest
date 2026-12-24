@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/XKDtPxYrVhs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 1858983,
+  "ratings": 1864471,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.14.0",
+  "version": "1.15.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game&hl=en&gl=us",
   "privacyPolicy": "https://easybrain.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.15.0",
+      "date": "2026-12-21",
+      "changes": "- Performance and stability improvements\n\nWe read all your reviews and always try to make the game better. Please leave us some feedback if you love what we do and feel free to suggest any improvements. Play Arrow Puzzle, clear the grid, and enjoy a rare balance of sharp focus and deep relaxation!"
+    },
     {
       "version": "1.14.0",
       "date": "2026-11-20",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:20:43.992Z"
+  "fetchedAt": "2026-12-24T07:32:15.561Z"
 }

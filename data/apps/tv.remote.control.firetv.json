@@ -1,0 +1,154 @@
+{
+  "appId": "tv.remote.control.firetv",
+  "slug": "remote-for-fire-tv-firestick-firetv",
+  "title": "Remote for Fire TV & FireStick",
+  "summary": "Auto Connect FireStick, Remote Control TV, Mirror screen to Amazon Fire TV Stick",
+  "description": "Remote for Fire TV & FireStick is designed specifically to control Fire TV using your Android mobile device. Supports Fire TV Box, Fire TV Stick, Fire TV Cube, and Fire TV.\n\nJust connect an Android mobile device and Fire TV or Fire Stick to the same Wi-Fi network and you will be able to control it using a mobile device after enabling ADB on Fire TV. \n\nFeatures:\n- Fully functional remote control TV as a real Fire TV Remote\n- Keyboard feature to simplify text input and search on TV\n- Quick access to your favorite channels and apps\n- Mirror phone screen to Fire TV in low latency\n- Cast local photos and videos from phone to Fire TV\n- Power ON/OFF Fire TV with just a tap\n- Turn UP/Down volume with ease\n- Enable Fire device auto-connect control button\n\nNOTES: please download our companion mirroring receiver app, Screen Mirroring for Fire TV, on your TV device for smooth screen mirroring/cast. \n\nHow to connect to Fire TV or Fire Stick:\n1. You must enable ADB debugging on your Fire device before connecting.\n2. Your Fire TV must be connected to your home's wifi network.\n3. Your Android phone's WiFi must be turned on and connected to the same network as the Fire TV.\n4. Tap to connect device. The app will automatically search for Fire devices in your home.\n\nHow to screen mirror/cast to Fire TV:\n1. Launch this remote app and connect it to Fire TV under the same network. \n2. Click \"Mirror\" to enter the mirroring interface and choose to download our receiver app, Screen Mirroring Receiver for Fire TV, on the TV device per the prompt message. \n3. After the receiver app is successfully downloaded on Fire TV, restart mirroring or choose to cast on the phone.\n4. Enjoy smooth screen mirroring/casting now!\n\nTroubleshoot:\n• This app can only connect if you are on the same WiFi network as your TV device.\n• For cases of not being able to connect to Fire TV, reinstalling this app and rebooting the TV can fix most of the bugs.\n\nNOTE: BoostVision is not an affiliated entity of Amazon.com Inc. and this application is not an official product of Amazon.com Inc. or its affiliates.\n\nTerms of Use: https://www.boostvision.tv/terms-of-use\nPrivacy Policy: https://www.boostvision.tv/privacy-policy\nVisit Our Page: https://www.boostvision.tv/app/fire-tv-remote",
+  "developer": "BoostVision",
+  "developerWebsite": "https://www.boostvision.tv/app/fire-tv-remote",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/RIarRso3RvW3gLzibf_heY6EblhBn_X4jdC7YZD8EZZsKF-S8mP6Z8ByK4YKw-p-59TZ84b5SlAA0g19rUZz4Q",
+  "headerImage": "https://play-lh.googleusercontent.com/sF1ULlJADxyKbXfV4i7Y3dgMwE6I7la7NLnt1PWtdriUE2J9IRBqi7OfZllhPU-5dXpCaMv3vxsy0H6OQABpxnY",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/6Z9_ZYIrmGUq8ktUCjqr8kruwhN-2nEx4FM_5cUTqtAgH7RNbklNOLPOIqv_FfTAeCaNm4DQtxuRQvR2nsqgwg",
+    "https://play-lh.googleusercontent.com/81vvRTX-WazOJFSlMEC0hdSynn4q8x499JwZxmD_u3csBhxDtb-0gWz1bXO9BqJYZo8wSUaGsDsZC7bGDtSl",
+    "https://play-lh.googleusercontent.com/ZIZfugdS4lGi6Ff8anTg4D12xKr0nEqvcxswq3cUNHokznNkI7UaaHIfW29-uFd1s_fGtxQk8Y5oIw1jjurt",
+    "https://play-lh.googleusercontent.com/F6mOofSQCG9GGFnVme9Umeb__UIOi5vKBpQcPJwZQB_DzCKnchGZ3GbuLyy019cLz35Hf4nhnHaXJ-_0l4FTlA",
+    "https://play-lh.googleusercontent.com/SY_PPAH6yj8geg8qd7vh6dGu709xOi7HBjlUeWaa0UFpBYOVnYjKio85w7sqSwY9IfytPXIYLyN6Y8Z25hOj",
+    "https://play-lh.googleusercontent.com/7CFZqAE1S1F5PpPEWcl8hPjTAj9XgzYozwjJQptvAB7-gqy_bKCO1gnoH86QCioQnZML5hoioytwsqHEFd-mDw",
+    "https://play-lh.googleusercontent.com/U7jpaB9bp5w5dE1vXwuxPHWbtD1BbtE0r7OrzvQPr-_CI-AXhLOIGJTX9nBYBnIg1SgKiIjjFb6qy5nkxfBv",
+    "https://play-lh.googleusercontent.com/2kCeFPJHQ1EAE1lqN7q81zEGHTEWf0f1NpW0WmfkWh1OPptoXHjGTxVQZ04qkz99tGv_9QuRkm5vxBHD6yWi"
+  ],
+  "video": "https://www.youtube.com/embed/i9sSLZURM48?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.2,
+  "ratings": 114739,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "2.0.7",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Jan 18, 2022",
+  "updated": "2026-12-21",
+  "recentChanges": "- Improved the overall app experience.\n- Works with the FireMirrorReceiver app on your Fire TV.\n- Use your phone as a remote for Amazon Fire TV Stick and Fire TV.\n- Cast photos and videos from your gallery to Fire TV Stick.\n- Mirror your screen to Fire TV in real time.\n- Connect to Fire TV automatically.\n- Jump straight to your favorite channels.",
+  "playUrl": "https://play.google.com/store/apps/details?id=tv.remote.control.firetv&hl=en&gl=us",
+  "privacyPolicy": "https://www.boostvision.tv/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "2.0.7",
+      "date": "2026-12-21",
+      "changes": "- Improved the overall app experience.\n- Works with the FireMirrorReceiver app on your Fire TV.\n- Use your phone as a remote for Amazon Fire TV Stick and Fire TV.\n- Cast photos and videos from your gallery to Fire TV Stick.\n- Mirror your screen to Fire TV in real time.\n- Connect to Fire TV automatically.\n- Jump straight to your favorite channels."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/remote-for-fire-tv-firestick/tv.remote.control.firetv",
+    "checkedAt": "2026-12-24T07:48:50.932Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Remote for Fire TV & FireStick APK",
+    "metaDescription": "Turn your Android phone into a handy remote for your Amazon Fire TV. Control playback, type easily, and mirror your screen effortlessly.",
+    "intro": [
+      "Remote for Fire TV & FireStick by BoostVision is an entertainment app created to let you manage your Amazon Fire device directly from your Android phone. It serves as a practical solution for anyone who wants a straightforward way to navigate their media setup.",
+      "The application stands out by combining standard remote functions with screen mirroring and casting tools. Over ten million users have downloaded it to manage their Fire TV Box, Stick, or Cube using a familiar mobile interface."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Full Remote Functionality",
+        "text": "Operate your Amazon streaming device with a standard set of controls, including volume adjustment and power buttons."
+      },
+      {
+        "title": "Built-In Keyboard",
+        "text": "Type text and search for content on your television much faster using your phone's software keyboard."
+      },
+      {
+        "title": "Screen Mirroring",
+        "text": "Share your mobile screen to your Fire TV in real time with low latency by using the companion TV receiver app."
+      },
+      {
+        "title": "Media Casting",
+        "text": "Select personal photos and videos stored in your phone gallery to cast directly onto the big screen."
+      },
+      {
+        "title": "Quick Channel Access",
+        "text": "Jump straight to your preferred apps and channels without scrolling through endless menus."
+      },
+      {
+        "title": "Automatic Connection",
+        "text": "The software can automatically search for and link to compatible Fire devices on your home network."
+      }
+    ],
+    "benefits": [
+      "Replaces lost or broken physical remotes easily",
+      "Makes typing search queries much quicker",
+      "Lets you view phone photos on your television",
+      "Connects automatically to devices on the same Wi-Fi",
+      "Includes helpful power and volume controls"
+    ],
+    "useCases": [
+      {
+        "title": "Finding Shows Faster",
+        "text": "Type long movie titles using your phone keyboard instead of clicking letters on-screen with a standard remote."
+      },
+      {
+        "title": "Sharing Family Photos",
+        "text": "Cast pictures from your mobile gallery directly to the TV so everyone in the room can see them."
+      },
+      {
+        "title": "Navigating Without a Physical Remote",
+        "text": "Control your media player seamlessly if your standard hardware remote runs out of batteries or goes missing."
+      }
+    ],
+    "pros": [
+      "Works as a fully functional remote control replacement",
+      "Includes screen mirroring and media casting options",
+      "Features a built-in keyboard for simple text entry",
+      "Automatic device discovery on local networks"
+    ],
+    "cons": [
+      "Requires ADB debugging to be enabled on your Fire device",
+      "Contains advertisements and in-app purchases",
+      "Needs a companion app installed on the TV for smooth mirroring"
+    ],
+    "whatsNew": "Version 2.0.7 improves the overall user experience and works with the FireMirrorReceiver app for better screen sharing.",
+    "faqs": [
+      {
+        "q": "Is Remote for Fire TV & FireStick free to download?",
+        "a": "Yes, the app is free to download and use, though it does contain ads and in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is an original, unmodified application provided by BoostVision."
+      },
+      {
+        "q": "What do I need to connect the app to my TV?",
+        "a": "Both your Android phone and your Fire device must be connected to the exact same Wi-Fi network, and ADB debugging must be enabled on your Fire device."
+      },
+      {
+        "q": "How do I cast videos or photos?",
+        "a": "You can use the app to select local photos and videos from your phone gallery to cast to your Fire TV."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Does this app work with Android TV?",
+        "a": "The app is specifically designed for Amazon Fire TV devices, including Fire TV Stick, Fire TV Cube, and Fire TV Box."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.0.7",
+    "writtenAt": "2026-12-24T07:58:20.884Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-24",
+  "fetchedAt": "2026-12-24T07:48:50.587Z"
+}

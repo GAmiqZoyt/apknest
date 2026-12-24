@@ -21,7 +21,7 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 839017,
+  "ratings": 839108,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "6.0.5",
@@ -41,7 +41,20 @@
       "changes": "This update includes bug fixes, ensuring a more reliable performance, and improvements to the UI for a more intuitive and visually appealing interaction."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.brave.browser",
+    "com.zype.oftvandroid",
+    "com.duckduckgo.mobile.android",
+    "org.mozilla.firefox",
+    "nu.tommie.inbrowser",
+    "com.xbrowser.play",
+    "com.trassion.infinix.xclub",
+    "com.visionwizard.workout",
+    "com.opera.browser",
+    "com.opera.mini.native",
+    "hot.fiery.browser",
+    "org.torproject.torbrowser"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-16T12:37:45.767Z"
@@ -142,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-23T07:28:57.969Z"
+  "fetchedAt": "2026-12-24T07:45:07.653Z"
 }

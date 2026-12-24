@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/5qVeY2nRfc0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.9,
-  "ratings": 617,
+  "ratings": 632,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "4.0.20",
+  "version": "4.0.30",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 13, 2026",
-  "updated": "2026-12-20",
-  "recentChanges": "-mejoras visuales",
+  "updated": "2026-12-21",
+  "recentChanges": "-mejoras para compartir la jugada del día .",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mesa28native&hl=en&gl=us",
   "privacyPolicy": "https://www.lsndigitallabs.com/privacy",
   "versionHistory": [
+    {
+      "version": "4.0.30",
+      "date": "2026-12-21",
+      "changes": "-mejoras para compartir la jugada del día ."
+    },
     {
       "version": "4.0.20",
       "date": "2026-12-20",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-20T06:32:37.604Z"
+  "fetchedAt": "2026-12-24T07:46:34.270Z"
 }

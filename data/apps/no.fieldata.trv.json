@@ -2,8 +2,8 @@
   "appId": "no.fieldata.trv",
   "slug": "min-trv",
   "title": "Min TRV",
-  "summary": "TRV",
-  "description": "«Min TRV» er en app som viser når avfallet tømmes for deg som bor i Trondheim kommune. Den erstatter app-en «Tømmeplan Trondheim» som skal avsluttes.\nApp-en gir deg oversikt over datoer og type avfall som skal tømmes for eiendommen du velger. Varsling dagen før tømmedag er standardoppsettet, men kan endres i innstillingene. Det er også mulig å velge hvilke avfallstyper du ønsker varsling for.\nDu kan abonnere på tømmeplan for flere eiendommer. Eiendom velges ved å søke på adresse.",
+  "summary": "Waste collection calendar for Trondheim: pickup days and reminders",
+  "description": "Min TRV shows when waste is collected in the municipality of Trondheim. The app replaces \"Tømmeplan Trondheim\" from December 2026. It gives you an overview of collection dates and waste types for the property you choose. By default you get a reminder at 18:00 the day before collection, but you can change this in the settings. You can also choose which waste types you want reminders for.\n\nYou can follow the collection calendar for several properties. Add a property by searching for its address.\n\nUnder Meny (Menu) you will find useful links, including customer service, the sorting guide, opening hours, changing bins, the waste taxi, BrukOm and information about what happens to your waste.\n\nFor the app to work as intended, you must accept the permissions it asks for (including notifications). Without them, the app cannot fetch updated collection dates for your properties.\n\nThe app itself is in Norwegian.",
   "developer": "Fieldata AS",
   "developerWebsite": "https://www.trv.no",
   "genre": "Tools",
@@ -14,27 +14,34 @@
   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaKuMer0A5TnFetEf1xGLCW0JBQpRHqWQmI-xD5hQ6F50CQDlDEIl0MzQHCFXlJ7Vm6MGJx8PBHUONc0FNg7ceyJapAaHc",
   "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphba4T3621bzS_v6m_jR5oZn7c4WgWxhHNGaiKRiuAITmGVjqfVF43jpn9xLytIB2Wv04W8eQpYKkoQiAzRwa-Zb85cAY8TV",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/pcsb/AEecphZJb2kfUldq-SSIdSqjvNuFmwF6_Ti827C_AGmXCXxsY6FQlZiglvPjGI4T0tNxmTTJCIMOXiCYkVBOyn5OXnrLH8juFDY",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYsRrudwSKggvu0ybb0mQarq_zlanFTxbL_-Hh3sGD3BucpkBOKMKIQnqEvKye-h_1iEHOjStrJ_AG0QH_MuPKiENtqnacp",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphau2MpceDU3g4ggPVY2d7hKJ8me1Bq5Ivnb4Qzf683OcPxvBI4WZzFJshufK85T55wco2pveh7ZZ664z4-Z-HCQahwjX8w",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphalXhdkAek_2rbRJw6EwNVLQHQSixC9eUTk0z2PxtyN8-s56FfEe8Q6ica1Is5MOSAdXG5FLsMnQSQyPJ_dzgWsJPUhRfY"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaMlyl0zbumEmVDNnkA5ocE3HzbxBhxUGHu21P4ByCP0c41C6rci3yRMFr1Imx0buaXVJcJxHYTBwEfYbOTywIjEj4-bUmZ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZWnZEub3auiS8Azu5BeV2G06FeEUEMfJiEgN8qVcGHdg7Krw1SbOMY4kK2HvbqrRs082LMdW3dandKki_GvmDMA34w_A",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb9gedTfCW79FcqwsuK6qtYvq8Ynfe8bzmowMEcG1aa8Etq6DGaOWRzVW6xUtr7L52IRMWoPJRR8gFwI2HHBYrUqWG-Vg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphawlaWZnzBE2ESr1E1PiroJUUdlFsuzqCQQia5F4XmZT_hxnEhwZv61CkU1E0NaSEYiiTI7MPctnqagA4Crr9nONzw90jk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbKXah5PQucw0JhFNjAwM5vfJkQJcO5p_ER1UAu_oZigdMCfOJrTp7ZgMzTn1gNxPMq_Qb4Q20Ds55ejzBbad8c0WX2qg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYSh7KI8PNDR3XIHGUJwhFzWG6e02OZIDaYleUJifhp2y2BDykFdvSpcfQRRElIv4jxDYVv9ooNC6VLUgJf2wZjRUkO58A"
   ],
   "video": "",
   "score": null,
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "26.12.72",
+  "version": "26.12.211",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-07",
-  "recentChanges": "Logo-størrelse til «TRV» er likt på mørk &amp; lys modus\nOverlay på statusbar når man byttet mellom mørk &amp; lys modus\nKorrigert markørfargen i søkefeltet i mørk modus",
+  "updated": "2026-12-21",
+  "recentChanges": "Improved delivery of notifications on Android: collection reminders now arrive as expected.",
   "playUrl": "https://play.google.com/store/apps/details?id=no.fieldata.trv&hl=en&gl=us",
   "privacyPolicy": "https://trv.no/personvern/",
   "versionHistory": [
+    {
+      "version": "26.12.211",
+      "date": "2026-12-21",
+      "changes": "Improved delivery of notifications on Android: collection reminders now arrive as expected."
+    },
     {
       "version": "26.12.72",
       "date": "2026-12-07",
@@ -140,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:30:30.783Z"
+  "fetchedAt": "2026-12-24T07:43:57.805Z"
 }

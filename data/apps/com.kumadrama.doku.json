@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 689,
+  "ratings": 714,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.37.0",
+  "version": "1.38.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 19, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "We&#39;ve made Doku even smoother for you: \n1. Tap comment notifications to jump straight to the exact comment in any story or episode. \n2. Enjoy easier episode unlocking, new special offers, and quicker ways to start creating your own stories. \n3. Plus bug fixes and performance improvements for an even better binge-watching experience.",
+  "updated": "2026-12-23",
+  "recentChanges": "We&#39;ve made Doku even better for you in 1.38.0:\n\n1. Upgraded story creation and inline editing, plus smoother Remix and Discover browsing.\n2. Flexible membership upgrades from Starter to Creator and refreshed ad-free monthly plans.\n3. Faster video preloading, smoother playback, and key bug fixes for a better binge-watching experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kumadrama.doku&hl=en&gl=us",
   "privacyPolicy": "https://www.kumadrama.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.38.0",
+      "date": "2026-12-23",
+      "changes": "We&#39;ve made Doku even better for you in 1.38.0:\n\n1. Upgraded story creation and inline editing, plus smoother Remix and Discover browsing.\n2. Flexible membership upgrades from Starter to Creator and refreshed ad-free monthly plans.\n3. Faster video preloading, smoother playback, and key bug fixes for a better binge-watching experience."
+    },
     {
       "version": "1.37.0",
       "date": "2026-12-15",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:29:03.185Z"
+  "fetchedAt": "2026-12-24T07:42:58.634Z"
 }

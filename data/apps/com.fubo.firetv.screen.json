@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 1633,
+  "ratings": 1636,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.65.0",
+  "version": "5.66.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jun 23, 2016",
   "updated": "2026-12-17",
-  "recentChanges": "Major update to improve performance and various usability optimizations such as popular &amp; similar content curation, navigation improvements, and introduction of sport, league &amp; movie pages.\n\nFor the best experience, turn on Automatic Updates for apps in AndroidTV settings.",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fubo.firetv.screen&hl=en&gl=us",
   "privacyPolicy": "https://legal.fubo.tv/?name=privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.66.0",
+      "date": "2026-12-17",
+      "changes": ""
+    },
     {
       "version": "5.65.0",
       "date": "2026-12-17",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fubo-watch-live-tv-sports/com.fubo.firetv.screen",
+    "checkedAt": "2026-12-24T07:52:05.636Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Fubo: Watch Live TV & Sports APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:59:40.377Z"
+  "fetchedAt": "2026-12-24T07:52:05.320Z"
 }

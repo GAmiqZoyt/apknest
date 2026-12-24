@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 19239,
+  "ratings": 21170,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2026.50.0",
+  "version": "2026.52.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle&hl=en&gl=us",
   "privacyPolicy": "https://trumpaccountsplatform.com/us/en/support/articles/privacy-statement/",
   "versionHistory": [
+    {
+      "version": "2026.52.0",
+      "date": "2026-12-22",
+      "changes": ""
+    },
     {
       "version": "2026.50.0",
       "date": "2026-12-08",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:16:10.935Z"
+  "fetchedAt": "2026-12-24T07:29:21.438Z"
 }

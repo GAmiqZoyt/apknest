@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 13017,
+  "ratings": 13057,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "26.12.02-3712e7",
+  "version": "26.12.16-baa348",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.wave.business&hl=en&gl=us",
   "privacyPolicy": "https://www.wave.com/en/privacy/",
   "versionHistory": [
+    {
+      "version": "26.12.16-baa348",
+      "date": "2026-12-17",
+      "changes": "Improvements and bug fixes"
+    },
     {
       "version": "26.12.02-3712e7",
       "date": "2026-12-07",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:44:17.729Z"
+  "fetchedAt": "2026-12-24T07:47:22.008Z"
 }

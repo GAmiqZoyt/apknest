@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1583529,
+  "ratings": 1583835,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.12.2",
@@ -45,7 +45,15 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "stepcounter.pedometer.stepstracker",
+    "voicechanger.voiceeffect.soundeffects.aivoice",
+    "audioeditor.mp3cutter.musiceditor",
+    "timestamp.geotag.camera.gpsmapcamera",
+    "bloodpressure.bloodpressureapppro.bloodpressureapp",
+    "com.texttospeech.aireadaloud",
+    "hp.canon.epson.print.smart.printer.airprinter"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/music-player-mp3-ddmusic/musicplayer.playmusic.audioplayer",
     "checkedAt": "2026-12-13T14:37:59.016Z"
@@ -149,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-23T07:34:33.789Z"
+  "fetchedAt": "2026-12-24T07:42:00.338Z"
 }

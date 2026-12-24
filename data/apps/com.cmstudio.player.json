@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "500+",
-  "minInstalls": 500,
-  "version": "1.1.0",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "1.1.1",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 28, 2026",
-  "updated": "2026-12-20",
-  "recentChanges": "• Major stability fixes: reduced ANRs, background service crashes, and memory errors\n• Optimized video &amp; thumbnail buffers for smoother playback on low-RAM devices\n• Redesigned Preferences and Player Layout with icon tiles &amp; updated default controls\n• New colorful level-by-level volume &amp; brightness gesture slider with smooth animation\n• Better resume, audio track &amp; boost persistence, plus auto-hiding status tags",
+  "updated": "2026-12-24",
+  "recentChanges": "• Fixed occasional startup audio leak when muted on Native ExoPlayer HW+ (c2.qti.avc.decoder)\n• Playlists: add entire folders, reorder tracks &amp; shuffle folders\n• Music Studio: fixed dock overlap, added Play All/Shuffle &amp; better lyrics matching\n• Smoother live video filters, persistent pinch-to-zoom &amp; tablet file picker fixes\n• Improved Android 15+ edge-to-edge layout &amp; display cutouts\n• Stability, subtitle &amp; Discover improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cmstudio.player&hl=en&gl=us",
   "privacyPolicy": "https://creativemindstudios7.blogspot.com/2026/02/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-24",
+      "changes": "• Fixed occasional startup audio leak when muted on Native ExoPlayer HW+ (c2.qti.avc.decoder)\n• Playlists: add entire folders, reorder tracks &amp; shuffle folders\n• Music Studio: fixed dock overlap, added Play All/Shuffle &amp; better lyrics matching\n• Smoother live video filters, persistent pinch-to-zoom &amp; tablet file picker fixes\n• Improved Android 15+ edge-to-edge layout &amp; display cutouts\n• Stability, subtitle &amp; Discover improvements"
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-20",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-23T07:16:57.993Z"
+  "fetchedAt": "2026-12-24T07:30:28.912Z"
 }

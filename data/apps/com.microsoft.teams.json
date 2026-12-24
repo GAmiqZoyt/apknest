@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 8909385,
+  "ratings": 8912090,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "1416/1.0.0.2026223202",
+  "version": "1416/1.0.0.2026224502",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=us",
   "privacyPolicy": "https://aka.ms/privacy",
   "versionHistory": [
+    {
+      "version": "1416/1.0.0.2026224502",
+      "date": "2026-12-18",
+      "changes": "Use Copilot to summarize channel meetings"
+    },
     {
       "version": "1416/1.0.0.2026223202",
       "date": "2026-12-08",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:52:36.058Z"
+  "fetchedAt": "2026-12-24T07:44:16.159Z"
 }

@@ -23,22 +23,27 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphZLnPLHjPm5iO9KL5iZZ6hv-bm72TMtAlCJSeoSfKzyNVj8RRWAaipouMYRBCbr17bDfQrZeFZDl6twwQvas0kIXWV_Aw",
     "https://play-lh.googleusercontent.com/pcsb/AEecphY0SqU3C8LY17LNJoAeFJ5omJ3DSZ3a_EG00dXrAGCTtiaUtpT9oWXWpOkd030rDwlDq5U_TMAqA8LzVaGKStWeg_rYLg"
   ],
-  "video": "https://www.youtube.com/embed/31t1_vfxiTQ?vq=large&rel=0&autohide=1&showinfo=0",
+  "video": "https://www.youtube.com/embed/BbEaD_GO93E?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 174212,
+  "ratings": 178380,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.0.5",
+  "version": "3.0.6",
   "androidVersion": "9",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-21",
-  "recentChanges": "• Added support for Portuguese and Indonesian\n• Added air indicator when you&#39;re underwater\n• Added option to remove old air dropped vehicles when you reach the maximum number you can spawn at once\n• Made cops a bit harder to trigger, but also a bit harder to evade\n• Bug fixes",
+  "updated": "2026-12-23",
+  "recentChanges": "• Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=net.apex_designs.pb3&hl=en&gl=us",
   "privacyPolicy": "https://www.apex-designs.net/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "3.0.6",
+      "date": "2026-12-23",
+      "changes": "• Bug fixes"
+    },
     {
       "version": "3.0.5",
       "date": "2026-12-21",
@@ -164,5 +169,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-23T07:21:54.590Z"
+  "fetchedAt": "2026-12-24T07:39:22.528Z"
 }

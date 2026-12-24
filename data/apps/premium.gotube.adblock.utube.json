@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 1071238,
+  "ratings": 1071475,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "5.6.60.006",
@@ -50,7 +50,20 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.google.android.apps.youtube.music",
+    "com.google.android.youtube",
+    "com.google.android.youtube.tv",
+    "com.ultisw.videoplayer",
+    "audio.free.music.equalizer.musicplayer",
+    "com.spotify.music",
+    "video.player.audio.player.music",
+    "com.musicplayer.playermusic",
+    "www.whimmusic.info",
+    "org.player",
+    "musicplayer.musicapps.music.mp3player",
+    "com.musicplayer.player.mp3player.white"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/gotube-app/premium.gotube.adblock.utube",
     "checkedAt": "2026-12-10T15:35:01.197Z"
@@ -147,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:21:44.884Z"
+  "fetchedAt": "2026-12-24T07:37:04.158Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 952,
+  "ratings": 1079,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.7",
+  "version": "1.0.11",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Sep 15, 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC58B.stylist.master.fashion.show&hl=en&gl=us",
   "privacyPolicy": "https://namigamenamigame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "1.0.11",
+      "date": "2026-12-23",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-15",
@@ -64,7 +69,10 @@
     "com.RC85.Black.Hole.Eat.All",
     "com.RC79.Dumpling.Flip.Memory.Match"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/stylist-master-fashion-show/com.RC58B.stylist.master.fashion.show",
+    "checkedAt": "2026-12-24T07:44:50.361Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Stylist Master: Fashion Show APK Download | ApkNest",
@@ -155,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:47:54.809Z"
+  "fetchedAt": "2026-12-24T07:44:49.946Z"
 }

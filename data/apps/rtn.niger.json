@@ -23,19 +23,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.2.0",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.2.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 16, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "La télévision en direct s’adapte à votre connexion sur Télé Sahel et Tal TV. Choisissez le mode Auto, 240p ou 360p, ou sélectionnez la source 1080p. Si la lecture se bloque en mode Auto, l’application essaie un débit plus faible. Dans Paramètres, activez « Économiser les données » pour privilégier le 240p et démarrer la vidéo à votre demande.",
+  "updated": "2026-12-23",
+  "recentChanges": "Le direct se reconnecte automatiquement après une coupure. Programmez l’arrêt de la télévision après 15, 30 ou 60 minutes. Consultez les horaires disponibles dans le guide des programmes, à l’heure de Niamey.",
   "playUrl": "https://play.google.com/store/apps/details?id=rtn.niger&hl=en&gl=us",
   "privacyPolicy": "https://rtn.ne/application/confidentialite/",
   "versionHistory": [
+    {
+      "version": "1.2.1",
+      "date": "2026-12-23",
+      "changes": "Le direct se reconnecte automatiquement après une coupure. Programmez l’arrêt de la télévision après 15, 30 ou 60 minutes. Consultez les horaires disponibles dans le guide des programmes, à l’heure de Niamey."
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-10",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-23",
-  "fetchedAt": "2026-12-23T07:28:10.606Z"
+  "fetchedAt": "2026-12-24T07:43:18.305Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/DQYLEX_60Wo?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 25775,
+  "ratings": 25788,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.4.16",
+  "version": "1.5.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 4, 2021",
   "updated": "2026-12-12",
-  "recentChanges": "MNG\n      •\tКарт, хуримтлалын үйлчилгээ авах болон Alipay хэтэвч руу гуйвуулга хийхдээ Passkey хамгаалалтаар илүү хурдан, хялбар, аюулгүй баталгаажуулах боломжтой боллоо.\n      •\tИргэний бүртгэлийн дугаараар танин баталгаажуулалт хийх боломжтой боллоо.\nENG\n      •\tCard services, savings services and transfers to Alipay wallets can now be verified faster, more easily, and more securely with Passkey.\n      •\tYou can now verify your identity using your Civil identification number.",
+  "recentChanges": "• Дебит картаа Khan Bank аппликэйшнээр хаах боломжтой боллоо.\n• TEEN картыг виртуал хувилбараар захиалах боломжтой боллоо.\n• Олон улсын гүйлгээ хийхэд Passkey хамгаалалтаар илүү хурдан, хялбар, аюулгүй баталгаажуулах боломжтой боллоо.\n• You can now close your debit card via the Khan Bank app.\n• The TEEN virtual card is now available to order.\n• Verify your international transactions faster, easier, and more securely with Passkey.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.khanbank.retail&hl=en&gl=us",
   "privacyPolicy": "https://www.khanbank.com/personal/news/privacy/",
   "versionHistory": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-12",
+      "changes": "• Дебит картаа Khan Bank аппликэйшнээр хаах боломжтой боллоо.\n• TEEN картыг виртуал хувилбараар захиалах боломжтой боллоо.\n• Олон улсын гүйлгээ хийхэд Passkey хамгаалалтаар илүү хурдан, хялбар, аюулгүй баталгаажуулах боломжтой боллоо.\n• You can now close your debit card via the Khan Bank app.\n• The TEEN virtual card is now available to order.\n• Verify your international transactions faster, easier, and more securely with Passkey."
+    },
     {
       "version": "1.4.16",
       "date": "2026-11-28",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-19T06:27:55.242Z"
+  "fetchedAt": "2026-12-24T07:39:41.855Z"
 }

@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "5+",
-  "minInstalls": 5,
-  "version": "2.2.3",
+  "installs": "10+",
+  "minInstalls": 10,
+  "version": "2.2.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 24, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "What&#39;s new in 2.2.3:\n• Home, Movies, TV Shows, and Settings always visible on phones\n• New player settings: Quality, Subtitles, Audio, subtitle timing\n• Choose 4K or HD when you press Play (if media has different versions)\n• Movies in parts play on automatically\n• Request movies and shows from the app\n• Sort and filter, including your Watchlist\n• Manage your kids&#39; accounts in the app\n• Easier to read title pages\n• Fixes and improvements",
+  "updated": "2026-12-19",
+  "recentChanges": "• Skip Intro and Skip Credits on movies and shows\n• A small Next Episode button near the end of an episode; turn autoplay off in the player&#39;s settings\n• New gold Elite logo\n• Channel Up and Down now move the right way\n• Home rows stop at the last title instead of jumping to the top menu\n• Movies in parts play straight into the next part\n• Faster double-tap skipping on phones",
   "playUrl": "https://play.google.com/store/apps/details?id=com.elitemediacenter.android&hl=en&gl=us",
   "privacyPolicy": "https://elite.us.com/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.5",
+      "date": "2026-12-19",
+      "changes": "• Skip Intro and Skip Credits on movies and shows\n• A small Next Episode button near the end of an episode; turn autoplay off in the player&#39;s settings\n• New gold Elite logo\n• Channel Up and Down now move the right way\n• Home rows stop at the last title instead of jumping to the top menu\n• Movies in parts play straight into the next part\n• Faster double-tap skipping on phones"
+    },
     {
       "version": "2.2.3",
       "date": "2026-12-08",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-24T07:52:18.521Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Elite Media Center APK for Android TV",
@@ -152,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T06:59:43.334Z"
+  "fetchedAt": "2026-12-24T07:52:18.224Z"
 }

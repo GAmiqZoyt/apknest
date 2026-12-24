@@ -1,0 +1,139 @@
+{
+  "appId": "moe.shizuku.privileged.api",
+  "slug": "shizuku",
+  "title": "Shizuku",
+  "summary": "Shizuku is an open-source app for serving multiple apps that require root/adb.",
+  "description": "User guide: https://shizuku.rikka.app/guide/setup.html\nSource code and developer guide: https://github.com/RikkaApps/Shizuku",
+  "developer": "Xingchen & Rikka",
+  "developerWebsite": "https://t.me/RikkaUserGroup",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/vqtoZBfwl9hlfwhD3153xfdB7WbK87KQKHhznW9HkrBHQVFrdhMkpcHvlKlLLYEsAjhgDr9Yq_lyCk2mGxvpybE",
+  "headerImage": "https://play-lh.googleusercontent.com/DXmOVL0xzfgz2BvdW_qTMBWAPterGsYL6zlgDegqpxnrsG9oUx3edtcy0WnI2ObRlnyP1qWaBUN7aF1P1RjTAQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/gSPRygpYScwY0FSXoxJ9YoaT6-zQVQZImN4KexCKdoBIav9vddoZwKBj55IiDsB3TLqSmH6IIIMTOQpOSSnj",
+    "https://play-lh.googleusercontent.com/bXzgaigkx493mMqYDg7SWrSUjcsVoZIQUkroYP2jkiC_zYOySTod1MKNMcB68fcdsbcv2AM6v6LM39vFTAe9"
+  ],
+  "video": "",
+  "score": 4.2,
+  "ratings": 64508,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "13.6.0.r1086.2650830c",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jun 6, 2017",
+  "updated": "2026-09-04",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api&hl=en&gl=us",
+  "privacyPolicy": "https://rikka.app/privacy_policy.html#shizuku",
+  "versionHistory": [
+    {
+      "version": "13.6.0.r1086.2650830c",
+      "date": "2026-09-04",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/shizuku-app/moe.shizuku.privileged.api",
+    "checkedAt": "2026-12-24T07:41:41.630Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Shizuku APK Download - Free Android Tool",
+    "metaDescription": "Get the official Shizuku APK for Android. A helpful open-source tool created by Xingchen and Rikka with over 10 million installs.",
+    "intro": [
+      "Shizuku is a helpful tool for Android users developed by Xingchen and Rikka. It serves as a bridge for other applications that need system-level permissions through root or adb access, making it a great utility for anyone looking to manage advanced app permissions on their device.",
+      "With a strong user base and millions of downloads, this open-source utility stands out by making complex system tasks easier to handle. It requires Android 7.0 or newer to run smoothly on your phone or tablet."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Open Source Code",
+        "text": "The application is built on open-source code, allowing developers and tech enthusiasts to review how it works."
+      },
+      {
+        "title": "Permission Helper",
+        "text": "It acts as a service provider for other apps that require root or adb privileges to function properly."
+      },
+      {
+        "title": "Developer Friendly",
+        "text": "Provides helpful resources and documentation for developers looking to integrate the service into their own projects."
+      },
+      {
+        "title": "Ad Free Experience",
+        "text": "Enjoy using the tool without any annoying advertisements interrupting your workflow."
+      },
+      {
+        "title": "No In-App Purchases",
+        "text": "The software is completely free to use with no hidden fees or locked features."
+      }
+    ],
+    "benefits": [
+      "Manage advanced app requirements in one place.",
+      "Enjoy a completely free experience without ads.",
+      "Benefit from an open-source development approach.",
+      "Easily access setup guides provided by the creators."
+    ],
+    "useCases": [
+      {
+        "title": "Running Advanced Utilities",
+        "text": "Use it to support other applications on your device that ask for adb or root permissions to execute special functions."
+      },
+      {
+        "title": "Developer Testing",
+        "text": "Developers can use the provided documentation and source code to test apps requiring system-level permissions."
+      },
+      {
+        "title": "System Management",
+        "text": "Help streamline how other software interacts with your Android operating system."
+      }
+    ],
+    "pros": [
+      "Completely free with no ads",
+      "Open source platform",
+      "Trusted by millions of users",
+      "Helpful online setup guides available"
+    ],
+    "cons": [
+      "Requires some technical knowledge to set up",
+      "Needs Android 7.0 or higher",
+      "Depends on adb or root for full functionality"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Shizuku free?",
+        "a": "Yes, the app is completely free to download and use with no hidden costs or in-app purchases."
+      },
+      {
+        "q": "Is Shizuku safe to install?",
+        "a": "Yes, it is an authentic, unmodified open-source tool created by Xingchen and Rikka."
+      },
+      {
+        "q": "What Android version do I need?",
+        "a": "You need a device running Android 7.0 or later to use this application."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Where can I find the setup guide?",
+        "a": "You can find the official user setup guide at shizuku.rikka.app/guide/setup.html."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "13.6.0.r1086.2650830c",
+    "writtenAt": "2026-12-24T07:58:28.650Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-24",
+  "fetchedAt": "2026-12-24T07:41:40.942Z"
+}

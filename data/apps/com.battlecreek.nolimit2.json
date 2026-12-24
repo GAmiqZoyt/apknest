@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/9flBe5W646I?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 106820,
+  "ratings": 106931,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.33.5",
+  "version": "2.34.21",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 2, 2021",
-  "updated": "2026-12-16",
-  "recentChanges": "- Bug fixes and improvements",
+  "updated": "2026-12-24",
+  "recentChanges": "- Photo finish camera now only plays on the new race cameras\n- Diesel fixes: upgrade cameras, underglow and roll cage\n- Drag bike fixes and polish\n- Lil Gangstas Championship: total points crown the champion, updated finals\n- Vehicle sound improvements, including diesels\n- Turn race cameras on or off in settings\n- Smoother underglow crafting and applying\n- Test &amp; Tune remembers your last settings",
   "playUrl": "https://play.google.com/store/apps/details?id=com.battlecreek.nolimit2&hl=en&gl=us",
   "privacyPolicy": "https://battlecreekgames.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.34.21",
+      "date": "2026-12-24",
+      "changes": "- Photo finish camera now only plays on the new race cameras\n- Diesel fixes: upgrade cameras, underglow and roll cage\n- Drag bike fixes and polish\n- Lil Gangstas Championship: total points crown the champion, updated finals\n- Vehicle sound improvements, including diesels\n- Turn race cameras on or off in settings\n- Smoother underglow crafting and applying\n- Test &amp; Tune remembers your last settings"
+    },
     {
       "version": "2.33.5",
       "date": "2026-12-16",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:52:42.098Z"
+  "fetchedAt": "2026-12-24T07:53:50.216Z"
 }

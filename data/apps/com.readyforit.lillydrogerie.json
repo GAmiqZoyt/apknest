@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "5.7.0",
-  "androidVersion": "5.0",
+  "version": "5.8.0",
+  "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-08-25",
+  "updated": "2026-11-23",
   "recentChanges": "The application has been improved.\nChoose Serbia or Bulgaria and enjoy a fully customized experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.readyforit.lillydrogerie&hl=en&gl=us",
   "privacyPolicy": "https://www.lilly.rs/politika-privatnosti",
   "versionHistory": [
+    {
+      "version": "5.8.0",
+      "date": "2026-11-23",
+      "changes": "The application has been improved.\nChoose Serbia or Bulgaria and enjoy a fully customized experience"
+    },
     {
       "version": "5.7.0",
       "date": "2026-08-25",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/lilly-drogerie/com.readyforit.lillydrogerie",
+    "checkedAt": "2026-12-24T07:47:40.555Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Lilly drogerie APK for Android Free Download",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-16T12:41:06.921Z"
+  "fetchedAt": "2026-12-24T07:47:40.260Z"
 }

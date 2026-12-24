@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 1278529,
+  "ratings": 1278848,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.80.0",
+  "version": "7.80.1",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 29, 2019",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "recentChanges": "1. Fixed some bugs\n2. Optimized experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.litatom.app&hl=en&gl=us",
   "privacyPolicy": "https://www.litmatchapp.com/#/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.80.1",
+      "date": "2026-12-24",
+      "changes": "1. Fixed some bugs\n2. Optimized experience"
+    },
     {
       "version": "7.80.0",
       "date": "2026-12-17",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:43:00.790Z"
+  "fetchedAt": "2026-12-24T07:41:42.912Z"
 }

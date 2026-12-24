@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 268082,
+  "ratings": 268370,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "5.16.0",
+  "version": "5.16.1",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 24, 2020",
   "updated": "2026-12-17",
-  "recentChanges": "Bug fixes and performance improvements.",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ingka.ikea.app&hl=en&gl=us",
   "privacyPolicy": "https://www.ikea.com/global/en/legal/apps-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "5.16.1",
+      "date": "2026-12-17",
+      "changes": ""
+    },
     {
       "version": "5.16.0",
       "date": "2026-12-07",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ikea/com.ingka.ikea.app",
+    "checkedAt": "2026-12-24T07:42:52.009Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "IKEA APK for Android - Download Official Shopping App",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:38:38.011Z"
+  "fetchedAt": "2026-12-24T07:42:51.692Z"
 }

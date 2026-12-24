@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/uQY9_oSjf-Y?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 1398861,
+  "ratings": 1399557,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "7.22.0",
+  "version": "7.23.1",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.transsnet.palmpay&hl=en&gl=us",
   "privacyPolicy": "https://www.palmpay.com/legal/privacyPolicy",
   "versionHistory": [
+    {
+      "version": "7.23.1",
+      "date": "2026-12-21",
+      "changes": "- Experience improvement and bug fixes."
+    },
     {
       "version": "7.22.0",
       "date": "2026-12-11",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:23:10.175Z"
+  "fetchedAt": "2026-12-24T07:39:09.989Z"
 }

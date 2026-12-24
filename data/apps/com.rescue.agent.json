@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/gdTlRc02lQA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 177390,
+  "ratings": 177426,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.18.36",
+  "version": "1.18.37",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 14, 2021",
-  "updated": "2026-12-04",
+  "updated": "2026-12-23",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.rescue.agent&hl=en&gl=us",
   "privacyPolicy": "https://say.games/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.18.37",
+      "date": "2026-12-23",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "1.18.36",
       "date": "2026-12-04",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:17:39.974Z"
+  "fetchedAt": "2026-12-24T07:31:28.523Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 19413,
+  "ratings": 19504,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.18.5",
+  "version": "6.19.0",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-03",
-  "recentChanges": "- Pridanie nového partnera Orange\n- Zlepšená stabilita prehrávania\n- Vylepšenia a opravy chýb",
+  "recentChanges": "- Pridaná podpora Android 17\n- Podpora zoomovania počas prehrávania\n- Zlepšená stabilita prehrávania\n- Vylepšenia a opravy chýb",
   "playUrl": "https://play.google.com/store/apps/details?id=net.cme.voyo.sk&hl=en&gl=us",
   "privacyPolicy": "https://osobneudaje.markiza.sk/",
   "versionHistory": [
+    {
+      "version": "6.19.0",
+      "date": "2026-12-03",
+      "changes": "- Pridaná podpora Android 17\n- Podpora zoomovania počas prehrávania\n- Zlepšená stabilita prehrávania\n- Vylepšenia a opravy chýb"
+    },
     {
       "version": "6.18.5",
       "date": "2026-12-03",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T12:41:31.287Z"
+  "fetchedAt": "2026-12-24T07:56:03.055Z"
 }
