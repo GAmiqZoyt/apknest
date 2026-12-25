@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 43327,
+  "ratings": 43890,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.38.6",
-  "androidVersion": "7.1",
+  "version": "2.39.3",
+  "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 19, 2024",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.robinhood.money&hl=en&gl=us",
   "privacyPolicy": "https://robinhood.com/us/en/support/articles/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.39.3",
+      "date": "2026-12-23",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "2.38.6",
       "date": "2026-12-15",
@@ -44,7 +49,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-25T08:04:16.970Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Robinhood Banking APK for Android",
@@ -140,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:04.312Z"
+  "fetchedAt": "2026-12-25T08:04:16.619Z"
 }

@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.5",
+  "version": "1.1.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "recentChanges": "AI 얼리버드, 버드가 처음 나왔어요.\n버드는 내 일상을 먼저 살피고, 필요한 일을 알아서 챙기는 AI 에이전트예요.\n\n- 일정, 뉴스, 항공권 가격을 챙겨드려요\n- 쇼핑, 예약 등 찾고 비교하는 일을 대신해요\n- 번거로운 업무도 도와드려요\n- 친구와의 약속은 장소까지 알아서 잡아요",
   "playUrl": "https://play.google.com/store/apps/details?id=com.naver.nep&hl=en&gl=us",
   "privacyPolicy": "https://policy.naver.com/policy/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-23",
+      "changes": "AI 얼리버드, 버드가 처음 나왔어요.\n버드는 내 일상을 먼저 살피고, 필요한 일을 알아서 챙기는 AI 에이전트예요.\n\n- 일정, 뉴스, 항공권 가격을 챙겨드려요\n- 쇼핑, 예약 등 찾고 비교하는 일을 대신해요\n- 번거로운 업무도 도와드려요\n- 친구와의 약속은 장소까지 알아서 잡아요"
+    },
     {
       "version": "1.0.5",
       "date": "2026-12-18",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:34:54.128Z"
+  "fetchedAt": "2026-12-25T08:02:04.289Z"
 }

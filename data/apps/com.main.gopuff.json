@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 93521,
+  "ratings": 93682,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "14.9.0",
+  "version": "14.10.0",
   "androidVersion": "8.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 18, 2013",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "recentChanges": "Updates are made regularly to the Gopuff app to ensure the experience on our platform is the most up-to-date and reliable for you. \nThe latest version of our app includes:\n- Stability enhancements\n- Feature additions",
   "playUrl": "https://play.google.com/store/apps/details?id=com.main.gopuff&hl=en&gl=us",
   "privacyPolicy": "https://legal.gopuff.com/policies/",
   "versionHistory": [
+    {
+      "version": "14.10.0",
+      "date": "2026-12-19",
+      "changes": "Updates are made regularly to the Gopuff app to ensure the experience on our platform is the most up-to-date and reliable for you. \nThe latest version of our app includes:\n- Stability enhancements\n- Feature additions"
+    },
     {
       "version": "14.9.0",
       "date": "2026-12-12",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/gopuff-grocery-delivery/com.main.gopuff",
+    "checkedAt": "2026-12-25T08:05:18.061Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Gopuff - Grocery Delivery APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:25.405Z"
+  "fetchedAt": "2026-12-25T08:05:17.652Z"
 }

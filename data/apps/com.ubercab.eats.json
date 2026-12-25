@@ -9,7 +9,8 @@
   "genre": "Food & Drink",
   "genreId": "FOOD_AND_DRINK",
   "categories": [
-    "no-play-store"
+    "no-play-store",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/nQpl8xd3y1dpvHp-VcZrQ7H8ikP5jDYi0tYdS-FzqKyb0qqBb-0FVzuC3eepETxYECADHSitC89yhvWkXxcy",
   "headerImage": "https://play-lh.googleusercontent.com/uv6I6VoD-tsE9JIIWbKrfQsG_a84VEd5W-smdyb55y3RHS0XmI5WcU561onnXUcpOgaNy48ddP4oLPHakVUxzaM",
@@ -25,7 +26,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 8101373,
+  "ratings": 8119226,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "Varies with device",
@@ -46,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/uber-eats-food-and-grocery/com.ubercab.eats",
+    "checkedAt": "2026-12-25T08:05:00.091Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Uber Eats: Food and Grocery APK for Android",
@@ -146,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:20.021Z"
+  "fetchedAt": "2026-12-25T08:04:59.770Z"
 }

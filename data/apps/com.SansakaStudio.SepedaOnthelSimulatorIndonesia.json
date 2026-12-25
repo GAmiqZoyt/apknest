@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 9739,
+  "ratings": 11516,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 17, 2026",
-  "updated": "2026-12-23",
-  "recentChanges": "• Boncengan dengan teman di Mabar, bisa di depan atau belakang.\n• Simpan hingga 10 rakitan sepeda di Garasi.\n• Ganti sepeda langsung di Kota tanpa kembali ke Garasi.\n• Pajang hingga 10 sepeda dalam foto dan video sinematik.\n• Pilih mutu video sebelum mengekspor.\n• Penyempurnaan Cup dan perbaikan bug.",
+  "updated": "2026-12-25",
+  "recentChanges": "• Fix bug orang hilang saat rekam\n• Menu utama baru dengan suasana taman.\n• Ubah penampilan karaktermu dari kepala sampai kaki.\n• Pilih warna kulit, rambut, penutup kepala, kacamata, dan masker.\n• Padukan baju, celana, sepatu, dan tas dengan warna sesukamu.\n• Pasang livery buatanmu di pakaian dan aksesori.\n• Ganti karakter langsung di Kota tanpa kembali ke menu.\n• Fix bug pasang livery",
   "playUrl": "https://play.google.com/store/apps/details?id=com.SansakaStudio.SepedaOnthelSimulatorIndonesia&hl=en&gl=us",
   "privacyPolicy": "https://sansakastudio.biz.id/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.2.1",
+      "date": "2026-12-25",
+      "changes": "• Fix bug orang hilang saat rekam\n• Menu utama baru dengan suasana taman.\n• Ubah penampilan karaktermu dari kepala sampai kaki.\n• Pilih warna kulit, rambut, penutup kepala, kacamata, dan masker.\n• Padukan baju, celana, sepatu, dan tas dengan warna sesukamu.\n• Pasang livery buatanmu di pakaian dan aksesori.\n• Ganti karakter langsung di Kota tanpa kembali ke menu.\n• Fix bug pasang livery"
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-23",
@@ -201,5 +206,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:37:07.333Z"
+  "fetchedAt": "2026-12-25T07:50:20.268Z"
 }

@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.67.1",
+  "version": "1.69.0",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 23, 2023",
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "recentChanges": "Исправили несколько багов. Обновите приложение для стабильной работы.",
   "playUrl": "https://play.google.com/store/apps/details?id=uz.uzum.tezkor.courier&hl=en&gl=us",
   "privacyPolicy": "https://legal.uzumtezkor.uz/gdpr-uzum-tezkor",
   "versionHistory": [
+    {
+      "version": "1.69.0",
+      "date": "2026-12-18",
+      "changes": "Исправили несколько багов. Обновите приложение для стабильной работы."
+    },
     {
       "version": "1.67.1",
       "date": "2026-11-18",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:47:29.986Z"
+  "fetchedAt": "2026-12-25T08:10:02.732Z"
 }

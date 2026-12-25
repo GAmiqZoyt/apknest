@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1011963,
+  "ratings": 1012280,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.8.62",
+  "version": "7.9.1",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 7, 2016",
-  "updated": "2026-12-17",
-  "recentChanges": "Buzz is now Vibes — a smarter, cleaner, and more expressive space to explore and create.",
+  "updated": "2026-12-21",
+  "recentChanges": "- Bug fixes and performance improvements.\n- BoomLive and Explore have been removed from the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.afmobi.boomplayer&hl=en&gl=us",
   "privacyPolicy": "https://www.boomplay.com/privacyPolicy",
   "versionHistory": [
+    {
+      "version": "7.9.1",
+      "date": "2026-12-21",
+      "changes": "- Bug fixes and performance improvements.\n- BoomLive and Explore have been removed from the app."
+    },
     {
       "version": "7.8.62",
       "date": "2026-12-04",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:25:06.988Z"
+  "fetchedAt": "2026-12-25T07:55:22.150Z"
 }

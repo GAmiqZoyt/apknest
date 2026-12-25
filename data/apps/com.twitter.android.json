@@ -27,10 +27,10 @@
   ],
   "video": "https://www.youtube.com/embed/houyTPeaiNg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 25278062,
+  "ratings": 25291012,
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
-  "version": "12.54.1-prod.01",
+  "version": "12.54.2-prod.01",
   "androidVersion": "9",
   "contentRating": "Mature 17+",
   "adSupported": true,
@@ -41,6 +41,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en&gl=us",
   "privacyPolicy": "http://twitter.com/privacy",
   "versionHistory": [
+    {
+      "version": "12.54.2-prod.01",
+      "date": "2026-12-24",
+      "changes": ""
+    },
     {
       "version": "12.54.1-prod.01",
       "date": "2026-12-24",
@@ -176,5 +181,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:29:36.383Z"
+  "fetchedAt": "2026-12-25T07:42:48.716Z"
 }

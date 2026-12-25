@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 46974,
+  "ratings": 47059,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.13.2",
+  "version": "4.14.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 17, 2025",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.Garawell.LoopSort&hl=en&gl=us",
   "privacyPolicy": "https://voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "4.14.0",
+      "date": "2026-12-23",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "4.13.2",
       "date": "2026-12-09",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/loop-sort/com.Garawell.LoopSort",
+    "checkedAt": "2026-12-25T08:06:59.122Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Loop Sort APK for Android Free",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:35:07.078Z"
+  "fetchedAt": "2026-12-25T08:06:58.736Z"
 }

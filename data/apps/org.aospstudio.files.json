@@ -25,16 +25,16 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 2471,
+  "ratings": 2474,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "26.12.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
-  "adSupported": false,
+  "adSupported": true,
   "offersIAP": true,
   "released": "Jul 14, 2018",
-  "updated": "2026-12-09",
+  "updated": "2026-12-20",
   "recentChanges": "• New cleanup suggestions: APKs of installed apps, old screenshots and empty folders\n• Compress photos to free up space without visible quality loss\n• Turn selected photos into a single PDF\n• Bug fixes and better performance",
   "playUrl": "https://play.google.com/store/apps/details?id=org.aospstudio.files&hl=en&gl=us",
   "privacyPolicy": "https://delta8studio.com/privacy-policy/files-manager",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/file-manager/org.aospstudio.files",
+    "checkedAt": "2026-12-25T08:05:59.893Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "File Manager APK for Android",
@@ -141,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:30:50.279Z"
+  "fetchedAt": "2026-12-25T08:05:59.558Z"
 }

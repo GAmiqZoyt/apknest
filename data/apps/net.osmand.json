@@ -1,0 +1,150 @@
+{
+  "appId": "net.osmand",
+  "slug": "osmand-maps-gps-offline",
+  "title": "OsmAnd — Maps & GPS Offline",
+  "summary": "Offline maps and GPS navigation for hiking, cycling and driving. No ads.",
+  "description": "OsmAnd is an offline maps and GPS navigation app based on OpenStreetMap (Open Street Map, OSM). It has many profiles — driving, hiking, cycling, off-road, boat and more — and you can create your own. Explore the world in 3D, plan routes and record GPX tracks without an internet connection, in full privacy and without ads.\nFree version: all maps of one region (a country, or a state in the USA, Canada, Russia, Brazil, India, China and Australia), offline navigation, search and Android Auto.\nOsmAnd is an open source app. Sending diagnostics is optional, and you decide what data the app will have access to.\n\nMain features:\n\nMap view\n• Offline maps with hiking trails, bike routes, MTB and ski routes;\n• Choice of places to be displayed on the map: attractions, food, health and more;\n• Search for places by address, name, coordinates, or category;\n• Map styles for the convenience of different activities: touring view, nautical map, winter and ski, topographic, desert, off-road, and others;\n• Ability to overlay different sources of maps on top of each other;\n\nGPS Navigation\n• Plotting a route to a place without an Internet connection;\n• Customizable navigation profiles: car, motorcycle, bike (bicycle), 4x4, hiking and walking, boat, public transport, and more;\n• Change the constructed route, taking into account the exclusion of certain roads or road surfaces;\n• Customizable information widgets about the route: distance, speed, remaining travel time, distance to turn, and more;\n\nRoute Planning and Recording\n• Plotting a route point by point using one or multiple navigation profiles;\n• Route recording using GPX tracks;\n• Manage GPX tracks: displaying your own or imported GPX tracks on the map, navigating through them;\n• Visual data about the route - descents/ascents, distances;\n• Ability to share GPX track in OpenStreetMap;\n\nCreation of points with different functionality\n• Favourites;\n• Markers;\n• Audio/video notes;\n\nOpenStreetMap\n• Making edits to OSM;\n• Hourly map updates are free for active OpenStreetMap contributors;\n\nAdditional features\n• Compass and radius ruler;\n• Mapillary interface;\n• Night theme;\n• Popular places from Wikipedia (online);\n• Large community of users around the world, documentation, and support;\n\nPaid features:\n\nMaps+ (in-app or subscription)\n• Unlimited map downloads;\n• Topo data (Contour lines and Terrain);\n• Nautical depths;\n• Offline Wikipedia;\n• External sensors support (ANT+, Bluetooth);\n• Offline Wikivoyage - Travel guides.\n\nOsmAnd Pro (subscription)\n• OsmAnd Cloud (backup and restore);\n• Cross-platform;\n• Hourly map updates;\n• Weather plugin;\n• Elevation widget;\n• Customise route line;\n• Offline 3D Relief;\n• Elevation correction (offline).",
+  "developer": "OsmAnd",
+  "developerWebsite": "https://osmand.net",
+  "genre": "Travel & Local",
+  "genreId": "TRAVEL_AND_LOCAL",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/kAhEm7IeqeqGZldBsjI9uE5Us922hBodCQr7Ih2EZYSyjg2toLEfwTuVzR-NIWVQjxzpRe93cz9Nz4hYb9yuIA",
+  "headerImage": "https://play-lh.googleusercontent.com/fBa7dOlgmfeqzu3DBS3OWyE3zJKhHR7yK6-ZG-uTLn2hNK6dYmM-wE3xJpnusE8Af1zl8pq7quEa3EglaAOi0Q",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/9tjEw0fE1Z4S4GyvgKSUL129tthQLt7AHDX0TTq0Bkhg3OtrAzNsw6kfYU7a2-vDMUOlRVOmvIDz42vyEhm2474",
+    "https://play-lh.googleusercontent.com/1iXFKI9AvJ0h6WVkhSyWZCE4ZPi2jSGHfLHS5M58xMLmsygAac9u-quVI7txagk0gyVkCYk3xPfqsWNVMB3TZQ",
+    "https://play-lh.googleusercontent.com/3sktf1HR7xiIOc5XQmc4Elp6dJDvQA5YbxeCnrXDIiS3dqkJTcaijLzY61wwFuf8KhvGsVt1VvT8Ay8Wn3v49g",
+    "https://play-lh.googleusercontent.com/Iz6JmVNxZUu4wwUjDdxyybj5AHh1yVt1lEm_rvsDFGBULqdd43321Kf046MVR3JpECDmOtAbnyUKkTNLBR773w",
+    "https://play-lh.googleusercontent.com/CUB02tlQoTOxr17ojdKa4MxH-9ZcNzZXL5qcTGG913snyAcJWav9Q36s6xMdF_g5baa_XOrsG7eDwgUayPUJ",
+    "https://play-lh.googleusercontent.com/eaVYsWWVONEFbiohs7UJ9UKzcWNXaxwzzMisbpqZOPkfA9xAfAQ7TxUJnFkGOKlnZFC_ievOLssfGXK61PmP0w",
+    "https://play-lh.googleusercontent.com/QR-YCx6xGE99rIqSwMssm5tH-CTHpd_b24CO_fgxw92rWGuiNG_jkNh4u15PoZr-KvGmdn6idBrkQ1etKsY2BQ",
+    "https://play-lh.googleusercontent.com/7Lc0cXKFETDOzFYN0bmXvCpOLdIjIwtNfEU6BeH-B5yea4sRLtyM0dtHcLeW7DCgt_Cf5PjlJ7sWhJg2xAxk"
+  ],
+  "video": "https://www.youtube.com/embed/vCZBggmFkDA?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.5,
+  "ratings": 257494,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "5.5.4",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Aug 16, 2010",
+  "updated": "2026-12-09",
+  "recentChanges": "• Spatial Search on by default: search around a place, better ranking, synonyms, typo-tolerant\n• 3D buildings cast shadows, with an adjustable sun direction\n• Panoramax plugin: street-level imagery on the map\n• Media library: all photos, videos and audio notes in one place\n• Dashed and dotted track lines, default look per track folder\n• Travel speed settings for routing and arrival time\n• Android Auto: recent destinations, auto Free ride, Google Assistant and Gemini",
+  "playUrl": "https://play.google.com/store/apps/details?id=net.osmand&hl=en&gl=us",
+  "privacyPolicy": "https://osmand.net/docs/legal/privacy-policy/",
+  "versionHistory": [
+    {
+      "version": "5.5.4",
+      "date": "2026-12-09",
+      "changes": "• Spatial Search on by default: search around a place, better ranking, synonyms, typo-tolerant\n• 3D buildings cast shadows, with an adjustable sun direction\n• Panoramax plugin: street-level imagery on the map\n• Media library: all photos, videos and audio notes in one place\n• Dashed and dotted track lines, default look per track folder\n• Travel speed settings for routing and arrival time\n• Android Auto: recent destinations, auto Free ride, Google Assistant and Gemini"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/osmand-%E2%80%94-maps-gps-offline-app/net.osmand",
+    "checkedAt": "2026-12-25T08:03:41.750Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "OsmAnd Maps & GPS Offline APK",
+    "metaDescription": "Download original OsmAnd APK for offline GPS navigation, hiking maps, and travel guides. Enjoy ad-free navigation without an internet connection.",
+    "intro": [
+      "OsmAnd is a versatile travel and local application designed to provide offline maps and GPS navigation for anyone who loves driving, hiking, cycling, or exploring the outdoors. Whether you are navigating city streets or trekking through remote trails, this application helps you find your way without needing an active internet connection.",
+      "Built on OpenStreetMap data, the app stands out by offering complete privacy, customizable profiles, and a completely ad-free experience. You can download maps for offline use, record your journeys, explore areas in 3D, and tailor your travel routes to suit your exact mode of transportation."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Offline Maps and Navigation",
+        "text": "Access detailed maps and plot turn-by-turn routes to any destination completely offline, saving your mobile data while on the move."
+      },
+      {
+        "title": "Multiple Activity Profiles",
+        "text": "Switch easily between profiles tailored for driving, hiking, cycling, off-road driving, boating, and walking, or create your own custom settings."
+      },
+      {
+        "title": "Detailed Route Planning",
+        "text": "Plan trips point by point, record GPX tracks, view elevation data like ascents and descents, and manage your custom travel paths."
+      },
+      {
+        "title": "Flexible Map Styles",
+        "text": "Choose from various map layouts, including winter and ski maps, topographic views, nautical charts, and off-road modes to match your current activity."
+      },
+      {
+        "title": "Android Auto Integration",
+        "text": "Connect your device to your vehicle to view recent destinations, use auto free ride, and interact with Google Assistant and Gemini."
+      },
+      {
+        "title": "Point Creation and Media",
+        "text": "Save your favorite locations, drop markers, and store all your photos, videos, and audio notes neatly in one media library."
+      }
+    ],
+    "benefits": [
+      "Navigate completely without an internet connection.",
+      "Enjoy your journeys with zero advertisements.",
+      "Protect your personal data with optional diagnostics and strict privacy.",
+      "Customize your dashboard with helpful information widgets.",
+      "Contribute directly to OpenStreetMap by making map edits."
+    ],
+    "useCases": [
+      {
+        "title": "Hiking and Trail Exploring",
+        "text": "Use topographic data, hiking trails, and offline GPX track recording to safely navigate through forests and mountains without mobile signal."
+      },
+      {
+        "title": "Road Trips and Driving",
+        "text": "Rely on offline routing, speed settings, and Android Auto support to guide your car journeys smoothly across regions and countries."
+      },
+      {
+        "title": "Cycling and Mountain Biking",
+        "text": "Follow dedicated bike and MTB routes while viewing customizable widgets that show your current speed and remaining travel time."
+      }
+    ],
+    "pros": [
+      "Works entirely offline for maps and routing",
+      "Completely free of advertisements",
+      "Supports multiple custom profiles for different transit types",
+      "Includes Android Auto integration for convenient in-car use",
+      "Open-source app focused on user privacy"
+    ],
+    "cons": [
+      "In-app purchases or subscriptions are required for advanced features like unlimited map downloads and offline contours",
+      "Initial setup and downloading large map regions can take up device storage"
+    ],
+    "whatsNew": "The latest version introduces spatial search by default, 3D buildings with shadow casting, a Panoramax plugin for street-level imagery, and improved Android Auto compatibility.",
+    "faqs": [
+      {
+        "q": "Is OsmAnd free to use?",
+        "a": "Yes, the app is free to download and includes offline navigation, search, Android Auto support, and the ability to download all maps for one region."
+      },
+      {
+        "q": "Is this original APK safe to install?",
+        "a": "Yes, this is the original, unmodified application provided safely for phones without access to the official store."
+      },
+      {
+        "q": "Does it require an internet connection to navigate?",
+        "a": "No, once you download your required map regions, you can search for places and navigate entirely offline."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly on your device."
+      },
+      {
+        "q": "Can I record my hiking or cycling tracks?",
+        "a": "Yes, you can record GPX tracks, view descents and ascents, and manage or share your tracks easily."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.5.4",
+    "writtenAt": "2026-12-25T08:14:46.442Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:03:41.035Z"
+}

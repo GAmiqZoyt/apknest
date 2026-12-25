@@ -19,24 +19,31 @@
     "https://play-lh.googleusercontent.com/G3TDa58vIsBZjtBhoedewzVqPu_DVvsXOQy6CDAwnCQ5GnFblruedcMwCDk6y_Ysu9A8LZ-YHMa2EwIE52zK1A",
     "https://play-lh.googleusercontent.com/sP334OvUGb37dPT3AlcOdG0pFRUnYJi52WeyCoSTTO9uFFob96yS_NYrD7dhGxN7oNuatgoRur-CLBhaoPw_",
     "https://play-lh.googleusercontent.com/v-Miy211iYoZetaiGovEv58uiDZMlwSgcPXpKXdV-xhbbVxwvRyATk7dgcYhoahK3s4hqkyPTe3XY87sthZubw",
-    "https://play-lh.googleusercontent.com/1q5ziTLdwXuuckdGOS5f-uoooKs0uYiTxBQQ2UmDSglIQSlz2zlU5gyO05a7nK4r9oc_TcDfub1m4JV0gs6Urm8"
+    "https://play-lh.googleusercontent.com/1q5ziTLdwXuuckdGOS5f-uoooKs0uYiTxBQQ2UmDSglIQSlz2zlU5gyO05a7nK4r9oc_TcDfub1m4JV0gs6Urm8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbhqYTh_0U97r6W6vppHsnn2rrlcfkSiboEQtwfCONBSkz6t1BrOO1GkxKzQR2hdyeoAn3lJWnZgjYE2OgOvOojHX3Qq3I",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbRNtrxaWSDicXAQ690gS7Q9O7t_3ouTalJyaXyFTyUpWY1Al05YlXHDmyKqVQmVMSJJVmqknivhDi5k-YGkI0bUdj9YLA"
   ],
   "video": "https://www.youtube.com/embed/1MX-HEHRs-Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3,
   "ratings": 15,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.10.0",
+  "version": "1.12.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 18, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "The Drive AI now speaks your language.\n\n• Use the app in English, Japanese, Korean, Spanish, German or French. It follows your phone&#39;s language, or pick one in Settings.\n• Files and tables in chat show as cards you can open, select and download.\n• Plan cards list each step, and Today lets you pause, resume or stop plans.\n• Clearer Today and Devices, smoother onboarding and buttons.\n• Fixes: no more duplicate sent messages, and missing shared phone folders are back.",
+  "updated": "2026-12-24",
+  "recentChanges": "- Large folders shared from your phone stay up to date after you reopen the app.\n- A connected drive that its provider has blocked now says so, and who needs to act.\n- Fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bigyankarki.thedriveai&hl=en&gl=us",
   "privacyPolicy": "https://thedrive.ai/privacy",
   "versionHistory": [
+    {
+      "version": "1.12.1",
+      "date": "2026-12-24",
+      "changes": "- Large folders shared from your phone stay up to date after you reopen the app.\n- A connected drive that its provider has blocked now says so, and who needs to act.\n- Fixes and improvements."
+    },
     {
       "version": "1.10.0",
       "date": "2026-12-18",
@@ -49,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-25T08:06:03.142Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "The Drive AI - File Manager APK Download",
@@ -144,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:30:54.663Z"
+  "fetchedAt": "2026-12-25T08:06:02.806Z"
 }

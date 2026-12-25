@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 160210,
+  "ratings": 160316,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.6.7",
+  "version": "3.6.8",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 1, 2015",
-  "updated": "2026-12-15",
-  "recentChanges": "v3.6.7\n• fixed OneDrive upload to shared folders\n• ability to set custom S3 endpoint\n• archive extraction fix\n• FTP encoding fix\n\nv3.6.6\n• fixed license recognition issues\n• other minor fixes\n\nv3.6.5\n• fixed case file rename\n• video thumbnails on SFTP, improved streaming\n• foldable layout improvements\n• restored system folder visibility on unrooted devices\n\nv3.6.4\n• root access more reliable\n• export and install split APK bundles (.apks), new APK viewer\n• Fixed OneDrive uploads",
+  "updated": "2026-12-21",
+  "recentChanges": "v3.6.8\n• fixed FTP uploads\n• fixed SFTP, Mega, S3 auth issues\n• other minor fixes\n\nv3.6.7\n• fixed OneDrive upload to shared folders\n• ability to set custom S3 endpoint\n• archive extraction fix\n• FTP encoding fix\n\nv3.6.6\n• fixed license recognition issues\n• other minor fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=pl.solidexplorer2&hl=en&gl=us",
   "privacyPolicy": "https://neatbytes.com/solidexplorer/index.php/legal/",
   "versionHistory": [
+    {
+      "version": "3.6.8",
+      "date": "2026-12-21",
+      "changes": "v3.6.8\n• fixed FTP uploads\n• fixed SFTP, Mega, S3 auth issues\n• other minor fixes\n\nv3.6.7\n• fixed OneDrive upload to shared folders\n• ability to set custom S3 endpoint\n• archive extraction fix\n• FTP encoding fix\n\nv3.6.6\n• fixed license recognition issues\n• other minor fixes"
+    },
     {
       "version": "3.6.7",
       "date": "2026-12-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/solid-explorer-file-manager/pl.solidexplorer2",
+    "checkedAt": "2026-12-25T08:05:43.052Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Solid Explorer APK - Download Free Android App",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:30:42.210Z"
+  "fetchedAt": "2026-12-25T08:05:42.680Z"
 }

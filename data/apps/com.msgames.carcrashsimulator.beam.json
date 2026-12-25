@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 4910,
+  "ratings": 4925,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.49t",
+  "version": "3.0.51t",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.msgames.carcrashsimulator.beam&hl=en&gl=us",
   "privacyPolicy": "https://www.moonstargames.co/privacy-policy",
   "versionHistory": [
+    {
+      "version": "3.0.51t",
+      "date": "2026-12-23",
+      "changes": ""
+    },
     {
       "version": "3.0.49t",
       "date": "2026-12-11",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:32:26.196Z"
+  "fetchedAt": "2026-12-25T07:46:29.392Z"
 }

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/gs5Cmo7XVV6qFyc6kLnbwFv2WkLBqJS6qCWr4ek0p20Ysl077s4k0xIf1gubbWjfIYGCElSHDCHwcX-CuFZ54Hw"
   ],
   "video": "https://www.youtube.com/embed/J-xsg9iM8NQ?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.7,
-  "ratings": 18007,
+  "score": 4.6,
+  "ratings": 18744,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.2.9",
+  "version": "1.3.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 1, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "- We fixed bugs and improved optimization and stability so you can play more comfortably.",
+  "updated": "2026-12-21",
+  "recentChanges": "- Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mobirix.hamdoku&hl=en&gl=us",
   "privacyPolicy": "https://policy.mobirix.com/personal",
   "versionHistory": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-21",
+      "changes": "- Bug fixes and stability improvements."
+    },
     {
       "version": "1.2.9",
       "date": "2026-12-18",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-23T07:26:20.454Z"
+  "fetchedAt": "2026-12-25T08:02:30.996Z"
 }

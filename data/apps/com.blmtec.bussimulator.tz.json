@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.19",
+  "version": "1.0.21",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 10, 2026",
-  "updated": "2026-12-20",
-  "recentChanges": "🔧 Patch 1.0.19: fixes for the Christmas update\n• Sign-in fixed: no more &quot;Quota exceeded&quot; error. If the server is busy, play as Guest and keep your progress\n• Smoother gameplay at Kibaha stand and in heavy traffic\n• Traffic bus windows fixed: no more white glass\n• Golden Dragon rear body fixed\n• New settings: number of people at stands and parked buses\n• Stability fixes",
+  "updated": "2026-12-24",
+  "recentChanges": "• Multiplayer: drive with friends in the same room\n• Trip Race: arrive first and win a bonus\n• New lobby and in-room chat\n• New Events page\n• Performance improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.blmtec.bussimulator.tz&hl=en&gl=us",
   "privacyPolicy": "https://blmtec.co.tz/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.21",
+      "date": "2026-12-24",
+      "changes": "• Multiplayer: drive with friends in the same room\n• Trip Race: arrive first and win a bonus\n• New lobby and in-room chat\n• New Events page\n• Performance improvements and bug fixes"
+    },
     {
       "version": "1.0.19",
       "date": "2026-12-20",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:25:22.306Z"
+  "fetchedAt": "2026-12-25T07:55:38.962Z"
 }

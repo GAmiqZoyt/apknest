@@ -22,7 +22,7 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 76765,
+  "ratings": 77152,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.452",
@@ -42,7 +42,13 @@
       "changes": "Stability improvements"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.pocketoption.broker",
+    "com.pocket.messenger",
+    "com.pocketoption.analyticsplatform",
+    "com.pocketoption.strategiesplatform",
+    "com.pocketoption.signalsplatform"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/pocket-option-broker/com.pocketoption.broker",
     "checkedAt": "2026-12-19T06:25:16.823Z"
@@ -143,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-20T06:28:45.674Z"
+  "fetchedAt": "2026-12-25T07:55:01.061Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/voRdLIoTNac?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 5868888,
+  "ratings": 5872642,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.3.0",
+  "version": "7.4.1",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=en&gl=us",
   "privacyPolicy": "https://support.dramaboxdb.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "7.4.1",
+      "date": "2026-12-21",
+      "changes": "1. Added many popular dramas.\n2. Optimize the appearance of some pages."
+    },
     {
       "version": "7.3.0",
       "date": "2026-12-01",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:29:48.467Z"
+  "fetchedAt": "2026-12-25T07:42:58.097Z"
 }

@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "6.1.25",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "Varies with device",
   "androidVersion": "7.0",
   "contentRating": "Teen",
-  "adSupported": false,
+  "adSupported": true,
   "offersIAP": false,
   "released": "Aug 16, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "• Films play more reliably: the player now repairs itself\n• If a film will not play, it opens in our web player inside the app\n• New in Account: test your TV&#39;s connection and reset the player\n• Search: press OK to type or speak",
+  "updated": "2026-12-23",
+  "recentChanges": "• New: &quot;Remove ads&quot; button; free members can now watch with ads\n• Watch a short ad to open Games and other sections, no plan needed\n• Dating is open to everyone: unlock extras by watching a short ad\n• WhatsApp support always reaches the right number\n• Speed and stability fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.solavia.lugaflix&hl=en&gl=us",
   "privacyPolicy": "https://movies.mruodel.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-23",
+      "changes": "• New: &quot;Remove ads&quot; button; free members can now watch with ads\n• Watch a short ad to open Games and other sections, no plan needed\n• Dating is open to everyone: unlock extras by watching a short ad\n• WhatsApp support always reaches the right number\n• Speed and stability fixes"
+    },
     {
       "version": "6.1.25",
       "date": "2026-12-14",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:27:10.524Z"
+  "fetchedAt": "2026-12-25T07:57:50.387Z"
 }

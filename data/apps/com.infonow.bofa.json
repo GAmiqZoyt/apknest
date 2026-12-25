@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/CUQB82OLS5g?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 1203738,
+  "ratings": 1203748,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "26.12.02",
+  "version": "26.12.04",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-10",
+  "updated": "2026-12-19",
   "recentChanges": "• Enjoy a refreshed Erica experience with easier access to personalized insights, guidance, and actions.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.infonow.bofa&hl=en&gl=us",
   "privacyPolicy": "https://www.bankofamerica.com/privacy/overview.go",
   "versionHistory": [
+    {
+      "version": "26.12.04",
+      "date": "2026-12-19",
+      "changes": "• Enjoy a refreshed Erica experience with easier access to personalized insights, guidance, and actions."
+    },
     {
       "version": "26.12.02",
       "date": "2026-12-10",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-25T08:04:13.805Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Bank of America Mobile Banking APK",
@@ -150,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:01.388Z"
+  "fetchedAt": "2026-12-25T08:04:13.441Z"
 }

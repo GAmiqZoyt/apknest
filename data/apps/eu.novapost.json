@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/tDdjGDs3q-kbxi7vgkNN10PTNA50iV3_nllHI8uzYgs8k7d6gtF8_oDA8v0RQBGMscSfzzq1RSLCQlV2exdV7w"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 270307,
+  "score": 4.7,
+  "ratings": 272354,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.9.2",
+  "version": "4.9.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 28, 2023",
-  "updated": "2026-11-02",
+  "updated": "2026-12-18",
   "recentChanges": "Launched the Safe Place service across Europe: you can now select a safe place or a neighbor for parcel delivery. Added the option to pay for multiple parcels at once. We’ve also introduced notifications for shipments destroyed by enemy attacks, along with a quick compensation claim process.",
   "playUrl": "https://play.google.com/store/apps/details?id=eu.novapost&hl=en&gl=us",
   "privacyPolicy": "https://novapost.com/en-pl/more/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.9.3",
+      "date": "2026-12-18",
+      "changes": "Launched the Safe Place service across Europe: you can now select a safe place or a neighbor for parcel delivery. Added the option to pay for multiple parcels at once. We’ve also introduced notifications for shipments destroyed by enemy attacks, along with a quick compensation claim process."
+    },
     {
       "version": "4.9.2",
       "date": "2026-11-02",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:27:26.278Z"
+  "fetchedAt": "2026-12-25T07:58:07.241Z"
 }

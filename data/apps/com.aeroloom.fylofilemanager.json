@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 464,
+  "ratings": 481,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "3.2",
+  "version": "3.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 6, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "• Search settings, or try the new grouped Settings\n• Home screen shortcuts to files, no limit on Home tools\n• Smart albums: Screenshots, plus Receipts, Pets and Selfies with Pro\n• PDFs: typed or photo signatures, Paid, Approved and date stamps\n• Folder sync: several pairs, automatic and two-way sync\n• Extract audio in original quality from any video\n• More accurate photo search, with Similar photos\n• Video mute no longer silences other apps\n• Share previews, filled storage card, video blur",
+  "updated": "2026-12-19",
+  "recentChanges": "• Vault: select many or all files, move them out at once\n• Edit the real text in PDFs, in its own font or 8 others (Pro)\n• New: PDF to Markdown and Markdown to PDF (Pro)\n• Spreadsheets: select, cut, copy, paste, format, freeze panes, tap cells into formulas (Pro)\n• Sheets show the file&#39;s colours, borders and frozen rows\n• Move signatures, stamps and notes with any tool\n• New Settings layout is on by default\n• Liquid glass switches flip with a tap\n• Video queue follows the folder&#39;s sort",
   "playUrl": "https://play.google.com/store/apps/details?id=com.aeroloom.fylofilemanager&hl=en&gl=us",
   "privacyPolicy": "https://fylofilemanager.netlify.app/",
   "versionHistory": [
+    {
+      "version": "3.3",
+      "date": "2026-12-19",
+      "changes": "• Vault: select many or all files, move them out at once\n• Edit the real text in PDFs, in its own font or 8 others (Pro)\n• New: PDF to Markdown and Markdown to PDF (Pro)\n• Spreadsheets: select, cut, copy, paste, format, freeze panes, tap cells into formulas (Pro)\n• Sheets show the file&#39;s colours, borders and frozen rows\n• Move signatures, stamps and notes with any tool\n• New Settings layout is on by default\n• Liquid glass switches flip with a tap\n• Video queue follows the folder&#39;s sort"
+    },
     {
       "version": "3.2",
       "date": "2026-12-08",
@@ -56,7 +61,10 @@
     "com.aeroloomstudio.applock",
     "com.larvelplayer.app"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fylo-file-manager/com.aeroloom.fylofilemanager",
+    "checkedAt": "2026-12-25T08:05:58.309Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Fylo - File Manager APK - Free Android App",
@@ -152,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:30:52.504Z"
+  "fetchedAt": "2026-12-25T08:05:57.953Z"
 }

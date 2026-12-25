@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYojAbzQCbWY7oHFqpCzKdUaFXC7wiQ_E35P7BvjBZN959gbv7pmlKc3gKO-vag8tCzROrf4DKdm6VPmtngJgdkYAdx0OE",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZoZCBQs2yRk7wW64rOrwazcWRfExY43F584gYrQ-ZPfFJZ_ztXGSirm0VBejtIWYSH2_qcqUguTddvbdnAeBV3WZGrGg",
   "headerImage": "https://play-lh.googleusercontent.com/MLyYLTdEMWF4bHcYbuvVjfgauzJaINzr-9VzS5fAJhaFlW7biIhSZqp2E-rWICsQiXrbGIZzSxBXa_oig80BzA",
   "screenshots": [
     "https://play-lh.googleusercontent.com/ZsPmYr0-wsNdZVQdEs9SIAn6FnP28ibNZYnvmGqcaFc2Ll0sSjupYXABzWvb0VHeSYNjR8X-yN3euaChimo6Nw",
@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/bJbmY2O0V1o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 386899,
+  "ratings": 386912,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "4.3.0",
@@ -45,7 +45,18 @@
       "changes": "- Bug fixes and improvements"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.playvalve.solitaire",
+    "com.playvalve.connect.dots",
+    "com.playvalve.spades",
+    "com.playvalve.mahjong",
+    "com.playgames.block",
+    "com.playvalve.yatzy",
+    "com.playgames.sorting",
+    "com.playvalve.dominoes",
+    "com.playgames.pixelpuzzle",
+    "com.playvalve.wsjourney"
+  ],
   "mirrorLinks": {},
   "region": "",
   "content": {
@@ -142,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-22",
-  "fetchedAt": "2026-12-22T07:52:06.416Z"
+  "fetchedAt": "2026-12-25T08:09:12.957Z"
 }

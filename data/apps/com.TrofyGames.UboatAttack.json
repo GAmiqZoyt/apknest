@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/6VZ_g21N5Xw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 178325,
+  "ratings": 178336,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.60.1",
+  "version": "2.60.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.TrofyGames.UboatAttack&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "2.60.2",
+      "date": "2026-12-21",
+      "changes": "Torpedoes away!"
+    },
     {
       "version": "2.60.1",
       "date": "2026-12-21",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:35:45.093Z"
+  "fetchedAt": "2026-12-25T08:07:53.622Z"
 }

@@ -27,17 +27,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.34.0",
+  "version": "2.35.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 9, 2023",
-  "updated": "2026-11-24",
-  "recentChanges": "Checking a customer’s available loan amount is now easier. Just tap Increase Limit to instantly check for any borrowing restrictions. If the customer has a self-imposed loan ban or their limit cannot be increased, a notification will appear and the application process will end",
+  "updated": "2026-12-16",
+  "recentChanges": "Applying for an instalment plan has just become easier: the app explains what to do if identity verification fails and how to quickly lift a self-imposed credit ban.",
   "playUrl": "https://play.google.com/store/apps/details?id=uz.solutionslab.paymart_vendor&hl=en&gl=us",
   "privacyPolicy": "https://uzumnasiya.uz/ru/politic-confidence",
   "versionHistory": [
+    {
+      "version": "2.35.0",
+      "date": "2026-12-16",
+      "changes": "Applying for an instalment plan has just become easier: the app explains what to do if identity verification fails and how to quickly lift a self-imposed credit ban."
+    },
     {
       "version": "2.34.0",
       "date": "2026-11-24",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:47:30.683Z"
+  "fetchedAt": "2026-12-25T08:10:03.467Z"
 }

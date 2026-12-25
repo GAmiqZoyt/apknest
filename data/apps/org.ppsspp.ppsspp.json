@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/10_i9cQdQA0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 1795802,
+  "ratings": 1795884,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "v2.0.1",
+  "version": "v2.0.2",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 10, 2012",
   "updated": "2026-12-22",
-  "recentChanges": "Followup to 2.0, which added XMB support and much more.\nPPSSPP 2.0.1:\n- Fixed slowdowns from 2.0 on many phones\n- AYN devices: no more black screen from TV mode\n- Cheats and RetroAchievements from older versions work again\n- PS1 EBOOTs launch from the XMB, and ISOs show up in its game list\n- New field of view and aspect ratio settings\n- Many game fixes and crash fixes",
+  "recentChanges": "Followup to 2.0, which added XMB support and much more.\nPPSSPP 2.0.2:\n- Savestate loading problems fixed\n- Stereo 3D has its own settings page\n- New info button for cheats\n- Fixed double speed in ad hoc multiplayer in several games\n- Many performance and crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp&hl=en&gl=us",
   "privacyPolicy": "http://www.ppsspp.org/privacy.html",
   "versionHistory": [
+    {
+      "version": "v2.0.2",
+      "date": "2026-12-22",
+      "changes": "Followup to 2.0, which added XMB support and much more.\nPPSSPP 2.0.2:\n- Savestate loading problems fixed\n- Stereo 3D has its own settings page\n- New info button for cheats\n- Fixed double speed in ad hoc multiplayer in several games\n- Many performance and crash fixes"
+    },
     {
       "version": "v2.0.1",
       "date": "2026-12-16",
@@ -169,5 +174,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:39:25.731Z"
+  "fetchedAt": "2026-12-25T07:52:42.998Z"
 }

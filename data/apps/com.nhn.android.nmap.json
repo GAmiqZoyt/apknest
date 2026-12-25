@@ -1,0 +1,148 @@
+{
+  "appId": "com.nhn.android.nmap",
+  "slug": "naver-maps-navigation",
+  "title": "NAVER Maps, Navigation",
+  "summary": "Map your journey",
+  "description": "South Korea's GPS navigation Get started right away\n\n* Experience the completely new NAVER Map.\n※ Are you traveling Korea? \nDon't miss the smart tips to use NAVER Map: https://naver.me/GfCSj5Ut\n\n[Key features]\n- Map Home Menu Tab\nYou can now conveniently use the Discover, Booking, Transit, Navigation, and Bookmark tabs on the Home.\n\n- Simplified search\nSearch locations, buses, subway, and more in a comprehensive search bar.\n\n- Discover\nHelps you find new places nationwide and nearby. Enjoy real-time rankings, recommendation feeds, trending spots, bookmarked lists, and coupon offers.\n\n- Booking\nExplore a new Booking tab, a space that brings together businesses and products available for booking on NAVER. From nearby restaurants, hair salons, amusement parks, one-day classes to even train tickets, you can find them all in one place on the booking tab.\n\n- Navigation\nFast and accurate navigation with real-time traffic info and optimized usability for any driving condition.\n\n- Vector map\n360 degrees rotation-enabled vector map with 3D view of key landmarks via tilting.\n\n- Transit\nYou can easily reach your destination by using transit directions for various modes of transportation, real-time departure and arrival times, and notifications for when to get on/off.\n\n- Street view\nSeamless street and aerial views provided for location search and route planning.\n\n- Bookmark\nEasily save your best restaurants and must-visit tourist spots on NAVER Map and share them with others.\n\n- MY\nView all your maps, reviews, and bookings in one place and write reviews with ease.\n\n- Instant search\nView useful info about your query, such as opening/closing times for supermarkets while you search.\n\n- Language\nKorean/English/Japanese/Chinese maps and English navigation provided.\n\n*Requires Android OS 8.0 or later\n*Find out more tips on how to use NAVER Map\n- NAVER Map customer service: http://naver.me/GYywEiT4\n- NAVER Map blog: https://blog.naver.com/naver_map\n\n----\n\n* Required permissions for using NAVER Maps\n- Location: Used to show your location when you use the map, directions, navigation, and more. (Allow all the time must be selected to display location information in the widget.)\n- Microphone: Used for voice search, Clova voice commands, and smart glasses.\n- Physical activity: Used to detect steps for AR directions and walking directions. (Only on devices running OS 10.0 or later)\n- Phone: Used to check call status and make calls when entering and using navigation.\n- Call logs: Accessed to confirm recipients when making calls or sending messages during navigation. (Call logs are no longer used as of NAVER Maps v6.3.)\n- SMS: Used to send messages during navigation. (SMS is no longer used as of NAVER Maps v6.3.)\n- Contacts: Used to make calls with Clova voice commands.\n- Camera: Used for suggesting edits to place information, verifying MY Place receipts, providing AR directions, scanning QR codes, and verifying passports.\n- Files and media (photos and videos): Used to save and read content on your device in order to provide navigation and other services smoothly. (Not used on devices running OS 13.0 or later.)\n- Notifications: Used to send important notices, events, and promotional information. (Only on devices running OS 13.0 or later)\n- Nearby devices: Used to launch the app automatically and to connect smart glasses when Bluetooth is connected. (Only on devices running OS 12.0 or later)\n\n----\n\n*Contact: 1588-3820\n*Address: 95, Jeongjail-ro, Bundang-gu, Seongnam-si, Gyeonggi-do, Republic of Korea",
+  "developer": "NAVER Corp.",
+  "developerWebsite": "http://www.navercorp.com",
+  "genre": "Maps & Navigation",
+  "genreId": "MAPS_AND_NAVIGATION",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/URf_NsdR_zz2jAQFWHQf2ArOPdAa7n0Exolkm0h4ydFvmUMxG4puOam19EahHIge16Ojl0_jNRnoH1LRVad_SQ",
+  "headerImage": "https://play-lh.googleusercontent.com/30WBtgSTlUuG4x6XSoPjFqxiNU1QD9jBOMi5sx1n2rvNGgQzi-9jt-tGNyWdzjbQ6G34cR4PmrGwkeRuO1__eA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/0hHIZjR-cEW8R22IMVJ8HulM9Jsmo9V59qCMi6-0cqYdYhlWrCmpPzDit5W5fmwX-2MBi9Tc9zfHtkc-x_5NbF4",
+    "https://play-lh.googleusercontent.com/y-Rq_7oLg6LN4Rw4-cMotd-VHU2FwTWGG2M17jAYklRzlJA-l7Ar5YSRph7AMIglPAWyhu1u5QaSVCfhfKFXthQ",
+    "https://play-lh.googleusercontent.com/-JEaRAgGIILfN_i9XeC0gAPXzhqHvOsIRX1bK00yjjC6iC0dGStG4DqWeoo5ffLfBxxwFPfIZJCzOTwtDqCKww",
+    "https://play-lh.googleusercontent.com/v5INl_HRwTNU9mb5jZjukcV3FGrIGuLSVwudjiIeYTzxD-wICeQmjfMuZYN2Q0Nx5-2P5SgpjVu-aqxCo9fY6g",
+    "https://play-lh.googleusercontent.com/ctxFdOu3HhdcF-HvZRtzRijUN9G-pSu1psf_natZ_i6J7MnGiRxVpBma4dPx38GUG9kbWEuw5VQ4M_dQByCPqQ",
+    "https://play-lh.googleusercontent.com/Ntpu0y_cSzao864fNKa09EOTPlIXNawhyk8hEM4mq_qjaiCMK8LuLpo7mcfJE-wZCFlBUd56xue7-FYUyECZJg",
+    "https://play-lh.googleusercontent.com/xxeRbZRokebdY_L6nUY2FREsLv2Ph0oDEvts6Fvc2eCvKjQZsDeuzvul9JuvWtGVJMMFZa9Ag3hM0rZjwi6c4w"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 296941,
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "version": "6.14.1.5",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Mar 24, 2010",
+  "updated": "2026-12-24",
+  "recentChanges": "● Bookmark\nImproved managing extra info, such as notes and URLs, for each saved list\n \n● Walking Directions\nAdded a My Location icon (defaults to a Santa icon during the Christmas season)\n\n● Navigation\nAdded comparison info for each route in directions\nImproved Tesla cluster mode in Labs\n\n● Other\nAdded fingerprint authentication for NAVER Pay payments",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.nhn.android.nmap&hl=en&gl=us",
+  "privacyPolicy": "https://policy.naver.com/policy-mobile/privacy.html",
+  "versionHistory": [
+    {
+      "version": "6.14.1.5",
+      "date": "2026-12-24",
+      "changes": "● Bookmark\nImproved managing extra info, such as notes and URLs, for each saved list\n \n● Walking Directions\nAdded a My Location icon (defaults to a Santa icon during the Christmas season)\n\n● Navigation\nAdded comparison info for each route in directions\nImproved Tesla cluster mode in Labs\n\n● Other\nAdded fingerprint authentication for NAVER Pay payments"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/naver-map-navigation/com.nhn.android.nmap",
+    "checkedAt": "2026-12-25T08:03:46.521Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "NAVER Maps, Navigation APK for Android",
+    "metaDescription": "Download the original NAVER Maps, Navigation APK. Find your way with reliable maps, public transit info, and real-time traffic details.",
+    "intro": [
+      "NAVER Maps, Navigation by NAVER Corp. is a comprehensive mapping application designed to help users navigate effortlessly. Whether you are exploring a new city or commuting daily, this tool provides reliable guidance to get you to your destination.",
+      "With over fifty million installs and a high user rating, this application stands out as a trusted travel companion. It offers detailed street views, transit schedules, and convenient booking features all inside a single platform."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Home Menu",
+        "text": "Quickly access discover, booking, transit, navigation, and bookmark tabs directly from the main screen."
+      },
+      {
+        "title": "Turn-by-Turn Navigation",
+        "text": "Get fast and accurate driving routes powered by real-time traffic updates tailored to road conditions."
+      },
+      {
+        "title": "Public Transit Guide",
+        "text": "Find the best routes using various public transportation methods with live arrival and departure timings."
+      },
+      {
+        "title": "Street and Aerial Views",
+        "text": "Explore locations and plan your travel paths using seamless street and aerial imagery."
+      },
+      {
+        "title": "Vector Map with 3D Landmarks",
+        "text": "Rotate maps fully in 360 degrees and view important landmarks in a three-dimensional layout."
+      },
+      {
+        "title": "Saved Lists and Bookmarks",
+        "text": "Save your favorite eateries and tourist spots, and organize them easily with notes and URLs."
+      }
+    ],
+    "benefits": [
+      "Plan your trips with multi-language support including English.",
+      "Keep track of your favorite places and share them with friends.",
+      "Receive alerts for when to board or exit public transport.",
+      "Discover trending spots and local coupons nearby."
+    ],
+    "useCases": [
+      {
+        "title": "Daily Commuting",
+        "text": "Check real-time bus and subway schedules to reach your workplace or school on time."
+      },
+      {
+        "title": "Driving and Navigation",
+        "text": "Use the GPS navigation system to receive optimized routes and avoid heavy traffic jams."
+      },
+      {
+        "title": "Exploring New Places",
+        "text": "Discover nearby restaurants, hair salons, and attractions using recommendation feeds."
+      }
+    ],
+    "pros": [
+      "Includes real-time traffic data and route comparisons.",
+      "Offers multiple language options like English, Japanese, and Chinese.",
+      "Combines maps, transit, and local bookings in one app.",
+      "Features 3D landmark views and rotation-enabled vector maps."
+    ],
+    "cons": [
+      "Contains advertisements during use.",
+      "Requires Android 8.0 or newer to run properly.",
+      "Certain advanced features need specific device permissions enabled."
+    ],
+    "whatsNew": "The latest update brings improved bookmark management with extra notes and URLs, route comparison details in directions, and a special Santa icon for the location marker during Christmas.",
+    "faqs": [
+      {
+        "q": "Is NAVER Maps, Navigation free to download?",
+        "a": "Yes, downloading and using this application is free, and it contains no in-app purchases."
+      },
+      {
+        "q": "Is this APK file safe to install?",
+        "a": "Yes, downloading the original, unmodified APK from ApkNest ensures you get a safe and secure version of the app."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or later to install and run this application."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "Yes, the application does contain ads."
+      },
+      {
+        "q": "What languages does the app support?",
+        "a": "The app provides maps in Korean, English, Japanese, and Chinese, along with English navigation support."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.14.1.5",
+    "writtenAt": "2026-12-25T08:13:21.693Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:03:45.559Z"
+}

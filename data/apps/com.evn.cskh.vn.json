@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1.261217",
+  "version": "1.1.261222",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-17",
-  "recentChanges": "• Khảo sát mức độ hài lòng ngay trên ứng dụng\n• Đăng nhập Web CSKH bằng mã QR; quản lý thiết bị đăng nhập\n• Liên kết nhiều mã khách hàng cùng lúc\n• Thông báo phân loại theo mã khách hàng\n• Thêm email người yêu cầu khi đăng ký cấp điện mới\n• Sửa lỗi kết nối trên Android 13 trở xuống, lỗi tải ảnh HEIC và lỗi lưu mật khẩu khi đăng ký\n• Cải thiện hiệu năng và bảo mật",
+  "updated": "2026-12-21",
+  "recentChanges": "Fix lỗi đăng nhập VNEID",
   "playUrl": "https://play.google.com/store/apps/details?id=com.evn.cskh.vn&hl=en&gl=us",
   "privacyPolicy": "https://www.evn.com.vn/vi-vn/app-cskh-chinh-sach-bao-ve-du-lieu-ca-nhan-kh",
   "versionHistory": [
+    {
+      "version": "1.1.261222",
+      "date": "2026-12-21",
+      "changes": "Fix lỗi đăng nhập VNEID"
+    },
     {
       "version": "1.1.261217",
       "date": "2026-12-17",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:28:43.061Z"
+  "fetchedAt": "2026-12-25T07:59:53.308Z"
 }

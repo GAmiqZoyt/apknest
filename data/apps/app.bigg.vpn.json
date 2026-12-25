@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 1076,
+  "ratings": 1158,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.1.6.2",
+  "version": "1.1.6.7",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 2, 2026",
-  "updated": "2026-12-16",
+  "updated": "2026-12-24",
   "recentChanges": "Bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=app.bigg.vpn&hl=en&gl=us",
   "privacyPolicy": "https://bigg-soft.com/bigg-vpn/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.1.6.7",
+      "date": "2026-12-24",
+      "changes": "Bug fixes and improvements."
+    },
     {
       "version": "1.1.6.2",
       "date": "2026-12-16",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:26:47.927Z"
+  "fetchedAt": "2026-12-25T07:57:21.893Z"
 }

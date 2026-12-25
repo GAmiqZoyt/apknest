@@ -1,0 +1,150 @@
+{
+  "appId": "eu.faircode.email",
+  "slug": "fairemail-privacy-aware-email",
+  "title": "FairEmail, privacy aware email",
+  "summary": "Fully featured, privacy oriented email app",
+  "description": "FairEmail is easy to set up and works with virtually all email providers, including Gmail, Outlook and Yahoo!\n\nFairEmail might be for you if you value your privacy.\n\nFairEmail is simple to use, but if you are looking for a very simple email app, FairEmail might not be the right choice.\n\nFairEmail is an email client only, so you need to bring your own email address. FairEmail is not a calendar/contact/task/note manager and cannot make you coffee.\n\nFairEmail does not support non-standard protocols, like Microsoft Exchange Web Services and Microsoft ActiveSync.\n\nAlmost all features are free to use, but to maintain and support the app in the long term, not every feature can be for free. See below for a list of pro features.\n\nA lot of effort has gone into this mail app, which was developed to help you protect your privacy. If you have a question or problem, there is always support at marcel@faircode.eu.\n\nMain features\n\n* Fully featured\n* 100% open source\n* Privacy oriented\n* Unlimited accounts\n* Unlimited email addresses\n* Unified inbox (optionally accounts or folders)\n* Conversation threading\n* Two way synchronization\n* Push notifications\n* Offline storage and operations\n* Common text style options (size, color, lists, etc.)\n* Battery friendly\n* Low data usage\n* Small (<30 MB)\n* Material design (including dark/black theme)\n* Maintained and supported\n\nThis app is deliberately minimalistic by design, so you can concentrate on reading and writing messages.\n\nThis app starts a foreground service with a low-priority status bar notification to make sure you'll never miss new emails.\n\nPrivacy features\n\n* Encryption/decryption supported (OpenPGP, S/MIME)\n* Reformat messages to prevent phishing\n* Confirm showing images to prevent tracking\n* Confirm opening links to prevent tracking and phishing\n* Attempt to recognize and disable tracking images\n* Warning if messages could not be authenticated\n\nSimple\n\n* Quick setup\n* Easy navigation\n* No bells and whistles\n* No distracting \"eye candy\"\n\nSecure\n\n* No data storage on third-party servers\n* Using open standards (IMAP, POP3, SMTP, OpenPGP, S/MIME, etc.)\n* Safe message view (styling, scripting and unsafe HTML removed)\n* Confirm opening links, images and attachments\n* No special permissions required\n* No advertisements\n* No analytics and no tracking (error reporting via Bugsnag is opt-in)\n* Optional Android backup\n* No Firebase Cloud Messaging\n* FairEmail is an original work, not a fork or a clone\n\nEfficient\n\n* Fast and lightweight\n* IMAP IDLE (push messages) supported\n* Built with latest development tools and libraries\n\nPro features\n\nAll pro features are convenience or advanced features.\n\n* Account/identity/folder colors/avatars\n* Colored stars\n* Notification settings (sounds) per account/folder/sender (requires Android 8 Oreo)\n* Configurable notification actions\n* Snooze messages\n* Send messages after selected time\n* Synchronization scheduling\n* Reply templates\n* Accept/decline calendar invitations\n* Add message to calendar\n* Automatically generate vCard attachments\n* Filter rules\n* Automatic message classification\n* Search indexing\n* S/MIME sign/encrypt\n* Biometric/PIN authentication\n* Message list widget\n* Export settings\n\nSupport\n\nIf you have a question or problem, please check here first:\nhttps://github.com/M66B/FairEmail/blob/master/FAQ.md\n\nIf you cannot find what you are looking for, please contact me at marcel+fairemail@faircode.eu, and I will try to help you.",
+  "developer": "Marcel Bokhorst, FairCode BV",
+  "developerWebsite": "https://email.faircode.eu/",
+  "genre": "Communication",
+  "genreId": "COMMUNICATION",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/9Zr7aOOpPzznJom3NU7e5ZzIdav7QPosZtHyGYwle1QmUR4qEzEhLuuFwRXuRy11DPTO8hA8F8d9oV5NDd0Ehg",
+  "headerImage": "https://play-lh.googleusercontent.com/tOx0zWPS1C4jgx1pUQ_IANWs3PJCN0EPnI0u1aHCEAIBTdq3tzx9uURur2iVVJXBYW8oGRp4e8_1bq1gCAPPaA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/tOtZ_4ICdewXo4UifHDl72C6d8K6k9MVo0elAhZKAXpBtQt1bApYO0lwCl92C-FsA-FkGABDbfPGRLeXCpuz",
+    "https://play-lh.googleusercontent.com/9tSq5Fi26mRnLKLuxfXGJ5mdJs8-xiM0XfQXjX1rjes3_RI91i_MnQsyMjiiNP8mUPSUu9ndMgl1uPl4Uvz-_g",
+    "https://play-lh.googleusercontent.com/s7FF5TM3fC7I2duSsvXt8LoBYgPRq_X7vPlrkVtLyKOAKy10ykS5nCbErHi6TsaBEC0omR82Qw6Vtgy477JkUw",
+    "https://play-lh.googleusercontent.com/7Yab00NhXeuKSVly1vvHy8vQi9PtmDkIPm9RZGUKkleFX7XcJnmyVBY5mPO6-tzXZZqvTiKuTYkKT74T9BYLmw",
+    "https://play-lh.googleusercontent.com/RxVhAcHcJbcLQ-fie8haN7X2_WIj6FCtNSUJfBmlKiW5C2fn-N-qeWtr2TFXD35Lt27-5qOXCIuphNlrydOZmw",
+    "https://play-lh.googleusercontent.com/wBc3Nb-XXK7FM1AH43SSBJUkMlwtiYtRfmL3OhB8Um9qC_iasyAyFnrDoPIprD2NaGvhOAJiiWduMAVLyLSG2g",
+    "https://play-lh.googleusercontent.com/EKyiCO_pSr3O5PriZOu3j0jvGztfwgVVN-JgPGGeZs7PXQvxRtlP85hJ-TlkRfSnOr-jz9zjZicNp_QyQ3D91jc",
+    "https://play-lh.googleusercontent.com/7OAgPQ2boF-wrYAEV9dPIMeO-HN5y0ttGAaJ2auufEfDYdEjUWrFINHTn2ATKeQjRfsjObD5abx-KZAsbX0K2g0"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 31489,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "1.2343",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jun 21, 2019",
+  "updated": "2026-12-01",
+  "recentChanges": "This version was released to resolve all reported issues:\n\n* Fixed a regression\n* Small improvements and minor bug fixes\n\nIf needed, there is always personal support available via marcel@faircode.eu",
+  "playUrl": "https://play.google.com/store/apps/details?id=eu.faircode.email&hl=en&gl=us",
+  "privacyPolicy": "https://email.faircode.eu/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.2343",
+      "date": "2026-12-01",
+      "changes": "This version was released to resolve all reported issues:\n\n* Fixed a regression\n* Small improvements and minor bug fixes\n\nIf needed, there is always personal support available via marcel@faircode.eu"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fairemail-privacy-aware-email/eu.faircode.email",
+    "checkedAt": "2026-12-25T08:03:17.782Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "FairEmail APK - Download Original Privacy App",
+    "metaDescription": "Download the original FairEmail APK for Android. A secure, privacy-focused email client for all your accounts with no ads. Get the latest version safely.",
+    "intro": [
+      "FairEmail is a fully featured, privacy-oriented email application designed for users who want to manage their personal or professional messages securely. Developed by Marcel Bokhorst and FairCode BV, this communication tool works smoothly with popular email providers like Gmail, Outlook, and Yahoo, as long as you bring your own email address to get started.",
+      "Built with a minimalistic design, the app helps you focus entirely on reading and writing messages without unnecessary distractions. It stands out by keeping your data secure without storing it on third-party servers, making it a great choice for phones without the Play Store that need a reliable, lightweight email client."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Inbox",
+        "text": "Combine all your accounts, folders, and messages into a single convenient inbox for easy reading."
+      },
+      {
+        "title": "Privacy Protection",
+        "text": "Prevent tracking and phishing by confirming when to show images or open links, alongside encryption support."
+      },
+      {
+        "title": "Offline Access",
+        "text": "Enjoy offline storage and operations so you can read and manage your messages without an active internet connection."
+      },
+      {
+        "title": "Battery and Data Friendly",
+        "text": "The app is designed to be lightweight, using low data and preserving your battery life throughout the day."
+      },
+      {
+        "title": "Push Notifications",
+        "text": "Never miss an important message thanks to push notification support and a low-priority status bar service."
+      },
+      {
+        "title": "Open Source",
+        "text": "FairEmail is entirely open source, ensuring transparency and reliability for all users."
+      }
+    ],
+    "benefits": [
+      "Manage unlimited email accounts and addresses in one place.",
+      "Protect your personal information with no ads and no third-party data storage.",
+      "Navigate easily through a clean interface with dark and black theme options.",
+      "Save storage space with a small installation size under 30 megabytes.",
+      "Organize your thoughts using common text style options like colors and lists."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Multiple Inboxes",
+        "text": "Handle work and personal email addresses simultaneously by viewing them in a single unified inbox or keeping them sorted by individual accounts and folders."
+      },
+      {
+        "title": "Secure Mobile Messaging",
+        "text": "Check your messages on the go while keeping your communication private through advanced security features and OpenPGP or S/MIME encryption support."
+      },
+      {
+        "title": "Offline Email Management",
+        "text": "Read, draft, and organize your correspondence while traveling or in areas with poor network coverage using offline storage capabilities."
+      }
+    ],
+    "pros": [
+      "Completely free to use for almost all features",
+      "Contains no advertisements and no tracking",
+      "Lightweight installation under 30 MB",
+      "Supports encryption and security options"
+    ],
+    "cons": [
+      "Does not include a calendar, contact, task, or note manager",
+      "Does not support non-standard protocols like Microsoft Exchange Web Services",
+      "May not be suitable for users looking for an extremely simple, basic app"
+    ],
+    "whatsNew": "The latest version resolves all reported issues by fixing a regression along with introducing small improvements and minor bug fixes.",
+    "faqs": [
+      {
+        "q": "Is FairEmail free to use?",
+        "a": "Yes, almost all features are free to use, though there are optional pro features available that support long-term maintenance."
+      },
+      {
+        "q": "Is FairEmail safe and private?",
+        "a": "Yes, the app features no data storage on third-party servers, no advertisements, no tracking, and includes options for encryption."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "FairEmail requires Android 6.0 or higher to run properly."
+      },
+      {
+        "q": "Does FairEmail include a calendar or contacts manager?",
+        "a": "No, it is an email client only and does not manage calendars, contacts, tasks, or notes."
+      },
+      {
+        "q": "Can I use FairEmail with Gmail or Outlook?",
+        "a": "Yes, it works with virtually all standard email providers, including Gmail, Outlook, and Yahoo, as long as you provide your own email address."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.2343",
+    "writtenAt": "2026-12-25T08:18:49.752Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:03:17.444Z"
+}

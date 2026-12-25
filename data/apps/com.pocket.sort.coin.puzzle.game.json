@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/7xa_KmZCfA4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 263192,
+  "ratings": 264051,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.18.1",
+  "version": "1.19.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 5, 2025",
-  "updated": "2026-12-12",
+  "updated": "2026-12-24",
   "recentChanges": "- Improved performance\n- Enjoy the game",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game&hl=en&gl=us",
   "privacyPolicy": "https://say.games/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.19.0",
+      "date": "2026-12-24",
+      "changes": "- Improved performance\n- Enjoy the game"
+    },
     {
       "version": "1.18.1",
       "date": "2026-12-02",
@@ -46,16 +51,16 @@
     }
   ],
   "similarIds": [
-    "com.tank.busters",
-    "com.pocket.sort.coin.puzzle.game",
-    "com.heli.monsters",
-    "com.playstrom.keycap",
     "com.rescue.agent",
+    "com.pocket.sort.coin.puzzle.game",
+    "com.tank.busters",
+    "com.heli.monsters",
+    "com.say.games",
     "com.surprise.toy.d3",
-    "com.h8games.littlefarmstory",
-    "com.game.pachinkorpg",
+    "com.playstrom.keycap",
     "com.awesome.puzzlehexasort",
-    "com.playstrom.boarding.idle"
+    "com.alexb.skyscraper",
+    "games.vaveda.militaryoverturn"
   ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/pocket-sort-coin-merge-puzzle/com.pocket.sort.coin.puzzle.game",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:32:03.288Z"
+  "fetchedAt": "2026-12-25T07:45:00.495Z"
 }

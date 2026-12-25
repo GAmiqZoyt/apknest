@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 27, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "- New 8K Quissamã map, the most famous rooftop in the world!\n- Kite tails are now 100% realistic!\n- Optimized game performance for even smoother gameplay!",
+  "updated": "2026-12-24",
+  "recentChanges": "- New Uttarayan night map!\n- More online servers for a better multiplayer experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=br.pipacombate4.maiworm&hl=en&gl=us",
   "privacyPolicy": "http://pipacombate.com/PrivacyPolicy_PipaCombate4.html",
   "versionHistory": [
+    {
+      "version": "1.0.9",
+      "date": "2026-12-24",
+      "changes": "- New Uttarayan night map!\n- More online servers for a better multiplayer experience."
+    },
     {
       "version": "1.0.8",
       "date": "2026-12-18",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:35:26.069Z"
+  "fetchedAt": "2026-12-25T07:49:01.949Z"
 }

@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 1105531,
+  "ratings": 1107206,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.5.36",
+  "version": "6.5.37",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.mbmobile&hl=en&gl=us",
   "privacyPolicy": "https://www.mbageas.life/page/chinh-sach-bao-mat",
   "versionHistory": [
+    {
+      "version": "6.5.37",
+      "date": "2026-12-18",
+      "changes": "- 100% online registration with customized bank account number\n- 100% online opening virtual credit card\n- 100% free life-time both transfer fee &amp; virtual credit card fee"
+    },
     {
       "version": "6.5.36",
       "date": "2026-12-14",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:28:44.429Z"
+  "fetchedAt": "2026-12-25T07:59:57.175Z"
 }

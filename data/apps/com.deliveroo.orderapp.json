@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1477447,
+  "ratings": 1479850,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.303.0",
+  "version": "3.303.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 27, 2016",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.deliveroo.orderapp&hl=en&gl=us",
   "privacyPolicy": "https://deliveroo.co.uk/privacy",
   "versionHistory": [
+    {
+      "version": "3.303.1",
+      "date": "2026-12-21",
+      "changes": ""
+    },
     {
       "version": "3.303.0",
       "date": "2026-12-14",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/deliveroo-food-delivery-uk/com.deliveroo.orderapp",
+    "checkedAt": "2026-12-25T08:05:12.470Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Deliveroo: Food & Shopping APK for Android",
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:24.313Z"
+  "fetchedAt": "2026-12-25T08:05:11.823Z"
 }

@@ -1,8 +1,8 @@
 {
   "appId": "com.mess.engerx",
   "slug": "xpal-ultra-secure-messenger",
-  "title": "xPal Ultra Secure Messenger",
-  "summary": "Protect your identity with encrypted messaging and privacy controls.",
+  "title": "xPal Encrypted Messenger",
+  "summary": "Private &amp; Secure Communication",
   "description": "xPal Encrypted Messenger\n\nYour Digital Life, Shielded.\n\nYour identity is personal. Your conversations are private. Your information belongs to you.\n\nxPal is a privacy-first digital platform designed to protect your identity, shield your communications, and secure your information — giving you the freedom to connect, communicate, and share with confidence and control.\n\nFrom everyday conversations to your most sensitive exchanges, xPal combines advanced encryption, identity protection, and powerful privacy tools in one secure communication platform.\n\nPROTECT YOUR IDENTITY\n\nYour privacy begins the moment you join.\n\nChoose a screen name and PIN. xPal automatically generates a unique nine-digit xID® so you can connect without sharing personal contact details.\n\n• No phone number required\n• No email address required\n• No real name required\n• No contact list upload required\n• Connect through your xID®, QR code, or invitation link\n\nShare your xID®. Keep your identity private.\n\nSHIELD YOUR COMMUNICATIONS\n\n• End-to-end encrypted messaging\n• Encrypted audio and video calls with Silver and Gold\n• AES-256 encryption\n• Encryption at rest\n• Encrypted file and media sharing\n• Messages removed from xPal servers after delivery\n\nINDEPENDENT SECURITY TESTING\n\n• NIST validated xPal's AES implementation on Android through its Cryptographic Algorithm Validation Program (A7969).\n• DEKRA independently assessed the security of xPal.\n\nTAKE CONTROL OF YOUR DIGITAL FOOTPRINT\n\nYour privacy should extend beyond the moment you send a message.\n\n• Flicker™ Mode — Make messages disappear automatically.\n• Offline Lock — Restrict access to conversations when offline.\n\nAdditional privacy controls with Gold membership\n\n• Terminate™ — Remove chat history on both sides when supported devices connect.\n• Self-Destruct — Schedule deletion of your xPal data.\n• Decoy PIN — Open an alternative profile to protect private conversations.\n• Remote Wipeout — Erase xPal data remotely when a lost or stolen device connects.\n• Total Wipeout — Erase your xPal data from everywhere.\n\nPROTECT WHAT YOU SHARE\n\nPhotos and videos can reveal more than you intend.\n\nPhoto & Video Distiller™ automatically removes embedded metadata, such as location and device details, before sharing.\n\nPRIVATE GROUPS\n\nBring people together in encrypted, invitation-only groups that help protect member privacy.\n\nGold members can create groups of up to 500 members.\n\nSECURE STORAGE WITH XAVE DRIVE\n\nSave documents directly from xPal conversations to XAVE Drive, a separate storage app with post-quantum encryption.\n\nSTAY CONNECTED ACROSS DEVICES\n\nSecurely link your supported devices and continue your conversations on xPal Desktop.\n\nPRIVACY FOR EVERYONE\n\nEvery plan includes unlimited secure texting with the same end-to-end encryption.\n\nFree Membership\n\n• Unlimited secure text messaging\n• Identity protection with xID®\n• No audio or video calls\n\nSilver Membership\n\n• Unlimited encrypted audio calls\n• 30 minutes of encrypted video calls daily\n• One-time purchase for lifetime Silver access on your xID®\n\nGold Membership\n\n• Unlimited encrypted audio and video calls\n• Advanced privacy controls\n• HD photo and video sharing\n• Groups of up to 500 members\n• Invite unlimited friends and family. Everyone who joins through your invitation receives Silver for life at no cost.\n\nChoose a monthly or annual Gold subscription, or make a one-time purchase for Lifetime Gold.\n\nOUR COMMITMENT TO PRIVACY\n\nWe believe privacy is a fundamental human right. Everyone deserves the freedom to communicate, share, and connect while maintaining control over their personal information.\n\nProtecting Your Identity.\nShielding Your Communications.\nSecuring Your Information.\n\nxPal — Your Digital Life, Shielded.\n\nPrivacy Policy\nhttps://xpal.com/privacy-policy\n\nTerms of Use\nhttps://xpal.com/terms",
   "developer": "XPAL.com Corporation",
   "developerWebsite": "https://xpal.com/",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 1420,
+  "ratings": 1423,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "6.3.3",
+  "version": "6.3.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 26, 2020",
-  "updated": "2026-12-19",
+  "updated": "2026-12-24",
   "recentChanges": "• Disappearing messages in group chats\n• View Once photos and videos\n• Screenshot protection\n• Chat backup and restore for Gold members\nIntroducing Free, Silver and Gold plans with the same messaging encryption. Existing Free members receive Lifetime Silver at no cost. Current Gold subscribers keep their pricing. Gold members can invite unlimited friends and family to receive Lifetime Silver for free. Updated pricing applies only to new Gold subscribers.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mess.engerx&hl=en&gl=us",
   "privacyPolicy": "https://xpal.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "6.3.4",
+      "date": "2026-12-24",
+      "changes": "• Disappearing messages in group chats\n• View Once photos and videos\n• Screenshot protection\n• Chat backup and restore for Gold members\nIntroducing Free, Silver and Gold plans with the same messaging encryption. Existing Free members receive Lifetime Silver at no cost. Current Gold subscribers keep their pricing. Gold members can invite unlimited friends and family to receive Lifetime Silver for free. Updated pricing applies only to new Gold subscribers."
+    },
     {
       "version": "6.3.3",
       "date": "2026-12-19",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:34:41.859Z"
+  "fetchedAt": "2026-12-25T07:48:32.589Z"
 }

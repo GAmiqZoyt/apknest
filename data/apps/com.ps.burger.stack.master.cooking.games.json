@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/-bfYHisxauM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 150480,
+  "ratings": 151141,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "0.11.0",
@@ -50,7 +50,14 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.ps.burger.stack.master.cooking.games",
+    "com.ps.running.mini.games.challenge",
+    "com.ps.soda.food.runner",
+    "com.apes.evolution.mokey.game",
+    "com.ps.ant.runner.colony.master",
+    "com.ps.sword.master.slice.asmr.runner"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/burger-master-cooking-games/com.ps.burger.stack.master.cooking.games",
     "checkedAt": "2026-12-09T12:55:26.472Z"
@@ -146,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:32:58.378Z"
+  "fetchedAt": "2026-12-25T07:47:02.999Z"
 }

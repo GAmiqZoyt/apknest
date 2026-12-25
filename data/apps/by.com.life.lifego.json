@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/fJscuaybD44027HTcnfzkZ994NdjzTnJnjLhZQh5c5X2_HomJQM1vjYB0Nifo0aQVzicePVIaK2tnUnQz13Lkg",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYsg0xSLJVXT83v2drOOMJZFfj3Us1wZuuXg5E-1ez41O46t_QD6Rg3avTHzh_YNsUfYgLnrqH7V0j3yBHcbsVkk8KwAT8",
   "headerImage": "https://play-lh.googleusercontent.com/RkgjX-0w90kF_rQ4hZg6yRm_-yuP4B-rcPInhQa8_1sqDsDy11ooRekj8JXoAn6B_VtnQj_TgGHKYsU7mQWniw",
   "screenshots": [
     "https://play-lh.googleusercontent.com/EWSqxEHlbQGrCuMLTdTjqM00yGlV1UujJcJWSw73r1paSdLA3tCZtboWkEAObEKDR71tsOPFPBEBstcH6v90EA",
@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 164051,
+  "ratings": 164875,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.0.56",
+  "version": "2.0.59",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 21, 2020",
-  "updated": "2026-12-01",
-  "recentChanges": "Autopayment works differently now. If your balance is too low to renew your tariff, the missing amount will automatically be charged to your bank card. Update the app, enable autopayment and stay connected!\n\nThe Life team",
+  "updated": "2026-12-22",
+  "recentChanges": "We always listen carefully to your suggestions. In this update, we’ve fixed some bugs and improved the app’s stability. Thank you for your ideas and support!\n\nThe Life team",
   "playUrl": "https://play.google.com/store/apps/details?id=by.com.life.lifego&hl=en&gl=us",
   "privacyPolicy": "https://life.by/company/privacy-policies",
   "versionHistory": [
+    {
+      "version": "2.0.59",
+      "date": "2026-12-22",
+      "changes": "We always listen carefully to your suggestions. In this update, we’ve fixed some bugs and improved the app’s stability. Thank you for your ideas and support!\n\nThe Life team"
+    },
     {
       "version": "2.0.56",
       "date": "2026-12-01",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-16T12:47:18.954Z"
+  "fetchedAt": "2026-12-25T08:09:47.615Z"
 }

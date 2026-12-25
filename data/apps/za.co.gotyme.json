@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 112722,
+  "ratings": 115965,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.21.0",
+  "version": "1.22.0",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=za.co.gotyme&hl=en&gl=us",
   "privacyPolicy": "https://gotyme.co.za/personal/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.22.0",
+      "date": "2026-12-17",
+      "changes": "What’s new:\nWe’ve improved the experience of depositing and withdrawing cash using a code at Pick n Pay and Boxer stores!\nYou can now find the closest stores to you, easily share codes via WhatsApp so others can deposit cash into your account, cancel codes you no longer want to use, and see an overview of your active and recently used codes at a glance.\n\nYour feedback shapes what we build next, so share your thoughts in the app."
+    },
     {
       "version": "1.21.0",
       "date": "2026-12-03",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-20T06:34:40.807Z"
+  "fetchedAt": "2026-12-25T08:01:54.240Z"
 }

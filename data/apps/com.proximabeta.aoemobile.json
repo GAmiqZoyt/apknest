@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/tmypfkmK0fY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 474137,
+  "ratings": 474317,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.15.103.0",
@@ -45,7 +45,18 @@
       "changes": "[Updates]\n1. New Mode: Chaos Rift.\n2. New Feature: Beginner Auto-Relocation.\n3. New Customization Type: Governor Card.\n4. New Customization Type: Relocator Effect.\n\n[Optimization]\n1. Optimized some system features and modes.\n\n[Bugfix]\n1. Fixed some existing bugs."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.proxima.dfm",
+    "com.tencent.igfit",
+    "com.tencent.ig",
+    "com.levelinfinite.sgameGlobal",
+    "com.proximabeta.mf.uamo",
+    "com.proximabeta.aoemobile",
+    "com.tencent.mhadv",
+    "com.proximabeta.nikke",
+    "com.fizzglee.rider",
+    "com.sgra.dragon"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/age-of-empires-mobile/com.proximabeta.aoemobile",
     "checkedAt": "2026-12-23T07:30:54.423Z"
@@ -141,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:30:53.926Z"
+  "fetchedAt": "2026-12-25T08:09:28.236Z"
 }

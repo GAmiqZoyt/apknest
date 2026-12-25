@@ -21,21 +21,26 @@
     "https://play-lh.googleusercontent.com/ZIWPnu4RlstpTF3jsv5WLo43bHko1Uqyc3nmlOZcfIge4ikV7RngcIjqZatXijg5zcWEmBtYDo4r-RUP7X32ieA"
   ],
   "video": "https://www.youtube.com/embed/i75H4xvooZI?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 3.9,
-  "ratings": 48345,
+  "score": 4,
+  "ratings": 48598,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.0.52",
+  "version": "0.0.53",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 8, 2026",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "recentChanges": "Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.xiaomo.lastextract&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "0.0.53",
+      "date": "2026-12-24",
+      "changes": "Bug fixes"
+    },
     {
       "version": "0.0.52",
       "date": "2026-12-22",
@@ -58,7 +63,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/last-extract/com.xiaomo.lastextract",
+    "checkedAt": "2026-12-25T08:07:21.287Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Last Extract APK for Android Free Download",
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:35:14.196Z"
+  "fetchedAt": "2026-12-25T08:07:20.781Z"
 }

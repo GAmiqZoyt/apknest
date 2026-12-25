@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/PF6ZtH5mmorh0fUyJcblpo7rAF3XixDyCZD8rxFrMIeqLDQavF-iPFnRLBoGLINeDahQwJOFYoWV3qOXRlgKvA"
   ],
   "video": "https://www.youtube.com/embed/IB14nQNujH4?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.5,
-  "ratings": 3854,
+  "score": 4.4,
+  "ratings": 3914,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.28.2",
+  "version": "4.28.3",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 23, 2023",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "recentChanges": "- Bug fixes\n\nFull changelog: https://github.com/holepunchto/keet-mobile-releases/blob/main/CHANGELOG.md",
   "playUrl": "https://play.google.com/store/apps/details?id=io.keet.app&hl=en&gl=us",
   "privacyPolicy": "https://keet.io/privacy/",
   "versionHistory": [
+    {
+      "version": "4.28.3",
+      "date": "2026-12-22",
+      "changes": "- Bug fixes\n\nFull changelog: https://github.com/holepunchto/keet-mobile-releases/blob/main/CHANGELOG.md"
+    },
     {
       "version": "4.28.2",
       "date": "2026-12-17",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-22T07:53:38.100Z"
+  "fetchedAt": "2026-12-25T07:58:32.248Z"
 }

@@ -1,0 +1,150 @@
+{
+  "appId": "de.commerzbanking.mobil",
+  "slug": "commerzbank-banking",
+  "title": "Commerzbank Banking",
+  "summary": "Banking is quick and easy with the Commerzbank Banking app",
+  "description": "All the advantages of modern mobile banking with the security of a major German bank. Banking is quick and easy with the Commerzbank Banking app, whenever you want and wherever you are. Your bank is always with you.\n\n\nFUNCTIONS\n\n• Financial overview: all account balances and transactions at a glance \n• Quick login: Simple via biometric procedures\n• Card management: easily change your PIN or block your card in an emergency \n• Faster transfer: speedy and safe with photoTAN and Instant Payment as well as photo transfers with QR Codes, remittance slips and invoice scan\n• Standing orders: view, change, create or delete \n• Account alarm: push notifications about account movements, in real time, to your mobile\n• Finder: find nearby ATMs and Commerzbank branches \n• Many more practical functions\n\n\nSECURITY\n\n• Biometric login: Login secure and in seconds with your fingerprint\n• Security guarantee: financial losses not caused by negligence will be fully reimbursed\n• photoTAN: innovative security method for secure transfers\n• Google Pay: encrypted transactions without sharing card details or PINs\n\n\nFEEDBACK\n\nDo you have a great idea for our banking app? Do you have a question? Simply use the feedback function in the app or send an e-mail to: direktbanking@commerzbank.com.\n\n\nPREREQUISITES\n\n• Camera: for photo transfers to read invoices, remittance slips or QR codes\n• Microphone: to use call from-within-the-app function\n• Location approval: to search for ATMs and branches\n• Memory: to store your personalized account display in the app\n• Telephone: to directly dial customer service and avoid losing an existing session on incoming calls\n• Network: the app requires an internet connection to the bank. To check the connection, we need the right to view the network status.\n• Referrer: The app checks with the store where the installation was initiated. \n• Hard-/software checks of your device: At runtime, we check known, security-relevant attack vectors (e.g. rooted/jailbreak, malicious apps, etc.)\n\n\nNOTE\n\nWith Android, rights are always assigned in groups. So, we need to request permissions for all topics, even if we only need one permission from the group. We use these rights only for the purposes mentioned here, within the app, and do not access your personal\ndata. A detailed explanation can be found further down in the Play Store, at the link \"Privacy Policy\".\n\n\nIMPORTANT\n\nThe Commerzbank Banking app is not compatible with the \"Xposed Framework\" and similar frameworks. To use the App, you must completely uninstall this software. If the app is opened with the framework installed, it will close immediately without an error message.",
+  "developer": "Commerzbank AG",
+  "developerWebsite": "http://www.commerzbank.de/mobile",
+  "genre": "Finance",
+  "genreId": "FINANCE",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/hj9D9-yllCuRHiYA4yZ0bG_f_1MWQwjI4Tjo8G2UeRu79glGO0BVgBXT_o1wf2aNyiaWAt0CAyXU3jYluDv-6Q",
+  "headerImage": "https://play-lh.googleusercontent.com/uxwcff1FfMJuu04AwO805uj9Zs9cSfZbB-3F_eSkOZuRI4tIeGrvJXL9G1Bil3vRkM1cU1luwZHLXZo4TlyG5w",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/eAH_a1-v2JVMJGPNftWv1MLuDTP9RvT4qrIoRXlpp2I4zJ4jVQ1bEbh97mJ9K6412kwkUXBcWOju-CO4cMiOZw",
+    "https://play-lh.googleusercontent.com/FwUcA_f7SVbXzReZhJzr-l9JZc19Y4vX3V0Rff3j0dJqcxINL6JkVu9_ujc44GgPYbNVlfiCUQxKXAJ1Gj9XBQ",
+    "https://play-lh.googleusercontent.com/0jiWqiBXBfmjvozcbceXaZICdJEnBH9mr4_Hs7GbvpQiucSCN1OkZUMWySBelwMp06B2BiWjZv0bEXCGJ1SW4i4",
+    "https://play-lh.googleusercontent.com/h3QnkCMNGH5SiwxxoTXVImASuqoB6JLvPGZTc0jdxk6SnDrpag6nCGv2H7HAi7suNfPbK32nykIZ1M1P1VmuvI0",
+    "https://play-lh.googleusercontent.com/UV8s-7TEe1z1Vpt1wVogJu6E770SKXgzM-tIuED7aUx_v1NymV72Tt1XZniACJVoyBsuSjmIeCu7owpZNwWF",
+    "https://play-lh.googleusercontent.com/RhQ58sZ61rwlWeryN8W9lPSN-OGVkd_QMHs_66RLUGXg-3_ZDwwsRua4abIJO2B6pPUNJABROmP7K5kEx3nK",
+    "https://play-lh.googleusercontent.com/VtvyYJ5tPFGd_F_EWcxBgObDjwlEA3rV8zKhh62jqKrxhC1zgej14mYbTSxmLpQ4d-WqA9YIOvsRtEvK-Z5nbmc",
+    "https://play-lh.googleusercontent.com/vDEpgrRlQuRXKjta9g0SG92jiAmkBi33FVxXdYh0AHRQX5ODfpnTMa9f3CWP7iNXEj_0OTKQaGFKggC5HLm-Pl4"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 271360,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "26.11.100 (261022026)",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Feb 21, 2011",
+  "updated": "2026-12-09",
+  "recentChanges": "With this new update, you’ll receive a new version of our help with AI assistant Ava. Simply ask your question in the text chat or through voice input. Many issues can be resolved straight away: For example, you can have your cards blocked or unblocked directly, make a transfer or get information about your accounts and products. If needed, you can also contact us personally through the Help section.",
+  "playUrl": "https://play.google.com/store/apps/details?id=de.commerzbanking.mobil&hl=en&gl=us",
+  "privacyPolicy": "https://www.commerzbank.de/portal/de/footer1/datenschutzhinweise-apps/hinweis_banking_app.html",
+  "versionHistory": [
+    {
+      "version": "26.11.100 (261022026)",
+      "date": "2026-12-09",
+      "changes": "With this new update, you’ll receive a new version of our help with AI assistant Ava. Simply ask your question in the text chat or through voice input. Many issues can be resolved straight away: For example, you can have your cards blocked or unblocked directly, make a transfer or get information about your accounts and products. If needed, you can also contact us personally through the Help section."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-25T08:04:55.447Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Commerzbank Banking APK for Android",
+    "metaDescription": "Download the official Commerzbank Banking APK to manage your accounts, transfer funds securely, and track your finances on the go.",
+    "intro": [
+      "Commerzbank Banking is a dedicated finance application designed by Commerzbank AG to help users manage their money on the go. It brings the full experience of a major German bank directly to your Android device, allowing you to handle your daily financial tasks whenever and wherever you need.",
+      "The app stands out by offering a secure and user-friendly mobile banking environment with high ratings from hundreds of thousands of users. It combines modern convenience features like quick biometric sign-ins and real-time alerts with robust safety measures to keep your personal transactions protected."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Clear Financial Overview",
+        "text": "View all your account balances and transaction history instantly at a single glance."
+      },
+      {
+        "title": "Fast Biometric Login",
+        "text": "Access your account safely and quickly within seconds using your fingerprint."
+      },
+      {
+        "title": "Easy Card Management",
+        "text": "Conveniently update your PIN or quickly block your payment cards in case of an emergency."
+      },
+      {
+        "title": "Quick Transfers",
+        "text": "Send money safely using photoTAN, instant payments, or by scanning QR codes, invoices, and remittance slips."
+      },
+      {
+        "title": "Real-Time Account Alarms",
+        "text": "Receive immediate push notifications on your phone whenever there is movement on your accounts."
+      },
+      {
+        "title": "Branch and ATM Finder",
+        "text": "Easily locate nearby Commerzbank branches and cash machines using your location."
+      }
+    ],
+    "benefits": [
+      "Manage your bank accounts from anywhere at any time.",
+      "Log in securely and quickly using your fingerprint.",
+      "Receive real-time push notifications about account activities.",
+      "Make fast payments by scanning invoices or QR codes with your camera.",
+      "Find nearby ATMs and branches effortlessly."
+    ],
+    "useCases": [
+      {
+        "title": "Checking Account Balances",
+        "text": "Quickly open the app on your phone to review your current balance and recent transactions before making a purchase."
+      },
+      {
+        "title": "Paying Bills on Time",
+        "text": "Use your camera to scan a paper invoice or remittance slip for a fast, error-free transfer."
+      },
+      {
+        "title": "Managing Cards in an Emergency",
+        "text": "Instantly block a lost or stolen payment card directly through the app to protect your funds."
+      }
+    ],
+    "pros": [
+      "Official application from Commerzbank AG with high user ratings",
+      "Secure biometric login options",
+      "Real-time push notifications for account updates",
+      "Convenient camera scanning for faster transfers"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Contains advertisements",
+      "Incompatible with certain software frameworks like Xposed"
+    ],
+    "whatsNew": "The latest update introduces the AI assistant Ava, allowing you to ask questions via text or voice to quickly resolve issues, block cards, or make transfers.",
+    "faqs": [
+      {
+        "q": "Is the Commerzbank Banking app free to download?",
+        "a": "Yes, the app is free to download and does not feature in-app purchases."
+      },
+      {
+        "q": "Is it safe to use for my banking needs?",
+        "a": "Yes, it uses advanced security methods like photoTAN, biometric logins, and encrypted Google Pay transactions, backed by a security guarantee for non-negligent financial losses."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 10 or a newer version to run properly."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "Yes, the app contains advertisements."
+      },
+      {
+        "q": "Can I use this app if my phone uses custom frameworks like Xposed?",
+        "a": "No, the app is not compatible with the Xposed Framework and similar software, and it will close immediately if such software is detected."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.11.100 (261022026)",
+    "writtenAt": "2026-12-25T08:17:40.660Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:04:55.081Z"
+}

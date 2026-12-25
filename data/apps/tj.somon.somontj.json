@@ -14,7 +14,7 @@
   "icon": "https://play-lh.googleusercontent.com/pluDceyb1AF0-gp7oBIRiInenDcYp2Hd9edCk6BBYE_SVagbXUIZWwm01UvDYaseBYTTdBTdzXsMTX_dpbn7ig",
   "headerImage": "https://play-lh.googleusercontent.com/WkVuJixN_StO5ZZyVIfs2X944iZ5c2waqNWg0WRML_Sb9SNNeZt32X5qnifV08n9pAHAnzhtWn15PnfGbiRDpg",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/q6EYL7MwsjMgD_KbRFg8ZeVpT1XSuqPX0f-zU_YDOamhGkvzOLxEO0O-zFvRcLjIcyKsR44dTzDMNJb8ZEczew",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbqHnmeOigPsDDkV155nEcDHKkFbP7i7wUMDkfPKPigVJ-lpo5IIzcgUFaaX2y8ryyk9v_hQtrC2zhC5SWOrlFfrqde5A0",
     "https://play-lh.googleusercontent.com/KtsiF7rGP9RBotQ0DM7t_5XGP44QrB60X2hjv6-mF_Z2tFySlmjrrGrTrgIWi7-VtTVzraOEn7SahjByZvycVQ",
     "https://play-lh.googleusercontent.com/qFKml4bs4FBISIy3nmfC4sPY8fxntyaw27uSEUvjlPziZYHgedA2iRsLVy5PWcIO1aHzlAkNlcZkpFXLxI1dPA",
     "https://play-lh.googleusercontent.com/Iu8Hiv6GzNBAHIjIc_UrvesXQQTZlQiIpSg-zrUt7ExoZAJxfcBIa6O_mg0qHlZeizAlyXlFcteLFg1mV1A9kYA",
@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 44585,
+  "ratings": 44601,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "26.11.0",
+  "version": "26.12.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=tj.somon.somontj&hl=en&gl=us",
   "privacyPolicy": "https://somon.tj/about/rules/",
   "versionHistory": [
+    {
+      "version": "26.12.0",
+      "date": "2026-12-02",
+      "changes": "Исправили ошибки и сделали приложение стабильнее."
+    },
     {
       "version": "26.11.0",
       "date": "2026-12-02",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:28:42.637Z"
+  "fetchedAt": "2026-12-25T07:54:50.528Z"
 }

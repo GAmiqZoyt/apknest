@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 370003,
+  "ratings": 370102,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "48.2.3",
+  "version": "48.3.3",
   "androidVersion": "6.0",
   "contentRating": "Rated for 12+",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.ss.android.ugc.tiktok.lite&hl=en&gl=jp",
   "privacyPolicy": "https://www.tiktok.com/legal/page/row/privacy-policy/en",
   "versionHistory": [
+    {
+      "version": "48.3.3",
+      "date": "2026-12-18",
+      "changes": "Quickly find and tag your friends in comments."
+    },
     {
       "version": "48.2.3",
       "date": "2026-12-18",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:25:56.403Z"
+  "fetchedAt": "2026-12-25T08:02:20.908Z"
 }

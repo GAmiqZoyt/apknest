@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYZb6xKFTZRM0R8-w362mR2Q-8EBLwh3xJ0NGBvVuKX3DeDQTG3D-pObOB8CAecCcetIY9hDGpzJXIyy6NQblnunVN9jML1"
   ],
   "video": "",
-  "score": 4.3,
-  "ratings": 53,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "4.42.5",
+  "score": 4.2,
+  "ratings": 77,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "4.42.8",
   "androidVersion": "7.0",
   "contentRating": "Rated for 18+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 10, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "What&#39;s new\n• Update the app without leaving it: updates now download and install in-app.\n• Christmas theme now shows right after you open the app.\n• Ending Card: tap any pair on the match page.\n• Missions and copy Account ID now work more smoothly.\n• Bug fixes and improvements.",
+  "updated": "2026-12-24",
+  "recentChanges": "• New: sign in with Passkey using your fingerprint, face recognition, or device PIN (Android 9 and above).\n• Live basketball: view odds and place bets in full-screen landscape without leaving the stream.\n• Missions: browse missions before signing in, with clearer details and rules.\n• Bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.arenaplus.ph&hl=en&gl=ph",
   "privacyPolicy": "https://arenaplus.ph/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.42.8",
+      "date": "2026-12-24",
+      "changes": "• New: sign in with Passkey using your fingerprint, face recognition, or device PIN (Android 9 and above).\n• Live basketball: view odds and place bets in full-screen landscape without leaving the stream.\n• Missions: browse missions before signing in, with clearer details and rules.\n• Bug fixes and stability improvements."
+    },
     {
       "version": "4.42.5",
       "date": "2026-12-16",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-24T07:38:01.669Z"
+  "fetchedAt": "2026-12-25T07:50:58.937Z"
 }

@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 13963,
+  "ratings": 13968,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.4.72-20260924.2228",
+  "version": "6.6.16-20261220.1459",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 19, 2018",
   "updated": "2026-12-20",
-  "recentChanges": "- ffmpeg 9.0.1 upstep\n- fix jcifs-ng SMB preventing video playback\n- Add provisional video end time on OSD\n- Intro/outro auto-skip feature in player menu\n- Fix locale issues with SMB credentials and host navigation\n- Add option to ignoring leading articles in alphabetical title sorting\n- Fix Trakt resume position conflict handling\n- Restore SAMBA SMBv1 server compatibility by protocol level detection\n- Smarter TV show and movie media scraping\n- Many stability enhancement",
+  "recentChanges": "- New libass subtitle rendering engine (ASS/SSA styling)\n- Better lipsync, passthrough and seeking\n- New 50Hz mode: plays 23/24fps videos at 25fps by adjusting audio speed\n- Dolby Vision profile 5 without a DV decoder, better HDR\n- Skip button for intro/outro/recap\n- RTL layouts support\n- Trakt: reliable resume and history sync\n- Continue Watching cards on Android TV\n- Manual zoom\n- Faster more reliable SMB/FTP/WebDAV\n- Reorganized settings",
   "playUrl": "https://play.google.com/store/apps/details?id=org.courville.nova&hl=en&gl=us",
   "privacyPolicy": "https://home.courville.org/nova_video_player-faq/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "6.6.16-20261220.1459",
+      "date": "2026-12-20",
+      "changes": "- New libass subtitle rendering engine (ASS/SSA styling)\n- Better lipsync, passthrough and seeking\n- New 50Hz mode: plays 23/24fps videos at 25fps by adjusting audio speed\n- Dolby Vision profile 5 without a DV decoder, better HDR\n- Skip button for intro/outro/recap\n- RTL layouts support\n- Trakt: reliable resume and history sync\n- Continue Watching cards on Android TV\n- Manual zoom\n- Faster more reliable SMB/FTP/WebDAV\n- Reorganized settings"
+    },
     {
       "version": "6.4.72-20260924.2228",
       "date": "2026-09-24",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:30:21.301Z"
+  "fetchedAt": "2026-12-25T07:43:56.102Z"
 }

@@ -1,0 +1,145 @@
+{
+  "appId": "com.samsung.android.email.provider",
+  "slug": "samsung-email",
+  "title": "Samsung Email",
+  "summary": "Experience powerful and Reliable email client on your Galaxy.",
+  "description": "This update is available for Samsung Mobile with Android OS.\n\nSamsung Email enables users to manage multiple personal and business email accounts seamlessly. Samsung Email also offers EAS integration for business, encryption using S/MIME to safeguard data and ease-of-use features such as insightful notifications, SPAM management. Furthermore, organizations can administer various policies as needed.  \n \nKey features\n· POP3 and IMAP support for managing personal email accounts \n· Exchange ActiveSync (EAS) integration for synchronizing Exchange Server based business email, calendars, contacts and tasks\n· Encryption using S/MIME for secure email communication\n\nAdditional features\n· Customizable user experience with notifications, schedule synchronization, SPAM management, and combined mailboxes\n· Policy administration with comprehensive, built-in EAS support\n· Conversation and thread view to read related mail\n\n\n--- Regarding the App Access Permission ---\n\nThe following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.\n\n[Required permissions]\n   - None \n\n[Optional permissions]\n   - Camera: Used to attach photos to email\n   - Location: Used to attach current location information to email\n   - Contacts: Used to link email recipients/senders with contacts and synchronize contact information when using Microsoft Exchange account\n   - Calendar: Used to synchronize calendar infomation when using Microsoft Exchange account\n   - Notification : Used to display notification when sending or receiving emails\n   - Nearby devices (Android 17 or higher) : Used to integrate with mail servers on corporate and local networks (such as Exchange)\n   \n   - Music and audio (Android 13 or higher) : Used to attach or save files such as music and audio\n   - File and Media (Android 12) : Used to attach(insert) or save files and media.\n   - Storage (Android 11 or less) : Used to attach(insert) or save files\n\n[Privacy Policy]\nhttps://eula.secb2b.com/EULA/EMAIL/GLOBAL_en_rUS_Privacy_Policy.html\n\n[Supported E-mail]\nb2b.sec@samsung.com",
+  "developer": "Samsung Electronics Co.,  Ltd.",
+  "developerWebsite": "",
+  "genre": "Productivity",
+  "genreId": "PRODUCTIVITY",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/Ug6c0p_pDN8yRPriANRxfVtodfXypTxwpFnSIFWtBGW5s2sq6ywWg6CBqjr4YO06RRaQp7xYMyizzdlW_geq",
+  "headerImage": "https://play-lh.googleusercontent.com/FRlno7tEyUXYMk8bgW7bVs7M6LKBftRqORHFihKpOFLMJOSQnz6bbyuenyG5Qq6coOaMCAK-obPRZVF-Yutl",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/lErirkTZ6DrCXsSxoZv6DO0ICy33kXqhjRW0gp5HJXYckmNWdD7g8idzLesPXbCcPKNLJWe2vfzn72FgU9HYbg",
+    "https://play-lh.googleusercontent.com/u7uyDVhbHyMJeIBsxOqvKZYjMSjc69ycAJpg5t5Oezo04QpA1EcAwhHhAQ5sKqXDdwvNRLkLvKc3pf55QBHSxg",
+    "https://play-lh.googleusercontent.com/_zdrPcNVwfYZyeIB_DOy4J9LCMfCPVzxhhENCCx0RSFq-N-fxEtqqVaE6TNixOdGowTHP4uYAt5f0EjQbzUF",
+    "https://play-lh.googleusercontent.com/4J3C0gTXZiA3Dm0O5RSLQjBlAU4ZguSCusoe29stIj1JBDWzOO7Y4aPH9mxHF_5HjLP6c-n-QXBmha5Hc80b6cs"
+  ],
+  "video": "",
+  "score": 4.4,
+  "ratings": 2532508,
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "version": "6.2.16.5",
+  "androidVersion": "11",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Jan 15, 2017",
+  "updated": "2026-11-18",
+  "recentChanges": "• Improved search: better contact name matching and server search in Drafts\n• Fixed sending through local network mail servers on One UI 9.0. If your mail server is on your local network, allow the &quot;Local network&quot; permission for Email in Settings &gt; Apps.\n• Fixed app freezes and crashes when viewing or searching emails\n• Fixed widget issues. Widgets now follow the system font size.\n• Security enhancements and stability improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.samsung.android.email.provider&hl=en&gl=us",
+  "privacyPolicy": "https://eula.secb2b.com/EULA/EMAIL/GLOBAL_en_rUS_Privacy_Policy.html",
+  "versionHistory": [
+    {
+      "version": "6.2.16.5",
+      "date": "2026-11-18",
+      "changes": "• Improved search: better contact name matching and server search in Drafts\n• Fixed sending through local network mail servers on One UI 9.0. If your mail server is on your local network, allow the &quot;Local network&quot; permission for Email in Settings &gt; Apps.\n• Fixed app freezes and crashes when viewing or searching emails\n• Fixed widget issues. Widgets now follow the system font size.\n• Security enhancements and stability improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/samsung-email/com.samsung.android.email.provider",
+    "checkedAt": "2026-12-25T08:02:37.755Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Samsung Email APK Download",
+    "metaDescription": "Download Samsung Email APK to manage personal and business accounts easily on your Android device with powerful tools and high security.",
+    "intro": [
+      "Samsung Email is a dependable and efficient productivity application developed by Samsung Electronics Co., Ltd. Designed specifically for users who need a centralized inbox, this application allows you to handle multiple personal and work email accounts in one convenient location on your mobile device.",
+      "With a solid rating of 4.4 out of 5 stars from over two million user ratings and more than one billion installs, it stands out as a trusted choice for daily communication. It offers helpful features like conversation grouping, smart alerts, and strong data protection to keep your messages organized and secure."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Personal Account Support",
+        "text": "Easily set up and manage your everyday email accounts using standard POP3 and IMAP protocols."
+      },
+      {
+        "title": "Business Integration",
+        "text": "Connect with Exchange Server to smoothly synchronize your work emails, calendar events, contacts, and tasks."
+      },
+      {
+        "title": "Advanced Security",
+        "text": "Protect your sensitive messages using S/MIME encryption for safe and private communication."
+      },
+      {
+        "title": "Unified Mailboxes",
+        "text": "View and manage incoming messages from multiple different accounts together in a single combined view."
+      },
+      {
+        "title": "Spam Management",
+        "text": "Keep your inbox clean and organized by easily filtering out unwanted junk mail and spam."
+      },
+      {
+        "title": "Thread View",
+        "text": "Follow ongoing conversations easily as related messages are grouped together in a convenient thread format."
+      }
+    ],
+    "benefits": [
+      "Manage all your personal and work inboxes in a single app",
+      "Keep your private and professional data secure with built-in encryption",
+      "Stay organized with helpful alerts and schedule synchronization",
+      "Group related messages together to read discussions easily",
+      "Keep unwanted junk mail out of your main inbox"
+    ],
+    "useCases": [
+      {
+        "title": "Handling Work Communications",
+        "text": "Professionals can sync their Exchange Server accounts to check office mail, view work calendars, and manage daily tasks on the go."
+      },
+      {
+        "title": "Daily Personal Messaging",
+        "text": "Users with multiple personal email addresses can view all their incoming messages in one combined inbox without switching apps."
+      },
+      {
+        "title": "Secure Correspondence",
+        "text": "Individuals who value privacy can send encrypted emails to ensure sensitive information remains protected during transit."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or in-app purchases",
+      "Supports both standard personal email services and corporate Exchange servers",
+      "Clean layout with combined inbox capabilities",
+      "Includes robust data encryption options"
+    ],
+    "cons": [
+      "Requires Android 11 or higher to install and run",
+      "Some optional features require specific device permissions to function fully"
+    ],
+    "whatsNew": "The latest update improves contact name matching in search, fixes app freezes and crashes, updates widgets to follow system font sizes, and enhances overall stability.",
+    "faqs": [
+      {
+        "q": "Is Samsung Email free to use?",
+        "a": "Yes, the app is completely free to download and use, with no hidden fees, advertisements, or in-app purchases."
+      },
+      {
+        "q": "Is it safe to download from ApkNest?",
+        "a": "Yes, ApkNest provides original and unmodified application files, ensuring a secure installation experience."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 11 or newer to install and run this application."
+      },
+      {
+        "q": "Can I use it for business accounts?",
+        "a": "Yes, it includes Exchange ActiveSync integration to synchronize work emails, calendars, and contacts."
+      },
+      {
+        "q": "Does it support personal email providers?",
+        "a": "Yes, it supports both POP3 and IMAP protocols for managing personal accounts."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.2.16.5",
+    "writtenAt": "2026-12-25T08:11:57.630Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:02:36.605Z"
+}

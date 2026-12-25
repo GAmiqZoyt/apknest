@@ -1,0 +1,149 @@
+{
+  "appId": "co.hanpo.suila",
+  "slug": "suila",
+  "title": "Suila",
+  "summary": "Free video editor: auto captions, speed curves, beauty, face mosaic. On device.",
+  "description": "Suila (水啦) is a video editor. Open it and start cutting — no sign-in, no ads, your videos never leave the phone.\n\nWhat's in it:\n• Auto captions (on device): speech to captions in Mandarin, Cantonese, English, Japanese and Korean; lines break by word and by breath. Edit by hand, drag them into place, import and export SRT.\n• Taiwanese captions: turn Taiwanese speech into Traditional Chinese captions, entirely on your device. Nothing is uploaded.\n• Bilingual captions, translation and polish: add a second language, with its own style for each line; translation and polish also run on the device.\n• Caption styling: font, color, outline, shadow, size and position, with 77 Traditional Chinese, Japanese, Korean, Thai and Latin fonts downloaded on demand — or import your own .ttf/.otf.\n• Beauty: finds faces automatically and retouches skin only — smoothing, dark circles, blemishes — features stay untouched.\n• Automatic face mosaic: faces are tracked frame by frame and pixelated or blurred; tap once to keep the main subject.\n• Person cutout: remove the background behind people in a picture-in-picture video and place them over another video.\n• Sticker tracking: make stickers, text or mosaics follow a subject in the picture.\n• Voiceover and teleprompter: record narration straight into the phone with your script on screen.\n• Pitch: raise or lower video sound, music, voiceover and sound effects by up to 12 semitones; Preserve Formants keeps voices natural.\n• Multi-point speed curves: add control points for smooth slow motion and speed ramps; reverse and freeze frame too.\n• Intuitive timeline: split, trim, long-press to reorder; deleting closes the gap, no black frames.\n• Text and stickers: free placement, colors, outline, shadow; separate in, loop and out animations with 22 per-letter moves; save a look to My Styles and apply it in any project; emoji and sticker packs.\n• Filters, color and effects: cinematic LUTs, brightness/contrast/saturation/temperature, underwater correction, plus 15 visual effects.\n• 27 transitions and keyframe animation.\n• Picture-in-picture, extract audio from video, built-in music library and sound effects, your own music, watermark, cover, end card.\n• Six canvas ratios (9:16, 1:1, 16:9, 4:5, 3:4, 4:3), 4K export — what you preview is what you get.\n\nTranslation, polish and Taiwanese captions need a phone with 8 GB of RAM or more, and download a model on first use.\n\nEverything is free. If you like it, you can support the developer inside the app; supporting unlocks nothing.\n\nYour videos, audio and projects stay on your device; no tracking, no personal data collected.\n\nCut it, and 水啦!",
+  "developer": "Hanpo",
+  "developerWebsite": "https://suila.app",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/RuOhPCCqcWLFkSjQcG5kbBqDsbxyttFlTdLGhwubMHSvnTMRBxdeo9zCts7017T8ZbmP6lUA2FZyHTwfIRmm",
+  "headerImage": "https://play-lh.googleusercontent.com/4yIWmzcF-RJdIrAk2HTBTqEqGfkiD0jijfrR0KwnK_i8piCxjig2B2xqGcXQdjZH_8rClP1WtBxxlLtoPzDtXA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/rbKBcnCNpeJwHGBWohGWwp2riX-ira97gPcUiZA9ABGFTppP2K4sqaU2UFBq5rFTZIbbVKTSRMmuQlI1PxjOTw",
+    "https://play-lh.googleusercontent.com/1z5GWoWMZmQCOeLW4eGqeOWmrE9072T0ThufmQfZWcAPn3aZ3sCviw8VUDG6kfGF6yj-kC9sNOLRFrv0VsAPuw",
+    "https://play-lh.googleusercontent.com/xLuqfBoTbNLECkXO3rgowmDREB396Y8GeC8jBiGeGmEDDynTeTY-L4sJoEoxsGs4Zf94nC8ObEeEo_QNR90Flw",
+    "https://play-lh.googleusercontent.com/5Zzj8H5fGFLHF9bYH4jrxiWx-P2BS23BeBWTwFriHKaMkFqKaHXqpgSDmIN3N7AJcrdK2CFKwhmPXV8M5ijc",
+    "https://play-lh.googleusercontent.com/8fWxZa7GHLAA840rEjSsTwuQyUVRMAaMVkpjAcvZqYwxulR6gTg-xU-yyFlAzR71z7ldmV39J2nBProIotplvUI",
+    "https://play-lh.googleusercontent.com/rbKBcnCNpeJwHGBWohGWwp2riX-ira97gPcUiZA9ABGFTppP2K4sqaU2UFBq5rFTZIbbVKTSRMmuQlI1PxjOTw",
+    "https://play-lh.googleusercontent.com/1z5GWoWMZmQCOeLW4eGqeOWmrE9072T0ThufmQfZWcAPn3aZ3sCviw8VUDG6kfGF6yj-kC9sNOLRFrv0VsAPuw",
+    "https://play-lh.googleusercontent.com/xLuqfBoTbNLECkXO3rgowmDREB396Y8GeC8jBiGeGmEDDynTeTY-L4sJoEoxsGs4Zf94nC8ObEeEo_QNR90Flw"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.7.0",
+  "androidVersion": "Varies with device",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Oct 18, 2026",
+  "updated": "2026-12-23",
+  "recentChanges": "• Replace: swap a clip for another video or photo; its position, effects and speed stay\n• Select Portion: slide to choose which part of the video a clip uses, without changing its length\n• Thumbnails appear faster, especially with long videos\n• Redesigned Settings, easier to scan\n• On phones, the editor stays upright; the full-screen preview can turn sideways\n• After your first import, a hint shows you to tap a clip to start editing",
+  "playUrl": "https://play.google.com/store/apps/details?id=co.hanpo.suila&hl=en&gl=us",
+  "privacyPolicy": "https://suila.app/privacy",
+  "versionHistory": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-23",
+      "changes": "• Replace: swap a clip for another video or photo; its position, effects and speed stay\n• Select Portion: slide to choose which part of the video a clip uses, without changing its length\n• Thumbnails appear faster, especially with long videos\n• Redesigned Settings, easier to scan\n• On phones, the editor stays upright; the full-screen preview can turn sideways\n• After your first import, a hint shows you to tap a clip to start editing"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/suila/co.hanpo.suila",
+    "checkedAt": "2026-12-25T07:53:57.245Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download Suila APK for Android",
+    "metaDescription": "Get the official Suila APK to edit videos on your Android device with auto captions, face mosaic, speed curves, and beauty tools without ads.",
+    "intro": [
+      "Suila is a video editing application created by Hanpo for Android users who want to edit clips directly on their mobile devices. It offers a straightforward way to cut, trim, and enhance videos without requiring you to create an account or sign in.",
+      "The app focuses heavily on privacy by keeping all your projects, audio, and video files directly on your phone. It comes packed with helpful tools like automatic caption generation, speed curve controls, and beauty touch-ups, all while remaining completely free to use without any advertisements interrupting your workflow."
+    ],
+    "keyFeatures": [
+      {
+        "title": "On-Device Auto Captions",
+        "text": "Convert speech into captions automatically in multiple languages, including English, Mandarin, Cantonese, Japanese, Korean, and Taiwanese, all processed directly on your phone."
+      },
+      {
+        "title": "Beauty and Face Mosaic",
+        "text": "Automatically detect faces to apply subtle skin smoothing and blemish touch-ups, or use frame-by-frame tracking to pixelate and blur faces for privacy."
+      },
+      {
+        "title": "Speed Curves and Pitch Control",
+        "text": "Create smooth slow-motion effects and speed ramps using multi-point control, or adjust audio pitch by up to twelve semitones while keeping voices sounding natural."
+      },
+      {
+        "title": "Stickers and Text Styling",
+        "text": "Customize your videos with a wide selection of fonts, colors, outlines, and animations, and make stickers or text follow moving subjects easily."
+      },
+      {
+        "title": "Timeline and Canvas Tools",
+        "text": "Easily split, trim, and reorder clips on an intuitive timeline, and choose from six different canvas ratios for your final project."
+      },
+      {
+        "title": "High-Resolution Export",
+        "text": "Export your finalized creations in up to 4K resolution so that what you see during the preview is exactly what you get."
+      }
+    ],
+    "benefits": [
+      "Enjoy an editing experience completely free of advertisements.",
+      "Keep all your personal videos and data secure on your own device.",
+      "Start editing immediately without needing to sign in or register.",
+      "Export crisp videos in 4K resolution.",
+      "Access built-in music, sound effects, and filters."
+    ],
+    "useCases": [
+      {
+        "title": "Creating Vlogs and Social Media Clips",
+        "text": "Quickly cut footage, add engaging captions, and adjust canvas ratios to share polished videos across different platforms."
+      },
+      {
+        "title": "Adding Voiceovers and Narration",
+        "text": "Record voiceovers directly inside the app while reading a script on your screen using the built-in teleprompter."
+      },
+      {
+        "title": "Protecting Privacy in Videos",
+        "text": "Use automatic face tracking to easily blur or pixelate faces in your recordings before sharing them publicly."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no ads",
+      "Works entirely on your device for privacy",
+      "No sign-in or account required",
+      "Includes helpful tools like auto captions and face mosaic"
+    ],
+    "cons": [
+      "Advanced translation and Taiwanese caption features require a phone with 8 GB of RAM or more",
+      "In-app purchases are available if you wish to support the developer"
+    ],
+    "whatsNew": "The latest version introduces clip replacement, specific portion selection, faster thumbnail loading, a redesigned settings menu, and layout updates for phones.",
+    "faqs": [
+      {
+        "q": "Is Suila free to download and use?",
+        "a": "Yes, the app is completely free, and you can choose to support the developer inside the app if you wish."
+      },
+      {
+        "q": "Is it safe to install the official APK?",
+        "a": "Yes, downloading the original and unmodified app is safe, and your videos and personal data never leave your phone."
+      },
+      {
+        "q": "Do I need an internet connection to use the captions?",
+        "a": "The speech-to-text caption features run entirely on your device, though certain language models may require a download on first use."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, Suila does not contain ads."
+      },
+      {
+        "q": "What are the hardware requirements for translation features?",
+        "a": "Translation, polish, and Taiwanese caption features require a phone with 8 GB of RAM or more."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.7.0",
+    "writtenAt": "2026-12-25T08:24:10.072Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T07:53:56.911Z"
+}

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 15440540,
+  "ratings": 15511417,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "20.1.1",
+  "version": "20.1.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jan 10, 2011",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.application.zomato&hl=en&gl=us",
   "privacyPolicy": "https://www.zomato.com/privacy",
   "versionHistory": [
+    {
+      "version": "20.1.2",
+      "date": "2026-12-21",
+      "changes": ""
+    },
     {
       "version": "20.1.1",
       "date": "2026-12-18",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/zomato-food-delivery-dining/com.application.zomato",
+    "checkedAt": "2026-12-25T08:05:07.453Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Zomato: Food Delivery & Dining APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:22.876Z"
+  "fetchedAt": "2026-12-25T08:05:07.090Z"
 }

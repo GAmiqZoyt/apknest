@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 139771,
+  "ratings": 141422,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.11.1",
+  "version": "1.11.4",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.agavegames.wordtiles&hl=en&gl=us",
   "privacyPolicy": "https://agave.games/privacy-policy/word-tiles",
   "versionHistory": [
+    {
+      "version": "1.11.4",
+      "date": "2026-12-19",
+      "changes": "New Levels!"
+    },
     {
       "version": "1.11.1",
       "date": "2026-12-15",
@@ -167,5 +172,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:31:21.609Z"
+  "fetchedAt": "2026-12-25T07:44:48.299Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 3583672,
+  "ratings": 3583715,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "26.49.0",
+  "version": "26.50.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 19, 2013",
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "recentChanges": "We&#39;re always working hard to optimize our app with the latest technologies and best new features. This version includes a number of UI/UX improvements as well as stability enhancements. \nEnjoy!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.global.foodpanda.android&hl=en&gl=us",
   "privacyPolicy": "https://www.foodpanda.sg/contents/privacy.htm",
   "versionHistory": [
+    {
+      "version": "26.50.0",
+      "date": "2026-12-16",
+      "changes": "We&#39;re always working hard to optimize our app with the latest technologies and best new features. This version includes a number of UI/UX improvements as well as stability enhancements. \nEnjoy!"
+    },
     {
       "version": "26.49.0",
       "date": "2026-12-08",
@@ -56,7 +61,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/foodpanda-food-groceries/com.global.foodpanda.android",
+    "checkedAt": "2026-12-25T08:05:19.624Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "foodpanda: food & groceries APK",
@@ -156,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-24T07:54:44.380Z"
+  "fetchedAt": "2026-12-25T08:05:19.316Z"
 }

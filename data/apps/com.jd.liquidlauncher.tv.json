@@ -1,0 +1,150 @@
+{
+  "appId": "com.jd.liquidlauncher.tv",
+  "slug": "liquid-launcher-tv",
+  "title": "Liquid Launcher TV",
+  "summary": "Ad-free, fast launcher for Android TV &amp; Google TV, with Continue Watching.",
+  "description": "Your TV home screen, minus the billboard: an ad-free launcher for Android TV and Google TV. No sponsored rows, just your apps and what you're watching, fast on Chromecast with Google TV, and the HOME button can open it.\n\nSkip the hunt and just sit down: a full-screen Continue Watching carousel shows what to play next from the streaming apps you already use, while your six favorite apps sit in a liquid-glass dock across the bottom. Everything else tucks into a clean, foldered grid, so you decide what appears on your TV.\n\nContinue Watching\n• Pick up where you left off: what to watch next from the streaming apps you already use.\n• Time left: see how much is left beside Play, like \"42 min left\".\n• Suggestions: picks from your apps' own rows, shown after Continue Watching.\n• Immersive Mode slides everything else away while you browse.\n\nA Dock You Arrange\n• Six favorites in the dock, always one press away.\n• App grid and folders: everything else below, with as many folders as you like.\n• Hold OK on any app: move it, add it to a folder, hide it, open its app info, or change its icon (Premium).\n• App Manager: pick favorites, organize folders, hide apps you never use.\n\nMake It Yours\n• Sixteen gradient themes.\n• Widgets: weather, clocks and sun times free; calendar, moon phase, countdown and year progress with Premium.\n• Wallpapers: your own picture, free; a looping video with Premium.\n• Icons (Premium): icon packs, transparent icons and your own picture for any app.\n• Top bar: just the time, or add weather, search, the date and two app shortcuts (four with Premium).\n• Now Playing (Premium): what's playing in the top bar, with pause and skip.\n• Live Weather (Premium): your city's sky behind the launcher or the screensaver — sun, rain, snow and storms, and real eclipses.\n• Screensaver: clock and local weather in °C or °F. Ambient photos with Premium.\n\nBuilt for the Remote\n• Every screen is made for a D-pad — no hidden gestures.\n• Quick Panel: Preferences, Wi-Fi, Display & Sound and the screensaver, one press from the top bar.\n• Optional Back and Home button overrides, and start on boot.\n• HDMI and AV inputs appear as cards you can move or hide.\n\nSpeaks Your Language\n• Over 80 languages, following your TV's language, including right-to-left.\n\nPrivate by Design\n• No accounts. No analytics. No advertising. No tracking of any kind. We run no servers and receive none of your data.\n• Online only for what you see: posters load from your streaming apps' own servers; weather knows only the city you type in; ambient photos load when you turn them on.\n\nFree, With an Optional One-Time Unlock\nThe launcher is free and stays free. A single purchase — no subscription — unlocks Live Weather, more widgets, Now Playing, icon packs, Change Icon, transparent icons, custom images, Ambient Mode and video wallpapers, plus four top bar shortcuts instead of two.\n\nAccessibility Service\nLiquid Launcher TV is a launcher, not an accessibility tool for people with disabilities. On Google TV the built-in home screen keeps the HOME button, so the app offers an optional feature that uses Android's Accessibility Service API. It stays off until you agree to an in-app explanation and turn it on.\n• Purpose: lets your remote's HOME button open Liquid Launcher.\n• What it accesses: it receives remote button presses but acts only on HOME, and sees the name of the app or screen that comes to the front, so it can return you to Liquid Launcher when your TV's built-in home screen appears. While switching, it briefly covers the screen.\n• What it cannot do: it cannot read screen text or window contents, and it does not control other apps.\n• Your data: everything is processed on your TV. Nothing is stored, uploaded, sold, shared or used for ads. Turn it off any time in Preferences → Controls or in your TV's Accessibility settings.\n\nRequirements & Support\n• Android TV and Google TV, Android 9 or newer.\n• Bugs and ideas: github.com/FirefliesStudios/liquid-launcher-tv/issues",
+  "developer": "Fireflies Studios",
+  "developerWebsite": "https://fireflies-studios.ca/liquid-launcher-tv/",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/NPo9WS2JcfQAl_vpy-QeGmrY2hfE81v9Q5eY19qMhpaZLOlMRsdWAtDzx4kJwTECfmms_00kUPMzknqPjiQiyA",
+  "headerImage": "https://play-lh.googleusercontent.com/qA6l3z8jZXzXi3uJ1LX66zuvVanGpJ6ZyQPL-0QyKOMErAaV0GujnI_0Qg6tJHF0P6tEAktcgRuCwdd7nEZj",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb188DJPrMqVJDYH6K2ANde3DR57FRlRI6gZIa6SNmH-nJ9rsWWld0TBq9qdWsgQxii4WIeGE3SjBg-6kQJ8J2z1WZaUcmy",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYniRWQVfg4pjIckaB_zcHKErA_cyXNlOCxTRNDyCDuHQR1gEUPXILAWcwoQwmZsfynbLt4aPXKamESlO0fobcy3Rx0AWHw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ2q2VCBgT03YQPk7DLuOmJOL2CwhIMgQ6tc-ZT2zSIEYKQdEYBF5b_8q8FHkAXp_cY36mZrCxgcodXl1t3Y4d-84xzkA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZfvCklZc7xNLLqpO64RtdlMmFt-vC4fFh1OizaRv9fqWRk9SpM5DAf_PjNN1QaViSjn_ZfgLRROLH1RiUDCv4gZeGGGiCJ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphblC2rtZJDSVeGpzPO25mp8KkAeFtsQ3n-1dwGb6tfJ-tu7EYLycpW-NZm19_v-yOst0IQvb3EofJ-IEN8uhjidTfIDrbA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZE9i0EvBQUjFkabecg5b5mzhpjXLMGAtCfF4OPSnovVKm-tZc7qSePxr6xVmVIUwhWNvL1ZzIhhvkHPW3PykzGAQTj3gw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaxYr2hw27GOXjtjmKtSRIU1VHBf1jSic3s52ddHaaljj1tRL-UE53WfnILZtj0viMjijp7mLkAb1KWVxYmlCDe15O6d97p",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZxCjOsFb6bwsuAQTXOpmigwQnaMVmiD2GQMcWs_s5pdcUKuqb3JINlLiqlo4TC9q7grcgRDk7gyfKwrA83jP6JHC-CYeo"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "1.6.1",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Oct 30, 2026",
+  "updated": "2026-12-15",
+  "recentChanges": "• Live Weather (Premium): your city&#39;s sky on the home screen or screensaver – sun, rain, snow and storms\n• Solar and lunar eclipses show in the sky when you can see them from your city\n• Easier setup: set as default launcher, then the HOME button\n• Preferences › Set up shows what&#39;s left to finish\n• Settings is now called Preferences\n• No black flash when you press HOME on some TV boxes\n• Fixed crashes when opening some apps and in App Manager\n• Fixes and smoothness improvements",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.jd.liquidlauncher.tv&hl=en&gl=us",
+  "privacyPolicy": "https://fireflies-studios.ca/liquid-launcher-tv/privacy.html",
+  "versionHistory": [
+    {
+      "version": "1.6.1",
+      "date": "2026-12-15",
+      "changes": "• Live Weather (Premium): your city&#39;s sky on the home screen or screensaver – sun, rain, snow and storms\n• Solar and lunar eclipses show in the sky when you can see them from your city\n• Easier setup: set as default launcher, then the HOME button\n• Preferences › Set up shows what&#39;s left to finish\n• Settings is now called Preferences\n• No black flash when you press HOME on some TV boxes\n• Fixed crashes when opening some apps and in App Manager\n• Fixes and smoothness improvements"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/liquid-launcher-tv/com.jd.liquidlauncher.tv",
+    "checkedAt": "2026-12-25T07:47:32.849Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Liquid Launcher TV APK for Android TV",
+    "metaDescription": "Download Liquid Launcher TV APK to enjoy a fast, ad-free home screen for your Android TV and Google TV with easy app organization and continue watching.",
+    "intro": [
+      "Liquid Launcher TV is a personalization app designed for Android TV and Google TV devices running Android 9 or newer. Created by Fireflies Studios, it replaces your standard television home screen with a clean, fast layout that keeps you away from sponsored rows and billboards.",
+      "This application lets you organize your favorite apps in a neat bottom dock while featuring a full-screen continue watching carousel for your streaming services. It focuses on user control and privacy, keeping your television experience streamlined and tailored to your preferences."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Continue Watching Carousel",
+        "text": "Easily pick up your shows and movies right where you left off across the streaming apps you already use, complete with time left indicators."
+      },
+      {
+        "title": "Customizable Dock and Grid",
+        "text": "Keep your six favorite apps in a quick-access dock at the bottom, and tuck everything else neatly into a foldered grid."
+      },
+      {
+        "title": "Gradient Themes and Wallpapers",
+        "text": "Personalize your TV screen using sixteen different gradient themes and set your own pictures as wallpapers."
+      },
+      {
+        "title": "Remote Friendly Design",
+        "text": "Every screen on the launcher is built for a standard television D-pad without relying on hidden gestures."
+      },
+      {
+        "title": "Quick Panel Access",
+        "text": "Access preferences, Wi-Fi settings, display and sound options, and the screensaver with just one press from the top bar."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "The app speaks over 80 languages, automatically matching your TV settings, including right-to-left languages."
+      }
+    ],
+    "benefits": [
+      "Removes sponsored content and billboards from your television home screen.",
+      "Helps you jump straight back into your favorite media without hunting through apps.",
+      "Operates completely privately with no accounts, analytics, or data tracking.",
+      "Offers simple navigation designed specifically for standard TV remote controls.",
+      "Includes over 80 language options to match your regional preferences."
+    ],
+    "useCases": [
+      {
+        "title": "Cleaning Up Cluttered TV Screens",
+        "text": "Ideal for users who want to hide unused applications and get rid of annoying sponsored rows on their Android TV."
+      },
+      {
+        "title": "Fast Media Resuming",
+        "text": "Great for families who want to see what to watch next across multiple streaming services from a single central carousel."
+      },
+      {
+        "title": "Personalizing the Living Room Display",
+        "text": "Useful for anyone wanting to apply custom gradient themes, clocks, and weather widgets to their television display."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or tracking",
+      "Fast performance on Chromecast with Google TV and TV boxes",
+      "Clean organization with custom app folders and favorite docks",
+      "Built strictly for standard television remotes and D-pads"
+    ],
+    "cons": [
+      "Requires Android 9 or newer, meaning older TV boxes are unsupported",
+      "Certain advanced widgets and live weather effects require an optional purchase",
+      "Setting the home button shortcut requires configuring an accessibility service"
+    ],
+    "whatsNew": "The latest update brings live weather support for city skies, easier setup options, renamed settings to preferences, and various crash fixes for better smoothness.",
+    "faqs": [
+      {
+        "q": "Is Liquid Launcher TV free?",
+        "a": "Yes, the launcher is free to use and stays free, with an optional one-time purchase available to unlock extra widgets, live weather, and customization features."
+      },
+      {
+        "q": "Is Liquid Launcher TV safe?",
+        "a": "Yes, the app is private by design. It uses no accounts, no analytics, no advertising, and runs no servers to collect your personal data."
+      },
+      {
+        "q": "What devices are supported?",
+        "a": "It supports Android TV and Google TV devices running Android 9 or newer."
+      },
+      {
+        "q": "Does it contain ads?",
+        "a": "No, the application contains no ads and removes sponsored rows from your TV home screen."
+      },
+      {
+        "q": "How do I make it open when I press the Home button?",
+        "a": "You can set it up through preferences and optionally use the Android Accessibility Service to let your remote's home button open the launcher."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.6.1",
+    "writtenAt": "2026-12-25T08:25:55.892Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T07:47:32.442Z"
+}

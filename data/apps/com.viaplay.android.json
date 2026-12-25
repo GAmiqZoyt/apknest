@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 2.2,
-  "ratings": 93724,
+  "ratings": 93839,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "26.49.0",
+  "version": "26.50.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.viaplay.android&hl=en&gl=us",
   "privacyPolicy": "https://viaplay.com/privacy",
   "versionHistory": [
+    {
+      "version": "26.50.0",
+      "date": "2026-12-14",
+      "changes": "Appearances matter, so we’ve made a few design tweaks (as always) and performance enhancements."
+    },
     {
       "version": "26.49.0",
       "date": "2026-12-14",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-16T12:47:42.651Z"
+  "fetchedAt": "2026-12-25T08:10:13.381Z"
 }

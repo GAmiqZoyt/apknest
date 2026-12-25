@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.1.3",
+  "version": "1.1.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 4, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "What&#39;s new:\n• Volume boost up to 200% and Night mode for clearer dialogue\n• Background play and notification controls for every video format\n• Watch stats: see how much you watched each day\n• Reopen recent network addresses in one tap\n• Browse and play videos from SFTP servers\n• Kid lock: stays on the video until you hold to unlock\n• Play as audio, and music speed up to 4×\n• Vault: optional stronger encryption tied to your screen lock\n• Bug fixes and stability improvements",
+  "updated": "2026-12-22",
+  "recentChanges": "What&#39;s new:\n• Faster seeking, without the buffering circle in the way\n• See the picture follow your finger as you swipe to seek\n• Smoother software decoding engine, now with color enhancement\n• New video and audio cutter\n• Grid view button right next to sort\n• Music keeps your speed and repeat mode after you leave\n• Nothing stays on the video once the controls hide\n• Crash fixes for older Android versions and casting",
   "playUrl": "https://play.google.com/store/apps/details?id=video.player.allplayer&hl=en&gl=us",
   "privacyPolicy": "https://parsestudio9.com/privacy-allplayer.html",
   "versionHistory": [
+    {
+      "version": "1.1.4",
+      "date": "2026-12-22",
+      "changes": "What&#39;s new:\n• Faster seeking, without the buffering circle in the way\n• See the picture follow your finger as you swipe to seek\n• Smoother software decoding engine, now with color enhancement\n• New video and audio cutter\n• Grid view button right next to sort\n• Music keeps your speed and repeat mode after you leave\n• Nothing stays on the video once the controls hide\n• Crash fixes for older Android versions and casting"
+    },
     {
       "version": "1.1.3",
       "date": "2026-12-18",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-24T07:30:35.603Z"
+  "fetchedAt": "2026-12-25T07:44:09.119Z"
 }

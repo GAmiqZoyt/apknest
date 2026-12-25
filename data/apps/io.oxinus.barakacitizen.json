@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 6270,
+  "ratings": 6501,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.5.5",
+  "version": "1.5.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 30, 2025",
-  "updated": "2026-12-02",
-  "recentChanges": "Endi barcha to‘lov va o‘tkazmalaringiz tarixini bitta ro‘yxatda ko‘rasiz.\nQR kod orqali to‘lovlar. ATTO, UzQR, Xolis yoki Tez QR kodini skanerlasangiz, qabul qiluvchining logotipi chiqadi.",
+  "updated": "2026-12-22",
+  "recentChanges": "• Bayram kayfiyatini ulashuvchi maxsus Yangi yil ekranlari.\n• Raqam kiritishda klaviatura avtomatik raqamli rejimga o‘tadi.\n• Xalq bankidan Baraka kartasini chiqarish va qayta chiqarish imkoniyati yana ishga tushdi.\n• Qabul qiluvchilarni saqlang, o‘chiring, o‘tkazmalar tarixini to‘liq ko‘ring va yangilangan o‘tkazmalar ekranida ularni tez tanlang.\n• Ilovaga kirmasdan o‘tkazmalar yoki boshqa bo‘limlarga o‘ting: buning uchun ilova belgisini bosib turing.",
   "playUrl": "https://play.google.com/store/apps/details?id=io.oxinus.barakacitizen&hl=en&gl=us",
   "privacyPolicy": "https://baraka.gov.uz/en/terms-conditions-and-privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.5.8",
+      "date": "2026-12-22",
+      "changes": "• Bayram kayfiyatini ulashuvchi maxsus Yangi yil ekranlari.\n• Raqam kiritishda klaviatura avtomatik raqamli rejimga o‘tadi.\n• Xalq bankidan Baraka kartasini chiqarish va qayta chiqarish imkoniyati yana ishga tushdi.\n• Qabul qiluvchilarni saqlang, o‘chiring, o‘tkazmalar tarixini to‘liq ko‘ring va yangilangan o‘tkazmalar ekranida ularni tez tanlang.\n• Ilovaga kirmasdan o‘tkazmalar yoki boshqa bo‘limlarga o‘ting: buning uchun ilova belgisini bosib turing."
+    },
     {
       "version": "1.5.5",
       "date": "2026-12-02",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:28:32.237Z"
+  "fetchedAt": "2026-12-25T08:11:16.953Z"
 }

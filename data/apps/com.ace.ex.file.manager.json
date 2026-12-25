@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/NA79LbK2NiI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.2,
-  "ratings": 50785,
+  "ratings": 50908,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.6.2",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ex-file-manager/com.ace.ex.file.manager",
+    "checkedAt": "2026-12-25T08:06:13.004Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download EX File Manager APK",
@@ -148,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:30:46.656Z"
+  "fetchedAt": "2026-12-25T08:06:12.551Z"
 }

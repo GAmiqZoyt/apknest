@@ -1,0 +1,152 @@
+{
+  "appId": "com.fsck.k9",
+  "slug": "k-9-mail",
+  "title": "K-9 Mail",
+  "summary": "K-9 Mail is a 100% open source, privacy focused email client for Android",
+  "description": "K-9 Mail is an open source email client that works with basically every email provider.\n\nFeatures\n\n* supports multiple accounts\n* Unified Inbox\n* privacy-friendly (no tracking whatsoever, only connects to your email provider)\n* automatic background synchronization or push notifications\n* local and server-side search\n* OpenPGP email encryption (PGP/MIME)\n\nInstall the app \"OpenKeychain: Easy PGP\" to encrypt/decrypt your emails using OpenPGP.\n\n\nSupport\n\nIf you're having trouble with K-9 Mail, ask for help in our support forum at https://forum.k9mail.app\n\n\nWant to help?\n\nK-9 Mail is now part of the Thunderbird family and remains a community developed project. If you're interested in helping to improve the app, please join us! You can find our bug tracker, source code, and wiki at https://github.com/thunderbird/thunderbird-android\nWe're always happy to welcome new developers, designers, documenters, translators, bug triagers and friends.",
+  "developer": "Mozilla Thunderbird",
+  "developerWebsite": "https://k9mail.app/",
+  "genre": "Communication",
+  "genreId": "COMMUNICATION",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/0dgodfvVl1ShKrz7K6RKwrmuoZQKICUGFgwyXjkD8Xx6W4rWRSorz51omGaVCBofDLZSZN2OFzppjvuLK2cotg",
+  "headerImage": "https://play-lh.googleusercontent.com/gFt8e0Ftq7cltWm6YtXog7kzZzKAn8EWYURc_R1dlrSgjFG4SeleQDT9oA7Pex43Mm3UTDXnPMNylc3teI-lzA",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/_diPvPoprg_5HRJbuQvUCRAJwmkGwuuvYOCSirn8QHH0ndcCKsI7xL6WzzKBCB30ZiA5lUDW0j-9EmrPzede6A",
+    "https://play-lh.googleusercontent.com/GDK1RHKbE_g50XlpWxBOTWQnT_i_luL67ndmPK-3wPJqGRH7g_I23hiGplmjNc96Sae6YVxCLK5AutnAaUKmbw",
+    "https://play-lh.googleusercontent.com/XX16KrWAx9PVK9xzTt-1j4oNajSo-UVlrvyH9ld5CLFZShIVnZ3P754w3cgo_6hWewF0Jg3JxgvVnW6Wu3PW",
+    "https://play-lh.googleusercontent.com/KNgQ2LlzC8ubIR5k_O4VdaEnYEXzYIf_EtfjFrI80C3uqlkBN5Do4Wpvo80rtpjsD_P4XMVAi-WgoLIa3iaT",
+    "https://play-lh.googleusercontent.com/BAU1QlQAGBRbvVxcM_kOiM9kebrBvdSIwm74EAdxN1AR5BpZNlw1NLlaAn9Ue_9oPEiI2W-VkL6qW7lmVCps",
+    "https://play-lh.googleusercontent.com/A7rsQY6t9LFTSZWt2vyKvj-y02bqXQB8SuDqWsu0EjqqlPn-PO7gRGiDD2FUlWctxenjCy2pwOU3XyGUsMuf",
+    "https://play-lh.googleusercontent.com/5OXD81ctCtfUH-e85JGW6mEAwXrBazlw4JNQ9n_575gPAWlK2t08Pj349LmpxS5lisQL2Fe7b6bJXRYjOXvT",
+    "https://play-lh.googleusercontent.com/fnal2yZr4KN2tbeuRI4RI6XshHcREjs7fYXphbx3fs8KL1TVu5gvxWozUoRrro32-Z2XfiBmal5asmfdx4X2Gw"
+  ],
+  "video": "",
+  "score": 3.1,
+  "ratings": 99564,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "26.1",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "",
+  "updated": "2026-12-14",
+  "recentChanges": "K-9 Mail version 26.1\n\nNew:\n- End of year donation appeal is shown, with support for K-9 Mail\n\nFixed:\n- Debug logs could include account credentials\n- Account settings crashed when a notification channel had been removed\n- App crashed when an account had a blank name\n- App crashed when opening some long emails",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.fsck.k9&hl=en&gl=us",
+  "privacyPolicy": "https://k9mail.app/privacy",
+  "versionHistory": [
+    {
+      "version": "26.1",
+      "date": "2026-12-14",
+      "changes": "K-9 Mail version 26.1\n\nNew:\n- End of year donation appeal is shown, with support for K-9 Mail\n\nFixed:\n- Debug logs could include account credentials\n- Account settings crashed when a notification channel had been removed\n- App crashed when an account had a blank name\n- App crashed when opening some long emails"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/k-9-mail/com.fsck.k9",
+    "checkedAt": "2026-12-25T08:03:21.324Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download K-9 Mail APK",
+    "metaDescription": "Download the official K-9 Mail APK for Android. Enjoy a secure, open-source email client with multiple account support and zero tracking.",
+    "intro": [
+      "K-9 Mail is an open-source email application designed for Android users who want a straightforward way to manage their messages. Developed by Mozilla Thunderbird, this app is compatible with virtually all email providers and works well for anyone looking for a reliable communication tool on their phone.",
+      "The application stands out by putting your privacy first, meaning it avoids any tracking and connects exclusively to your chosen email provider. Whether you use the unified inbox to check everything at once or handle multiple accounts separately, it gives you full control over your daily correspondence."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Multiple Accounts",
+        "text": "Easily manage and switch between different email addresses within a single application."
+      },
+      {
+        "title": "Unified Inbox",
+        "text": "View incoming messages from all your connected email accounts together in one convenient place."
+      },
+      {
+        "title": "Privacy Focused",
+        "text": "Your data remains private with zero tracking; the app communicates strictly with your email provider."
+      },
+      {
+        "title": "Background Sync",
+        "text": "Receive updates through push notifications or set up automatic synchronization in the background."
+      },
+      {
+        "title": "Email Search",
+        "text": "Quickly find past messages using either local search or searching directly on your mail server."
+      },
+      {
+        "title": "Encryption Support",
+        "text": "Keep your conversations secure using OpenPGP email encryption when paired with the OpenKeychain app."
+      }
+    ],
+    "benefits": [
+      "Keep all your different email accounts organized in one place",
+      "Enjoy complete privacy without any tracking software",
+      "Never miss an important message with automatic background syncing",
+      "Secure sensitive messages using OpenPGP encryption"
+    ],
+    "useCases": [
+      {
+        "title": "Managing Personal and Work Email",
+        "text": "Keep your personal inbox and work messages separate while accessing both from the same app."
+      },
+      {
+        "title": "Privacy-Conscious Communication",
+        "text": "Send and receive confidential messages safely by utilizing OpenPGP email encryption."
+      },
+      {
+        "title": "Checking Multiple Providers",
+        "text": "Connect various email services to a single inbox so you do not have to switch between different apps."
+      }
+    ],
+    "pros": [
+      "Completely open source project",
+      "Supports a wide variety of email providers",
+      "Includes a unified inbox for all accounts",
+      "No ads are included in the application"
+    ],
+    "cons": [
+      "Requires a separate app installation for full OpenPGP encryption features",
+      "Rating is relatively low at 3.1 stars compared to some competitors"
+    ],
+    "whatsNew": "Version 26.1 brings an end of year donation appeal and resolves several bugs related to app crashes, account settings, and debugging logs.",
+    "faqs": [
+      {
+        "q": "Is K-9 Mail free to download and use?",
+        "a": "Yes, K-9 Mail is a free, open-source email client."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the original, unmodified application provided by Mozilla Thunderbird."
+      },
+      {
+        "q": "Does K-9 Mail track my online activity?",
+        "a": "No, the app has zero tracking and only connects directly to your email provider."
+      },
+      {
+        "q": "Can I use multiple email accounts at the same time?",
+        "a": "Yes, the app fully supports multiple accounts and includes a unified inbox feature."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "How do I encrypt my emails?",
+        "a": "You can encrypt and decrypt emails using OpenPGP by installing the OpenKeychain app alongside K-9 Mail."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.1",
+    "writtenAt": "2026-12-25T08:16:41.899Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:03:21.012Z"
+}

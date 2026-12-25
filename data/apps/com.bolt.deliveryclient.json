@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 288192,
+  "ratings": 288446,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.124.0",
+  "version": "1.125.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.bolt.deliveryclient&hl=en&gl=us",
   "privacyPolicy": "https://bolt.eu/privacy/?category=delivery",
   "versionHistory": [
+    {
+      "version": "1.125.3",
+      "date": "2026-12-22",
+      "changes": "Bug fixes and improvements"
+    },
     {
       "version": "1.124.0",
       "date": "2026-12-01",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:29:34.531Z"
+  "fetchedAt": "2026-12-25T08:05:13.711Z"
 }

@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/TkY4JRnQvDHhBDJ6YpA7w-MbB2FpElw3QAt5MH1VPnCy3cAEwNyqS2ANPW9kNW-8kpHBSG9Hn4CoVYbpQGlTvQ",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbjepKhfRypzzS5DleHS_J2FfSec-lChhXJjMxQzhC9ajqGE6Xf38QzcrEVoWlSXokJ7LIL6MB0FUhRYAl3jRrdbwfq-AM",
   "headerImage": "https://play-lh.googleusercontent.com/gOfBGblQa4wcAqOmwjlsY3YjKBbnxQTcMWuf8m6B6sN1ngx0Nsjk_oJ7l_pgLr_Uc94uQXwNgkupkq17bd7w",
   "screenshots": [
     "https://play-lh.googleusercontent.com/Ao70kBQK-dh7o9xfL1M7yhoidcSaREoEjfcRtahTFTumM_qmuew7GhGjlyJi84n-ftiwcf7190MjlZphuIhZJQ",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 14691,
+  "ratings": 15033,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.38.0",
+  "version": "2.38.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 13, 2022",
-  "updated": "2026-12-10",
-  "recentChanges": "Yangi onboarding. Ilovada ro‘yxatdan o‘tish jarayoni yangilandi: endi bank mijoziga aylanish yanada oson va qulay.\nYangi ko‘chirma. Karta aylanmasi: kartangizdagi aylanmalar aks etgan alohida ko‘chirma.\nOmonatlar. So‘mdagi Visa kartalari omonatlar bilan Humo va Uzcard kabi ishlaydi: barcha amaliyotlar mavjud.\nXalqaro pul o‘tkazmalari. Yangi oyna: o‘tkazma usulini tanlash osonlashdi, amaliyotni bajarish yo‘li qisqardi.",
+  "updated": "2026-12-18",
+  "recentChanges": "Xizmat yanada tezroq va ishonchliroq ishlashi uchun ilovaning xavfsizligi va barqarorligini oshirdik, tizim ishlashini takomillashtirdik hamda texnik xatolarni bartaraf etdik",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hamkorbank.mobile&hl=en&gl=us",
   "privacyPolicy": "https://legal.hamkorbank.uz/hamkor_mobile/",
   "versionHistory": [
+    {
+      "version": "2.38.1",
+      "date": "2026-12-18",
+      "changes": "Xizmat yanada tezroq va ishonchliroq ishlashi uchun ilovaning xavfsizligi va barqarorligini oshirdik, tizim ishlashini takomillashtirdik hamda texnik xatolarni bartaraf etdik"
+    },
     {
       "version": "2.38.0",
       "date": "2026-12-10",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:28:29.038Z"
+  "fetchedAt": "2026-12-25T07:59:01.932Z"
 }

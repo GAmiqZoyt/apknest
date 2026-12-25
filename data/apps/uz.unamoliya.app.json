@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.6.10",
+  "version": "1.6.16",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-20",
-  "recentChanges": "",
+  "updated": "2026-12-21",
+  "recentChanges": "Добавили вход по биометрии и внесли ряд полезных изменений. Не пропустите это обновление!",
   "playUrl": "https://play.google.com/store/apps/details?id=uz.unamoliya.app&hl=en&gl=us",
   "privacyPolicy": "https://unamoliya.uz/ru/documents/politika-konfidentsialnosti-mobilnogo-prilozheniya-una-moliya",
   "versionHistory": [
+    {
+      "version": "1.6.16",
+      "date": "2026-12-21",
+      "changes": "Добавили вход по биометрии и внесли ряд полезных изменений. Не пропустите это обновление!"
+    },
     {
       "version": "1.6.10",
       "date": "2026-11-20",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-21T07:28:07.491Z"
+  "fetchedAt": "2026-12-25T07:59:04.313Z"
 }

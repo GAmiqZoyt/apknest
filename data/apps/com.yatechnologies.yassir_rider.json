@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 222203,
+  "ratings": 222282,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.23.0",
+  "version": "4.24.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.yatechnologies.yassir_rider&hl=en&gl=us",
   "privacyPolicy": "https://yassir.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "4.24.0",
+      "date": "2026-12-22",
+      "changes": "We&#39;ve made performance improvements and fixed pesky bugs to keep your Yassir app running smoothly. Update now and enjoy a better experience!\nIf you&#39;re loving Yassir app, take a moment to leave a quick rating! 🌟"
+    },
     {
       "version": "4.23.0",
       "date": "2026-12-07",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:34:22.943Z"
+  "fetchedAt": "2026-12-25T07:56:36.500Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/vA9ug5xio0Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 435277,
+  "ratings": 438265,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "33.1.07",
+  "version": "33.2.01",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-01",
-  "recentChanges": "Hỗ trợ đa cửa sổ cho thiết bị Android, điện thoại gập\nTối ưu một số tính năng",
+  "updated": "2026-12-18",
+  "recentChanges": "Hỗ trợ đa cửa sổ cho thiết bị Andoird, máy tính bảng, điện thoại gập\nTối ưu một số tính năng",
   "playUrl": "https://play.google.com/store/apps/details?id=com.garena.game.fcmobilevn&hl=en&gl=us",
   "privacyPolicy": "https://cdn.vn.garenanow.com/web/ddt/legal/pp.html",
   "versionHistory": [
+    {
+      "version": "33.2.01",
+      "date": "2026-12-18",
+      "changes": "Hỗ trợ đa cửa sổ cho thiết bị Andoird, máy tính bảng, điện thoại gập\nTối ưu một số tính năng"
+    },
     {
       "version": "33.1.07",
       "date": "2026-12-01",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fc-mobile-vn/com.garena.game.fcmobilevn",
+    "checkedAt": "2026-12-25T08:00:24.320Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "FC Mobile VN APK - Download Official Android Version",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-18T07:01:49.395Z"
+  "fetchedAt": "2026-12-25T08:00:24.022Z"
 }

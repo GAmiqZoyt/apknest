@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 488538,
+  "ratings": 489170,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "3.18.0",
+  "version": "3.19.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 3, 2022",
-  "updated": "2026-12-15",
-  "recentChanges": "Descarga la última versión! Arreglamos algunos errores para asegurarnos de que la app funcione de la mejor forma posible y agregamos mejoras para que disfrutes de más beneficios con Cashea.",
+  "updated": "2026-12-23",
+  "recentChanges": "Implementamos mejoras en el rendimiento para que tengas una mejor experiencia usando Cashea.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cashea.app&hl=en&gl=us",
   "privacyPolicy": "https://www.cashea.app/privacidad",
   "versionHistory": [
+    {
+      "version": "3.19.1",
+      "date": "2026-12-23",
+      "changes": "Implementamos mejoras en el rendimiento para que tengas una mejor experiencia usando Cashea."
+    },
     {
       "version": "3.18.0",
       "date": "2026-12-15",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:28:21.267Z"
+  "fetchedAt": "2026-12-25T07:59:20.768Z"
 }

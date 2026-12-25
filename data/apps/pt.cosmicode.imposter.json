@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 74021,
+  "ratings": 75362,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.7.0",
+  "version": "1.8.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 26, 2025",
   "updated": "2026-12-16",
-  "recentChanges": "Minor bug fixes.\n\nUpdate now and start enjoying the game!\n\nDon&#39;t forget to take a moment to rate and review, and have fun playing Imposter!",
+  "recentChanges": "We&#39;ve updated the game with some fresh additions:\n\n* Results at a glance! The secret word and everyone&#39;s role, right away.\n* Drawing Mode, upgraded: One line per turn, each player in their own color. Now you&#39;ll know who drew what...\n* Private Rooms: Type the code and you&#39;re in!\n* Smoother online games: Fixes for rooms, clues and voting.\n* Stability improvements and bug fixes.\n\nHave fun playing Imposter!",
   "playUrl": "https://play.google.com/store/apps/details?id=pt.cosmicode.imposter&hl=en&gl=us",
   "privacyPolicy": "https://cosmicode.games/privacy",
   "versionHistory": [
+    {
+      "version": "1.8.0",
+      "date": "2026-12-16",
+      "changes": "We&#39;ve updated the game with some fresh additions:\n\n* Results at a glance! The secret word and everyone&#39;s role, right away.\n* Drawing Mode, upgraded: One line per turn, each player in their own color. Now you&#39;ll know who drew what...\n* Private Rooms: Type the code and you&#39;re in!\n* Smoother online games: Fixes for rooms, clues and voting.\n* Stability improvements and bug fixes.\n\nHave fun playing Imposter!"
+    },
     {
       "version": "1.7.0",
       "date": "2026-12-08",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:27:57.358Z"
+  "fetchedAt": "2026-12-25T07:53:04.491Z"
 }

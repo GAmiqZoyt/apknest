@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 4178,
+  "ratings": 5063,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.6.3",
+  "version": "1.6.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 18, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "Thank you for being with us! What’s new in 1.6.3:\n• New soft sounds (the old ones stay as “Classic”) and “No sound in the app”.\n• Opens on phones without Vulkan.\n• Power: actual state, also from users’ marks.\n• After your first night, a card to share Neboskhyl.\n• An invited friend can count at once.\n• “The ballistic threat has passed” is silent.\n• A new icon.\n• The Chornobyl zone on the map is colored with Vyshhorod raion.\n• Fixes: the danger card in the shade; alerts for same-named hromadas.",
+  "updated": "2026-12-20",
+  "recentChanges": "Thank you for being with us! What’s new in 1.6.4:\n• Targets across Ukraine: oblast and town buttons zoom to your place, the rest under “Elsewhere in Ukraine”.\n• “Predictive motion”: between posts a target moves on its course (an estimate); off in “Map layers”.\n• A target’s silhouette faces its course.\n• Sounds play with the app closed; “Red alert” has its own tune, not ballistic’s.\n• “Power schedule”: notifications can be muted per place.\n• The map and oblasts show offline too; small fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.opexapps.neboskhyl&hl=en&gl=us",
   "privacyPolicy": "https://neboskhyl.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.6.4",
+      "date": "2026-12-20",
+      "changes": "Thank you for being with us! What’s new in 1.6.4:\n• Targets across Ukraine: oblast and town buttons zoom to your place, the rest under “Elsewhere in Ukraine”.\n• “Predictive motion”: between posts a target moves on its course (an estimate); off in “Map layers”.\n• A target’s silhouette faces its course.\n• Sounds play with the app closed; “Red alert” has its own tune, not ballistic’s.\n• “Power schedule”: notifications can be muted per place.\n• The map and oblasts show offline too; small fixes."
+    },
     {
       "version": "1.6.3",
       "date": "2026-12-08",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:27:09.620Z"
+  "fetchedAt": "2026-12-25T07:58:16.169Z"
 }

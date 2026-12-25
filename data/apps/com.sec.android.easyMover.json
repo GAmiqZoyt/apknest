@@ -1,0 +1,154 @@
+{
+  "appId": "com.sec.android.easyMover",
+  "slug": "samsung-smart-switch-mobile",
+  "title": "Samsung Smart Switch Mobile",
+  "summary": "If you can't download, you can open Smart Switch from device's Settings menu",
+  "description": "▣ Smart Switch gives you the freedom to move your contacts, music, photos, calendar, text messages, device settings and more to your new Galaxy device. Plus, Smart Switch™ helps you find your favorite apps or suggest similar ones on Google Play™. \n\n▣ Who can transfer? \n• Android™ owners \n- Android 6.0 or higher\n\n• iOS™ owners - use the option that’s best for you: \n- Wired transfer from your iOS device to your Galaxy: iOS 12.0 or above, iOS device cable (lightning or 30 pin), and a USB connector \n- Import from iCloud™: iOS 4.2.1 or higher and Apple ID \n- PC/Mac transfer using iTunes™: Smart Switch PC/Mac software – Get started http://www.samsung.com/smartswitch \n\n▣ What can be transferred? \n- Contacts, calendar(Device content only), messages, photos, music (DRM free content only, Not supported for iCloud), videos (DRM free content only), call logs, memos, alarms, Wi-Fi, wallpapers, documents, app data (Galaxy devices only), home layouts (Galaxy devices only) \n- You can send app data and home layouts by upgrading your Galaxy device to M OS (Galaxy S6 or higher). \n\n* For reasons such as compatibility between devices, it may not be possible to install and use Smart Switch on certain devices. \n1. To transfer data, both devices must have a minimum of 500 MB free space in their internal memory.\n2. If you have a non-Samsung device that constantly disconnects from the wireless network, go to Advanced Wi-Fi on your device, turn off the “Wi-Fi initialize” and “Disconnect low Wi-Fi signal” options, and try again.\n (The options described above may not be available, depending on your device manufacturer and OS version.)\n\nThe following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.\n\n[ Required permissions ]\n. Phone: Used to confirm your phone number (Android 12 or lower)\n. Call logs: Used to transfer call log data (Android 9 or higher)\n. Contacts: Used to transfer contacts data\n. Calendar: Used to transfer calendar data\n. Camera: Used to scan QR codes to connect to Galaxy phones and tablets\n. SMS: Used to transfer SMS data\n. Storage: Used to save the files necessary for data transfer (Android 11 or lower)\n. Files and media: Used to save the files necessary for data transfer(Android 12)\n. Photos and Videos: Used to save the files necessary for data transfer (Android 13 or higher)\n. Nearby devices: Used to search for nearby devices using Wi-Fi or Bluetooth (Android 12 or higher)\n. Location: Used to connect to devices using Wi-Fi Direct, which makes your location available to nearby devices (Android 12 or lower)\n. Notifications: Used to provide information about the progress of data transfers (Android 13 or higher)\n\nIf your system software version is lower than Android 6.0, please update the software to configure App permissions.\nPreviously allowed permissions can be reset on Apps menu in device settings after software update.",
+  "developer": "Samsung Electronics Co.,  Ltd.",
+  "developerWebsite": "http://www.samsung.com/us/smartswitch",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/GK0YM6uxb10kBT92GunL-y2GSC0eeh3YjEKDhfAVbPb1vkbUMtXx0jmqS_gbUSE3B2yt4WCqmlVvT1N_UcGDFw",
+  "headerImage": "https://play-lh.googleusercontent.com/ibP2gyfQhMUH_W14EE0r-L4KdyKLTb3mdCGEYDGlncOGJgdey9wwWxAq7bipip4ym3z9O_ua2XpHvnCvUXSAkg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/LMYt-p7jptXvP-MUi0UmFgLz7N7PF0mo3sbJmZUCag7sG-lrcl44jnOt3SK8WS9eJl7CKKHvKjwOQ128Qc1vkQ",
+    "https://play-lh.googleusercontent.com/Xomww6ZP6Hkl0sIzYmI8M3CWIsYomuqanV_lZcJ-uU0nJ14j3TyyxUEjV8t7feRmP7bnOoLD3sO6F-F4XYNm",
+    "https://play-lh.googleusercontent.com/q7V_BxWxfWytBMB_5TIGamCDDmutKPyJKErZNLSzaa_AlyKZsVBlb5A4eR-So2sR51Hw0T7BCGGhGIlqMKgveVQ",
+    "https://play-lh.googleusercontent.com/YO7OpvAlr3fWZHfvarWf5OYdFBv6NXH5xP6HmpYwHXNWjRUHK1YNhx_946v4hqhhr5HNf-cB-7lNYRteIbR8xYQ",
+    "https://play-lh.googleusercontent.com/hgWl4q2b7QQKB6ryuxmzZ0hqqNHjEGdoGZgHOO82jWd4680wRcQP7djvht4vsOf-ZjPz5Eo3htb43OqSsTwLaPY",
+    "https://play-lh.googleusercontent.com/zbfBkYmJfJSF7gV0VreTo0Gq_xJQZcWVV0Q4a4aId1w3Ggag8vpI1W4DwMlRCIOW9REEbFI2CyIU2zjSFSgieg",
+    "https://play-lh.googleusercontent.com/sPp8kwJkrchLZ5HYo8M_DDzbHF5_Fm946UHz6loEqEMEkn4G3fsseXc5nLajC7HE6QwxmowhJmnqQM5z-yOQQw",
+    "https://play-lh.googleusercontent.com/D8Z_BENBM1d9OHgAhkTW8pCvp7-N2rLNoyvTi5PKIl3SCxhCSKa_2o1qupoYT4YKUcYRP17yHRnOrnGf5qeL-Ws"
+  ],
+  "video": "https://www.youtube.com/embed/SB-eXdlyFew?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 3.9,
+  "ratings": 547548,
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "version": "3.7.74.10",
+  "androidVersion": "6.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Apr 17, 2013",
+  "updated": "2026-12-22",
+  "recentChanges": "- Fixed bugs and improved stability",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.sec.android.easyMover&hl=en&gl=us",
+  "privacyPolicy": "https://www.samsung.com/us/account/privacy-policy/",
+  "versionHistory": [
+    {
+      "version": "3.7.74.10",
+      "date": "2026-12-22",
+      "changes": "- Fixed bugs and improved stability"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/samsung-smart-switch-mobile-app/com.sec.android.easyMover",
+    "checkedAt": "2026-12-25T07:51:28.841Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Samsung Smart Switch Mobile APK",
+    "metaDescription": "Download Samsung Smart Switch Mobile APK to easily transfer your photos, contacts, messages, and settings to a new Galaxy device.",
+    "intro": [
+      "Samsung Smart Switch Mobile is a helpful tool designed by Samsung Electronics Co., Ltd. for people who are switching to a new Galaxy device. If you are moving from an older Android device or an iPhone, this application helps you bring your important personal files along with you.",
+      "This application stands out by offering multiple ways to move your information, whether you are transferring files wirelessly or connecting devices directly with a cable. It helps you transition smoothly by carrying over your preferred settings and suggesting apps on Google Play."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Transfer Contacts and Messages",
+        "text": "Move your phone number contacts, text messages, and call logs over to your new Galaxy device seamlessly."
+      },
+      {
+        "title": "Move Media Files",
+        "text": "Bring your photos, videos, and DRM-free music files along so you do not lose your favorite memories and entertainment."
+      },
+      {
+        "title": "Device Settings and Layouts",
+        "text": "Transfer your device settings, Wi-Fi networks, alarms, memos, and home screen layouts when moving to eligible Galaxy phones."
+      },
+      {
+        "title": "iOS Support",
+        "text": "Apple device owners can use a wired cable connection, import from iCloud using an Apple ID, or transfer through a computer using iTunes."
+      },
+      {
+        "title": "App Recommendations",
+        "text": "The tool assists you in finding your favorite applications or suggests similar ones available on Google Play."
+      },
+      {
+        "title": "Simple Connection",
+        "text": "Easily link phones and tablets together by using the camera to scan QR codes for a quick connection."
+      }
+    ],
+    "benefits": [
+      "Quickly move your personal content to a new phone without starting from scratch.",
+      "Completely free to use with no hidden in-app purchases.",
+      "Contains no advertisements for an uninterrupted experience.",
+      "Supports switching from both Android and iOS operating systems.",
+      "Helps keep your calendar events, documents, and wallpapers intact."
+    ],
+    "useCases": [
+      {
+        "title": "Upgrading to a New Galaxy Phone",
+        "text": "When you buy a brand new Samsung Galaxy device, use this app to copy all your old phone data over in just a few steps."
+      },
+      {
+        "title": "Switching from iPhone to Android",
+        "text": "Former iOS users can bring their contacts, photos, and messages over to Samsung by connecting with a cable or importing from iCloud."
+      },
+      {
+        "title": "Restoring Personal Files",
+        "text": "Safely move notes, alarms, documents, and Wi-Fi preferences so your new phone feels just like your old one."
+      }
+    ],
+    "pros": [
+      "Free to download and use with zero ads",
+      "Supports both Android and iOS migration paths",
+      "Transfers a wide variety of content including photos, messages, and settings",
+      "Built-in app suggestions for Google Play"
+    ],
+    "cons": [
+      "Requires a minimum of 500 MB of free space on both devices",
+      "Some advanced content transfers like app data and home layouts only work on specific Galaxy devices",
+      "May not install or work on certain incompatible device models"
+    ],
+    "whatsNew": "The latest version includes bug fixes and overall stability improvements.",
+    "faqs": [
+      {
+        "q": "Is Samsung Smart Switch Mobile free?",
+        "a": "Yes, the app is completely free to download and use with no in-app purchases."
+      },
+      {
+        "q": "Does this app contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, this is the original, official tool developed by Samsung Electronics Co., Ltd."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Your device needs to run Android 6.0 or higher to use the application."
+      },
+      {
+        "q": "Can I transfer files from an iPhone?",
+        "a": "Yes, you can transfer files from an iOS device using a cable, iCloud, or a PC and Mac using iTunes."
+      },
+      {
+        "q": "What should I do if I cannot download it normally?",
+        "a": "If you cannot download it from the usual store, you can open Smart Switch directly from your device's Settings menu."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.7.74.10",
+    "writtenAt": "2026-12-25T08:12:05.242Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T07:51:28.105Z"
+}

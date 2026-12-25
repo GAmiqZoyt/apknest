@@ -1,0 +1,150 @@
+{
+  "appId": "net.thunderbird.android",
+  "slug": "thunderbird-free-your-inbox",
+  "title": "Thunderbird: Free Your Inbox",
+  "summary": "Thunderbird is a 100% open source, privacy focused email app.",
+  "description": "Thunderbird is a powerful, privacy-focused email app. Effortlessly manage multiple email accounts from one app, with a Unified Inbox option for maximum productivity. Built on open-source technology and supported by a dedicated team of developers alongside a global community of volunteers, Thunderbird never treats your private data as a product. Supported solely by financial contributions from our users, so you never have to see ads mixed in with your emails again.\n\nWhat you can do\n\nDitch multiple apps and webmail. Use one app, with an optional Unified Inbox, to power through your day.\nEnjoy a privacy-friendly email client that never collects or sells your personal data. We directly connect you to your email provider. That’s it!\nTake your privacy to the next level by using OpenPGP email encryption (PGP/MIME) with the “OpenKeychain” app, to encrypt and decrypt your messages.\nChoose to sync your email instantly, at set intervals, or on-demand. However you want to check your email, it’s up to you!\nFind your important messages using both local and server-side search.\n\n\nCompatibility\n\nThunderbird works with IMAP and POP3 protocols, supporting a wide range of email providers, including Gmail, Outlook, Yahoo Mail, iCloud, and more.\n\n\nWhy use Thunderbird\n\nThe trusted name in email for over 20 years - now on Android.\nThunderbird is fully funded by voluntary contributions from our users. We don’t mine your personal data. You are never the product.\nMade by a team that is as efficiency-minded as you are. We want you to spend minimal time using the app while getting maximum in return.\nWith contributors from all over the world, Thunderbird for Android has been translated into more than 20 languages.\nSupported by MZLA Technologies Corporation, a wholly owned subsidiary of the Mozilla Foundation.\n\n\nOpen Source and Community\n\nThunderbird is free and open source, which means its code is available to see, modify, use and share freely. Its license also ensures that it will be free forever. You can think of Thunderbird as a gift from thousands of contributors to you.\nWe develop in the open with regular, transparent updates on our blog and mailing lists.\nOur user support is powered by our global community. Find the answers you need, or step into the role of a contributor - whether it’s answering questions, translating the app, or telling your friends and family about Thunderbird.\n",
+  "developer": "Mozilla Thunderbird",
+  "developerWebsite": "https://thunderbird.net",
+  "genre": "Communication",
+  "genreId": "COMMUNICATION",
+  "categories": [
+    "no-play-store"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/VuR8zmfgo8Ivw-8A4mHrWyCiqcy9CVXCjkWb6dPdtCpsHDkKJpp_4UYbWd5S5A7vpCI2gBIhB9fCTDwNsBhQ8iY",
+  "headerImage": "https://play-lh.googleusercontent.com/ZmBzFb06Y5yk5IRRAXnRBtb2Y4bZMGB154CHJ1YxJQmsWM7lhBorkFObhtwjx9UUJhJjPwYg6HmpZLaaX_zTHQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/gT9PU0pthD-d3Kiq4YBsGJIxXW1on9Q5N4IkSexaAZjbfW7rTMqS2JvVc1UdpQytXaheKbBjaGrOD3iWp5bf9Es",
+    "https://play-lh.googleusercontent.com/NMlRhz1N5GAYO6XuBFt9QBf4JsqP9gJhOLrpyQkAibhlMQkrRzLpBozsQHJIY0UPj8g4BV4JLT98xAdZmvMp5w",
+    "https://play-lh.googleusercontent.com/mG6n5n5ireu7y4zjuzKZdXirGIYsyfa7Zah0m9CWgUe_28jDOb-KqERqO89LJFRudbxUY1r390xuWD5re8Bm",
+    "https://play-lh.googleusercontent.com/3NQAynIX3-WHCwU4hUGLuPEZYnUU21soacP9pSWSKO7aFwmLIjS0M9IHkBuUhTUrHTyP7ZtjqSd9IQF_uGfAlg",
+    "https://play-lh.googleusercontent.com/kimzWlw4qOeZ_s0HmyayKgNwj6tPUz2ya0KJCw6KEvwP_unkTzsG428DjskDczmuTGM0thRUac9i-Tcemcp2",
+    "https://play-lh.googleusercontent.com/cOKWquTebbRbBk-8tv2pjxZukB5kHn7MCJoxcax6dznqhRIT86vsB3SOHBFKJ7Nsm4xnMVywk8y8hkUeC4E8",
+    "https://play-lh.googleusercontent.com/-3xd7Pz2mEbMDXocwFaz4Lx8kaE8QwjVnVh_-mExfWKfxG3-PyN3x8SHYYkStihbsEl3YSJ4WUOh0IjUxyr5X_M",
+    "https://play-lh.googleusercontent.com/608PaxZ8fx_pTG0jdi2U6349ZBS0ej4j0I2YsQYWrLitLP4ZhZOGp7kZjK_bb0-wemZTpRJkOl7KdpteJybZoA"
+  ],
+  "video": "",
+  "score": 3.4,
+  "ratings": 10908,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "26.1",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Oct 28, 2024",
+  "updated": "2026-12-14",
+  "recentChanges": "Thunderbird version 26.1\n\nNew:\n- End of year donation appeal is shown, with support for K-9 Mail\n\nFixed:\n- Debug logs could include account credentials\n- Account settings crashed when a notification channel had been removed\n- App crashed when an account had a blank name\n- App crashed when opening some long emails",
+  "playUrl": "https://play.google.com/store/apps/details?id=net.thunderbird.android&hl=en&gl=us",
+  "privacyPolicy": "https://www.thunderbird.net/privacy/",
+  "versionHistory": [
+    {
+      "version": "26.1",
+      "date": "2026-12-14",
+      "changes": "Thunderbird version 26.1\n\nNew:\n- End of year donation appeal is shown, with support for K-9 Mail\n\nFixed:\n- Debug logs could include account credentials\n- Account settings crashed when a notification channel had been removed\n- App crashed when an account had a blank name\n- App crashed when opening some long emails"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/thunderbird-free-your-inbox/net.thunderbird.android",
+    "checkedAt": "2026-12-25T08:03:14.510Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download Thunderbird APK for Android",
+    "metaDescription": "Get the official Thunderbird APK for Android. Enjoy a private, open-source email app to manage multiple accounts without ads.",
+    "intro": [
+      "Thunderbird: Free Your Inbox is a communication app designed for Android users who want to handle their messages securely and efficiently. Developed by Mozilla Thunderbird, this application brings a trusted name in email to your mobile device, helping you manage various accounts smoothly.",
+      "Built with a strong focus on user privacy, this open-source tool connects you directly to your email provider without selling your personal information. It relies on user contributions to operate, meaning you will not see advertisements cluttering your inbox."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Unified Inbox",
+        "text": "Combine multiple email accounts into a single view so you can handle all your messages in one convenient place."
+      },
+      {
+        "title": "Privacy Protection",
+        "text": "Your personal data is never collected or traded, keeping your communication strictly between you and your provider."
+      },
+      {
+        "title": "Email Encryption",
+        "text": "Enhance your message security by using OpenPGP encryption and decryption with the OpenKeychain application."
+      },
+      {
+        "title": "Flexible Syncing",
+        "text": "Choose how often your inbox updates, whether you prefer instant notifications, scheduled intervals, or checking on demand."
+      },
+      {
+        "title": "Comprehensive Search",
+        "text": "Locate important messages quickly using both local device search and server-side search tools."
+      },
+      {
+        "title": "Wide Compatibility",
+        "text": "Works seamlessly with IMAP and POP3 protocols, supporting major providers like Gmail, Outlook, Yahoo Mail, and iCloud."
+      }
+    ],
+    "benefits": [
+      "Manage all your email accounts in a single, organized app.",
+      "Keep your personal information private with zero data tracking.",
+      "Enjoy an ad-free messaging experience funded by voluntary donations.",
+      "Choose flexible synchronization settings to fit your daily routine.",
+      "Connect easily with popular email services using standard protocols."
+    ],
+    "useCases": [
+      {
+        "title": "Consolidating Multiple Inboxes",
+        "text": "Ideal for users who juggle work, personal, and school email addresses and want to view them all together."
+      },
+      {
+        "title": "Secure Communications",
+        "text": "Perfect for individuals who need robust privacy measures, including support for PGP/MIME email encryption."
+      },
+      {
+        "title": "Ad-Free Daily Checking",
+        "text": "Great for anyone tired of promotional advertisements mixed into their personal correspondence."
+      }
+    ],
+    "pros": [
+      "Completely free and open source",
+      "No advertisements in your inbox",
+      "Strong focus on user privacy and data security",
+      "Supports multiple popular email providers"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer",
+      "May show donation requests",
+      "Encryption features require a separate app to function fully"
+    ],
+    "whatsNew": "The latest version introduces an end-of-year donation appeal with K-9 Mail support and fixes several bugs related to app stability and account settings.",
+    "faqs": [
+      {
+        "q": "Is Thunderbird for Android free?",
+        "a": "Yes, the app is free to download and use, supported entirely by voluntary financial contributions from users."
+      },
+      {
+        "q": "Is it safe to download this APK?",
+        "a": "Yes, ApkNest provides original, unmodified files directly, ensuring a safe installation for your device."
+      },
+      {
+        "q": "Does Thunderbird contain advertisements?",
+        "a": "No, because the project relies on user donations, you will not see ads mixed in with your emails."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or a newer version to run properly."
+      },
+      {
+        "q": "Which email providers are supported?",
+        "a": "It supports IMAP and POP3 protocols, working with popular services like Gmail, Outlook, Yahoo Mail, iCloud, and many others."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "26.1",
+    "writtenAt": "2026-12-25T08:19:20.354Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-25",
+  "fetchedAt": "2026-12-25T08:03:14.217Z"
+}

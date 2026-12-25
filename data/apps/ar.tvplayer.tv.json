@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 8779,
+  "ratings": 8787,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "5.3.3",
-  "androidVersion": "6.0",
+  "version": "6.0.0",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 14, 2018",
-  "updated": "2026-06-22",
-  "recentChanges": "- Fixed channel sorting in &quot;All channels&quot; group\n- Fixed missing catch-up for some m3u playlists\n- Fixes and improvements",
+  "updated": "2026-12-23",
+  "recentChanges": "• New look: main menu and settings\n• Timeshift for live channels without catch-up\n• Recording: every episode, save catch-up, Google Drive\n• Player: playback speed, statistics, other versions\n• Movies and shows: watched marks, OpenSubtitles, Trakt\n• Backup: Automatic backup, Google Drive\n• Many more features and fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv&hl=en&gl=us",
   "privacyPolicy": "https://tivimate.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "6.0.0",
+      "date": "2026-12-23",
+      "changes": "• New look: main menu and settings\n• Timeshift for live channels without catch-up\n• Recording: every episode, save catch-up, Google Drive\n• Player: playback speed, statistics, other versions\n• Movies and shows: watched marks, OpenSubtitles, Trakt\n• Backup: Automatic backup, Google Drive\n• Many more features and fixes"
+    },
     {
       "version": "5.3.3",
       "date": "2026-06-22",
@@ -163,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-24T07:30:29.658Z"
+  "fetchedAt": "2026-12-25T07:44:06.871Z"
 }

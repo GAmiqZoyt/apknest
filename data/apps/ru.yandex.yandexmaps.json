@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 1841855,
+  "ratings": 1844840,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "31.1.5",
-  "androidVersion": "8.0",
+  "version": "32.1.3",
+  "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-09",
-  "recentChanges": "Now you can see where all the deals are in Yandex Maps! Head over to Select Pluses for rewards, discounts, and special offers. Choose a cashback category and discover great deals right on the map!",
+  "recentChanges": "Did you know? Car insurance in Yandex Maps is now twice as valuable, with automatic comprehensive coverage on your route. Set it up once, and your policy will activate automatically whenever you tap “Go”. Changed your mind? You can easily cancel it anytime.",
   "playUrl": "https://play.google.com/store/apps/details?id=ru.yandex.yandexmaps&hl=en&gl=us",
   "privacyPolicy": "https://yandex.ru/legal/confidential/ru/",
   "versionHistory": [
+    {
+      "version": "32.1.3",
+      "date": "2026-12-09",
+      "changes": "Did you know? Car insurance in Yandex Maps is now twice as valuable, with automatic comprehensive coverage on your route. Set it up once, and your policy will activate automatically whenever you tap “Go”. Changed your mind? You can easily cancel it anytime."
+    },
     {
       "version": "31.1.5",
       "date": "2026-11-26",
@@ -47,7 +52,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/yandex-maps-and-navigator/ru.yandex.yandexmaps",
+    "checkedAt": "2026-12-25T08:03:32.238Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Yandex Maps and Navigator APK",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-18T07:00:20.762Z"
+  "fetchedAt": "2026-12-25T08:03:31.862Z"
 }
