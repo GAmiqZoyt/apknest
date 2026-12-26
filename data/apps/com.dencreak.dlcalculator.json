@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 1249927,
+  "ratings": 1251881,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.24.16",
+  "version": "2.24.17",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://www.cleveni.com/assets/privacy-policy.html",
   "versionHistory": [
     {
+      "version": "2.24.17",
+      "date": "2026-12-17",
+      "changes": "[Version 2.19.0]\n- Added an option to purchase no ads version\n- Added ‘Percentage Calculator’"
+    },
+    {
       "version": "2.24.16",
       "date": "2026-11-27",
       "changes": "[Version 2.19.0]\n- Added an option to purchase no ads version\n- Added ‘Percentage Calculator’"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/clevcalc-calculator/com.dencreak.dlcalculator",
+    "checkedAt": "2026-12-26T07:33:46.644Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ClevCalc - Calculator APK Download for Android",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:36:55.592Z"
+  "fetchedAt": "2026-12-26T07:33:45.910Z"
 }

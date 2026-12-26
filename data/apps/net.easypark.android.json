@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 714878,
+  "ratings": 716702,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "26.48.2",
+  "version": "26.50.1",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=net.easypark.android&hl=en&gl=us",
   "privacyPolicy": "https://www.easypark.com/en-se/privacy-policy",
   "versionHistory": [
+    {
+      "version": "26.50.1",
+      "date": "2026-12-11",
+      "changes": ""
+    },
     {
       "version": "26.48.2",
       "date": "2026-11-27",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:31:35.406Z"
+  "fetchedAt": "2026-12-26T07:27:05.689Z"
 }

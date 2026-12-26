@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 11516,
+  "ratings": 13232,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 17, 2026",
-  "updated": "2026-12-25",
-  "recentChanges": "• Fix bug orang hilang saat rekam\n• Menu utama baru dengan suasana taman.\n• Ubah penampilan karaktermu dari kepala sampai kaki.\n• Pilih warna kulit, rambut, penutup kepala, kacamata, dan masker.\n• Padukan baju, celana, sepatu, dan tas dengan warna sesukamu.\n• Pasang livery buatanmu di pakaian dan aksesori.\n• Ganti karakter langsung di Kota tanpa kembali ke menu.\n• Fix bug pasang livery",
+  "updated": "2026-12-26",
+  "recentChanges": "• Bisa open mic di Mabar\n• Mulai misi baru “Misteri Nek Ijah” di Kampung Lor.\n• Setelah azan, ikut salat di masjid untuk mendapat Pahala dan koin.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.SansakaStudio.SepedaOnthelSimulatorIndonesia&hl=en&gl=us",
   "privacyPolicy": "https://sansakastudio.biz.id/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.2.2",
+      "date": "2026-12-26",
+      "changes": "• Bisa open mic di Mabar\n• Mulai misi baru “Misteri Nek Ijah” di Kampung Lor.\n• Setelah azan, ikut salat di masjid untuk mendapat Pahala dan koin."
+    },
     {
       "version": "1.2.1",
       "date": "2026-12-25",
@@ -206,5 +211,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:50:20.268Z"
+  "fetchedAt": "2026-12-26T07:24:12.899Z"
 }

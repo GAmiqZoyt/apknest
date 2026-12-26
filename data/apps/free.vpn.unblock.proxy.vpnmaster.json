@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 2229773,
+  "ratings": 2229853,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "8.3.2",
+  "version": "8.3.3.1",
   "androidVersion": "7.0",
   "contentRating": "Rated for 3+",
   "adSupported": true,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.vpnmaster&hl=en&gl=sa",
   "privacyPolicy": "https://da.materialsofpro.com/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "8.3.3.1",
+      "date": "2026-12-16",
+      "changes": "This update optimizes VPN connections for faster, more stable performance while enhancing privacy protection and the overall user experience, alongside fixes for minor bugs."
+    },
     {
       "version": "8.3.2",
       "date": "2026-12-01",
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:51:42.506Z"
+  "fetchedAt": "2026-12-26T07:25:14.840Z"
 }

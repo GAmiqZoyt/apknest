@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1610552,
+  "ratings": 1611099,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "8.2.0",
+  "version": "8.2.1",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 1, 2013",
-  "updated": "2026-11-26",
-  "recentChanges": "8.2.0\n👍Support sorting by modified time and play count\n🌈Resolved A-Z sorting bug, reverted to original logic\n\nv8.1.9\n🎊Optimized lock screen playback and permission setup hints\n🌟Enhance some features,  experience improved\n\nv8.1.8\n💯Improve widget customization, better enjoyment\n💖Support ignore leading articles to sort songs &amp; artists\n🎉Optimize some UI display, enhance enjoyment",
+  "updated": "2026-12-24",
+  "recentChanges": "v8.2.1\n🪐Improve player performance for greater stability\n💥Fix some known issues, more excellent\n\nv8.2.0\n👍Support sorting by modified time and play count\n🌈Resolved A-Z sorting bug, reverted to original logic\n\nv8.1.9\n🎊Optimized lock screen playback and permission setup hints\n🌟Enhance some features,  experience improved",
   "playUrl": "https://play.google.com/store/apps/details?id=media.music.musicplayer&hl=en&gl=us",
   "privacyPolicy": "https://mobv5privacy.ijoysoftconnect.com/music/AppPrivacy.html",
   "versionHistory": [
+    {
+      "version": "8.2.1",
+      "date": "2026-12-24",
+      "changes": "v8.2.1\n🪐Improve player performance for greater stability\n💥Fix some known issues, more excellent\n\nv8.2.0\n👍Support sorting by modified time and play count\n🌈Resolved A-Z sorting bug, reverted to original logic\n\nv8.1.9\n🎊Optimized lock screen playback and permission setup hints\n🌟Enhance some features,  experience improved"
+    },
     {
       "version": "8.2.0",
       "date": "2026-11-26",
@@ -59,7 +64,10 @@
     "audio.dj.mixer.music.mixer",
     "free.mediaplayer.hd.video.player"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/music-player-audio-player-app/media.music.musicplayer",
+    "checkedAt": "2026-12-26T07:32:56.289Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Music Player - Audio Player APK | Download Free",
@@ -159,5 +167,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:36:39.139Z"
+  "fetchedAt": "2026-12-26T07:32:54.982Z"
 }

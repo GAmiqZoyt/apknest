@@ -21,21 +21,26 @@
     "https://play-lh.googleusercontent.com/hfqSfpt3_sjCtHK96dcwvySkAKONgDAidFZshxowbTWuZ2CpIdoEicbVM2uNc5eBHWqLWSgvnNw5o7XLTCatgDs"
   ],
   "video": "",
-  "score": 4.1,
-  "ratings": 2042,
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "version": "1.0.2",
+  "score": 4.3,
+  "ratings": 2554,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "1.0.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jul 3, 2026",
   "updated": "2026-12-21",
-  "recentChanges": "SafeNest delivers faster, more reliable location tracking.",
+  "recentChanges": "Fix bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sn.gps&hl=en&gl=us",
   "privacyPolicy": "https://filerecoveryplus.com/safen/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-21",
+      "changes": "Fix bugs."
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-11",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-24T07:43:11.269Z"
+  "fetchedAt": "2026-12-26T07:29:06.721Z"
 }

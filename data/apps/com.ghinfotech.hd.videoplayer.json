@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.7",
+  "version": "1.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 16, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "1.7",
+  "updated": "2026-12-25",
+  "recentChanges": "What&#39;s new in 1.8\n* Watch without breaks: no more ads in the middle of your videos\n* Cleaner seek bar in the player\n* Easier way to rate the app, without leaving it\n* Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ghinfotech.hd.videoplayer&hl=en&gl=us",
   "privacyPolicy": "https://ghtodolist.web.app/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.8",
+      "date": "2026-12-25",
+      "changes": "What&#39;s new in 1.8\n* Watch without breaks: no more ads in the middle of your videos\n* Cleaner seek bar in the player\n* Easier way to rate the app, without leaving it\n* Bug fixes and performance improvements"
+    },
     {
       "version": "1.7",
       "date": "2026-12-17",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:37:36.107Z"
+  "fetchedAt": "2026-12-26T07:37:55.644Z"
 }

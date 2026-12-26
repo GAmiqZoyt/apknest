@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 12233545,
+  "ratings": 12230292,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "9.39.5",
+  "version": "9.39.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,13 +39,21 @@
   "privacyPolicy": "https://rc.veresource.com/web/h5template/53fe22d0-604e-476a-b20e-c4b3bcbcbaf7-language=en/dist/index.html",
   "versionHistory": [
     {
+      "version": "9.39.6",
+      "date": "2026-12-17",
+      "changes": "Experience optimization."
+    },
+    {
       "version": "9.39.5",
       "date": "2026-12-17",
       "changes": "Experience optimization."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/vivavideo-video-editor-maker-app/com.quvideo.xiaoying",
+    "checkedAt": "2026-12-26T07:32:43.257Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "VivaVideo APK Download: Free Video Editor",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:33.326Z"
+  "fetchedAt": "2026-12-26T07:32:42.825Z"
 }

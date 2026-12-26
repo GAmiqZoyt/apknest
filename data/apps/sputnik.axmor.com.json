@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 95645,
+  "ratings": 95764,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.31.0",
+  "version": "6.31.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 28, 2018",
-  "updated": "2026-12-04",
-  "recentChanges": "Have Yandex Plus? Then we have great news for you!\n\nWith an active Yandex Plus subscription, you now have access to 10 features of our Family subscription at no extra cost.\n\nUse Alice to unlock your building’s entrance door, find out when your child got home, view the entry history, and watch intercom recordings in the video archive.\n\nUpdate Nash Dom and try out the new features!",
+  "updated": "2026-12-19",
+  "recentChanges": "We’ve brought back a feature you missed! With a Family subscription, you can once again delete individual entries from your visit history.\n\nIn the last update, we broke Bluetooth keyless access for some of you. We’ve fixed it in this one 🙏\n\nThanks for sticking with us, cheering us on, and calling us out when we get it wrong. We read your reviews and bring your ideas to life whenever we can.\n\nHappy New Year! May your home be filled with warmth and comfort.",
   "playUrl": "https://play.google.com/store/apps/details?id=sputnik.axmor.com&hl=en&gl=us",
   "privacyPolicy": "https://s3.sputnik.systems/sputnik-systems-citizen-app/legal/ru/privacy_agreement.html",
   "versionHistory": [
+    {
+      "version": "6.31.1",
+      "date": "2026-12-19",
+      "changes": "We’ve brought back a feature you missed! With a Family subscription, you can once again delete individual entries from your visit history.\n\nIn the last update, we broke Bluetooth keyless access for some of you. We’ve fixed it in this one 🙏\n\nThanks for sticking with us, cheering us on, and calling us out when we get it wrong. We read your reviews and bring your ideas to life whenever we can.\n\nHappy New Year! May your home be filled with warmth and comfort."
+    },
     {
       "version": "6.31.0",
       "date": "2026-12-04",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/nash-dom/sputnik.axmor.com",
+    "checkedAt": "2026-12-26T07:35:15.509Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Nash dom APK for Android - Free Download",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:31:16.940Z"
+  "fetchedAt": "2026-12-26T07:35:15.280Z"
 }

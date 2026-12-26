@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/embed/gDZ5Mz3YrCk?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.2,
-  "ratings": 221708,
+  "ratings": 221801,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.6.0",
+  "version": "3.7.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Mar 25, 2015",
-  "updated": "2026-11-09",
-  "recentChanges": "Если вам нужно заменить SIM-карту на eSIM, но нет возможности посетить наш салон — теперь это можно сделать прямо в Мой МТС. На устройствах, которые поддерживают eSIM, новый пункт меню отобразится в разделе «Ещё — Управление номером». \n\nЗаодно поработали над ошибками, которые могли наблюдаться на некоторых устройствах — это работа виджетов, авторизация в приложении и даже зависания. Всё это исправили, и теперь «Мой МТС» работает ещё стабильнее.\n\nСпасибо, что пользуетесь нашим приложением! ❤",
+  "updated": "2026-12-21",
+  "recentChanges": "Исправили некоторые ошибки",
   "playUrl": "https://play.google.com/store/apps/details?id=by.mts.client&hl=en&gl=us",
   "privacyPolicy": "https://www.mts.by/or_services/apps/prilozhenie-moy-mts/politika-konfidencialnosti/",
   "versionHistory": [
+    {
+      "version": "3.7.0",
+      "date": "2026-12-21",
+      "changes": "Исправили некоторые ошибки"
+    },
     {
       "version": "3.6.0",
       "date": "2026-11-09",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-21T07:31:24.040Z"
+  "fetchedAt": "2026-12-26T07:26:56.460Z"
 }

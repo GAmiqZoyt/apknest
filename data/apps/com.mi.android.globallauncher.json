@@ -9,7 +9,8 @@
   "genre": "Personalization",
   "genreId": "PERSONALIZATION",
   "categories": [
-    "apps"
+    "apps",
+    "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/MT41vREP-Lgzk7v0-IaFRoGRpyYamitRcOnLVJABYaDCgNn0-NuI1Zz2WbT-ci7RQF2oEbLgzj98s3drdvIDpmw",
   "headerImage": "https://play-lh.googleusercontent.com/0CBPZg5aWoHl2M1UIXesUHOZqLdqBtwzgnD3-ixjehdMCCZDvPfzJ-eoS3VEQNVscuSyRkf7hmdEbu9QrNLEmw",
@@ -25,7 +26,7 @@
   ],
   "video": "https://www.youtube.com/embed/dz4T9hRCRnQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 712045,
+  "ratings": 712120,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "version": "2.7.4.39",
@@ -46,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/poco-launcher/com.mi.android.globallauncher",
+    "checkedAt": "2026-12-26T07:21:52.944Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download POCO Launcher 2.0 APK for Android",
@@ -146,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:38:02.845Z"
+  "fetchedAt": "2026-12-26T07:21:52.409Z"
 }

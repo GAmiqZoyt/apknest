@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/RVhLNbMAuuE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 1114752,
+  "ratings": 1114780,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "12.12.2",
+  "version": "12.13.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 11, 2012",
-  "updated": "2026-12-08",
-  "recentChanges": "",
+  "updated": "2026-12-22",
+  "recentChanges": "We&#39;ve improved 1Weather for you!\nNow, enjoy a smoother and smarter weather experience!\n❄️ Real-time updates with the enhanced Minutely Rain &amp; Snow feature.\n❄️ Simplified navigation for faster access to forecasts.\n❄️ Enjoy smoother performance with essential bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.handmark.expressweather&hl=en&gl=us",
   "privacyPolicy": "https://1weatherapp.com/brand/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "12.13.2",
+      "date": "2026-12-22",
+      "changes": "We&#39;ve improved 1Weather for you!\nNow, enjoy a smoother and smarter weather experience!\n❄️ Real-time updates with the enhanced Minutely Rain &amp; Snow feature.\n❄️ Simplified navigation for faster access to forecasts.\n❄️ Enjoy smoother performance with essential bug fixes."
+    },
     {
       "version": "12.12.2",
       "date": "2026-12-08",
@@ -57,7 +62,10 @@
     "com.sparks.solitaireace",
     "com.oneweather.skyla"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/1weather-forecasts-radar/com.handmark.expressweather",
+    "checkedAt": "2026-12-26T07:34:27.832Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "1Weather Forecasts & Radar APK for Android Download",
@@ -160,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:17.211Z"
+  "fetchedAt": "2026-12-26T07:34:27.576Z"
 }

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/nUiQpd7Q8pFz2dqhb2TuqCEcRGf-TVCvzoOinQ7pOucxqEwIrERdUn_hVjGt3C_PNAs_QGG4pLeCBhoK34oC"
   ],
   "video": "https://www.youtube.com/embed/e4n0KnDKqps?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 3.4,
-  "ratings": 665,
+  "score": 3.1,
+  "ratings": 902,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 4, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "* Start up properly if Play Games Services are disabled\n* Remove a race condition in tutorial\n* Treason time event doesn&#39;t increase number of fired employees any more\n* Improved big number displays\n* Fixed rtpc issue during drag &amp; drop of employees\n* Fixed Kier difficulty + added pause lock during mail\n* Tooltip fixes\n* Safety check on hilight\n* Prevent score going below zero",
+  "updated": "2026-12-17",
+  "recentChanges": "* Added visual option to switch off lens distortion \n* Added sanity check on workers positions\n* Fix rounding issue that can make a player lose while apparently reaching the target\n* Updated &quot;mitigating risk&quot; % value in French\n* Several layout fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.breakpointgames.manifesto&hl=en&gl=us",
   "privacyPolicy": "https://nomorerobots.io/manifesto-capitalism-roguelike-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-17",
+      "changes": "* Added visual option to switch off lens distortion \n* Added sanity check on workers positions\n* Fix rounding issue that can make a player lose while apparently reaching the target\n* Updated &quot;mitigating risk&quot; % value in French\n* Several layout fixes"
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-11",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:36:05.230Z"
+  "fetchedAt": "2026-12-26T07:37:42.307Z"
 }

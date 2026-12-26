@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/vJH80JdW87k?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 241695,
+  "ratings": 241714,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.14.2",
+  "version": "1.14.3",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 8, 2015",
   "updated": "2026-12-24",
-  "recentChanges": "✓ Fixed an issue with the toolbar SearchView back button on Moto devices.",
+  "recentChanges": "✓ Fixed an album artwork loading issue.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.rhmsoft.pulsar&hl=en&gl=us",
   "privacyPolicy": "https://rhmsoft.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.14.3",
+      "date": "2026-12-24",
+      "changes": "✓ Fixed an album artwork loading issue."
+    },
     {
       "version": "1.14.2",
       "date": "2026-11-27",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pulsar-music-player/com.rhmsoft.pulsar",
+    "checkedAt": "2026-12-26T07:33:16.499Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Pulsar Music Player APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-24T07:54:56.640Z"
+  "fetchedAt": "2026-12-26T07:33:16.289Z"
 }

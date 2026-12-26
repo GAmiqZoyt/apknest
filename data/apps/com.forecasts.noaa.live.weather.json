@@ -23,11 +23,11 @@
     "https://play-lh.googleusercontent.com/vbHriCk78K5vFE0509AMhjgmUFlO-gpJO3_lix1RHVulhu3E8AvfdIy_JyxRh2pCLK6CKTbYq4qDkDfx2pQJkw"
   ],
   "video": "",
-  "score": 4.4,
-  "ratings": 22695,
+  "score": 4.5,
+  "ratings": 22801,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.5.11",
+  "version": "1.5.17",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,13 +39,21 @@
   "privacyPolicy": "https://sites.google.com/view/privacy-policy-lw3/",
   "versionHistory": [
     {
+      "version": "1.5.17",
+      "date": "2026-12-16",
+      "changes": ""
+    },
+    {
       "version": "1.5.11",
       "date": "2026-12-05",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/live-weather/com.forecasts.noaa.live.weather",
+    "checkedAt": "2026-12-26T07:34:23.578Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Live Weather: Daily Forecast APK Download",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:39:40.942Z"
+  "fetchedAt": "2026-12-26T07:34:23.144Z"
 }

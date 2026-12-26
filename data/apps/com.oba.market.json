@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 9387,
+  "ratings": 9410,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.3.1",
+  "version": "3.3.3",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 15, 2021",
-  "updated": "2026-12-11",
+  "updated": "2026-12-25",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.oba.market&hl=en&gl=us",
   "privacyPolicy": "https://doc-hosting.flycricket.io/oba-market/25dbf0d6-0d2b-4860-9fc6-9a92db81518b/privacy",
   "versionHistory": [
+    {
+      "version": "3.3.3",
+      "date": "2026-12-25",
+      "changes": ""
+    },
     {
       "version": "3.3.1",
       "date": "2026-12-11",
@@ -50,7 +55,13 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.gettaxi.android",
+    "ba.korpa.user",
+    "ch.migros.app",
+    "app.kosherscan.kosher_scan",
+    "az.azal.app"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/oba-plus/com.oba.market",
     "checkedAt": "2026-12-13T14:39:42.410Z"
@@ -150,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:30:34.331Z"
+  "fetchedAt": "2026-12-26T07:26:03.902Z"
 }

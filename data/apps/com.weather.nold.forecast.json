@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/ZLFdx0R9wYw?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 222725,
+  "ratings": 222917,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "1.1.42",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/live-weather-weather-forecast/com.weather.nold.forecast",
+    "checkedAt": "2026-12-26T07:34:19.080Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Live Weather: Weather Forecast APK - Download Original App",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:12.851Z"
+  "fetchedAt": "2026-12-26T07:34:18.735Z"
 }

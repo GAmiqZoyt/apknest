@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/dodDjq5F0ICiJIPY6U78I2vNg-hlRMU1owt9YqFa_UBb3u4Zg_gOqEBmWBap8qYM01OU_pLaTbvp6utvL2Fw5g"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
+  "score": 4.3,
+  "ratings": 83,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 27, 2026",
-  "updated": "2026-11-16",
-  "recentChanges": "What&#39;s new in 1.0.4\n• Recording bubble now tucks into the screen edge so it stays out of your way\n• Long screenshot: just scroll and it captures by itself. Long-press the screenshot button in the floating ball to start one\n• YouTube live in real 1080p, with blurred or black side bars and rotation during a live\n• Fixed 1080p/2K/4K recordings saving at 720p\n• Fixed later recordings failing on some Samsung phones\n• Recordings stopped by the phone are now explained\n• Editor crash fixes",
+  "updated": "2026-12-22",
+  "recentChanges": "• Recordings are now saved even if your phone closes the app mid-recording (common in heavy games). You&#39;ll get a notification when it&#39;s ready\n• Clear tips when a recording is interrupted, so it doesn&#39;t happen again\n• No more misleading &quot;phone is hot&quot; messages showing up in your videos\n• Rotating your phone no longer restarts the recording\n• More reliable video export in the editor\n• Clearer YouTube Live messages\n• Stability and crash fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gorecorder.app&hl=en&gl=us",
   "privacyPolicy": "https://gorecorder.sohelranatech.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-22",
+      "changes": "• Recordings are now saved even if your phone closes the app mid-recording (common in heavy games). You&#39;ll get a notification when it&#39;s ready\n• Clear tips when a recording is interrupted, so it doesn&#39;t happen again\n• No more misleading &quot;phone is hot&quot; messages showing up in your videos\n• Rotating your phone no longer restarts the recording\n• More reliable video export in the editor\n• Clearer YouTube Live messages\n• Stability and crash fixes"
+    },
     {
       "version": "1.0.4",
       "date": "2026-11-16",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:35:56.584Z"
+  "fetchedAt": "2026-12-26T07:32:12.343Z"
 }

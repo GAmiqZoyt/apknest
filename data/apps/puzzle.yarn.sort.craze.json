@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 18553,
+  "ratings": 20710,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.1.0",
+  "version": "2.1.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 20, 2026",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "recentChanges": "- Update level \n- Fix bug",
   "playUrl": "https://play.google.com/store/apps/details?id=puzzle.yarn.sort.craze&hl=en&gl=us",
   "privacyPolicy": "https://bravehk.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.1.2",
+      "date": "2026-12-25",
+      "changes": "- Update level \n- Fix bug"
+    },
     {
       "version": "2.1.0",
       "date": "2026-12-22",
@@ -179,5 +184,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:45:55.962Z"
+  "fetchedAt": "2026-12-26T07:20:40.800Z"
 }

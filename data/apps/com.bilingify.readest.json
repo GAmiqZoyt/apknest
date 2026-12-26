@@ -1,0 +1,148 @@
+{
+  "appId": "com.bilingify.readest",
+  "slug": "readest-epub-pdf-reader",
+  "title": "Readest: EPUB & PDF Reader",
+  "summary": "Read EPUB, PDF &amp; more. Sync, annotate, translate and listen on every device.",
+  "description": "Readest is a modern, open-source ebook reader for people who read a lot, and want their books, notes and progress to follow them everywhere.\n\nOpen EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT and Markdown, and tune the reading experience down to the last detail.\n\nRead your way\n• Paginated or scrolling modes with smooth page-turn animations\n• Custom fonts, themes, spacing, margins and columns\n• Vertical text for CJK books\n• Built for e-ink, with contrast tuned for slow-refresh screens\n• Open up to four books side by side for research and comparison\n\nYour whole library\n• Browse and download from OPDS catalogs and public libraries\n• Connect to Calibre and Calibre-Web, covers and metadata included\n• Organize with custom bookshelf groups\n• Full-text search inside a book\n\nNotes that last\n• Highlights, bookmarks and structured notes\n• Copy a highlight together with a deep link back to the passage\n• Export your annotations\n\nListen and understand\n• Text-to-speech with downloadable offline voices and Android Auto support\n• Translate a sentence, a page, or an entire book\n• Wikipedia and dictionary lookup without leaving the page\n\nSync everywhere\n• Readest Cloud, or bring your own: Google Drive, OneDrive, WebDAV, S3\n• KOReader sync keeps your progress in step with your e-reader\n• Android, iOS, macOS, Windows, Linux and the web\n\nReadest is open source. Questions or ideas: support@readest.com\nPrivacy policy: https://readest.com/privacy-policy",
+  "developer": "Readest",
+  "developerWebsite": "https://readest.com",
+  "genre": "Books & Reference",
+  "genreId": "BOOKS_AND_REFERENCE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/kTaoCGcPLBhbNoaO2jUJITo-5Lu8ATnvBkfVKROkcAZ9EQuyD7jXcbfrZY1EQpbJNjBWHxMnM_Cbpv1HW40",
+  "headerImage": "https://play-lh.googleusercontent.com/Q7Js2SaL_xMsZHyyHdqF1JMlXyun4d3R1rZ6X916AwpuVnoaHHWcd_5NiShb5Suo8GJuFKhk4r62CAgBuilDJw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/WNP1gKOhqxQKSCHr9Z-SvKPwTk4jUGwgrgKqMCoTUVonZCFzwjSq-r60zinT4Qr2jjFpOeTESipMk3l0N2JDAls",
+    "https://play-lh.googleusercontent.com/gejrfrKf4HOMnD2Te0M22_GclslNuKay_UydHTXjQH7kpYXGlv7zp5iEa5y_75C3KAfj-FmEZObtVE24cWqASx8",
+    "https://play-lh.googleusercontent.com/LKsjX-CvXOj_f6lxzXw-HfB509NXxzT20Lttbn1Q-qdBQknkeA70I4B5CaCLzYIOAWTEnXK8s-nx_RhL2_RI_g",
+    "https://play-lh.googleusercontent.com/i_-ugFqXJdHSMVq-QhT7kJuoauXCkREsdsz6b45pjewv1mdrDikDMGctDy6_eosrRdgVEykCt0WKHoEFWoIT3A",
+    "https://play-lh.googleusercontent.com/KIxfDk1dcDIsXafVFG-K0BFksW4H-wHqtclCd1UKgd89nfIyYYXG2mbw2_oYlUGhY4IK5v3T_Z_3i3ULnAWLCg",
+    "https://play-lh.googleusercontent.com/YN1ahdsHRqw1biEH01S_aYA5ONvGxZvmwszqmn2vD3lveqvSXHyL9Lx8FSjt1CLnDJ_5Cl5UWj-aIQIX14dojg",
+    "https://play-lh.googleusercontent.com/nzYkuc6s07t3Qsoe-4agzVHowlLnYPYYedBkQizM8maOap0_Pv0cpnclOJo4z6sFy2ZXpE3aDDf2EEEUZ4bNog",
+    "https://play-lh.googleusercontent.com/5qRc2GfGYuW0IB3nB4i09lxeNjgbCRAf180deyLVQIJeVMG_ifeDq9T-xd0crtblzRjnp0SPlzdPmNVCElrxtg"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 1768,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "0.12.26",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jun 20, 2025",
+  "updated": "2026-11-27",
+  "recentChanges": "• X-Ray: You can now build a spoiler-free X-Ray of the book you&#39;re reading, with its characters, places and terms up to your current page, and look names up in the dictionary popup\n• Reading: You can now read a PDF side by side with another book and drag the divider to resize them, share a passage as a QR code\n• Reading: Page turns are faster, Auto Scroll wipes in each new page with finer speed steps, two-page mode keeps spreads together\n• Library: You can now sort by seve...",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.bilingify.readest&hl=en&gl=us",
+  "privacyPolicy": "https://readest.com/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "0.12.26",
+      "date": "2026-11-27",
+      "changes": "• X-Ray: You can now build a spoiler-free X-Ray of the book you&#39;re reading, with its characters, places and terms up to your current page, and look names up in the dictionary popup\n• Reading: You can now read a PDF side by side with another book and drag the divider to resize them, share a passage as a QR code\n• Reading: Page turns are faster, Auto Scroll wipes in each new page with finer speed steps, two-page mode keeps spreads together\n• Library: You can now sort by seve..."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/readest-epub-pdf-reader/com.bilingify.readest",
+    "checkedAt": "2026-12-26T07:31:26.254Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Readest EPUB & PDF Reader APK",
+    "metaDescription": "Download the official Readest APK to read EPUB and PDF books, sync your reading progress across devices, and organize your digital library.",
+    "intro": [
+      "Readest: EPUB & PDF Reader is a versatile reading application designed for avid readers who want a seamless way to enjoy their digital books. Whether you love novels, study materials, or comic files, this app helps you open and manage your entire collection in one convenient place on your mobile device.",
+      "Created by Readest, this tool stands out by offering synchronization across multiple platforms, helpful translation tools, and a distraction-free reading environment without any advertisements. It supports a wide variety of file formats and lets you customize the layout to match your personal reading preferences."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Wide Format Support",
+        "text": "Open popular formats including EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT, and Markdown files smoothly."
+      },
+      {
+        "title": "Cross-Device Syncing",
+        "text": "Keep your reading progress, notes, and library in sync using Readest Cloud, Google Drive, OneDrive, WebDAV, S3, or KOReader."
+      },
+      {
+        "title": "Built-In Audio and Translation",
+        "text": "Listen to your books using text-to-speech with offline voices, or translate sentences and entire pages instantly."
+      },
+      {
+        "title": "Customizable Layouts",
+        "text": "Adjust fonts, themes, line spacing, margins, and columns, or use vertical text formatting for CJK books."
+      },
+      {
+        "title": "Research Tools",
+        "text": "Open up to four books side by side for easy comparison, look up words in the dictionary, and search full text inside a book."
+      },
+      {
+        "title": "Library Connections",
+        "text": "Connect your Calibre or Calibre-Web library and browse public libraries using OPDS catalogs."
+      }
+    ],
+    "benefits": [
+      "Enjoy reading without any interruptions from advertisements.",
+      "Keep all your highlights, bookmarks, and structured notes safely stored and easy to export.",
+      "Tune the display perfectly for e-ink screens or standard mobile displays.",
+      "Access your books and reading progress from almost any device or operating system."
+    ],
+    "useCases": [
+      {
+        "title": "Studying and Researching",
+        "text": "Open multiple reference books side by side to compare information and take structured notes."
+      },
+      {
+        "title": "Listening on the Go",
+        "text": "Use text-to-speech functionality and Android Auto support to listen to your books while commuting."
+      },
+      {
+        "title": "Managing Personal Libraries",
+        "text": "Connect to your Calibre library to organize your books with custom bookshelf groups."
+      }
+    ],
+    "pros": [
+      "Completely free of advertisements",
+      "Supports a massive range of file formats",
+      "Flexible cloud synchronization options",
+      "Built-in dictionary and translation features"
+    ],
+    "cons": [
+      "Contains in-app purchases",
+      "Requires Android 8.0 or newer to run"
+    ],
+    "whatsNew": "The latest update brings faster page turns, a spoiler-free X-Ray feature for characters and terms, side-by-side PDF reading with adjustable dividers, and improved auto-scroll speeds.",
+    "faqs": [
+      {
+        "q": "Is Readest free to download?",
+        "a": "Yes, Readest is a free app available for download, though it includes optional in-app purchases."
+      },
+      {
+        "q": "Is the APK safe to install from ApkNest?",
+        "a": "Yes, ApkNest provides original and unmodified app files so you can install them safely."
+      },
+      {
+        "q": "Does Readest contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or higher to install and use this application."
+      },
+      {
+        "q": "Can I sync my progress across different devices?",
+        "a": "Yes, you can sync your books and notes using Readest Cloud or your own cloud storage services like Google Drive and OneDrive."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.12.26",
+    "writtenAt": "2026-12-26T07:50:20.296Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-26",
+  "fetchedAt": "2026-12-26T07:31:26.013Z"
+}

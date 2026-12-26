@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.challan.info.dekho.ai&hl=en&gl=us",
   "privacyPolicy": "https://challan-check-backend.primetrace.app/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-25",
+      "changes": ""
+    },
     {
       "version": "1.0.7",
       "date": "2026-12-23",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-23",
-  "fetchedAt": "2026-12-25T07:48:52.196Z"
+  "fetchedAt": "2026-12-26T07:23:01.974Z"
 }

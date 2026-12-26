@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 527521,
+  "ratings": 527711,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.350.1",
-  "androidVersion": "7.0",
+  "version": "1.351.6",
+  "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 28, 2021",
-  "updated": "2026-12-09",
+  "updated": "2026-12-25",
   "recentChanges": "Optimize Gameplay",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dino.race.master&hl=en&gl=us",
   "privacyPolicy": "https://zegostudio.com/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.351.6",
+      "date": "2026-12-25",
+      "changes": "Optimize Gameplay"
+    },
     {
       "version": "1.350.1",
       "date": "2026-11-30",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:46:07.792Z"
+  "fetchedAt": "2026-12-26T07:20:51.980Z"
 }

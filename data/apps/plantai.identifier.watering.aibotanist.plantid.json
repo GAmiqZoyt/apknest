@@ -22,19 +22,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10,000+",
-  "minInstalls": 10000,
-  "version": "1.13.49",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.15.69",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-14",
-  "recentChanges": "- New bottom bar: the camera button is built in, one tap from every tab\n- Stability improvements",
+  "updated": "2026-12-22",
+  "recentChanges": "- Saved plants follow your language: change the app&#39;s language and the care tips and health checks of your plants change with it\n- More to try for free: more plant scans, health checks and saved plants",
   "playUrl": "https://play.google.com/store/apps/details?id=plantai.identifier.watering.aibotanist.plantid&hl=en&gl=us",
   "privacyPolicy": "https://legal.appvestor.com/privacy-policy-plantai-identifier-watering-aibotanist-plantid/",
   "versionHistory": [
+    {
+      "version": "1.15.69",
+      "date": "2026-12-22",
+      "changes": "- Saved plants follow your language: change the app&#39;s language and the care tips and health checks of your plants change with it\n- More to try for free: more plant scans, health checks and saved plants"
+    },
     {
       "version": "1.13.49",
       "date": "2026-12-14",
@@ -139,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:37:51.188Z"
+  "fetchedAt": "2026-12-26T07:38:05.538Z"
 }

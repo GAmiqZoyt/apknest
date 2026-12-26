@@ -1,0 +1,145 @@
+{
+  "appId": "com.kurzdigital.android.codescan",
+  "slug": "code-scan",
+  "title": "Code Scan",
+  "summary": "Scan QR codes and barcodes and verify the digital seals on official documents",
+  "description": "Scan and create every common 1D and 2D barcode and export your history as CSV. Unlike an ordinary scanner, Code Scan also verifies the cryptographic seals on official documents.\n\nWHAT IT READS\n• QR, MicroQR and rMQR (rectangular MicroQR)\n• DataMatrix, including DMRE\n• Aztec, PDF417, MicroPDF417, MaxiCode\n• EAN-8, EAN-13, UPC-A, UPC-E\n• Code 39, Code 93, Code 128, Codabar, ITF / ITF-14\n• GS1 DataBar and DataBar Expanded\n• VDS, VDS-NC and IDB document seals\n\nCodes are decoded on your device: from the live camera or from a photo you pick.\n\nDIGITAL SEALS ON OFFICIAL DOCUMENTS\nThis is what sets Code Scan apart: it does not just read the seal, it checks the cryptographic signature.\n• VDS (Visible Digital Seal, BSI TR-03137) in DataMatrix\n• VDS-NC (ICAO) and IDB (ICAO Datastructure for Barcode) in QR codes\n• Signatures verified against X.509 certificates, kept up to date automatically\n• Import your own X.509 certificates for closed ecosystems\n• MRZ data contained in a seal is parsed and shown in readable form\n• Compare a face with the face picture or the face landmarks of a seal\n\nThis app supports reading and verification of (among others) VDS profiles:\n- Social Insurance Card\n- Residence Permit Document\n- ICAO Visa Document\n- ICAO Emergency Travel Document\n- German Arrival Attestation Document\n- Address Sticker for German Identity Card\n- Place of Residence Sticker for German Passports\n\nVDS-NC profiles:\n- ICAO PoT and PoV (ISO/IEC JTC1 SC17 WG3/TF5)\n\nCREATE YOUR OWN CODES\n• QR, DataMatrix, Aztec, PDF417 and Code 128\n• Live preview while you type\n• Choose the QR error correction level (L / M / Q / H) or the PDF417 level (0 to 8)\n• Share any code as an image\n\nFASTER IN EVERYDAY USE\n• Camera light, with brightness steps on devices that support them\n• Zoom up to 8x, also by pinching, for tiny print and laminated documents\n• Tap to focus\n• Open links, phone numbers and mail addresses of scanned codes\n• Recreate a scanned code in a single tap, with the content already filled in\n\nA HISTORY THAT STAYS ORGANIZED\n• Grouped into Favorites, Today, This Week and Earlier\n• The signature status of every seal at a glance\n• Scanning a code again updates the existing entry instead of piling up duplicates\n• Export and share your scan history as a CSV file\n\nPRIVACY\nDecoding happens entirely on your device, and your history stays there. There is no account, no advertising and no tracking. To verify seals, the app downloads the public signer certificates from our certificate service. The optional face comparison is the one feature that sends an image to a KURZ Digital service, and only when you start it yourself.\n\nFor wishes and suggestions just contact us at info@kurzdigital.com",
+  "developer": "KURZ Digital Solutions GmbH & Co. KG",
+  "developerWebsite": "https://kurzdigital.com/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/2YQ7Y8uAp5xR8pb7oXL5aPdd91Ju555hi94D3N7dqDucyTPaeuwh3FUQ3b1TdJ0P8-y3pW3uV15nv3RATwgIOw",
+  "headerImage": "https://play-lh.googleusercontent.com/ejzrs9Q-X0gQY2G7685jyZ4K3V3gFadYr_5w9C0xeQkTY0rZfQt970nfcrTfbiXXtJeUoSvbyEFPP0B4nyjbng",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/9ynoS3mj2IvEUfLwFP8_8eQMv3cIOg2du05RSTN_HBh7LZauddmElkmEu0n-Af44vtrUL_IUXQTqZS0kET1jLQ",
+    "https://play-lh.googleusercontent.com/SoAzEUauNNP2USSqEzVERs3VlxvlRqLMj9Gwzeh5iKP_rCh9cNbzG2X3x-NXE3T5ps8WITn1Pr75vV8hzVK5CbU",
+    "https://play-lh.googleusercontent.com/cynk2qmFOyYnDaAakLNGKXS-z5rXrjW2JvaNmgkbRUhtUNhzswD181DlO5YSXSooj-5h8gG0yAa2VmWd04bRZA",
+    "https://play-lh.googleusercontent.com/B6DYwA3OBwWUsPGPn0FfW2G3N1ju3fxP3rVHiabPF0vyv3BcQ9pqRrx4NahxQAYHFbtCmZA5G8Z7b_nv4PDFeDU",
+    "https://play-lh.googleusercontent.com/0PKUs3qWPM8UQ_i5dLt2G2TigUWVHduzZ-ADlnpKwZ7uOlmSEycU0D1vhxr50XVgWeKjBZcPgjcrj-mk9wcNdw"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "3.8.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Mar 16, 2022",
+  "updated": "2026-12-22",
+  "recentChanges": "• New: additional post-quantum signatures in digital seals are verified\n• New: show the raw data of a code\n• Clearer result page\n• Bugfixes and improvements\n\nIf you have any questions or suggestions, please contact us at info@kurzdigital.com",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.kurzdigital.android.codescan&hl=en&gl=us",
+  "privacyPolicy": "https://kurzdigital.com/kd_dse_dsvgo_2019-09_en.html",
+  "versionHistory": [
+    {
+      "version": "3.8.0",
+      "date": "2026-12-22",
+      "changes": "• New: additional post-quantum signatures in digital seals are verified\n• New: show the raw data of a code\n• Clearer result page\n• Bugfixes and improvements\n\nIf you have any questions or suggestions, please contact us at info@kurzdigital.com"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/code-scan/com.kurzdigital.android.codescan",
+    "checkedAt": "2026-12-26T07:31:47.667Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Code Scan APK for Android",
+    "metaDescription": "Download Code Scan APK to easily read QR codes, barcodes, and verify official document digital seals directly on your Android device.",
+    "intro": [
+      "Code Scan is a practical tool designed for Android users who need to read various barcodes and QR codes quickly. Developed by KURZ Digital Solutions GmbH & Co. KG, this application runs smoothly on devices running Android 8.0 and above, serving over 10,000 users looking for a reliable scanning utility.",
+      "Unlike a standard scanner, this application stands out by offering cryptographic seal verification for official documents. It lets you check document security features securely right on your device while keeping your personal usage completely private."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Code Reader",
+        "text": "Supports reading a wide variety of 1D and 2D formats, including QR codes, DataMatrix, Aztec, PDF417, and standard retail barcodes."
+      },
+      {
+        "title": "Official Document Verification",
+        "text": "Verifies cryptographic signatures on official documents using VDS, VDS-NC, and IDB document seals with automatically updated certificates."
+      },
+      {
+        "title": "Create Your Own Codes",
+        "text": "Easily generate custom QR, DataMatrix, Aztec, PDF417, and Code 128 codes with live previews and adjustable error correction levels."
+      },
+      {
+        "title": "Organized History",
+        "text": "Keeps track of your past scans neatly sorted into favorites, today, this week, and earlier, with options to export as a CSV file."
+      },
+      {
+        "title": "Everyday Camera Tools",
+        "text": "Includes helpful camera controls like adjustable flash brightness, up to 8x pinch-to-zoom, tap-to-focus, and direct link opening."
+      }
+    ],
+    "benefits": [
+      "Verify the authenticity of official documents on the go.",
+      "Generate and share custom codes quickly as images.",
+      "Keep your scanning history neatly organized without duplicates.",
+      "Enjoy a completely private experience with no ads or tracking."
+    ],
+    "useCases": [
+      {
+        "title": "Verifying Official Documents",
+        "text": "Check the cryptographic signatures on identity cards, residence permits, and travel documents to ensure they are authentic."
+      },
+      {
+        "title": "Quick Everyday Scanning",
+        "text": "Scan standard product barcodes, Wi-Fi passwords, website links, and contact information instantly using your camera or saved photos."
+      },
+      {
+        "title": "Creating Custom Codes",
+        "text": "Generate your own codes for business or personal use and share them instantly with friends or colleagues."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or in-app purchases",
+      "Performs decoding locally on your device for privacy",
+      "Advanced verification for official document digital seals",
+      "Ability to create and export codes easily"
+    ],
+    "cons": [
+      "Requires Android 8.0 or higher",
+      "Face comparison feature sends an image to an external service when triggered manually"
+    ],
+    "whatsNew": "The latest version adds verification for additional post-quantum signatures in digital seals, lets you view raw code data, and brings a clearer result page along with general bug fixes.",
+    "faqs": [
+      {
+        "q": "Is Code Scan free to download and use?",
+        "a": "Yes, the app is completely free to use with no hidden in-app purchases or subscription fees."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, Code Scan does not contain any advertisements."
+      },
+      {
+        "q": "Is my scanning data kept private?",
+        "a": "Yes, decoding and your scan history stay entirely on your device. There are no accounts, tracking, or unnecessary data collection."
+      },
+      {
+        "q": "What kind of codes can this app read?",
+        "a": "It reads common 1D and 2D formats including QR, MicroQR, DataMatrix, Aztec, PDF417, EAN, UPC, Code formats, and official document seals."
+      },
+      {
+        "q": "Can I create my own barcodes and QR codes?",
+        "a": "Yes, you can create QR, DataMatrix, Aztec, PDF417, and Code 128 codes, preview them while typing, and share them as images."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 8.0 or newer to run properly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.8.0",
+    "writtenAt": "2026-12-26T07:54:21.623Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-26",
+  "fetchedAt": "2026-12-26T07:31:47.391Z"
+}

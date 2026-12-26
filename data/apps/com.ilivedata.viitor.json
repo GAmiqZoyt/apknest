@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/VTTDkidt_SBYfHy_klFw5WhHvM_JsMDmkiVI_zEZfySJv_-M5GfvY6lI3GAlp_yt2t1qIhD6LJb7KoxZEsojYw"
   ],
   "video": "",
-  "score": 4,
-  "ratings": 770,
+  "score": 4.1,
+  "ratings": 806,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.3.7",
+  "version": "3.3.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 8, 2024",
-  "updated": "2026-12-18",
-  "recentChanges": "ViiTor Translate\n\n**What&#39;s New:**\n\n• New YouTube video translation: paste a link to view translated subtitles while watching.\n• Smoother screenshot translation: faster response and auto-hides the floating ball to avoid blocking text.\n• Better new feature guide: quick onboarding for new features.\n• Bug fixes: improved translation stability and smoother experience.",
+  "updated": "2026-12-24",
+  "recentChanges": "**What&#39;s New:**\n  Introducing Ultra!\n  Experience faster, more accurate real-time translation with our next-gen AI, delivering the natural flow of a human interpreter. From lectures to your favorite idols&#39; livestreams, catch every word and never miss a moment.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ilivedata.viitor&hl=en&gl=us",
   "privacyPolicy": "https://www.ilivedata.com/agreement/privacy-agreement-android.html",
   "versionHistory": [
+    {
+      "version": "3.3.8",
+      "date": "2026-12-24",
+      "changes": "**What&#39;s New:**\n  Introducing Ultra!\n  Experience faster, more accurate real-time translation with our next-gen AI, delivering the natural flow of a human interpreter. From lectures to your favorite idols&#39; livestreams, catch every word and never miss a moment."
+    },
     {
       "version": "3.3.7",
       "date": "2026-12-18",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/viitor-translate-live-captions/com.ilivedata.viitor",
+    "checkedAt": "2026-12-26T07:35:09.049Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "ViiTor Translate APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:36.853Z"
+  "fetchedAt": "2026-12-26T07:35:08.836Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 919624,
+  "ratings": 919673,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "8.5.4",
+  "version": "8.5.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://www.digitalchemy.us/calculator-plus/privacy-policy",
   "versionHistory": [
     {
+      "version": "8.5.5",
+      "date": "2026-12-13",
+      "changes": "- Fixed minor issues reported by users\n- Please send us your feedback!"
+    },
+    {
       "version": "8.5.4",
       "date": "2026-12-13",
       "changes": "- Fixed minor issues reported by users\n- Please send us your feedback!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/calculator-plus-with-history/com.digitalchemy.calculator.freedecimal",
+    "checkedAt": "2026-12-26T07:33:23.077Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Calculator Plus with History APK for Android",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:36:49.824Z"
+  "fetchedAt": "2026-12-26T07:33:22.813Z"
 }

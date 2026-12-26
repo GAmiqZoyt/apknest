@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/-ltP5gATpY8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 893404,
+  "ratings": 893393,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "8.5.1",
+  "version": "8.5.2",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 14, 2013",
-  "updated": "2026-12-19",
-  "recentChanges": "Think Nightmare is too easy? Welcome to Hell.\n- Added Hell, the hardest difficulty in Eyes. Use an Eye Rune and you’ll summon the monster. Some hallways are blocked, and you won’t get a “RUN!” warning.\n- Various bug fixes and improvements.\nGood luck. You’ll need it.",
+  "updated": "2026-12-23",
+  "recentChanges": "- 9 new achievements for Hell difficulty and Goosebumps mode. Can you unlock them all?\n- Fixed money bag collection in Endless mode.\n- Fixed multiplayer chat scrolling issues.\n- Improved sign-in reliability\n- Minor bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.eyesthegame.eyes&hl=en&gl=us",
   "privacyPolicy": "https://eyesthehorrorgame.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "8.5.2",
+      "date": "2026-12-23",
+      "changes": "- 9 new achievements for Hell difficulty and Goosebumps mode. Can you unlock them all?\n- Fixed money bag collection in Endless mode.\n- Fixed multiplayer chat scrolling issues.\n- Improved sign-in reliability\n- Minor bug fixes and stability improvements."
+    },
     {
       "version": "8.5.1",
       "date": "2026-12-19",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:43:23.559Z"
+  "fetchedAt": "2026-12-26T07:29:02.478Z"
 }

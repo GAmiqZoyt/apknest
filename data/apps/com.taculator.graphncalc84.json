@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 35,
+  "ratings": 37,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 30, 2026",
-  "updated": "2026-11-07",
-  "recentChanges": "Export your history, links that open in the app, small fixes.\n• Export your history as a text file or PDF: 2nd ▸ MEM ▸ Export Entries, or Share in the side menu\n• A shared link opens right in the app, in Y=, the matrix editor or the list it came from\n• Fixes for FreqList errors and purchases; the banner disappears as soon as Pro arrives",
+  "updated": "2026-12-21",
+  "recentChanges": "Thanks for using GraphNCalc84! This update brings bug fixes and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.taculator.graphncalc84&hl=en&gl=us",
   "privacyPolicy": "https://www.taculator.com/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-21",
+      "changes": "Thanks for using GraphNCalc84! This update brings bug fixes and stability improvements."
+    },
     {
       "version": "1.0.2",
       "date": "2026-11-07",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/graphncalc84-graph-calculator/com.taculator.graphncalc84",
+    "checkedAt": "2026-12-26T07:33:26.636Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "GraphNCalc84: Graph Calculator APK for Android",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:36:52.735Z"
+  "fetchedAt": "2026-12-26T07:33:26.421Z"
 }

@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "5,000+",
-  "minInstalls": 5000,
+  "installs": "10,000+",
+  "minInstalls": 10000,
   "version": "1.1.32",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/off-screen-video-recorder/com.offscreen.sasmpleforeground",
+    "checkedAt": "2026-12-26T07:32:24.679Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Off Screen Video Recorder APK",
@@ -147,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:20.240Z"
+  "fetchedAt": "2026-12-26T07:32:24.205Z"
 }

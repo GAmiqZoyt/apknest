@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.0.15",
+  "version": "1.0.16",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 30, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "Langt færre MitID fejl på android. Beklager besværet",
+  "updated": "2026-12-22",
+  "recentChanges": "Nu kan man være kontakter!",
   "playUrl": "https://play.google.com/store/apps/details?id=dk.theta.app&hl=en&gl=us",
   "privacyPolicy": "https://app.theta.dk/privatlivspolitik",
   "versionHistory": [
+    {
+      "version": "1.0.16",
+      "date": "2026-12-22",
+      "changes": "Nu kan man være kontakter!"
+    },
     {
       "version": "1.0.15",
       "date": "2026-12-10",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-22T07:45:06.668Z"
+  "fetchedAt": "2026-12-26T07:30:10.766Z"
 }

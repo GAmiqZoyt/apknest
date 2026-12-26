@@ -22,27 +22,38 @@
   ],
   "video": "",
   "score": 3.2,
-  "ratings": 1337,
+  "ratings": 1415,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.2.3-OneTap",
+  "version": "1.2.6-OneTap",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 6, 2026",
-  "updated": "2026-12-08",
+  "updated": "2026-12-23",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.onetaptool.pdfeditor.pdfreader&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/onetap-tools-policy",
   "versionHistory": [
+    {
+      "version": "1.2.6-OneTap",
+      "date": "2026-12-23",
+      "changes": ""
+    },
     {
       "version": "1.2.3-OneTap",
       "date": "2026-12-08",
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.onetap.gpstracker",
+    "com.onetap.cleaner.storage.ai",
+    "com.onetaptools.allrecoveryfiles",
+    "com.onetaptools.qrcodescanner",
+    "com.vibereply.app"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/pdf-reader-pdf-viewer/com.onetaptool.pdfeditor.pdfreader",
     "checkedAt": "2026-12-15T20:30:51.877Z"
@@ -142,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-18T06:51:18.165Z"
+  "fetchedAt": "2026-12-26T07:30:02.823Z"
 }

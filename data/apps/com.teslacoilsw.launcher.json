@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 1390944,
+  "ratings": 1391017,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "90800 (9.0.8)",
+  "version": "90900 (9.0.9)",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 23, 2012",
   "updated": "2026-12-22",
-  "recentChanges": "• New, rolling out gradually: Themes, AI widgets and Nova Agents\n• You can turn off these and any new beta features in Nova Settings &gt; Beta features\n• Faster start and crash fixes\n• Widgets fit their space better\n• Search finds shortcuts inside your apps\n• Icon swipe shortcuts, like Direct dial, work again\n• The Assistant button works again\n• Restoring a backup on the same phone keeps widgets\n• Better TalkBack support",
+  "recentChanges": "• New gestures! Swipe in from the left or right screen edge to jump to any app or action you choose (Nova Prime)\n• The Assistant button and gesture open your default assistant again\n• Many more screens are translated, in all 42 languages\n• Fixed the Nova Settings icon sometimes opening another page\n• AI widgets (Nova Plus, rolling out gradually): add them in one tap, and ask for several in a row",
   "playUrl": "https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher&hl=en&gl=us",
   "privacyPolicy": "http://novalauncher.com/privacy/",
   "versionHistory": [
+    {
+      "version": "90900 (9.0.9)",
+      "date": "2026-12-22",
+      "changes": "• New gestures! Swipe in from the left or right screen edge to jump to any app or action you choose (Nova Prime)\n• The Assistant button and gesture open your default assistant again\n• Many more screens are translated, in all 42 languages\n• Fixed the Nova Settings icon sometimes opening another page\n• AI widgets (Nova Plus, rolling out gradually): add them in one tap, and ask for several in a row"
+    },
     {
       "version": "90800 (9.0.8)",
       "date": "2026-12-22",
@@ -161,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:47:21.675Z"
+  "fetchedAt": "2026-12-26T07:21:40.283Z"
 }

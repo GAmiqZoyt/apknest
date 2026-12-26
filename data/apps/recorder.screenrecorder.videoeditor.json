@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 845427,
+  "ratings": 847099,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.6.4.1",
+  "version": "1.6.5.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 7, 2023",
-  "updated": "2026-12-08",
+  "updated": "2026-12-24",
   "recentChanges": "🌟 NEW\n💾 Added draft support for editing.\n✅ Crash fixs and performance improvement.",
   "playUrl": "https://play.google.com/store/apps/details?id=recorder.screenrecorder.videoeditor&hl=en&gl=us",
   "privacyPolicy": "https://meeraiapps.com/PrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "1.6.5.2",
+      "date": "2026-12-24",
+      "changes": "🌟 NEW\n💾 Added draft support for editing.\n✅ Crash fixs and performance improvement."
+    },
     {
       "version": "1.6.4.1",
       "date": "2026-12-08",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:35:48.468Z"
+  "fetchedAt": "2026-12-26T07:32:09.483Z"
 }

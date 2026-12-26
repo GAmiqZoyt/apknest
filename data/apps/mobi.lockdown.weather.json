@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 105192,
+  "ratings": 105249,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "Varies with device",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 28, 2017",
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "recentChanges": "– Added animated weather scenes and more photo options, including nearby and worldwide photos.\n– Added a dedicated layout for Android TV.\n– Added a Severe Weather map layer.\n– Enhanced widget customization with adjustable text colors, sizes, and padding for individual elements, plus chart gradient colors.\n– Improved widget icon clarity, shadows, and spacing.",
   "playUrl": "https://play.google.com/store/apps/details?id=mobi.lockdown.weather&hl=en&gl=us",
   "privacyPolicy": "https://todayweather.co/privacy.html",
@@ -59,7 +59,10 @@
     "com.exovoid.weather.app",
     "com.rainbowmeteo.weather.rainbow.ai"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/today-weather-data-by-noaa-nws/mobi.lockdown.weather",
+    "checkedAt": "2026-12-26T07:34:11.510Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Today Weather APK - Download Free Android App",
@@ -164,5 +167,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:09.945Z"
+  "fetchedAt": "2026-12-26T07:34:10.907Z"
 }

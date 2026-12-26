@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1269897,
+  "ratings": 1271857,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.2.1",
+  "version": "2.2.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 25, 2022",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "recentChanges": "🚀 New Features: Easier Document Management!\n📝 Text to PDF: Enter or edit text and easily create PDF files\n🔍 Full-Text Offline Search: Search entire documents without an internet connection\n\n✅ Performance Improvements\n⚡ Improved performance and interactions for a smoother experience\n🔧 Fixed minor bugs and enhanced overall stability",
   "playUrl": "https://play.google.com/store/apps/details?id=pdf.pdfreader.viewer.editor.free&hl=en&gl=us",
   "privacyPolicy": "https://pdfreader.deepthought.industries/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "2.2.3",
+      "date": "2026-12-23",
+      "changes": "🚀 New Features: Easier Document Management!\n📝 Text to PDF: Enter or edit text and easily create PDF files\n🔍 Full-Text Offline Search: Search entire documents without an internet connection\n\n✅ Performance Improvements\n⚡ Improved performance and interactions for a smoother experience\n🔧 Fixed minor bugs and enhanced overall stability"
+    },
     {
       "version": "2.2.1",
       "date": "2026-12-16",
@@ -63,7 +68,10 @@
     "phonetracker.locationtracker.gpstracker.familylocator",
     "quotes.motivation.dailymotivation.motivationalquotes"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-26T07:31:19.959Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "PDF Reader - Easy PDF APK for Android",
@@ -165,5 +173,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:31:11.052Z"
+  "fetchedAt": "2026-12-26T07:31:19.730Z"
 }

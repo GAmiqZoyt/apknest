@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/YObVFwtOeK0gpM_-0O_Fa6iCcYs4oLwsrFq8Qwo6skUIoK5uSDEccXntDo4aqnCSSpwhLDO0fXNCLJJlQwlMHg"
   ],
   "video": "https://www.youtube.com/embed/X2_CRpz3TdA?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.7,
-  "ratings": 15412,
+  "score": 4.8,
+  "ratings": 16303,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.30.0",
+  "version": "1.31.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 15, 2026",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "recentChanges": "◆ Feature updates. \n◆ Performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.oakever.gemcoloring&hl=en&gl=us",
   "privacyPolicy": "https://oakevergames.com/pp.html",
   "versionHistory": [
+    {
+      "version": "1.31.0",
+      "date": "2026-12-25",
+      "changes": "◆ Feature updates. \n◆ Performance improvements."
+    },
     {
       "version": "1.30.0",
       "date": "2026-12-16",
@@ -50,7 +55,18 @@
       "changes": "◆ Feature updates. \n◆ Performance improvements."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.oakever.meowdoku",
+    "com.oakever.sortparade",
+    "com.oakever.arrows",
+    "com.oakever.gemcoloring",
+    "kidultlovin.word.zen",
+    "com.oakever.zencolor",
+    "com.oakever.tiletrip",
+    "com.oakever.paintbynumber",
+    "com.oakever.ring",
+    "com.oakever.hiddenfest"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/colorever-gem-art-puzzle/com.oakever.gemcoloring",
     "checkedAt": "2026-12-10T15:28:28.693Z"
@@ -149,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:34:19.006Z"
+  "fetchedAt": "2026-12-26T07:20:49.887Z"
 }

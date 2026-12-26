@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 6526,
+  "ratings": 6549,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.30.1.ru",
+  "version": "3.31.0.ru",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-02",
-  "recentChanges": "",
+  "updated": "2026-12-23",
+  "recentChanges": "bug fix.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.game.friends.ru&hl=en&gl=us",
   "privacyPolicy": "https://ru.toptop.net/privacy_new.html",
   "versionHistory": [
+    {
+      "version": "3.31.0.ru",
+      "date": "2026-12-23",
+      "changes": "bug fix."
+    },
     {
       "version": "3.30.1.ru",
       "date": "2026-12-02",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:28:01.311Z"
+  "fetchedAt": "2026-12-26T07:27:00.791Z"
 }

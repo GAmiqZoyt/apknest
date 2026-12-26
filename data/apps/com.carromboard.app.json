@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10+",
-  "minInstalls": 10,
-  "version": "1.0.3",
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.0.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 15, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "Every striker upgrade now adds real power, online too. New, richer coin sounds.",
+  "updated": "2026-12-25",
+  "recentChanges": "• New top bar on Home: your level, XP and rank, your coins, and one gear button for language, sound, How to play and Settings\n• The Gear page scrolls much more smoothly, even with hundreds of strikers and pucks\n• The app now shows its real version number\n• Small fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.carromboard.app&hl=en&gl=us",
   "privacyPolicy": "https://carromboard.sigmative.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-25",
+      "changes": "• New top bar on Home: your level, XP and rank, your coins, and one gear button for language, sound, How to play and Settings\n• The Gear page scrolls much more smoothly, even with hundreds of strikers and pucks\n• The app now shows its real version number\n• Small fixes"
+    },
     {
       "version": "1.0.3",
       "date": "2026-12-17",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:37:03.202Z"
+  "fetchedAt": "2026-12-26T07:37:47.287Z"
 }

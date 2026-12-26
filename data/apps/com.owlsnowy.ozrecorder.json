@@ -27,17 +27,22 @@
   "ratings": 0,
   "installs": "100+",
   "minInstalls": 100,
-  "version": "1.0.16",
+  "version": "1.0.17",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 5, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "- Home now shows only recordings, screenshots and edits created in OzRecorder.\n- Start a new project to browse videos and photos on your device.\n- Find video tools faster with five groups and clearer controls.\n- Shorter filenames make it easier to find your recordings and edits.\n- Refreshed the PRO screen and Settings card.",
+  "updated": "2026-12-23",
+  "recentChanges": "- Restored the rounded bottom navigation bar and the highlight around the selected tab.\n- Updated the PRO crown with a simpler, flat design.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.owlsnowy.ozrecorder&hl=en&gl=us",
   "privacyPolicy": "https://owlsnowy.com/privacy/ozrecorder",
   "versionHistory": [
+    {
+      "version": "1.0.17",
+      "date": "2026-12-23",
+      "changes": "- Restored the rounded bottom navigation bar and the highlight around the selected tab.\n- Updated the PRO crown with a simpler, flat design."
+    },
     {
       "version": "1.0.16",
       "date": "2026-12-15",
@@ -45,7 +50,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ozrecorder-screen-recorder/com.owlsnowy.ozrecorder",
+    "checkedAt": "2026-12-26T07:32:22.996Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "OzRecorder: Screen Recorder APK for Android",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:22.403Z"
+  "fetchedAt": "2026-12-26T07:32:22.780Z"
 }

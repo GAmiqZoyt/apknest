@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.1.26",
+  "version": "1.1.30",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 27, 2026",
-  "updated": "2026-12-15",
-  "recentChanges": "• Smoother aiming, board rendering, and frame performance\n• Fixed text &amp; dialog layouts on compact phones and tablets\n• Improved shop upgrade sheets, challenge road map, and match results\n• General stability and bug fixes",
+  "updated": "2026-12-22",
+  "recentChanges": "• Watch a short video before a match and earn +2000 free coins\n• Ads load more reliably, with a short loading screen instead of a blank wait\n• Updated Google ads SDK\n• Smoother gameplay, stability improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.carrommaster.carrom_master&hl=en&gl=us",
   "privacyPolicy": "https://carrom-master-game.netlify.app/privacy/",
   "versionHistory": [
+    {
+      "version": "1.1.30",
+      "date": "2026-12-22",
+      "changes": "• Watch a short video before a match and earn +2000 free coins\n• Ads load more reliably, with a short loading screen instead of a blank wait\n• Updated Google ads SDK\n• Smoother gameplay, stability improvements and bug fixes"
+    },
     {
       "version": "1.1.26",
       "date": "2026-12-15",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T07:37:07.651Z"
+  "fetchedAt": "2026-12-26T07:37:48.676Z"
 }

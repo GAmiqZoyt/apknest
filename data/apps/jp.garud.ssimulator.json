@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/4NTGsaj262A?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 3163895,
+  "ratings": 3166015,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.048.24",
+  "version": "1.048.32",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 10, 2018",
-  "updated": "2026-11-15",
-  "recentChanges": "Added &quot;Clear town from memory on pause&quot; to System Setting. (Turning it off stops the town from briefly turning transparent when you return to the app.)\nBug fixes\n・Cars with no one inside move on their own.\n・Eating the cheesecake at the Cake shop shows a cheesecake with a plate.",
+  "updated": "2026-12-25",
+  "recentChanges": "Bug fixes\n・Some clothes cause an error when trying to change their color.\n・The Boy&#39;s existing eye colors have slightly changed.\n・For some costumes, changing the clothes pattern causes the Jetpack&#39;s material to shift.\n・The character gets stuck in the attack motion.\n・Bears may stop appearing in the Robber Bear mission.\n\n・Girl&#39;s hairstyle #17 can now be changed to Glossy Hair.",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.garud.ssimulator&hl=en&gl=us",
   "privacyPolicy": "https://garud.jp/PrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "1.048.32",
+      "date": "2026-12-25",
+      "changes": "Bug fixes\n・Some clothes cause an error when trying to change their color.\n・The Boy&#39;s existing eye colors have slightly changed.\n・For some costumes, changing the clothes pattern causes the Jetpack&#39;s material to shift.\n・The character gets stuck in the attack motion.\n・Bears may stop appearing in the Robber Bear mission.\n\n・Girl&#39;s hairstyle #17 can now be changed to Glossy Hair."
+    },
     {
       "version": "1.048.24",
       "date": "2026-11-15",
@@ -162,5 +167,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-17T07:36:03.814Z"
+  "fetchedAt": "2026-12-26T07:37:41.618Z"
 }

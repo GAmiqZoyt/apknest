@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 344542,
+  "ratings": 344692,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "version": "7.5.0-8.10",
@@ -34,7 +34,7 @@
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 26, 2015",
-  "updated": "2026-11-10",
+  "updated": "2026-12-24",
   "recentChanges": "Get more from your IQAir devices\n\n- Define your own alerts with custom thresholds for PM2.5, CO2, temperature and more, or get notified when your device is offline.\n- Redesigned registration flow for a smoother onboarding with your IQAir purifiers and monitors.\n\nBug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.airvisual&hl=en&gl=us",
   "privacyPolicy": "https://www.iqair.com/privacy-policy",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/iqair-airvisual-air-quality/com.airvisual",
+    "checkedAt": "2026-12-26T07:34:29.298Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "IQAir AirVisual APK - Real-Time Air Quality Tracker",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:38:13.945Z"
+  "fetchedAt": "2026-12-26T07:34:29.025Z"
 }

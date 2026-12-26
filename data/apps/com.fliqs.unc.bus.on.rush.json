@@ -6,8 +6,8 @@
   "description": "A colorful pixel puzzle is waiting. Which bus will you send first?\n\nWelcome to Bus On Rush, a color-matching puzzle game where choosing the right bus makes all the difference. Match buses with blocks of the same color, clear the pixel board, and keep your limited spaces under control.\n\nCute buses, colorful pixel pictures, and thoughtful decisions come together in a puzzle you can enjoy one move at a time.\n\nHOW TO PLAY\n• Look at the pixel board and find the colors you need.\n• Choose a matching bus from the queue.\n• Use each bus’s available count to clear matching blocks.\n• Manage your spaces and plan which bus to send next.\n• Clear the board to complete the level.\n\nCHOOSE YOUR NEXT BUS\nThe right color is only part of the puzzle. Look ahead, consider the buses waiting in line, and choose an order that keeps your options open.\n\nMAKE EVERY SPACE COUNT\nSpace is limited, so each choice matters. Balance the buses you need now with the colors you will need next.\n\nCLEAR COLORFUL PIXEL PICTURES\nWork through bright pixel designs, from cheerful characters to playful shapes. Watch each picture disappear as you clear its colored blocks.\n\nSIMPLE TO START, SATISFYING TO SOLVE\nEasy tap controls let you jump straight into the puzzle. Take a closer look at the board, think through your next move, and enjoy the satisfaction of a well-planned clear.\n\nReady to put your color-matching skills to the test? Play Bus On Rush and clear your next pixel puzzle!",
   "developer": "Unico Studio",
   "developerWebsite": "https://unicostudio.co/",
-  "genre": "Casual",
-  "genreId": "GAME_CASUAL",
+  "genre": "Puzzle",
+  "genreId": "GAME_PUZZLE",
   "categories": [
     "games"
   ],
@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 361,
+  "ratings": 413,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.0.28",
+  "version": "1.0.29",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 27, 2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "recentChanges": "Bug fixes and performance improvements. Have fun!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fliqs.unc.bus.on.rush&hl=en&gl=us",
   "privacyPolicy": "https://unicostudio.co/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.0.29",
+      "date": "2026-12-22",
+      "changes": "Bug fixes and performance improvements. Have fun!"
+    },
     {
       "version": "1.0.28",
       "date": "2026-12-10",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-17T07:37:14.874Z"
+  "fetchedAt": "2026-12-26T07:37:52.849Z"
 }

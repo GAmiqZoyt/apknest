@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 173479,
+  "ratings": 174011,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "26.23.0.universal",
+  "version": "26.24.0.universal",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.yandex.iot&hl=en&gl=us",
   "privacyPolicy": "https://yandex.ru/legal/confidential/ru/",
   "versionHistory": [
+    {
+      "version": "26.24.0.universal",
+      "date": "2026-12-16",
+      "changes": "Исправлены незначительные ошибки и улучшена работа приложения"
+    },
     {
       "version": "26.23.0.universal",
       "date": "2026-12-16",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:31:17.060Z"
+  "fetchedAt": "2026-12-26T07:26:43.849Z"
 }

@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 442311,
+  "ratings": 443015,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "26.50",
+  "version": "26.51",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 30, 2022",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "recentChanges": "No big news this time, but that’s only because we’ve been working hard on improving your experience: \n\n- Fixed several bugs\n- Enhanced the usability \n- Planned and designed further for the future of translation",
   "playUrl": "https://play.google.com/store/apps/details?id=com.deepl.mobiletranslator&hl=en&gl=us",
   "privacyPolicy": "https://www.deepl.com/privacy",
   "versionHistory": [
+    {
+      "version": "26.51",
+      "date": "2026-12-24",
+      "changes": "No big news this time, but that’s only because we’ve been working hard on improving your experience: \n\n- Fixed several bugs\n- Enhanced the usability \n- Planned and designed further for the future of translation"
+    },
     {
       "version": "26.50",
       "date": "2026-12-17",
@@ -57,7 +62,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/deepl-translate/com.deepl.mobiletranslator",
+    "checkedAt": "2026-12-26T07:34:34.361Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "DeepL Translate APK for Android - Download Latest Version",
@@ -158,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:23.754Z"
+  "fetchedAt": "2026-12-26T07:34:34.087Z"
 }

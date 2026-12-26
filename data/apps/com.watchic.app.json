@@ -1,0 +1,153 @@
+{
+  "appId": "com.watchic.app",
+  "slug": "fitbeing",
+  "title": "Fitbeing",
+  "summary": "Embark on a smart health journey in collaboration with Fitbeing",
+  "description": "Precise Exercise Tracking\nAccurately record steps, distance, and calorie consumption, with support for various exercise modes including running, cycling, swimming, etc., and automatic recognition of exercise status.\nHigh-precision GPS tracks exercise routes with accuracy.\nAll-Day Health Guard\nAnalyze sleep cycles in detail, providing suggestions to optimize sleep quality.\nMonitor exercise intensity and calorie consumption, helping you maintain a healthy lifestyle.\nProfessional Sports Partner\nSupports over 100 exercise modes such as running, cycling, and swimming, capturing each performance detail.\nAdvanced data visualization transforms health data into easy-to-understand charts, giving you a clear health overview.\nCompare health data across time periods to track progress and highlight areas for improvement.\nIntelligent Lifestyle Assistant\nSync notifications (calls, texts, social messages) with smartwatches and fitness bands, ensuring you don’t miss important info during workouts or daily life. Reply to messages or manage calls directly from your watch. Devices such as CWS01, CWR01G, and others are supported.\nProvide intelligent data interpretation and recovery suggestions to personalize your improvement plan.\nEasily access watch functions or information inquiries.\nHealth Data Interconnectivity\nSeamless connection across multiple devices and apps like Strava, Apple Health, Google Fit, building your personal health ecosystem.\nNote\nThe functions described in the above introduction do not cover all devices on the market. Please refer to the actual purchase.\nThe charts and health data such as heart rate displayed in this application are for reference only and cannot provide professional health advice, nor can they replace professional doctors and medical instruments. If you feel that there is a problem with your health condition, please consult a professional doctor\nPermission Explanation\nAfter installing the application, you can manage these permissions in the \"Settings.\" If you refuse any of these permissions, the related features will not be available\n•Contacts\nRead contacts: Allows the app to read and save phone-related data for features such as answering and making calls from the watch. Refusal will prevent the use of these features\n•Messages\nReceive/Reply to SMS: Allows the app to receive and reply to SMS messages through the watch. Refusal will prevent the use of these features.\n•Storage\nAccess local media and files: Allows the app to read photos and files from the storage card for services like setting photo watch faces. Refusal will prevent the use of these features.\n•Location\nAccess location information: Allows the app to obtain location information based on GPS, cell towers, Wi-Fi networks, etc., for services like viewing weather and selecting a country/region. Refusal will prevent the use of these features\nUse location information in the background: If the app has been granted \"Access location information,\" it may use location data in the background while running, which may reduce battery life.\n•Camera\nTake photos and videos: Allows the app to take photos and videos for services like setting photo watch faces and uploading images or video files when providing feedback. Refusal will prevent the use of these features.\n•List of installed applications\nRead list of installed applications: Allows the app to read the list of installed applications on the device for features like receiving and viewing notifications on the watch. Refusal will prevent the use of these features.\nOther\nFitbeing's \"User Agreement\"：https://h5.fitbeing.com/v2/#/user-agreement?themeStyle=fitbeing_light\nIf you have any questions or need assistance while using our app, feel free to send us your feedback through the \"Feedback & Suggestions\" feature.",
+  "developer": "Creek Wearable",
+  "developerWebsite": "",
+  "genre": "Health & Fitness",
+  "genreId": "HEALTH_AND_FITNESS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/zRATRPIdQ8XOzaebJ1-IC1QlH0oDTC0GarNKU5p5LmR3zZDnfeUXdVXWUAO9PSntrlp62rxJayVoWgIITC_z",
+  "headerImage": "https://play-lh.googleusercontent.com/LAY2xA_R1h7rROcmMPN3xFNlswYkWdMngZO3d23NCZXHV5GXc-9c0AmV5dMKHcBIu77H6jR9eBCaBLQM5QYDS7Q",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/aAEG46mmTBrG_NSzadkoSV7xbdmUO8zb5PuFPK0vRaCN-Trbp-j2wgUMEsTxK5ocbYgOC3_cWCrkM29NYE9koS4",
+    "https://play-lh.googleusercontent.com/L-UB8uOYr93niHqL92VhgtfUdkfygL9B9xfH9-QBIe-k0UYyGPIVFy32KipqafjLYYRdBD8e4FIEkln0E9uYqw",
+    "https://play-lh.googleusercontent.com/d677pZxUEIh1RmlgSD41nO_YNma2Ck8Ofq6n4_xoGcNM5i-EKRJsf_CrSxFGlGXymR9z4qD3dW8K73GLHHDs6Q",
+    "https://play-lh.googleusercontent.com/Qfy0l1SWPAFK9hsS8_ftRPoAxmvbkrQxYDJCnLboO9BNDbGkY7lJty-k7ARxJy2zfFbsvmmw6k1TB9NsmCxKRA0",
+    "https://play-lh.googleusercontent.com/TeiVl3bkg3V9ljK-csOUMzN_PX_jPlJgmCXky86rYmopBxpCu4wh3oERgWbx5YShIq0PzpHkt2wO4dLsbbXSlg",
+    "https://play-lh.googleusercontent.com/F5HJHWjTCg-bwTD7HDmRq9jogRZQvCARejLK5SGK9iSVEEnGZHMn11t-EU3khBHWEsTQKvaB0EwXEPel-cVe",
+    "https://play-lh.googleusercontent.com/aAEG46mmTBrG_NSzadkoSV7xbdmUO8zb5PuFPK0vRaCN-Trbp-j2wgUMEsTxK5ocbYgOC3_cWCrkM29NYE9koS4",
+    "https://play-lh.googleusercontent.com/L-UB8uOYr93niHqL92VhgtfUdkfygL9B9xfH9-QBIe-k0UYyGPIVFy32KipqafjLYYRdBD8e4FIEkln0E9uYqw"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 12210,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "2.8.15",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Feb 22, 2023",
+  "updated": "2026-12-04",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.watchic.app&hl=en&gl=us",
+  "privacyPolicy": "http://h5-test.creekwearable.com/#/fitbeing/privacy-policy",
+  "versionHistory": [
+    {
+      "version": "2.8.15",
+      "date": "2026-12-04",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/fitbeing/com.watchic.app",
+    "checkedAt": "2026-12-26T07:30:03.736Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download Fitbeing APK for Android Free",
+    "metaDescription": "Get Fitbeing APK on ApkNest. Track workouts, monitor sleep, and connect smartwatches safely with this free health app.",
+    "intro": [
+      "Fitbeing by Creek Wearable is a health and fitness application designed to help you embark on a smart wellness journey. It is built for users who want to monitor their daily physical activities, analyze sleep patterns, and connect their fitness bands or smartwatches to their mobile devices.",
+      "With a strong rating of 4.5 out of 5 from over 12,000 ratings and more than 500,000 installations, this application serves as a reliable companion for your active lifestyle. It requires Android 9 or higher to run smoothly on your device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Precise Exercise Tracking",
+        "text": "Accurately record your daily steps, distance covered, and calorie consumption with automatic status recognition for various workout styles."
+      },
+      {
+        "title": "Built-in GPS Mapping",
+        "text": "Use high-precision GPS to map your outdoor exercise routes with accuracy while running or cycling."
+      },
+      {
+        "title": "All-Day Health Guard",
+        "text": "Analyze your sleep cycles in detail to receive helpful suggestions for optimizing your overall sleep quality."
+      },
+      {
+        "title": "Extensive Sports Modes",
+        "text": "Choose from over 100 different exercise modes, including swimming, running, and cycling, to capture every detail of your athletic performance."
+      },
+      {
+        "title": "Intelligent Lifestyle Assistant",
+        "text": "Sync notifications for calls, text messages, and social apps directly to supported smartwatches and fitness bands."
+      },
+      {
+        "title": "Data Interconnectivity",
+        "text": "Seamlessly connect your health information across multiple devices and external applications like Strava, Apple Health, and Google Fit."
+      }
+    ],
+    "benefits": [
+      "Keep a clear overview of your health with advanced data visualization charts.",
+      "Compare your health statistics across different time periods to easily track your personal fitness progress.",
+      "Manage calls and reply to messages directly from your compatible smartwatch during workouts.",
+      "Receive intelligent recovery suggestions to help build a personalized improvement plan."
+    ],
+    "useCases": [
+      {
+        "title": "Outdoor Running and Cycling",
+        "text": "Track your exact routes, distance, and pacing using precise GPS while exercising outdoors."
+      },
+      {
+        "title": "Daily Sleep Improvement",
+        "text": "Review detailed sleep cycle breakdowns each morning to find ways to rest better."
+      },
+      {
+        "title": "Stay Connected During Workouts",
+        "text": "Receive calls and read important text notifications on your smartwatch so you never miss a message while busy."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no hidden in-app purchases",
+      "Contains no advertisements for an uninterrupted user experience",
+      "Supports over 100 individual exercise modes",
+      "Integrates easily with popular platforms like Google Fit and Strava"
+    ],
+    "cons": [
+      "Requires Android 9 or newer, meaning it will not work on older devices",
+      "Background location usage can impact and reduce your phone battery life",
+      "Some watch features depend on specific compatible hardware models"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Fitbeing free to download and use?",
+        "a": "Yes, the app is completely free to download and use, with no in-app purchases required."
+      },
+      {
+        "q": "Does this application contain ads?",
+        "a": "No, Fitbeing does not contain any advertisements."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 9 or higher to install and run this application."
+      },
+      {
+        "q": "Can I sync data with Google Fit?",
+        "a": "Yes, the application supports seamless connection with apps like Google Fit, Apple Health, and Strava."
+      },
+      {
+        "q": "Does this app provide medical advice?",
+        "a": "No, the health data and charts displayed in the app are for reference only and cannot replace professional medical instruments or doctors."
+      },
+      {
+        "q": "What permissions does the app require?",
+        "a": "The app requests permissions for contacts, messages, storage, location, camera, and your list of installed applications to enable its full set of features."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.8.15",
+    "writtenAt": "2026-12-26T07:49:27.236Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-26",
+  "fetchedAt": "2026-12-26T07:30:03.518Z"
+}

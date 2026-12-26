@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 2.8,
-  "ratings": 968,
+  "ratings": 1097,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "0.2.5",
@@ -50,7 +50,15 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.novas.craft.builder.block.world",
+    "com.novas.craft.battle.mod.block.war",
+    "com.metax.violence.districts",
+    "com.superhero.teleport.master",
+    "com.sneakout.schoolboyescape",
+    "com.metax.tsunami.survival.climbescape.run",
+    "com.coupcoupon.chesstacticsstrategygame"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/steal-an-egg-egg-heist/com.novas.steal.an.eggs",
     "checkedAt": "2026-12-09T12:55:24.981Z"
@@ -145,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-24T07:44:27.490Z"
+  "fetchedAt": "2026-12-26T07:29:03.219Z"
 }

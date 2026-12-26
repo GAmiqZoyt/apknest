@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/1iAFWitIgCs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 11596,
+  "ratings": 11643,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1.25",
-  "androidVersion": "6.0",
+  "version": "1.1.26",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 24, 2023",
-  "updated": "2026-10-12",
-  "recentChanges": "Fixes an issue where unsupported video resolutions could be selected in the settings on some devices.",
+  "updated": "2026-12-19",
+  "recentChanges": "Supports the latest Android version - 17.\nFixes several issues affecting some devices.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.helgeapps.backgroundvideorecorder&hl=en&gl=us",
   "privacyPolicy": "https://droidcoolapps.org.ua/background_video_recorder/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "1.1.26",
+      "date": "2026-12-19",
+      "changes": "Supports the latest Android version - 17.\nFixes several issues affecting some devices."
+    },
     {
       "version": "1.1.25",
       "date": "2026-10-12",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/background-video-recorder/com.helgeapps.backgroundvideorecorder",
+    "checkedAt": "2026-12-26T07:32:26.354Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Background Video Recorder APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:24.616Z"
+  "fetchedAt": "2026-12-26T07:32:25.919Z"
 }

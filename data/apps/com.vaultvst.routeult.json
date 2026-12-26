@@ -1,0 +1,144 @@
+{
+  "appId": "com.vaultvst.routeult",
+  "slug": "vaultroute",
+  "title": "VaultRoute",
+  "summary": "Simple VPN: one-tap connect, server choice.",
+  "description": "VaultRoute is a simple VPN app that helps add a layer of protection to your internet connection, especially on public Wi-Fi networks such as cafés, airports and hotels.\n\nONE-TAP CONNECTION\nTap the connect button and VaultRoute sets up a VPN connection for you. The app shows the connection status clearly, so you always know whether you are connected.\n\nSERVER SELECTION\nChoose a server location from the list, or let the app pick one for you. You can switch servers at any time from the home screen.\n\nSPEED TEST\nCheck the download and upload speed of your current connection, and switch to another server if the speed doesn't meet your needs.\n\nIP INFORMATION\nView the IP address, country, region and city currently shown for your connection.\n\nUSAGE TIME\nVaultRoute is free to use. Each session comes with an amount of free connection time, and you can tap \"Add Time\" to get more when it runs out.\n\nHOW VAULTROUTE USES THE VPNSERVICE\nVaultRoute uses Android's VpnService to create a VPN connection between your device and the selected server. This is the core function of the app. The VPN connection only starts after you tap connect and grant the system VPN permission, and you can disconnect at any time.",
+  "developer": "Qinghai Junpeng Electronic Science & Technology Co",
+  "developerWebsite": "https://y37943ad7.app-ads-txt.com",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaoKLB9DI87GYQ2AhX85w5L_eNStqFGaeDv_60-uMIjyYrQNeXaNWQolMFguneAZapqYQlwAo7n30VTDg588dXWXd5Sog",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaRC3rJP5Dzq5C25d8RXhhdPOiB3gYkKP98wiwZBg5khX40duQhXpvH2j4WDku058PpNky0FeXFqOti2iQk65cn2sf5Id0",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbdR8DONCVp1-6LgdH3_KmpWFLWBJH6072Lc2uTEBQpXBx_Zxo2dtDeHP9aE08NJr6kJgeAFMw9w8SrQJriE7SB5peOLBU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYF_Sov1YBdQzDeJatR5xmn9OH8Ty6RRLk6LFqF4bglI2epq6p4bE6SU82E_njQPwd6vdfN1iFUlSUBFKAJtLCuUzUJa0vP",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYCEN9TBZC1TZG3d-7VWOHrYucb8xhjX5kVlc4ofJIAjyjGgAEIXZBHFypKipvYc6rZxYzA02FlzxBAIrxopVo4ivdOkyE"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.1",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Dec 2, 2026",
+  "updated": "2026-12-03",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.vaultvst.routeult&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/vaultroute-policy",
+  "versionHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-03",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/vaultroute/com.vaultvst.routeult",
+    "checkedAt": "2026-12-26T07:30:27.037Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "VaultRoute APK Download - Free Tool App",
+    "metaDescription": "Download VaultRoute APK to protect your connection on public Wi-Fi. Enjoy simple one-tap connection, server choice, and a built-in speed test.",
+    "intro": [
+      "VaultRoute is a straightforward utility application created by Qinghai Junpeng Electronic Science & Technology Co that helps secure your online activity. It is designed for everyday mobile users who want an extra layer of privacy and protection when browsing the internet.",
+      "This free tool stands out by offering a user-friendly experience with practical features like server switching, connection status monitoring, and a built-in speed test. With over 100,000 installs, it provides a simple way to manage your network security directly from your Android device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "One-Tap Connection",
+        "text": "Get online securely instantly by tapping a single connect button on the main screen."
+      },
+      {
+        "title": "Server Selection",
+        "text": "Pick your preferred server location from a list or allow the application to choose one for you automatically."
+      },
+      {
+        "title": "Speed Test",
+        "text": "Measure your current download and upload speeds to ensure your connection meets your browsing needs."
+      },
+      {
+        "title": "IP Information",
+        "text": "Check your visible IP address along with details about your current country, region, and city."
+      },
+      {
+        "title": "Session Time Management",
+        "text": "Keep track of your active connection time and easily extend your session whenever needed."
+      }
+    ],
+    "benefits": [
+      "Adds protection to your internet traffic on public Wi-Fi networks.",
+      "Lets you switch between different server locations at any time.",
+      "Allows you to monitor your connection speed easily.",
+      "Provides clear status updates so you always know your connection state."
+    ],
+    "useCases": [
+      {
+        "title": "Using Public Wi-Fi",
+        "text": "Protect your internet connection when browsing at cafes, airports, and hotels."
+      },
+      {
+        "title": "Checking Connection Speed",
+        "text": "Test your upload and download speeds to decide if you need to switch to a different server."
+      },
+      {
+        "title": "Reviewing Location Details",
+        "text": "Check your currently displayed IP address, city, region, and country whenever necessary."
+      }
+    ],
+    "pros": [
+      "Simple one-tap connection process",
+      "Option to choose specific server locations",
+      "Includes a built-in speed test feature",
+      "Free to use with time extension options"
+    ],
+    "cons": [
+      "Contains advertisements",
+      "Requires manual extension of connection time during sessions",
+      "Only compatible with Android 7.0 and up"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is VaultRoute free to use?",
+        "a": "Yes, the app is free to use. Each session includes a set amount of connection time, and you can tap Add Time to get more when it ends."
+      },
+      {
+        "q": "How do I connect to the VPN?",
+        "a": "Simply tap the connect button on the home screen and grant the system VPN permission to start your connection."
+      },
+      {
+        "q": "Can I choose my server location?",
+        "a": "Yes, you can select a server from the provided list or let the app pick one for you, and you can change it whenever you want."
+      },
+      {
+        "q": "How can I check my connection speed?",
+        "a": "You can use the built-in speed test feature to check your download and upload speeds."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "VaultRoute requires Android 7.0 or higher to run on your device."
+      },
+      {
+        "q": "Does the app contain ads?",
+        "a": "Yes, the application contains advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.1",
+    "writtenAt": "2026-12-26T07:52:25.769Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-26",
+  "fetchedAt": "2026-12-26T07:30:26.840Z"
+}

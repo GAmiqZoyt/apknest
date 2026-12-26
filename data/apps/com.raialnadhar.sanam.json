@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 6999,
+  "ratings": 7050,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "7.3.6",
+  "version": "7.3.7",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.raialnadhar.sanam&hl=en&gl=us",
   "privacyPolicy": "https://sanam-api.raialnadhar.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.3.7",
+      "date": "2026-12-24",
+      "changes": ""
+    },
     {
       "version": "7.3.6",
       "date": "2026-12-18",
@@ -137,5 +142,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-25T07:51:55.479Z"
+  "fetchedAt": "2026-12-26T07:25:22.626Z"
 }

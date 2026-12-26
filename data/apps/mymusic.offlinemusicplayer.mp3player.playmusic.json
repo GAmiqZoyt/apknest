@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 465483,
+  "ratings": 466821,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.02.181.1209",
+  "version": "1.02.182.1216",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 29, 2021",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=mymusic.offlinemusicplayer.mp3player.playmusic&hl=en&gl=us",
   "privacyPolicy": "https://www.betterapptech.com/about-us/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.02.182.1216",
+      "date": "2026-12-24",
+      "changes": ""
+    },
     {
       "version": "1.02.181.1209",
       "date": "2026-12-17",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/offline-music-player-play-mp3/mymusic.offlinemusicplayer.mp3player.playmusic",
+    "checkedAt": "2026-12-26T07:33:03.399Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Offline Music Player: Play MP3 APK Download",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-20T06:36:41.258Z"
+  "fetchedAt": "2026-12-26T07:33:03.191Z"
 }

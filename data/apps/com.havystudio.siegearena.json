@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/AJA0_xV0Yvg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.5,
-  "ratings": 1729,
+  "ratings": 1731,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.16.0",
+  "version": "1.16.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 9, 2025",
   "updated": "2026-12-23",
-  "recentChanges": "- Clan Wars\n- New campaign chapter\n- New hero\n- Various improvements and bug fixes",
+  "recentChanges": "- Game modifiers\n- New hero in the event\n- Various improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.havystudio.siegearena&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.16.1",
+      "date": "2026-12-23",
+      "changes": "- Game modifiers\n- New hero in the event\n- Various improvements and bug fixes"
+    },
     {
       "version": "1.16.0",
       "date": "2026-12-15",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-25T08:08:57.627Z"
+  "fetchedAt": "2026-12-26T07:36:52.220Z"
 }

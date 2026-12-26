@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.0.16",
+  "version": "1.0.17",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-11-24",
-  "recentChanges": "Unapređenja i ispravke u radu aplikacije",
+  "updated": "2026-12-22",
+  "recentChanges": "Oznaka za kupone &quot;Samo u aplikaciji&quot;\nUnapređenja i ispravke u radu aplikacije",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tropic.mobile&hl=en&gl=us",
   "privacyPolicy": "https://tropic.ba/politika-privatnosti/",
   "versionHistory": [
+    {
+      "version": "1.0.17",
+      "date": "2026-12-22",
+      "changes": "Oznaka za kupone &quot;Samo u aplikaciji&quot;\nUnapređenja i ispravke u radu aplikacije"
+    },
     {
       "version": "1.0.16",
       "date": "2026-11-24",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:41:44.763Z"
+  "fetchedAt": "2026-12-26T07:27:51.461Z"
 }

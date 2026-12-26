@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 1220,
+  "ratings": 1238,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.0.8",
@@ -53,8 +53,15 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.photo.recovery.file.rescue.restore",
+    "com.beatcarry.offlineaudio",
+    "all.recovery.photo.restore.file"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/offplay-music-mp3-player/com.ofplymsic.playerplaying",
+    "checkedAt": "2026-12-26T07:29:09.110Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "OffPlay Music: MP3 Player APK | Download Free Android App",
@@ -147,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-25T08:10:39.790Z"
+  "fetchedAt": "2026-12-26T07:29:08.889Z"
 }

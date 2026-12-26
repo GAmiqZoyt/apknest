@@ -45,7 +45,11 @@
       "changes": "- League/Restarts data can now be exported to device clipboard.\n- Exported League/Restarts data can be validated by another device.\n- Editor data can now be exported to and imported from device clipboard."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.newstargames.retrobowl",
+    "com.newstargames.retrogoal",
+    "com.newstargames.retroslamtennis"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/retro-bowl-college/com.newstargames.retrobowlcollege",
     "checkedAt": "2026-12-22T07:50:53.548Z"

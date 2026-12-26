@@ -25,21 +25,26 @@
     "https://play-lh.googleusercontent.com/THLp7bUrHqZj1EtDIe5-Ls8--KJ_04QVj-81Zdah_4OeASuKsjNxhQl-hCf-Am62WMQJuZdgzj7IgUqpcNruBgo"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 2330,
+  "score": 4.1,
+  "ratings": 2390,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.13.3",
+  "version": "1.13.5",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 7, 2024",
-  "updated": "2026-12-19",
-  "recentChanges": "Watch it, understand it, keep it! 🎬 You can now record your screen during Live Stream One-Way Interpretation. Turn on &quot;Save screen recordings&quot; and your video will be saved automatically to your gallery when you finish. Relive your favorite moments anytime!",
+  "updated": "2026-12-24",
+  "recentChanges": "Fixed an issue where Live Stream One-Way Interpretation occasionally ran into errors after screen recording was turned on.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.transgull.translator&hl=en&gl=us",
   "privacyPolicy": "https://transgull.com/about/privacy",
   "versionHistory": [
+    {
+      "version": "1.13.5",
+      "date": "2026-12-24",
+      "changes": "Fixed an issue where Live Stream One-Way Interpretation occasionally ran into errors after screen recording was turned on."
+    },
     {
       "version": "1.13.3",
       "date": "2026-12-19",
@@ -57,7 +62,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/transgull-ai-live-translate/com.transgull.translator",
+    "checkedAt": "2026-12-26T07:35:03.054Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "TransGull - AI Live Translator APK",
@@ -157,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:33.165Z"
+  "fetchedAt": "2026-12-26T07:35:02.567Z"
 }

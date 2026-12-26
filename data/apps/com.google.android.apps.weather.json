@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/ezRWdKTPLPIhDWkuor4A4848Y-WpkpxWzalowQAMWwpkoe4ZvurZy3X1AuuJuiHs1VEoZIhcZkKoZIzIEqvVVA"
   ],
   "video": "",
-  "score": 2.9,
-  "ratings": 16859,
+  "score": 3,
+  "ratings": 16904,
   "installs": "1+",
   "minInstalls": 1,
   "version": "Varies with device",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/weather/com.google.android.apps.weather",
+    "checkedAt": "2026-12-26T07:34:01.225Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Weather by Google APK - Get Your Local Forecast",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:06.395Z"
+  "fetchedAt": "2026-12-26T07:34:00.974Z"
 }
