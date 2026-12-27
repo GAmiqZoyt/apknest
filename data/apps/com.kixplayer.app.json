@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.0.32",
+  "version": "1.0.33",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 16, 2026",
-  "updated": "2026-11-28",
-  "recentChanges": "Performance improvements and stability enhancements.",
+  "updated": "2026-12-18",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.kixplayer.app&hl=en&gl=us",
   "privacyPolicy": "https://www.kixplayer.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.33",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "1.0.32",
       "date": "2026-11-28",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-18T06:42:50.330Z"
+  "fetchedAt": "2026-12-27T07:51:08.947Z"
 }

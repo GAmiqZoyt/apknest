@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/oUFAqqrr0CU?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 639,
+  "ratings": 655,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.75",
+  "version": "1.79",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 31, 2026",
-  "updated": "2026-12-12",
-  "recentChanges": "- Place and resize widgets freely\n- Choose what unlocks Private Space\n- Filter community themes by layout\n- Depth effect wallpaper filter\n- App names inside big Canvas apps\n- Bug fixes and performance improvements",
+  "updated": "2026-12-23",
+  "recentChanges": "- Glass effects on third-party wallpapers\n- Pick a wallpaper&#39;s accent in preview\n- Sharper clock-behind-subject effect\n- Keep your dock on every page\n- Hide home and keep just the Drawer\n- Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=app.pinya.mango&hl=en&gl=us",
   "privacyPolicy": "https://mangolauncher.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.79",
+      "date": "2026-12-23",
+      "changes": "- Glass effects on third-party wallpapers\n- Pick a wallpaper&#39;s accent in preview\n- Sharper clock-behind-subject effect\n- Keep your dock on every page\n- Hide home and keep just the Drawer\n- Bug fixes and performance improvements"
+    },
     {
       "version": "1.75",
       "date": "2026-12-12",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mango-launcher-%E2%80%A7-home-screen/app.pinya.mango",
+    "checkedAt": "2026-12-27T07:39:20.464Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Mango Launcher APK for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:38:03.580Z"
+  "fetchedAt": "2026-12-27T07:39:19.848Z"
 }

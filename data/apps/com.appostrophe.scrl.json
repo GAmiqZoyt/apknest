@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 599541,
+  "ratings": 605009,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.1",
+  "version": "2.2.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 20, 2024",
-  "updated": "2026-12-11",
+  "updated": "2026-12-22",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.appostrophe.scrl&hl=en&gl=us",
   "privacyPolicy": "https://scrl.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.2.1",
+      "date": "2026-12-22",
+      "changes": ""
+    },
     {
       "version": "2.1",
       "date": "2026-12-11",
@@ -54,7 +59,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/scrl-photo-collage-maker/com.appostrophe.scrl",
+    "checkedAt": "2026-12-27T07:43:16.785Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "SCRL: Photo Collage Maker APK - Download for Android",
@@ -149,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:35:49.483Z"
+  "fetchedAt": "2026-12-27T07:43:16.424Z"
 }

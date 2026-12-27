@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 22237,
+  "ratings": 22618,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.4.4",
+  "version": "1.4.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 21, 2026",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "recentChanges": "This version fixes several known issues and improves the app&#39;s overall performance and responsiveness. We recommend all users update for the best experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ai.language.learning.tutor&hl=en&gl=us",
   "privacyPolicy": "https://yaytalk.ai/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.4.5",
+      "date": "2026-12-22",
+      "changes": "This version fixes several known issues and improves the app&#39;s overall performance and responsiveness. We recommend all users update for the best experience."
+    },
     {
       "version": "1.4.4",
       "date": "2026-12-21",
@@ -60,7 +65,10 @@
     "com.ai.music.sound.song",
     "face.cartoon.picture.editor.emoji"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/yaytalk-speak-learn-english/com.ai.language.learning.tutor",
+    "checkedAt": "2026-12-27T07:43:07.099Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download YayTalk APK",
@@ -155,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:54:16.036Z"
+  "fetchedAt": "2026-12-27T07:43:06.796Z"
 }

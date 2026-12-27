@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/YDHO37oMd4A?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 319603,
+  "ratings": 319705,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "39.24",
+  "version": "41.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2017",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "recentChanges": "This update has squashed some bugs to make learning easier. Have fun learning languages!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.languagedrops.drops.international&hl=en&gl=us",
   "privacyPolicy": "https://languagedrops.com/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "41.0",
+      "date": "2026-12-21",
+      "changes": "This update has squashed some bugs to make learning easier. Have fun learning languages!"
+    },
     {
       "version": "39.24",
       "date": "2026-12-14",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/drops-language-learning-games/com.languagedrops.drops.international",
+    "checkedAt": "2026-12-27T07:43:05.532Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Drops Language Learning APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:35:47.307Z"
+  "fetchedAt": "2026-12-27T07:43:05.193Z"
 }

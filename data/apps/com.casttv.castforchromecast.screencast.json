@@ -9,7 +9,8 @@
   "genre": "Tools",
   "genreId": "TOOLS",
   "categories": [
-    "android-tv"
+    "android-tv",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/kieLWKitNQ000xgubfxMhJRECH4vIfks67gIwZOL4D0hYiL6fwXsh551GNlqy4lY5rlgevvc2fyEuTCKP3xegg",
   "headerImage": "https://play-lh.googleusercontent.com/PI12RiaOfihNYcXHpralrMLE4jzYyAre8H6o6tQIPddGZweOl2ayRfvsdwYC8MrBRzWtB8GGsf6x1tl1FkEJpw",
@@ -23,20 +24,25 @@
   ],
   "video": "https://www.youtube.com/embed/dJRtrsVmKZ0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 1091486,
+  "ratings": 1092443,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "4.3.8",
+  "version": "4.4.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 26, 2021",
-  "updated": "2026-12-14",
+  "updated": "2026-12-25",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.casttv.castforchromecast.screencast&hl=en&gl=us",
   "privacyPolicy": "https://begamob.com/bega-policy.html",
   "versionHistory": [
+    {
+      "version": "4.4.1",
+      "date": "2026-12-25",
+      "changes": ""
+    },
     {
       "version": "4.3.8",
       "date": "2026-12-14",
@@ -144,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-24T07:50:54.205Z"
+  "fetchedAt": "2026-12-27T07:48:57.080Z"
 }

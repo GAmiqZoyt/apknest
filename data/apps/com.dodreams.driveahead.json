@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/bRLk9_pFLfs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 1608155,
+  "ratings": 1607782,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.1.36",
+  "version": "5.1.37",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 7, 2015",
-  "updated": "2026-12-17",
-  "recentChanges": "Update 5.1.36\nA small update with some quick fixes:\n• Fixed Chinese text that showed up incorrectly.\n• Fixed Star Roads that kept their old progress after the timer ran out. They now start fresh, so claim your earned prizes in time!\n• Cars are positioned better in the Garage when they appear.\n• Cars are placed correctly in the car selection screen in certain events.\n• Small visual fixes",
+  "updated": "2026-12-18",
+  "recentChanges": "Update 5.1.37\n• The Star Arena progress bar is back in the Garage. In the last update, a broken trophy bar showed in its place.\n• Small visual fixes in the Garage menu.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dodreams.driveahead&hl=en&gl=us",
   "privacyPolicy": "https://www.dodreams.com/termsofserviceprivacypolicy",
   "versionHistory": [
+    {
+      "version": "5.1.37",
+      "date": "2026-12-18",
+      "changes": "Update 5.1.37\n• The Star Arena progress bar is back in the Garage. In the last update, a broken trophy bar showed in its place.\n• Small visual fixes in the Garage menu."
+    },
     {
       "version": "5.1.36",
       "date": "2026-12-17",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:34:09.621Z"
+  "fetchedAt": "2026-12-27T07:47:59.809Z"
 }

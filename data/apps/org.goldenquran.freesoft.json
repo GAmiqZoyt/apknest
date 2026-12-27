@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 80928,
+  "ratings": 82871,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "22.2",
+  "version": "22.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 4, 2019",
-  "updated": "2026-12-15",
-  "recentChanges": "• New: Quiz Competition and the Store\n• Tasmee: more accurate on real voices; you can share a misjudged ayah&#39;s recording (with consent)\n• Reciter downloads continue in the background; download-all fixes\n• Stop button on the mini player; verse tracking stays right after seeking\n• Live TV channels play more smoothly\n• Smoother pinch zoom and auto-scroll in the reader\n• Faster startup, search and page loading\n• More reliable athan",
+  "updated": "2026-12-19",
+  "recentChanges": "• New: silence the phone at each prayer time (Prayer settings)\n• Tasmee grades more tajweed: madd length, ghunnah and qalqalah at a stop; an added or missing و or ف is marked; verses read on in one breath are followed\n• The app installs again on phones without Vulkan graphics\n• Zoomed text in the reader no longer cuts the page\n• Android 12 and older: text mushaf and books show every letter in dark mode",
   "playUrl": "https://play.google.com/store/apps/details?id=org.goldenquran.freesoft&hl=en&gl=us",
   "privacyPolicy": "https://goldenquran.org/privacy/",
   "versionHistory": [
+    {
+      "version": "22.3",
+      "date": "2026-12-19",
+      "changes": "• New: silence the phone at each prayer time (Prayer settings)\n• Tasmee grades more tajweed: madd length, ghunnah and qalqalah at a stop; an added or missing و or ف is marked; verses read on in one breath are followed\n• The app installs again on phones without Vulkan graphics\n• Zoomed text in the reader no longer cuts the page\n• Android 12 and older: text mushaf and books show every letter in dark mode"
+    },
     {
       "version": "22.2",
       "date": "2026-12-15",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/golden-quran/org.goldenquran.freesoft",
+    "checkedAt": "2026-12-27T07:41:29.375Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Golden Quran APK for Android - Download Latest Version",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-21T07:33:56.359Z"
+  "fetchedAt": "2026-12-27T07:41:29.035Z"
 }

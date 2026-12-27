@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 22257,
+  "ratings": 22402,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.12.2",
+  "version": "3.12.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 23, 2020",
-  "updated": "2026-12-18",
-  "recentChanges": "Оптимизирована работа приложения",
+  "updated": "2026-12-22",
+  "recentChanges": "- Добавлена возможность для подачи заявления на предварительную тех.экспертизу изменений в конструкции транспортного средства,в том числе установки газобаллонного оборудования.\n\n-Добавлена возможность регистрации на экзамен по вождению,теория и практика",
   "playUrl": "https://play.google.com/store/apps/details?id=com.portal.tunduk&hl=en&gl=us",
   "privacyPolicy": "https://portal.tunduk.kg/privacy",
   "versionHistory": [
+    {
+      "version": "3.12.3",
+      "date": "2026-12-22",
+      "changes": "- Добавлена возможность для подачи заявления на предварительную тех.экспертизу изменений в конструкции транспортного средства,в том числе установки газобаллонного оборудования.\n\n-Добавлена возможность регистрации на экзамен по вождению,теория и практика"
+    },
     {
       "version": "3.12.2",
       "date": "2026-12-18",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:27:27.109Z"
+  "fetchedAt": "2026-12-27T07:36:31.178Z"
 }

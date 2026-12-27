@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1150462,
+  "ratings": 1162054,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.261224.19",
+  "version": "1.261225.19",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
   "privacyPolicy": "https://www.anthropic.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "1.261225.19",
+      "date": "2026-12-26",
+      "changes": "Squashed some bugs and improved the overall experience. Yours, Claude"
+    },
     {
       "version": "1.261224.19",
       "date": "2026-12-26",
@@ -215,5 +220,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:18:51.792Z"
+  "fetchedAt": "2026-12-27T07:15:40.321Z"
 }

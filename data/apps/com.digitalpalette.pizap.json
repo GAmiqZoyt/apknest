@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 201364,
+  "ratings": 201162,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.9.1",
+  "version": "6.9.2",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 30, 2013",
-  "updated": "2026-12-17",
-  "recentChanges": "Template previews now use less memory, including when you switch to another app.",
+  "updated": "2026-12-24",
+  "recentChanges": "Try 21 new free fonts, including Meme Font. Choose from bold headlines, handwritten styles, classic serifs and more in the text editor.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.digitalpalette.pizap&hl=en&gl=us",
   "privacyPolicy": "https://www.pizap.com/privacypolicy",
   "versionHistory": [
+    {
+      "version": "6.9.2",
+      "date": "2026-12-24",
+      "changes": "Try 21 new free fonts, including Meme Font. Choose from bold headlines, handwritten styles, classic serifs and more in the text editor."
+    },
     {
       "version": "6.9.1",
       "date": "2026-12-17",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pizap-photo-editor-meme-maker/com.digitalpalette.pizap",
+    "checkedAt": "2026-12-27T07:43:32.884Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "piZap: Design & Edit Photos APK Download",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:35:54.553Z"
+  "fetchedAt": "2026-12-27T07:43:32.293Z"
 }

@@ -2,8 +2,8 @@
   "appId": "com.diixtream.iptvplayer",
   "slug": "diixtream-iptv-player",
   "title": "DIIXTREAM IPTV Player",
-  "summary": "IPTV player for M3U, M3U8 &amp; Xtream with EPG, Catch-up &amp; Sports Guide.",
-  "description": "DIIXTREAM is an IPTV player for Android TV, phones and tablets.\nAdd your own M3U or M3U8 playlists, or connect through the Xtream API. Enjoy Live TV and VOD playback from your own playlists using dedicated players, with support for EPG, Catch-up, Multi-view and Sports Guide.\n\nDESIGNED FOR MOBILE & TV\nInterfaces tailored to phones, tablets and Android TV. Use touch controls on mobile, or navigate the dedicated TV interface with your remote and D-Pad.\n\nBUILT FOR YOUR PLAYLISTS\nAdd and manage multiple IPTV playlist sources in one place. Easily search across your playlists for live TV and VOD.\n\nPOWERFUL LIVE PLAYER\nBrowse channels, preview streams, check EPG information and switch channels easily, with Multi-view support.\n\nTV GUIDE & EPG\nCheck program schedules at a glance using EPG information available from your playlist.\n\nCATCH-UP TV\nReplay past programs when Catch-up is supported by your playlist or provider.\n\nSPORTS GUIDE\nBrowse sports schedules by sport, league and date, then find matching channels available in your own playlist.\n\nVOD PLAYER\nEnjoy VOD playback from your own playlists, with playback controls, subtitle and audio options, and Continue Watching.\n\nTV PAIRING\nPair your Android TV with your phone or tablet by entering the code shown on your TV.\n\nMY DASHBOARD\nManage your playlists on the web. Add, edit and organize playlist sources in MY DASHBOARD, then access them on your supported devices.\n\nSYNC ACROSS DEVICES\nSync your playlists across supported devices with MY DASHBOARD. Premium also lets you sync Favorites and Continue Watching.\n\nIMPORTANT\nDIIXTREAM is a media player and does not provide playable media content.\nUsers must add their own content sources and have the necessary rights to access and use them.\n\nDATA SOURCES\nDIIXTREAM uses Trakt but is not endorsed or certified by Trakt.\nSports data provided by TheSportsDB.",
+  "summary": "M3U &amp; Xtream IPTV Player for live TV on Android TV &amp; phone. Unlimited playlists",
+  "description": "DIIXTREAM is an IPTV Player for Android TV, phone and tablet. Watch live TV, videos and series from your own M3U and Xtream playlists, and add as many playlists as you like. TV guide (EPG), catch-up and multi-view are built in.\n\nA smart IPTV Player for the big screen and on the go\nUse your remote on Android TV, or touch controls and picture-in-picture on phone and tablet. Every screen has its own layout, so channels are easy to find from the sofa or on the move.\n\nM3U player and Xtream player in one app\nAdd unlimited M3U links, M3U8 links, M3U files and Xtream API logins. One search covers all your IPTV playlists, so you spend less time looking and more time watching.\n\nNo more typing long IPTV links with a remote\nAdd your IPTV playlist on your phone or in a web browser. Enter the code shown on your TV, and open the same playlist on the big screen.\n\nLive TV player with TV guide (EPG)\nSee what is on now and next, when your playlist includes an EPG. Preview a live TV channel first, then open it when you find what you want. Sort, hide and save your favorite channels.\n\nMissed a program? Use catch-up\nCatch-up TV plays programs that have already aired, when your provider supports it.\n\nTwo matches at the same time? Use multi-view\nIPTV multi-view keeps several live channels from your playlist on one screen.\n\nFind your match with the sports guide\nThe sports guide covers 37 sports by league and date. Open a match, and DIIXTREAM looks for the matching channels in your own playlist.\n\nVOD player for your videos and series\nOrganize the VOD in your own playlist by genre, country or region. Choose subtitles and audio, change the playback speed, and play in 4K and HDR when your source and device support it.\n\nStop on your phone, continue on your TV\nSign in with the same account, and your playlists, favorites and Continue Watching stay in sync on phone, tablet and Android TV.\n\nReady to start?\nAdd your own M3U or Xtream playlist to DIIXTREAM IPTV Player, and press play to watch your live TV and VOD.\n\nGood to know\nDIIXTREAM IPTV Player is a media player only. It does not provide, sell or include any channels, videos, series, playlists or provider accounts. Add only sources you are authorized to use. The EPG, catch-up and picture quality depend on your source.\n\nOn Android TV and tablets, you can try playback with your own playlist for a limited time. After that, playback requires a Premium subscription. Some other features also require Premium.\n\nSports data provided by TheSportsDB. \nDIIXTREAM uses Trakt but is not endorsed or certified by Trakt.",
   "developer": "MINIQUE.AI",
   "developerWebsite": "https://diixtream.com",
   "genre": "Video Players & Editors",
@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 371,
+  "ratings": 372,
   "installs": "50,000+",
   "minInstalls": 50000,
   "version": "Varies with device",
@@ -146,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:22:04.837Z"
+  "fetchedAt": "2026-12-27T07:20:54.269Z"
 }

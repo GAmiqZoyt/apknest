@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/SnzTDhykV14?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 713,
+  "ratings": 757,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0 build 012",
+  "version": "1.0 build 013",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 24, 2026",
   "updated": "2026-12-19",
-  "recentChanges": "- When you share your home screen from Smart Launcher, a community wallpaper now links to itself, so others can find it\n- You&#39;ll now see when a purchase is waiting for payment\n- Fixed a different community wallpaper being applied after more wallpapers loaded\n- Translation updates",
+  "recentChanges": "- New Aura and Glass Glow designs, with soft light gradients and glowing glass lenses\n- New Random mode for Gradient Strips\n- You can now export wallpapers as PNG, with optional 2× oversampling for smoother edges\n- New All Time tab in the community with the most liked wallpapers ever\n- You can now change your username from your profile\n- Sharper glass, with new edge and lighting options\n- Fixed the app freezing when moving between wallpapers with many elements\n- Minor UI improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=net.smartlauncher.wallpaperstudio&hl=en&gl=us",
   "privacyPolicy": "https://smartlauncher.net/privacy",
   "versionHistory": [
+    {
+      "version": "1.0 build 013",
+      "date": "2026-12-19",
+      "changes": "- New Aura and Glass Glow designs, with soft light gradients and glowing glass lenses\n- New Random mode for Gradient Strips\n- You can now export wallpapers as PNG, with optional 2× oversampling for smoother edges\n- New All Time tab in the community with the most liked wallpapers ever\n- You can now change your username from your profile\n- Sharper glass, with new edge and lighting options\n- Fixed the app freezing when moving between wallpapers with many elements\n- Minor UI improvements"
+    },
     {
       "version": "1.0 build 012",
       "date": "2026-11-15",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:32:33.200Z"
+  "fetchedAt": "2026-12-27T07:40:13.621Z"
 }

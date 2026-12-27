@@ -1,0 +1,153 @@
+{
+  "appId": "com.launcher.hype",
+  "slug": "phi-launcher",
+  "title": "Phi Launcher",
+  "summary": "A customizable launcher built around speed, flexibility, and clean design.",
+  "description": "Phi is a minimal Android launcher built for people who want a fast, clean home screen without giving up flexibility. No bloat, no forced structure  just a launcher that works the way you do.\n\n1. Spaces: Multiple Home Screens, One Launcher\nCreate completely independent home screen layouts and switch between them instantly with a long press. Work layout, personal layout, focus layout, each one fully separate with its own elements and arrangement.\n\n2. App Groups: Place collections of apps on your home screen in List, Grid, or Circle arrangements. Resize, restyle, and reorder each group independently. A far more flexible replacement for the standard pinned apps approach most launchers offer.\n\n3. Folders That Work Differently: Choose from four folder types including 2x2 and 3x3 grid folders where apps are directly tappable from the home screen, no need to open the folder first.\n\n4. Radial Wheel: A circular quick-launch menu always one gesture away. Choose between Classical style (opens on tap) or Modern style (opens on long press).\n\n5. Global Search: Search apps, contacts, calendar events, and shortcuts from a single screen. Inline calculator. Type a number and call or message on WhatsApp directly. No app switching needed.\n\n6. Dev Panel: A built-in screen that pulls live data from your GitHub, LeetCode, and Codeforces profiles in one place. Built for developers who want their stats accessible without opening a browser.\n\n7. App Drawer: Four layout styles, Grid, Minimal List, Pager, and Tiles. Sort by frequency, quick-open on a single search result, search results at the bottom for one-handed use, alphabetical scrollbar, and custom fonts.\n\n8. Built-in Widgets Screen: A dedicated Phi Widgets screen with app usage stats, habits tracker, events, and developer stats. A separate App Widgets screen lets you stack standard Android widgets vertically as a personal dashboard.\n\nPhi is actively developed and regularly updated. Join the community on Telegram to share feedback, report bugs, or try features before they ship.\n\n-------------------------------------------------------------------------------------------------------------------\nPhi Launcher uses the AccessibilityService API to provide some actions through Gestures which include - Lock Screen , Open Power Menu and Open Recent Apps. This permission is strictly used to  perform the lock screen action, Open Power Menu and Opening Recent Apps Section. No personal data is collected, stored, or shared through the AccessibilityService API.",
+  "developer": "Phi Appsㅤ",
+  "developerWebsite": "https://philauncher.com",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/8339Gl9pLnBhlafZ5ed6k3MNXIkSHtG009sotEDI04azNES_uRo2MQDGbsB-GI8EE31dwzet6N5DdEkAo6jVx9I",
+  "headerImage": "https://play-lh.googleusercontent.com/ZOArlEq1u6I2FyEHUeirwipD5Rd22kbzvTe2rGCylGpZxvvbJHVkaVsXMDorWKgoqMe18bzosDgrhRwUc2R1",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/TbiB9hQxAwS7xguXBEbJCXKO1K_bVmF3Rp7ez_QA9TlgN0vS18ZqFxK-he9y7r7GN4TEZpTmjKccOMFls5xqLg",
+    "https://play-lh.googleusercontent.com/_SIYwc27fmkYL9Pq7rLSydbuU33F6GudYRHJmM-zO9-svr4tH2md07AlE8SWsz1CA_VemJd2kJ7aadBrT6jIrQ",
+    "https://play-lh.googleusercontent.com/hUZoUz41pOOZA-FE88Xdk6DoyC4sOD8xwK_G2Q2o5wJn6GlrukTv62QKn6RHrgyc_ug1O27XCV6EfiUtm8if",
+    "https://play-lh.googleusercontent.com/_PX6ORCkNE0njhYHLLBYxz__N_UjVgPtkKWsIaoNa7FeiV9ZGhQp3iVnbozx2u2mbXOuvszm0GinoQzPAzkG",
+    "https://play-lh.googleusercontent.com/FgeBpZyLRmtJvNCR_pGvxXHjkHatHE0ijZ-IFLSBhamqI9rgcy0n9T7gkuqNgrwS77ckETLf5YOCbVXV-7ZI",
+    "https://play-lh.googleusercontent.com/11a9C43m-XgUsv7vCvwa-VZXu6nCDnkoDizJeB-icE4reK2PCRDg3I4rcFJeSDLP4bfbOV2gzqML7HP5ZUZ7Jg",
+    "https://play-lh.googleusercontent.com/WypWjoYflihqH5gpjUDjPX8qr69Dl6RF2idI5ZGCaSmNHX6i3H6_-Rp-uyZBnRZCvjDdIwjBXu9imMRD54V3WQ",
+    "https://play-lh.googleusercontent.com/22PIwiq1m73LsKvADczPh9J7HWRPdOmjujd_TzTDON4n4Ao1lEXGJD2bWq_X03XonKQ9uvKHwbVqmvn1dF0"
+  ],
+  "video": "https://www.youtube.com/embed/VEG0GSSRWk4?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4,
+  "ratings": 533,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "3.9.2",
+  "androidVersion": "10",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 1, 2025",
+  "updated": "2026-12-12",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.launcher.hype&hl=en&gl=us",
+  "privacyPolicy": "https://aryan0577.github.io/hype-launcher-privacy/",
+  "versionHistory": [
+    {
+      "version": "3.9.2",
+      "date": "2026-12-12",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/phi-launcher/com.launcher.hype",
+    "checkedAt": "2026-12-27T07:39:30.158Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Phi Launcher APK for Android Free Download",
+    "metaDescription": "Download Phi Launcher APK to enjoy a fast, clean home screen with custom layouts, app groups, and built-in search. Get the official free app today.",
+    "intro": [
+      "Phi Launcher by Phi Apps is a personalization app designed for users who want a fast and tidy home screen without losing flexibility. Built without bloat, it adapts to how you use your phone every day.",
+      "This app stands out with unique organizational tools like multiple independent home screens, flexible app groups, and handy features such as a radial quick-launch wheel and an integrated developer panel for tracking stats."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Multiple Home Screens",
+        "text": "Set up independent home screen layouts for work, personal use, or focus time, and switch between them instantly using a long press."
+      },
+      {
+        "title": "Flexible App Groups",
+        "text": "Arrange collections of apps on your home screen in list, grid, or circle formats, with independent resizing and styling."
+      },
+      {
+        "title": "Quick-Access Folders",
+        "text": "Use grid folders where apps are directly tappable right from your home screen without needing to open the folder first."
+      },
+      {
+        "title": "Radial Wheel",
+        "text": "Access a circular quick-launch menu with just a single gesture, available in classic tap or modern long-press styles."
+      },
+      {
+        "title": "Global Search and Calculator",
+        "text": "Search your apps, contacts, calendar events, and shortcuts in one place, or type numbers to calculate and message directly."
+      },
+      {
+        "title": "Developer Panel",
+        "text": "View live stats from your GitHub, LeetCode, and Codeforces profiles directly from a dedicated screen built for developers."
+      },
+      {
+        "title": "Customizable App Drawer",
+        "text": "Choose from grid, minimal list, pager, and tile styles, complete with alphabetical scrolling and custom fonts."
+      }
+    ],
+    "benefits": [
+      "Enjoy a fast and clutter-free home screen experience.",
+      "Easily separate your work and personal app setups.",
+      "Quickly find contacts and apps using global search.",
+      "Track your coding stats without opening a browser.",
+      "Navigate your phone easily with one-handed search placement."
+    ],
+    "useCases": [
+      {
+        "title": "Separating Work and Personal Life",
+        "text": "Keep office apps on one independent home screen layout and switch to your personal layout instantly when the workday ends."
+      },
+      {
+        "title": "Quick Math and Messaging",
+        "text": "Use the inline calculator and direct messaging feature during a busy day without switching between multiple apps."
+      },
+      {
+        "title": "Monitoring Coding Profiles",
+        "text": "Check your latest GitHub or LeetCode activity swiftly from the built-in developer panel while coding on the go."
+      }
+    ],
+    "pros": [
+      "Clean design focused heavily on speed and flexibility",
+      "Independent spaces for different home screen layouts",
+      "Contains no ads",
+      "Offers helpful built-in widgets and developer tracking"
+    ],
+    "cons": [
+      "Requires Android 10 or higher",
+      "Some features require in-app purchases"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Phi Launcher free to download?",
+        "a": "Yes, the app is listed under free apps on ApkNest and contains optional in-app purchases."
+      },
+      {
+        "q": "Is it safe to install this APK?",
+        "a": "Yes, the app provided is original and unmodified. It requires the AccessibilityService API strictly for user-selected gestures like locking the screen or opening recent apps, and collects no personal data."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 10 or newer to run this application."
+      },
+      {
+        "q": "Does it contain advertisements?",
+        "a": "No, Phi Launcher does not contain any ads."
+      },
+      {
+        "q": "Can I use multiple home screen layouts?",
+        "a": "Yes, the spaces feature lets you create completely independent home screen layouts and switch between them instantly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "3.9.2",
+    "writtenAt": "2026-12-27T08:01:56.585Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-27",
+  "fetchedAt": "2026-12-27T07:39:29.846Z"
+}

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/aYywoC-EEAI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 715039,
+  "ratings": 715134,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.43.0",
+  "version": "1.44.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 21, 2018",
-  "updated": "2026-09-16",
-  "recentChanges": "In this update:\n- New cars: Shinobi and Boat Race 7 Sayaka Special;\n- Updated garage;\n- Updated inclinometer in the race interface;\n- Updated tire textures;\n- New special offers;",
+  "updated": "2026-12-23",
+  "recentChanges": "In this update:\n- CARnival New Year event at the Castle Road location;\n- Overall optimization and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.carxtech.carxdr2&hl=en&gl=us",
   "privacyPolicy": "http://carx-online.com/en/carx-technologies-privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.44.0",
+      "date": "2026-12-23",
+      "changes": "In this update:\n- CARnival New Year event at the Castle Road location;\n- Overall optimization and bug fixes."
+    },
     {
       "version": "1.43.0",
       "date": "2026-09-16",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/carx-drift-racing-2/com.carxtech.carxdr2",
+    "checkedAt": "2026-12-27T07:44:49.657Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "CarX Drift Racing 2 APK - Download Official Android Game",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-24T07:53:44.679Z"
+  "fetchedAt": "2026-12-27T07:44:49.067Z"
 }

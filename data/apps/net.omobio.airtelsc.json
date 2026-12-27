@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1028651,
+  "ratings": 1029273,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "10.16.1",
+  "version": "10.16.2",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 13, 2017",
   "updated": "2026-12-21",
-  "recentChanges": "What’s new in the latest version of My Cirkle:\n  -Discover special deals from our exclusive partners directly in the app.\n  -Unlock exciting daily login offers from superdeals.\n  -Performance improvements and optimizations.",
+  "recentChanges": "What’s new in the latest version of My Cirkle:\n   -Loan source name now visible in loan history\n   -Performance improvements and optimizations.",
   "playUrl": "https://play.google.com/store/apps/details?id=net.omobio.airtelsc&hl=en&gl=us",
   "privacyPolicy": "https://cirkle.digital/en/privacy-policy",
   "versionHistory": [
+    {
+      "version": "10.16.2",
+      "date": "2026-12-21",
+      "changes": "What’s new in the latest version of My Cirkle:\n   -Loan source name now visible in loan history\n   -Performance improvements and optimizations."
+    },
     {
       "version": "10.16.1",
       "date": "2026-12-07",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:24:33.771Z"
+  "fetchedAt": "2026-12-27T07:25:56.187Z"
 }

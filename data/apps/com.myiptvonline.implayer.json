@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 6310,
+  "ratings": 6323,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.4.1",
+  "version": "4.4.2",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.myiptvonline.implayer&hl=en&gl=us",
   "privacyPolicy": "https://implayer.tv/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "4.4.2",
+      "date": "2026-12-22",
+      "changes": "- EPG processing and update improvements\n    - App should feel much lighter and faster\n    - This should fix app crashes while updating the playlist on certain devices\n- Added ability to control how many days of EPG are saved\n- App performance update\n    - This update includes multiple app performance improvements across different sections\n- General improvements and bug fixes"
+    },
     {
       "version": "4.4.1",
       "date": "2026-12-19",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:22:03.428Z"
+  "fetchedAt": "2026-12-27T07:20:55.064Z"
 }

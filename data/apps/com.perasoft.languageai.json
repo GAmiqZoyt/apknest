@@ -1,0 +1,152 @@
+{
+  "appId": "com.perasoft.languageai",
+  "slug": "hilingo-learn-speak-english",
+  "title": "Hilingo: Learn & Speak English",
+  "summary": "English for beginners with daily speaking practice and instant AI feedback.",
+  "description": "Hilingo is an AI English speaking app for daily speaking practice. Say a phrase out loud, get instant AI feedback on your pronunciation, and fix it on the spot. Lessons are built around talking, not memorizing grammar rules.\n\nAn AI English Speaking App Built For Beginners\nUseful phrases and real-life conversations replace long lessons, so you speak from the first session and keep going as you improve.\n- Speaking lessons built around phrases for everyday situations.\n- Model pronunciation to hear before and after each attempt.\n- Beginner to advanced paths, so the app grows with your level.\n\nDaily English Speaking Practice That Builds Fluency\nPractice English speaking daily with an AI chat partner that keeps the conversation moving. That is what reduces hesitation over time.\n- AI chat partner for open conversation practice.\n- Real-life scenarios: work, travel, shopping, small talk.\n- Daily reminders that hold the routine together.\n- Phrase repetition until the wording and rhythm feel familiar.\n\nInstant Feedback To Improve Pronunciation\nFeedback arrives right after you speak, so every attempt is sharper than the last.\n- Pronunciation correction on every spoken response.\n- Fluency feedback that shows where you hesitate.\n- Sentence accuracy review on your phrasing.\n- Instant retry while the correction is still fresh.\n\nFocus Mode: Practice Instead Of Scrolling\nPick the apps that pull you away and set a daily goal. Until the goal is done, Hilingo shows a lock screen when you open one of them.\n- Your own block list and a goal of 1-3 activities a day.\n- A 15, 30 or 60 minute break whenever you need one.\n- Optional, and you can switch it off at any time.\n\nFrequently Asked Questions\nQ: How can I practice English speaking daily?\nA: Choose a daily conversation, speak out loud, and use the feedback to guide your next attempt. Reminders help you stay consistent.\nQ: Can this app help me improve pronunciation?\nA: Yes. It corrects your pronunciation right away, so you can hear the mistake and repeat the phrase.\nQ: How do I use an AI app for language learning?\nA: Speak with the AI chat partner and review instant feedback on pronunciation, fluency and sentence accuracy.\nQ: What does Focus Mode do?\nA: It blocks the apps you choose until you finish your daily goal, so practice happens before scrolling.\nQ: How can I learn English speaking at my own pace?\nA: Move through lessons and repeat phrases until they feel natural, with no set schedule.\n\nWho It Is For\n- Beginners starting with useful, real phrases.\n- Advanced learners refining fluency and pronunciation.\n- Anyone who hesitates or feels nervous speaking.\n- Learners who prefer speaking over long grammar lessons.\n\nAccessibility API Use In Hilingo\nHilingo uses the Accessibility API for one feature only: Focus Mode.\n- Why it is needed: it is the only way to detect which app has just come to the front, so the lock screen can appear over an app you chose to block.\n- What it accesses: only the package name of the app coming to the front (window state change events).\n- What it never accesses: screen content, text, typed input, passwords or notifications. It performs no actions for you.\n- Data handling: the package name is checked against your block list on your device and is not stored. The block list stays on your device. Nothing about your apps or screen is sent to our servers or to any third party.\n- Consent: before Accessibility settings open, Hilingo shows a dialog explaining all of this, with Agree and No thanks. Tap No thanks and nothing is turned on. You can revoke the permission at any time in Android Settings.\n- No third-party SDK in Hilingo uses BIND_ACCESSIBILITY_SERVICE. Hilingo's own Focus Mode service is the only one.\n\nMake Hilingo part of your daily routine and give every spoken phrase another chance to sound clearer.",
+  "developer": "Pera Soft",
+  "developerWebsite": "https://hilingoapp.com/",
+  "genre": "Education",
+  "genreId": "EDUCATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/S-B8tw1EfG1ZtymW8uoOnjCVq7vmh0jiDfgPiHmwHLSi3AmWKuI5Srq15NbAltf76ddFYv0hNd6j_mwHg-2l1Q",
+  "headerImage": "https://play-lh.googleusercontent.com/iCSl704hXFX7yZniC2O6wIUUZUo9l1B6DaQ9nW-LghP6cZ1TqwZpTiP5ITkDQtj8NgoBZc-gsv8DJFbL0RkG6TU",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/tZFWqiING2UW4zbHHqg3QZi1F-I4lU1BT_sgSV1CfNA5hFf7b0lq8-8fP6wg7hRVQbDyn9txXUosY2nZzoLIfYQ",
+    "https://play-lh.googleusercontent.com/RYLkkiFVRKn78O1WoDkmNg8mxZBPydL2dN5J_YRtZXPCJNX8mp7GzkqWxStBgdWucHP4KluK-djn1zr0_GEV8mc",
+    "https://play-lh.googleusercontent.com/Zn-QL6_lUxzS2hqUBSIZUPcsiKQYsgtmhl8FC5SnRvWZ7th7pzeCLANPb3n4M8RxVYiXxMdijRu22VRlEDU-gQ",
+    "https://play-lh.googleusercontent.com/qiDY6MUvtbwnZAdTPEBG8nRADfKvJPy6QHwMVW1NzdhqVbkRaNZgu5Rs6vrOxEO38Jv6w8Eer8jPBhrwQ_DnXw",
+    "https://play-lh.googleusercontent.com/bMYmwNZ8QLxCzTXmBLYd6rMYgUCJFSUG9qJH6yEB_rurDogXvUncdUXVpxpMoqFHCFvP8PMqp0DjOniqYVu2",
+    "https://play-lh.googleusercontent.com/wEqnlf5URSeYvxc_GKuo63oU4uRr8vHV8hbuYRI9rKWv8G9WiTgDq8jdeBET7roFLkB5wh8hCIeeKEfK6isUNl4",
+    "https://play-lh.googleusercontent.com/N1o5ukSJyiBXW83vAeeXpQ62f4x1PZyNLZaFM7po_nXTLedSq5obz8BW6b-RqeqVDOXjZYFYTyrVrtEFLnJMuw",
+    "https://play-lh.googleusercontent.com/ankWg7UeBIQFLbNo8SAYynbkvdSKuI-acKgQ2gyF_RkW8xf5jM0cthYX6k1H3h_XnLCcs1aPV4hgt9NnzTJO"
+  ],
+  "video": "https://www.youtube.com/embed/DrGlO0fxzcA?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.7,
+  "ratings": 21384,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "2.2.4",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Aug 27, 2025",
+  "updated": "2026-12-24",
+  "recentChanges": "Bug fixes, performance improvements, and new features to enhance your experience.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.perasoft.languageai&hl=en&gl=us",
+  "privacyPolicy": "https://hilingoapp.com/privacy_policy",
+  "versionHistory": [
+    {
+      "version": "2.2.4",
+      "date": "2026-12-24",
+      "changes": "Bug fixes, performance improvements, and new features to enhance your experience."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-27T07:43:11.332Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Hilingo APK: Learn & Speak English",
+    "metaDescription": "Download Hilingo APK for free on ApkNest. Practice speaking English daily with instant AI feedback and build your fluency easily.",
+    "intro": [
+      "Hilingo: Learn & Speak English is an educational application developed by Pera Soft designed to help users practice speaking English every day. It is a great tool for beginners starting with useful phrases, advanced learners looking to refine their pronunciation, and anyone who feels nervous or hesitant when speaking.",
+      "What makes this application stand out is its focus on talking rather than memorizing grammar rules. By using an AI chat partner and providing instant feedback on pronunciation, fluency, and sentence accuracy, it helps you improve right on the spot."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Daily Speaking Practice",
+        "text": "Engage with an AI chat partner that keeps conversations moving to reduce hesitation over time."
+      },
+      {
+        "title": "Instant AI Feedback",
+        "text": "Receive immediate corrections on your pronunciation, fluency, and phrasing right after you speak."
+      },
+      {
+        "title": "Real-Life Scenarios",
+        "text": "Practice everyday situations like work, travel, shopping, and small talk."
+      },
+      {
+        "title": "Flexible Learning Paths",
+        "text": "Progress from beginner to advanced levels at your own pace without any set schedule."
+      },
+      {
+        "title": "Focus Mode",
+        "text": "Set daily goals and block distracting apps with a lock screen until your practice is finished."
+      }
+    ],
+    "benefits": [
+      "Builds confidence in speaking English without worrying about complex grammar.",
+      "Provides immediate corrections so you can repeat phrases and improve quickly.",
+      "Sends daily reminders to help you maintain a consistent learning routine.",
+      "Allows you to learn comfortably at your own pace."
+    ],
+    "useCases": [
+      {
+        "title": "Everyday Conversations",
+        "text": "Practice small talk, shopping scenarios, and casual dialogues to feel more comfortable in daily life."
+      },
+      {
+        "title": "Work and Travel Preparation",
+        "text": "Learn useful phrases tailored for professional environments and travel situations."
+      },
+      {
+        "title": "Overcoming Hesitation",
+        "text": "Use the AI chat partner to talk out loud regularly and reduce nervousness when speaking English."
+      },
+      {
+        "title": "Reducing Distractions",
+        "text": "Set up Focus Mode to limit app usage until you complete your daily speaking goals."
+      }
+    ],
+    "pros": [
+      "Offers instant pronunciation and fluency feedback",
+      "Tailored learning paths from beginner to advanced",
+      "Includes a helpful Focus Mode to reduce phone distractions",
+      "No ads are included in the application"
+    ],
+    "cons": [
+      "Contains in-app purchases",
+      "Requires Android 7.0 or newer"
+    ],
+    "whatsNew": "This update includes bug fixes, performance improvements, and new features to enhance your overall experience.",
+    "faqs": [
+      {
+        "q": "Is Hilingo free to download and use?",
+        "a": "Yes, it is a free app available on ApkNest with optional in-app purchases."
+      },
+      {
+        "q": "Is this app safe to install?",
+        "a": "Yes, you can download the original and unmodified APK from ApkNest safely."
+      },
+      {
+        "q": "How does the AI feedback work?",
+        "a": "When you speak a phrase out loud, the app provides instant feedback on your pronunciation, fluency, and sentence accuracy so you can retry immediately."
+      },
+      {
+        "q": "What is Focus Mode used for?",
+        "a": "Focus Mode lets you choose distracting apps to block with a lock screen until you finish your daily practice goals."
+      },
+      {
+        "q": "Does the app require a specific Android version?",
+        "a": "Yes, Hilingo requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Can I learn at my own pace?",
+        "a": "Yes, you can move through lessons and repeat phrases whenever you like with no strict schedule."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "2.2.4",
+    "writtenAt": "2026-12-27T07:56:58.835Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-27",
+  "fetchedAt": "2026-12-27T07:43:11.034Z"
+}

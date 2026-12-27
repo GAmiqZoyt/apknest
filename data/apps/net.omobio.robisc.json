@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1346929,
+  "ratings": 1347791,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "10.16.1",
+  "version": "10.16.2",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 10, 2015",
   "updated": "2026-12-21",
-  "recentChanges": "What’s new in the latest version of My Robi:\n  -Discover special deals from our exclusive partners directly in the app.\n  -Manage your Robi WiFi number more smoothly than ever.\n  -Unlock exciting daily login offers from superdeals.\n  -Performance improvements and optimizations.",
+  "recentChanges": "What’s new in the latest version of My Robi:\n   -Share your feedbacks and give ratings easily\n   -Loan source name now visible in loan history\n   -Performance improvements and optimizations.",
   "playUrl": "https://play.google.com/store/apps/details?id=net.omobio.robisc&hl=en&gl=us",
   "privacyPolicy": "https://www.robi.com.bd/en/personal/privacy-notice",
   "versionHistory": [
+    {
+      "version": "10.16.2",
+      "date": "2026-12-21",
+      "changes": "What’s new in the latest version of My Robi:\n   -Share your feedbacks and give ratings easily\n   -Loan source name now visible in loan history\n   -Performance improvements and optimizations."
+    },
     {
       "version": "10.16.1",
       "date": "2026-12-07",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:24:29.339Z"
+  "fetchedAt": "2026-12-27T07:25:50.225Z"
 }

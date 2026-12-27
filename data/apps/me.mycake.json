@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1231430,
+  "ratings": 1231429,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "6.10.3",
+  "version": "6.10.4",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=me.mycake&hl=en&gl=us",
   "privacyPolicy": "https://mycake.me/resource/privacy",
   "versionHistory": [
+    {
+      "version": "6.10.4",
+      "date": "2026-12-23",
+      "changes": "We&#39;ve made some performance improvements and fixed a few bugs!"
+    },
     {
       "version": "6.10.3",
       "date": "2026-12-03",
@@ -58,7 +63,10 @@
     "asi.education.language.learnkoreanfree",
     "com.atistudios.italk.ja"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/cake-learn-english-korean/me.mycake",
+    "checkedAt": "2026-12-27T07:42:56.469Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Cake - Learn English & Korean APK for Android",
@@ -158,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-23T07:34:37.496Z"
+  "fetchedAt": "2026-12-27T07:42:56.152Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.2,
-  "ratings": 19918,
+  "ratings": 20776,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "176.0",
+  "version": "183.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 29, 2024",
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "recentChanges": "- Fix layout\n- Improve performance",
   "playUrl": "https://play.google.com/store/apps/details?id=io.pdf.pdfreader.viewer.editor&hl=en&gl=us",
   "privacyPolicy": "https://gambisoft.com/policy.html",
   "versionHistory": [
+    {
+      "version": "183.0",
+      "date": "2026-12-24",
+      "changes": "- Fix layout\n- Improve performance"
+    },
     {
       "version": "176.0",
       "date": "2026-12-15",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-17T07:38:48.847Z"
+  "fetchedAt": "2026-12-27T07:50:33.379Z"
 }

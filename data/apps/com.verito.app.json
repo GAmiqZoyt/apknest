@@ -1,0 +1,159 @@
+{
+  "appId": "com.verito.app",
+  "slug": "verito-lietuva",
+  "title": "Verito Lietuva",
+  "summary": "Your credit rating, history, and identity protection. In real time. Free.",
+  "description": "\"Verito\" is an application that provides convenient free access to credit rating, credit history and other data that form a person's financial reputation. The application also allows you to easily activate and manage identity protection (\"non-lending\" mode) in Lithuanian credit bureaus.\n\nWhy choose \"Verito\"? We are on the side of people, not banks. The application helps develop financial hygiene, prepare for negotiations with banks and prevent financial fraudsters who try to use other people's personal data.\n\nWhat services does Verito provide for free?\n- Real-time credit rating and a schedule of its changes over the past 12 months (source: \"Creditinfo\").\n- Identity protection \"I do not want to get credit\" (Credit lock) - a centralized interface for activating / managing security locks in the credit bureau \"Creditinfo\".\n- Categorized query data - information about queries in credit bureaus by industry category (e.g. \"insurance company\" or \"bank\"), without revealing specific company names.\n- Debt summary – total number of active outstanding debts registered with credit bureaus. Also data on the number of covered debts over the past 10 years. Data source: \"Creditinfo Lietuva\".\n- Public bailiff calls – information on currently publicly announced or previously publicly announced bailiff calls. Data is aggregated from the Bailiff Information System (part of the infrastructure of the State Enterprise Registers Centre) and UAB \"Scorify\".\n- Court information – a summary view of publicly available court cases where the user is a defendant in debt collection proceedings. Data is aggregated through the official information system of state courts.\n- Business connections – active and historical connections with companies: a list of legal entities where the user is a manager or shareholder. An assessment of the impact on the client's financial reputation is provided for each business connection. The Go Score credit rating of the related company, debts to SODRAI and STI, an indication of whether financial statements are submitted to the State Enterprise \"Registrų centrus\" on time, and the company's current legal status in the register of legal entities are indicated. Information sources: State Enterprise \"Registrų centrus\", UAB \"Okredo\", UAB \"Scorify\".\n\nWhat data does Verito provide for a fee?\n- Credit inquiry report - a report for the last 12 months, which indicates all entities that have performed a credit check on the user. Unlike the free version, specific company names are provided here.\n- Credit history report - a detailed 120-month (10-year) report, which provides the names of companies that have registered the user's debts, as well as the dates of the origination, registration and closure of debts.",
+  "developer": "Verito",
+  "developerWebsite": "https://www.verito.lt/",
+  "genre": "Finance",
+  "genreId": "FINANCE",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/R3cNyTSooV8YGlkckobHRKHn594y01rtfeLw81A0EnaeBhssfpHfbrQlNI33AOoduNm1_SyQZlsiSfxPRDeBhw",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZMuZtTvusMgRLg8IGlhQ49tGdcZnr6IhF7VnvRwqUY4O6DkwEdti_41Xm3gd-gjOHOP5hXxvXKt_7X6kEVTXrMNwYHww",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaliCMzWcMNVSPG941euGCesDa6dUTgsoJKkeaa_SS9XuXsCfsVzT8pdVFDbYyIwimI23NKm_aiYynOWHgjElUCyxMHS31V",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb5eD-3OryD5AEzv-CCzg9ll0AMEqHkpmTkD5FiqKBREMhwWgUyuuwcsKDcVRgty3VYGDpefpOUsbc57PAIm1Q92A0D0M8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZgoffGv9bCMqjsWDP8mmVDf3ZQiaG43ZJyuFefUk6EXTAGhz_JpEAk75vEjrkCYzKXLTegOsZGlf6Gb1lcwiWmWSpr3O89",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZgqV5X-cR10U9-Dlj9BnzsMeUBrTChNAHLarKKG63PGDWpZ5tJA66dKfApiMEM1nofJnVbuRghYxG2vg0gPCvyXMkPukA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZe01j45WIx5A6IzpcMnXTSLt4vAWLGr6jGdrPbUQ_LqOr6y0DGLcKNwW9UgB2L16jcuzl7P7s4_VrXuCcNYuQWFizoz5U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbq2P1rBL-sK44HD_p7k1JxMwboAWlho543qNbKkuDj8C_f_EtddML_MCU0ZkwPPD9ihIHKXTVJANBZ5bs-mUYg2BFGcS8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbu4lkfm_7VRdDKqeu2UplYisXHFEM0bWgwAXNaQDoMd91zoglGLj1hzvFRge9P546awMay_JxKvzbu0LDztXXTF6dk9g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb85i6rRU_4HFb2sjAo4VTMJP67YoBjxqR02W-u1fuPGRX63BVNOmcdenSHu8AJYNJivtx1bh_Bn7T9PYHx1_dbaE40jfxw"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.0.17",
+  "androidVersion": "7.1",
+  "contentRating": "Teen",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "May 12, 2026",
+  "updated": "2026-12-14",
+  "recentChanges": "Bug fixes and small improvements.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.verito.app&hl=en&gl=us",
+  "privacyPolicy": "https://www.verito.lt/privatumo-politika.html",
+  "versionHistory": [
+    {
+      "version": "1.0.17",
+      "date": "2026-12-14",
+      "changes": "Bug fixes and small improvements."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-27T07:37:51.409Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Verito Lietuva APK for Android",
+    "metaDescription": "Download Verito Lietuva APK to monitor your credit rating, check your financial history, and protect your identity in real time.",
+    "intro": [
+      "Verito Lietuva is a finance application designed to give you convenient, free access to your credit rating, credit history, and overall financial reputation data. Developed by Verito and requiring Android 7.1 or higher, it helps everyday users stay informed about their financial standing.",
+      "This tool focuses on putting you in control by helping you build good financial habits, get ready for bank negotiations, and stop identity fraudsters from misusing your personal information. It gathers data from trusted sources like Creditinfo to give you a complete picture of your financial profile."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Credit Rating",
+        "text": "View your current credit rating along with a history schedule showing how it has changed over the past 12 months using data sourced from Creditinfo."
+      },
+      {
+        "title": "Identity Protection",
+        "text": "Easily activate and manage a security lock known as the non-lending mode through a centralized interface with the Creditinfo credit bureau."
+      },
+      {
+        "title": "Debt Summary",
+        "text": "Check the total number of active, outstanding debts registered with credit bureaus as well as how many debts you have covered over the last 10 years."
+      },
+      {
+        "title": "Query Data Categories",
+        "text": "See information regarding queries made about you in credit bureaus, sorted by industry categories such as banks or insurance companies."
+      },
+      {
+        "title": "Public Bailiff Calls",
+        "text": "Access aggregated information on currently or previously announced public bailiff calls gathered from official state registries."
+      },
+      {
+        "title": "Court Information",
+        "text": "Review a summary of publicly available court cases where you are listed as a defendant in debt collection proceedings."
+      },
+      {
+        "title": "Business Connections",
+        "text": "Explore active and historical links to companies where you act as a manager or shareholder, complete with reputation impact assessments."
+      }
+    ],
+    "benefits": [
+      "Keep track of your credit rating and history in real time.",
+      "Safeguard your personal identity against financial scammers.",
+      "Prepare thoroughly before having discussions or negotiations with banks.",
+      "Review your active and past debts clearly in one place.",
+      "Monitor business connections and their potential impact on your reputation."
+    ],
+    "useCases": [
+      {
+        "title": "Preparing for a Loan",
+        "text": "Check your credit rating and history beforehand so you know your financial standing before walking into a bank for negotiations."
+      },
+      {
+        "title": "Preventing Fraud",
+        "text": "Activate identity protection features quickly to block unauthorized credit applications and keep your personal data secure."
+      },
+      {
+        "title": "Tracking Financial Reputation",
+        "text": "Review registered debts, court cases involving debt collection, and public bailiff calls to ensure your records are accurate."
+      }
+    ],
+    "pros": [
+      "Provides free access to credit ratings and history data",
+      "Helps protect against identity theft and fraud",
+      "Contains no advertisements",
+      "Requires no in-app purchases to use core features",
+      "Gathers information from reliable official sources"
+    ],
+    "cons": [
+      "Specific company names in credit inquiry reports require a fee",
+      "Detailed 10-year credit history reports are paid services",
+      "Requires Android 7.1 or newer"
+    ],
+    "whatsNew": "The latest version includes bug fixes and small improvements for a smoother user experience.",
+    "faqs": [
+      {
+        "q": "Is Verito Lietuva free to use?",
+        "a": "Yes, the application provides free access to credit ratings, identity protection management, debt summaries, and query data, though certain detailed historical reports require a fee."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, this is the original, unmodified application provided for Android users to safely manage their financial data."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.1 or later to install and run the application."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Are there any in-app purchases?",
+        "a": "No, the application does not feature in-app purchases, although it mentions specific advanced reports that may be obtained externally for a fee."
+      },
+      {
+        "q": "Does it work on Android TV or Huawei devices?",
+        "a": "The app is designed for Android smartphones and tablets meeting the minimum version requirement of Android 7.1."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.17",
+    "writtenAt": "2026-12-27T08:04:56.437Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-27",
+  "fetchedAt": "2026-12-27T07:37:51.091Z"
+}

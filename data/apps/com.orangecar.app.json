@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/rp1YBNcblHFG96peaBs7SsYqM7NkJsV36G0Llm_F2_srPVS2VBbk3kQbPCjpRETLWnoJkFD9U7t01hWrtW4Nfg"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 331,
-  "installs": "10,000+",
-  "minInstalls": 10000,
-  "version": "1.0.1",
+  "score": 4.7,
+  "ratings": 443,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.0.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 12, 2026",
-  "updated": "2026-12-02",
-  "recentChanges": "تحسينات عامة على التطبيق لزيادة الأداء والاستقرار، وإصلاح بعض الأخطاء، وتحسين تجربة المستخدم لتوفير تجربة استخدام أفضل وأكثر سلاسة.",
+  "updated": "2026-12-25",
+  "recentChanges": "• تنسيق أفضل بين رحلات المدينة وحجوزات المحافظات.\n• إصلاح أخطاء وتحسينات عامة.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.orangecar.app&hl=en&gl=us",
   "privacyPolicy": "https://orangecar.app/privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-25",
+      "changes": "• تنسيق أفضل بين رحلات المدينة وحجوزات المحافظات.\n• إصلاح أخطاء وتحسينات عامة."
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-02",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:26:23.389Z"
+  "fetchedAt": "2026-12-27T07:35:15.740Z"
 }

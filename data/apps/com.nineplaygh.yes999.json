@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 101,
+  "ratings": 106,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "1.3.7",
+  "version": "1.3.8",
   "androidVersion": "7.0",
   "contentRating": "Rated for 18+",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 10, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "What&#39;s new:\n1.Added a new referral event—invite friends to earn rewards!\n2.Improved referral tracking and attribution accuracy.\n3.Fixed some bugs and improved overall performance.",
+  "updated": "2026-12-24",
+  "recentChanges": "What&#39;s New:\n1. Fixed bugs.\n2. Added bank card payment option.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nineplaygh.yes999&hl=en&gl=gh",
   "privacyPolicy": "https://privacy.999yes.com.gh",
   "versionHistory": [
+    {
+      "version": "1.3.8",
+      "date": "2026-12-24",
+      "changes": "What&#39;s New:\n1. Fixed bugs.\n2. Added bank card payment option."
+    },
     {
       "version": "1.3.7",
       "date": "2026-12-17",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-22T07:47:12.922Z"
+  "fetchedAt": "2026-12-27T07:30:26.611Z"
 }

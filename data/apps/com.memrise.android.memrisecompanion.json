@@ -2,7 +2,7 @@
   "appId": "com.memrise.android.memrisecompanion",
   "slug": "memrise-language-learning-app",
   "title": "Memrise: Language Learning App",
-  "summary": "Learn Spanish, French &amp; more from videos of locals, not textbook phrases.",
+  "summary": "Learn Spanish, French &amp; more with real locals. Build vocabulary that sticks",
   "description": "There's a moment when the waiter stops switching to English. When your mother-in-law laughs at your joke, not at your accent. When the market stall owner asks where you're from, and you get to answer. Memrise gets you there, with real locals and words that stick.\n\nTrusted by over 80 million learners.\n\nYou learn from Learn with Locals videos of real people, speaking as they do at home. Not a studio. Not a script. The kitchen, the stall, the bar. They're unlimited, with many more still to come.\n\nThe most effective spaced repetition system on the market puts those words in reach when you need them. It nails the science of remembering in a way others haven't cracked.\n\nYou learn the language people actually use. The joke that lands at the table. The slang at the bar. Not textbook phrases with robotic voices.\n\nWhat's new in Memrise:\n* Vocabulary is back at the centre, with spaced repetition at the heart of the experience\n* A new way to choose the words you learn, so every minute goes on the ones you'll actually say\n* Community word lists, now in the Android app for the first time\n* A new pronunciation mode, so you can practise saying words just like the people in the videos\n* Official courses built around real-life scenarios\n\nLearn Spanish, Korean, Japanese, French and many more official courses, plus community word lists in a huge range of languages, from Cantonese, Finnish and Irish to Latin and Afrikaans.\n\nSo you can:\n* Stay in the conversation at family dinner, instead of watching it\n* Get the joke at the bar, and tell one back\n* Follow the film without staring at the subtitles\n* Ask for directions and understand the answer\n* Talk to colleagues in their language, not yours\n\n- Featured in BBC World Service, Forbes, The Verge, The Financial Times, and more\n\nWhat other learners are saying\n\n\"I've been using Memrise for about two years, studying European Portuguese. I have the paid version - it's a solid learning tool, and it has been my primary resource ever since I got it. I find the Learn with Locals feature to be especially useful, more so as my Portuguese improves. My wife and I spent a couple of weeks in Portugal a few months ago, and we were able to handle all of our transactions - stores, restaurants, markets, car rental, etc!\" - Voloúre\n\nNeed the words to stick faster? Memrise Pro adds:\n- Speed review\n- Difficult words review\n- Unlimited pronunciation practice\n- Your own custom word lists, which you can create and edit on your phone for the first time\n\nMemrise stays free, and generously so. On our Free plan you get:\n- Unlimited new words every day\n- Every existing word list\n- Unlimited Learn with Locals videos\n- A pronunciation practice session a day\n- Up to 50 word reviews a day\n\nDownload our app for free and start learning with Memrise today: Learn French, Spanish (Spain), Spanish (Mexico), German, Korean, Japanese, Japanese (no script), Turkish, Italian, Chinese (simplified), Dutch, Portuguese (Portugal), Portuguese (Brazil), Russian, Swedish, Norwegian, Polish, Danish, Slovenian, Icelandic, Yoruba, Mongolian, English (UK) and English (US). Community word lists open up many more languages besides.\n\n------\n\n*PLEASE READ: A Memrise Pro subscription is designed for Memrise-approved courses. A subscription is required in order to access all our learning features. These features may vary depending on your device's language and language pair. Once purchased, subscriptions will automatically renew unless cancelled before the end of the current payment period. Subscriptions are billed through Google Play and can be managed or cancelled in the Play Store. In-app Permissions – To enable some of the features of the Memrise app we may need to ask for your permission. For example, we'll ask to access your microphone if you'd like to practise your pronunciation skills. You can change permissions at any time in your settings.\n\nPrivacy Policy: https://www.memrise.com/privacy/\nTerms of Use: https://www.memrise.com/terms/",
   "developer": "Memrise",
   "developerWebsite": "http://www.memrise.com",
@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 1570649,
+  "ratings": 1570624,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "2026.12.14",
+  "version": "2026.12.18",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion&hl=en&gl=us",
   "privacyPolicy": "http://www.memrise.com/privacy",
   "versionHistory": [
+    {
+      "version": "2026.12.18",
+      "date": "2026-12-19",
+      "changes": "This update brings everyone a completely redesigned Memrise:\n- Your learning Path: your word lists, in an order you choose\n- Learn with locals front and centre, and say back what they teach you\n- Words grow like plants and wilt when due\n- New Pronunciation mode with videos of locals\n- NEW: create and edit your own word lists\n\nWe’ve retired Buddies, Membot (Conversations) and long-form immersive videos to focus on what Memrise does best. Learn with locals videos are staying, with more coming."
+    },
     {
       "version": "2026.12.14",
       "date": "2026-12-14",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:52:37.451Z"
+  "fetchedAt": "2026-12-27T07:42:46.979Z"
 }

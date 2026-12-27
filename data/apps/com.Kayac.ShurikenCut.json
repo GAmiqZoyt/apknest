@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 63720,
+  "ratings": 63927,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "054",
@@ -45,7 +45,18 @@
       "changes": "fix bugs."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.Kayac.BushiFight",
+    "com.Kayac.ShurikenCut",
+    "com.kayac.draw_block_gladiator",
+    "com.kayac.slow_mo_strike",
+    "com.kayac.breakragdoll",
+    "com.kayac.ball_run",
+    "com.kayac.BolaCapture",
+    "com.kayac.PistolDuel",
+    "com.kayac.PoseStack",
+    "com.kayac.NeonFill"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/shuriken-cut/com.Kayac.ShurikenCut",
     "checkedAt": "2026-12-09T12:55:42.026Z"
@@ -141,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:21:18.823Z"
+  "fetchedAt": "2026-12-27T07:19:53.732Z"
 }

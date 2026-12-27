@@ -1,0 +1,153 @@
+{
+  "appId": "com.hundredgb.unlauncher",
+  "slug": "unlauncher-minimalist-home",
+  "title": "UnLauncher: Minimalist Home",
+  "summary": "A calm, minimalist home screen with Focus Mode, app limits and screen time.",
+  "description": "UnLauncher is a minimalist launcher that turns your home screen into a calm, quiet place. Fewer icons, less noise, and your screen time shown right where you open your apps, so you pick up your phone on purpose and put it down sooner.\n\nIt replaces a crowded home screen with just the apps you choose, as plain text or simple icons. Whether you call it a digital detox, a dumbphone setup or simply less scrolling, it starts with the screen you see most.\n\n\nMinimal by design\n• Text Mode: your apps as plain words, with no colourful icons pulling at you.\n• A clean home screen and an app drawer you can show as a list or a grid.\n• Rename apps to something more honest, or hide the ones that pull you in (Pro).\n• Quick app search and work profile support.\n\nSee your screen time\n• Usage time next to app names: today's time for each app, before you open it.\n• Screen time tiles: today's usage and your remaining time, on your home screen.\n• Choose your distracting apps and keep a closer eye on those.\n• Calm numbers that inform without judging.\n\nStay focused\n• Focus Mode: 15, 25 or 40 minute sessions. Notifications go quiet and only the apps you allow will open.\n• App limits: a daily app timer for up to 5 distracting apps. Past the limit you get a calm pause, with 5 more minutes twice a day per app.\n• A gentle app blocker: the free version blocks apps opened from UnLauncher. Pro also blocks them from recents and notifications.\n• Open apps because you need them, not because an icon caught your eye.\n• Lock your screen with a double tap or another gesture (optional).\n• Keep time, date, weather, quotes and widgets only where you want them.\n\nMake it yours\n• Pick a Vibe: one tap, a whole new home. Save yours and share it with friends.\n• A canvas, not a row: place tiles where you want them, across several pages.\n• Icons your way: text, icons or both, in the shape and border that suit you.\n• Build your own tiles, in any theme, with the font you like.\n• Soften your wallpaper with a gradient or a subtle texture.\n\n\nFree and Pro\nUnLauncher is free to use, including Text Mode, screen time tiles, usage time next to app names, Focus Mode, App limits and up to 3 pages.\n\nEvery new install starts with a 14-day Pro trial, with no payment needed. After 14 days you keep the free version, or upgrade in the way that suits you: a one-time lifetime purchase or a yearly subscription. The subscription renews automatically each year and can be cancelled at any time in Google Play.\n\nPro adds:\n• Focus Mode and App limits that block everywhere, not only from UnLauncher\n• Any focus length from 5 minutes to 4 hours, extra-time settings with a hard stop, and Month and Year Insights\n• Pro fonts, wallpapers and tile templates\n• More tiles, pages and widgets\n• Icon shapes, borders, sizes and colour options\n• Folders and hidden apps\n\nInstall UnLauncher and give your home screen some quiet.\n\n\n*** ACCESSIBILITY SERVICE DECLARATION ***\n\nUnLauncher uses the Android AccessibilityService API for two optional features:\n\n1. Lock gesture: locks your screen when you use a gesture or button in the app.\n2. Focus Mode and App limits (Pro only): detects which app is in the foreground, so that a blocked app, or one past its daily limit, is blocked however it was opened. The free version does not use the service for this.\n\n- The service does not read screen content. It receives only the name of the app and window in the foreground.\n- It does not collect or share personal data: the app name is checked on your device and is not sent to us or anyone else. Your block history is kept in the app's own data and in backups of it.\n- Its only actions are locking the screen and returning you to the home screen. It does not change any settings.",
+  "developer": "100 GB Labs",
+  "developerWebsite": "https://unlauncher.hundredgb.com/",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/eZxDNL08pnNqojHaunZ9p4_xzmSrx4RQmUxXoJu2p74vAdFmNtewHKbf_UryfqJnrXOU3UleBPLCv4cGh7_X7s0",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaDIs7ZsQJBi_T0f6x7c4_Czh21PuDK6NFtdZsHtxTZd-tiULUKKbm36Br7DyaFOtwxSpos2JWd1WrHFYxXdzZwNBOxhVU",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/IKtHcZqkbG3vOAupOpNxl-OmfgbrG32IIWut17TCZ3Gb03V71AF5ag52TimTtZEsnipwdx3i9cnEqqtUIQa_",
+    "https://play-lh.googleusercontent.com/l1ZGkOiool2lRMBJEo6powYdAxemPAb5g5-2SuTqZdzSohUYPiMieW_upLR89u8g6bbV3mn5OFHMG_s9USFd",
+    "https://play-lh.googleusercontent.com/-kLq0fBVJrQ_KTcUW5uUtrNxRwSmf0wex1h0RdwEjF4h6RdtLBV8B1YlhCdrvvaDhL7imx9CMnEiZTeiqC4w",
+    "https://play-lh.googleusercontent.com/c-Qe2Z2iqKZPe9lUbuMNQGBYKJ8T9-Dn9yK4jyusC-nmXAx0Uvsa7F2PBhfo4-KIfh41foJ5jvHrnW7zrcj_",
+    "https://play-lh.googleusercontent.com/YkzmqFjLez5VQ7AL_F_YEj-Pw78tli08COhj4K0Chp3OWr1EsCVB3tQ92aTNwSn34bWnU5fA0c4deCSQsCvD",
+    "https://play-lh.googleusercontent.com/YBEppBlaorQmNahLgoWqQSJGT_J9H1szLM_iy5Jdf2OyQpOJO0j53WxuOvzC6L_WECWMwIvRE85HrF9wu24I",
+    "https://play-lh.googleusercontent.com/fX0Jyp6VBWMDwV_x-8SoZ7xV5EDIVvcnVF_P7Il5ikFHdO0mXliili3WCgWYI37Py70onnG_w-wYo6EOQPzk8Q",
+    "https://play-lh.googleusercontent.com/r9bk8byiq0Tz3dt2OLxXsXNfwoLsIikhm-Apytll1X8JevVwmQamnAQKfu64I3gbmLaVaW6gzMQz0h7HVLZCvA"
+  ],
+  "video": "",
+  "score": 4.3,
+  "ratings": 334,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.11.1",
+  "androidVersion": "11",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Nov 11, 2025",
+  "updated": "2026-12-26",
+  "recentChanges": "🔵 Fixed pinned shortcuts that wouldn&#39;t open or got lost when moved.\n🔵 Dropping an app on a full Apps tile no longer removes the one already there.\n🔵 Fixed Back sometimes not working on Android 17 after using the Search page.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.hundredgb.unlauncher&hl=en&gl=us",
+  "privacyPolicy": "https://unlauncher.hundredgb.com/privacy",
+  "versionHistory": [
+    {
+      "version": "1.11.1",
+      "date": "2026-12-26",
+      "changes": "🔵 Fixed pinned shortcuts that wouldn&#39;t open or got lost when moved.\n🔵 Dropping an app on a full Apps tile no longer removes the one already there.\n🔵 Fixed Back sometimes not working on Android 17 after using the Search page."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/unlauncher-minimalist-home/com.hundredgb.unlauncher",
+    "checkedAt": "2026-12-27T07:39:44.663Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "UnLauncher Minimalist Home APK for Android",
+    "metaDescription": "Download UnLauncher Minimalist Home APK to simplify your phone, track screen time, and reduce distractions with a calm home screen setup.",
+    "intro": [
+      "UnLauncher: Minimalist Home is a personalization app designed by 100 GB Labs to help you create a calm and quiet home screen experience. It is built for anyone looking to reduce screen noise, limit endless scrolling, and bring intentional focus back to how they use their mobile device.",
+      "Rated 4.3 out of 5 stars by over 300 users, this lightweight launcher replaces traditional crowded layouts with simple text or basic icons. It includes handy built-in tools like screen time trackers, app limits, and Focus Mode sessions to help you pick up your phone only when truly needed."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Minimalist Text Mode",
+        "text": "Display your apps as plain words instead of colorful icons so that nothing pulls at your attention unnecessarily."
+      },
+      {
+        "title": "Screen Time Tracking",
+        "text": "View today's usage time directly next to app names and check remaining time right on your home screen tiles."
+      },
+      {
+        "title": "Focus Mode",
+        "text": "Run 15, 25, or 40-minute focus sessions that silence notifications and only permit access to apps you choose."
+      },
+      {
+        "title": "Daily App Limits",
+        "text": "Set a daily app timer for up to 5 distracting apps to receive a calm pause when you exceed your set time."
+      },
+      {
+        "title": "Vibe Customization",
+        "text": "Apply a whole new home screen look with a single tap, or design your own canvases and soften wallpapers."
+      },
+      {
+        "title": "Quick App Search",
+        "text": "Easily find what you need using the quick app search feature, with full support for work profiles."
+      }
+    ],
+    "benefits": [
+      "Reduces digital distractions by removing colorful and loud app icons.",
+      "Keeps you informed about your daily phone usage without judgment.",
+      "Helps you set healthy boundaries with customizable app limits.",
+      "Quiets notifications during focused work or rest periods.",
+      "Allows you to personalize your home screen layout into a clean canvas."
+    ],
+    "useCases": [
+      {
+        "title": "Digital Detox",
+        "text": "Transform your phone into a calm, simplified device resembling a dumbphone setup to cut down on mindless scrolling."
+      },
+      {
+        "title": "Productivity Sessions",
+        "text": "Use Focus Mode during study or work hours to block out distractions and silence unwanted notifications."
+      },
+      {
+        "title": "Habit Monitoring",
+        "text": "Keep an eye on how much time you spend on specific apps before opening them throughout the day."
+      }
+    ],
+    "pros": [
+      "Clean and calming minimalist design",
+      "Built-in usage time and screen time tiles",
+      "Helpful Focus Mode and app timer tools",
+      "Free version includes essential features without ads"
+    ],
+    "cons": [
+      {
+        "string": "Requires Android 11 or newer"
+      },
+      {
+        "string": "Advanced blocking and customization features require an in-app Pro purchase"
+      }
+    ],
+    "whatsNew": "The latest version fixes an issue where pinned shortcuts would not open or get lost when moved, ensures dropping an app on a full Apps tile keeps the existing app safe, and resolves a Back button issue on Android 17 after using search.",
+    "faqs": [
+      {
+        "q": "Is UnLauncher free to use?",
+        "a": "Yes, UnLauncher is free to use and includes Text Mode, screen time tiles, usage timers, Focus Mode, app limits, and up to 3 pages."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, UnLauncher does not contain any ads."
+      },
+      {
+        "q": "Are there in-app purchases available?",
+        "a": "Yes, optional in-app purchases are available to unlock Pro features such as advanced blocking, additional fonts, wallpapers, and templates."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "UnLauncher requires a device running Android 11 or later."
+      },
+      {
+        "q": "How does the accessibility service work?",
+        "a": "The accessibility service is completely optional and is used solely for the screen lock gesture and enforcing Pro app limits or focus blocks. It does not read screen content or collect personal data."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.11.1",
+    "writtenAt": "2026-12-27T08:02:38.635Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-27",
+  "fetchedAt": "2026-12-27T07:39:44.306Z"
+}

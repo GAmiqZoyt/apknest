@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 60683,
+  "ratings": 60696,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "7.1.0",
+  "version": "7.2.0",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 4, 2017",
-  "updated": "2026-12-02",
-  "recentChanges": "- Tajweed colors and rules synced with actual rendering\n- Fixed audio download — already downloaded surahs won&#39;t re-download\n- Removed seek delay in ayah repeat playback\n- Memorization progress now included in export/import and remote sync\n- Share screenshot now shows both store buttons\n- Hidden broken ayah number glyphs for MeQuran font\n- Critical bug fixes\n- Various UI improvements and bug fixes",
+  "updated": "2026-12-24",
+  "recentChanges": "- See the ayah number while dragging the scrollbar\n- New Sadaqa Tree and Bangla QR on the Sadaqa page\n- Audio: play a single ayah without downloading the whole surah; repeat and reciter change fixed\n- Last read position and Mushaf pages open more reliably\n- More dependable daily reminders and notifications\n- Better surah and city search\n- Tafseer, translation and collection fixes\n- Corrected wording and numbers in many languages\n- Many UI improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ihadis.quran&hl=en&gl=us",
   "privacyPolicy": "https://ihadis.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.2.0",
+      "date": "2026-12-24",
+      "changes": "- See the ayah number while dragging the scrollbar\n- New Sadaqa Tree and Bangla QR on the Sadaqa page\n- Audio: play a single ayah without downloading the whole surah; repeat and reciter change fixed\n- Last read position and Mushaf pages open more reliably\n- More dependable daily reminders and notifications\n- Better surah and city search\n- Tafseer, translation and collection fixes\n- Corrected wording and numbers in many languages\n- Many UI improvements and bug fixes"
+    },
     {
       "version": "7.1.0",
       "date": "2026-12-02",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-21T07:33:48.097Z"
+  "fetchedAt": "2026-12-27T07:41:23.659Z"
 }

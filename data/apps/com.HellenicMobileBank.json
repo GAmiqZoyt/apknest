@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 6062,
+  "ratings": 6064,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "26.11.300",
+  "version": "26.12.100",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.HellenicMobileBank&hl=en&gl=us",
   "privacyPolicy": "https://www.hellenicbank.com/en/personal/privacy-notice",
   "versionHistory": [
+    {
+      "version": "26.12.100",
+      "date": "2026-12-15",
+      "changes": "The newest version of the Mobile app includes a number of fixes and updates to enhance your banking experience."
+    },
     {
       "version": "26.11.300",
       "date": "2026-12-03",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-18T06:51:08.865Z"
+  "fetchedAt": "2026-12-27T07:51:21.364Z"
 }

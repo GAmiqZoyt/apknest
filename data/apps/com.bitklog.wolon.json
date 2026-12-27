@@ -2,8 +2,8 @@
   "appId": "com.bitklog.wolon",
   "slug": "wolon-wake-on-lan-ssh-widget",
   "title": "WolOn - Wake on LAN Widgets",
-  "summary": "Wake on LAN: turn on your PC or NAS in one tap, shut it down remotely via SSH",
-  "description": "Wake on LAN (WoL) from your phone - turn on your PC, NAS or media server remotely, at home over Wi-Fi or from anywhere over the Internet. When you're done, shut it down remotely with an SSH command. One tap from the app or straight from a home screen widget.\n\n✨ Trusted by 100,000+ users in 170 countries, and available on Google Play for more than 10 years.\n\n🚀 Wake on LAN (WoL)\n• Send the WoL magic packet over LAN (Wi-Fi) or WAN (Wake on WAN over the Internet, through your router or VPN)\n• Wake devices through a VPN tunnel\n• SecureOn password support\n• Choose how many packets each wake sends, for devices that need a nudge\n• Online status - see whether each device came online after the wake\n\n📱 Home Screen Widgets\n• One-tap WoL widgets with a live online/offline status\n• SSH widgets that run a command in one tap\n\n💻 Remote Shutdown and SSH Commands\n• Shut down, restart or run any command on your Windows, Linux or macOS computer, server or NAS\n• Password or SSH key login; generate RSA, ECDSA 256/384/521 and Ed25519 keys\n• All credentials encrypted on your device\n\n⏰ Schedules and Monitoring\n• Schedule Wake on LAN once, every few minutes, hourly, daily, on chosen weekdays or monthly\n• Device monitor - get an alert when a device goes offline, and wake it up automatically\n\n🤖 Automation\n• Tasker, MacroDroid, Locale and Automate plug-in to wake devices and run SSH commands\n• Wake your PC when you get home, at a set time, on an SMS or call, or from Google Home or Alexa through your automation app\n\n🔍 Network Scan\n• Find the devices on your local network and add them with their IP and MAC address in one tap\n\n🔒 Extra Privacy and Security\n• App lock with a 6-digit PIN, fingerprint or face unlock\n• Cloud backup and sync of your devices, SSH keys, schedules and settings, encrypted on your phone before upload\n\n♻️ Save Energy\nKeep your devices off until you need them: wake them up remotely, then shut them down with SSH when you're done.\n\nℹ️ Wake on LAN is a networking standard that turns on a computer with a network message. It has to be enabled in your computer's BIOS/UEFI and network adapter settings. The step-by-step guides at https://wolon.app/help walk you through it.\n\n🌐 Website, guides and contact: https://wolon.app",
+  "summary": "Wake on LAN: turn on your PC, NAS or server remotely. Shut it down with SSH.",
+  "description": "Wake on LAN (WoL) from your phone - turn on your computer, NAS, home server or media server remotely. Use Wake on LAN to turn it on at home over Wi-Fi, or Wake on WAN to turn it on from anywhere over the Internet. Wake your PC before a remote desktop or game streaming session. When you're done, turn it off remotely with an SSH command. One tap from the app or straight from a home screen widget.\n\n✨ Over 500,000 people have used WolOn to turn on their devices remotely since its launch in 2015!\n\n-- Wake on LAN (WoL) --\n• Send the WoL magic packet over LAN (Wi-Fi or VPN) or WAN (Wake on WAN over the Internet, through your router);\n• Enforce magic packets routing through the active VPN tunnel to wake devices;\n• SecureOn password support;\n• Choose how many packets each wake sends, for devices that need a nudge;\n• Online status - see whether each device came online after the wake.\n\n-- Home Screen Widgets --\n• WoL widgets - turn on your computer in one tap, with a live online/offline status;\n• SSH widgets - run an SSH command in one tap.\n\n-- Remote Shutdown and SSH Commands --\n• Turn off, restart, put to sleep or run any command on your Windows, Linux or macOS computer, server, home lab, NAS, game streaming server, router and more;\n• Password or SSH key login; generate RSA, ECDSA 256/384/521 and Ed25519 keys and use them for passwordless SSH logins;\n• All credentials are encrypted on your device, or stored encrypted in the cloud for easier sync between devices.\n\n-- Schedules and Monitoring --\n• Schedule Wake on LAN once, every few minutes, hourly, daily, on chosen weekdays or monthly;\n• Device monitor - get an alert when a device goes offline, and wake it up automatically.\n\n-- Automation --\n• Use WolOn as a plug-in for Tasker, MacroDroid, Locale and Automate to set up automations that wake devices and run SSH commands;\n• Wake your PC when you get home, on an SMS or call, when you tap an NFC tag, or from Google Home or Alexa through your automation app.\n\n-- Network Scan --\n• Find the devices on your local network and add them with their IP and MAC address in one tap.\n\n-- Extra Privacy and Security --\n• App lock with a 6-digit PIN, fingerprint or face unlock;\n• Cloud backup and sync of your devices, SSH keys and commands, schedules and settings, with your data encrypted on your phone before upload;\n• Delete your account? Your cloud data is deleted too.\n\n♻️ Save Energy\nKeep your devices off until you need them: power them on remotely, then power them off with SSH when you're done.\n\nℹ️ Wake on LAN is a networking standard that turns on a computer from sleep or shutdown with a network message. It has to be enabled in your computer's BIOS/UEFI and Ethernet network adapter settings. The step-by-step guides at https://wolon.app/help walk you through it.\n\n🌐 Website, guides and contact: https://wolon.app",
   "developer": "Darkside Dev",
   "developerWebsite": "https://wolon.app",
   "genre": "Tools",
@@ -12,20 +12,20 @@
     "android-tv"
   ],
   "icon": "https://play-lh.googleusercontent.com/8TDZG44A5BX1YC5Jsg4xxZ_4MFG4dqCC4afkCJmSzL4nqPmy9QQxy2TrPPRFTAaNkIgBhJpRnXErBIyjv53rDQ",
-  "headerImage": "https://play-lh.googleusercontent.com/YBSazMry0sznUHGGEIa_W5uuu6ZyvnjN0d9_QsqTYzd7goBKFSVyk8tS70nUskpaBnokD6U50219wo6jCHqr",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZu9pAybJjnhiiJOtitAJZia-Ax5eDkaJ_4kwYHq74ONRxbXRJYXIRaB0dveBNyeFtqcE1Jsu6A0x5iaYfTMm48yNA-ftQ",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/_PmwtHtFUH9Evduindp_XDz-gPCuLqSHrGdIj6IwZ8S_5tPVqXgefZPvqmZD8AISFy4R-DJy95M08TsjG-cQaw",
-    "https://play-lh.googleusercontent.com/3k-UG0mgOlvV7qCuERLTVAOamFIm3rwVCHyjbIk92a51Hx_J4vxOVOHBCXdYskXQMJValZWjU8aEw9F1Iy9Q",
-    "https://play-lh.googleusercontent.com/hMHsFMqvjh8OmHV-Y_v0GL9H6aufw8sa_JQVyzMr5-JPYQD1JDegwE5Ur5pqeaYUgZEyAd2BHHpIekpqTetyty4",
-    "https://play-lh.googleusercontent.com/d2yBXbzIFGzdIqbjKDwSSO13MYQ2wqMY9ZGO1ExrpWDfkzi79G-1CA07xsxbjK8kXUEol5fUGKyFY9j8oWZgGQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYU4k6zakqoxov-Sp7nvhjDjY1wPPDU6rKm-eNFIfEwId7OVgnL1VQy2B6QhPlmSAJU2O0_kl27LsEEzxJQJ9cirXIE-Uk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaNJa4nilAUyd12-qT0UkX0vamAzFVH5mGOz57QRWX4WMML9I6Lo2iUN--iT6vkgdSPOqzj8Sr4ff2NiEukXg2EXsnookXr",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphafM8uPhXKcH3HiKH0Oa611t-ICvjgufds2K28Zi4SJMuIVFiwyNv3NEh_HgbJuwA87blBUaBnTujk3gvlroInwQJbjbw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbvWZn23Ar6FQI_AQl6ulc32sZ5G6YwYTIcckV3mcRZi-N68gbW-o9nWHITtptpMsGMCsrCln-Ei9eykpXEcF3yaMOFbw",
     "https://play-lh.googleusercontent.com/hhEy-pKU5s5W6lw705Fgmo9k8sCmDY9i18Tif11FtsiLC06vkfcz-rCnhZQdDG3DaNUmgNE2wXgkvi6bzkO0HTU",
-    "https://play-lh.googleusercontent.com/SOForFW7fcA3KT0bXvDFSgRuz4Jxa97-O9ZuL6tHfSHm5ghHEe8WOdsAIYDmOGl04wU96s-QaP3zr3PSIWLG",
-    "https://play-lh.googleusercontent.com/H14kLBWAX7zsPr5Y56mso1k3xafDcthx8ZULQsvM0f_dIdd8Zb0ZkqJo3QF6ZZ2kGB2WkqpRzOuDIQ2R108bAg",
-    "https://play-lh.googleusercontent.com/xBrHa556LlBeYCSkW23ympn8ETatfTA_jkNNqUwnrPKDedTauCthQrvOorlsgnwdb2qn-ckLWlN6xaEi3B52-rk"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaFZUqE-8-cgEVKNlNZxo8NG-2oXq9FyTKT3Kc06yqrJrSqcIzWsfllVyNGzvQFtCvefyuwqA-mOud1qSoGegf2YI782wWd",
+    "https://play-lh.googleusercontent.com/xBrHa556LlBeYCSkW23ympn8ETatfTA_jkNNqUwnrPKDedTauCthQrvOorlsgnwdb2qn-ckLWlN6xaEi3B52-rk",
+    "https://play-lh.googleusercontent.com/hMHsFMqvjh8OmHV-Y_v0GL9H6aufw8sa_JQVyzMr5-JPYQD1JDegwE5Ur5pqeaYUgZEyAd2BHHpIekpqTetyty4"
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 7508,
+  "ratings": 7525,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "4.2.0",
@@ -145,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-17T07:38:57.703Z"
+  "fetchedAt": "2026-12-27T07:50:44.495Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=ljiYJz8esgM",
   "score": 4.4,
-  "ratings": 37157,
+  "ratings": 37163,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.3.0",
+  "version": "5.5.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 14, 2023",
-  "updated": "2026-12-16",
-  "recentChanges": "• Live Wallpaper Studio with interactive procedural &amp; AGSL GPU shaders\n• AI Transform tools (Night Twin, Outpaint, 8K Upscale) &amp; 30 monthly Pro AI credits\n• Cloud Library Sync, Theme Bundles, Couple Screens &amp; Community Setup Recipes\n• Dynamic Solar Auto-Wallpaper, Depth Auto-Framing &amp; Routines triggers\n• Smaller app size, smoother scrolling &amp; lower GPU/battery usage",
+  "updated": "2026-12-25",
+  "recentChanges": "Bug fixes and minor improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=one4studio.wallpaper.one4wall&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/walls-privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.5.2",
+      "date": "2026-12-25",
+      "changes": "Bug fixes and minor improvements."
+    },
     {
       "version": "5.3.0",
       "date": "2026-12-16",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:32:15.072Z"
+  "fetchedAt": "2026-12-27T07:39:58.988Z"
 }

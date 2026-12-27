@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 745,
+  "ratings": 746,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "4.1.1",
+  "version": "4.1.2",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 14, 2023",
-  "updated": "2026-12-11",
-  "recentChanges": "• Daily reward reminders: a nudge before your streak resets.\n• New Pack Alerts: hear when new packs drop, or what came out while you were away.\n• Turn either one off any time in Settings.\n• Search: a Popular row, and &quot;Picked for you&quot; based on the packs you love.\n• Favourites has a new Applied tab.\n• Creators: the top creators of the last two weeks.\n• Bug fixes and improvements, including more reliable notifications and daily streaks.",
+  "updated": "2026-12-18",
+  "recentChanges": "Some bug fixes and improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.zoneoftech.wallpaper&hl=en&gl=us",
   "privacyPolicy": "https://legal.wallpaperzapp.com/policy.html",
   "versionHistory": [
+    {
+      "version": "4.1.2",
+      "date": "2026-12-18",
+      "changes": "Some bug fixes and improvements."
+    },
     {
       "version": "4.1.1",
       "date": "2026-12-11",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:32:37.810Z"
+  "fetchedAt": "2026-12-27T07:40:17.451Z"
 }

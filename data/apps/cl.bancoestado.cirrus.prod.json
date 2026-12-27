@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 111298,
+  "ratings": 112978,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.8.2",
+  "version": "0.8.3",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 27, 2024",
-  "updated": "2026-11-21",
+  "updated": "2026-12-16",
   "recentChanges": "Mejoras de seguridad y compatibilidad con nuevos dispositivos.",
   "playUrl": "https://play.google.com/store/apps/details?id=cl.bancoestado.cirrus.prod&hl=en&gl=us",
   "privacyPolicy": "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/politica-de-privacidad-y-uso---bancoestado.html",
   "versionHistory": [
+    {
+      "version": "0.8.3",
+      "date": "2026-12-16",
+      "changes": "Mejoras de seguridad y compatibilidad con nuevos dispositivos."
+    },
     {
       "version": "0.8.2",
       "date": "2026-11-21",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:49:07.080Z"
+  "fetchedAt": "2026-12-27T07:51:13.133Z"
 }

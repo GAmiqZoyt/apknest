@@ -23,22 +23,27 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecpha1aJ8zl0N9Lat1ksXOB-HNHIpKzL6urP8vHc19SseobS8afnq3WMhEWSDsv6YwbVCQaW87V5pf84Mfb0CjC8_Q6FrbFw",
     "https://play-lh.googleusercontent.com/pcsb/AEecphYIchy4psyKOr4r0W76S3fs24elgZAhxGJkaHQ9FbVLsCo-HLlvu-Jocce477pLUgqvd738S5pOiuG5od4Vhvqne2Qcpkk"
   ],
-  "video": "https://www.youtube.com/embed/VAi9Hciz-kU?vq=large&rel=0&autohide=1&showinfo=0",
+  "video": "",
   "score": 4.2,
-  "ratings": 10011,
-  "installs": "5,000,000+",
-  "minInstalls": 5000000,
-  "version": "8.1.5",
+  "ratings": 10272,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "8.1.7",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jul 12, 2024",
-  "updated": "2026-12-25",
-  "recentChanges": "Faster Shaders",
+  "updated": "2026-12-27",
+  "recentChanges": "Minor Bug Fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.lasertag.lightwars&hl=en&gl=us",
   "privacyPolicy": "https://lightwarsar.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "8.1.7",
+      "date": "2026-12-27",
+      "changes": "Minor Bug Fixes"
+    },
     {
       "version": "8.1.5",
       "date": "2026-12-25",
@@ -189,5 +194,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-26T07:21:12.490Z"
+  "fetchedAt": "2026-12-27T07:19:49.075Z"
 }

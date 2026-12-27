@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZmS3rYps_tiUoH6SUz6jyVe9BrVUobgnHMRTJ8XMu4BnEs4s4hQQC6sEjaV7gqKTuEsiyzDd9IM_PRfIZQGWMlb0ks3KA",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZ96_QWuNZAZnoapWSGrI97IEVMHsE37OIOIu4RW0de5JDiOC44GTs221NhpVhOQ9kXAkbb05_UXkxcdbZ5mOaO9AOsSLA",
   "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZaYFnFM5wmdrH3Qsdsz8REHeUalu4N89luzznDjEJRGi7XYiRT43zwp0o6gRz0kl12MXrZGcYCvioGjrpb0l9tfliDIA",
   "screenshots": [
     "https://play-lh.googleusercontent.com/pcsb/AEecphaXvnZvQf45Q9rgxM7NcqxSOViMw_CDOXIo5D96ZtN3HgTao155DJfk5tW01FXgf5SWfwZ6C64rOe8_fSutNGo0t3lv7A",
@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/v3OpoS5rd_w?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 2476,
+  "ratings": 2573,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.5.308",
+  "version": "0.5.345",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 14, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "• Fixed Today page cards losing Liquid Glass surface and smearing on scroll [Studio › Home › Surface]\n• Opened folder icons now show their live glass surface instantly [Studio › Home › Folders]\n• Fixed overlapping Drawer category bubbles and added live glass to the Rooms rail [Studio › Drawer › Layout]\n• Smoother Tiles scrolling, 120Hz scroll boost, accurate Adjust Wallpaper preview, persistent Hide nav bar &amp; crash fixes",
+  "updated": "2026-12-25",
+  "recentChanges": "• Close with the keyboard: Search closes as soon as you put the keyboard away. Studio › Settings › Smart Search\n• Tile height: Studio › Home › Layout (Tiles)\n• Hide Personal and Work tabs: Studio › Drawer\n• Soft edge by the side rail: Studio › Home › Layout\n• Widgets know their size\n• Full-size icons in folders\n• Widgets open their apps again (Android 17)\n• No more waiting after a new wallpaper",
   "playUrl": "https://play.google.com/store/apps/details?id=com.one4studio.one4home&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/one4home/privacy",
   "versionHistory": [
+    {
+      "version": "0.5.345",
+      "date": "2026-12-25",
+      "changes": "• Close with the keyboard: Search closes as soon as you put the keyboard away. Studio › Settings › Smart Search\n• Tile height: Studio › Home › Layout (Tiles)\n• Hide Personal and Work tabs: Studio › Drawer\n• Soft edge by the side rail: Studio › Home › Layout\n• Widgets know their size\n• Full-size icons in folders\n• Widgets open their apps again (Android 17)\n• No more waiting after a new wallpaper"
+    },
     {
       "version": "0.5.308",
       "date": "2026-12-18",
@@ -71,7 +76,10 @@
     "studio14.application.auraicons",
     "net.thematica.app"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/one4home-home-screen-launcher/com.one4studio.one4home",
+    "checkedAt": "2026-12-27T07:39:11.156Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "One4Home Launcher APK",
@@ -170,5 +178,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:59.204Z"
+  "fetchedAt": "2026-12-27T07:39:10.816Z"
 }

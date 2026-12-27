@@ -21,10 +21,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 5533764,
+  "ratings": 5534864,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.1.9",
+  "version": "3.2.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -35,6 +35,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.jrzheng.supervpnfree&hl=en&gl=us",
   "privacyPolicy": "https://www.supervpn.best/privacy.html",
   "versionHistory": [
+    {
+      "version": "3.2.0",
+      "date": "2026-12-20",
+      "changes": "Fix connection issue\nFix crushes on some devices\nOptimize connection speed"
+    },
     {
       "version": "3.1.9",
       "date": "2026-11-08",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:19:07.356Z"
+  "fetchedAt": "2026-12-27T07:15:57.364Z"
 }

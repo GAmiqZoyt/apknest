@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/IpCrNCD_1-z1akOEX7-HSOls07wd3F_cPPkAeqvvMtZ9CLrnZk5P_A0fizKt7N6Iez874eLIUsQx7AMev9khQg"
   ],
   "video": "",
-  "score": 3.8,
-  "ratings": 6359,
+  "score": 3.9,
+  "ratings": 6425,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "V1.2.6",
+  "version": "V1.2.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.aceclean.com&hl=en&gl=us",
   "privacyPolicy": "https://cleanacepl.com/privacy",
   "versionHistory": [
+    {
+      "version": "V1.2.7",
+      "date": "2026-12-15",
+      "changes": "fix bugs"
+    },
     {
       "version": "V1.2.6",
       "date": "2026-12-15",
@@ -56,7 +61,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/ace-cleaner/com.aceclean.com",
+    "checkedAt": "2026-12-27T07:38:33.455Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Ace Cleaner APK for Android",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:51.263Z"
+  "fetchedAt": "2026-12-27T07:38:33.071Z"
 }

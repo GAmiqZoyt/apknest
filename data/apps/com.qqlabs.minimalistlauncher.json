@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/sn0HKos051Q?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 52195,
+  "ratings": 52303,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.22.8v236",
+  "version": "2.0.2v243",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 28, 2021",
   "updated": "2026-12-18",
-  "recentChanges": "* Floating progress bar\n* Block opening short videos\n* Exit and block (e.g. for 5min)\n* New block options: 1h and 2h\n* Block app folder\n* Stricter blocking schedules\n* Double-tap to lock\n* Block websites of blocked apps (enable Precision mode)\n* App shortcuts (e.g. from Chrome, Maps)\n* Optional mindful delay when opening an app\n* Folders\n* App blocker\n* In-app time reminder\n* Monochrome mode for selected apps (requires activation on PC or Mac)",
+  "recentChanges": "* Screen time charts\n* Hide multiple apps at once\n* Floating progress bar\n* Block opening short videos\n* Exit and block (e.g. for 5min)\n* New block options: 1h and 2h\n* Block app folder\n* Stricter blocking schedules\n* Double-tap to lock\n* Block websites of blocked apps (enable Precision mode)\n* App shortcuts (e.g. from Chrome, Maps)\n* Optional mindful delay when opening an app\n* Folders\n* App blocker\n* In-app time reminder\n* Monochrome mode for selected apps (requires activation on PC or Mac)",
   "playUrl": "https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher&hl=en&gl=us",
   "privacyPolicy": "https://www.minimalistphone.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.0.2v243",
+      "date": "2026-12-18",
+      "changes": "* Screen time charts\n* Hide multiple apps at once\n* Floating progress bar\n* Block opening short videos\n* Exit and block (e.g. for 5min)\n* New block options: 1h and 2h\n* Block app folder\n* Stricter blocking schedules\n* Double-tap to lock\n* Block websites of blocked apps (enable Precision mode)\n* App shortcuts (e.g. from Chrome, Maps)\n* Optional mindful delay when opening an app\n* Folders\n* App blocker\n* In-app time reminder\n* Monochrome mode for selected apps (requires activation on PC or Mac)"
+    },
     {
       "version": "1.22.8v236",
       "date": "2026-11-30",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/minimalist-phone-productivity/com.qqlabs.minimalistlauncher",
+    "checkedAt": "2026-12-27T07:39:23.844Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "minimalist phone APK for Android Free Download",
@@ -146,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:38:05.781Z"
+  "fetchedAt": "2026-12-27T07:39:23.284Z"
 }

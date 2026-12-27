@@ -1,7 +1,7 @@
 {
   "appId": "com.karlof002.quran",
   "slug": "quran-al-kareem-read-offline",
-  "title": "Quran al kareem: Read & Hifz",
+  "title": "Quran al kareem: Read Offline",
   "summary": "Read the Quran offline, listen to 70+ reciters and test your hifz as you recite.",
   "description": "Read the Holy Quran offline, listen to over 70 reciters, understand it with translation and tafsir, and test your memorization as you recite. Free to read and listen, with no ads.\n\nREAD THE QURAN OFFLINE\n• All 114 surahs in the KFGQPC Madani script, page by page like the printed Mushaf\n• Four Mushaf styles: classic Madani, the Madani Mushaf (1421H), coloured tajweed and Indo-Pak with its own 610 pages\n• A colour key for every tajweed rule\n• The pages download once, then open without internet\n\nQURAN AUDIO\n• Over 70 reciters, including Mishari al-Afasy, Abdur-Rahman as-Sudais, Mahmoud Khalil Al-Husary and Abdul Basit\n• Follow the highlighted verse, word by word where the recording allows\n• Repeat a verse or a page, set a sleep timer and listen in the background\n• Download surahs to listen offline\n\nTRANSLATION AND TAFSIR\n• Over 130 translations in many languages, offline once downloaded\n• Al-Mukhtasar, Al-Tafsir al-Muyassar and Ibn Kathir\n\nHIFZ TEST\n• Recite from memory and the app follows you word by word\n• It marks wrong, missing and extra words, and tashkeel mistakes\n• Peek at an ayah when you are stuck, and replay your mistakes\n• See which mistakes come back, so you know what to revise\n\nQURAN QUIZ\n• Which ayah comes next? How does it begin? Practise on the parts you know\n• Five rounds a day for free\n\nSEARCH, SAVE AND KEEP GOING\n• Search the Arabic text, or jump straight to a verse such as 2:255\n• Save pages and verses, write notes and share a verse as a picture\n• Plan a khatmah by pages a day or by an end date, with a daily reminder\n• Reading streaks, a leaderboard, and groups with family or friends\n• Sahih al-Bukhari and Sahih Muslim, over 14,000 hadith\n\nQURAN PRO\nThe hifz test, unlimited quiz rounds with AI practice tips, session history and detailed progress are part of Quran Pro. New subscribers get 7 days free, and you can cancel any time in Google Play. Reading, listening, translation and tafsir stay free.\n\nMADE FOR READING\n• Light and dark theme, colours from your wallpaper and adjustable text size\n• A two-page view on tablets, like an open book\n• Optional sync with your Google account\n• In 11 languages: English, العربية, বাংলা, کوردی, Deutsch, Español, Français, Bahasa Indonesia, Русский, Türkçe and اردو\n\nMade with care for the Muslim Ummah.",
   "developer": "abdDev",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 3386,
+  "ratings": 3785,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "330",
+  "version": "337",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 7, 2025",
-  "updated": "2026-12-20",
-  "recentChanges": "• Get Pro for free: make a video about the app and send us the link. See how on the Hifz tab.\n• Try one Hifz test for free: recite from memory and see your mistakes marked on the page.\n• Got a code for Pro? Redeem it in your Profile.\n• Two pages side by side on phones: turn on Two-page mode in the reader settings and hold the phone sideways to read it like a book.\n• New page backgrounds in green, blue and pink. Choose one under Page background in the reader settings.",
+  "updated": "2026-12-22",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.karlof002.quran&hl=en&gl=us",
   "privacyPolicy": "https://quran.abd-dev.at/privacy",
   "versionHistory": [
+    {
+      "version": "337",
+      "date": "2026-12-22",
+      "changes": ""
+    },
     {
       "version": "330",
       "date": "2026-12-20",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-21T07:33:40.455Z"
+  "fetchedAt": "2026-12-27T07:41:20.592Z"
 }

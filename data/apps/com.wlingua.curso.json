@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 456841,
+  "ratings": 456876,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "6.5.28",
+  "version": "6.5.29",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 29, 2012",
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.wlingua.curso&hl=en&gl=us",
   "privacyPolicy": "https://www.wlingua.com/en/privacy",
   "versionHistory": [
+    {
+      "version": "6.5.29",
+      "date": "2026-12-23",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "6.5.28",
       "date": "2026-12-18",
@@ -56,7 +61,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/wlingua-learn-english/com.wlingua.curso",
+    "checkedAt": "2026-12-27T07:43:08.742Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Wlingua - Learn English APK for Android",
@@ -152,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:34:08.200Z"
+  "fetchedAt": "2026-12-27T07:43:08.397Z"
 }

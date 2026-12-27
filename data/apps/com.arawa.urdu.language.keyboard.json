@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "0+",
-  "minInstalls": 0,
-  "version": "1.0.0",
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.0.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
-  "adSupported": false,
+  "adSupported": true,
   "offersIAP": false,
   "released": "Dec 20, 2026",
-  "updated": "2026-12-20",
-  "recentChanges": "",
+  "updated": "2026-12-22",
+  "recentChanges": "30+new themes added.\n10+ new awesome fonts style added.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.arawa.urdu.language.keyboard&hl=en&gl=us",
   "privacyPolicy": "https://arawastudios-website.web.app/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-22",
+      "changes": "30+new themes added.\n10+ new awesome fonts style added."
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-20",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:34:30.226Z"
+  "fetchedAt": "2026-12-27T07:42:10.213Z"
 }

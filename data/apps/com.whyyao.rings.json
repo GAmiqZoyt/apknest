@@ -23,21 +23,26 @@
     "https://play-lh.googleusercontent.com/BM42t1gH7JKOba2DT7NtbwY2l5klE-ieFbJQ42eCStd3hqMCp53M_ybg-SCFY9uW6Do_ErJWmkhc9luVhzoRQSM"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 87,
+  "score": 4.3,
+  "ratings": 89,
   "installs": "50,000+",
   "minInstalls": 50000,
-  "version": "3.0.1",
+  "version": "3.1.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 13, 2024",
-  "updated": "2026-12-14",
-  "recentChanges": "- Fixes a crash on launch for some people who changed their Move or Steps goal type.\n- Trends: every tile now uses its own time window, says when it is still waiting for data, and has an info sheet that explains the numbers.\n- Screens load faster while Health Connect history syncs in the background.\n- Better translations in 11 languages.\n- Fixes and polish across the app.",
+  "updated": "2026-12-23",
+  "recentChanges": "- New: Overnight Vitals (Beta). Breathing rate, blood oxygen and skin temperature from last night, against your typical range\n- New: Rings calendar. See every day of the month as rings\n- New: Share your day&#39;s rings as a sticker for stories\n- Sleep: a night tracked by two apps now counts once, and you pick which app counts\n- Tablets and large screens: side rail and centered layout\n- Dates follow your region&#39;s format\n- Fixes and polish",
   "playUrl": "https://play.google.com/store/apps/details?id=com.whyyao.rings&hl=en&gl=us",
   "privacyPolicy": "https://ruoxinyou.github.io/rice-studio/rings/privacy",
   "versionHistory": [
+    {
+      "version": "3.1.0",
+      "date": "2026-12-23",
+      "changes": "- New: Overnight Vitals (Beta). Breathing rate, blood oxygen and skin temperature from last night, against your typical range\n- New: Rings calendar. See every day of the month as rings\n- New: Share your day&#39;s rings as a sticker for stories\n- Sleep: a night tracked by two apps now counts once, and you pick which app counts\n- Tablets and large screens: side rail and centered layout\n- Dates follow your region&#39;s format\n- Fixes and polish"
+    },
     {
       "version": "3.0.1",
       "date": "2026-12-14",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-21T07:33:14.233Z"
+  "fetchedAt": "2026-12-27T07:40:55.583Z"
 }
