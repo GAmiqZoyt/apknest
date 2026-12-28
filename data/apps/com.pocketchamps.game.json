@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/bS2V5iHP36mam3ZjRyi3THIXF4Fv5UxWPs0cMe9pyhdcpZWfrpypdLTg6trBNcGzhe8ZU_5BODLHESTQv3jl",
+  "icon": "https://play-lh.googleusercontent.com/PdwmIO9KNcODUPHV4DmA3q2m1_xhbTlYIhMBEHHHBxOHyx8twXDidOdcqXGV4OU3oZhHJU4YG5SnOHdfpshkIg",
   "headerImage": "https://play-lh.googleusercontent.com/hfWoe14U8SsDUp3qAKJIaX4fUC8iVaMmyNVCQ3JUrfVNWzAPCvdy7iL5XmJVrFHPZhKQWPFM6xEpzhEwY2-AFfs",
   "screenshots": [
     "https://play-lh.googleusercontent.com/TLItB8s6yohiK1zbFhmYRpoJmUHQPwhaXbhtlcj2nKIV3ngnQSq7ng72dvRMNu_Uo7GHelOsgGgHrD_wqgFhbWM",
@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/eeHfqVh77IE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 1263547,
+  "ratings": 1264946,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "7.12.0",
+  "version": "7.13.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://madbox.io/privacy-policy/",
   "versionHistory": [
     {
+      "version": "7.13.1",
+      "date": "2026-12-15",
+      "changes": "Hey, Coaches! We are continuously improving your game experience with bug fixes and changes based on community feedback. Thank you for racing with us!\n\nPlease visit the Pocket Champs Hub to learn about current and future game events!"
+    },
+    {
       "version": "7.12.0",
       "date": "2026-12-07",
       "changes": "Hey, Coaches! We are continuously improving your game experience with bug fixes and changes based on community feedback. Thank you for racing with us!\n\nPlease visit the Pocket Champs Hub to learn about current and future game events!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pocket-champs-3d-racing-games/com.pocketchamps.game",
+    "checkedAt": "2026-12-28T08:32:45.046Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Pocket Champs: 3D Racing Games APK for Android",
@@ -139,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:36:09.628Z"
+  "fetchedAt": "2026-12-28T08:32:43.865Z"
 }

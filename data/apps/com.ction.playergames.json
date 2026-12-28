@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1411134,
+  "ratings": 1411304,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.8.7",
+  "version": "5.9.7",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Feb 8, 2018",
   "updated": "2026-12-11",
-  "recentChanges": "5.8.7\n* New minigame\n* 3 new 2vs2 tank maps\n* Bug fixes",
+  "recentChanges": "5.9.7\n* 4 new games in the 2vs2 mode\n* Support for 19-9 aspect ratio\n* Bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ction.playergames&hl=en&gl=us",
   "privacyPolicy": "https://www.level234.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.9.7",
+      "date": "2026-12-11",
+      "changes": "5.9.7\n* 4 new games in the 2vs2 mode\n* Support for 19-9 aspect ratio\n* Bug fixes"
+    },
     {
       "version": "5.8.7",
       "date": "2026-12-04",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:29:13.408Z"
+  "fetchedAt": "2026-12-28T08:24:05.774Z"
 }

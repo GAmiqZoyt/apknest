@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 1457,
+  "ratings": 1464,
   "installs": "500,000+",
   "minInstalls": 500000,
   "version": "1.8.1",
@@ -43,7 +43,12 @@
       "changes": "La nueva app de Banco Atlántida te brinda una experiencia digital más intuitiva y fácil."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.atlantida.bda",
+    "hn.bancatlan.entrust_client",
+    "hn.bancatlan.atlantidamovilcorporativo",
+    "com.symbiotic.topwl.atlantida"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-14T15:54:18.100Z"
@@ -138,5 +143,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:23:30.226Z"
+  "fetchedAt": "2026-12-28T08:36:16.062Z"
 }

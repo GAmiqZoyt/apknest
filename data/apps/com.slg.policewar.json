@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 287977,
+  "ratings": 290836,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "0.1.274",
+  "version": "0.1.288",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 6, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "[Optimizations and Adjustments]\n1. Added Achievement Medals and a Medal Gallery to Alliance Training.\n2. Added the Multi Recruit feature to Hero Recruitment, allowing up to 500 Recruitments at a time.\n3. Upgrading your VIP Level now grants more VIP time.\n4. Optimized the matchmaking rules for State Showdown and Precinct Powerplay.\n\n[Fixes]\n1. Fixed an issue where UI elements sometimes disappeared on some screens.\n2. Fixed some UI display and interaction issues.",
+  "updated": "2026-12-25",
+  "recentChanges": "[New Content]\n1. The Christmas Party series of events begins soon. Unlock its awesome rewards and exclusive skins!\n2. Added more Patrol stages\n3. The Oilfield Strike event now includes a new Island building reward: Oasis Oilfield\n\n[Optimizations and Adjustments]\n1. The VIP screen now shows total login days\n\n[Fixes]\n1. Fixed an issue where the Mafia Attack event displayed points and distances incorrectly",
   "playUrl": "https://play.google.com/store/apps/details?id=com.slg.policewar&hl=en&gl=us",
   "privacyPolicy": "https://www.walgames.com/en/article/privacy_policy",
   "versionHistory": [
+    {
+      "version": "0.1.288",
+      "date": "2026-12-25",
+      "changes": "[New Content]\n1. The Christmas Party series of events begins soon. Unlock its awesome rewards and exclusive skins!\n2. Added more Patrol stages\n3. The Oilfield Strike event now includes a new Island building reward: Oasis Oilfield\n\n[Optimizations and Adjustments]\n1. The VIP screen now shows total login days\n\n[Fixes]\n1. Fixed an issue where the Mafia Attack event displayed points and distances incorrectly"
+    },
     {
       "version": "0.1.274",
       "date": "2026-12-18",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:32:04.654Z"
+  "fetchedAt": "2026-12-28T08:22:15.000Z"
 }

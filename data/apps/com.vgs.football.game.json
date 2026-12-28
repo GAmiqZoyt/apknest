@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 826,
+  "ratings": 855,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.6",
+  "version": "0.12",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.vgs.football.game&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/vms-privacy-policy/home",
   "versionHistory": [
+    {
+      "version": "0.12",
+      "date": "2026-12-24",
+      "changes": ""
+    },
     {
       "version": "0.6",
       "date": "2026-12-23",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-27T07:28:14.265Z"
+  "fetchedAt": "2026-12-28T08:21:44.663Z"
 }

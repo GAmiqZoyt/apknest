@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 89855,
+  "ratings": 90471,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.50.0",
+  "version": "1.51.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 4, 2022",
-  "updated": "2026-12-09",
+  "updated": "2026-12-28",
   "recentChanges": "Performance improvement.",
   "playUrl": "https://play.google.com/store/apps/details?id=video.downloader.videodownloader.tube&hl=en&gl=us",
   "privacyPolicy": "https://nova-downloader.web.app/policy3/en/Privacy_Policy_of_All_Video_Downloader.html",
   "versionHistory": [
+    {
+      "version": "1.51.0",
+      "date": "2026-12-28",
+      "changes": "Performance improvement."
+    },
     {
       "version": "1.50.0",
       "date": "2026-12-09",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-24T07:40:31.492Z"
+  "fetchedAt": "2026-12-28T08:26:25.703Z"
 }

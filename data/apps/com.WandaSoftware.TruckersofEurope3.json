@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/NbWgEMu2d3I?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 801520,
+  "ratings": 803517,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "0.9.86",
+  "version": "0.9.89",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jun 19, 2022",
   "updated": "2026-12-25",
-  "recentChanges": "Bug Fixes",
+  "recentChanges": "Added Snowy Weather\nBug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.WandaSoftware.TruckersofEurope3&hl=en&gl=us",
   "privacyPolicy": "https://wandasoftware.com/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "0.9.89",
+      "date": "2026-12-25",
+      "changes": "Added Snowy Weather\nBug fixes"
+    },
     {
       "version": "0.9.86",
       "date": "2026-12-07",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:28:14.187Z"
+  "fetchedAt": "2026-12-28T08:22:47.846Z"
 }

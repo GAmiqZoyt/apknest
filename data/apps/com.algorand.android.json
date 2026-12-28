@@ -28,25 +28,36 @@
   "ratings": 22126,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "8.0.1",
+  "version": "8.0.2",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 7, 2019",
-  "updated": "2026-12-09",
+  "updated": "2026-12-22",
   "recentChanges": "Bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.algorand.android&hl=en&gl=us",
   "privacyPolicy": "https://perawallet.app/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "8.0.2",
+      "date": "2026-12-22",
+      "changes": "Bug fixes and improvements"
+    },
     {
       "version": "8.0.1",
       "date": "2026-12-09",
       "changes": "Bug fixes and improvements"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "app.perawallet.ac2",
+    "com.algorand.android"
+  ],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-28T08:35:45.977Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Pera Algo Wallet APK Download",
@@ -150,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-19T06:31:13.237Z"
+  "fetchedAt": "2026-12-28T08:35:45.111Z"
 }

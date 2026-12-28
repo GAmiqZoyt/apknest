@@ -23,17 +23,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 2, 2026",
-  "updated": "2026-12-03",
-  "recentChanges": "",
+  "updated": "2026-12-28",
+  "recentChanges": "fix bug",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vaultvst.routeult&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/vaultroute-policy",
   "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-28",
+      "changes": "fix bug"
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-03",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-26",
-  "fetchedAt": "2026-12-27T07:30:46.149Z"
+  "fetchedAt": "2026-12-28T08:29:09.722Z"
 }

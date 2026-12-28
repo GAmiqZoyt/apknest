@@ -1,7 +1,7 @@
 {
   "appId": "aether.fx",
   "slug": "aetherfx",
-  "title": "AetherFX",
+  "title": "AetherFX MLBB Guide",
   "summary": "Explore hero guides, skill builds, emblems, and visual FX presets in one place.",
   "description": "AetherFX is a clean, modern MOBA companion app designed to help you browse hero profiles, study skills and builds, plan team drafts, and manage your visual FX presets with an intuitive Material 3 interface.\n\nKey Features:\n• Hero & Skill Catalog: Browse detailed hero profiles, roles, overviews, and skill descriptions in a fast, organized layout.\n• Builds, Emblems & Counter Guide: Explore curated item builds, emblem setups, and matchup insights to prepare for every match.\n• On-Device Draft Helper: Optional local screen recognition powered by on-device ML helps identify draft matchups without uploading your screen data.\n• Visual FX & Preset Studio: Preview and organize your personal visual themes, effect presets, and interface preferences locally.\n• Material You Design: Adaptive light and dark themes with smooth navigation and dynamic colors.\n• Privacy First: Core processing stays on your device. No personal account credentials are required.",
   "developer": "NebulaBoost",
@@ -19,21 +19,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphZFga8EzXY6sde9qKOkdn7EtbvYeS7mGBP_5k45P3-PtphvJtXLNgdNZhTFa1VaK0h85ogZE585KaGf0tbFbzdsOKO89A"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
+  "score": 4.8,
+  "ratings": 2287,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "4.4",
+  "version": "5.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 9, 2026",
-  "updated": "2026-12-21",
-  "recentChanges": "AetherFX v4.4 — Stability, UI &amp; Security Update\n\n• Fixed Custom Action animations on Form 1 &amp; Form 2 (full playback with smooth return to walking &amp; effects).\n• Enabled frosted background blur on Android 11–14 devices during injection.\n• Upgraded SAF &amp; Shizuku storage engines on Android 13–16 (fixes large file write &amp; FUSE errors).\n• Added automatic self-healing for damaged core tables via Aether Cloud Sync.\n• Enhanced native security verification and regional client stability.",
+  "updated": "2026-12-27",
+  "recentChanges": "What&#39;s New:\n• Pro, Damage &amp; Counter Builds (134 heroes)\n• Interactive 3D Land of Dawn Map &amp; rotations\n• Meta Tier List, Buff Timers &amp; Battle Spells\n• Refreshed 2027 Glass UI &amp; bug fixes\n• Existing PRO access stays active!",
   "playUrl": "https://play.google.com/store/apps/details?id=aether.fx&hl=en&gl=us",
   "privacyPolicy": "https://johnkurt200.github.io/NebulaBoost-Privacy-Policy/",
   "versionHistory": [
+    {
+      "version": "5.0",
+      "date": "2026-12-27",
+      "changes": "What&#39;s New:\n• Pro, Damage &amp; Counter Builds (134 heroes)\n• Interactive 3D Land of Dawn Map &amp; rotations\n• Meta Tier List, Buff Timers &amp; Battle Spells\n• Refreshed 2027 Glass UI &amp; bug fixes\n• Existing PRO access stays active!"
+    },
     {
       "version": "4.4",
       "date": "2026-12-21",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-23",
-  "fetchedAt": "2026-12-27T07:36:59.842Z"
+  "fetchedAt": "2026-12-28T08:27:23.334Z"
 }

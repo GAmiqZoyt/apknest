@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 2199,
+  "ratings": 2200,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.2.5",
+  "version": "2.2.6",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 24, 2016",
-  "updated": "2026-09-11",
-  "recentChanges": "Add Macao Light Rapid Transit icon",
+  "updated": "2026-12-10",
+  "recentChanges": "1.Added diversion pop-up notifications\n2.Optimize opening pages",
   "playUrl": "https://play.google.com/store/apps/details?id=mo.gov.dsat.bis&hl=en&gl=us",
   "privacyPolicy": "https://bis.dsat.gov.mo:37014/privacy-statement/index.html",
   "versionHistory": [
+    {
+      "version": "2.2.6",
+      "date": "2026-12-10",
+      "changes": "1.Added diversion pop-up notifications\n2.Optimize opening pages"
+    },
     {
       "version": "2.2.5",
       "date": "2026-09-11",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:28:49.350Z"
+  "fetchedAt": "2026-12-28T08:21:59.926Z"
 }

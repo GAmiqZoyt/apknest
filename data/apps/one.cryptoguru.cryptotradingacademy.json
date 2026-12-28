@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 366798,
+  "ratings": 368076,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.8.0",
+  "version": "1.8.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=one.cryptoguru.cryptotradingacademy&hl=en&gl=us",
   "privacyPolicy": "https://cryptoguru.one/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.8.1",
+      "date": "2026-12-18",
+      "changes": "Bug fix &amp; performance improvements"
+    },
     {
       "version": "1.8.0",
       "date": "2026-12-18",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-22T07:46:16.021Z"
+  "fetchedAt": "2026-12-28T08:25:26.677Z"
 }

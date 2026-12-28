@@ -5,7 +5,7 @@
   "summary": "Live soccer scores, MLS, Premier League, Champions League, stats &amp; goal alerts",
   "description": "All Football brings you live soccer scores, breaking soccer & football news, match stats, starting lineups and TV broadcast schedules for every league in one app. Follow MLS, the Premier League, UEFA Champions League, Liga MX, LaLiga, Serie A, Bundesliga, Ligue 1 and competitions worldwide: today's matches, livescore updates, fixtures, results, standings, player ratings, official video highlights and transfer news, with instant goal alerts for the teams you follow.\n\nLIVE SOCCER SCORES & GOAL ALERTS\n• Fast live soccer scores and livescore updates for every major league and cup\n• Custom push alerts for kick-off, goals, red cards, half-time and full-time results\n• Centred match event timeline showing scorers, assists, cards and substitutions at a glance\n• Today's matches, upcoming fixtures and final results organised by your favourite competitions\n\nMATCH CENTRE, AUDIO LIVE & HIGHLIGHTS\n• Live text commentary, live audio commentary on major fixtures and official post-match video highlights\n• Where to Watch guide: check official TV channels and broadcasters for upcoming matches\n• Live attacking intensity chart and deep match stats: possession, shots, shots on target, corners and fouls\n• Official starting lineups, pitch formations, player ratings and heatmaps\n• Pre-match head-to-head (H2H) record, recent form and team comparison\n\nBREAKING FOOTBALL NEWS & TRANSFERS\n• 24/7 global football news, match previews, tactical reports and interviews\n• Personalise your feed around your clubs and stars: Real Madrid, Barcelona, Man United, Liverpool, Arsenal, Chelsea, Man City; Mbappé, Haaland, Bellingham, Salah, Messi, Ronaldo and more\n• Dedicated transfer centre covering every official signing, loan and transfer window update\n\nTABLES, STANDINGS & PLAYER STATS\n• Live league tables and group standings updated as goals go in\n• Top scorers, assist leaders, clean sheets and team stat rankings\n• Complete club squads and player profiles across seasons\n\nFAN RATINGS & LIVE MATCH CHAT\n• Rate players after the final whistle and see fan consensus ratings\n• Join the live match chatroom to discuss every goal with supporters worldwide\n\nCOMPETITIONS COVERED\nPremier League, Championship, FA Cup, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga Portugal, UEFA Champions League, Europa League, Conference League, MLS, Liga MX, Brasileirão, Copa Libertadores, Saudi Pro League, Africa Cup of Nations (AFCON), Asian Champions League, World Cup qualifiers and 200+ more leagues.\n\nQuestions or feedback? support@allfootballapp.com\nFacebook: @allfootballapp · X: @allfootballapp",
   "developer": "All Football Inc.",
-  "developerWebsite": "http://m.allfootballapp.com",
+  "developerWebsite": "http://www.allfootballapp.com",
   "genre": "Sports",
   "genreId": "SPORTS",
   "categories": [
@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphb4vc3IFbUkaG0uT2KHmgQmL0lTJ-JD9GV5EDjwFsmsK8X015PS936GMd6rgQS8htn506tInj99yGrHKhgQAOlqHj3N_g"
   ],
   "video": "",
-  "score": 3.7,
-  "ratings": 110214,
+  "score": 3.8,
+  "ratings": 110544,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.3.21",
+  "version": "4.3.23",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 31, 2016",
-  "updated": "2026-12-21",
-  "recentChanges": "What&#39;s new:\n• The app now opens in your phone&#39;s language for Malay, Khmer and Burmese users\n• Match alerts and the floating live score are now available in more languages\n• Performance improvements and bug fixes",
+  "updated": "2026-12-26",
+  "recentChanges": "What&#39;s new:\n• Tables, fixtures and match pages are now fully translated in more languages\n• Dates, numbers and long names now display correctly in every language\n• Fixed crashes on phones with Android 9 or older\n• Performance improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.allfootball.news&hl=en&gl=us",
   "privacyPolicy": "https://api-mx.allfootball.cc/legal/privacy",
   "versionHistory": [
+    {
+      "version": "4.3.23",
+      "date": "2026-12-26",
+      "changes": "What&#39;s new:\n• Tables, fixtures and match pages are now fully translated in more languages\n• Dates, numbers and long names now display correctly in every language\n• Fixed crashes on phones with Android 9 or older\n• Performance improvements and bug fixes"
+    },
     {
       "version": "4.3.21",
       "date": "2026-12-21",
@@ -158,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-24T07:42:01.093Z"
+  "fetchedAt": "2026-12-28T08:27:53.881Z"
 }

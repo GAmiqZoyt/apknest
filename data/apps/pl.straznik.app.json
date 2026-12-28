@@ -1,0 +1,152 @@
+{
+  "appId": "pl.straznik.app",
+  "slug": "straznik",
+  "title": "Strażnik",
+  "summary": "An unofficial airborne threat signal. It does not replace sirens or the Red Cross.",
+  "description": "Strażnik is an unofficial, independent app. It collects publicly available signals about possible air threats over Poland and displays them on a single map. It does not replace sirens, RCB (Central Board of Control) alerts, or RSOs—it is an additional source intended to provide information a few minutes earlier.\n\nWHAT IT DOES\n\n• Live map: air objects from open ADS-B data, time zones designated by PANSA (Polish Air Navigation Service), alerts in Ukrainian regions, official RCB alerts, and media reports.\n• Voivodeship-by-voivodeship scoring. No single signal triggers an alert—only several independent events raise the level simultaneously.\n• Audible and full-screen alerts when the level in the monitored voivodeship exceeds the threshold. Red alerts require a key: an official RCB alert or an object that could be over the voivodeship within 15 minutes.\n• Notifications for selected voivodeships, even when the app is closed.\n• Scrollable history from the last 12 hours. • CAVE: nearest shelter locations from the State Fire Service (PSP) list, route, and procedures from the government advisory.\n• Polish, English, and Ukrainian.\n\nWHAT IT DOES NOT DO\n\n• Does not anticipate an attack and does not guarantee a warning. Sources may be delayed or incomplete.\n• Does not replace the decisions of the authorities. In the event of a real threat, RCB (Counter Security Council) announcements and emergency services' orders apply.\n\nPRIVACY\n\n• No accounts, logins, advertising, or analytics.\n• Location is optional and never leaves the phone. The device itself searches for the nearest shelters. The only exception is a route you request: the position and destination are then sent to a public route server, which calculates the route and does not record anything. We never see these coordinates.\n• Notifications are delivered by Firebase Cloud Messaging (Google). The alert is sent to the \"topic\" corresponding to the province, not to specific phones. Google processes the app's install ID according to its own policy—our server doesn't maintain a list of devices or their identifiers, so we don't know who receives notifications or how many phones are being monitored by a given province.\n• A full explanation, including what the server sees and which external services are involved in transmitting data, can be found in the privacy policy.\n\nThe Google Play Store version is updated through the store. The source code and release notes are public.\n\nGuardian is a private project, developed in my free time, and is not affiliated with any government institution.",
+  "developer": "Cukierrro",
+  "developerWebsite": "https://cukierrro.github.io/Straznik/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbf_oO1SzkzQHOjXH4IGbWg1u18Q4hzVCYboeHsOZ7UzBkp0FORE5MtKEM44wLH2nX811dIyAFqmfGfmQhGK1g4EzRIDw",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZPR5qfq0tNNNiwkREvmUByLpzv_gMoI3HGFCIeeR8NDElv5VTNI_WroAMNC0wg33wGCwP86DbPAVVoH8tc5PR7oUqbcPWH",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZkBU8jJKpkclz8mOORdIFg5FumaLj-Z65iatCE8G-GVoJHhEdOkvmXZer9NvSi-DPP1NUR5l9L9FYi1rjHC3SHrYpTxQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaFDoW1hsBOwTve_DaNGRfMEsdAcF8N40ukFqjrtCcOhUzHzXno4c84Wp6cjFBf-Cebio1EF4v68SpPFgiPlwJ3QKVsJPw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYSRL7DrwZRscZI8W8Ul7-OfNkc5Gxj9h5ZlwBDc8MCIn7Galv2TYbt7enbFLWeQ3ncHqBrs0JFnXRCU-keXAcpGwgysw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZKG_6xYGw_ekq9BRJV3JG790NJtq5tiBzbrhJtzUzcZTVVS5o014Rw3HYKkjiXt8mb52QpT51TlMTJ4zjYkk9gRkarcw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY6VBihcbAy8nGoEt5oRDiFkTKRt8rfo3MQmd1-sCkBCC_i3ME2ly-l0rHz_ofD6qS80RJmzcTRIP0d9_BS2bOdOOKYpnY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZBtge7wZGWSbrCvTRm0FSYcuwQLx0DKTV19aauQM3jjYFGV2td0HNZ_Hr5UGHD6lBUBxxJEu43uiydNRL_zOyPOdPTHWnW"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "version": "1.8.26",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone 10+",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "",
+  "updated": "2026-12-27",
+  "recentChanges": "• GROTA: przy wpisywaniu nazwy i adresu w Miejscach kursor nie przeskakuje już na początek.\n• Historia na telefonie w poziomie: plakietka poziomu i ostrzeżenie jako ikony po lewej, rozwijane dotknięciem; przyciski mapy pod licznikiem, niższy pasek, więcej mapy.\n• Historia w poziomie: mapa nie ucieka już na południe.\n• Przy alarmie bez zapisanego miejsca nie pokazuje się zbędny przycisk.",
+  "playUrl": "https://play.google.com/store/apps/details?id=pl.straznik.app&hl=en&gl=us",
+  "privacyPolicy": "https://cukierrro.github.io/Straznik/prywatnosc.html",
+  "versionHistory": [
+    {
+      "version": "1.8.26",
+      "date": "2026-12-27",
+      "changes": "• GROTA: przy wpisywaniu nazwy i adresu w Miejscach kursor nie przeskakuje już na początek.\n• Historia na telefonie w poziomie: plakietka poziomu i ostrzeżenie jako ikony po lewej, rozwijane dotknięciem; przyciski mapy pod licznikiem, niższy pasek, więcej mapy.\n• Historia w poziomie: mapa nie ucieka już na południe.\n• Przy alarmie bez zapisanego miejsca nie pokazuje się zbędny przycisk."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/stra%C5%BCnik/pl.straznik.app",
+    "checkedAt": "2026-12-28T08:31:23.709Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Download Strażnik APK for Android Free",
+    "metaDescription": "Get the official Strażnik APK for Android. An independent tool for tracking public air threat signals over Poland. Free and ad-free.",
+    "intro": [
+      "Straznik is a free Android tool created by Cukierrro to help people in Poland stay informed about potential air threats. Designed as an independent and unofficial resource, it gathers publicly available data and displays it all in one convenient place on your phone.",
+      "Unlike standard official channels, this app aims to provide supplementary information a few moments sooner by combining live map tracking, media reports, and official alerts. It supports multiple languages including Polish, English, and Ukrainian to reach a wider audience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Live Threat Map",
+        "text": "View air objects from open ADS-B data, official text messages, PANSA time zones, alerts in Ukrainian regions, and media reports on a single interactive map."
+      },
+      {
+        "title": "Voivodeship Scoring",
+        "text": "The system evaluates safety levels by region, ensuring that an alert is only raised when multiple independent events happen at the same time."
+      },
+      {
+        "title": "Audio and Full-Screen Alerts",
+        "text": "Receive loud alarms and visual warnings when the safety level in your chosen region goes past the set threshold."
+      },
+      {
+        "title": "Background Notifications",
+        "text": "Stay updated with push notifications for your selected voivodeships even when the application is closed."
+      },
+      {
+        "title": "Shelter Locations",
+        "text": "Access a helpful list of nearby shelters provided by the State Fire Service, complete with routes and safety procedures."
+      },
+      {
+        "title": "Scrollable History",
+        "text": "Review past events and safety status changes from the previous 12 hours whenever you need to catch up."
+      }
+    ],
+    "benefits": [
+      "Completely free to use with no hidden in-app purchases.",
+      "Contains zero advertisements to ensure an uninterrupted experience.",
+      "Requires no user accounts or personal logins to get started.",
+      "Supports Polish, English, and Ukrainian languages.",
+      "Keeps your location data private on your device."
+    ],
+    "useCases": [
+      {
+        "title": "Monitoring Regional Safety",
+        "text": "Keep track of safety status updates across different voivodeships in Poland to stay aware of changing conditions."
+      },
+      {
+        "title": "Finding Nearest Shelters",
+        "text": "Locate official safety shelters nearby using the built-in State Fire Service data and get directions when necessary."
+      },
+      {
+        "title": "Receiving Early Warnings",
+        "text": "Get supplementary audio and visual alerts a few minutes earlier than standard broadcasts by combining various public data streams."
+      }
+    ],
+    "pros": [
+      "No ads or premium paywalls",
+      "No registration or account needed",
+      "Privacy-focused design where location stays on the phone",
+      "Open source release notes and public code"
+    ],
+    "cons": [
+      "Does not replace official sirens or government emergency alerts",
+      "May experience delays or incomplete source data",
+      "Does not anticipate attacks or guarantee warnings"
+    ],
+    "whatsNew": "Recent updates improve the text input cursor behavior, refine the landscape mode layout and map stability on phones, and remove unnecessary buttons during alarms.",
+    "faqs": [
+      {
+        "q": "Is Strażnik free to download and use?",
+        "a": "Yes, the application is entirely free with no in-app purchases or paid features."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, there are no ads included in the software."
+      },
+      {
+        "q": "Is my location shared with the developer?",
+        "a": "No, your location stays on your device. The only time position data leaves your phone is if you specifically request a route calculation, which goes to a public route server that does not store your information."
+      },
+      {
+        "q": "Does Strażnik replace official government emergency alerts?",
+        "a": "No. It is an independent, supplementary source and does not replace official sirens, RCB alerts, or emergency services."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The application requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Do I need to create an account to use it?",
+        "a": "No accounts or logins are required to use any of the features."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.8.26",
+    "writtenAt": "2026-12-28T08:56:26.628Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-28",
+  "fetchedAt": "2026-12-28T08:31:23.118Z"
+}

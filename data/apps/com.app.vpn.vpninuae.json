@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 2877,
+  "ratings": 2893,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.7.6",
+  "version": "3.7.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,6 +40,11 @@
   "privacyPolicy": "https://menavpn1.com/privacy-policy-of-menavpn/",
   "versionHistory": [
     {
+      "version": "3.7.7",
+      "date": "2026-12-21",
+      "changes": "We&#39;ve squashed some bugs and improved performance to enhance your experience! 🚀 Keep your app updated for the best experience."
+    },
+    {
       "version": "3.7.6",
       "date": "2026-12-14",
       "changes": "We&#39;ve squashed some bugs and improved performance to enhance your experience! 🚀 Keep your app updated for the best experience."
@@ -50,7 +55,20 @@
       "changes": "We&#39;ve squashed some bugs and improved performance to enhance your experience! 🚀 Keep your app updated for the best experience."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.fast.free.unblock.thunder.vpn",
+    "com.browsec.vpn",
+    "app.intra",
+    "com.curevpn.new",
+    "private.internet.access.vpn.lumos",
+    "com.vpnhouse",
+    "com.gaditek.purevpnics",
+    "com.psiphon3.subscription",
+    "com.expressvpn.vpn",
+    "com.privateinternetaccess.android",
+    "com.beepassvpn.free.vpn.secure",
+    "com.easyrider.tenerife"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/mena-vpn-uae-ksa-oman/com.app.vpn.vpninuae",
     "checkedAt": "2026-12-20T06:30:44.551Z"
@@ -150,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-24T07:44:15.401Z"
+  "fetchedAt": "2026-12-28T08:30:12.826Z"
 }

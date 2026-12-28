@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 327424,
+  "ratings": 329124,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "7.82.0",
+  "version": "7.83.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "May 19, 2011",
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "recentChanges": "Envoyez et recevez de l’argent via Wero ! Activez cette nouvelle fonctionnalité depuis votre espace Virements.\n\nL’identité visuelle de BoursoBank évolue, retrouvez-la sur notre nouvelle version de l’app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.boursorama.android.clients&hl=en&gl=us",
   "privacyPolicy": "https://clients.boursobank.com/politique-de-confidentialite",
   "versionHistory": [
+    {
+      "version": "7.83.2",
+      "date": "2026-12-24",
+      "changes": "Envoyez et recevez de l’argent via Wero ! Activez cette nouvelle fonctionnalité depuis votre espace Virements.\n\nL’identité visuelle de BoursoBank évolue, retrouvez-la sur notre nouvelle version de l’app."
+    },
     {
       "version": "7.82.0",
       "date": "2026-11-26",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-18T06:54:04.623Z"
+  "fetchedAt": "2026-12-28T08:37:40.982Z"
 }

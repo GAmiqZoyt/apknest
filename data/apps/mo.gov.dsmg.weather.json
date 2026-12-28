@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 24, 2025",
-  "updated": "2026-11-04",
+  "updated": "2026-12-24",
   "recentChanges": "Optimized underlying systems to enhance app fluency and stability.",
   "playUrl": "https://play.google.com/store/apps/details?id=mo.gov.dsmg.weather&hl=en&gl=us",
   "privacyPolicy": "https://www.dsmg.gov.mo/zh-hant/statement-of-privacy",
   "versionHistory": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-24",
+      "changes": "Optimized underlying systems to enhance app fluency and stability."
+    },
     {
       "version": "1.0.4",
       "date": "2026-11-04",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:28:44.019Z"
+  "fetchedAt": "2026-12-28T08:21:49.174Z"
 }

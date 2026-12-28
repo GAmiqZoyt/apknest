@@ -22,10 +22,10 @@
   ],
   "video": "https://www.youtube.com/embed/GDvb8HO_qP8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 54970,
+  "ratings": 55315,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.35.09",
+  "version": "1.36.05",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.rocket.holeit&hl=en&gl=us",
   "privacyPolicy": "http://supersonic.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.36.05",
+      "date": "2026-12-20",
+      "changes": "• Various bug fixes and performance optimizations for a better experience\n• Exciting new levels added\n• New items introduced to enhance gameplay\n• Enhanced physics for smoother and more responsive interactions"
+    },
     {
       "version": "1.35.09",
       "date": "2026-12-11",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:19:55.233Z"
+  "fetchedAt": "2026-12-28T08:13:38.526Z"
 }

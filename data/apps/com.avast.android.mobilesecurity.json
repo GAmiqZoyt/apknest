@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 7231096,
+  "ratings": 7226025,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "26.23.0.261204266",
+  "version": "26.23.2.261217268",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "http://www.avast.com/privacy-policy",
   "versionHistory": [
     {
+      "version": "26.23.2.261217268",
+      "date": "2026-12-17",
+      "changes": ""
+    },
+    {
       "version": "26.23.0.261204266",
       "date": "2026-12-04",
       "changes": ""
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/avast-antivirus-security-app/com.avast.android.mobilesecurity",
+    "checkedAt": "2026-12-28T08:31:27.143Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Avast Antivirus & Security APK",
@@ -143,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-20T06:38:33.775Z"
+  "fetchedAt": "2026-12-28T08:31:26.549Z"
 }

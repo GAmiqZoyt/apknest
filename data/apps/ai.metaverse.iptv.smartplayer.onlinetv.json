@@ -26,10 +26,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1799881,
+  "ratings": 1800309,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "8.2.4",
+  "version": "8.2.5",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,6 +40,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=ai.metaverse.iptv.smartplayer.onlinetv&hl=en&gl=us",
   "privacyPolicy": "https://metaverselabs.ai/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "8.2.5",
+      "date": "2026-12-17",
+      "changes": "Fix bugs &amp; enhance performance"
+    },
     {
       "version": "8.2.4",
       "date": "2026-12-08",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:20:37.357Z"
+  "fetchedAt": "2026-12-28T08:14:30.232Z"
 }

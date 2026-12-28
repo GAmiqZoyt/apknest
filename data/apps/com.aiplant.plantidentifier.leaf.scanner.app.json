@@ -22,10 +22,10 @@
     "https://play-lh.googleusercontent.com/ncBOvEGBz1TZGxqz_lYcJFwuEdusz6Cv79z5uv8YyDRXr0bEFNbdEck_Iqy3XB77-t3HiUaKw8LlDvxewQ22"
   ],
   "video": "",
-  "score": 3.8,
-  "ratings": 396,
-  "installs": "500,000+",
-  "minInstalls": 500000,
+  "score": 3.6,
+  "ratings": 440,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
   "version": "1.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -43,7 +43,11 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.aiart.photo.video.generator",
+    "com.ai.photo.beauty.editor",
+    "com.video.ai.creator.entertainment"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/plant-lens-ai-care-guide/com.aiplant.plantidentifier.leaf.scanner.app",
     "checkedAt": "2026-12-23T07:24:12.472Z"
@@ -144,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-25T07:52:59.159Z"
+  "fetchedAt": "2026-12-28T08:23:53.488Z"
 }

@@ -3,7 +3,7 @@
   "slug": "carte-vitale",
   "title": "Carte Vitale",
   "summary": "The Vitale card. Also vital in app.",
-  "description": "The Carte Vitale app is your Carte Vitale on your smartphone: a free digital health insurance service.\n\nIt does not replace your physical Carte Vitale but is an alternative.\n\nTO ACTIVATE YOUR CARTE VITALE APP, YOU MUST VERIFY THE FOLLOWING CONDITIONS:\n\n- Be 16 years of age or older,\n\n- Have a valid form of identification,\n\n- Have a compatible smartphone.\n\nFind all the conditions for using the Carte Vitale app at www.applicartevitale.fr\n\nONCE ACTIVATED, YOUR CARTE VITALE APP ALLOWS YOU TO:\n- Identify yourself, just like with your Carte Vitale, at your pharmacy, doctor's office, dentist's office, nurse's office, optician's office, etc.,\n- View your healthcare expenses incurred with your Carte Vitale app,\n- Access your information and that of your beneficiaries: Social Security number, mandatory affiliated organization, as well as other information such as your National Health Identity.\n\nHealthcare professionals are being equipped with the app gradually.\n\nIt is therefore advisable to always keep your Carte Vitale with you.\n\nTo find out which healthcare professionals accept the app, you can consult the health directory available on the Ameli website: https://annuairesante.ameli.fr\nA sign is displayed at participating healthcare professionals' offices. Feel free to show them your Carte Vitale app.\n\nSECURITY AND PROTECTION OF YOUR DATA\n- The Carte Vitale app is designed to guarantee the integrity, availability, and confidentiality of your data. Data processing complies with the GDPR.\n\n- Your identification data is stored only on your smartphone. You can delete it at any time.\n\n- The Carte Vitale app is accessed with dual security: you can unlock your Carte Vitale app using biometric recognition or by entering your password, which is added to your smartphone's unlocking process.\n\nThe Carte Vitale app is developed by GIE SESAM Vitale, which is commissioned by the national health insurance system at the request of the Ministry of Solidarity and Health.\n\nMore information at www.applicartevitale.fr",
+  "description": "The Carte Vitale app: a free digital health insurance service.\n\nWHAT ARE THE REQUIREMENTS TO ACTIVATE THE CARTE VITALE APP?\n\n- Be at least 16 years old,\n\n- Have a valid form of identification,\n\n- Have a compatible smartphone. Find all the requirements to benefit from the Carte Vitale app at https://applicartevitale.fr\n\nWHEN TO USE THE CARTE VITALE APP?\n\n1. AT YOUR HEALTHCARE PROFESSIONAL'S OFFICE\nThe Carte Vitale app is more than just your Carte Vitale on your smartphone:\n\n- Identify yourself just like with your Carte Vitale at your pharmacy, doctor, dentist, nurse, optician, etc.\n\n- Access your information and that of your beneficiaries: Social Security number, mandatory affiliated organization, and other information such as your National Health Identity.\n\n2. ONLINE, AS AN IDENTITY PROVIDER: Identify yourself securely and access numerous online services:\n\n- On FranceConnect, using the \"Carte Vitale app\" button, share your legal identity.\n\n- On online services in the administrative, health, social, and medico-social sectors, using the \"Log in with my Carte Vitale app\" button, share your legal identity, your national health identity, and your mandatory health insurance data. Simplify your procedures: no account to create, no password to remember, no information to re-enter.\n\nHealthcare professionals are being equipped to read the Carte Vitale app gradually. It is therefore advisable to always keep your Carte Vitale with you. To find healthcare professionals who accept the app, you can consult the health directory available on the Ameli website (https://annuairesante.ameli.fr).\n\n3. AT ANY TIME\n- View your healthcare expenses incurred with your health insurance card app.\n\nWHAT GUARANTEES ARE IN PLACE FOR THE SECURITY AND PROTECTION OF YOUR DATA?\n\n- The health insurance card app is designed to guarantee the integrity, availability, and confidentiality of your data. Data processing complies with the GDPR.\n\n- Your identification data is stored only on your smartphone. You can delete it at any time.\n\n- The health insurance card app is accessed with dual security: unlocking your health insurance card app via biometric recognition or entering your password, in addition to unlocking your smartphone.\n\nThe health insurance card app is developed by GIE SESAM-Vitale, which is commissioned by the national health insurance system at the request of the Ministry of Solidarity and Health.\n\nMore information at https://applicartevitale.fr/",
   "developer": "GIE SESAM-Vitale",
   "developerWebsite": "",
   "genre": "Health & Fitness",
@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 33064,
+  "ratings": 33509,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "10.5.2",
+  "version": "10.5.4",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 24, 2023",
-  "updated": "2026-11-16",
-  "recentChanges": "L’appli carte Vitale évolue et devient aussi votre Fournisseur d’Identité.\nIdentifiez-vous simplement avec votre application pour accéder à vos démarches administratives ou de santé en ligne\n- Connexion rapide et simplifiée\n- Données fiables et sécurisées\n- Service officiel de confiance Moins de contraintes, plus de simplicité : gérez vos démarches en toute sérénité.",
+  "updated": "2026-12-17",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=fr.sesamvitale.cartevitale.app&hl=en&gl=us",
   "privacyPolicy": "https://www.applicartevitale.fr/cgu.html",
   "versionHistory": [
+    {
+      "version": "10.5.4",
+      "date": "2026-12-17",
+      "changes": ""
+    },
     {
       "version": "10.5.2",
       "date": "2026-11-16",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T06:54:12.500Z"
+  "fetchedAt": "2026-12-28T08:37:43.273Z"
 }

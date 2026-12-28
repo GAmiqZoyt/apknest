@@ -1,0 +1,154 @@
+{
+  "appId": "com.echo.field.notes",
+  "slug": "echo-field-notes",
+  "title": "Echo Field Notes",
+  "summary": "Simulated note capture tool with category filtering and visual reminders",
+  "description": "Disclaimer: This app is a simulator. The voice capture functionality is a simulation and does not process real audio.\n* Type text notes manually into an input field.\n* Activate a button to display a predetermined text string in the input field.\n* Assign notes to one of three labels: Wilderness, Research, or Personal.\n* Filter the display list based on the chosen category label.\n* Toggle a visual bell icon on individual notes for marking.\n* Remove note records from the list using a delete icon.\n* View information about the local storage nature of the tool.",
+  "developer": "Viriskalos",
+  "developerWebsite": "",
+  "genre": "Casual",
+  "genreId": "GAME_CASUAL",
+  "categories": [
+    "games"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbtMa87iyn365vFeIpqUY_snIU1uqlGC0s8h8tVxxKDZ4CjDDg9PEno1168XVPkoitqCMcD38U0Jy8Dz-lKPKyFA31tHA",
+  "headerImage": "https://play-lh.googleusercontent.com/3riGcmzOUYNN5vVvmP1AkbByjoBRLb0tNZtwBBxu70XhiZgS04HhRlcnAW21IqNkp_w0q1H4e0_w4bxYGfpk",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/gie77Q6FIFDipiKnMO6WCtQoBPEKlUf8if8kICLUx64fkSg-uG1Ir3EndytUJGFb_dfyy4PmKEbgL7gGFGx4YVw",
+    "https://play-lh.googleusercontent.com/2XU2d5f361qOfp4D2FRabhORO-8AHSCsyP6ZhVswjvnXiZKUIHKHF2Se-2wQgMkJ3KVY4E9r5HU3nhtqUWVNhi4",
+    "https://play-lh.googleusercontent.com/3qHxMVuPWz9Cf8BKUNepyOuyxuiYJCriggTycaqpPnqQfjjcaUtYuWRMlUH-KfuSqs8JY-PLd6a2P5VTbYvMWA",
+    "https://play-lh.googleusercontent.com/eyrkDQ8w-y1YhNTO33AzxgSP5g2VQy644qbooKiqRyouL25UXDmtsh5c-EsAvDt_kFcwt4mN8LliiDSr9my2f6M"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "28.28.28",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Mar 6, 2026",
+  "updated": "2026-12-17",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.echo.field.notes&hl=en&gl=us",
+  "privacyPolicy": "https://www.termsfeed.com/live/08baadd6-b413-4eb6-8209-26ac0cb2b6d9",
+  "versionHistory": [
+    {
+      "version": "28.28.28",
+      "date": "2026-12-17",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-28T08:27:44.715Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Echo Field Notes APK",
+    "metaDescription": "Download the official Echo Field Notes APK for Android. Enjoy a free, ad-free simulated note-taking tool with categories and local storage.",
+    "intro": [
+      "Echo Field Notes, created by Viriskalos, is a casual simulated note-taking tool designed for Android users. If you enjoy organizing thoughts and records in a virtual environment, this app provides a straightforward platform for your daily note-keeping needs.",
+      "The application stands out by keeping things simple and private. It operates entirely with local storage, features no advertisements, and requires no in-app purchases, offering a clean experience for anyone wanting to sort text entries into specific labels."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Manual Text Entry",
+        "text": "Type out your personal text notes easily using the built-in input field."
+      },
+      {
+        "title": "Automated String Button",
+        "text": "Press a dedicated button to instantly display a predetermined text string inside the input area."
+      },
+      {
+        "title": "Category Labels",
+        "text": "Organize every entry by assigning it to one of three distinct labels: Wilderness, Research, or Personal."
+      },
+      {
+        "title": "List Filtering",
+        "text": "Quickly sort and view your displayed notes based on the specific category label you choose."
+      },
+      {
+        "title": "Visual Bell Markers",
+        "text": "Toggle a visual bell icon on individual notes to highlight or mark them within your list."
+      },
+      {
+        "title": "Delete Records",
+        "text": "Easily remove unwanted note records from your saved list by tapping the delete icon."
+      },
+      {
+        "title": "Local Storage Info",
+        "text": "Review built-in information detailing the local storage nature of the application."
+      }
+    ],
+    "benefits": [
+      "Completely free to download and use with no hidden costs.",
+      "Enjoy an uninterrupted experience with zero advertisements.",
+      "No in-app purchases required to access any part of the app.",
+      "Keep your entries organized using simple category filters.",
+      "Easily highlight important items using visual bell icons."
+    ],
+    "useCases": [
+      {
+        "title": "Simulated Field Research",
+        "text": "Sort your typed notes into research or wilderness categories to simulate outdoor record keeping."
+      },
+      {
+        "title": "Personal Journaling",
+        "text": "Type and organize personal text notes locally on your device without needing an internet connection."
+      },
+      {
+        "title": "Quick Reminders",
+        "text": "Mark specific entries with a visual bell icon so you can easily spot them later."
+      }
+    ],
+    "pros": [
+      "Zero ads for a clean viewing experience",
+      "No in-app purchases or paywalls",
+      "Handy category labeling and filtering system",
+      "Straightforward local storage approach"
+    ],
+    "cons": [
+      "Voice capture functionality is purely a simulation and does not process real audio",
+      "Limited to only three category labels",
+      "Basic feature set may not suit advanced productivity needs"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is Echo Field Notes free to use?",
+        "a": "Yes, the app is completely free with no in-app purchases required."
+      },
+      {
+        "q": "Does this APK contain advertisements?",
+        "a": "No, the application does not contain any ads."
+      },
+      {
+        "q": "Is it safe to download this APK from ApkNest?",
+        "a": "Yes, ApkNest only provides original and unmodified APK files directly from official sources."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or higher to run properly on your device."
+      },
+      {
+        "q": "Does the voice capture feature record real audio?",
+        "a": "No, the voice capture functionality is only a simulation and does not process real audio."
+      },
+      {
+        "q": "Where are my notes stored?",
+        "a": "Notes are kept using local storage on your device, and the app includes information detailing this setup."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "28.28.28",
+    "writtenAt": "2026-12-28T08:57:18.642Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-28",
+  "fetchedAt": "2026-12-28T08:27:44.297Z"
+}

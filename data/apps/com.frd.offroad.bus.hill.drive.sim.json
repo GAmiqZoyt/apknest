@@ -26,7 +26,7 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.4",
+  "version": "0.5",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.frd.offroad.bus.hill.drive.sim&hl=en&gl=us",
   "privacyPolicy": "https://frdeveloperzstudio.blogspot.com/2026/02/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "0.5",
+      "date": "2026-12-18",
+      "changes": ""
+    },
     {
       "version": "0.4",
       "date": "2026-12-18",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-27T07:23:02.846Z"
+  "fetchedAt": "2026-12-28T08:16:38.542Z"
 }

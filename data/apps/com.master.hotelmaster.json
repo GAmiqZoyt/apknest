@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/6rcVjMYFwg8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 1892284,
+  "ratings": 1897049,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.40.0",
+  "version": "1.40.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 13, 2022",
-  "updated": "2026-12-11",
-  "recentChanges": "Christmas Snowman Hunt is here!\n• Melt snowmen with a heat gun for Lollipops\n• Trade Lollipops for tickets and spin the roulette\n• Win resources, guest keys and Candy Canes\n• Spend canes in the shop on Santa, Penguin and Panda skins\n• Hire a helper to melt snowmen for you",
+  "updated": "2026-12-23",
+  "recentChanges": "Christmas is here!\n• Melt snowmen to collect Lollipops\n• Spend Lollipops on the wheel of fortune\n• Get resources, guest keys and Candy Canes\n• Spend Candy Canes in the shop on festive skins\n• Hire a helper to melt snowmen for you\n• Fixed an issue with auto-opening guest card packs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.master.hotelmaster&hl=en&gl=us",
   "privacyPolicy": "https://say.games/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.40.1",
+      "date": "2026-12-23",
+      "changes": "Christmas is here!\n• Melt snowmen to collect Lollipops\n• Spend Lollipops on the wheel of fortune\n• Get resources, guest keys and Candy Canes\n• Spend Candy Canes in the shop on festive skins\n• Hire a helper to melt snowmen for you\n• Fixed an issue with auto-opening guest card packs"
+    },
     {
       "version": "1.40.0",
       "date": "2026-12-11",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-22",
-  "fetchedAt": "2026-12-22T07:48:00.254Z"
+  "fetchedAt": "2026-12-28T08:33:27.113Z"
 }

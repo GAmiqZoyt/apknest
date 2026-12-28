@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/JnUb2qyG_GQ?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 1692425,
+  "ratings": 1694006,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "7.10.1",
+  "version": "7.10.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 2, 2019",
-  "updated": "2026-12-16",
+  "updated": "2026-12-24",
   "recentChanges": "• Fixed the Wild Token animation appearing blank when opening chests.\n• Fixed visual effects getting stuck on screen when opening Zoo Drops.\n• Fixed the wrong background appearing while a Zoo Drop loads.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.wildlife.games.battle.royale.free.zooba&hl=en&gl=us",
   "privacyPolicy": "https://wildlifestudios.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "7.10.2",
+      "date": "2026-12-24",
+      "changes": "• Fixed the Wild Token animation appearing blank when opening chests.\n• Fixed visual effects getting stuck on screen when opening Zoo Drops.\n• Fixed the wrong background appearing while a Zoo Drop loads."
+    },
     {
       "version": "7.10.1",
       "date": "2026-12-16",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-22",
-  "fetchedAt": "2026-12-22T07:48:14.055Z"
+  "fetchedAt": "2026-12-28T08:33:38.796Z"
 }

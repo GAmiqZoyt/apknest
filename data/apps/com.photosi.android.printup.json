@@ -22,20 +22,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=KQin3wuOPMI",
   "score": 4.4,
-  "ratings": 87321,
+  "ratings": 87326,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "14.18.0",
+  "version": "14.20.0",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 19, 2018",
-  "updated": "2026-12-11",
+  "updated": "2026-12-23",
   "recentChanges": "Printing your #happypics is now even easier and faster. In this update, we’ve fixed a few bugs and improved the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.photosi.android.printup&hl=en&gl=us",
   "privacyPolicy": "https://www.photosi.com/en/privacy-policy",
   "versionHistory": [
+    {
+      "version": "14.20.0",
+      "date": "2026-12-23",
+      "changes": "Printing your #happypics is now even easier and faster. In this update, we’ve fixed a few bugs and improved the app."
+    },
     {
       "version": "14.18.0",
       "date": "2026-12-11",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-18T06:58:36.332Z"
+  "fetchedAt": "2026-12-28T08:38:24.119Z"
 }
