@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/km1qVRPxR3-mEDxHi2GY5uijpyJgEgNQP332h6ZNyBSbB1iEP-0O1xE2L9V-FzJqID1Iu9ItO7Ln6qUyEv1ydQ"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 1629,
+  "score": 4,
+  "ratings": 1859,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "0.2.8",
+  "version": "0.3.3",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 6, 2026",
-  "updated": "2026-12-11",
+  "updated": "2026-12-23",
   "recentChanges": "- Optimize experience\n- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.RC69.monster.eggs.steal.run&hl=en&gl=us",
   "privacyPolicy": "https://tappygame.netlify.app/policy",
   "versionHistory": [
+    {
+      "version": "0.3.3",
+      "date": "2026-12-23",
+      "changes": "- Optimize experience\n- Fix bugs"
+    },
     {
       "version": "0.2.8",
       "date": "2026-12-11",
@@ -51,16 +56,16 @@
     }
   ],
   "similarIds": [
-    "com.sprank.horror.beats.studio.battle",
-    "com.RC38.merge.battle.monster.fight",
-    "com.rc18.ragdoll.shinsonic.monster.playground.sandbox",
     "com.sanbox.ragdoll.playground.ragdollfall.dismount",
     "com.RC55.build.block.battle.world",
+    "com.sprank.horror.beats.studio.battle",
     "com.rc34b.italian.monster.brainimal.sandbox.playground",
-    "com.RC78B.Mimic.Master.Meme.Challenge",
+    "com.RC38.merge.battle.monster.fight",
+    "com.rc18.ragdoll.shinsonic.monster.playground.sandbox",
     "com.RC56.crafty.blox.world",
-    "com.rc29B.sandbox.horror.monster.playground",
-    "com.ragdoll.battle.stickman.fight"
+    "com.ragdoll.battle.stickman.fight",
+    "com.RC78B.Mimic.Master.Meme.Challenge",
+    "com.RC69.monster.eggs.steal.run"
   ],
   "mirrorLinks": {},
   "region": "",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-18T07:02:37.074Z"
+  "fetchedAt": "2026-12-29T08:43:16.210Z"
 }

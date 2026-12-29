@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 10223,
+  "ratings": 10349,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "174",
+  "version": "175",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 9, 2025",
-  "updated": "2026-12-10",
-  "recentChanges": "Enjoy playus together with your friends.",
+  "updated": "2026-12-29",
+  "recentChanges": "• New GIF picker with search and your recently used GIFs\n• Emoji-only messages now show up big in chat\n• Games play in full screen\n• Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=club.playus&hl=en&gl=us",
   "privacyPolicy": "https://playus.club/privacy",
   "versionHistory": [
+    {
+      "version": "175",
+      "date": "2026-12-29",
+      "changes": "• New GIF picker with search and your recently used GIFs\n• Emoji-only messages now show up big in chat\n• Games play in full screen\n• Bug fixes and performance improvements"
+    },
     {
       "version": "174",
       "date": "2026-12-10",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:53:05.215Z"
+  "fetchedAt": "2026-12-29T08:29:10.566Z"
 }

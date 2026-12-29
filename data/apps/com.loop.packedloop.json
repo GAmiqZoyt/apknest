@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=0FJ3R2-GDqU",
   "score": 4.5,
-  "ratings": 45852,
+  "ratings": 47354,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "785",
+  "version": "819",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 28, 2026",
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "recentChanges": "Minor polish",
   "playUrl": "https://play.google.com/store/apps/details?id=com.loop.packedloop&hl=en&gl=us",
   "privacyPolicy": "https://loopgames.net/privacy",
   "versionHistory": [
+    {
+      "version": "819",
+      "date": "2026-12-25",
+      "changes": "Minor polish"
+    },
     {
       "version": "785",
       "date": "2026-12-19",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-28T08:12:32.166Z"
+  "fetchedAt": "2026-12-29T08:23:48.705Z"
 }

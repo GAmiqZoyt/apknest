@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 247601,
+  "ratings": 249225,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.2.65",
+  "version": "7.2.66",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=uz.paynet.app&hl=en&gl=us",
   "privacyPolicy": "https://docs.paynet.uz/privacy_policy.htm",
   "versionHistory": [
+    {
+      "version": "7.2.66",
+      "date": "2026-12-24",
+      "changes": "Исправили баги, поправили недочёты - приложение работает стабильнее."
+    },
     {
       "version": "7.2.65",
       "date": "2026-12-14",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:59:02.720Z"
+  "fetchedAt": "2026-12-29T08:33:44.537Z"
 }

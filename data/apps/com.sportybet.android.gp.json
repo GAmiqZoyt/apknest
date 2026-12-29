@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 308565,
+  "ratings": 308764,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.94.0",
+  "version": "1.95.0",
   "androidVersion": "7.0",
   "contentRating": "Rated for 18+",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.sportybet.android.gp&hl=en&gl=ng",
   "privacyPolicy": "https://www.sportybet.com/ng/m/help?source=gp#/about/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.95.0",
+      "date": "2026-12-24",
+      "changes": "We’ve made some behind-the-scenes improvements to keep SportyBet running smoothly."
+    },
     {
       "version": "1.94.0",
       "date": "2026-12-18",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-28T08:21:24.912Z"
+  "fetchedAt": "2026-12-29T08:28:50.932Z"
 }

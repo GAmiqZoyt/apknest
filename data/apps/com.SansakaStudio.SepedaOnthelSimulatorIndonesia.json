@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 5,
-  "ratings": 16067,
+  "ratings": 17357,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.2.2",
@@ -103,7 +103,11 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.SansakaStudio.DragBike201MSimulator",
+    "com.sansakastudio.konoharace",
+    "com.sansakastudio.jemursebelummendung"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/sepeda-onthel-bmx-simulator/com.SansakaStudio.SepedaOnthelSimulatorIndonesia",
     "checkedAt": "2026-12-10T15:35:13.161Z"
@@ -211,5 +215,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-28T08:18:41.967Z"
+  "fetchedAt": "2026-12-29T08:27:23.277Z"
 }

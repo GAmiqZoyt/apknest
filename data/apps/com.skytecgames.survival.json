@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/E9AR6i-5ldY?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 716128,
+  "ratings": 716157,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.9.8",
-  "androidVersion": "7.0",
+  "version": "1.9.9",
+  "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 22, 2019",
   "updated": "2026-12-08",
-  "recentChanges": "- Minor improvements and fixes overall the game",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.skytecgames.survival&hl=en&gl=us",
   "privacyPolicy": "http://cheelyapps.com/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.9.9",
+      "date": "2026-12-08",
+      "changes": ""
+    },
     {
       "version": "1.9.8",
       "date": "2026-12-08",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/horrorfield-multiplayer-survival-horror-gameii/com.skytecgames.survival",
+    "checkedAt": "2026-12-29T08:37:34.035Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Horrorfield Multiplayer Horror APK",
@@ -147,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-22",
-  "fetchedAt": "2026-12-22T07:51:47.411Z"
+  "fetchedAt": "2026-12-29T08:37:33.491Z"
 }

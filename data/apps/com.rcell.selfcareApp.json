@@ -2,8 +2,8 @@
   "appId": "com.rcell.selfcareApp",
   "slug": "rcell-selfcare",
   "title": "Rcell Selfcare",
-  "summary": "Manage your Rcell account easily with Selfcare.",
-  "description": "With Selfcare, subscribers can manage everything related to their Rcell account, from recharging their balance to activating packages. In addition to viewing balances and transactions, updating personal information, and more.\nTake control of your Rcell account with Selfcare. Our app provides a one-stop solution to manage all your account needs. Whether it's recharging your balance or activating packages, Selfcare has got you covered.\n1- Sending Balance:Transfer your balance to another account with ease using this feature.\n\n2- Receiving Balance: Receive balance through recharge cards or balance transfers.\n\n3- Package Activation: Select from a variety of package options and activate the one that suits you best.\n\n4- Stay up-to-date: Never miss an update with Selfcare. Get notifications for important services and updates.\n\n5- Find the points of sale: Locate the nearest points of sale in your area using this feature.\n\nWith Selfcare, you can also view your balance and transaction history, update your personal information, and more. The app is designed to make managing your Rcell account easy and convenient.\n\nDownload Selfcare now and take control of your Rcell account.",
+  "summary": "Manage your Rcell line: balance, plans and offers in one app.",
+  "description": "Rcell Selfcare makes managing your Rcell line simple. Check your balance, choose plans and offers, transfer credit and manage your account, all from one app.\n\nWhat You Can Do\n\n• Track your account\nSee your balance, data, minutes and SMS at a glance, and review your recent transactions.\n\n• Activate plans and offers\nBrowse the latest data, voice and bundle offers, then activate the one you want in a few taps.\n\n• Recharge and redeem\nTop up your line by redeeming a voucher code, quickly and securely.\n\n• Transfer credit\nSend credit to another Rcell number with a PIN to protect your account.\n\n• Stay informed\nRead messages and notifications from Rcell in your in-app inbox.\n\n• Find Rcell near you\nLocate Rcell sales points and shops on the map.\n\n• Manage your profile\nUpdate your details and change your password whenever you need to.\n\nDownload Rcell Selfcare today and take control of your line.",
   "developer": "VALEEN COMPANY",
   "developerWebsite": "https://rcell.me/",
   "genre": "Communication",
@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 2897,
+  "ratings": 2932,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "3.4.0",
+  "version": "3.5.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 2, 2023",
-  "updated": "2026-12-08",
-  "recentChanges": "New sign-in page design.\nBug fixes and performance improvements.",
+  "updated": "2026-12-22",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.rcell.selfcareApp&hl=en&gl=us",
   "privacyPolicy": "https://rcell.me/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "3.5.1",
+      "date": "2026-12-22",
+      "changes": ""
+    },
     {
       "version": "3.4.0",
       "date": "2026-12-08",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-18T07:02:34.052Z"
+  "fetchedAt": "2026-12-29T08:44:10.559Z"
 }

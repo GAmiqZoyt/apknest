@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 2664,
+  "ratings": 2723,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.2.0",
+  "version": "2.2.1",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 14, 2025",
-  "updated": "2026-12-10",
-  "recentChanges": "System:\n- Optimized the patching system.\n- Added support for Live 2D character.\n- New Ascension system supporting characters with multiple Ascension paths, as well as A4-tier characters.\n- Added a new preview feature in the Gacha menu, allowing you to check out character&#39;s animations, voice lines, etc.\n\nContent:\n- Artverse #5: Featuring Sollyz, Fern &amp; Meena, Gao Ling, and Mui (Demoness).\n- Season Pass: Pyork the Pork\n- The winning young wolf from the Sainua Contest has arrived in the Event Shop!",
+  "updated": "2026-12-16",
+  "recentChanges": "Game Mode\n- 2v2 Sainua: Team up with your bestie then go SLAP!\n\nContent\n- RedremasteRED foil\n- Fix character position\n\nSystem\n- Fix bugs about new Preview feature which stuck at some specific condition",
   "playUrl": "https://play.google.com/store/apps/details?id=com.haabiz.slapthemup&hl=en&gl=us",
   "privacyPolicy": "https://slapthemup.com/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.1",
+      "date": "2026-12-16",
+      "changes": "Game Mode\n- 2v2 Sainua: Team up with your bestie then go SLAP!\n\nContent\n- RedremasteRED foil\n- Fix character position\n\nSystem\n- Fix bugs about new Preview feature which stuck at some specific condition"
+    },
     {
       "version": "2.2.0",
       "date": "2026-12-10",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T07:01:14.974Z"
+  "fetchedAt": "2026-12-29T08:43:27.507Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 3585,
+  "ratings": 3868,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.1.4",
+  "version": "1.1.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Jul 20, 2026",
-  "updated": "2026-12-14",
+  "updated": "2026-12-24",
   "recentChanges": "Fixed some issues to optimize user experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.toolspdf2.jumper.sukter&hl=en&gl=us",
   "privacyPolicy": "http://pdfjumper.net/privacy/",
   "versionHistory": [
+    {
+      "version": "1.1.5",
+      "date": "2026-12-24",
+      "changes": "Fixed some issues to optimize user experience"
+    },
     {
       "version": "1.1.4",
       "date": "2026-12-14",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T07:02:03.518Z"
+  "fetchedAt": "2026-12-29T08:43:51.238Z"
 }

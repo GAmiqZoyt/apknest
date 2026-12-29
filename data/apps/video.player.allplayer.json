@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.1.4",
+  "version": "1.1.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 4, 2026",
-  "updated": "2026-12-22",
-  "recentChanges": "What&#39;s new:\n• Faster seeking, without the buffering circle in the way\n• See the picture follow your finger as you swipe to seek\n• Smoother software decoding engine, now with color enhancement\n• New video and audio cutter\n• Grid view button right next to sort\n• Music keeps your speed and repeat mode after you leave\n• Nothing stays on the video once the controls hide\n• Crash fixes for older Android versions and casting",
+  "updated": "2026-12-25",
+  "recentChanges": "What&#39;s new:\n• Optional clock and playback time on the video\n• Remember one aspect ratio for all your videos\n• Lock and screenshot moved to the bottom bar, no more mis-taps\n• Faster seeking, and the picture follows your finger as you swipe\n• Smoother software decoding engine, now with color enhancement\n• Redesigned cutter: preview while trimming, now for audio too\n• Delete and rename now work on Android 10 and earlier\n• Crash fixes for older Android versions and casting",
   "playUrl": "https://play.google.com/store/apps/details?id=video.player.allplayer&hl=en&gl=us",
   "privacyPolicy": "https://parsestudio9.com/privacy-allplayer.html",
   "versionHistory": [
+    {
+      "version": "1.1.6",
+      "date": "2026-12-25",
+      "changes": "What&#39;s new:\n• Optional clock and playback time on the video\n• Remember one aspect ratio for all your videos\n• Lock and screenshot moved to the bottom bar, no more mis-taps\n• Faster seeking, and the picture follows your finger as you swipe\n• Smoother software decoding engine, now with color enhancement\n• Redesigned cutter: preview while trimming, now for audio too\n• Delete and rename now work on Android 10 and earlier\n• Crash fixes for older Android versions and casting"
+    },
     {
       "version": "1.1.4",
       "date": "2026-12-22",
@@ -161,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-28T08:10:41.592Z"
+  "fetchedAt": "2026-12-29T08:22:37.333Z"
 }

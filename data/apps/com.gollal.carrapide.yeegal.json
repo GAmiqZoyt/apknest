@@ -24,19 +24,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
-  "version": "0.67.91",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "0.67.93",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-21",
-  "recentChanges": "Parcourez Dakar à deux avec 36 missions Duo. Alternez entre chauffeur et apprenti et progressez ensemble. À bord, les voix des passagers se rejoignent au fil des montées. Le tri de la monnaie est plus facile à repérer et vous pouvez lire nos réponses à vos avis directement dans le jeu.",
+  "updated": "2026-12-24",
+  "recentChanges": "Yéegal est plus léger à télécharger. Les zones, les missions et le mode libre restent accessibles hors connexion.\n\n• En mode libre, le choix du départ est plus clair et vous pouvez à nouveau partir de Colobane.\n• Le pilote automatique reprend mieux le trajet.\n• Les bilans expliquent les gestes à revoir pour gagner plus d’étoiles.\n• Le car et l’apprenti retrouvent en jeu les couleurs de l’atelier.\n• Le formulaire d’avis est plus simple à utiliser.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gollal.carrapide.yeegal&hl=en&gl=us",
   "privacyPolicy": "https://yeegal.gollal.com/confidentialite.html",
   "versionHistory": [
+    {
+      "version": "0.67.93",
+      "date": "2026-12-24",
+      "changes": "Yéegal est plus léger à télécharger. Les zones, les missions et le mode libre restent accessibles hors connexion.\n\n• En mode libre, le choix du départ est plus clair et vous pouvez à nouveau partir de Colobane.\n• Le pilote automatique reprend mieux le trajet.\n• Les bilans expliquent les gestes à revoir pour gagner plus d’étoiles.\n• Le car et l’apprenti retrouvent en jeu les couleurs de l’atelier.\n• Le formulaire d’avis est plus simple à utiliser."
+    },
     {
       "version": "0.67.91",
       "date": "2026-12-21",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-24T07:47:27.262Z"
+  "fetchedAt": "2026-12-29T08:35:21.105Z"
 }

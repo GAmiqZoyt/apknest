@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/ABuo4F7XihU?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 1506767,
+  "ratings": 1507071,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "3.27.0",
+  "version": "3.28.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=pl.lukok.draughts&hl=en&gl=us",
   "privacyPolicy": "https://www.chessandcheckers.io/privacy.html",
   "versionHistory": [
+    {
+      "version": "3.28.0",
+      "date": "2026-12-22",
+      "changes": "🏆 INTRODUCING WEEKLY WINS RANKINGS!\nAre you ready to dominate the checkerboard? Climb the ranks in our global and local leaderboards!\n\n⭐Compete for Glory⭐ Play checkers online, win matches, and track your progress against players in your country or worldwide.\n\n⭐Fresh Starts Every Week⭐ Every win counts, so stay active to secure your spot at the top!\n\n⭐Unlock Your Rank⭐ Get your first win today to unlock the Weekly Wins Ranking and join the competition."
+    },
     {
       "version": "3.27.0",
       "date": "2026-12-17",
@@ -161,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:55:10.112Z"
+  "fetchedAt": "2026-12-29T08:30:44.949Z"
 }

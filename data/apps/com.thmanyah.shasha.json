@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/IXTqAl4ay4AjAwkSMCIiYt0T-jPothFHhSPaefbuB5ZK2EgbB7n2Mx4mDxkhnnEzisQVgnnFknYI_ypgDIclwDo"
   ],
   "video": "",
-  "score": 3.6,
-  "ratings": 27029,
+  "score": 3.7,
+  "ratings": 27043,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.50.0",
+  "version": "1.50.1",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 13, 2025",
-  "updated": "2026-12-23",
-  "recentChanges": "We made signing in and reaching live streams easier, and fixed a few issues for a smoother experience.",
+  "updated": "2026-12-28",
+  "recentChanges": "We improved live streaming for smoother viewing.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.thmanyah.shasha&hl=en&gl=us",
   "privacyPolicy": "https://app.thmanyah.com/en/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.50.1",
+      "date": "2026-12-28",
+      "changes": "We improved live streaming for smoother viewing."
+    },
     {
       "version": "1.50.0",
       "date": "2026-12-23",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-26T07:36:59.286Z"
+  "fetchedAt": "2026-12-29T08:42:54.145Z"
 }

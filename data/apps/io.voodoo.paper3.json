@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/bnzuJUcIBuc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.5,
-  "ratings": 250853,
+  "ratings": 250856,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "version": "3.5.12",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/paper-io-3d/io.voodoo.paper3",
+    "checkedAt": "2026-12-29T08:40:31.848Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Paper.io 3D APK for Android - Download Latest Version",
@@ -138,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-27T07:45:38.722Z"
+  "fetchedAt": "2026-12-29T08:40:31.566Z"
 }

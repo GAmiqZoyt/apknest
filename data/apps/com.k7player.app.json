@@ -1,0 +1,149 @@
+{
+  "appId": "com.k7player.app",
+  "slug": "k7-video-player-all-format",
+  "title": "K7 Video Player - All Format",
+  "summary": "Fast offline HD/4K video player with gestures, subtitles, equalizer",
+  "description": "K7Player is a clean, fast, and privacy-first offline video player built with AndroidX Media3 for smooth playback of your local videos and network streams.\n\nKey Playback Features:\n• Hardware & Software Decoders: Switch seamlessly between HW, HW+, and SW decoder modes, with automatic decoder recovery and HEVC fallback options.\n• Precision Gesture Controls: Swipe vertically for brightness and volume (including up to 200% volume boost), double-tap to skip, long-press for 2x speed, pinch to zoom, and scrub the seekbar with live video frame previews.\n• Advanced Viewing Controls: Playback speed (0.25x–3.0x), A-B loop, mirror mode, screen orientation lock/auto-rotate, aspect ratio modes, Night Mode warm filter, Picture-in-Picture (PiP), Background Play, and Sleep Timer.\n• Frame Capture & Casting: Save high-quality video frame screenshots directly to Pictures and cast compatible media to Cast-enabled screens on your Wi-Fi network.\n\nSubtitles & Audio:\n• Load external subtitles (.srt, .vtt, .ass, .ssa) or switch embedded subtitle and audio tracks.\n• Customize subtitle font size, text color, background opacity, edge outline, and live sync delay (+/-).\n• Built-in equalizer with presets, bass/loudness controls, and audio delay adjustment.\n\nSmart Library & Privacy:\n• Browse by All Videos or Folders with search, sorting, and multiple view modes (List, Compact, and Grid).\n• Continue Watching prompts, Watch History, Favorites, and custom Playlists with queue shuffle/repeat.\n• Recycle Bin with configurable auto-cleanup (7, 15, or 30 days).\n• Private Vault protected by PIN, security question, and Biometric unlock—kept strictly on your device.\n• Day, Night, AMOLED Black, and System themes.\n\nPermissions Used:\n• Video/Media Access: To browse and play local videos stored on your device.\n• Biometric: Optional unlock for your Private Vault.\n• Notifications: Media playback controls during active or background playback.",
+  "developer": "K7 Labs",
+  "developerWebsite": "",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ5WcyM5F5GqQaEqTgPZc0hcqewSaV_Yql8R92R2tOTiEZn_uYxpT6cgUq_qaQ2ROFWVqRZYgnN3pTFKjyoP2weHUjKlg",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecpha99SGzdD7DR3VrOysaDFLOfCiIzE3imWteqqFFkq4uvmo79j6LmPieiweK3cyTUGuYeHsN83ZWc6eIme_Uw05mgGWQ1Wg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaoh53-12PCIbCNfA80Im9narzA5M1LQdAChRCJNQI4fnuKnzuHbQEelcNZhTObYAPr_MU1vj3BIhQ8eDD3dBMJZlD_Fng",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ4pEquHTV8-qjVUpzjo2SNJZ4UN_cJBbWRldGI8FSR5zCHBG2tBxw25VpIoY2Qb7HJcvWLg3oXUNVocryArM2wfYcwTbQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYt3-y1hL9uTUUSP3ic92rHGR6p78YFd0-nu0YbV7W4hNcXSTR4DW69W4YH3dUPcKYT7NUC_iHyZPieSo2lWFGxusoezQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbhJxKxLGJW0Le5xhu12raF43zMtCXSzO8aRiAxCm8utOsZsBXApTVn7VZGqH-vA7oV3Av-CrlMAn7LstB01ZtSh99aGpEf",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYfeJX8Ck3H3QsKbxrQUx-z8c5V4baZU-kKGs2kohurdU6xXplnfXxCa5PbnzZTDgHdRRmq0Cve93Bb59gClk9H4sxQsw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbYxR4EjSeF37aM362S9x_su_LOaw6_kIz84NAjVnEijrYx2WLgJVsj-VP8uXnBQ-A8XF5JnFkzuvFWRUCPy8v_l159j4U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaOoWE5w2MQ2K_zEYCp-kKurEcxRUurubHWfmdIB4sTrQ3ozSEvps2HWNXOmr4icjfVi15AH9h6ctobor7X29Aj1mwVgkg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbiMk72Z0IyQCkdKO1hHeZubl3YOVVGbrB05ltGrJ3Xqizh-jDMeH9j3GNO1JnfNUhDliJ1DUhCnChTUK8V36nbSvAU57Ch"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.1.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 18, 2026",
+  "updated": "2026-12-25",
+  "recentChanges": "Smooth video playback with dynamic swipe-to-seek, Private Vault &amp; Media3 power.\nFixed bugs",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.k7player.app&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/privacy-policy-for-k7player/home",
+  "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-25",
+      "changes": "Smooth video playback with dynamic swipe-to-seek, Private Vault &amp; Media3 power.\nFixed bugs"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-29T08:22:40.014Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "K7 Video Player APK for Android",
+    "metaDescription": "Download K7 Video Player - All Format APK to watch HD and 4K videos offline with gesture controls, subtitles, and a private vault.",
+    "intro": [
+      "K7 Video Player - All Format by K7 Labs is a fast offline video player created for Android users who want a smooth way to watch local videos and network streams. Designed with a clean and privacy-focused approach, this application works well for anyone looking to enjoy high-definition media without complications on their phone or tablet.",
+      "What makes this app stand out is its mix of advanced viewing tools and privacy protection. Powered by AndroidX Media3, it lets you handle everything from subtitle adjustments and audio equalization to securing personal video files inside a locked vault, all while keeping your data strictly on your device."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Flexible Decoders",
+        "text": "Switch between hardware, hardware-plus, and software decoder modes with automatic recovery and HEVC fallback options."
+      },
+      {
+        "title": "Gesture Controls",
+        "text": "Swipe vertically to adjust brightness and volume, double-tap to skip, pinch to zoom, and preview frames while scrubbing."
+      },
+      {
+        "title": "Playback Customization",
+        "text": "Enjoy variable speeds from 0.25x to 3.0x, picture-in-picture mode, background play, sleep timer, A-B loop, and mirror mode."
+      },
+      {
+        "title": "Subtitle and Audio Tools",
+        "text": "Load external subtitle files, change text styling and sync delay, and use the built-in audio equalizer with bass and loudness controls."
+      },
+      {
+        "title": "Smart Library Management",
+        "text": "Organize your media by folders or list views, track watch history, create custom playlists, and manage a recycle bin."
+      },
+      {
+        "title": "Private Vault",
+        "text": "Keep selected video files secure using a PIN, security question, or optional biometric unlock."
+      }
+    ],
+    "benefits": [
+      "Watch local HD and 4K videos offline without internet requirements.",
+      "Protect sensitive video files locally using biometric security or a PIN.",
+      "Easily adjust volume, brightness, and playback speed with simple screen gestures.",
+      "Customize subtitle appearance and synchronization for foreign language media.",
+      "Enhance your listening experience using the integrated audio equalizer and presets."
+    ],
+    "useCases": [
+      {
+        "title": "Offline Commute Entertainment",
+        "text": "Load your favorite movies or shows onto your device to watch smoothly during daily travel without needing an internet connection."
+      },
+      {
+        "title": "Private Media Storage",
+        "text": "Store personal video recordings safely inside the encrypted Private Vault so only you can access them."
+      },
+      {
+        "title": "Language Learning",
+        "text": "Watch videos with external subtitle files, fine-tune subtitle sync delays, and slow down playback speed to catch every spoken word clearly."
+      }
+    ],
+    "pros": [
+      "Clean interface with no advertisements",
+      "No in-app purchases required",
+      "Includes a secure private vault for sensitive files",
+      "Comprehensive gesture and playback controls"
+    ],
+    "cons": [
+      "Requires Android 7.0 or newer",
+      "Offline focus means it lacks cloud streaming integrations"
+    ],
+    "whatsNew": "The latest version brings smooth video playback powered by AndroidX Media3 along with dynamic swipe-to-seek and a secure Private Vault.",
+    "faqs": [
+      {
+        "q": "Is K7 Video Player free to use?",
+        "a": "Yes, the app is completely free to download and use without any hidden costs."
+      },
+      {
+        "q": "Does this app contain ads or in-app purchases?",
+        "a": "No, it does not contain any advertisements or in-app purchases."
+      },
+      {
+        "q": "Is it safe to install on my device?",
+        "a": "Yes, ApkNest provides original and unmodified app files for safe installation."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher to run properly."
+      },
+      {
+        "q": "Where are my private vault files stored?",
+        "a": "Your private vault files are kept strictly on your local device."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.1.0",
+    "writtenAt": "2026-12-29T09:09:02.781Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-29",
+  "fetchedAt": "2026-12-29T08:22:39.663Z"
+}

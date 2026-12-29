@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 47138,
+  "ratings": 47250,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.14.0",
+  "version": "4.14.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 17, 2025",
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.Garawell.LoopSort&hl=en&gl=us",
   "privacyPolicy": "https://voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "4.14.1",
+      "date": "2026-12-28",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "4.14.0",
       "date": "2026-12-23",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-27T07:45:14.175Z"
+  "fetchedAt": "2026-12-29T08:40:02.856Z"
 }

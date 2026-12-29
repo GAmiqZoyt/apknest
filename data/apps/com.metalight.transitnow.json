@@ -14,28 +14,33 @@
   "icon": "https://play-lh.googleusercontent.com/uka-r64WA-SpL0vP_t3gl78NglPeSdYPxQ7FyBXXeD2clw3ZoKwHTzqDY3v9qBK4OeWW8bNZsFQ-XDrc8vML",
   "headerImage": "https://play-lh.googleusercontent.com/U3mftaUIRlrCHZzb15iuIOs0zmXxvDC30-X4Pp6Au6dSpMqQDZESbnmhUz7Zy4Ri8XImRzNcijTx6021oPte4w",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/0v68Cx6lqjtvgyJ9_4gewhzexFS1MKfBggKzS7VfsfqwvKvLu4P6jSAc9CvXvUGnZw5zlIIY8sJ91wNlfhJwlw",
-    "https://play-lh.googleusercontent.com/Y_e6PFji-r-22Zk7pcWLPaX6hIeuwZaFybDMTo9mLFAWVJ9l-uciB2uS0yW_Am3ehK6nrqtGeXJj1f3OMGzICk8",
-    "https://play-lh.googleusercontent.com/bZ6xlvIIu4ZROEwDexmdiabWr9yl0IZCOHtZ4eDL9qiQ979Mt0PJjuMVabWXKtVD_dQdwKV5jmNo8_rNAOcIkA",
-    "https://play-lh.googleusercontent.com/VdyRqpMFIYkZWYbgmnHbrpzRC3Gc6pDKZU2bAfmxRpDa2BNFqBB-XKi02erEGoevYWq2EzpVP4kz52A6A-KpsQ",
-    "https://play-lh.googleusercontent.com/rEBPtLucoSR6CfihdbtMy7-STbR_W8yCWEXhx0gqcISbAWxzaBRLA0d_ugPJJFpKUYOGw5Kd-JPNO7-TvlKn8Bc"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYZdtEX0bj6KuYV0y1ehYIwafqSeIxljQV7-5X1tsYyp6e0mLg0k_ag-ObT0XCO1xgC4n9MxEX8jR3Vl4BujPPt9yy8_0Q",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZpsL_tOa8287NKljUyd5mTtVNCAtLwSOMuFo47IFSvySuyBWemBY2wBAAXaQq6JL4aWUbJDtFU5tbL4ltSiXMm4pQNbqy4",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZwWYxXKuIEs4BphhS6NkkKC53BI6aBJN0Jgb5qLStH2EVrs84uRv5TYuQpwHmQMgh831fj-ijvHV8JS_Mo6LOXlTAYjJE",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb8Es3oykbltw9DNbf-nH1uqQDKgsO9dD6W6ui6n6OIlm1URc7T6tdSuTkBLjrK3dabHAvB0Zgd2lucpoyHfU5Pvcg4gg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphadhvBmGzMNWztI7zNOOpzx1zGC4f-P3Ftq6GUzWI8Gac2mPk0rzQZF3aGUsO9ER8TSDxEwpKP-QZJz8WQInwROBM0U8Q"
   ],
   "video": "",
   "score": null,
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.1.55",
+  "version": "0.1.56",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Apr 14, 2026",
-  "updated": "2026-12-21",
-  "recentChanges": "- Better route coverage and accuracy in select areas\n- Faster launch, quicker arrival checks",
+  "updated": "2026-12-25",
+  "recentChanges": "- Improved vehicle labels in select cities for clearer information.\n- Fixed a display issue on the stop map.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.metalight.transitnow&hl=en&gl=us",
   "privacyPolicy": "https://global.api.metalight.ai/www/protocol/19a634fa-7f5a-4c2a-8f31-f10f739cb21e.html",
   "versionHistory": [
+    {
+      "version": "0.1.56",
+      "date": "2026-12-25",
+      "changes": "- Improved vehicle labels in select cities for clearer information.\n- Fixed a display issue on the stop map."
+    },
     {
       "version": "0.1.55",
       "date": "2026-12-21",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-24T07:47:50.290Z"
+  "fetchedAt": "2026-12-29T08:35:47.591Z"
 }

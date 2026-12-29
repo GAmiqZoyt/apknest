@@ -1,0 +1,150 @@
+{
+  "appId": "in.filenext.app",
+  "slug": "filenext-cloud-drive-player",
+  "title": "FileNext: Cloud Drive & Player",
+  "summary": "1 TB free cloud drive with a video player and a viewer for almost any file.",
+  "description": "FileNext is your cloud drive, video player and file viewer in one app. Start with 1 TB free, upload files of any size, and share anything with a link.\n\nA PLAYER FOR ALMOST ANY VIDEO\n• Plays MP4, MKV, AVI, WebM, MOV, HEVC and many more formats, with the libVLC engine from VideoLAN\n• Subtitles (SRT, VTT, ASS and embedded tracks), audio tracks, speed from 0.25× to 4×, A–B loop, sleep timer and an equalizer\n• Swipe to seek, double-tap to skip, adjust brightness and volume with gestures, pinch to fill the screen\n• Keeps playing in the background with media controls in your notifications, and Picture-in-Picture\n• Picks up where you left off\n\nA VIEWER FOR ALMOST ANY FILE\n• PDFs with page thumbnails and zoom; Word, Excel and PowerPoint files and their OpenDocument versions\n• Photos including HEIC, AVIF, WebP and animated images, with photo details\n• Code with syntax colours, Markdown, JSON, XML and YAML as a tree, and CSV spreadsheets with hundreds of thousands of rows\n• Look inside ZIP, TAR and 7z archives without unzipping, read ebooks (EPUB), view fonts, 3D models (glTF, OBJ, STL), SQLite databases, emails and certificates\n• Big files open fast: only the part you're looking at is downloaded\n\nYOUR DRIVE, ORGANISED\n• Folders, starred files, recent files and a trash you can restore from\n• Upload photos, videos and files of any size; uploads keep going in the background and pick up where they stopped if the connection drops\n• Grid or list view, search, sorting, covers for videos and photos\n• Open files from other apps with FileNext, share files to FileNext to upload them, and save your files to your phone or gallery\n\nSHARE WITH ONE LINK\n• Turn on a link for any file or folder, and turn it off at any time\n• People open your links in FileNext and can save a copy to their own drive\n• Report content or block a person straight from a shared link\n\nTELEGRAM\n• Connect the FileNext Telegram bot to send files from any chat straight into your drive\n\nFileNext works with your FileNext account on the web at filenext.in and in the FileNext Mac app.\n\nFILENEXT PREMIUM (OPTIONAL)\n• 5 TB of storage instead of 1 TB\n• HD streaming (720p and up) and original-quality downloads on shared videos; without Premium, shared videos play in SD (below 720p)\n• Password, expiry date and download limit for share links, plus per-link stats\n• Priority support\nPremium is an auto-renewing subscription: $1.99 per month or $19.99 per year (prices vary by country). Payment is charged to your Google Play account. The subscription renews automatically until you cancel it; manage or cancel it any time in Google Play › Payments & subscriptions › Subscriptions. Premium works with your FileNext account on every device.\n\nVideo playback is powered by libVLC (VideoLAN). Open-source licenses are listed in Account › Settings.\nTerms of Use: https://filenext.in/terms\nPrivacy: https://filenext.in/privacy",
+  "developer": "Sabnode",
+  "developerWebsite": "https://filenext.in",
+  "genre": "Video Players & Editors",
+  "genreId": "VIDEO_PLAYERS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/efQJ7RmA61nOql1TTUkPkRI2Ise3GPUEe2UbiqYRz7EOMbpTPDKCfZ2dRgEcaV1Q-KY4P-AFvwxAFML1ex3bMw",
+  "headerImage": "https://play-lh.googleusercontent.com/NG1A2SclIrw7Z58gI-JSUjJgb3X0TvoU7sEKTM6drtegVtpgzPFeLY4VFmtGT2cCZ9djJ4bpGO90cjTjP0tQ",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/gbwX44G5Jxy44Yr6bFVQRV2hpzL209paDesjLIkK63fVmhnM4mfomP2O3pLmFS3c-gJWOq3WLIz0eMK14Q1C",
+    "https://play-lh.googleusercontent.com/7EnfwO2ezHuOWBhrXHFURIXzYEjEX27LI9YXWpY3LyHux8KxWkahK7qL83Ocq8A8SCa-y6wW2Qadb29af9Ynjp4",
+    "https://play-lh.googleusercontent.com/kFcafwGTUIAenz4GkqhWsUSytXIOfQHKVxRSjnMAD79LnED2rXG9y4x0emjVhRVTzGZEYWmwRzD9Td2h_13xzg",
+    "https://play-lh.googleusercontent.com/UQyRin08414YTJSJtFxQ1jMpQ1lFl9S9_-zyuPghBotu7wQI3lNmPfm48_-GfVt21PO9Xl_xf8aZmYBZ-4xT",
+    "https://play-lh.googleusercontent.com/5lbmqHvNKuQum78EYNSUqI9ryWPICjrzcwLCfiqxkJvkyItA6mUJcqCmiHH26IHxkicDkZPxgnahYbJ0dIm89uk",
+    "https://play-lh.googleusercontent.com/tIgBgCSe7rv5v70VjeFvKKlPvkBJHXJ2qc98rTBzoRHj84OxshK5WmpMuZiP8SwFW4Jbk5IQRAULik_H1uwwvA",
+    "https://play-lh.googleusercontent.com/VRvug8kVAPXsNA4CbprmOIFsUMtAUSTy6yP998aqSOC5BPT06goUl-UE-nOadq4gksAn-v-zkIrsv3Ff1ZO_rw",
+    "https://play-lh.googleusercontent.com/WWeGAxi2_va0kO4nG0e-wBm1b_DtOE_BkYoubyMt_RBi-UxhIdyrz8CRvDv8i2_4cvgJBPxWmNQeILE8gtHeEA"
+  ],
+  "video": "",
+  "score": 3.5,
+  "ratings": 3469,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.6.67",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": true,
+  "released": "Oct 4, 2026",
+  "updated": "2026-12-28",
+  "recentChanges": "• Downloads finish instantly – tap &quot;Save to Gallery&quot; to keep a copy in your Gallery\n• No download speed limit – full speed for everyone\n• New video player: double-tap to skip 10s, swipe for brightness &amp; volume, speed and zoom controls\n• Play videos from your Gallery with &quot;FileNext Player&quot;\n• Fixed app freezing when closing a video\n• Crash fixes and better stability",
+  "playUrl": "https://play.google.com/store/apps/details?id=in.filenext.app&hl=en&gl=us",
+  "privacyPolicy": "https://filenext.in/privacy",
+  "versionHistory": [
+    {
+      "version": "1.6.67",
+      "date": "2026-12-28",
+      "changes": "• Downloads finish instantly – tap &quot;Save to Gallery&quot; to keep a copy in your Gallery\n• No download speed limit – full speed for everyone\n• New video player: double-tap to skip 10s, swipe for brightness &amp; volume, speed and zoom controls\n• Play videos from your Gallery with &quot;FileNext Player&quot;\n• Fixed app freezing when closing a video\n• Crash fixes and better stability"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/filenext-cloud-drive-player/in.filenext.app",
+    "checkedAt": "2026-12-29T08:34:48.138Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "FileNext: Cloud Drive & Player APK",
+    "metaDescription": "Get FileNext: Cloud Drive & Player. Enjoy 1 TB free storage, built-in video player, and file viewer for Android devices.",
+    "intro": [
+      "FileNext: Cloud Drive & Player is a versatile Android application developed by Sabnode that combines cloud storage, a powerful media player, and a document viewer into a single platform. Designed for everyday users who need a reliable place to store and open various types of files, this app requires Android 8.0 or higher and has been installed over 500,000 times with a 3.5-star rating from over 3,400 user ratings.",
+      "What makes FileNext stand out is its generous starting offer of 1 TB of free cloud storage combined with the ability to open almost any file format without needing separate apps. Whether you want to view documents, read archives, browse code, or stream videos with an integrated libVLC engine, this application keeps your digital life organized and accessible on the go."
+    ],
+    "keyFeatures": [
+      {
+        "title": "1 TB Free Cloud Storage",
+        "text": "Start your journey with a massive 1 TB of free cloud space to upload and organize photos, videos, and documents of any size."
+      },
+      {
+        "title": "Versatile Video Player",
+        "text": "Play popular video formats like MP4, MKV, AVI, and more with advanced playback controls, subtitle support, and gesture navigation."
+      },
+      {
+        "title": "Comprehensive File Viewer",
+        "text": "Open PDFs, office documents, eBooks, compressed archives, and even source code or 3D models directly within the app."
+      },
+      {
+        "title": "Easy Sharing Links",
+        "text": "Generate and share links for any file or folder instantly, with the ability to turn sharing off whenever you choose."
+      },
+      {
+        "title": "Telegram Integration",
+        "text": "Connect the FileNext Telegram bot to send files directly from your chats straight into your personal cloud drive."
+      },
+      {
+        "title": "Background Uploads",
+        "text": "Upload files smoothly in the background, knowing the app will resume automatically if your internet connection drops."
+      }
+    ],
+    "benefits": [
+      "Get one terabyte of cloud storage completely free of charge.",
+      "Stream and view nearly any file type without installing extra applications.",
+      "Keep your files organized with folders, search options, and a trash recovery feature.",
+      "Share files easily with friends and family using simple web links.",
+      "Enjoy fast downloads with no speed limits."
+    ],
+    "useCases": [
+      {
+        "title": "Media Streaming and Playback",
+        "text": "Store your favorite movies and shows in the cloud and watch them directly using the built-in video player with gesture controls and background playback."
+      },
+      {
+        "title": "Document and Archive Management",
+        "text": "Open large PDF files, Office documents, and even look inside compressed ZIP or 7z archives on your phone without needing to extract them first."
+      },
+      {
+        "title": "Quick File Sharing",
+        "text": "Upload large videos or photo collections to your drive and share a link with others so they can view or save a copy to their own accounts."
+      }
+    ],
+    "pros": [
+      "Generous 1 TB free storage allocation",
+      "Built-in support for a huge variety of video and file formats",
+      "Handy Telegram bot integration for direct file uploads",
+      "No download speed limits"
+    ],
+    "cons": [
+      "Contains advertisements and optional in-app purchases",
+      "Shared videos play in standard definition unless you use a premium subscription",
+      "App rating of 3.5 indicates room for stability improvements"
+    ],
+    "whatsNew": "Downloads now finish instantly with a new save to gallery option, the video player includes gesture controls and local gallery playback, and overall app stability has been improved.",
+    "faqs": [
+      {
+        "q": "Is FileNext free to use?",
+        "a": "Yes, FileNext is a free app that provides 1 TB of free cloud storage, though it does contain ads and offers optional in-app purchases for extra features."
+      },
+      {
+        "q": "Is FileNext safe to download?",
+        "a": "Yes, you can download the original, unmodified APK file for FileNext safely here on ApkNest."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "FileNext requires Android version 8.0 or newer to run properly."
+      },
+      {
+        "q": "Can I open compressed archives without unzipping them?",
+        "a": "Yes, the app lets you look inside ZIP, TAR, and 7z archives directly."
+      },
+      {
+        "q": "Does the app support background uploads?",
+        "a": "Yes, uploads continue running in the background and will resume if your connection drops."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.6.67",
+    "writtenAt": "2026-12-29T08:53:48.685Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-29",
+  "fetchedAt": "2026-12-29T08:34:47.847Z"
+}

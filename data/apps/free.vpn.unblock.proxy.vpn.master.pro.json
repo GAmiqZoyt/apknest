@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1500341,
+  "ratings": 1500817,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.7.9.1",
+  "version": "2.7.9.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=free.vpn.unblock.proxy.vpn.master.pro&hl=en&gl=us",
   "privacyPolicy": "https://vpnproxymaster.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.7.9.3",
+      "date": "2026-12-24",
+      "changes": "- Enhanced connection speed and improved stability\n- Refined user interface and experience\n- Resolved minor defects"
+    },
     {
       "version": "2.7.9.1",
       "date": "2026-12-08",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-25T08:06:21.733Z"
+  "fetchedAt": "2026-12-29T08:28:41.438Z"
 }

@@ -25,11 +25,11 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1880427,
+  "ratings": 1880550,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.4.8",
-  "androidVersion": "6.0",
+  "version": "5.5.0",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.fast.free.unblock.thunder.vpn&hl=en&gl=us",
   "privacyPolicy": "https://www.securesignal.app/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "5.5.0",
+      "date": "2026-12-10",
+      "changes": "- More servers added\n- Improved performance and stability of VPN connection\n- Enjoy the lightning fast, free VPN!"
+    },
     {
       "version": "5.4.8",
       "date": "2026-09-25",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-28T08:36:00.874Z"
+  "fetchedAt": "2026-12-29T08:32:47.387Z"
 }

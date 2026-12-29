@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 15019637,
+  "ratings": 15033253,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.108.1",
+  "version": "5.108.4",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=ru.yandex.taxi&hl=en&gl=us",
   "privacyPolicy": "https://yandexgo.com/legal/confidential/",
   "versionHistory": [
+    {
+      "version": "5.108.4",
+      "date": "2026-12-17",
+      "changes": "It&#39;s time to update the app! We fixed a few bugs and made some minor improvements to make it a bit faster, but you won&#39;t see any visual changes."
+    },
     {
       "version": "5.108.1",
       "date": "2026-12-15",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-27T07:29:38.951Z"
+  "fetchedAt": "2026-12-29T08:42:45.371Z"
 }

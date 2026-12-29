@@ -24,8 +24,8 @@
     "https://play-lh.googleusercontent.com/8diF-V_8QsYhBMOsTpWeRDrbwqeNOdrhvuUzd79lCj-oQCT2vTo6SMiaFRue4TsAk7ec5RC90uUu9QVoW_3m6tw"
   ],
   "video": "",
-  "score": 3.9,
-  "ratings": 7793,
+  "score": 3.8,
+  "ratings": 8769,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.0.0",
@@ -45,7 +45,16 @@
       "changes": "The Cozy Galactic Life Sim by HoYoverse."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.miHoYo.GenshinImpact",
+    "com.HoYoverse.Planet",
+    "com.HoYoverse.hkrpgoversea",
+    "com.HoYoverse.Nap",
+    "com.hoyoverse.cloudgames.GenshinImpact",
+    "com.mihoyo.hoyolab",
+    "com.miHoYo.bh3global",
+    "com.miHoYo.tot.glb"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/petit-planet/com.HoYoverse.Planet",
     "checkedAt": "2026-12-09T07:31:48.166Z"
@@ -145,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-19T06:26:14.682Z"
+  "fetchedAt": "2026-12-29T08:42:38.042Z"
 }

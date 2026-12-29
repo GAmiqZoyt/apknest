@@ -24,19 +24,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.22",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.24",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 6, 2026",
-  "updated": "2026-12-23",
-  "recentChanges": "Design your Signature Salon floor by floor, place chairs and mirrors, and grow your team. Check out the new cars and customize the paint, rims, and license plate. Create password-protected lobbies and set a limit of up to 16 players. We reduced online traffic, improved intersections and mobile performance, and added loan installments to your daily report.",
+  "updated": "2026-12-28",
+  "recentChanges": "When both barber chairs are taken, you can choose which customer to serve first, even in a friend’s shop online. The CLAIM button appears when you approach Santa’s gift. The No Ads price and offer details now refresh more reliably.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.melrapp.barbershop&hl=en&gl=us",
   "privacyPolicy": "https://melrapp.com/product/barbershop/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.24",
+      "date": "2026-12-28",
+      "changes": "When both barber chairs are taken, you can choose which customer to serve first, even in a friend’s shop online. The CLAIM button appears when you approach Santa’s gift. The No Ads price and offer details now refresh more reliably."
+    },
     {
       "version": "1.0.22",
       "date": "2026-12-23",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T07:57:12.598Z"
+  "fetchedAt": "2026-12-29T08:32:16.463Z"
 }

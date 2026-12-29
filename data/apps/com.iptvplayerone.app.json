@@ -1,0 +1,153 @@
+{
+  "appId": "com.iptvplayerone.app",
+  "slug": "iptv-player-one",
+  "title": "IPTV Player One",
+  "summary": "IPTV player for M3U and Xtream: live TV, movies, series, radio, TV guide and 4K",
+  "description": "IPTV Player One is an IPTV player for your own playlist.\n\nAdd your M3U link or Xtream Codes account and watch live TV, movies, series and radio, with posters, seasons and episodes.\n\nOne app for phone, tablet and TV. Also runs on Android TV and Google TV, with a layout made for the remote.\n\nWHAT THE IPTV PLAYER DOES\n- IPTV player for M3U, M3U8 and Xtream Codes\n- TV guide (EPG) with now and next, also from XMLTV\n- 4K\n- Cast to Chromecast and Android TV\n- Picture in picture on phone and tablet\n- Live TV with groups, search and a country view\n- Pin groups; group column on tablet and TV\n- Zap to the previous and next channel, on TV with the remote\n- Movies and series with posters, seasons and Continue watching\n- New label for new episodes of your favourite series\n- Your own home screen with Top 10 in your country\n- Favourites for live TV, movies, series and radio\n- Subtitles and audio tracks\n- Parental lock with PIN\n- Several M3U and Xtream Codes playlists side by side\n- Merge duplicate channels and clean up messy lists\n\nYOUR PLAYLIST ON THE TV\nScan the QR code on the TV with your phone and enter your playlist there. No typing with the remote.\n\nEVERYTHING ON ALL YOUR DEVICES\nAdd a playlist and your account is ready, no form to fill in. Playlists, favourites and where you left off stay the same on every device, already during the trial. Your playlists sit in an encrypted vault. With your customer number and recovery code you can always get back into your account; you can also sign in with Google. Also works with the app on iPhone, iPad, Mac, Apple TV, Fire TV and Windows.\n\nIN YOUR OWN LANGUAGE\n31 languages, including Arabic, Hebrew and Urdu right to left.\n\nWHAT IT IS NOT\nNo channels, movies or series of its own: you use the playlist from your own IPTV provider. It is an IPTV player, not a provider.\n\nTRY IT FIRST\nFree for 14 days from first launch. Nothing to buy, no account needed.\n\nSUBSCRIPTIONS AND PURCHASES\nAfter the trial:\n- This device - 1 year - $5.99\n- Account - 1 year - $19.99: sync and vault, up to eight devices\n- Account lifetime - one-time - $49.99: the same, paid once\n\nPrices shown are for the United States and differ per region; the exact price in your currency is shown in the app before you confirm.\n\nYearly subscriptions renew automatically through Google Play. Cancel any time in Google Play under Payments & subscriptions. Account lifetime does not renew.\n\nTerms of Use: https://iptvplayerone.com/terms/\nPrivacy Policy: https://iptvplayerone.com/privacy",
+  "developer": "First Concepts",
+  "developerWebsite": "https://iptvplayerone.com",
+  "genre": "Entertainment",
+  "genreId": "ENTERTAINMENT",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/uzOYrBIU0tIsF016e65K_q9niwlW92gQfCWI0qM5SPlBYwE6MGOL8LQV2vQO28dyaodKLmj9YvkfXBEK3lSR",
+  "headerImage": "https://play-lh.googleusercontent.com/ZoLD72q0l06vhJnIB-Sm_qXlQDvXYws2Ww4SlEfbM9TYoVpysg-fnTO2tFhCOJgIB9-rNORxxyNtTbbgzWyVrg",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/uF2JD_cYYFPtcSIqqv33qy5Nd17_434ILVj88-JHWXOBJiOa1k6FwKHn3m5w9J2cmHM7AVio2lqlXGuoRO4NL-E",
+    "https://play-lh.googleusercontent.com/ceCPPS4lmgK5OAoK0fNY1IY3NXoj0m_h2gQz3HhL7FluNRpx3Ym9KnAwHTqMSzxnpas_P3KehYnwMXQ4Yn4t4uo",
+    "https://play-lh.googleusercontent.com/VQVD8axhkj1eJwDX438oeJRkz7iHy-PlW8ZcBavt6BNj2MgEm-1CWnJtbn2sVHw2H28KWAZKWbxf_NAsSwy78g",
+    "https://play-lh.googleusercontent.com/uB3fg3LsYaRIbQmjFGlaIToVUQsx3Pk1_6YZtZYnrwBPFceQ0bkxTMtRQslAHpP8QuNN8INH9-R_pJ7_646FKA",
+    "https://play-lh.googleusercontent.com/OdW7NJt030BiCSTZiQ7uCckPbimVPTQjf8m-oCaanLwy6en8goPPAiK9bLXg85fOT2gz-6Vgtxe8bNCuIu-f0eU",
+    "https://play-lh.googleusercontent.com/8T2a_LDp8olTGjWWZ4HTxam-fnC-U70OcPk-fCH9WuTSW2d0ZcF-shvvN5bhO5JTXIZJZorP926wMkbF2W-aWg",
+    "https://play-lh.googleusercontent.com/vjC9JsxH_HoN5BS0DMeI5M41q5NjU5Rd0w3UkT3z47QcoLwQOYDdeR-deXyiruLo8tSWYC36MK7Vn1a1gMJ3",
+    "https://play-lh.googleusercontent.com/UdFIVyl6bDeXxEgdu8YmWvpb0PhU6RKO5R6sO6nKF29DsVs8jYM4OplZy-UVlOQ0YCgglV3mEyXts9SnaX9c"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "1.0.100",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Aug 26, 2026",
+  "updated": "2026-12-16",
+  "recentChanges": "• More stable on TV boxes: scrolling through long lists no longer makes the app freeze.\n• Coming back from picture-in-picture no longer closes the app.\n• Fixed a crash that could close the app when starting a channel on some phones.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.iptvplayerone.app&hl=en&gl=us",
+  "privacyPolicy": "https://iptvplayerone.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.0.100",
+      "date": "2026-12-16",
+      "changes": "• More stable on TV boxes: scrolling through long lists no longer makes the app freeze.\n• Coming back from picture-in-picture no longer closes the app.\n• Fixed a crash that could close the app when starting a channel on some phones."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/iptv-player-one/com.iptvplayerone.app",
+    "checkedAt": "2026-12-29T08:25:18.347Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "IPTV Player One APK for Android",
+    "metaDescription": "Download IPTV Player One APK to watch your M3U and Xtream playlists on phone, tablet, and Android TV in 4K.",
+    "intro": [
+      "IPTV Player One developed by First Concepts is an entertainment app designed for Android users who want to stream their own personal playlists. Whether you are using a phone, a tablet, or an Android TV, this application brings your media together in one convenient place.",
+      "The app lets you connect using M3U links or Xtream Codes accounts to enjoy live television, movies, series, and radio. It is simply a media player and does not provide any pre-installed channels or content of its own."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Playlist Support",
+        "text": "Compatible with M3U, M3U8, and Xtream Codes playlists so you can manage multiple services side by side."
+      },
+      {
+        "title": "TV Guide EPG",
+        "text": "View current and upcoming schedules with electronic program guides, including support for XMLTV."
+      },
+      {
+        "title": "Big Screen Ready",
+        "text": "Optimized specifically for Android TV, Google TV, and Fire TV with navigation designed for a standard remote."
+      },
+      {
+        "title": "Casting and PIP",
+        "text": "Cast content to Chromecast and Android TV, or use picture-in-picture mode on phones and tablets."
+      },
+      {
+        "title": "Parental Controls",
+        "text": "Secure your content using a PIN-based parental lock feature."
+      },
+      {
+        "title": "Multi-Device Sync",
+        "text": "Keep your favorites and viewing progress synchronized across your various devices using an encrypted account."
+      }
+    ],
+    "benefits": [
+      "Enjoy your personal media collection in high-definition 4K resolution.",
+      "Quickly set up your TV by scanning a QR code with your phone.",
+      "Browse through 31 supported languages including right-to-left options.",
+      "Clean up messy lists by merging duplicate channels easily."
+    ],
+    "useCases": [
+      {
+        "title": "Streaming on Smart TV",
+        "text": "Install the app on your Android TV device to watch live TV and switch channels using your remote control."
+      },
+      {
+        "title": "Mobile Entertainment",
+        "text": "Keep up with your favorite series on your phone or tablet while traveling or moving around the house."
+      },
+      {
+        "title": "Organizing Multiple Playlists",
+        "text": "Combine different M3U and Xtream sources in one application without needing separate players."
+      }
+    ],
+    "pros": [
+      "Works across phones, tablets, and smart TV boxes",
+      "Easy QR code setup for televisions",
+      "Contains no built-in advertisements",
+      "Supports multiple languages and custom audio tracks"
+    ],
+    "cons": [
+      "Requires you to supply your own IPTV provider playlist",
+      "Requires a paid subscription or purchase after the initial trial period",
+      "Does not include any free default channels or movies"
+    ],
+    "whatsNew": "Recent updates improve overall stability on TV boxes by preventing freezes during scrolling, fix a picture-in-picture closing issue, and resolve a startup crash on certain phones.",
+    "faqs": [
+      {
+        "q": "Is IPTV Player One free to download?",
+        "a": "Yes, you can download and try the app for free for 14 days without needing an account or purchase."
+      },
+      {
+        "q": "Does this app come with pre-loaded channels?",
+        "a": "No, the app does not provide any channels, movies, or series. You must use your own playlist from an IPTV provider."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it fully supports Android TV, Google TV, and Fire TV devices with a layout tailored for remote controls."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, the original APK is unmodified and safe to install on supported Android devices."
+      },
+      {
+        "q": "Can I use it on multiple devices?",
+        "a": "Yes, your playlists and favorites can sync across devices using an account subscription that supports up to eight devices."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android version 7.0 or higher to run properly."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.0.100",
+    "writtenAt": "2026-12-29T09:05:43.223Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-29",
+  "fetchedAt": "2026-12-29T08:25:17.986Z"
+}

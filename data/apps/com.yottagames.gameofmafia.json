@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/NR7Mdbe2oUg?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 330802,
+  "ratings": 330973,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.5.582",
+  "version": "1.5.602",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 6, 2020",
-  "updated": "2026-12-15",
-  "recentChanges": "[New Content]\n1. Added a feature to switch display modes. Go to Settings - Options to choose between a fixed display mode, or one that switches automatically.\n\n[Optimizations and Adjustments]\n1. Optimized the feature that shares the attributes of Super Weapon Modifications, Associate Gear, Babe Collectibles, and Enforcer Ascension. A feature to compare attributes was also added.\n2. Optimized the Hell Event - Hellcat Investment Challenge. You can now earn points through training.",
+  "updated": "2026-12-21",
+  "recentChanges": "[New Content]\n1. Added a feature to share Skin Sets.\n2. Added the Conquest game mode. Visit the Campaign Building for more details. (Available Dec. 18th.)\n\n[Optimizations and Adjustments]\n1. Optimized City name display when zooming in and out on the City Map.\n2. Optimized the Babe Skill - Cooldown Reset. Using it will now automatically select the last Babe Skill that was reset.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.yottagames.gameofmafia&hl=en&gl=us",
   "privacyPolicy": "https://www.phantixgames.com/en/article/privacy_policy",
   "versionHistory": [
+    {
+      "version": "1.5.602",
+      "date": "2026-12-21",
+      "changes": "[New Content]\n1. Added a feature to share Skin Sets.\n2. Added the Conquest game mode. Visit the Campaign Building for more details. (Available Dec. 18th.)\n\n[Optimizations and Adjustments]\n1. Optimized City name display when zooming in and out on the City Map.\n2. Optimized the Babe Skill - Cooldown Reset. Using it will now automatically select the last Babe Skill that was reset."
+    },
     {
       "version": "1.5.582",
       "date": "2026-12-15",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-18T07:02:32.548Z"
+  "fetchedAt": "2026-12-29T08:44:09.062Z"
 }

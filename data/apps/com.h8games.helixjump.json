@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/_Z4LiMlY5n4?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 4134203,
+  "ratings": 4134017,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "6.15.7",
+  "version": "6.16.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 12, 2018",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "recentChanges": "A brand new Helix Jump update is here!\nEnjoy smoother gameplay, improved performance, and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.h8games.helixjump&hl=en&gl=us",
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "6.16.2",
+      "date": "2026-12-26",
+      "changes": "A brand new Helix Jump update is here!\nEnjoy smoother gameplay, improved performance, and bug fixes."
+    },
     {
       "version": "6.15.7",
       "date": "2026-12-19",
@@ -69,7 +74,10 @@
     "com.orbitalknight.ridiculousfreekick",
     "com.gogames.sandsout"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/helix-jump-android/com.h8games.helixjump",
+    "checkedAt": "2026-12-29T08:40:22.932Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Helix Jump APK",
@@ -169,5 +177,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-27T07:45:34.066Z"
+  "fetchedAt": "2026-12-29T08:40:22.134Z"
 }

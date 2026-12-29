@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.3",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.4",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 18, 2026",
-  "updated": "2026-12-22",
-  "recentChanges": "- new mode\n- fix bug",
+  "updated": "2026-12-25",
+  "recentChanges": "new event",
   "playUrl": "https://play.google.com/store/apps/details?id=com.Snipe.Animals.Hunt.Master&hl=en&gl=us",
   "privacyPolicy": "https://bloxcraft.net/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.4",
+      "date": "2026-12-25",
+      "changes": "new event"
+    },
     {
       "version": "1.3",
       "date": "2026-12-22",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T07:57:15.818Z"
+  "fetchedAt": "2026-12-29T08:32:14.640Z"
 }

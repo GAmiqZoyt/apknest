@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.81",
+  "version": "1.0.84",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 12, 2026",
-  "updated": "2026-12-27",
-  "recentChanges": "🚶 Better character animation: smoother moves, no longer stiff!\n🛗 Lift bugs fixed: smoother trips between floors!\n🏍️ New motorbikes: pick your favorite and ride!\n⚔️ More stable PvP battles, even on a weak connection!\n🚁 New: a helicopter on your roof that you fly yourself!",
+  "updated": "2026-12-28",
+  "recentChanges": "🛟 New: Restore kos! Progress missing? Open Settings &gt; Account &gt; Restore kos to look for your backup.\n👥 New: Switch account! Choose another Google Play Games account, and the game restarts safely and loads that account&#39;s kos.\n🔒 Each account&#39;s kos and purchases are now kept apart.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.juragankos.simulator&hl=en&gl=us",
   "privacyPolicy": "https://appnary.blogspot.com/p/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.84",
+      "date": "2026-12-28",
+      "changes": "🛟 New: Restore kos! Progress missing? Open Settings &gt; Account &gt; Restore kos to look for your backup.\n👥 New: Switch account! Choose another Google Play Games account, and the game restarts safely and loads that account&#39;s kos.\n🔒 Each account&#39;s kos and purchases are now kept apart."
+    },
     {
       "version": "1.0.81",
       "date": "2026-12-27",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-28T08:18:51.232Z"
+  "fetchedAt": "2026-12-29T08:27:31.462Z"
 }

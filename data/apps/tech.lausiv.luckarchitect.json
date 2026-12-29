@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphYXQ4z5N2z1Tw-ceUh0370tYUUUiHLhf2Sg8FL2sKTtKAv38UMCxEdVI5x_kUfftzgXmjKOy5TTcO-eS70VgKprBKNlfJk"
   ],
   "video": "https://www.youtube.com/embed/TWcRgUIodqc?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.7,
-  "ratings": 2135,
+  "score": 4.6,
+  "ratings": 2296,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.10.7",
+  "version": "1.10.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 17, 2026",
-  "updated": "2026-12-20",
-  "recentChanges": "Luck Architect - What&#39;s New:\n- The game is now available in Indonesian and Thai (Beta)\n- You can keep your node orders when you start a new Reality\n- Heads chance nodes now show your total chance\n- Fixed ads that sometimes gave no reward, and the coin&#39;s result showing before it landed\n- Performance optimizations and minor bug fixes",
+  "updated": "2026-12-28",
+  "recentChanges": "Luck Architect - What&#39;s New:\n- Stabilized eras now pay their full background income while you play the Drop or the Current\n- Auto-Build on Best value is 2-3 times faster\n- The Laws of Inertia, Causality and Exception now work on the Dice Tower\n- Deck cards no longer run off the edge on small phones\n- Performance optimizations and minor bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=tech.lausiv.luckarchitect&hl=en&gl=us",
   "privacyPolicy": "https://lausiv.tech/privacy-luck.html",
   "versionHistory": [
+    {
+      "version": "1.10.8",
+      "date": "2026-12-28",
+      "changes": "Luck Architect - What&#39;s New:\n- Stabilized eras now pay their full background income while you play the Drop or the Current\n- Auto-Build on Best value is 2-3 times faster\n- The Laws of Inertia, Causality and Exception now work on the Dice Tower\n- Deck cards no longer run off the edge on small phones\n- Performance optimizations and minor bug fixes"
+    },
     {
       "version": "1.10.7",
       "date": "2026-12-20",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-23T07:30:28.742Z"
+  "fetchedAt": "2026-12-29T08:37:49.156Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.8,
-  "ratings": 159094,
+  "ratings": 159097,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "3.2.0",
+  "version": "3.3.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
     {
+      "version": "3.3.0",
+      "date": "2026-12-24",
+      "changes": "Smoother runs across the rooftops! We tuned performance and squashed bugs so you can grind those rails without a hitch. Grab your pole and go!"
+    },
+    {
       "version": "3.2.0",
       "date": "2026-11-25",
       "changes": "Smoother runs across the rooftops! We tuned performance and squashed bugs so you can grind those rails without a hitch. Grab your pole and go!"
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/roof-rails/com.pixelbox.roofrails",
+    "checkedAt": "2026-12-29T08:40:14.881Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Roof Rails APK for Android - Free Casual Game",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-27T07:45:33.302Z"
+  "fetchedAt": "2026-12-29T08:40:14.557Z"
 }

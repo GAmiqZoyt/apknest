@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/r1JsAIu_bjE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 2028,
+  "ratings": 3212,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.19.0",
+  "version": "1.21.0",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 25, 2026",
-  "updated": "2026-12-04",
-  "recentChanges": "This release introduces Pre-Visit prep for upcoming appointments, enhanced health data integration via Android Health Connect, more detail into upcoming and past visits within the Visits experience, improvements to Get Care navigation, and chat management. Additionally, we enhanced Haio with Caremark prescription order tracking and personalized health insights.",
+  "updated": "2026-12-24",
+  "recentChanges": "In this release, start a Haio chat with or without your health records, choose whether to save it, and get follow-up vaccine guidance. Schedule vaccines with more provider options, add your own procedures, and see Labcorp results in your health records. Caregivers get more control over shared records, Aetna members see cost estimates for more procedures, and accessibility has been improved.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.health100.launchers&hl=en&gl=us",
   "privacyPolicy": "https://www.health100.com/privacy_policy",
   "versionHistory": [
+    {
+      "version": "1.21.0",
+      "date": "2026-12-24",
+      "changes": "In this release, start a Haio chat with or without your health records, choose whether to save it, and get follow-up vaccine guidance. Schedule vaccines with more provider options, add your own procedures, and see Labcorp results in your health records. Caregivers get more control over shared records, Aetna members see cost estimates for more procedures, and accessibility has been improved."
+    },
     {
       "version": "1.19.0",
       "date": "2026-12-04",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-19T06:13:43.726Z"
+  "fetchedAt": "2026-12-29T08:44:19.405Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/p1arBo4KUcM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.7,
-  "ratings": 6020,
+  "ratings": 6023,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2.4.12",
@@ -46,7 +46,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/sew-3d/com.mmoargames.sewit",
+    "checkedAt": "2026-12-29T08:41:22.094Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Sew 3D APK - Download Original Sewing Simulation Game",
@@ -141,5 +144,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-27T07:46:12.258Z"
+  "fetchedAt": "2026-12-29T08:41:21.779Z"
 }

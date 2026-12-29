@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 66926,
+  "ratings": 67026,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "19.21.4",
+  "version": "19.21.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 10, 2015",
-  "updated": "2026-12-09",
+  "updated": "2026-12-25",
   "recentChanges": "Keeping track of your subscriptions is now easier than ever. Your subscriptions are automatically identified from your transactions, giving you a clear overview in Analytics. Plus, your annual interest statement, if applicable, will now be delivered directly to your Inbox in the app. We’ve also fixed some bugs and made further improvements to the app.",
   "playUrl": "https://play.google.com/store/apps/details?id=ch.viseca.visecaone&hl=en&gl=us",
   "privacyPolicy": "https://www.viseca.ch/de/datenschutz/one",
   "versionHistory": [
+    {
+      "version": "19.21.5",
+      "date": "2026-12-25",
+      "changes": "Keeping track of your subscriptions is now easier than ever. Your subscriptions are automatically identified from your transactions, giving you a clear overview in Analytics. Plus, your annual interest statement, if applicable, will now be delivered directly to your Inbox in the app. We’ve also fixed some bugs and made further improvements to the app."
+    },
     {
       "version": "19.21.4",
       "date": "2026-12-09",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T07:53:51.386Z"
+  "fetchedAt": "2026-12-29T08:29:53.610Z"
 }

@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.10",
+  "version": "1.0.11",
   "androidVersion": "8.1",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-12-11",
-  "recentChanges": "버그 및 오류 수정\n편의성 개선",
+  "updated": "2026-12-18",
+  "recentChanges": "이벤트 던전 추가\n신규 보스 업데이트",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nexon.overgeared&hl=en&gl=us",
   "privacyPolicy": "https://m.nexon.com/terms/07",
   "versionHistory": [
+    {
+      "version": "1.0.11",
+      "date": "2026-12-18",
+      "changes": "이벤트 던전 추가\n신규 보스 업데이트"
+    },
     {
       "version": "1.0.10",
       "date": "2026-12-11",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-18T07:02:22.713Z"
+  "fetchedAt": "2026-12-29T08:44:04.027Z"
 }

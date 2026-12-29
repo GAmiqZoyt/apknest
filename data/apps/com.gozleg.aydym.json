@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 19306,
+  "ratings": 19350,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.7.6",
+  "version": "1.7.7",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.gozleg.aydym&hl=en&gl=us",
   "privacyPolicy": "https://aydym.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.7.7",
+      "date": "2026-12-22",
+      "changes": "- Saýlan aýdymyňyzy jaň sesi etme mümkinçiligi goşuldy.\n   - Audio player içine birnäçe playlist goşup bilme mümkinçiligi edildi.\n   - Audio player içindäki aýdymlaryň tertibini üýtgetme mümkinçiligi goşuldy.\n   - Käbir kiçi düzedişler edildi."
+    },
     {
       "version": "1.7.6",
       "date": "2026-11-19",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T07:57:30.583Z"
+  "fetchedAt": "2026-12-29T08:32:27.458Z"
 }
