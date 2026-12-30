@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 14046627,
+  "ratings": 14108017,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "4.124.1",
+  "version": "4.126.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 16, 2015",
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=in.swiggy.android&hl=en&gl=us",
   "privacyPolicy": "https://www.swiggy.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "4.126.1",
+      "date": "2026-12-24",
+      "changes": ""
+    },
     {
       "version": "4.124.1",
       "date": "2026-12-18",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/swiggy-food-instamart-dineout/in.swiggy.android",
+    "checkedAt": "2026-12-30T08:19:37.215Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Swiggy: Food Instamart Dineout APK",
@@ -151,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:35.318Z"
+  "fetchedAt": "2026-12-30T08:19:36.959Z"
 }

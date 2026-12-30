@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 3380,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.0.0",
+  "ratings": 6576,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.0.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 29, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "Mahjong Lite keeps things light from the start. With a small download and quick startup, you can get right to smooth, satisfying tile matching.\n\nThis update includes a few behind-the-scenes improvements to keep the game running reliably.",
+  "updated": "2026-12-29",
+  "recentChanges": "Mahjong Lite keeps things light from the start. With a small download and quick startup, you can get right to smooth, satisfying tile matching.\r\n\r\nThis update includes a few behind-the-scenes improvements to keep the game running reliably.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.nebula.mahjonglite&hl=en&gl=us",
   "privacyPolicy": "https://www.hurelax.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-29",
+      "changes": "Mahjong Lite keeps things light from the start. With a small download and quick startup, you can get right to smooth, satisfying tile matching.\r\n\r\nThis update includes a few behind-the-scenes improvements to keep the game running reliably."
+    },
     {
       "version": "1.0.0",
       "date": "2026-11-28",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-19T06:26:13.978Z"
+  "fetchedAt": "2026-12-30T08:18:50.210Z"
 }

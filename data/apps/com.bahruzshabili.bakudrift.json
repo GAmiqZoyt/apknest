@@ -3,7 +3,7 @@
   "slug": "avtosh-baku-drift",
   "title": "Avtosh: Baku Drift",
   "summary": "Drive Baku, Istanbul, Tbilisi, Tashkent and Moscow. Drift, police, online!",
-  "description": "Avtosh: Baku Drift is an open-city driving game. Drift, race and outrun the police in Baku, then take the highway to Istanbul, Tbilisi, Tashkent and Moscow.\n\nNEW CITIES\n• Istanbul: Galata Tower, the great mosques and the old streets\n• Tbilisi: Narikala, the Bridge of Peace and the old town\n• Tashkent: Amir Temur Square and the wide avenues\n• Moscow: Red Square, the Kremlin and the embankments\n• Highways and GPS connect the cities\nThe new cities are for free driving and are downloaded separately inside the game. After that they work offline too.\n\nWHAT YOU CAN DO IN BAKU\n• Drift: the longer the slide, the more points and coins\n• Race: alone, against bots or online with friends\n• Taxi: take orders and drive passengers\n• Police: break the rules and the chase begins\n• Survive: the last car standing wins\n• Motorcycles: wheelies and deliveries\n• Get out of the car and explore the city on foot\n\nYOUR GARAGE\n• Paint, vinyls, rims, window tint and ride height\n• Upgrades for the engine, turbo, brakes and tyres\n• Your own music and radio in the car\n\nEASY CONTROLS\n• Steering wheel, buttons or phone tilt\n• Automatic or manual gearbox\n• Graphics settings for less powerful phones too\n\nGame languages: English, Turkish, Russian, Azerbaijani, Georgian and Uzbek. You can change the language in the settings.\n\nOptional ads and in-app purchases. The odds of every box item are shown in the game.\n\nThe cars are fictional and not affiliated with any real manufacturer. City maps © OpenStreetMap contributors.",
+  "description": "Avtosh: Baku Drift is an open-city driving game. Drift, race and outrun the police in Baku, then take the highway to Istanbul, Tbilisi, Tashkent and Moscow.\n\nNEW CITIES\n• Istanbul: Galata Tower, the great mosques and the old streets\n• Tbilisi: Narikala, the Bridge of Peace and the old town\n• Tashkent: Amir Temur Square and the wide avenues\n• Moscow: Red Square, the Kremlin and the embankments\n• Highways and GPS connect the cities\nThe new cities are for free driving and are downloaded separately inside the game. After that they work offline too.\n\nWHAT YOU CAN DO IN BAKU\n• Drift: the longer the slide, the more points and coins\n• Race: alone, against bots or online with friends\n• Taxi: take orders and drive passengers\n• Bus: pick up passengers at the stops and finish the route\n• Avtosh Petrol: fill up before the tank runs dry\n• Police: break the rules and the chase begins\n• Survive: the last car standing wins\n• Motorcycles: wheelies and deliveries\n• Get out of the car and explore the city on foot\n\nYOUR GARAGE\n• Paint, vinyls, rims, window tint and ride height\n• Upgrades for the engine, turbo, brakes and tyres\n• Your own music and radio in the car\n\nEASY CONTROLS\n• Steering wheel, buttons or phone tilt\n• Automatic or manual gearbox\n• Graphics settings for less powerful phones too\n\nGame languages: English, Turkish, Russian, Azerbaijani, Georgian and Uzbek. You can change the language in the settings.\n\nContains ads and in-app purchases. The odds of every box item are shown in the game.\n\nThe cars are fictional and not affiliated with any real manufacturer. City maps © OpenStreetMap contributors.",
   "developer": "JoinMe.az",
   "developerWebsite": "https://13ahruz.github.io/baku-drift/",
   "genre": "Racing",
@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.32",
+  "version": "1.0.33",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 22, 2026",
-  "updated": "2026-12-26",
-  "recentChanges": "New in 1.0.32:\n• New cities: Istanbul, Tbilisi, Tashkent and Moscow (free driving, downloaded in the game)\n• Highways between the cities, GPS and a big map\n• Georgian and Uzbek languages, new voices\n• Fixes for the hero&#39;s arms, the cabin view and stickers\n• Police cars turn properly on narrow roads\n• Speed and stability fixes",
+  "updated": "2026-12-28",
+  "recentChanges": "New in 1.0.33:\n• Bus mode: pick up passengers at the stops, finish the route, earn coins\n• Avtosh Petrol: watch the fuel gauge and fill up in time\n• New cars\n• Daily ad gifts: coins and a silver box\n• The driver turns the wheel with one open palm\n• Better rider&#39;s view on motorcycles\n• More natural voices in the cities\n• Smoother gameplay",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bahruzshabili.bakudrift&hl=en&gl=us",
   "privacyPolicy": "https://13ahruz.github.io/baku-drift/privacy.html?app=avtosh",
   "versionHistory": [
+    {
+      "version": "1.0.33",
+      "date": "2026-12-28",
+      "changes": "New in 1.0.33:\n• Bus mode: pick up passengers at the stops, finish the route, earn coins\n• Avtosh Petrol: watch the fuel gauge and fill up in time\n• New cars\n• Daily ad gifts: coins and a silver box\n• The driver turns the wheel with one open palm\n• Better rider&#39;s view on motorcycles\n• More natural voices in the cities\n• Smoother gameplay"
+    },
     {
       "version": "1.0.32",
       "date": "2026-12-26",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:26:06.774Z"
+  "fetchedAt": "2026-12-30T08:08:54.897Z"
 }

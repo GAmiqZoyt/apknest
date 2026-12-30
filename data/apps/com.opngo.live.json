@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 5580,
+  "ratings": 5588,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "9.3.2.20261202150048",
+  "version": "9.4.0.20261223172543",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 8, 2016",
-  "updated": "2026-12-02",
-  "recentChanges": "",
+  "updated": "2026-12-23",
+  "recentChanges": "This new release includes new improvements and fixes bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.opngo.live&hl=en&gl=us",
   "privacyPolicy": "https://www.indigoneo.fr/fr/privacy-policy",
   "versionHistory": [
+    {
+      "version": "9.4.0.20261223172543",
+      "date": "2026-12-23",
+      "changes": "This new release includes new improvements and fixes bugs."
+    },
     {
       "version": "9.3.2.20261202150048",
       "date": "2026-12-02",
@@ -153,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:25:50.765Z"
+  "fetchedAt": "2026-12-30T08:18:48.034Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/PcXnQKkYJik?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.6,
-  "ratings": 626399,
+  "ratings": 633764,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.25.1296",
+  "version": "1.26.2.1347",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.cyphergames.royalsmash&hl=en&gl=us",
   "privacyPolicy": "https://cyphergames.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.26.2.1347",
+      "date": "2026-12-25",
+      "changes": "We just gave a whole stretch of levels some extra love and the game feels noticeably smoother for it.\n\n🎯 Cleaner, fairer levels. A batch of stages got reworked and retuned, so smashing feels crisp and every shot lands the way you&#39;d expect.\n\nSame Royal Smash, now with a fresh coat of polish. Jump in and feel the difference!"
+    },
     {
       "version": "1.25.1296",
       "date": "2026-12-16",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:18:18.889Z"
+  "fetchedAt": "2026-12-30T07:58:32.616Z"
 }

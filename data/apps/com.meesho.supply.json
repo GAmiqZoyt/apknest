@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/hXyoN-pHU0U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 6281929,
+  "ratings": 6283189,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "30.5",
+  "version": "30.6",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Feb 16, 2017",
   "updated": "2026-12-24",
-  "recentChanges": "We&#39;ve updated your shopping experience with smoother scrolling on product pages and improved pinch-to-zoom for clearer image viewing. You&#39;ll also find better visibility for Google Pay offers during checkout and a more reliable experience when using your Meesho balance.",
+  "recentChanges": "We&#39;ve updated your shopping experience with a smoother, more reliable checkout process and improved product recommendations to help you find exactly what you need. You&#39;ll also notice a more stable home page and faster loading times as you browse through our latest collections.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.meesho.supply&hl=en&gl=us",
   "privacyPolicy": "https://meesho.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "30.6",
+      "date": "2026-12-24",
+      "changes": "We&#39;ve updated your shopping experience with a smoother, more reliable checkout process and improved product recommendations to help you find exactly what you need. You&#39;ll also notice a more stable home page and faster loading times as you browse through our latest collections."
+    },
     {
       "version": "30.5",
       "date": "2026-12-18",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-29T08:25:59.025Z"
+  "fetchedAt": "2026-12-30T08:02:29.858Z"
 }

@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 165903,
+  "ratings": 166510,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "10.0.83",
+  "version": "10.0.84",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -40,13 +40,21 @@
   "privacyPolicy": "https://albert.com/privacy/",
   "versionHistory": [
     {
+      "version": "10.0.84",
+      "date": "2026-12-18",
+      "changes": "Bug fixes and performance improvements."
+    },
+    {
       "version": "10.0.83",
       "date": "2026-12-18",
       "changes": "Bug fixes and performance improvements."
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-30T08:19:28.004Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Albert: Budgeting and Banking APK",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:30:10.044Z"
+  "fetchedAt": "2026-12-30T08:19:27.720Z"
 }

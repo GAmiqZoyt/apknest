@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 7121,
+  "ratings": 7154,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "8.6.7",
+  "version": "8.7.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 11, 2018",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "recentChanges": "Small improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=de.walk15.pedometer&hl=en&gl=us",
   "privacyPolicy": "https://www.walk15.app/legal/privacy-notice-walk15-app",
   "versionHistory": [
+    {
+      "version": "8.7.1",
+      "date": "2026-12-23",
+      "changes": "Small improvements and bug fixes"
+    },
     {
       "version": "8.6.7",
       "date": "2026-11-18",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:27:15.897Z"
+  "fetchedAt": "2026-12-30T08:18:59.582Z"
 }

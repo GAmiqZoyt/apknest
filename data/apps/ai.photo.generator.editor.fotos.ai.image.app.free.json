@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZze11_CC_IpqO8R7Shxpc7fgThvIiiB5PI_13naHe2mDffQagZlA5_pL32uyEbpB8ddYgzGfgT0TT0T7R-xrKNY_mgqpaD",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha2Wy1OqOOLpZZk2Iz6HATxRtJ_yEfG0Bz5W2B0-Gov17W-BI8GZPGkjAcYMW2gcLVfU2u82SWMGUo8WupyVR3CyEUKYd8",
   "headerImage": "https://play-lh.googleusercontent.com/3moG_uWkd4oVDbWAMNEVA3eBUuzUtwEENbEz68vaUIKOb6wC2GOP-tkz1Ma1yVjm8vBZpNoacRc8bKRqX8WQAn0",
   "screenshots": [
     "https://play-lh.googleusercontent.com/OKOaP2gNuhOfREM1118i-XCMpkUZ4fzXlRnujSlaiZoPVX7qI1khXrStTeghYdwVviHg05d225aM83WJ4Kuil8o",
@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/vNweskO7VY8hj3_JEEJ59IJ4YVOldUE9P4M6t_RvQWBSTwG58qHlqE0RDcoQcTRTmTUK-oNJaGetcDfwEhFFpw"
   ],
   "video": "",
-  "score": 4.5,
-  "ratings": 75572,
+  "score": 4.4,
+  "ratings": 77797,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2.1.4",
+  "version": "2.2.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 10, 2026",
-  "updated": "2026-12-02",
-  "recentChanges": "- MuseLab has a fresh look, with a new app icon and an updated visual identity.\n- Fixed an issue that delayed credit delivery in some cases.\n- Fixed an issue where generation progress could get stuck at 0%.\n- Other performance improvements and bug fixes.",
+  "updated": "2026-12-24",
+  "recentChanges": "- We’ve lowered the price per point across the board. Buy directly, even without a membership. Members get a discount.\n- See how you earned and spent your points.\n- Daily login and task rewards now last 3 days, up from 1. Save up for bigger tasks.\n- For a very small fee, turn any temporary login or task rewards into points that never expire.\n- We fixed bugs and made the app easier to use.",
   "playUrl": "https://play.google.com/store/apps/details?id=ai.photo.generator.editor.fotos.ai.image.app.free&hl=en&gl=us",
   "privacyPolicy": "https://muselab.tech/MuseLab_Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "2.2.0",
+      "date": "2026-12-24",
+      "changes": "- We’ve lowered the price per point across the board. Buy directly, even without a membership. Members get a discount.\n- See how you earned and spent your points.\n- Daily login and task rewards now last 3 days, up from 1. Save up for bigger tasks.\n- For a very small fee, turn any temporary login or task rewards into points that never expire.\n- We fixed bugs and made the app easier to use."
+    },
     {
       "version": "2.1.4",
       "date": "2026-12-02",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-21T07:31:30.411Z"
+  "fetchedAt": "2026-12-30T08:10:04.805Z"
 }

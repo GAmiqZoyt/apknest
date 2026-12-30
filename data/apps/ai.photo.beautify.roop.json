@@ -23,17 +23,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.2.6",
+  "version": "1.2.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "recentChanges": "Minor improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=ai.photo.beautify.roop&hl=en&gl=us",
   "privacyPolicy": "https://looks-ai-v2-backend.primetrace.app/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.2.7",
+      "date": "2026-12-29",
+      "changes": "Minor improvements"
+    },
     {
       "version": "1.2.6",
       "date": "2026-12-26",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-29",
-  "fetchedAt": "2026-12-29T08:26:09.071Z"
+  "fetchedAt": "2026-12-30T08:02:36.427Z"
 }

@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 133036,
+  "ratings": 133330,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.0.44",
+  "version": "3.0.51",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 3, 2017",
   "updated": "2026-12-16",
-  "recentChanges": "General bug fixes and UX enhancements",
+  "recentChanges": "Introducing eIPO\n\nIn partnership with Bahrain Bourse, we introduce the new service allowing you to subscribe to Initial Public Offerings (eIPOs) directly through BenefitPay.\n\nIntroducing Invoice +\n\nYou can now receive invoice requests from merchants directly through BenefitPay, making it easier and more secure to view and pay your invoices.\n\nGeneral bug fixes and UX enhancements",
   "playUrl": "https://play.google.com/store/apps/details?id=mobi.foo.benefit&hl=en&gl=us",
   "privacyPolicy": "https://www.benefit.bh/privacypolicy/",
   "versionHistory": [
+    {
+      "version": "3.0.51",
+      "date": "2026-12-16",
+      "changes": "Introducing eIPO\n\nIn partnership with Bahrain Bourse, we introduce the new service allowing you to subscribe to Initial Public Offerings (eIPOs) directly through BenefitPay.\n\nIntroducing Invoice +\n\nYou can now receive invoice requests from merchants directly through BenefitPay, making it easier and more secure to view and pay your invoices.\n\nGeneral bug fixes and UX enhancements"
+    },
     {
       "version": "3.0.44",
       "date": "2026-11-10",
@@ -158,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-26T07:26:27.968Z"
+  "fetchedAt": "2026-12-30T08:09:07.918Z"
 }

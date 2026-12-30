@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 129379,
+  "ratings": 130119,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "7.4",
+  "version": "7.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 24, 2026",
-  "updated": "2026-12-24",
-  "recentChanges": "- Fix: Aerox mods no longer reset to stock after a motocross race\n- Motocross runs smoother, respawn puts you on the track centre facing forward, online finishing order fixed\n- Video Mode: GHOST ON/OFF switch\n- Less dust in Bromo for a clearer view\n- Secret bike hints follow your selected language\n- F1ZR rear fender fix",
+  "updated": "2026-12-29",
+  "recentChanges": "• Smoother on older and low-RAM phones\n• New, more realistic look for the Bromo sand and mountains\n• NEW: Hill Climb challenge in Bromo\n• Ticket gate at the Bromo entrance\n• Exit button during motocross races\n• Better photos and videos on every graphics level\n• Bug fixes from your reports. Thank you!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.MariBerkembang.DragBike201mSunmori&hl=en&gl=us",
   "privacyPolicy": "https://privacypolicyperpanjangsimdkijakarta.blogspot.com/2026/08/drag-bike-201m-sunmori-privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "7.5",
+      "date": "2026-12-29",
+      "changes": "• Smoother on older and low-RAM phones\n• New, more realistic look for the Bromo sand and mountains\n• NEW: Hill Climb challenge in Bromo\n• Ticket gate at the Bromo entrance\n• Exit button during motocross races\n• Better photos and videos on every graphics level\n• Bug fixes from your reports. Thank you!"
+    },
     {
       "version": "7.4",
       "date": "2026-12-24",
@@ -175,5 +180,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-29T08:27:26.177Z"
+  "fetchedAt": "2026-12-30T08:04:23.228Z"
 }

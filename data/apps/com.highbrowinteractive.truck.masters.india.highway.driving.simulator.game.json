@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/4OwGLMhdC4o?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 264206,
+  "ratings": 267770,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2026.4.18",
+  "version": "2026.4.19",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 25, 2024",
-  "updated": "2026-12-07",
+  "updated": "2026-12-25",
   "recentChanges": "Smoother, faster and more stable\n- Fixed a crash at start-up on some new Android phones\n- Faster loading and fewer stutters while driving\n- Purchases are delivered more reliably\n- Trip earnings are saved before an ad plays\n- Quick Jobs start even with no internet or no ad\n- Fewer freezes around ads and in menus\n- Better performance on vivo and low-memory phones\n- Sharper shadows on High quality\n- Stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.highbrowinteractive.truck.masters.india.highway.driving.simulator.game&hl=en&gl=us",
   "privacyPolicy": "https://highbrowinteractive.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2026.4.19",
+      "date": "2026-12-25",
+      "changes": "Smoother, faster and more stable\n- Fixed a crash at start-up on some new Android phones\n- Faster loading and fewer stutters while driving\n- Purchases are delivered more reliably\n- Trip earnings are saved before an ad plays\n- Quick Jobs start even with no internet or no ad\n- Fewer freezes around ads and in menus\n- Better performance on vivo and low-memory phones\n- Sharper shadows on High quality\n- Stability improvements"
+    },
     {
       "version": "2026.4.18",
       "date": "2026-12-07",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-23T07:34:03.153Z"
+  "fetchedAt": "2026-12-30T08:13:59.433Z"
 }

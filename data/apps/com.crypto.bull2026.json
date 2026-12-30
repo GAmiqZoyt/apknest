@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 3984,
+  "ratings": 4342,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.crypto.bull2026&hl=en&gl=us",
   "privacyPolicy": "https://riseforward.biz/cryptobull/privacy",
   "versionHistory": [
+    {
+      "version": "0.4.0",
+      "date": "2026-12-27",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "0.3.0",
       "date": "2026-12-20",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-28T08:30:55.982Z"
+  "fetchedAt": "2026-12-30T08:07:22.844Z"
 }

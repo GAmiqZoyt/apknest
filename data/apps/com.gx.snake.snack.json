@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphZy4eqZJgnTRphyUN6gFPPWfraEhvwnbCXJdmKFTPljQFQ-VHGfHHskBS9qPydArdMeqUNA42pWIociJkJKCBL7kDTikIk"
   ],
   "video": "",
-  "score": 4,
-  "ratings": 938,
+  "score": 4.1,
+  "ratings": 1062,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.19",
+  "version": "1.0.20",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 1, 2026",
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "recentChanges": "- New levels.\n- Fix some bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gx.snake.snack&hl=en&gl=us",
   "privacyPolicy": "https://cozytapstudio.com/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.0.20",
+      "date": "2026-12-29",
+      "changes": "- New levels.\n- Fix some bugs."
+    },
     {
       "version": "1.0.19",
       "date": "2026-12-25",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-29T08:33:14.211Z"
+  "fetchedAt": "2026-12-30T08:08:11.752Z"
 }

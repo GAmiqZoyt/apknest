@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/6bt_Ad3WRTA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 3.9,
-  "ratings": 521,
+  "ratings": 889,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.24.0",
+  "version": "1.28.3",
   "androidVersion": "7.0",
-  "contentRating": "Everyone",
+  "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 18, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "• New scenario: 1453, The Fall of Constantinople – 106 states on the Detailed Europe map\n• Buy the Detailed Europe map and get the 1453 scenario free\n• A scenario bought with gold also unlocks its detailed map\n• Attack preview counts allied armies in the target\n• Fixed: 100% and world conquest goals on regional maps\n• Fixed: online turns skipping on their own\n• Fixed: a tiny army could wipe out thousands of troops\n• Fixed: Persian Empire flag",
+  "updated": "2026-12-29",
+  "recentChanges": "• Fixed: after an ad closed, &quot;Next turn&quot; and reward buttons could stay stuck for up to 2 minutes\n• Fixed: if turn processing is interrupted in single-player, the game recovers and continues from the last turn\n• Lighter menu and winter look on mid-range and low-end phones\n• Changed map drawing on some Huawei tablets to prevent crashes\n• PC: key letters on buttons are visible again",
   "playUrl": "https://play.google.com/store/apps/details?id=com.qeqron.hudut&hl=en&gl=us",
   "privacyPolicy": "https://hudutgame.blogspot.com/p/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.28.3",
+      "date": "2026-12-29",
+      "changes": "• Fixed: after an ad closed, &quot;Next turn&quot; and reward buttons could stay stuck for up to 2 minutes\n• Fixed: if turn processing is interrupted in single-player, the game recovers and continues from the last turn\n• Lighter menu and winter look on mid-range and low-end phones\n• Changed map drawing on some Huawei tablets to prevent crashes\n• PC: key letters on buttons are visible again"
+    },
     {
       "version": "1.24.0",
       "date": "2026-12-18",
@@ -161,5 +166,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-21T07:26:36.159Z"
+  "fetchedAt": "2026-12-30T08:08:57.770Z"
 }

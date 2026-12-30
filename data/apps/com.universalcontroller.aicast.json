@@ -19,21 +19,26 @@
     "https://play-lh.googleusercontent.com/UblXobU0g8mjlYjdAxdjK1r_9lHViCZpMrgkuhfBjgQPpMxnAPOZxELwVNedRjRhDOTDBrsqyQ_diG6k99XH"
   ],
   "video": "",
-  "score": 4,
-  "ratings": 853,
+  "score": 3.9,
+  "ratings": 855,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.30.15",
+  "version": "1.30.17",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 27, 2025",
-  "updated": "2026-12-03",
+  "updated": "2026-12-25",
   "recentChanges": "Brings a better experience to remote control TV",
   "playUrl": "https://play.google.com/store/apps/details?id=com.universalcontroller.aicast&hl=en&gl=us",
   "privacyPolicy": "https://flymobdev.github.io/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.30.17",
+      "date": "2026-12-25",
+      "changes": "Brings a better experience to remote control TV"
+    },
     {
       "version": "1.30.15",
       "date": "2026-12-03",
@@ -136,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-24T07:51:26.577Z"
+  "fetchedAt": "2026-12-30T08:16:24.896Z"
 }

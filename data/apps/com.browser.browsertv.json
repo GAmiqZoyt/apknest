@@ -23,10 +23,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 879,
+  "ratings": 963,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.browser.browsertv&hl=en&gl=us",
   "privacyPolicy": "https://corantv.com/ppp.html",
   "versionHistory": [
+    {
+      "version": "1.0.6",
+      "date": "2026-12-15",
+      "changes": ""
+    },
     {
       "version": "1.0.5",
       "date": "2026-12-15",
@@ -143,5 +148,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-24T07:50:05.414Z"
+  "fetchedAt": "2026-12-30T08:15:52.339Z"
 }

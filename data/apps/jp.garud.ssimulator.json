@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/4NTGsaj262A?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 3166015,
+  "ratings": 3167484,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.048.32",
+  "version": "1.048.36",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": false,
   "released": "Oct 10, 2018",
-  "updated": "2026-12-25",
-  "recentChanges": "Bug fixes\n・Some clothes cause an error when trying to change their color.\n・The Boy&#39;s existing eye colors have slightly changed.\n・For some costumes, changing the clothes pattern causes the Jetpack&#39;s material to shift.\n・The character gets stuck in the attack motion.\n・Bears may stop appearing in the Robber Bear mission.\n\n・Girl&#39;s hairstyle #17 can now be changed to Glossy Hair.",
+  "updated": "2026-12-28",
+  "recentChanges": "Bug fixes\n・Costume Preset was not translated into non-Japanese languages.\n・Prop &quot;School bag Blue&quot; was shown as &quot;Bag B&quot;.\n・Girl&#39;s walk animation stutters in the legs and left arm on loop.\n・Red sheckers face sideways or the wrong way.\n・Arms look unnatural when an NPC uses poses like &quot;talk_hisohiso&quot; with &quot;NPC Look at me&quot; or &quot;NPC Look at the Camera&quot;.\n・Setting Motion speed to 0 while kissing makes characters sink into the ground.",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.garud.ssimulator&hl=en&gl=us",
   "privacyPolicy": "https://garud.jp/PrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "1.048.36",
+      "date": "2026-12-28",
+      "changes": "Bug fixes\n・Costume Preset was not translated into non-Japanese languages.\n・Prop &quot;School bag Blue&quot; was shown as &quot;Bag B&quot;.\n・Girl&#39;s walk animation stutters in the legs and left arm on loop.\n・Red sheckers face sideways or the wrong way.\n・Arms look unnatural when an NPC uses poses like &quot;talk_hisohiso&quot; with &quot;NPC Look at me&quot; or &quot;NPC Look at the Camera&quot;.\n・Setting Motion speed to 0 while kissing makes characters sink into the ground."
+    },
     {
       "version": "1.048.32",
       "date": "2026-12-25",
@@ -167,5 +172,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-26T07:37:41.618Z"
+  "fetchedAt": "2026-12-30T08:12:50.553Z"
 }

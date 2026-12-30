@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 3469,
-  "installs": "500,000+",
-  "minInstalls": 500000,
-  "version": "1.6.67",
+  "ratings": 3538,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "1.6.68",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=in.filenext.app&hl=en&gl=us",
   "privacyPolicy": "https://filenext.in/privacy",
   "versionHistory": [
+    {
+      "version": "1.6.68",
+      "date": "2026-12-28",
+      "changes": "• Downloads finish instantly – tap &quot;Save to Gallery&quot; to keep a copy in your Gallery\n• No download speed limit – full speed for everyone\n• New video player: double-tap to skip 10s, swipe for brightness &amp; volume, speed and zoom controls\n• Play videos from your Gallery with &quot;FileNext Player&quot;\n• Fixed app freezing when closing a video\n• Crash fixes and better stability"
+    },
     {
       "version": "1.6.67",
       "date": "2026-12-28",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-29",
-  "fetchedAt": "2026-12-29T08:34:47.847Z"
+  "fetchedAt": "2026-12-30T08:04:44.833Z"
 }

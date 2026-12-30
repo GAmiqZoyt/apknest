@@ -26,7 +26,7 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.3.88",
+  "version": "1.3.89",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -37,6 +37,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.busa.wallet&hl=en&gl=us",
   "privacyPolicy": "https://uninetplus.bancounion.com.bo/UninetPlus/help/unimovilpoliticas#:~:text=No%20utilices%20datos%20obvios%20para,en%20contacto%20con%20el%20banco.",
   "versionHistory": [
+    {
+      "version": "1.3.89",
+      "date": "2026-12-24",
+      "changes": "Yasta ahora es más seguro: Hemos reforzado la protección de nuestra aplicación"
+    },
     {
       "version": "1.3.88",
       "date": "2026-12-12",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-26T07:27:39.955Z"
+  "fetchedAt": "2026-12-30T08:10:58.373Z"
 }

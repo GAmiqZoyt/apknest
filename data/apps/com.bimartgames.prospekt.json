@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.26",
+  "version": "1.1.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 16, 2026",
-  "updated": "2026-12-25",
-  "recentChanges": "• Online races: entry fee from 1,000 up to 10,000\n• Phone apps (map, taxi, car, missions) now in 13 languages\n• ŞAHDAĞ: a hint at the start shows where missions and rewards are\n• New Year icon, fixes and improvements",
+  "updated": "2026-12-26",
+  "recentChanges": "• Better car models and cockpit views\n• New driver: turns the wheel, changes gears and uses the pedals\n• Fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.bimartgames.prospekt&hl=en&gl=us",
   "privacyPolicy": "https://prospekt.bimartstudio.com/gizlilik",
   "versionHistory": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-26",
+      "changes": "• Better car models and cockpit views\n• New driver: turns the wheel, changes gears and uses the pedals\n• Fixes and improvements"
+    },
     {
       "version": "1.0.26",
       "date": "2026-12-25",
@@ -178,5 +183,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:26:07.469Z"
+  "fetchedAt": "2026-12-30T08:08:56.350Z"
 }

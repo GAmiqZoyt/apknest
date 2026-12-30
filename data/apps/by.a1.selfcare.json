@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 33639,
+  "ratings": 33678,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.10.7.12",
+  "version": "3.10.8.12",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 19, 2019",
-  "updated": "2026-11-14",
-  "recentChanges": "Теперь можно войти в аккаунт рассрочки, а бонусные баллы отображаются прямо на Главной. Также исправлены баги, улучшены некоторые функции.\nСпасибо, что выбираете нас.\nКоманда Мой А1.",
+  "updated": "2026-12-18",
+  "recentChanges": "Новогоднее обновление Мой А1: мы обновили иконки, чтобы добавить немного магии в ваш смартфон, а также теперь можно отслеживать задолженность по услуге &quot;А1 кошелек&quot; прямо в приложении.",
   "playUrl": "https://play.google.com/store/apps/details?id=by.a1.selfcare&hl=en&gl=us",
   "privacyPolicy": "https://support.a1.by/politika-v-otnoshenii-obrabotki-personalnykh-dannykh-v-prilozhenii-moy-a1/",
   "versionHistory": [
+    {
+      "version": "3.10.8.12",
+      "date": "2026-12-18",
+      "changes": "Новогоднее обновление Мой А1: мы обновили иконки, чтобы добавить немного магии в ваш смартфон, а также теперь можно отслеживать задолженность по услуге &quot;А1 кошелек&quot; прямо в приложении."
+    },
     {
       "version": "3.10.7.12",
       "date": "2026-11-14",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-17",
-  "fetchedAt": "2026-12-21T07:31:28.927Z"
+  "fetchedAt": "2026-12-30T08:10:00.123Z"
 }

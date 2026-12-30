@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 768759,
+  "ratings": 769986,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "9.0.2",
+  "version": "9.1.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "",
   "updated": "2026-12-15",
-  "recentChanges": "+ Viel Neues kommt mit der Version 9.0.1 +\n\n- Die Startseite und das Profil wurden überarbeitet.\n- Kontofunktionen sind jetzt per Longpress direkt erreichbar.\n- Die Finanzübersicht lässt sich individueller gestalten.\n- Außerdem hält Google Pay Einzug in die App.",
+  "recentChanges": "+ Digitale Identität +\n\nMit diesem Update haben wir für Sie die App Sparkasse bereits jetzt auf die Legitimation mit der staatlichen digitalen Brieftasche „d-you“ (EUDI-Wallet) vorbereitet, deren Start für Anfang 2027 geplant ist.\n\n+ Optimierungen +\n\nUnd dieses Update beinhaltet selbstredend auch kleinere Verbesserungen und optimiert gleichzeitig die eine oder andere Funktion Ihrer Banking-App.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.starfinanz.smob.android.sfinanzstatus&hl=en&gl=us",
   "privacyPolicy": "https://cdn.starfinanz.de/index.php?id=datenschutz_android_sparkasse_de",
   "versionHistory": [
+    {
+      "version": "9.1.0",
+      "date": "2026-12-15",
+      "changes": "+ Digitale Identität +\n\nMit diesem Update haben wir für Sie die App Sparkasse bereits jetzt auf die Legitimation mit der staatlichen digitalen Brieftasche „d-you“ (EUDI-Wallet) vorbereitet, deren Start für Anfang 2027 geplant ist.\n\n+ Optimierungen +\n\nUnd dieses Update beinhaltet selbstredend auch kleinere Verbesserungen und optimiert gleichzeitig die eine oder andere Funktion Ihrer Banking-App."
+    },
     {
       "version": "9.0.2",
       "date": "2026-12-02",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-19T06:20:08.605Z"
+  "fetchedAt": "2026-12-30T08:18:31.294Z"
 }

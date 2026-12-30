@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 4, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "Minor fixes and improvements.",
+  "updated": "2026-12-28",
+  "recentChanges": "- Fixed flow for order authorization and signature\n- Removed options for Visa+ and card opening until they are completed",
   "playUrl": "https://play.google.com/store/apps/details?id=com.dabar.kalix_project.adriaticpr&hl=en&gl=us",
   "privacyPolicy": "https://www.adriaticbank.com/me/politika-privatnosti",
   "versionHistory": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-28",
+      "changes": "- Fixed flow for order authorization and signature\n- Removed options for Visa+ and card opening until they are completed"
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-16",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:28:15.036Z"
+  "fetchedAt": "2026-12-30T08:19:11.879Z"
 }

@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.0.32",
+  "version": "1.0.40",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 31, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "• FIPJP 2027 rules: the jack at least 50 cm from the edge, a missed jack thrown again by the other side.\n• Rated games: whoever leaves loses, whoever stays wins.\n• Ready-made messages and emojis in online games.\n• Your partners level up from 1 to 20.\n• The computer shows where it aims and reads the head before a key throw.\n• Free shooting practice, not ranked.\n• Easy throws: “Point” or “Shoot”.\n• Cups won celebrated, a trophy case, adjustable ambient sounds, fixes.",
+  "updated": "2026-12-24",
+  "recentChanges": "• The ground has its say: each bounce varies a little with the ground and its stones, hardly at all on clay, more on coarse gravel. The stopping zone shows it.\n• A gauge shows the time left to throw.\n• Online, a minute to throw the jack, or it goes to the other side.\n• Games over days: a first jack missed, or a win at 14 or 15 points, no longer blocks the game.\n• National cups count for the National achievement, even those already won.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ludivenstudio.petanquegame&hl=en&gl=us",
   "privacyPolicy": "https://www.ludiven-studio.fr/jeux/petanque/confidentialite/",
   "versionHistory": [
+    {
+      "version": "1.0.40",
+      "date": "2026-12-24",
+      "changes": "• The ground has its say: each bounce varies a little with the ground and its stones, hardly at all on clay, more on coarse gravel. The stopping zone shows it.\n• A gauge shows the time left to throw.\n• Online, a minute to throw the jack, or it goes to the other side.\n• Games over days: a first jack missed, or a win at 14 or 15 points, no longer blocks the game.\n• National cups count for the National achievement, even those already won."
+    },
     {
       "version": "1.0.32",
       "date": "2026-12-16",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:26:30.088Z"
+  "fetchedAt": "2026-12-30T08:18:52.380Z"
 }

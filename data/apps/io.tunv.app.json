@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 59,
+  "ratings": 60,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.4.8",
+  "version": "1.4.9",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 2, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "• Smoother Android TV playback: video goes straight to the screen, with automatic fallback if a channel acts up\n• New TV refresh-rate setting: never switch, only to avoid stutter, or for every channel\n• Cleaner player with quality at a glance, a new Stream Info panel and easier remote navigation\n• Plus many fixes for zapping, sound, recordings and parental controls",
+  "updated": "2026-12-24",
+  "recentChanges": "• Live TV on Chromecast: many more channels now play, and switching channels is more reliable\n• The TV guide appears much sooner after you start the app\n• The catalog updates in the background while you keep browsing, and large M3U playlists stutter less\n• Plus many fixes for playback, live TV, recordings, remote control and parental controls",
   "playUrl": "https://play.google.com/store/apps/details?id=io.tunv.app&hl=en&gl=us",
   "privacyPolicy": "https://tunv.io/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.4.9",
+      "date": "2026-12-24",
+      "changes": "• Live TV on Chromecast: many more channels now play, and switching channels is more reliable\n• The TV guide appears much sooner after you start the app\n• The catalog updates in the background while you keep browsing, and large M3U playlists stutter less\n• Plus many fixes for playback, live TV, recordings, remote control and parental controls"
+    },
     {
       "version": "1.4.8",
       "date": "2026-12-16",
@@ -50,7 +55,20 @@
       "changes": "• Use your phone as a remote control for your TV\n• Search by voice, or type on your phone instead of the TV remote\n• Personal profiles for everyone in your household – each with their own favorites and history, plus kid profiles\n• Faster catalog loading, steadier recordings and mini player, plus many fixes"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.abide.magellantv",
+    "tv.uscreen.roping",
+    "com.streamisrael",
+    "org.xbmc.kodi",
+    "com.phlox.tvwebbrowser",
+    "com.rz.night.player",
+    "ar.tvplayer.tv",
+    "com.sommtv",
+    "video.laminar.tv.chaupal.android",
+    "com.criterionchannel",
+    "com.haystack.android",
+    "com.calkins.ksl"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/tunvio-iptv-player-epg/io.tunv.app",
     "checkedAt": "2026-12-10T15:30:40.346Z"
@@ -150,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-29T08:25:13.513Z"
+  "fetchedAt": "2026-12-30T08:01:17.095Z"
 }

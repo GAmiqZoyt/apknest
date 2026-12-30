@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/mCl_2GlkKjs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 70762,
+  "ratings": 70801,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.41.0",
+  "version": "2.42.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Jan 10, 2020",
   "updated": "2026-12-14",
-  "recentChanges": "► Hammer Account: sign in with email, Google or Apple to keep your saved places, routes and truck settings, and use them on every phone you sign in on.\n► Your data stays with your account when you reinstall Hammer or switch phones.\n► Bug fixes and improvements.",
+  "recentChanges": "► Hammer Account: sign in with email, Google or Apple to keep your saved places, routes and truck settings, and use them on every phone you sign in on.\n► Your data stays with your account when you reinstall Hammer or switch phones.\n► Improvements including bug fixes, app crashes, and more.\n\nYour feedback helps us to continually improve our app. Please share your thoughts in a review.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.truckersreport.hammer&hl=en&gl=us",
   "privacyPolicy": "https://www.hammerapp.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "2.42.1",
+      "date": "2026-12-14",
+      "changes": "► Hammer Account: sign in with email, Google or Apple to keep your saved places, routes and truck settings, and use them on every phone you sign in on.\n► Your data stays with your account when you reinstall Hammer or switch phones.\n► Improvements including bug fixes, app crashes, and more.\n\nYour feedback helps us to continually improve our app. Please share your thoughts in a review."
+    },
     {
       "version": "2.41.0",
       "date": "2026-12-14",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/hammer-truck-gps-maps/com.truckersreport.hammer",
+    "checkedAt": "2026-12-30T08:13:54.943Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Hammer: Truck GPS & Maps APK",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-23",
-  "fetchedAt": "2026-12-23T07:34:00.974Z"
+  "fetchedAt": "2026-12-30T08:13:54.679Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.5,
-  "ratings": 2525,
+  "ratings": 2536,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.0.3",
+  "version": "6.0.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 29, 2019",
-  "updated": "2026-12-11",
+  "updated": "2026-12-24",
   "recentChanges": "The latest version contains bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=mn.egolomt.new.bank&hl=en&gl=us",
   "privacyPolicy": "https://golomtbank.com/smartbank-privacy-policy",
   "versionHistory": [
+    {
+      "version": "6.0.4",
+      "date": "2026-12-24",
+      "changes": "The latest version contains bug fixes and performance improvements"
+    },
     {
       "version": "6.0.3",
       "date": "2026-12-11",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-19T06:27:57.424Z"
+  "fetchedAt": "2026-12-30T08:19:06.869Z"
 }

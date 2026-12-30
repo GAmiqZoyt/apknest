@@ -45,7 +45,18 @@
       "changes": "First release of Calm Home Screen."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "io.middlepoint.tvls",
+    "io.middlepoint.tvhome",
+    "com.openclient.nada",
+    "io.middlepoint.emojistrike",
+    "app.openadmin",
+    "io.middlepoint.tvcp",
+    "io.middlepoint.tvcp.guard",
+    "app.openclient.jivamukti",
+    "io.middlepoint.firetv.tools",
+    "io.middlepoint.tvsleep"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-09T12:56:54.734Z"
@@ -150,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-29T08:24:53.378Z"
+  "fetchedAt": "2026-12-30T08:00:57.514Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 1938,
+  "ratings": 1945,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.26.10.28",
+  "version": "2.26.12.26",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 5, 2025",
-  "updated": "2026-10-28",
-  "recentChanges": "Cloud backup fixed: large setups now save, and restore brings every setting back.\nRadio widget: hold OK for the station list; Left/Right change station only while it plays.\nWatchlist shows only what your apps really saved.\nLocked Options pages now stay locked.\nSmoother start-up and fewer freezes on slower boxes, plus crash fixes.",
+  "updated": "2026-12-26",
+  "recentChanges": "New on a fresh install: known apps go straight to the right category, and you can add more of our TV apps from their tiles.\nSmoother up/down movement in large app grids and fewer freezes on slower boxes.\nThe Up button now reaches every button of the top bar.\nThe Home banner no longer covers your apps when widgets are hidden.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.premium.tv.launcher.ui&hl=en&gl=us",
   "privacyPolicy": "https://smartago.net/us/premium-tv-launcher-privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.26.12.26",
+      "date": "2026-12-26",
+      "changes": "New on a fresh install: known apps go straight to the right category, and you can add more of our TV apps from their tiles.\nSmoother up/down movement in large app grids and fewer freezes on slower boxes.\nThe Up button now reaches every button of the top bar.\nThe Home banner no longer covers your apps when widgets are hidden."
+    },
     {
       "version": "2.26.10.28",
       "date": "2026-10-28",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-29T08:24:37.396Z"
+  "fetchedAt": "2026-12-30T08:00:30.099Z"
 }

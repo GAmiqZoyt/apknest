@@ -45,7 +45,13 @@
       "changes": "What&#39;s new:\n• Can&#39;t find your Fire TV? The app now tells you why and what to do next\n• Fire TV connects more reliably the first time\n• Easier pairing when the TV shows no code\n• Reconnects by itself once your phone is back on Wi-Fi\n• Other fixes and improvements\n\nThanks for using the app!"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.app.auxility.ca.my.universal.tv.remote.control",
+    "com.app.auxility.ca.firestick.remote",
+    "com.auxility.catchmile",
+    "com.app.auxility.ca.onn.remote",
+    "com.app.auxility.ca.tcl.remote"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/remote-for-fire-tv-%C2%B7-firestick/com.app.auxility.ca.firestick.remote",
     "checkedAt": "2026-12-24T07:49:07.988Z"
@@ -150,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-24T07:49:07.100Z"
+  "fetchedAt": "2026-12-30T08:15:20.558Z"
 }

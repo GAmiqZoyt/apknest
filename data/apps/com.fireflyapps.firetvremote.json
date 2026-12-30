@@ -26,8 +26,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "500+",
-  "minInstalls": 500,
+  "installs": "1,000+",
+  "minInstalls": 1000,
   "version": "1.5.7",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
@@ -45,7 +45,12 @@
       "changes": "• New features to make controlling your Fire TV easier\n• Smoother, faster remote that fits every screen size\n• Better connection and reconnection with your Fire TV\n• Bug fixes and performance improvements\nThanks for using FireFly! Enjoying it? A rating on Google Play helps a lot."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.farelyt.universalremote",
+    "com.bbs.bandup",
+    "pk.rates.app",
+    "com.bbs.colorandlearn"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-24T07:48:41.342Z"
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-24",
-  "fetchedAt": "2026-12-24T07:48:40.684Z"
+  "fetchedAt": "2026-12-30T08:14:59.762Z"
 }

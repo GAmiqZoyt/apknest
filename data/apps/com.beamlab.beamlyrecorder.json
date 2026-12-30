@@ -2,7 +2,7 @@
   "appId": "com.beamlab.beamlyrecorder",
   "slug": "beamly-screen-recorder",
   "title": "Beamly Screen Recorder",
-  "summary": "Record your screen in HD, then trim, split, crop and add music in one app.",
+  "summary": "HD screen recorder with internal audio &amp; no watermark. Record easily with Beamly",
   "description": "Beamly Screen Recorder is a simple, powerful screen recorder with a built-in video editor. Record tutorials, gameplay, app demos or video calls, then polish them without leaving the app.\n\n● HD SCREEN RECORDING\n• Record your screen in high quality with one tap\n• Record your voice with the microphone\n• Countdown before recording starts\n• Floating controls: pause, resume and stop from any app\n• Recording status in the notification shade\n\n● FACE CAM & DRAWING\n• Face cam bubble: show yourself while you record\n• Brush tool: draw and highlight on screen in real time\n• Take screenshots from the floating toolbar\n\n● BUILT-IN VIDEO EDITOR\n• Trim the start and end of your clip\n• Split a video into parts and delete the ones you don't need\n• Crop to 16:9, 9:16, 1:1, 4:3 or a free shape, with no stretching\n• Filters plus brightness, contrast and saturation\n• Fade in and fade out to black or white\n• Add background music and balance it with the original sound\n• Change playback speed for previews\n• Export your edited video as MP4\n\n● PHOTO EDITOR\n• Edit screenshots: crop, rotate, filters, adjustments, text and markup\n\n● PRIVATE BY DESIGN\n• Your recordings stay on your device\n• No account and no sign-in\n• Beamly Screen Recorder does not upload or share your videos\n\nPermissions are used only for the features above: the microphone for voice audio, the camera for the face cam, \"display over other apps\" for the floating controls, and notifications for recording status.",
   "developer": "Orbit  Studio",
   "developerWebsite": "https://beamline-labs.github.io/beamly-recorder/",
@@ -15,8 +15,8 @@
   "headerImage": "https://play-lh.googleusercontent.com/Q7UzH04EPxGNzWHO8p5KqKt0vUaYbqFqRon0AWDdNJlc7gMnl-uG_qMhWHbLnGJuwdsSgU0mOO7se_Xw8lienA",
   "screenshots": [
     "https://play-lh.googleusercontent.com/Q7UzH04EPxGNzWHO8p5KqKt0vUaYbqFqRon0AWDdNJlc7gMnl-uG_qMhWHbLnGJuwdsSgU0mOO7se_Xw8lienA",
-    "https://play-lh.googleusercontent.com/0HL9xjnxeYfHbIsgYHpf3-dhYu0cLwzix-B6vVhLZoEl9gTZeAKL08q7-GuC8tkekN7yvTavvg2lS8fYaQ9N9RI",
-    "https://play-lh.googleusercontent.com/b7VRgi8_TVO_sPREgAHmO0U0xGf7tc7gFSnuGIxCU_4en2Or8UpM98Z9zI6lHECN4onJK7IZRKbTCAKZg-RbGA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb9YhG3vPRVf5pbA-pFHEJyPYTSAqWSjAgiyYbyGFHulxWzHyZVs4zP8RWBnGFDdNRSTLI7nDvGXnZjKRT8nm0Myg6vRgIA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZr9YieeKab1Aiq7OiEVOswuqaxH-la5UoTDVghfKvP307tfDvsk0x684IpDmR1YrpIpbLNNZLFD7Njitt9wAx0NJXlbx0",
     "https://play-lh.googleusercontent.com/rmbfHySxct0tQT0RfdXpA0vTyZh2x_1fP0qmxMdpyqxByeRupYe8oJAZMzg3FDVvabTSwjCltk6VaTI2_AN0_A",
     "https://play-lh.googleusercontent.com/RTqueAcI4uRUpSI73HCchbe2Nyr5K1jgu5ue3yvo9ag4pSm0mCyrpYO6cSIJkso138MkkitFHFdwyjHMuMH-9g",
     "https://play-lh.googleusercontent.com/pcsb/AEecphZkv-KGkEVJ_dQN9tR_E7L_Adhj7QN_FId3Gy7ZK9Rr4j8BGp8LkEQ77yuDpjEI7JXWrLDDz36fi5T6hEFyVDuy5_dtOaM",
@@ -34,7 +34,7 @@
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-28",
   "recentChanges": "• Frame photos in customizable device mockups\n• Capture screenshots quickly and easily\n• Record in HD with microphone audio\n• Pause, resume, and stop using floating controls\n• Add a face camera bubble\n• Draw and highlight with the on-screen brush\n• Create collages with eight layouts, including honeycomb\n• Frame photos in customizable device mockups",
   "playUrl": "https://play.google.com/store/apps/details?id=com.beamlab.beamlyrecorder&hl=en&gl=us",
   "privacyPolicy": "https://beamline-labs.github.io/beamly-recorder/privacy.html",
@@ -45,7 +45,10 @@
       "changes": "• Frame photos in customizable device mockups\n• Capture screenshots quickly and easily\n• Record in HD with microphone audio\n• Pause, resume, and stop using floating controls\n• Add a face camera bubble\n• Draw and highlight with the on-screen brush\n• Create collages with eight layouts, including honeycomb\n• Frame photos in customizable device mockups"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.beamlab.beamlyrecorder",
+    "com.smartscanner.scannnerapp"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/beamly-screen-recorder/com.beamlab.beamlyrecorder",
     "checkedAt": "2026-12-20T06:36:11.114Z"
@@ -151,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:10.766Z"
+  "fetchedAt": "2026-12-30T08:18:07.564Z"
 }
