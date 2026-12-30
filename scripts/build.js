@@ -175,6 +175,9 @@ const grid = (apps) => `<div class="grid">${apps.map(card).join('')}</div>`;
 
 // Sub-categories come from each app's Google Play genre (Racing, Puzzle, Tools…)
 const SUB_MIN = config.subcategoryMinApps ?? 3;
+// Thin list pages stay visible to visitors but are kept out of Google, so it spends its crawl on app pages.
+const SUB_INDEX_MIN = config.seo?.subcategoryIndexMinApps ?? 8;
+const DEV_INDEX_MIN = config.seo?.developerIndexMinApps ?? 5;
 function genresOf(cat, apps) {
   const m = new Map();
   for (const a of apps) {
@@ -525,7 +528,7 @@ ${featuredStrip()}
     const desc = `Download original ${g.name} APKs from ${cat.name}: ${sub.slice(0, 3).map((a) => a.title).join(', ')} and more, with install guides and version history.`;
     writeFile(`category/${cat.slug}/${g.slug}/index.html`, layout({
       title: `${g.name} – ${cat.name} APK Downloads | ${S.name}`, description: desc,
-      canonical: `/category/${cat.slug}/${g.slug}/`, jsonld: [crumbsLd(items)],
+      canonical: `/category/${cat.slug}/${g.slug}/`, jsonld: [crumbsLd(items)], noindex: g.count < SUB_INDEX_MIN,
       body: `${crumbs(items)}
 <section class="wrap cat-head"><span class="cat-ico">${cat.icon}</span><div><h1>${esc(g.name)} <span class="muted h-sub">in ${esc(cat.name)}</span></h1><p class="muted">${esc(desc)}</p></div></section>
 ${featuredStrip()}
@@ -697,12 +700,12 @@ function developerPages(apps) {
     writeFile(`developer/${k}/index.html`, layout({
       title: `${name} apps – APK downloads | ${S.name}`,
       description: `All ${list.length} free Android apps by ${name}: ${list.slice(0, 3).map((a) => a.title).join(', ')} and more.`,
-      canonical: `/developer/${k}/`, jsonld: [crumbsLd(items)],
+      canonical: `/developer/${k}/`, jsonld: [crumbsLd(items)], noindex: list.length < DEV_INDEX_MIN,
       body: `${crumbs(items)}
 <section class="wrap cat-head"><img class="cat-ico dev-ico" src="${esc(iconOf(list[0], 128))}" alt=""><div><h1>${esc(name)}</h1><p class="muted">${list.length} free apps on ${esc(S.name)}${site ? ` · <a href="${esc(site)}" target="_blank" rel="nofollow noopener">Developer website</a>` : ''}</p></div></section>
 <section class="wrap">${grid(list)}</section>`,
     }));
-    urls.push(`/developer/${k}/`);
+    if (list.length >= DEV_INDEX_MIN) urls.push(`/developer/${k}/`);
   }
   return urls;
 }
@@ -745,8 +748,10 @@ function staticPages() {
 }
 
 function sitemap(apps, extra = []) {
-  const subs = config.categories.flatMap((c) => genresOf(c, apps).filter((g) => g.count >= SUB_MIN).map((g) => `/category/${c.slug}/${g.slug}/`));
-  const urls = ['/', ...config.categories.map((c) => `/category/${c.slug}/`), ...subs, '/latest/', ...extra, ...apps.map(appUrl), '/about/', '/contact/', '/dmca/', '/privacy/', '/terms-of-service/', '/disclaimer/'];
+  const subs = config.categories.flatMap((c) => genresOf(c, apps).filter((g) => g.count >= SUB_INDEX_MIN).map((g) => `/category/${c.slug}/${g.slug}/`));
+  // most popular apps first, so Google crawls the pages people search for before the long tail
+  const byInstalls = [...apps].sort((x, y) => (y.minInstalls || 0) - (x.minInstalls || 0) || (y.score || 0) - (x.score || 0));
+  const urls = ['/', ...config.categories.map((c) => `/category/${c.slug}/`), ...subs, '/latest/', ...byInstalls.map(appUrl), ...extra, '/about/', '/contact/', '/dmca/', '/privacy/', '/terms-of-service/', '/disclaimer/'];
   const lastmod = Object.fromEntries(apps.map((a) => [appUrl(a), a.updated]));
   writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${abs(u)}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>`);
   writeFile('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('/sitemap.xml')}\n`);
@@ -809,4 +814,4 @@ const trendUrls = trendingPages(apps);
 const devUrls = [...devPageUrls, ...trendUrls];
 staticPages();
 sitemap(apps, devUrls);
-console.log(`Built ${apps.length} app pages, ${devPageUrls.length} developer pages, ${trendUrls.length} trending pages → dist/  (${counts.join(', ')})`);
+console.log(`Built ${apps.length} app pages, ${devPageUrls.length} indexed developer pages, ${trendUrls.length} trending pages → dist/  (${counts.join(', ')})`);

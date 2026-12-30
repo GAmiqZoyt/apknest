@@ -43,6 +43,8 @@ export default {
   // page (good for SEO) once it has at least this many apps; smaller ones still
   // appear as filters.
   subcategoryMinApps: 3,
+  // Pages below these sizes are still built, but marked noindex and left out of the sitemap.
+  seo: { subcategoryIndexMinApps: 8, developerIndexMinApps: 5 },
 
   // Max apps fetched per category source per run (Play allows up to ~200)
   perSource: 30,
