@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.6,
-  "ratings": 1224,
+  "ratings": 1225,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.0.4",
+  "version": "Varies with device",
   "androidVersion": "Varies with device",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 18, 2024",
-  "updated": "2026-11-11",
-  "recentChanges": "- Fixed Emby library and subtitle issues.\n- Improved playback stability.\n- Fixed external subtitle sync.\n- Added network buffering progress.\n- Improved file source and player info.\n- Use the current position to set intro/outro skips.\n- Fixed some Jellyfin download failures.",
+  "updated": "2026-12-23",
+  "recentChanges": "- Added Annual Report and ticket albums.\n- Added local extras and playback order options.\n- Added Plex library layout settings.\n- Added Emby Recently Updated, external subtitle info, and STRM direct playback.\n- Added current-season cast for fnOS.\n- Fixed video playback, subtitles, and unnecessary loading on seeks.\n- Fixed media artwork and server connection issues.\n- Improved cloud loading feedback and fixed 115 authorization and Guangya quality switching.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.oumi.utility.media.hub&hl=en&gl=us",
   "privacyPolicy": "https://okaapps.com/privacy_vidhub",
   "versionHistory": [
+    {
+      "version": "Varies with device",
+      "date": "2026-12-23",
+      "changes": "- Added Annual Report and ticket albums.\n- Added local extras and playback order options.\n- Added Plex library layout settings.\n- Added Emby Recently Updated, external subtitle info, and STRM direct playback.\n- Added current-season cast for fnOS.\n- Fixed video playback, subtitles, and unnecessary loading on seeks.\n- Fixed media artwork and server connection issues.\n- Improved cloud loading feedback and fixed 115 authorization and Guangya quality switching."
+    },
     {
       "version": "3.0.4",
       "date": "2026-11-11",
@@ -159,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-30T07:57:45.289Z"
+  "fetchedAt": "2026-12-31T08:01:56.678Z"
 }

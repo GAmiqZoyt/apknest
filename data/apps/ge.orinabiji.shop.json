@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.1,
-  "ratings": 2876,
+  "ratings": 2907,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.3.1",
+  "version": "4.4.0",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 14, 2022",
-  "updated": "2026-12-01",
-  "recentChanges": "Added estimated delivery time to the checkout page.",
+  "updated": "2026-12-26",
+  "recentChanges": "Loyalty program transition update:\n• Points are now earned under the new method.\n• Existing points can still be redeemed as usual.",
   "playUrl": "https://play.google.com/store/apps/details?id=ge.orinabiji.shop&hl=en&gl=us",
   "privacyPolicy": "https://2nabiji.ge/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "4.4.0",
+      "date": "2026-12-26",
+      "changes": "Loyalty program transition update:\n• Points are now earned under the new method.\n• Existing points can still be redeemed as usual."
+    },
     {
       "version": "4.3.1",
       "date": "2026-12-01",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-27T07:29:26.439Z"
+  "fetchedAt": "2026-12-31T08:16:45.121Z"
 }

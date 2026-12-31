@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/DkfC2jdjLYE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.2,
-  "ratings": 498614,
+  "ratings": 498698,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "0.4.9",
-  "androidVersion": "6.0",
+  "version": "0.5.0",
+  "androidVersion": "7.1",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2018",
-  "updated": "2026-09-21",
-  "recentChanges": "Added lap timing support when previewing draft custom maps.\nMade various improvements to the lap timing system.\nFixed several bugs.",
+  "updated": "2026-12-30",
+  "recentChanges": "Bugfixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.fengiiley.frlegends&hl=en&gl=us",
   "privacyPolicy": "http://frlegendsgame.com/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "0.5.0",
+      "date": "2026-12-30",
+      "changes": "Bugfixes."
+    },
     {
       "version": "0.4.9",
       "date": "2026-09-21",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-29T08:42:57.026Z"
+  "fetchedAt": "2026-12-31T08:27:25.464Z"
 }

@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/iXwYvXnwkFE?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.5,
-  "ratings": 5239,
+  "ratings": 5256,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.7.0.2336",
@@ -56,11 +56,11 @@
     "com.adobe.scan.android",
     "com.adobe.premiere",
     "com.adobe.psmobile",
-    "com.adobe.spark.post",
     "com.adobe.aqua",
-    "com.adobe.connect.android.mobile",
+    "com.adobe.spark.post",
     "com.adobe.firefly",
-    "com.adobe.photoshop.retail"
+    "com.adobe.photoshop.retail",
+    "com.adobe.connect.android.mobile"
   ],
   "mirrorLinks": {
     "apkpure": null,
@@ -161,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-30T07:58:03.409Z"
+  "fetchedAt": "2026-12-31T08:02:27.543Z"
 }

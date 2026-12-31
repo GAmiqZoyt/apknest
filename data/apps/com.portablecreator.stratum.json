@@ -1,0 +1,151 @@
+{
+  "appId": "com.portablecreator.stratum",
+  "slug": "stratum-pro-file-manager",
+  "title": "Stratum: Pro File Manager",
+  "summary": "Private file manager for NAS, SMB, SFTP &amp; FTP shares, with an encrypted vault",
+  "description": "Stratum is a private file manager for your phone's storage, SD cards, USB drives, NAS drives and network shares over SMB, SFTP and FTP, with an encrypted Vault. No ads, no trackers, no account.\n\n=== FOR POWER USERS ===\n\n• SSH TERMINAL, TUNNELS & KEY MANAGER (PREMIUM)\nAn interactive SSH client for your SFTP servers, in a tab: run top, htop, vi and nano, run saved command macros, and forward your SSH agent for git. SSH tunnels: local and remote port forwarding and a SOCKS proxy. Generate, import and install Ed25519, ECDSA and RSA keys. A fingerprint or screen lock can guard terminals and tunnels.\n\n• ZIP AND TAR ON NETWORK SHARES\nBrowse a .zip or .tar on an SMB, SFTP or FTP share like a folder and extract only the files you need, with no download first. Archives from other apps open the same way.\n\n• BACKGROUND TRANSFERS\nA queue you can reorder, with live progress, pause, resume, cancel and a safe undo. Free space is checked first, the original stays until its copy is complete, and an interrupted transfer resumes. Moves on the same drive rename files into place and need no free space. A file's properties show its MD5 and SHA-256 checksums.\nWith Custom file operations (Premium), a multithreaded engine moves several files or parts at once to use more of your connection. Server-side copy: copies within one SMB share run on the server, and FTP-to-FTP copies go directly server to server (FXP) where allowed. Verify copies by reading them back (CRC32, SHA-256 or XXH3): the check rides out a dropped connection.\n\n• CONFLICT HANDLING\nA queued copy or move finds files already at the destination and asks about each while it waits: replace, replace if different, keep both, or skip. With Custom file operations (Premium), conflicting files are set aside while the rest keeps copying, and a paste short on space copies what fits, your chosen files first.\n\n• ENCRYPTED VAULT\nAES-256-GCM, with the key held in the Android Keystore. The Vault unlocks with biometrics or PIN and decrypts files only as they're read; no decrypted copy is ever saved. Create password-protected ZIPs (Premium).\n\n=== FILE MANAGEMENT ===\n\n• DUAL-PANE & MULTI-TAB WORKSPACE\nA dual-pane file manager with multiple tabs in each pane. Drag files between panes, or cut and copy to a clipboard that survives tab switching.\n\n• NETWORK STORAGE (SMB, SFTP, FTP)\nConnect to NAS drives, Windows shares (SMB), SFTP and FTP servers, links included. SMB 2 to 3.1.1, signed by default using your phone's hardware crypto. SFTP logs in with a password or SSH key, and keys can come from an SD card or USB drive. Stream videos straight from your shares. Network files open in other apps without handing over your saved password. Share an SMB link or QR code with no password inside.\n\n• STORAGE ANALYZER\nSee what fills each drive, by type or folder, and find duplicate files, large files and files untouched for a long time.\n\n• CODE & TEXT EDITOR\nEdit code, scripts and config files with syntax highlighting and JSON formatting, even large ones.\n\n• BATCH RENAME\nSearch-and-replace, regular expressions and counter tokens, or edit names as text, with a live preview before anything changes, even across thousands of files.\n\n• THEMES\nMaterial You, your own accent, Light, Dark, or the metallic Titanium theme.\n\n=== PRICING ===\n\n• ONE-TIME UNLOCKS, NO SUBSCRIPTION\nFile management, editing, the Vault, the storage analyzer, and network storage (SMB, SFTP with SSH key login, FTP) are free. Optional one-time unlocks: SSH Terminal & Key Management (terminal, tunnels, key manager), ZIP Password Protection, Custom file operations, or the Everything Bundle for all three.\n\n---\n\nPERMISSIONS & PRIVACY\nAll Files Access (MANAGE_EXTERNAL_STORAGE) is used only for file browsing, transfer and management. Local network access is asked for only when a connection needs it. No analytics. Stratum collects nothing; files and credentials go only to servers you configure. Google Play handles purchases.",
+  "developer": "PortableCreator",
+  "developerWebsite": "",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/dEIH8w9fDI41oSGkSFOYBoNy4IYvo38T9ZikvtGYDUsWVs2Tyu365nARngfHP-rZfYo889BFzZv5y9cAIcWxaQ",
+  "headerImage": "https://play-lh.googleusercontent.com/q8G14AtCsjrHZx8is_1chD9OO2f3SlQQdd9qz5WyCxdofnqoW_veVrB5HQQtJcCFgx6pQ9m18C2Kh27OSfztYw4",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYEnysjCWu27hlmoPb6TdpIYm17_rt02hgROE_6wpgfH6EJMEn0-Js9meazN-QRhu8Rh5k9Gyw6yaUMbTldpLicOgp0Sw",
+    "https://play-lh.googleusercontent.com/iZi0H7uOB83k5SLmYB8-ZplLRf-XdYnFr7MkYz-fh7SqEPoe2cKlf55O_PdW_UAgNGENjZyaw4k4_BHpwc1pXQ",
+    "https://play-lh.googleusercontent.com/iNBDzklza_dgRuCL_PO0FFrUvsvjcW-5j6BUB2GT9J18BsxR7hwIObrrcY4JwHsKKm3cJ08jNQFeslC6vMqPkQ",
+    "https://play-lh.googleusercontent.com/wgXEHjkK1n4LDsKkwd9MYlv1QMbWxxMlGXoYLRlB_MoK_UIA7p67TmQ8VmBEMRPm7o44LXEV2HaZn1wC5Qoi7FE",
+    "https://play-lh.googleusercontent.com/evMwBDqfv5tHRlClVMyqT3WHTFQE4kYT8k4YH7kyOr17Y7WVS7h0hcFsu7dkLmQb6DK90hRTO1IPyVxFrgdE",
+    "https://play-lh.googleusercontent.com/eWM-JjjOvmB4VxlHMThjY7lB6LeseUpVX4uVYICrVb-DDfv2kEMbnJn077rf3e-yjXVlDYOFl26-WyVpW6IV-g",
+    "https://play-lh.googleusercontent.com/jpK5ENNAYIPXzzowlGimEV6_jXqjfbPi65xwuiILY8qwk38L9lMPIzU1Jzud_Z-Oxew1NCPUrpy03ggVaTF7",
+    "https://play-lh.googleusercontent.com/IoLqvSW_cOnjXbcsr4a0ODtaDnKI4MW3Y8yfN4FvWz-6bN_99g-ofq-VujcfDGvroh0n8yKEJCnI6mrIGU-wYfE"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "100+",
+  "minInstalls": 100,
+  "version": "1.3.4",
+  "androidVersion": "11",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jul 31, 2026",
+  "updated": "2026-12-23",
+  "recentChanges": "New Features\n• Open sftp:// and ftp:// links\n• Server saves ask before replacing others&#39; changes\n\nImprovements\n• Full server path for SFTP and FTP folders\n• Messages name the server and full path\n• One wording for permission prompts\n• Clearer &quot;doesn&#39;t exist&quot; messages\n\nFixes\n• ZIP archives can be made on servers\n• Harmful ZIP files are refused as damaged\n• Create Archive never adds to an existing one\n• Back from a server archive returns to its folder\n• Purchases, backups, SSH and editor fixes",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.portablecreator.stratum&hl=en&gl=us",
+  "privacyPolicy": "https://portablecreator.github.io/stratum/privacy.html",
+  "versionHistory": [
+    {
+      "version": "1.3.4",
+      "date": "2026-12-23",
+      "changes": "New Features\n• Open sftp:// and ftp:// links\n• Server saves ask before replacing others&#39; changes\n\nImprovements\n• Full server path for SFTP and FTP folders\n• Messages name the server and full path\n• One wording for permission prompts\n• Clearer &quot;doesn&#39;t exist&quot; messages\n\nFixes\n• ZIP archives can be made on servers\n• Harmful ZIP files are refused as damaged\n• Create Archive never adds to an existing one\n• Back from a server archive returns to its folder\n• Purchases, backups, SSH and editor fixes"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/stratum-pro-file-manager/com.portablecreator.stratum",
+    "checkedAt": "2026-12-31T08:26:54.871Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Stratum: Pro File Manager APK for Android",
+    "metaDescription": "Download Stratum: Pro File Manager APK to handle phone storage, network shares, and secure vaults. Free, private, and easy to use.",
+    "intro": [
+      "Stratum: Pro File Manager is a private tool designed to help you organize files stored on your Android device, memory cards, USB drives, and network locations like NAS shares. It is built for anyone who wants a clear, organized way to manage digital files without relying on internet trackers or user accounts.",
+      "The application stands out by offering direct access to network protocols such as SMB, SFTP, and FTP, paired with a secure encrypted vault. It keeps your personal data private, contains no ads, and provides a multi-tab workspace to make moving files between different locations simple."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Network Storage Support",
+        "text": "Connect easily to NAS drives, Windows shares, and FTP or SFTP servers to browse and stream files directly from your network."
+      },
+      {
+        "title": "Encrypted Vault",
+        "text": "Keep sensitive documents safe using AES-256-GCM encryption, which unlocks securely with your fingerprint or a PIN."
+      },
+      {
+        "title": "DualPane and MultiTab Workspace",
+        "text": "Work across two separate panes with multiple tabs open, making it easy to drag, drop, cut, and copy items between folders."
+      },
+      {
+        "title": "Storage Analyzer",
+        "text": "Scan your connected drives to see what is taking up space, locate large files, and find duplicates or unused items."
+      },
+      {
+        "title": "BuiltIn Text and Code Editor",
+        "text": "Open and edit scripts, code, and configuration files directly inside the app with syntax highlighting and JSON formatting support."
+      },
+      {
+        "title": "Batch Rename",
+        "text": "Rename thousands of files at once using search-and-replace tools, counters, or regular expressions with a live preview."
+      }
+    ],
+    "benefits": [
+      "Manages local storage, SD cards, and network shares in one place.",
+      "Protects private files with hardware-backed encryption.",
+      "Allows browsing of archives on network servers without downloading them first.",
+      "Operates completely without ads, trackers, or required user accounts.",
+      "Offers flexible viewing themes including Light, Dark, and Material You."
+    ],
+    "useCases": [
+      {
+        "title": "Managing NAS and Server Files",
+        "text": "Browse, edit, and stream media directly from your home network storage or remote FTP servers without cluttering your phone memory."
+      },
+      {
+        "title": "Securing Private Documents",
+        "text": "Store confidential personal files inside the biometric-locked vault to keep them hidden from other device users."
+      },
+      {
+        "title": "Cleaning Up Device Storage",
+        "text": "Use the storage analyzer to quickly identify large media files and old documents that are filling up your phone or SD card."
+      }
+    ],
+    "pros": [
+      "Completely ad-free experience",
+      "No user accounts or data tracking",
+      "Direct network share and server browsing",
+      "Secure encrypted vault for private files",
+      "Helpful dual-pane layout"
+    ],
+    "cons": [
+      "Requires Android 11 or newer",
+      "Advanced tools require optional one-time purchases",
+      "May be complex for casual users who only need basic file viewing"
+    ],
+    "whatsNew": "The latest version brings support for opening sftp and ftp links, improved server path handling, and various fixes for archives and transfers.",
+    "faqs": [
+      {
+        "q": "Is Stratum: Pro File Manager free?",
+        "a": "Yes, core file management, local storage browsing, network storage, the storage analyzer, and the encrypted vault are free to use. Optional one-time unlocks are available for advanced power user features."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, the app contains no ads, trackers, or hidden analytics, and your credentials remain strictly on the servers you configure."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "Stratum requires Android 11 or newer to run properly on your device."
+      },
+      {
+        "q": "Does it require an internet connection to work?",
+        "a": "No internet connection is needed for managing local phone storage or SD cards, but network features require a local network or server connection."
+      },
+      {
+        "q": "Can I open archives without downloading them?",
+        "a": "Yes, you can browse ZIP and TAR archives located on network shares like SMB, SFTP, or FTP and extract only the files you need."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.3.4",
+    "writtenAt": "2026-12-31T08:50:31.692Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-31",
+  "fetchedAt": "2026-12-31T08:26:54.581Z"
+}

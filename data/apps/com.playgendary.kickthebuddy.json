@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/cLqIm1na13c?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 3573223,
+  "ratings": 3573221,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "2.23.2",
+  "version": "2.24.0",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "May 22, 2018",
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "recentChanges": "Minor bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.playgendary.kickthebuddy&hl=en&gl=us",
   "privacyPolicy": "https://newplg.dev/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.24.0",
+      "date": "2026-12-30",
+      "changes": "Minor bug fixes"
+    },
     {
       "version": "2.23.2",
       "date": "2026-11-24",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-30T07:59:54.993Z"
+  "fetchedAt": "2026-12-31T08:05:09.504Z"
 }

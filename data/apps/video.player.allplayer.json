@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "500+",
-  "minInstalls": 500,
-  "version": "1.1.6",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "1.1.7",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 4, 2026",
-  "updated": "2026-12-25",
-  "recentChanges": "What&#39;s new:\n• Optional clock and playback time on the video\n• Remember one aspect ratio for all your videos\n• Lock and screenshot moved to the bottom bar, no more mis-taps\n• Faster seeking, and the picture follows your finger as you swipe\n• Smoother software decoding engine, now with color enhancement\n• Redesigned cutter: preview while trimming, now for audio too\n• Delete and rename now work on Android 10 and earlier\n• Crash fixes for older Android versions and casting",
+  "updated": "2026-12-29",
+  "recentChanges": "What&#39;s new:\n• Create subtitles from speech, or translate them with Google Translate\n• Skip intros and outros: set once per folder\n• 360° and VR180 videos: drag or turn your phone to look around\n• Send files from a computer browser over Wi-Fi, download from your NAS\n• Crop, rotate and merge videos\n• Music: crossfade, even volume, edit song info\n• The vault locks as soon as you leave the app\n• Fixed crashes when rotating tablets or playing from the notification",
   "playUrl": "https://play.google.com/store/apps/details?id=video.player.allplayer&hl=en&gl=us",
   "privacyPolicy": "https://parsestudio9.com/privacy-allplayer.html",
   "versionHistory": [
+    {
+      "version": "1.1.7",
+      "date": "2026-12-29",
+      "changes": "What&#39;s new:\n• Create subtitles from speech, or translate them with Google Translate\n• Skip intros and outros: set once per folder\n• 360° and VR180 videos: drag or turn your phone to look around\n• Send files from a computer browser over Wi-Fi, download from your NAS\n• Crop, rotate and merge videos\n• Music: crossfade, even volume, edit song info\n• The vault locks as soon as you leave the app\n• Fixed crashes when rotating tablets or playing from the notification"
+    },
     {
       "version": "1.1.6",
       "date": "2026-12-25",
@@ -166,5 +171,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-18",
-  "fetchedAt": "2026-12-30T07:57:51.783Z"
+  "fetchedAt": "2026-12-31T08:02:08.541Z"
 }

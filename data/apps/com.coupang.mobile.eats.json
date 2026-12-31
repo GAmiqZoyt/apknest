@@ -14,31 +14,36 @@
   "icon": "https://play-lh.googleusercontent.com/CBkhhaayZnh_KbjEcNjUwicICY8BPhzkpM_FTEinbFTPuE8L4ptnYBNCKjbTw6f34KSgvKyhI99BclOkhy0R",
   "headerImage": "https://play-lh.googleusercontent.com/UAJcYU_D1b7ODcCJkANGzeB_6am_DV6WDt3tYOfpDBuGqy9_I4qLHYgKM-G2qQVY5SKhaAPC9CdESPeMin-64w",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYj5tBIwb6fMbD7D8vycI6ueTqyjl1TUhBMldvoIks4hQ5WhOi98Zvj1IK6fD_BBD6M0YdBtF4FrY7nxVE3k8gH-Y6c-zP2",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbY08Onyq7H-UqpHJ9bCrY0JqDgOzq3H8Z-tni8v0sidH7e1nz-3HA8GGboB4cz62t4iq-lGYek1mzfAKL8euoOQCuzHCU",
     "https://play-lh.googleusercontent.com/pcsb/AEecphZ6b41UlsKiS22iU3OPaQDlL7fdVbMLlpvwpZuYH8Hhc49nwIsWEDlVZqzCIMQjJkJm8ZiV8JAnFm00pCwDqF2kgXwbtQ",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbMyhLUMJX_r27I07npIJlkbXC8XlZSNXpSP7NT52ML0IKZYLU-QsSmyYKhR6-d1P6AJLf8ukZyTR16t3XQdqZ0onJvmTg",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbb7jIjOa4MPMilhTN058B9-5G8Arv2eocvwmnD0FdwB0i8Ei8jX3cy939hQfY60wh7MfdQbKfZLOGUyMyaiIxXwSC_6RU",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbjs0h8NokR7jI9FztoeahLwE64OCgQ6zqp60PFStn1mobS8LvdZkMj1akhqGjIan8N9RgzDV2loZkyQatjYZ_VCboRwkEI",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbaxiBmHToTLaDFcY4uyv-X9yBXxhrJTHuiQtZ1cx6q4kCxUBqMWgryUfYmX1_EcYfMjLunTjCYstRL_U8qRz4yY0OkcA",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphYj5tBIwb6fMbD7D8vycI6ueTqyjl1TUhBMldvoIks4hQ5WhOi98Zvj1IK6fD_BBD6M0YdBtF4FrY7nxVE3k8gH-Y6c-zP2"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbY08Onyq7H-UqpHJ9bCrY0JqDgOzq3H8Z-tni8v0sidH7e1nz-3HA8GGboB4cz62t4iq-lGYek1mzfAKL8euoOQCuzHCU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ6b41UlsKiS22iU3OPaQDlL7fdVbMLlpvwpZuYH8Hhc49nwIsWEDlVZqzCIMQjJkJm8ZiV8JAnFm00pCwDqF2kgXwbtQ"
   ],
   "video": "",
-  "score": 4.9,
-  "ratings": 489147,
+  "score": 5,
+  "ratings": 503152,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "1.28.0",
+  "version": "1.29.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 12, 2019",
-  "updated": "2026-12-24",
+  "updated": "2026-12-30",
   "recentChanges": "- Some minor bugs have been fixed.\n- Includes app stability work.\n\n* For stable app update, please update after completely closing the running app as much as possible.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.coupang.mobile.eats&hl=en&gl=us",
   "privacyPolicy": "https://privacy.coupang.com/ko/center/coupang/",
   "versionHistory": [
+    {
+      "version": "1.29.0",
+      "date": "2026-12-30",
+      "changes": "- Some minor bugs have been fixed.\n- Includes app stability work.\n\n* For stable app update, please update after completely closing the running app as much as possible."
+    },
     {
       "version": "1.28.0",
       "date": "2026-12-24",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-25T08:05:23.979Z"
+  "fetchedAt": "2026-12-31T08:26:15.406Z"
 }

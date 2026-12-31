@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.0.3829",
+  "version": "3.0.3852",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 8, 2024",
-  "updated": "2026-09-21",
-  "recentChanges": "The new Kinon update is now available!\n \nThis version introduces the new “Setanta Sport &amp; TV” package, bringing you even more sports content.\n \nTop football leagues and major sporting events, La Liga, Premier League, Champions League, Serie A and Formula 1, live Setanta Sports broadcasts, as well as Setanta Sports 1, Setanta Sports 2, TVnet Sport, Sport TV 1, Sport TV 2 and other sports channels are now available on Kinon.",
+  "updated": "2026-12-25",
+  "recentChanges": "Bug fixes and app stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=ru.ag.kinon&hl=en&gl=us",
   "privacyPolicy": "http://static.kinon.platform24.tv/landing/txt/kinon_privacy.txt",
   "versionHistory": [
+    {
+      "version": "3.0.3852",
+      "date": "2026-12-25",
+      "changes": "Bug fixes and app stability improvements."
+    },
     {
       "version": "3.0.3829",
       "date": "2026-09-21",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:33:20.804Z"
+  "fetchedAt": "2026-12-31T08:34:39.316Z"
 }

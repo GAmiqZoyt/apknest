@@ -24,10 +24,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 296941,
+  "ratings": 298867,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "6.14.1.5",
+  "version": "6.14.2.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -38,6 +38,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.nhn.android.nmap&hl=en&gl=us",
   "privacyPolicy": "https://policy.naver.com/policy-mobile/privacy.html",
   "versionHistory": [
+    {
+      "version": "6.14.2.3",
+      "date": "2026-12-24",
+      "changes": "● Bookmark\nImproved managing extra info, such as notes and URLs, for each saved list\n \n● Walking Directions\nAdded a My Location icon (defaults to a Santa icon during the Christmas season)\n\n● Navigation\nAdded comparison info for each route in directions\nImproved Tesla cluster mode in Labs\n\n● Other\nAdded fingerprint authentication for NAVER Pay payments"
+    },
     {
       "version": "6.14.1.5",
       "date": "2026-12-24",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T08:03:45.559Z"
+  "fetchedAt": "2026-12-31T08:25:17.415Z"
 }

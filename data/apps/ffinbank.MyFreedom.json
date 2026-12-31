@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/12lans5hPKEqCqI2789II5GJfsEIv7Z5vESoeU3Md7Gm0gb4ikpgFL85GsOfq5Fx46XBkPeiKTCrBl1Uj5r6nQ",
+  "icon": "https://play-lh.googleusercontent.com/QpqVjCvAoMJfaIa-J4mE19OvsYCVk1qjXgf8PR3wfkkmD2fuVLEp5jl8KwCPz5MiHTwMICXRa3if1d8CllB0_A",
   "headerImage": "https://play-lh.googleusercontent.com/FWftZvuLTKovF8B0D3XzSbun1kqOKl9ISOzRrHasZUhDXgz0eKRu-udomNcMKn-1W4VQFnZMjaPx16kb5QaxS-I",
   "screenshots": [
     "https://play-lh.googleusercontent.com/XibgExfhgBYoC-rwXzGzmF9nciPSddZJ73nbpmFQyvWE2vtHEQO7FhEwGqDsZ_gVSEtusGJb4GE5hqfBhUp4uQ",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 130270,
+  "ratings": 131485,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.17.1",
+  "version": "1.18.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 12, 2024",
-  "updated": "2026-12-10",
-  "recentChanges": "Добавили:\n\nMastercard World Legend \nПервую в Центральной Азии премиальная карта World Legend с привилегиями в путешествиях,\nгастрономии и доступом к мероприятиям",
+  "updated": "2026-12-27",
+  "recentChanges": "Добавили:\n- Travel Card — новую карту для путешествий с кешбэком и накоплением баллов Nomad Club.\n- Карта самозанятого — оформление карты онлайн для ведения профессиональной деятельности.\n- Парковки — возможность автоматической оплаты парковки.\n- Премиальные сервисы Mastercard и Visa — доступ к дополнительным привилегиям и преимуществам.\n\nДоработали:\n- Международные переводы — расширили возможности и улучшили процесс отправки переводов.",
   "playUrl": "https://play.google.com/store/apps/details?id=ffinbank.MyFreedom&hl=en&gl=us",
   "privacyPolicy": "https://my.bankffin.kz/static/documents/USER_AGREEMENT_ANDROID.html",
   "versionHistory": [
+    {
+      "version": "1.18.0",
+      "date": "2026-12-27",
+      "changes": "Добавили:\n- Travel Card — новую карту для путешествий с кешбэком и накоплением баллов Nomad Club.\n- Карта самозанятого — оформление карты онлайн для ведения профессиональной деятельности.\n- Парковки — возможность автоматической оплаты парковки.\n- Премиальные сервисы Mastercard и Visa — доступ к дополнительным привилегиям и преимуществам.\n\nДоработали:\n- Международные переводы — расширили возможности и улучшили процесс отправки переводов."
+    },
     {
       "version": "1.17.1",
       "date": "2026-12-10",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-27T07:35:27.753Z"
+  "fetchedAt": "2026-12-31T08:22:09.370Z"
 }

@@ -19,8 +19,8 @@
     "https://play-lh.googleusercontent.com/3_ikHxaJDL8cgS8AwfiG0aEVqXrt3B_jn8OZv6-o2Ul5JYDN9OH0eyyjiGxrg749iZlaJcYXB7ydV8R5AKEa"
   ],
   "video": "",
-  "score": null,
-  "ratings": 0,
+  "score": 5,
+  "ratings": 1885,
   "installs": "50,000+",
   "minInstalls": 50000,
   "version": "1.0.1",
@@ -29,7 +29,7 @@
   "adSupported": false,
   "offersIAP": true,
   "released": "Feb 15, 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "recentChanges": "New languages support",
   "playUrl": "https://play.google.com/store/apps/details?id=com.vireo.app&hl=en&gl=us",
   "privacyPolicy": "https://lactouser-svg.github.io/nutrition-privacy/vireo-privacy.html",
@@ -41,7 +41,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/vireo-processed-food-scanner/com.vireo.app",
+    "checkedAt": "2026-12-31T08:34:56.265Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Vireo - Processed Food Scanner APK Download",
@@ -137,5 +140,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:33:40.350Z"
+  "fetchedAt": "2026-12-31T08:34:55.918Z"
 }

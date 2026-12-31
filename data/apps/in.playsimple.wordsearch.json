@@ -21,10 +21,10 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 1325933,
+  "ratings": 1326938,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "1.298.0",
+  "version": "1.300.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -35,6 +35,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=in.playsimple.wordsearch&hl=en&gl=us",
   "privacyPolicy": "https://playsimple.in/privacy",
   "versionHistory": [
+    {
+      "version": "1.300.0",
+      "date": "2026-12-22",
+      "changes": "Bug fixes and performance boosts! Enjoy smoother gameplay and faster load times—dive right in!"
+    },
     {
       "version": "1.298.0",
       "date": "2026-12-07",
@@ -152,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-30T08:03:44.277Z"
+  "fetchedAt": "2026-12-31T08:08:50.048Z"
 }

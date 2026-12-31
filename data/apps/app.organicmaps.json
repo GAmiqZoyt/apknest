@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/qEAMAlKHshefeHbTc2qZgFQfDIYeH9G0JoC9kWbiM2FaQNlDRGmYcDYkIL1cYXCQaUmuWs8TlZv10s9In7AMF1w"
   ],
   "video": "",
-  "score": 4.1,
-  "ratings": 25560,
+  "score": 4.2,
+  "ratings": 25724,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "2026.12.02-5-Google",
+  "version": "2026.12.26-2-Google",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 14, 2021",
-  "updated": "2026-12-23",
-  "recentChanges": "• Pick a starting point on the map or elevation chart and follow a saved track in either direction\n• Improved address search in the US and Canada. Search is faster everywhere\n• OpenStreetMap data as of December 2\n• Avoid stairs when walking or cycling. Cyclists can also avoid unpaved roads\n• Walking routes mark difficult trails so you can choose to avoid them\n• Improved track recording and GPS recovery\n• Android Auto fixes\n• Faster, smoother map animations\nMore at omaps.org/news",
+  "updated": "2026-12-26",
+  "recentChanges": "• Follow hiking and cycling routes from the map\n• Follow tracks on Android Auto while driving\n• Avoid unpaved roads on walking, cycling, or driving routes\n• Edit and sort imported areas alongside bookmarks and tracks\n• OSM data as of December 22\n• Find bomb shelters on the map\n• Fixed slow animations to the current position\n• Fixed routing failures and long detours near dead ends and disconnected roads\n• Bug fixes and improvements\nMore details at omaps.org/news",
   "playUrl": "https://play.google.com/store/apps/details?id=app.organicmaps&hl=en&gl=us",
   "privacyPolicy": "https://organicmaps.app/privacy",
   "versionHistory": [
+    {
+      "version": "2026.12.26-2-Google",
+      "date": "2026-12-26",
+      "changes": "• Follow hiking and cycling routes from the map\n• Follow tracks on Android Auto while driving\n• Avoid unpaved roads on walking, cycling, or driving routes\n• Edit and sort imported areas alongside bookmarks and tracks\n• OSM data as of December 22\n• Find bomb shelters on the map\n• Fixed slow animations to the current position\n• Fixed routing failures and long detours near dead ends and disconnected roads\n• Bug fixes and improvements\nMore details at omaps.org/news"
+    },
     {
       "version": "2026.12.02-5-Google",
       "date": "2026-12-23",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T08:03:53.332Z"
+  "fetchedAt": "2026-12-31T08:25:18.934Z"
 }

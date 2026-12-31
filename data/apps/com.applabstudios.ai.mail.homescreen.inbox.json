@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/ayjKRVTLBcc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4,
-  "ratings": 35484,
+  "ratings": 35650,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.03.25",
+  "version": "1.03.26",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 22, 2023",
-  "updated": "2026-12-21",
-  "recentChanges": "",
+  "updated": "2026-12-29",
+  "recentChanges": "Bug Fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.applabstudios.ai.mail.homescreen.inbox&hl=en&gl=us",
   "privacyPolicy": "https://www.applabstudios.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.03.26",
+      "date": "2026-12-29",
+      "changes": "Bug Fixes"
+    },
     {
       "version": "1.03.25",
       "date": "2026-12-21",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T08:03:25.937Z"
+  "fetchedAt": "2026-12-31T08:24:48.045Z"
 }

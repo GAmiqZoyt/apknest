@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 983249,
+  "ratings": 982973,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "9.0.33",
+  "version": "9.0.34",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.mapfactor.navigator&hl=en&gl=us",
   "privacyPolicy": "https://www.mapfactor.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "9.0.34",
+      "date": "2026-12-19",
+      "changes": "VERSION 9.0\n- Better-looking and faster map rendering\n- Fixed distance measurement on Samsung devices\n- Using location from other sources to start navigation if GPS is not providing any data\n- Enhanced Geo intents\n- Distance and time information displayed directly in the map bubble when selecting alternative routes\n- Other bug fixes"
+    },
     {
       "version": "9.0.33",
       "date": "2026-12-19",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T08:04:02.578Z"
+  "fetchedAt": "2026-12-31T08:25:22.691Z"
 }

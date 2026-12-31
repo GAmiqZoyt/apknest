@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 26, 2026",
-  "updated": "2026-11-26",
-  "recentChanges": "• New: Cast videos and music to Chromecast and Google TV\n• Optional: hear your equalizer on the TV when casting songs\n• Bug fixes and performance improvements",
+  "updated": "2026-12-21",
+  "recentChanges": "• Fixed crashes when deleting, renaming or sharing files\n• Video player is more stable when opening and closing videos\n• Smoother app when rotating the screen or changing theme or font size\n• Faster response and other bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.saanvi.playall.videoaudioplayer&hl=en&gl=us",
   "privacyPolicy": "https://saanvidigits.in/apps/play-all/privacy/",
   "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-21",
+      "changes": "• Fixed crashes when deleting, renaming or sharing files\n• Video player is more stable when opening and closing videos\n• Smoother app when rotating the screen or changing theme or font size\n• Faster response and other bug fixes"
+    },
     {
       "version": "1.0.3",
       "date": "2026-11-26",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-20T06:20:34.657Z"
+  "fetchedAt": "2026-12-31T08:35:46.461Z"
 }

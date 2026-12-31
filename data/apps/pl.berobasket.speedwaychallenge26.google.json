@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/AVaZbGJW7K8?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 2868,
+  "ratings": 2907,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.15.0.G0",
-  "androidVersion": "5.0",
+  "version": "0.16.0.G1",
+  "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 21, 2026",
-  "updated": "2026-08-25",
-  "recentChanges": "Fixed crash with corrupted db\nChanged start reaction time to server values\nFixed injured rider substitution in first race and possibility to change injured rider with u24\nFixed marshall position\nFixed skipping screens when &quot;Quick start&quot; enabled\nMinor graphic changes on screens\nFixed refreshing texts after changing languages",
+  "updated": "2026-12-18",
+  "recentChanges": "Fixed garage screen crash\nFixed entering online game crash\nFixed opening log file crash\nFixed frozen career bug\nChanged navigation button texts for menu screens\nFixed bug with overlapping tables on screens",
   "playUrl": "https://play.google.com/store/apps/details?id=pl.berobasket.speedwaychallenge26.google&hl=en&gl=us",
   "privacyPolicy": "https://speedwaychallenge.pl/en/privacy_policy.php",
   "versionHistory": [
+    {
+      "version": "0.16.0.G1",
+      "date": "2026-12-18",
+      "changes": "Fixed garage screen crash\nFixed entering online game crash\nFixed opening log file crash\nFixed frozen career bug\nChanged navigation button texts for menu screens\nFixed bug with overlapping tables on screens"
+    },
     {
       "version": "0.15.0.G0",
       "date": "2026-08-25",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/speedway-challenge-2026/pl.berobasket.speedwaychallenge26.google",
+    "checkedAt": "2026-12-31T08:35:33.481Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Speedway Challenge 2026 APK - Android Racing Game",
@@ -141,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:34:12.525Z"
+  "fetchedAt": "2026-12-31T08:35:33.135Z"
 }

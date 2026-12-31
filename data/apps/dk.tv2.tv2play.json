@@ -3,7 +3,7 @@
   "slug": "tv-2-play",
   "title": "TV 2 Play",
   "summary": "TV 2 Play brings together series, movies and entertainment in one place.",
-  "description": "Stream sports, series, movies, live TV, entertainment and news with TV 2 Play. \n\nWatch Danish favorites, live sports like Superliga and Tour de France as well as exclusive series - when it suits you. \n\nThe app is designed to give you flexibility and easy access to all the content you love to watch on your TV and mobile. \n\nYou can watch:\n\n- Danish series like 'Badehotellet' and 'Klovn'\n\n- Big entertainment programs like 'X Factor'\n\n- World-class live sports - FIFA World Cup, Tour de France, 3F Superliga and much more\n- News - 24/7\n- Documentaries, comedy and reality\n- Films from both Denmark and abroad\n- A children's universe for the little ones\n- All TV 2's live channels and event channels\n- Programs and series that can only be streamed on TV 2 Play\n- Content from Oiii, SF Kids, C More, BritBox, SkyShowtime, Apple TV and Disney+\n\n*Requires specific package or purchase\n\nTo access TV 2 Play, you must have a subscription. Some programs may be omitted for rights reasons. The content is available in Denmark and the rest of the EU. \n\nPlease note that some programs may be unsuitable for children - we therefore recommend that minors watch with an adult.\n\nRead technical recommendations, terms of use, etc. at https://kundeservice.tv2.dk.",
+  "description": "Stream sports, series, movies, live TV, entertainment and news with TV 2 Play. \n\nWatch Danish favorites, live sports like Superliga and Tour de France as well as exclusive series - when it suits you. \n\nThe app is designed to give you flexibility and easy access to all the content you love to watch on your TV and mobile. \n\nYou can watch:\n\n- Danish series like 'Badehotellet' and 'Klovn'\n\n- Big entertainment programs like 'X Factor'\n\n- World-class live sports - FIFA World Cup, Tour de France, 3F Superliga and much more\n- News - 24/7\n- Documentaries, comedy and reality\n- Films from both Denmark and abroad\n- A children's universe for the little ones\n- All TV 2's live channels and event channels\n- Programs and series that can only be streamed on TV 2 Play\n- Content from Oiii, C More, BritBox, SkyShowtime, Apple TV and Disney+\n*Requires specific package or purchase\n\nTo access TV 2 Play, you must have a subscription. Some programs may be excluded for rights reasons. The content is available in Denmark and the rest of the EU. \n\nPlease note that some programs may be unsuitable for children - we therefore recommend that minors watch with an adult.\n\nRead technical recommendations, user conditions, etc. at https://kundeservice.tv2.dk.",
   "developer": "TV 2 Danmark A/S",
   "developerWebsite": "http://play.tv2.dk/",
   "genre": "Entertainment",
@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.1,
-  "ratings": 44217,
+  "ratings": 44361,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "2026.12-1",
@@ -51,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/tv-2-play/dk.tv2.tv2play",
+    "checkedAt": "2026-12-31T08:35:13.981Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download TV 2 Play APK for Android",
@@ -151,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:33:52.179Z"
+  "fetchedAt": "2026-12-31T08:35:13.706Z"
 }

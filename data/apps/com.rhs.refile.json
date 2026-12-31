@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/qZRodFJSJbI?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 5,
-  "ratings": 41,
+  "ratings": 47,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.14",
+  "version": "1.15",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 25, 2026",
-  "updated": "2026-12-23",
-  "recentChanges": "• New: open files inside the vault\n• New: 16 skins to download\n• New: offline mode (Pro) and a privacy overview\n• New: read PDFs as text that fits the screen\n• Improved: simpler menus and video player settings\n• Fixed: vault file names no longer show briefly when you return\n• Fixed: crashes with Markdown, e-books and long PDFs",
+  "updated": "2026-12-25",
+  "recentChanges": "• Fixed: Refile closed when you copied or moved a file",
   "playUrl": "https://play.google.com/store/apps/details?id=com.rhs.refile&hl=en&gl=us",
   "privacyPolicy": "https://softplex.io/refile/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.15",
+      "date": "2026-12-25",
+      "changes": "• Fixed: Refile closed when you copied or moved a file"
+    },
     {
       "version": "1.14",
       "date": "2026-12-23",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-25T08:05:41.121Z"
+  "fetchedAt": "2026-12-31T08:26:38.890Z"
 }

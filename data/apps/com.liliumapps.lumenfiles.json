@@ -1,0 +1,147 @@
+{
+  "appId": "com.liliumapps.lumenfiles",
+  "slug": "lumen-file-manager",
+  "title": "Lumen - File manager",
+  "summary": "A private, fast file manager. Browse, clean up, and send files to your devices.",
+  "description": "Lumen Files is a file manager that respects your privacy. No account, no ads, no tracking: your files stay on your phone unless you choose to share them.\n\nYour storage at a glance\nSee free space, recent files, your common folders, and every file type on one screen. Pin the folders you use most, and add widgets and shortcuts to your home screen.\n\nBrowse every folder, fast\n• Internal storage, SD cards, USB drives, and folders from other apps\n• List, compact, details, and grid layouts, remembered per folder\n• Tabs and a second pane, so two folders stay open while you move files\n• Thumbnails for photos, videos, PDFs, and apps\n• Browse ZIP archives like folders\n\nFind anything in seconds\nA private index on your phone searches by name, path, or extension across all your storage, with filters for type, size, and date.\n\nFree up space, safely\n• Find the largest files, folders, and old downloads\n• Exact duplicates, verified by checksum\n• Similar and blurry photos, old screenshots, and chat media\n• Empty folders and leftover files\nLumen only suggests: you review everything, and nothing is removed until you say so.\n\nSafe file operations\n• Copy, move, rename, share, compress to ZIP, and extract archives, including password-protected ones\n• Never overwrites by surprise: choose replace, skip, or keep both\n• Pause, resume, or cancel long operations\n• A trash that works with Android's own, with undo\n\nSend files between your devices\nPair your phones and tablets that have Lumen, then send files, folders, links, and text over Wi-Fi, like a chat. Transfers resume when a device comes back, and you choose what each paired device may see.\n\nShare with any computer over Wi-Fi\nOpen your phone's files in a browser on your computer: download, upload, and organize them, or connect them as a network drive. Sharing is off until you turn it on, stays on your local network, and asks you to approve each browser. To give someone files without Lumen, show a one-time QR link.\n\nPreview without leaving the app\nView photos, play videos and music, and read PDFs, office documents, spreadsheets, ebooks, emails, text, and code right inside Lumen.\n\nPrivate by design\nLumen Files has no analytics and no advertising, and it doesn't collect your data. Files you send go directly between your devices, never through a server. All files access is used only to manage your files, and Android still keeps other apps' private data protected.\n\nQuestions or ideas? Email liliumappshq@gmail.com.\n\nCrafted by Team Lilium ❤️",
+  "developer": "Lilium Apps",
+  "developerWebsite": "https://liliumapps.com",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/fEQBMLLoTLqw94WOUap1BvHtgvLjwDxU4azM9ssYRqeJ6POB6egDLNd1OfEVGFMlaavJQS2Dd06_LvGMKVf84w",
+  "headerImage": "https://play-lh.googleusercontent.com/GKufLQGK-4oYYD770cR_NCB_paBfO5Utp7qo1ovan639qc7KTI5CqDhYo_0qjeolZlb_6yZjnJeLfWf_O-QmpuE",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/-B5c3OOUGKn0UDIId8JrEbBFcNdimzXfMXqOWng8E7t0X4S-wd_zwcXSrWo_X_4siBRzaAIEeYIIAVEqEStokg",
+    "https://play-lh.googleusercontent.com/h2TTmRk4rokPSmwoewHnSBmEQfF0FapeJtrPIXtWTHaUe62T0Cnj1nG6VN5Ritx9HMd9RQQFBIIUbAPQDM7D",
+    "https://play-lh.googleusercontent.com/R2niBJgV_d8ICC8I7AVE5qI0Z4z-D2ImkpEtBOiDvWMADmdOAxaVFFlv7tIlJDIn3WQZcOye0km7wbTQXdsX4A",
+    "https://play-lh.googleusercontent.com/hHur5Dvsch3pqqVKgSXliifJa5ZVZEKlVD6aSc9SZxrLI6zO-4cS_dnIkUNt9_32fK8jtrIV7z5ln4ZLD7yCYMg",
+    "https://play-lh.googleusercontent.com/Qnbl55lIQtQl7jc8MFOZuA_-iCJ1sTJUx4UUug76qyUlb1RSBUBGqKc5UY1i5se5zI8ompOEXnD3Cye9osxaVg",
+    "https://play-lh.googleusercontent.com/YktO-lqho3XMdADzjvYLHML2sFsLTkjwYf6J_s-sp10QsZ50dDIM_FwZL5mV-P2VjAuWb1RYL0ngb4GTLyfwuQ",
+    "https://play-lh.googleusercontent.com/ScpPSws2-doryMYSpoMtOUEURaUE51_aaFnF8F8Me-6qrSqSOjr1VaRfFdwEQwn5WnWt0I5oZcylSc7Yrf8niw"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "0.9.9.22",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Oct 11, 2026",
+  "updated": "2026-12-24",
+  "recentChanges": "A better built-in video player, and more for your paired devices.\n• Auto-rotate to landscape while playing, even with system rotation off; turns off again once done and held upright\n• Compact landscape controls with instant Delete, collapsible filmstrip, pinch to fill, 2× hold, mute, lock, loop/next, subtitles, and Save frame\n• Paired devices can search files, view/restore Trash, and see battery",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.liliumapps.lumenfiles&hl=en&gl=us",
+  "privacyPolicy": "https://lumen.liliumapps.com/privacy/",
+  "versionHistory": [
+    {
+      "version": "0.9.9.22",
+      "date": "2026-12-24",
+      "changes": "A better built-in video player, and more for your paired devices.\n• Auto-rotate to landscape while playing, even with system rotation off; turns off again once done and held upright\n• Compact landscape controls with instant Delete, collapsible filmstrip, pinch to fill, 2× hold, mute, lock, loop/next, subtitles, and Save frame\n• Paired devices can search files, view/restore Trash, and see battery"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/lumen-file-manager/com.liliumapps.lumenfiles",
+    "checkedAt": "2026-12-31T08:27:02.675Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Lumen - File manager APK for Android",
+    "metaDescription": "Download Lumen - File manager APK to easily organize, clean, and share your files privately without ads or data tracking.",
+    "intro": [
+      "Lumen - File manager is a handy tool developed by Lilium Apps designed to help you easily manage, organize, and explore the storage on your Android device. It is a great choice for anyone looking for a straightforward way to keep their phone or tablet neat and orderly.",
+      "What makes this app stand out is its strong focus on privacy, as it operates completely without ads or tracking. You can smoothly browse through your internal storage, memory cards, and USB drives while keeping full control over your personal data."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Storage Overview",
+        "text": "View your available storage, common folders, recent files, and various file types all on one convenient screen."
+      },
+      {
+        "title": "Fast Local Search",
+        "text": "Quickly find any file on your device using a private local index that searches by name, path, extension, size, or date."
+      },
+      {
+        "title": "Space Cleanup Tools",
+        "text": "Easily spot duplicate files, old downloads, blurry photos, and large folders to safely reclaim valuable space on your device."
+      },
+      {
+        "title": "Device to Device Sharing",
+        "text": "Connect your paired phones and tablets over Wi-Fi to send folders, text, and files smoothly between them."
+      },
+      {
+        "title": "Built in File Previews",
+        "text": "Open and view photos, videos, music, PDFs, documents, and code files directly inside the app without needing extra software."
+      },
+      {
+        "title": "Browser and Computer Connection",
+        "text": "Access your phone files from a computer web browser over your local Wi-Fi network to upload, download, and organize items."
+      }
+    ],
+    "benefits": [
+      "Keeps your personal documents and media completely private with zero data tracking.",
+      "Saves time with quick folder navigation and dual pane viewing options.",
+      "Clears up device clutter safely by letting you review suggested files before deletion.",
+      "Transfers files between nearby devices effortlessly over Wi-Fi."
+    ],
+    "useCases": [
+      {
+        "title": "Cleaning Up Phone Storage",
+        "text": "Quickly scan for duplicate photos, large videos, and leftover files to free up space when your phone storage runs low."
+      },
+      {
+        "title": "Transferring Files to a Tablet",
+        "text": "Pair your phone and tablet to easily send documents, pictures, and notes between the two screens over Wi-Fi."
+      },
+      {
+        "title": "Managing Files via Computer",
+        "text": "Open a secure connection in your computer browser to organize and download your mobile files using a bigger screen and keyboard."
+      }
+    ],
+    "pros": [
+      "Completely free to use with no advertisements or hidden in-app purchases",
+      "Strong privacy design with no user data collection or online account required",
+      "Handy built-in video player with auto-rotate and convenient playback controls",
+      "Includes a trash folder with undo support to prevent accidental deletions"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer, so older devices are not supported",
+      "Does not include cloud storage integrations natively within the app"
+    ],
+    "whatsNew": "The latest version brings an improved video player with auto-rotate and compact controls, alongside enhanced search and battery monitoring for paired devices.",
+    "faqs": [
+      {
+        "q": "Is Lumen - File manager free to download?",
+        "a": "Yes, the app is entirely free to download and use without any cost or in-app purchases."
+      },
+      {
+        "q": "Does this app contain advertisements?",
+        "a": "No, Lumen contains no ads whatsoever."
+      },
+      {
+        "q": "Is the app safe to use?",
+        "a": "Yes, it is designed with privacy in mind, featuring no tracking, no analytics, and keeping your files on your device unless you choose to share them."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or a newer version to install and run this app."
+      },
+      {
+        "q": "Do I need an internet connection to transfer files between devices?",
+        "a": "No, device-to-device transfers and computer sharing happen over your local Wi-Fi network."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.9.9.22",
+    "writtenAt": "2026-12-31T08:49:43.911Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-31",
+  "fetchedAt": "2026-12-31T08:27:02.311Z"
+}

@@ -2,8 +2,8 @@
   "appId": "ai.aluwi.islandslam",
   "slug": "caribbean-dominoes-island-slam",
   "title": "Caribbean Dominoes Island Slam",
-  "summary": "Jamaican and Bajan dominoes: Cut-throat, Partners and French, online or offline.",
-  "description": "Island Slam is Caribbean dominoes for players from Jamaica, Barbados, Trinidad, Guyana, St Lucia and all over the islands. Pull up a chair and slam it down.\n\nFOUR GAMES\n• Cut-throat dominoes: four players, every man for himself\n• Partners dominoes: 2v2 across the table, and the only win that counts is six love\n• Cut-throat 3's: three players and a dead hand nobody plays\n• French dominoes: the spinner game, lowest score wins\n\nPLAY DOMINOES ONLINE OR OFFLINE\n• Ranked Park: sit at a table and play dominoes online against real players from the Caribbean and beyond\n• Partners: play 2v2 online, or bring a friend and fill the other seats with the computer\n• Private rooms: send a pass code and play dominoes with friends\n• Watch live tables in the park\n• Offline dominoes against the computer on Easy, Medium and Hard, no internet needed\n• Android and iPhone players sit at the same tables\n\nCOMPETE EVERY WEEK\n• Solo Cup, Online Cup and the weekly ranked boards\n• Country board: represent Jamaica, Trinidad, Barbados, Guyana and more\n• Hall of Fame, achievements and match stats\n\nMADE FOR THE CULTURE\nPick your flag, play to a Caribbean soundtrack and celebrate every clean slam. Whether you learned bones at your grandmother's table or you're brand new to the domino game, Island Slam has a seat for you.\n\nRules and guides for every game: aluwi.ai/how-to-play\n\nFree to play. Contains ads.",
+  "summary": "Caribbean dominoes: partners, cut-throat, Dominican and Puerto Rico rules.",
+  "description": "Island Slam is Caribbean dominoes for players from Jamaica, Barbados, Trinidad, Guyana, St Lucia, the Dominican Republic, Puerto Rico, Venezuela and all over the islands. Pull up a chair and slam it down.\n\nFOUR GAMES\n• Cut-throat dominoes: four players, every man for himself\n• Partners dominoes: 2v2 across the table, and the only win that counts is six love\n• Cut-throat 3's: three players and a dead hand nobody plays\n• French dominoes: the spinner game, lowest score wins\n\nNEW: DOMINICAN, VENEZUELAN, PUERTO RICO AND ALL 5'S\n• DR Clásico: Dominican partners dominoes to 200, with bonuses for capicúa, pase corrido and pase de salida\n• DR Sin Bonos: to 200, no bonuses\n• Venezuelan: partners to 100, no bonuses, the lead rotates\n• Puerto Rico: partners to 500, with 100 for capicú and chuchazo\n• All 5's: score the fives, partners or 1 v 1\n• Every mode has its own board, ranked by points\n\nIN SPANISH, WITH EVERYONE\n• Play the whole game in Spanish or English (Settings > Language)\n• Text chat translates itself on your phone\n• Optional voice chat with Voice Pass\n• Pin your favourite stickers and send moving emotes\n\nPLAY DOMINOES ONLINE OR OFFLINE\n• Ranked Park: sit at a table and play dominoes online against real players from the Caribbean and beyond\n• Partners: play 2v2 online, or bring a friend and fill the other seats with the computer\n• Private rooms: send a pass code and play dominoes with friends\n• Watch live tables in the park\n• Offline dominoes against the computer on Easy, Medium and Hard, no internet needed\n• Android and iPhone players sit at the same tables\n\nCOMPETE EVERY WEEK\n• Solo Cup, Online Cup and the weekly ranked boards\n• Country board: represent Jamaica, Trinidad, Barbados, Guyana and more\n• Hall of Fame, achievements and match stats\n\nMADE FOR THE CULTURE\nPick your flag, play to a Caribbean soundtrack and celebrate every clean slam. Whether you learned bones at your grandmother's table or you're brand new to the domino game, Island Slam has a seat for you.\n\nRules and guides for every game: aluwi.ai/how-to-play\n\nFree to play. Contains ads.",
   "developer": "Aluwi Studio",
   "developerWebsite": "https://play.aluwi.ai",
   "genre": "Board",
@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/R01YGKI6h2c?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 636,
+  "ratings": 687,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "3.0.5",
+  "version": "3.1.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 13, 2026",
-  "updated": "2026-12-11",
-  "recentChanges": "Smoother play on iPhone between matches.\nFixes and improvements.",
+  "updated": "2026-12-25",
+  "recentChanges": "New: All 5&#39;s Solo – four players, every one for themselves. Score the fives, first to 150.\nFixed: dominoes from the last round no longer stay in your hand.\nA very big hand now fits on your phone screen.\nBones is now called All 5&#39;s.\nOther small fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=ai.aluwi.islandslam&hl=en&gl=us",
   "privacyPolicy": "https://play.aluwi.ai/privacy.html",
   "versionHistory": [
+    {
+      "version": "3.1.1",
+      "date": "2026-12-25",
+      "changes": "New: All 5&#39;s Solo – four players, every one for themselves. Score the fives, first to 150.\nFixed: dominoes from the last round no longer stay in your hand.\nA very big hand now fits on your phone screen.\nBones is now called All 5&#39;s.\nOther small fixes."
+    },
     {
       "version": "3.0.5",
       "date": "2026-12-11",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:33:27.066Z"
+  "fetchedAt": "2026-12-31T08:34:47.077Z"
 }

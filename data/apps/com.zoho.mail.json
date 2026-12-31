@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/VW5yNdzpBT0?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 80209,
+  "ratings": 80432,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.7.12",
+  "version": "3.7.13",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 25, 2014",
   "updated": "2026-12-23",
-  "recentChanges": "We’ve fine-tuned the Zoho Mail app for a smoother and more reliable experience. Enjoy the latest improvements and bug fixes!\n\nWe’d love to hear from you. Got feedback or suggestions? Send them our way by navigating to Menu ☰ &gt; Help &amp; Feedback &gt; Send Feedback.",
+  "recentChanges": "Event organizers can now add and edit co-hosts for events with Zoho Meeting, and co-hosts can edit those events from the Zoho Mail app.\n\nWe’d love to hear from you. Got feedback or suggestions? Send them our way by navigating to Menu ☰ &gt; Help &amp; Feedback &gt; Send Feedback.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.zoho.mail&hl=en&gl=us",
   "privacyPolicy": "https://www.zoho.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "3.7.13",
+      "date": "2026-12-23",
+      "changes": "Event organizers can now add and edit co-hosts for events with Zoho Meeting, and co-hosts can edit those events from the Zoho Mail app.\n\nWe’d love to hear from you. Got feedback or suggestions? Send them our way by navigating to Menu ☰ &gt; Help &amp; Feedback &gt; Send Feedback."
+    },
     {
       "version": "3.7.12",
       "date": "2026-12-23",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-25T08:03:24.211Z"
+  "fetchedAt": "2026-12-31T08:24:45.749Z"
 }

@@ -20,8 +20,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "50,000+",
-  "minInstalls": 50000,
+  "installs": "100,000+",
+  "minInstalls": 100000,
   "version": "19.5.14",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -45,7 +45,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/mybtc/com.btc.MOBILEAPPS",
+    "checkedAt": "2026-12-31T08:34:54.649Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "myBTC APK Download for Android",
@@ -142,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:33:38.944Z"
+  "fetchedAt": "2026-12-31T08:34:54.281Z"
 }

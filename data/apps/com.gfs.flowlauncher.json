@@ -1,0 +1,153 @@
+{
+  "appId": "com.gfs.flowlauncher",
+  "slug": "flow-launcher-for-tv",
+  "title": "Flow Launcher for TV",
+  "summary": "A clean, fast, glass-styled home screen launcher for Android TV and Google TV.",
+  "description": "Flow Launcher gives your Android TV or Google TV a calm, modern, living-room-first home screen — fast to navigate with your remote, deeply customizable, and completely free of ads or clutter.\n\nClean Home & Dock\n\nKeep your favorite apps pinned on a floating dock with optional multiple dock pages.\nOrganize apps into custom folders, hide apps you don't use, or arrange your grid automatically.\nEnjoy smooth, responsive D-pad navigation with focus animations and subtle navigation sounds.\n\nModern Glass & Themes\n\nChoose between Light, Dark, or Automatic day/night themes.\nPick from Glass, Translucent, Opaque, Reduced Transparency, or Reduced Motion visual styles — tuned for both flagship 4K streamers and older TV boxes.\n\nFlow Wall — Wallpaper Studio\n\nBrowse daily and curated wallpapers from Bing, NASA, Wikimedia Commons, The Cleveland Museum of Art, Openverse, Wallhaven, and optional Unsplash.\nUpload your own photos or videos directly from your phone over local Wi-Fi using a QR code — no storage permissions required.\nEnable automatic Wallpaper Rotation or switch scenes right from Control Center.\n\nTop Shelf, Up Next & Search\n\nSee Continue Watching and recommendations from your installed TV apps right above the dock (with optional TV listings access).\nEnrich artwork and details with your own optional TMDB API key.\nJump straight to apps and shows with built-in Search, Recents, Control Center, and the Flow Clock screensaver.\n\nBuilt for Privacy\n\nNo accounts, no ads, no analytics, and no tracking.\nLocal Backup and Restore keeps your layout, folders, and settings safe.",
+  "developer": "Glideform Studio",
+  "developerWebsite": "https://glideformstudio.com/",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYIlmcRc_6W6qX7SO7n4V6YGPdpkKuxkYnadcnx4J79aMERHcfpXwsZ2l0xnqJ8rmJSiI6L8cMp1TcJa1ps-VhKMx5v_Q",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYaKnlmoDg28lWEJOS0z4RMmGxgZr7H4xkD1dcZDsH7SCU3ywMRIOrKyg9kFOtjmZwLYxwBM577H-LQnV6zZkoon_VNXBc1",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYjvfbuSJVMmshXWju8ZjG3417pShNPoAGrca9ruxDOrJRlHnpX96184FMVKVTFJg8DwYMODA7le3xuKx81wJZGMrJFeg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZoL_bHYPQL2W6nLJie4vFUT-rlwISPJsRYImm0yYMnQYplUVETKfSzb52r8PrAUPyix1Kr0OtByjNnnwhpZRvRWbq_ZeS8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYrk8skk_-3WjkTexT8xfAtS4NJAqC30bvk1pBieTgZ8jWyCY9CIXwXOzq2TVHOhFIBi4xFtBkIxnos9H4X3nYj_MUqFjl5",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYMKTwLGUIwprxafi63wjyKey1w-fJ89QoQrDPSwKvAH9qw0JYFtwy3IZPfnWHxZ3TBmtG1Gcsfv696tuFAEGux4__l-w",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZLhyLnH77xApZhFXtkYZBvB-shFxUZiS0UNE8vRUgOIQxXoimnQAHJZ_n4yNsUwEysEzMQ_uh8pcaqiHyfkUbF_-jAJm4",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb-HV1N9RBhGSPI76UlpiE8c_XSYKbPvhXLLfpiWAzNJicCXXSEeBrG9-MJ1LiBmS4NDBE-0Vg2oAVpjyqcuFMKrT9-HQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha0K9c83mt6U-vx1m0VqmRQbeiEzwOa8IdUE2BA52ctgg2XKDOoV5fBgoFpVGJB5YvU8dOwmzeN4J8Ck1PVFtQaRTwu9Cw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbXid38lHdtzIjYAOf5QPUUWS_o8Asy6AIsXodOmZg4OEw058qQZMd1Kxruv5S6RGTwb-GxWYeF-eMyuPgnX2bWRO_5WFj6"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "10+",
+  "minInstalls": 10,
+  "version": "0.35.0",
+  "androidVersion": "9",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 24, 2026",
+  "updated": "2026-12-24",
+  "recentChanges": "• Live wallpapers: Live Earth faces your city with real day and night, plus Aurora, Color Drift and Live Weather\n• Livelier Weather with drifting clouds, softer rain and snow, and a new icon\n• Tint Tone: choose light or dark glass, or let it follow the scene\n• Smoother Dock pages and a softer Dock edge\n• Fixed app icons sometimes going missing after closing an app\n• Fixed a crash when Home restarts",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.gfs.flowlauncher&hl=en&gl=us",
+  "privacyPolicy": "https://glideformstudio.com/flowlauncher/privacy/",
+  "versionHistory": [
+    {
+      "version": "0.35.0",
+      "date": "2026-12-24",
+      "changes": "• Live wallpapers: Live Earth faces your city with real day and night, plus Aurora, Color Drift and Live Weather\n• Livelier Weather with drifting clouds, softer rain and snow, and a new icon\n• Tint Tone: choose light or dark glass, or let it follow the scene\n• Smoother Dock pages and a softer Dock edge\n• Fixed app icons sometimes going missing after closing an app\n• Fixed a crash when Home restarts"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2026-12-31T08:06:02.063Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Flow Launcher for TV APK for Android",
+    "metaDescription": "Download Flow Launcher for TV APK to enjoy a clean, fast, glass-styled home screen on your Android TV or Google TV without ads.",
+    "intro": [
+      "Flow Launcher for TV is a personalization app designed by Glideform Studio to give your Android TV or Google TV a calm, modern, and living-room-first home screen. It is built to be fast to navigate with your standard remote control and is completely free of ads.",
+      "The application stands out with its glass-styled interface, floating dock, and extensive customization options. It lets you organize your favorite apps into folders, hide unwanted icons, and personalize your setup with unique wallpapers and themes."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Floating Dock",
+        "text": "Keep your favorite apps pinned to a floating dock with support for multiple dock pages and smooth D-pad navigation."
+      },
+      {
+        "title": "Custom Folders and Grid",
+        "text": "Organize your applications into custom folders, hide apps you do not use, or let the app arrange your grid automatically."
+      },
+      {
+        "title": "Glass and Theme Options",
+        "text": "Choose from Light, Dark, or Automatic themes alongside Glass, Translucent, Opaque, and other visual styles suited for various TV boxes."
+      },
+      {
+        "title": "Flow Wall Wallpaper Studio",
+        "text": "Browse daily curated wallpapers from sources like Bing and NASA, or upload your own photos and videos easily using a local Wi-Fi QR code."
+      },
+      {
+        "title": "Top Shelf and Search",
+        "text": "View recommendations and continue watching prompts right above your dock, and quickly find content using the built-in search tool."
+      },
+      {
+        "title": "Privacy Focused",
+        "text": "Enjoy your home screen without user accounts, analytics, tracking, or advertisements getting in your way."
+      }
+    ],
+    "benefits": [
+      "Navigate your TV home screen quickly and smoothly using a standard remote.",
+      "Keep your screen tidy by hiding unused apps and creating custom folders.",
+      "Personalize your living room display with live wallpapers and dynamic weather effects.",
+      "Protect your privacy with a launcher that features zero ads or tracking.",
+      "Secure your layout and settings easily using local backup and restore functions."
+    ],
+    "useCases": [
+      {
+        "title": "Refreshing an Old TV Box",
+        "text": "Give a sluggish or outdated Android TV box a fresh, responsive, and modern user interface."
+      },
+      {
+        "title": "Customizing Living Room Aesthetics",
+        "text": "Transform your TV background using beautiful photography, live Earth scenes, or your own uploaded family photos."
+      },
+      {
+        "title": "Streamlining App Access",
+        "text": "Pin your most-watched streaming services to a quick-access dock to skip endless scrolling."
+      }
+    ],
+    "pros": [
+      "Completely free with no advertisements or in-app purchases",
+      "Smooth and responsive D-pad navigation with focus animations",
+      "Does not require user accounts or tracking analytics",
+      "Supports local photo and video uploads from your phone via Wi-Fi"
+    ],
+    "cons": [
+      "Requires Android 9 or newer to run",
+      "Some advanced artwork details require your own TMDB API key"
+    ],
+    "whatsNew": "The latest update introduces live wallpapers featuring real day and night cycles, livelier weather animations with drifting clouds and rain, and new light or dark glass tint tones.",
+    "faqs": [
+      {
+        "q": "Is Flow Launcher for TV free?",
+        "a": "Yes, the app is completely free to use and contains no in-app purchases or ads."
+      },
+      {
+        "q": "Is this app safe to download?",
+        "a": "Yes, the APK provided here is the original, unmodified application."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it is specifically designed for Android TV and Google TV devices running Android 9 or newer."
+      },
+      {
+        "q": "Do I need to create an account to use it?",
+        "a": "No, the launcher operates entirely without requiring any user accounts or sign-ins."
+      },
+      {
+        "q": "Can I use my own wallpapers?",
+        "a": "Yes, you can upload your own photos and videos from your phone over local Wi-Fi using a QR code without needing storage permissions."
+      },
+      {
+        "q": "Does it track my data?",
+        "a": "No, the launcher features no analytics, tracking, or advertisements."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.35.0",
+    "writtenAt": "2026-12-31T08:50:41.122Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2026-12-31",
+  "fetchedAt": "2026-12-31T08:05:55.431Z"
+}

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/6qQHiy6TY-6cthycLmasXUrgkZBzBm8KSiMQk4mVYBp3hnqBvqfn6pcZgaai_eFQBIry58hL_l2WIpmr40hmxPU"
   ],
   "video": "",
-  "score": 3.7,
-  "ratings": 140,
+  "score": 3.3,
+  "ratings": 142,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "3.0.16",
+  "version": "3.0.19",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 2, 2019",
-  "updated": "2026-12-17",
-  "recentChanges": "What&#39;s new in 3.0.16\n• Distances in metres or miles, as you set them\n• Parents can connect their own Garmin\n• A ring stops when the call has ended\n• The call icon no longer stays in the status bar",
+  "updated": "2026-12-29",
+  "recentChanges": "What’s new in 3.0.19\n  • Calls ring in the open app, even with notifications off\n  • Choose the call’s audio output from Android’s own list\n  • Choose up to 5 photos at once in Messages\n  • Messages show which Healthvault reading they are about\n  • Confirm your email from Profile\n  • Workout sets stay as you left them, even offline\n  • TalkBack reads questionnaire and Abel Scale messages\n  • Documents reopen after a call",
   "playUrl": "https://play.google.com/store/apps/details?id=com.shridlife&hl=en&gl=us",
   "privacyPolicy": "https://abel.no/personvern",
   "versionHistory": [
+    {
+      "version": "3.0.19",
+      "date": "2026-12-29",
+      "changes": "What’s new in 3.0.19\n  • Calls ring in the open app, even with notifications off\n  • Choose the call’s audio output from Android’s own list\n  • Choose up to 5 photos at once in Messages\n  • Messages show which Healthvault reading they are about\n  • Confirm your email from Profile\n  • Workout sets stay as you left them, even offline\n  • TalkBack reads questionnaire and Abel Scale messages\n  • Documents reopen after a call"
+    },
     {
       "version": "3.0.16",
       "date": "2026-12-17",
@@ -56,7 +61,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/abel/com.shridlife",
+    "checkedAt": "2026-12-31T08:35:09.749Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Abel APK - Download Official Health Counselor App",
@@ -149,5 +157,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-19T06:33:50.668Z"
+  "fetchedAt": "2026-12-31T08:35:09.424Z"
 }

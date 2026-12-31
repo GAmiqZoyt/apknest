@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.0.35",
+  "version": "1.0.40",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 4, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "- Opening the post-a-job form now shows that it is for companies only, with a quick way back to browse jobs.",
+  "updated": "2026-12-25",
+  "recentChanges": "- A new opening screen shows the GCC Talent logo and name while the app opens.\n- Small speed improvements to the Jobs page.",
   "playUrl": "https://play.google.com/store/apps/details?id=co.gcctalent.app&hl=en&gl=us",
   "privacyPolicy": "https://gcctalent.co/privacy?lang=ar",
   "versionHistory": [
+    {
+      "version": "1.0.40",
+      "date": "2026-12-25",
+      "changes": "- A new opening screen shows the GCC Talent logo and name while the app opens.\n- Small speed improvements to the Jobs page."
+    },
     {
       "version": "1.0.35",
       "date": "2026-12-17",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:33:22.971Z"
+  "fetchedAt": "2026-12-31T08:34:43.991Z"
 }

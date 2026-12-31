@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 4035,
+  "ratings": 4107,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.6.9",
+  "version": "3.6.10",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jan 24, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "Stream reliability improvements: automatic server switching when a source is blocked, plus security hardening.",
+  "updated": "2026-12-19",
+  "recentChanges": "Faster stream startup and stability improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mnetplayer.app&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/privacy-policy-for-mnet-player/home",
   "versionHistory": [
+    {
+      "version": "3.6.10",
+      "date": "2026-12-19",
+      "changes": "Faster stream startup and stability improvements."
+    },
     {
       "version": "3.6.9",
       "date": "2026-12-17",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-19T06:33:04.488Z"
+  "fetchedAt": "2026-12-31T08:34:17.846Z"
 }

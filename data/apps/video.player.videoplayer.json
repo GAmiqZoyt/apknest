@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 1933583,
+  "ratings": 1933882,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.9.3",
+  "version": "3.0.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 10, 2017",
-  "updated": "2026-12-21",
-  "recentChanges": "🤖 AI Subtitles: Improved AI generation and translation quality.\n🎬 Fixed video stuttering and visual glitches after seeking.\n✨ Fixed known issues and improved overall performance.",
+  "updated": "2026-12-30",
+  "recentChanges": "🤖 AI Subtitles: Improved AI generation and translation quality.\n🎧 Fixed missing Bluetooth audio on some devices.\n🎵 Fixed high-bitrate audio stuttering after seeking.",
   "playUrl": "https://play.google.com/store/apps/details?id=video.player.videoplayer&hl=en&gl=us",
   "privacyPolicy": "https://inshotapp.com/website/XPlayer/policy2021.html",
   "versionHistory": [
+    {
+      "version": "3.0.2",
+      "date": "2026-12-30",
+      "changes": "🤖 AI Subtitles: Improved AI generation and translation quality.\n🎧 Fixed missing Bluetooth audio on some devices.\n🎵 Fixed high-bitrate audio stuttering after seeking."
+    },
     {
       "version": "2.9.3",
       "date": "2026-11-24",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-30T07:57:35.842Z"
+  "fetchedAt": "2026-12-31T08:01:38.801Z"
 }

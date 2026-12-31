@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.29.2",
+  "version": "1.29.6",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 29, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "Getting the Story Book ready: true karinderya stories from players, opening soon before Day 1 of every city. Chinese: more characters now show correctly. Small fixes.",
+  "updated": "2026-12-31",
+  "recentChanges": "Bug fixes: the game no longer closes by itself in a Region Challenge or 1v1 after opening How to Play. A Challenge also keeps its own kitchen when you visit the shop, your profile or the Ranking Road. Thank you for playing!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mirandstudios.alingsarahskarinderya&hl=en&gl=us",
   "privacyPolicy": "https://mirandstudios.com/legal/aling-sarahs-karinderya/privacy/",
   "versionHistory": [
+    {
+      "version": "1.29.6",
+      "date": "2026-12-31",
+      "changes": "Bug fixes: the game no longer closes by itself in a Region Challenge or 1v1 after opening How to Play. A Challenge also keeps its own kitchen when you visit the shop, your profile or the Ranking Road. Thank you for playing!"
+    },
     {
       "version": "1.29.2",
       "date": "2026-12-17",
@@ -175,5 +180,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-19T06:33:15.415Z"
+  "fetchedAt": "2026-12-31T08:34:37.055Z"
 }

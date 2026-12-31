@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 3,
-  "ratings": 1318,
+  "ratings": 1324,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "4.11.2",
+  "version": "4.11.3",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 21, 2018",
-  "updated": "2026-12-12",
+  "updated": "2026-12-24",
   "recentChanges": "correcciones de errores, mejoras de rendimiento",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mcdonalds.mcdonaldssv&hl=en&gl=us",
   "privacyPolicy": "https://mcdonaldsdigital.com/GML/public/app/sv/politicas-de-privacidad-express",
   "versionHistory": [
+    {
+      "version": "4.11.3",
+      "date": "2026-12-24",
+      "changes": "correcciones de errores, mejoras de rendimiento"
+    },
     {
       "version": "4.11.2",
       "date": "2026-12-12",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-26T07:30:43.935Z"
+  "fetchedAt": "2026-12-31T08:15:03.077Z"
 }

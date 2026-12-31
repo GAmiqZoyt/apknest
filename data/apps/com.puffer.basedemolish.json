@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=9yNlUR4-Hl4",
   "score": 4.6,
-  "ratings": 8802,
+  "ratings": 9487,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.1.7",
+  "version": "2.1.8",
   "androidVersion": "8.0",
   "contentRating": "Everyone 10+",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 5, 2026",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "recentChanges": "Fix bugs;\nAdded new gameplay mechanics and more levels;",
   "playUrl": "https://play.google.com/store/apps/details?id=com.puffer.basedemolish&hl=en&gl=us",
   "privacyPolicy": "https://voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "2.1.8",
+      "date": "2026-12-30",
+      "changes": "Fix bugs;\nAdded new gameplay mechanics and more levels;"
+    },
     {
       "version": "2.1.7",
       "date": "2026-12-23",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-30T07:58:17.135Z"
+  "fetchedAt": "2026-12-31T08:02:56.159Z"
 }

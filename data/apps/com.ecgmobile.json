@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 133053,
+  "ratings": 133924,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "6.0.229",
+  "version": "6.0.235",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 13, 2020",
-  "updated": "2026-12-08",
-  "recentChanges": "",
+  "updated": "2026-12-29",
+  "recentChanges": "Bug fixes and performance improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ecgmobile&hl=en&gl=us",
   "privacyPolicy": "https://www.termsfeed.com/live/9314465c-096f-408a-87c3-5a2e791fd952",
   "versionHistory": [
+    {
+      "version": "6.0.235",
+      "date": "2026-12-29",
+      "changes": "Bug fixes and performance improvements"
+    },
     {
       "version": "6.0.229",
       "date": "2026-12-08",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-27T07:30:07.777Z"
+  "fetchedAt": "2026-12-31T08:17:28.298Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 211789,
+  "ratings": 211792,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2026.6.0.1026.0325",
+  "version": "2026.7.0.1223.0456",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 17, 2013",
-  "updated": "2026-10-26",
-  "recentChanges": "•\tEnhanced AI Bookmarks\n•\tEnhanced Smart Podcast and Read Aloud\n•\tAI Chat History\n•\tImproved Sticky Note Comments: Keep PDF content visible while creating, editing, or replying to sticky note comments.\n•\tEnhanced Page Extraction: Extract selected pages into a new PDF, with the option to flatten annotations and automatically open the new file.\n•\tEnhanced Enterprise Cloud Storage Controls: Use Microsoft Intune to disable unapproved cloud integrations.",
+  "updated": "2026-12-23",
+  "recentChanges": "•\tAI Translation: Translate entire documents, selected pages, or images, with 11 more languages and guidance based on the document&#39;s language.\n•\tPDF Layers: Show or hide layers in PDFs.\n•\tDate Fields: Add date fields to PDF forms.\n•\tCloud File Search: Search files in Dropbox and Box, and in Google Drive and OneDrive from the &quot;+&quot; menu and File page.\n•\tEnterprise Deployment: Admins can set login methods and activate the app without end-user login through MDM tools such as Microsoft Intune.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.foxit.mobile.pdf.lite&hl=en&gl=us",
   "privacyPolicy": "https://www.foxit.com/company/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "2026.7.0.1223.0456",
+      "date": "2026-12-23",
+      "changes": "•\tAI Translation: Translate entire documents, selected pages, or images, with 11 more languages and guidance based on the document&#39;s language.\n•\tPDF Layers: Show or hide layers in PDFs.\n•\tDate Fields: Add date fields to PDF forms.\n•\tCloud File Search: Search files in Dropbox and Box, and in Google Drive and OneDrive from the &quot;+&quot; menu and File page.\n•\tEnterprise Deployment: Admins can set login methods and activate the app without end-user login through MDM tools such as Microsoft Intune."
+    },
     {
       "version": "2026.6.0.1026.0325",
       "date": "2026-10-26",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-26",
-  "fetchedAt": "2026-12-26T07:31:11.390Z"
+  "fetchedAt": "2026-12-31T08:32:42.867Z"
 }

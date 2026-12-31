@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 1056,
+  "ratings": 1111,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.7",
+  "version": "2.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 13, 2026",
-  "updated": "2026-12-22",
-  "recentChanges": "- Optimized app performance and stability.\n- Fixed known issues and enhanced overall app performance.",
+  "updated": "2026-12-30",
+  "recentChanges": "- Improved overall app stability and performance\n- Refined user experience across the app\n- Fixed several known issues\n- Improved compatibility and background processing",
   "playUrl": "https://play.google.com/store/apps/details?id=com.honeytv.shorts&hl=en&gl=us",
   "privacyPolicy": "https://honeytvs.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.8",
+      "date": "2026-12-30",
+      "changes": "- Improved overall app stability and performance\n- Refined user experience across the app\n- Fixed several known issues\n- Improved compatibility and background processing"
+    },
     {
       "version": "2.7",
       "date": "2026-12-22",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-30T08:09:14.490Z"
+  "fetchedAt": "2026-12-31T08:15:37.218Z"
 }

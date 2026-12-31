@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/fxRQHXkQcYyIfYwYQhbMUb5uzAty0T69bkqg2z-hda9yELFKlAhOchiVC0L7PW_KJQam-HHtJRiXHgUDVTQqV40",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY1C9tOC9vyeoTXFmOYtMYD5xh92W7iGn_wiy7Spe8RA8KPoT5PVcPxQpAss1hayAVOaK0Wc7_F8VLiQ3-QIeVo9wo_SU0",
   "headerImage": "https://play-lh.googleusercontent.com/m9TOoCaHa-y22-5a1-zz7xPt1JPRuylxgebhusl1OO9FQYZ9dmJUWEY5qikSXaOiqmHdwujVLhPckP9MDPXLMQ",
   "screenshots": [
     "https://play-lh.googleusercontent.com/o1_TgoSXZSbux3OCACe5rmo7kf9ZWWh1yK9n8se1E6ZWsQCCiuUCKIgaG1hCw7TB40wfDV-Qvy6k-Nc2R6Yd0A",
@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.15.9",
-  "androidVersion": "5.0",
+  "version": "2.17.11",
+  "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "",
-  "updated": "2026-07-24",
+  "updated": "2026-12-18",
   "recentChanges": "Улучшения, исправления и другие изменения",
   "playUrl": "https://play.google.com/store/apps/details?id=kz.telecom.tv&hl=en&gl=us",
   "privacyPolicy": "https://tv.telecom.kz/privacy_policy",
   "versionHistory": [
+    {
+      "version": "2.17.11",
+      "date": "2026-12-18",
+      "changes": "Улучшения, исправления и другие изменения"
+    },
     {
       "version": "2.15.9",
       "date": "2026-07-24",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-23T07:26:47.410Z"
+  "fetchedAt": "2026-12-31T08:22:18.115Z"
 }

@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 7236,
+  "ratings": 7322,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.14.0",
+  "version": "1.14.1",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jun 20, 2023",
-  "updated": "2026-12-13",
+  "updated": "2026-12-22",
   "recentChanges": "Bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=dk.rejsekort.rejsebillet&hl=en&gl=us",
   "privacyPolicy": "https://www.rejsekortrejseplan.dk/da-dk/vilkaar-og-bestemmelser/privatlivs-og-cookiepolitik/privatlivs-og-cookiepolitik",
   "versionHistory": [
+    {
+      "version": "1.14.1",
+      "date": "2026-12-22",
+      "changes": "Bug fixes and improvements"
+    },
     {
       "version": "1.14.0",
       "date": "2026-12-13",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-22T07:45:14.779Z"
+  "fetchedAt": "2026-12-31T08:14:04.302Z"
 }

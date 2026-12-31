@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 35457,
+  "ratings": 35470,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.15.1",
@@ -45,7 +45,14 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "mca.app.tvremote",
+    "com.lgtvremote",
+    "com.afl.chromecastremote",
+    "com.afl.samsungremote",
+    "com.nwt.tclremote",
+    "com.afl.appletvremote"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/castmote-tv-remote-control/com.afl.chromecastremote",
     "checkedAt": "2026-12-28T08:34:55.886Z"
@@ -145,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-28",
-  "fetchedAt": "2026-12-28T08:34:55.626Z"
+  "fetchedAt": "2026-12-31T08:07:06.960Z"
 }

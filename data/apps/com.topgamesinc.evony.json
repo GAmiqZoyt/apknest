@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 834711,
+  "ratings": 834709,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "5.41.0",
+  "version": "5.42.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.topgamesinc.evony&hl=en&gl=us",
   "privacyPolicy": "http://www.topgamesinc.com/PrivacyPolicy.html",
   "versionHistory": [
+    {
+      "version": "5.42.0",
+      "date": "2026-12-29",
+      "changes": "- Bug fixes and improvements"
+    },
     {
       "version": "5.41.0",
       "date": "2026-12-16",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-30T07:58:52.591Z"
+  "fetchedAt": "2026-12-31T08:03:43.272Z"
 }

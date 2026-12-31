@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 3.3,
-  "ratings": 655,
+  "ratings": 681,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.0.7",
@@ -45,8 +45,17 @@
       "changes": "- Fix bugs\n- Update UI/UX\n- Add new games"
     }
   ],
-  "similarIds": [],
-  "mirrorLinks": {},
+  "similarIds": [
+    "com.abyudev.gamehub.allinone.collection",
+    "com.abyu.moto.flip.stunt.bike.race.game",
+    "com.abyudev.football.master.mini.games",
+    "com.abyudev.urban.bike.racer.city.roads",
+    "com.traffic.car.highway"
+  ],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/football-master-mini-games/com.abyudev.football.master.mini.games",
+    "checkedAt": "2026-12-31T08:32:30.997Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Football Master: Mini Games APK for Android",
@@ -143,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-26T07:38:00.551Z"
+  "fetchedAt": "2026-12-31T08:32:30.261Z"
 }

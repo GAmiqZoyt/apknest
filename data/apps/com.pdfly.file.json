@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 17668,
+  "ratings": 17883,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.pdfly.file&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/pdfly--privacypolicy/home",
   "versionHistory": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-24",
+      "changes": ""
+    },
     {
       "version": "1.2.4",
       "date": "2026-12-24",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-28T08:31:28.402Z"
+  "fetchedAt": "2026-12-31T08:19:24.242Z"
 }

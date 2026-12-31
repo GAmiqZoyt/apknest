@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 245643,
+  "ratings": 245660,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.45.0",
+  "version": "4.46.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.varomoney.bank&hl=en&gl=us",
   "privacyPolicy": "https://www.varomoney.com/privacy-legal/",
   "versionHistory": [
+    {
+      "version": "4.46.0",
+      "date": "2026-12-10",
+      "changes": "We’ve been hard at work making the Varo app better than ever. Update to the newest version for the latest fixes and greatest features in the Varo app yet!\n\n\nLearn more at varomoney.com/whats-new"
+    },
     {
       "version": "4.45.0",
       "date": "2026-12-10",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-19",
-  "fetchedAt": "2026-12-25T08:04:23.008Z"
+  "fetchedAt": "2026-12-31T08:25:30.306Z"
 }
