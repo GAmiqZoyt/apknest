@@ -11,7 +11,7 @@
   "categories": [
     "games"
   ],
-  "icon": "https://play-lh.googleusercontent.com/7p66Yw_dwLu-7HIl_jVejjSGpD5QkmsTz-DP4ks6avNoignQkQFeuEtdbjLAQOjiAxcTfMk6GjyxCkAPHflNaVM",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ5IypKSSLWdE3QozIcurJv18EJKUYr3PY3kNwzJlgyI2VJ1juqkyxtP827NqRHp6ywk7X_EinjLRf1O5Im9N9CeXpcq2lH",
   "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYdtEUdL4NTLBW-P4r2AhuQxXYJ666529PzOfxsLESHamhVtn6-DvwTzqzh3XhgInawuOzKyGUKPkfRNrehmrrWH30x7oIE",
   "screenshots": [
     "https://play-lh.googleusercontent.com/b9E1walSlTrDcRfnGAYg1BL6Ocjh8Hi2DTHen_vEflre3lNxnFmLYj4w4D2FyfiQO_Q8Rod5CtCKUlo0DiZyfP0",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 49332,
+  "ratings": 49978,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.1.62",
+  "version": "1.1.86",
   "androidVersion": "7.0",
   "contentRating": "Everyone 10+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Sep 11, 2026",
-  "updated": "2026-12-05",
-  "recentChanges": "- Fix bugs\n- Add more outfits",
+  "updated": "2026-12-31",
+  "recentChanges": "- Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cscmobi.livestream.idle.clicker&hl=en&gl=us",
   "privacyPolicy": "https://cscmobi.com/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.1.86",
+      "date": "2026-12-31",
+      "changes": "- Fix bugs"
+    },
     {
       "version": "1.1.62",
       "date": "2026-12-05",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-31T08:14:36.302Z"
+  "fetchedAt": "2027-01-01T08:31:51.024Z"
 }

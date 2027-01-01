@@ -3,7 +3,7 @@
   "slug": "billion-arrows",
   "title": "Billion Arrows",
   "summary": "Solve 3D arrow puzzles, unlock new stages and compete with your friends.",
-  "description": "Dive into the world of Billion Arrows, the arrow puzzle game that combines strategy and challenge.\n\nObserve the arrows' trajectories and choose the order in which they pop to clear the shape and complete the level. Rotate the object in rotating levels to discover arrows from different angles, and plan your moves carefully to save your hearts.\n\n• Explore 2,500 levels with progressively challenging shapes.\n\n• Explore the snowy mountain map and unlock levels as you progress.\n\n• Use hints and the scan tool when you need help.\n\n• Compete on the leaderboards.\n\n• Create a group of friends or join an existing one and progress together.\n\n• Customize your profile with a picture, frames, crowns, and name colors.\n\n• Save your progress with an account using a username and password.\n\nThe game is free and contains ads, with the option to watch optional ads for in-game rewards.\n\nEvery arrow is a step, and every level is a new challenge!",
+  "description": "Dive into the world of Billion Arrows, the arrow puzzle game that combines strategy and challenge.\n\nObserve the arrows' trajectories and choose the order in which they pop to clear the shape and complete the level. Rotate the object in rotating levels to discover arrows from different angles, and plan your moves carefully to save your hearts.\n\n• Discover 30,000 levels with progressively challenging shapes.\n\n• Explore the snowy mountain map and unlock levels as you progress.\n\n• Use hints and the scan tool when you need help.\n\n• Compete on the leaderboards.\n\n• Create a group of friends or join an existing one and progress together.\n\n• Customize your profile with a picture, frames, crowns, and name colors.\n\n• Save your progress with an account using a username and password.\n\nThe game is free and contains ads, with the option to watch optional ads for in-game rewards.\n\nEvery arrow is a step, and every level is a new challenge!",
   "developer": "NORSHAN",
   "developerWebsite": "https://billionarrows.com",
   "genre": "Puzzle",
@@ -22,21 +22,26 @@
     "https://play-lh.googleusercontent.com/_OnbCn-yrO5C6bMBjRQkyn3NWmVoQCrhQNIOZZfZ0qLUnCV8QwjJleEuVUCAn07NzmaEzRRki1V1ryj5ic1DZeQ"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 2137,
+  "score": 4.7,
+  "ratings": 2277,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.20",
+  "version": "1.0.22",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
-  "offersIAP": false,
+  "offersIAP": true,
   "released": "Nov 5, 2026",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.norshan.billionarrows&hl=en&gl=us",
   "privacyPolicy": "https://masar-arrow-puzzle.givara-alali.chatgpt.site/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.22",
+      "date": "2026-12-25",
+      "changes": ""
+    },
     {
       "version": "1.0.20",
       "date": "2026-12-22",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-22T07:53:06.597Z"
+  "fetchedAt": "2027-01-01T08:30:34.203Z"
 }

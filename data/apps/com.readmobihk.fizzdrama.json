@@ -21,21 +21,26 @@
     "https://play-lh.googleusercontent.com/Y-H5R5IPyit6aW1IMfju7cYVFBvV_7gxDl7hTf8vLFkuvVindoJUtRSF6bz5gnSzPnCUxgTVQQel8lrfCxb6CMU"
   ],
   "video": "",
-  "score": 4.2,
-  "ratings": 57,
-  "installs": "50,000+",
-  "minInstalls": 50000,
-  "version": "1.0.5",
-  "androidVersion": "6.0",
+  "score": 3.8,
+  "ratings": 287,
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "version": "1.0.6.1",
+  "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Nov 27, 2026",
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "recentChanges": "Fixed known bugs and enhanced playback experience",
   "playUrl": "https://play.google.com/store/apps/details?id=com.readmobihk.fizzdrama&hl=en&gl=us",
   "privacyPolicy": "https://web.fizzdrama.cn/playletPrivacyAgreement.html",
   "versionHistory": [
+    {
+      "version": "1.0.6.1",
+      "date": "2026-12-24",
+      "changes": "Fixed known bugs and enhanced playback experience"
+    },
     {
       "version": "1.0.5",
       "date": "2026-12-18",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:32:35.311Z"
+  "fetchedAt": "2027-01-01T08:44:18.340Z"
 }

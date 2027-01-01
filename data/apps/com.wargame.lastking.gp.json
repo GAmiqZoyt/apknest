@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphb07HjTxh9RNbsNn7HFboU54JeztrXWAhloWl45E6j9Z6d_gxoIKrNkAMVehgJkahx-vm0xp_hX47dqhOjnMYhpF8_sfl5-"
   ],
   "video": "",
-  "score": 4.6,
-  "ratings": 1472,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "1.1.0",
+  "score": 4.8,
+  "ratings": 2298,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "1.1.4",
   "androidVersion": "6.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 30, 2026",
-  "updated": "2026-12-16",
-  "recentChanges": "[Improvements]\n1. A notification bubble with an alliance icon now appears on the main screen when you receive alliance mail, so you can check it right away.\nNote: A Lord suggested this change. Thanks for the valuable feedback. We&#39;ll keep listening to suggestions from Lords.\n2. Castle fire adjustments: When a Lord&#39;s Castle catches fire, the fire now goes out automatically after 2h unless put out sooner. Previously, it would keep burning until Wall durability dropped to 1.",
+  "updated": "2026-12-31",
+  "recentChanges": "Version Update Announcement\n\nA new version goes live this week! This update includes:\n\n[New]\nI. Title System\n1. Title merger: Master of Tactics and Master of War are merging into Military Officer. The bonuses to troop training speed and healing speed for wounded troops are retained.\n2. Title removal: The Master of Policy title has been removed.\n3. King&#39;s privileges: The King retains all existing title bonuses and also gains the stat bonuses of every other title.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.wargame.lastking.gp&hl=en&gl=us",
   "privacyPolicy": "https://globalqn.qijihdhk.com/hwglobal/tyHK/privacy.html",
   "versionHistory": [
+    {
+      "version": "1.1.4",
+      "date": "2026-12-31",
+      "changes": "Version Update Announcement\n\nA new version goes live this week! This update includes:\n\n[New]\nI. Title System\n1. Title merger: Master of Tactics and Master of War are merging into Military Officer. The bonuses to troop training speed and healing speed for wounded troops are retained.\n2. Title removal: The Master of Policy title has been removed.\n3. King&#39;s privileges: The King retains all existing title bonuses and also gains the stat bonuses of every other title."
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-16",
@@ -140,5 +145,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-23T07:37:32.646Z"
+  "fetchedAt": "2027-01-01T08:33:16.236Z"
 }

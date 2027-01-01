@@ -14,28 +14,33 @@
   "icon": "https://play-lh.googleusercontent.com/5oumy8LAUCCbwbd_NC0VWdpknvUyFkxuOsufq1reOMjOZQ2mj_fBjXdTlx5-cXy4c1K5-fPbTlfml8wYHECkSQ",
   "headerImage": "https://play-lh.googleusercontent.com/58qixcHwrhPKDt6REXRs1CyheWLeNJ03aZ-9faXinQ43r2jWgJCqNsB5vcmlmMvDVOjVotyRl58SfJ0XzSV5",
   "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbTqYPIMeVyruUhCI7dN4Vwbr7Aax_qprTUy3dRxXP7xw8aZrjvLCJaaiT5Sn-eIxJBhKcX9fVagHfc0gcUqPmYcIB4Jy0",
     "https://play-lh.googleusercontent.com/z-xAHhrYFxwrk9wXHuDqroH6gekui3gCIsb8JAjNYFMFNq6TldY-vnMX1D0eF-8TAzsIqdY9gEBmqdGdIbBeeg",
-    "https://play-lh.googleusercontent.com/xZtYD2X3rTjlrFfaCBDN2z9RuEfgnaKgmlV3V0tZRY86X_q_UvTnMUYLD2D84Mtm1KFTAND2h2XAVODc8MaJEEc",
-    "https://play-lh.googleusercontent.com/_wD6QpS7VypzkARstcWL6akR-TqoNap2nnX2B7wrx69fGZ5hWNRUoFCDtniFD2e3HxD26SjCy4yyBzO1u6DHXhE",
     "https://play-lh.googleusercontent.com/BAcUlRHC48pbe3lzZx0iYiM7KLDLR6gfOIoanUM7tK6sWCUXXsn2n37AcfJrvyY0P9vd48QRemXpH3-4Vq4wGLM",
-    "https://play-lh.googleusercontent.com/tw8X3N1T1ffT3hP9zPu1co1DY9Q7-bb5HkmAerJtyJzoKy16zKxcXzSOxednbwJiG9Bez7CYfMU_Vb3ZGAJR"
+    "https://play-lh.googleusercontent.com/tw8X3N1T1ffT3hP9zPu1co1DY9Q7-bb5HkmAerJtyJzoKy16zKxcXzSOxednbwJiG9Bez7CYfMU_Vb3ZGAJR",
+    "https://play-lh.googleusercontent.com/_wD6QpS7VypzkARstcWL6akR-TqoNap2nnX2B7wrx69fGZ5hWNRUoFCDtniFD2e3HxD26SjCy4yyBzO1u6DHXhE"
   ],
   "video": "",
   "score": null,
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.6.0",
+  "version": "1.7.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Jul 28, 2026",
-  "updated": "2026-12-13",
-  "recentChanges": "Novidades nesta versão:\n• Alternativas com menos aditivos: na ficha de um produto e no diário passas a ver o mesmo produto de outras marcas com menos aditivos.\n• Podes avisar-nos quando uma sugestão não está certa.\n• Melhorias na comparação de produtos e base de dados atualizada.",
+  "updated": "2026-12-28",
+  "recentChanges": "• Produtos novos sem atualizar a app: envia uma foto dos ingredientes e, se for aprovado, o produto aparece na Doseo.\n• Limites legais e doses diárias revistos com base nas regras da UE.\n• O scan reconhece melhor as etiquetas de balcão, seja qual for o preço.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.doseio.the.app&hl=en&gl=us",
   "privacyPolicy": "https://marianamourao97.github.io/doseo-privacy/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-28",
+      "changes": "• Produtos novos sem atualizar a app: envia uma foto dos ingredientes e, se for aprovado, o produto aparece na Doseo.\n• Limites legais e doses diárias revistos com base nas regras da UE.\n• O scan reconhece melhor as etiquetas de balcão, seja qual for o preço."
+    },
     {
       "version": "1.6.0",
       "date": "2026-12-13",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:32:21.978Z"
+  "fetchedAt": "2027-01-01T08:44:13.293Z"
 }

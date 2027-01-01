@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/1iAFWitIgCs?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.4,
-  "ratings": 11643,
+  "ratings": 11687,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "version": "1.1.26",
@@ -50,7 +50,11 @@
       "changes": "Fixes an issue where unsupported video resolutions could be selected in the settings on some devices."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.helgeapps.backgroundvideorecorder",
+    "com.helge.voicerecorder",
+    "com.helge.kpopyoutube"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/background-video-recorder/com.helgeapps.backgroundvideorecorder",
     "checkedAt": "2026-12-26T07:32:26.354Z"
@@ -155,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-26T07:32:25.919Z"
+  "fetchedAt": "2027-01-01T08:40:07.405Z"
 }

@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.5,
-  "ratings": 236889,
+  "ratings": 237185,
   "installs": "50,000,000+",
   "minInstalls": 50000000,
-  "version": "1.92.0",
+  "version": "1.93.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Aug 5, 2019",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "recentChanges": "Bug fixes and performance improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=free.video.downloader.converter.music&hl=en&gl=us",
   "privacyPolicy": "https://www.ahasave.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.93.0",
+      "date": "2026-12-30",
+      "changes": "Bug fixes and performance improvements."
+    },
     {
       "version": "1.92.0",
       "date": "2026-12-28",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-28T08:29:17.263Z"
+  "fetchedAt": "2027-01-01T08:36:58.810Z"
 }

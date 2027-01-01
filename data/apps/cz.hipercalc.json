@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 262141,
+  "ratings": 262210,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "12.2.3",
+  "version": "12.2.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=cz.hipercalc&hl=en&gl=us",
   "privacyPolicy": "https://hiperlabs.eu/privacy-policy/android-googlePlay-free.html",
   "versionHistory": [
+    {
+      "version": "12.2.4",
+      "date": "2026-12-23",
+      "changes": "- Faster evaluation of roots, logarithms, trigonometric functions and more\n- Numerical solving of equations, polynomial roots, integrals and sums with user-defined precision\n- Step-by-step solutions for matrix equations\n- More trigonometric equations solved symbolically\n- Automatic selection of the angular unit\n- Limits with factorial\n- New language: Indonesian"
+    },
     {
       "version": "12.2.3",
       "date": "2026-12-23",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-26T07:33:35.362Z"
+  "fetchedAt": "2027-01-01T08:40:34.071Z"
 }

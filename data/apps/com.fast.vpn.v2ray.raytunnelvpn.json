@@ -1,0 +1,143 @@
+{
+  "appId": "com.fast.vpn.v2ray.raytunnelvpn",
+  "slug": "raytunnel-vpn",
+  "title": "فیلترشکن قوی RayTunnel VPN",
+  "summary": "Traffic encryption in RayTunnel VPN: secure V2Ray VPN with OpenVPN and Cisco",
+  "description": "RayTunnel VPN opens a secure VPN tunnel between Android and its own servers, and this tunnel is built on V2Ray (Xray), OpenVPN or Cisco.\n\nBuilding the tunnel in RayTunnel\nRayTunnel uses Android VpnService to build this tunnel, and building this very VPN connection is the app's main job. Read the details of collected items in the Data safety section and RayTunnel VPN's privacy policy.\n\nThe tunnel and encryption\nTraffic between the app and RayTunnel VPN's servers is encrypted. If you connect with your own config, that connection's protection depends on the config's protocol and server.\n\nV2Ray and OpenVPN configs in RayTunnel\nRayTunnel also has room for your V2Ray or OpenVPN config. You can paste its text or read its QR code with the camera; RayTunnel opens .ovpn files as well. The code is read inside RayTunnel, and no image of it is stored or sent.\n\nOpening and closing the connection in RayTunnel\nOn first launch, RayTunnel shows the privacy and VPN explanation, which you should read. Then start the connection from the main screen; the first time, Android asks for permission for the VPN connection, and you approve it. The main screen shows the connection status, and to disconnect you come back to this same screen.\n\nRayTunnel's ads and connection quality\nRayTunnel shows ads and is for ages 18 and up. Your internet, carrier, location and server load determine RayTunnel's connection quality. Please use RayTunnel only within the limits your country's laws set.",
+  "developer": "Adana team",
+  "developerWebsite": "https://addollar.online/app-ads.txt",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/MR1ZKHQKKjOtJ073kSoD8DVeGG9T1UbL45T45syp3POZG55ww9s-EhRyajyqCLtGtp2GL_mnfIIPMl39Gik4",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZyJSj9GOGza-L40dCenkseZkhsyYLNyIgI7RXT3bnW8AT9EKcb_LBv52Q-TAtCGAgAjyPhrt6tA8QAX-46TuqxWi4bjM8",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbyA61pq5yqkCS7sO0t8rS9YyL9kPic9ARTjPglCOwsH7bvBSEpe6lrhtSvQEfRcAHdp6WrbGUcY9Zj0L-faWeh5NJwdQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZzOX8Y9xOucrROWBA4ZoZT5PVirsN3c7FkS_04KFG1agmbb3rggOuDWTkGpgiljL1iMG0TzUiYJUQhIulP07lfYhvyFQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbVMkRRKVUY-KOCsX1Nk6Yp97IuLY2pATE4PyvgkhiiqoS9oMNN7-Y1uKFUClaa0y3UpGL8tz0xXKGfZBEk46xQQw_I0nk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbrNG8PhSxv0OQkC3LG132FpynidKqAGv6Sy-DKRHrpjdPKXAVVZl2kfA_Jhll9l5jjjRWTbQ6HMRaW61jGB7xdale6WnU",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZT4D6yK8B0H5_dJvxGaDW3NI_dy9RGIUUhDuihdN0Lfi9zcE70lMzAUZNKWfFgCBBFsHWibVP68OeIOdJwORL-xFFBBW0",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha7aoFlyKWNs-7LJX3hkshDYv3RGyCQcvbi-w3KQMvKqlgkVWZMUxLKMB8kJ1WZQhHhOXjPE_KbEyJKuQilsMMcmzNfJw"
+  ],
+  "video": "",
+  "score": 4.5,
+  "ratings": 29772,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "1000.16",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Jun 4, 2023",
+  "updated": "2026-12-06",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.fast.vpn.v2ray.raytunnelvpn&hl=en&gl=us",
+  "privacyPolicy": "https://raytunnel.perapp.site/privacypolicy.html",
+  "versionHistory": [
+    {
+      "version": "1000.16",
+      "date": "2026-12-06",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/raytunnel-%D9%81%DB%8C%D9%84%D8%AA%D8%B1%D8%B4%DA%A9%D9%86-%D9%82%D9%88%DB%8C-%D8%A7%D9%85%D9%86/com.fast.vpn.v2ray.raytunnelvpn",
+    "checkedAt": "2027-01-01T08:36:28.084Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "RayTunnel VPN APK for Android Download",
+    "metaDescription": "Download RayTunnel VPN APK safely. A secure connection tool utilizing V2Ray, OpenVPN, and Cisco for your Android device.",
+    "intro": [
+      "RayTunnel VPN is a helpful tool designed for Android users who want to establish a secure connection using protocols like V2Ray, OpenVPN, and Cisco. Developed by Adana team, this application helps protect your internet traffic by routing it through encrypted tunnels to its servers.",
+      "This app stands out by allowing you to use your own configurations easily. Whether you prefer to paste configuration text, scan a QR code using your camera, or import .ovpn files, the application handles it right inside the tool without saving or sending your images."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Secure VPN Tunnel",
+        "text": "Establishes a protected connection between your Android device and servers using V2Ray, OpenVPN, or Cisco protocols."
+      },
+      {
+        "title": "Custom Configuration Support",
+        "text": "Allows you to add your own V2Ray or OpenVPN setups by pasting text or reading QR codes."
+      },
+      {
+        "title": "File Import",
+        "text": "Conveniently opens .ovpn files to set up your preferred connection parameters."
+      },
+      {
+        "title": "Simple Status Display",
+        "text": "The main screen clearly shows whether you are currently connected or disconnected, making it easy to manage."
+      },
+      {
+        "title": "Android VpnService Integration",
+        "text": "Uses standard Android system features to safely build and maintain the connection."
+      }
+    ],
+    "benefits": [
+      "Encrypts internet traffic between your phone and the servers",
+      "Easy setup for custom V2Ray and OpenVPN configurations",
+      "No in-app purchases required to use the features",
+      "Straightforward one-tap connection management"
+    ],
+    "useCases": [
+      {
+        "title": "Encrypting Mobile Traffic",
+        "text": "Use the application to encrypt your everyday browsing data when connected to the internet."
+      },
+      {
+        "title": "Importing Custom Setups",
+        "text": "Quickly scan a QR code or import an .ovpn file to load your personal server configurations."
+      }
+    ],
+    "pros": [
+      "Supports multiple connection protocols including V2Ray, OpenVPN, and Cisco",
+      "Completely free to download with no in-app purchases",
+      "Simple user interface with clear connection status",
+      "Built-in QR code scanner that respects privacy by not storing images"
+    ],
+    "cons": [
+      "Contains advertisements during use",
+      "Rated for ages 18 and up",
+      "Connection quality depends heavily on your local internet, carrier, and server load"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "Is RayTunnel VPN free to use?",
+        "a": "Yes, the app is free to download and use, though it does display advertisements."
+      },
+      {
+        "q": "Does the app contain in-app purchases?",
+        "a": "No, there are no in-app purchases required or available in the app."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 7.0 or higher to install and run this application."
+      },
+      {
+        "q": "How do I add a custom configuration?",
+        "a": "You can paste the configuration text, scan a QR code with your camera, or open .ovpn files directly inside the app."
+      },
+      {
+        "q": "Does the app save images of my QR codes?",
+        "a": "No, the QR code is read inside the app, and no image of it is ever stored or sent anywhere."
+      },
+      {
+        "q": "What affects the connection speed and quality?",
+        "a": "Your internet service provider, mobile carrier, current geographic location, and the load on the server all determine your connection quality."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1000.16",
+    "writtenAt": "2027-01-01T08:48:56.530Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-01",
+  "fetchedAt": "2027-01-01T08:36:27.694Z"
+}

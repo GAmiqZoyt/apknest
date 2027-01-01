@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 427675,
+  "ratings": 429935,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.78.12",
+  "version": "4.78.14",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.roborock.smart&hl=en&gl=us",
   "privacyPolicy": "https://files.roborock.com/iot/doc/os/privacy/latest/en.html",
   "versionHistory": [
+    {
+      "version": "4.78.14",
+      "date": "2026-12-23",
+      "changes": "1. Fixed bugs to optimize the user experience and improve stability."
+    },
     {
       "version": "4.78.12",
       "date": "2026-12-15",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-28T08:29:53.497Z"
+  "fetchedAt": "2027-01-01T08:37:33.675Z"
 }

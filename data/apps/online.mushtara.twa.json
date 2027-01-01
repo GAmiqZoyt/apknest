@@ -23,19 +23,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1,000+",
-  "minInstalls": 1000,
-  "version": "5.3.2",
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "version": "5.4.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 7, 2026",
-  "updated": "2026-12-19",
-  "recentChanges": "Mushtara 5.3.2\n• Messages from the team: an inbox in the menu, with gem gifts\n• A calmer menu: one card at a time\n• Online: 25 seconds to choose the hokum\n• Evening reminders work again\n• Fewer crashes at 6-player tables and many fixes",
+  "updated": "2026-12-31",
+  "recentChanges": "Fixes\n• The card table no longer goes blank in the middle of a game: the table and your cards stay on screen\n• The gold buyer tag now sits at the bottom of the player&#39;s picture and no longer covers the face",
   "playUrl": "https://play.google.com/store/apps/details?id=online.mushtara.twa&hl=en&gl=us",
   "privacyPolicy": "https://mushtara.online/privacy.html",
   "versionHistory": [
+    {
+      "version": "5.4.8",
+      "date": "2026-12-31",
+      "changes": "Fixes\n• The card table no longer goes blank in the middle of a game: the table and your cards stay on screen\n• The gold buyer tag now sits at the bottom of the player&#39;s picture and no longer covers the face"
+    },
     {
       "version": "5.3.2",
       "date": "2026-12-19",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-20T06:30:53.342Z"
+  "fetchedAt": "2027-01-01T08:44:01.993Z"
 }

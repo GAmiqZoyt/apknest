@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 49137,
+  "ratings": 49141,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "5.2.4",
+  "version": "6.0.1",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Dec 8, 2013",
-  "updated": "2026-02-16",
-  "recentChanges": "* crash issue fixed.",
+  "updated": "2026-12-31",
+  "recentChanges": "* bug fixes and performance optimisation.\n* UI/UX Redesign.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.hamrokeyboard&hl=en&gl=us",
-  "privacyPolicy": "http://hamropatro-android.appspot.com/policy/patro-policy.jsp",
+  "privacyPolicy": "https://sites.google.com/hamropatro.com/keyboard-privacy-policy?usp=sharing",
   "versionHistory": [
+    {
+      "version": "6.0.1",
+      "date": "2026-12-31",
+      "changes": "* bug fixes and performance optimisation.\n* UI/UX Redesign."
+    },
     {
       "version": "5.2.4",
       "date": "2026-02-16",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-24T07:42:15.442Z"
+  "fetchedAt": "2027-01-01T08:35:52.117Z"
 }

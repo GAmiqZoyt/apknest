@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.4,
-  "ratings": 2470,
+  "ratings": 2474,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "18.6.7",
+  "version": "18.6.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 2, 2019",
-  "updated": "2026-12-18",
-  "recentChanges": "- Improved the Claim feature for a better user experience.\n- Added the ability to view transfer slips directly in compensation cards.\n- Added a close button when viewing transfer slips.\n- Displayed claimant information in compensation cards.\n- Fixed an issue with parcel photos not appearing in the claim gallery.",
+  "updated": "2026-12-30",
+  "recentChanges": "- Added Face ID / Fingerprint login.\n- Added device management in user profile.\n- Improved branch map search (up to 30 km).\n- Improved HalPay top-up and withdrawal processing.\n- Improved COD photo registration.\n- Enhanced app security and stability.\n- Fixed bugs and improved overall performance.",
   "playUrl": "https://play.google.com/store/apps/details?id=me.com.phoud.hal_logistics&hl=en&gl=us",
   "privacyPolicy": "https://halexpress.la/privacy",
   "versionHistory": [
+    {
+      "version": "18.6.8",
+      "date": "2026-12-30",
+      "changes": "- Added Face ID / Fingerprint login.\n- Added device management in user profile.\n- Improved branch map search (up to 30 km).\n- Improved HalPay top-up and withdrawal processing.\n- Improved COD photo registration.\n- Enhanced app security and stability.\n- Fixed bugs and improved overall performance."
+    },
     {
       "version": "18.6.7",
       "date": "2026-12-18",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-27T07:37:05.988Z"
+  "fetchedAt": "2027-01-01T08:29:49.234Z"
 }

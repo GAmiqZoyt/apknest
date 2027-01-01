@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "0.50.10",
+  "version": "0.50.16",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 24, 2026",
-  "updated": "2026-12-06",
-  "recentChanges": "• Adding a folder of books is faster",
+  "updated": "2026-12-30",
+  "recentChanges": "• The navigation buttons now hide while you read too, for a true full screen. You can switch this off in settings",
   "playUrl": "https://play.google.com/store/apps/details?id=com.omnibook&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/omnibookprivacypolicy/home",
   "versionHistory": [
+    {
+      "version": "0.50.16",
+      "date": "2026-12-30",
+      "changes": "• The navigation buttons now hide while you read too, for a true full screen. You can switch this off in settings"
+    },
     {
       "version": "0.50.10",
       "date": "2026-12-06",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-26",
-  "fetchedAt": "2026-12-26T07:31:02.568Z"
+  "fetchedAt": "2027-01-01T08:39:03.489Z"
 }

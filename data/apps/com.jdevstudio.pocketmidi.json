@@ -1,0 +1,153 @@
+{
+  "appId": "com.jdevstudio.pocketmidi",
+  "slug": "pocketmidi-midi-keyboard",
+  "title": "PocketMIDI: MIDI Keyboard",
+  "summary": "MIDI synthesizer &amp; piano app for Android. Plug in USB keyboard, auto-launches.",
+  "description": "PocketMIDI is a low-latency MIDI synthesizer and piano for Android, built for live performance. The core app is completely free — and everything it did for free before, it still does for free.\n\nPlug in a USB MIDI keyboard or play the on-screen keys: studio-quality sound with a latency target under 40 ms. No ads, no tracking, no subscription, no account.\n\n━━━━━━━━━━━━━━━━━━━━━━\nFREE — AND STAYING FREE\n━━━━━━━━━━━━━━━━━━━━━━\nNo trial, no sign-up:\n• Four built-in instruments — Grand Piano (Salamander V3, A0–C8), Strings, Dark Pad, Synthesizer\n• USB MIDI keyboards and the multi-touch on-screen keyboard, 96-voice polyphony, velocity and sustain pedal\n• Arpeggiator, chord mode, transpose, metronome\n• Full synth editor — waveforms, ADSR, filter\n• Presets: save, load, export, import\n• Recording with piano roll and playback, exported as WAV or M4A audio\n• Performance monitor and every setting\n\nNo feature that was free has been moved behind a purchase, and none will be.\n\n━━━━━━━━━━━━━━━━━━━━━━\nOPTIONAL ADD-ONS\n━━━━━━━━━━━━━━━━━━━━━━\nWant a bigger palette? 23 extra instruments are one-time purchases — buy them one at a time, or unlock all of them together. No subscription.\n\n• Keys — Upright Piano, Organ\n• Strings — Solo Violin, Violin Section, Viola Section, Cello Ensemble, Solo Contrabass, Harp\n• Brass — Trumpet, French Horn, Tenor Trombone\n• Woodwinds — Flute, Piccolo, Oboe, Clarinet, Bassoon\n• Percussion — Marimba, Xylophone, Glockenspiel, Tubular Bells, Timpani\n• Bass — Finger Bass, Pick Bass\n• Plus .mid export of your recordings, for editing as notes in a DAW — included with the all-sounds unlock\n\nPreview any add-on before you buy. Packs download on demand so the app stays small, then work offline like any built-in sound, with the same ADSR editor. Purchases are one-time and restore when you reinstall or change device.\n\n━━━━━━━━━━━━━━━━━━━━━━\nFEATURES IN DETAIL\n━━━━━━━━━━━━━━━━━━━━━━\nUSB MIDI — connect any class-compliant keyboard over OTG. Note on/off and sustain (CC64) route straight to the audio engine. Optional auto-launch on connect.\n\nON-SCREEN KEYBOARD — 2 octaves (C3–C5), up to 10 simultaneous touches, tap position sets velocity.\n\nARPEGGIATOR — patterns, rates including triplets, octave span, gate, latch. Tap-to-type BPM synced with the metronome. Chord mode fires full chords and arpeggios as you play.\n\nSYNTH EDITOR — sine, saw, square, triangle; ADSR (attack and decay 1 ms–4 s, sustain 0–100%, release 1 ms–8 s); low-pass filter with cutoff and resonance.\n\nPRESETS — name and save instrument and synth settings, recall them instantly mid-performance, export and import as JSON.\n\nRECORDING — real-time piano roll, fixed-timeline playback with a moving playhead, pinch to zoom, drag to seek.\n\nMETRONOME — 20–300 BPM; time signatures 2/4, 3/4, 4/4, 6/8, 7/8, 5/4; visual pulse.\n\nPERFORMANCE — live monitor for active voices, buffer size, sample rate, estimated latency and underruns.\n\n━━━━━━━━━━━━━━━━━━━━━━\nSUPPORT\n━━━━━━━━━━━━━━━━━━━━━━\nFree and paying users get the same support at the same priority. A bug in the free app is fixed with the same urgency as one affecting a purchase — buying doesn't move you up the queue, and not buying doesn't move you down it.\n\njdevstudiocomm@gmail.com\nhttps://pocketmidi.jdevstudio.app/support.html\n\n━━━━━━━━━━━━━━━━━━━━━━\nTECHNICAL\n━━━━━━━━━━━━━━━━━━━━━━\nOboe 1.9.0 (AAudio, OpenSL ES fallback) • ~4 ms buffer @ 192 frames, 48 kHz • automatic stream restart • Android 8.0+. Plays fully offline; the internet is used only to browse, preview and download add-ons.\n\nSalamander Grand Piano V3 samples by Alexander Holm, used under CC BY 3.0 with no modifications: https://creativecommons.org/licenses/by/3.0/",
+  "developer": "JdevStudio",
+  "developerWebsite": "https://pocketmidi.jdevstudio.app/",
+  "genre": "Music & Audio",
+  "genreId": "MUSIC_AND_AUDIO",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/0ljcrajjgwHKmthfFD7GHRRCQX-5X3kx1q6c4W22yqYZSiCOo94FyjIJnPHTesnk83DKuDH0rdXnW1UZyQMX",
+  "headerImage": "https://play-lh.googleusercontent.com/f_kNO0rGzzdbpxZSNCBOkNIcsVtzxEBA4xLjBCFYaYhAk1l7dVqfs0jzoGEV5sb6IhrGVLbH3jT0e3iwlgOz2A",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/NJnB-drHiXXv_cr33Za3Gxv0qTZ2zXG8YIebvvRj7jO2cPw2SJeIfceETS299VIWYN0Bv79wl5aacWcl2KToxw",
+    "https://play-lh.googleusercontent.com/bPkfsbvNCeS4QhRtnuQKeBcYR9ODE7LY31bdb7Gd1HcxTzjqXDkAUWhTx_yL7iRvEW24IdsEtFd6yutzKL7-ssE",
+    "https://play-lh.googleusercontent.com/LD-0QVCEAjtbn4iPIwqR6vVFSsuHD8EtCsiymLstPQ6Uaa_mcUYsdlZJgnqqUQpwddhFETJerK1NR-W4PwPVfcE",
+    "https://play-lh.googleusercontent.com/XsfFNJZFUu9N3aarOe9XZNr83TBmd3BODSAu2MB7a96EMpZZBprkkBMy_wRCM9m67wAR4TvYfKsklIIVQSPAxmY",
+    "https://play-lh.googleusercontent.com/XqqVmZcDL9rsqswwqRsgW3nztt98JMhYFcqyAPRROCFeue8bhFhTo2no28eXhEtX_zLqzB5ctOsFSv0aRuxmzQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZrsctAg9DDdDjRV9RzzzQ79-cQNlBXV07pqMmFIr8bFNHWx8qhZUAsIBN4hCoeRO4sHpoZKqFts24Vh1XfgjHyGJtpnVh9",
+    "https://play-lh.googleusercontent.com/AwCTpkZu98vNAAEZ03tWRiTxIoDe6mAKIjxZHuZaHSiwY5TY2WTSjvgPMXzKYrWY435rQOo3nfFSXrULGiH7y88",
+    "https://play-lh.googleusercontent.com/9v809Cl1_32njJwW7GanSxdlxwLYXOgrZy1cLFG7BvQLnlToH2RFWlSRjAf_mMMMIZ7WjI5KxQwyfmMGTiLbdw"
+  ],
+  "video": "",
+  "score": 4.7,
+  "ratings": 269,
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "version": "5.2.0",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Apr 3, 2026",
+  "updated": "2026-12-19",
+  "recentChanges": "🎶 **What’s New in PocketMIDI v5.2.0**\n\nWe’ve tuned up your synth experience for even smoother jam sessions!\n\n🎹 **No More Stuck Notes:** Releasing keys quickly or playing fast chords now works seamlessly—no rogue trailing sounds!\n🎵 **Pitch-Perfect Sustains:** Held notes now stay rock-solid on pitch for as long as you play them.\n\nPlug in your USB MIDI keyboard and keep creating! Loving PocketMIDI? Leave us a review! ⭐",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.jdevstudio.pocketmidi&hl=en&gl=us",
+  "privacyPolicy": "https://pocketmidi.jdevstudio.app/privacy.html",
+  "versionHistory": [
+    {
+      "version": "5.2.0",
+      "date": "2026-12-19",
+      "changes": "🎶 **What’s New in PocketMIDI v5.2.0**\n\nWe’ve tuned up your synth experience for even smoother jam sessions!\n\n🎹 **No More Stuck Notes:** Releasing keys quickly or playing fast chords now works seamlessly—no rogue trailing sounds!\n🎵 **Pitch-Perfect Sustains:** Held notes now stay rock-solid on pitch for as long as you play them.\n\nPlug in your USB MIDI keyboard and keep creating! Loving PocketMIDI? Leave us a review! ⭐"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pocketmidi-midi-keyboard/com.jdevstudio.pocketmidi",
+    "checkedAt": "2027-01-01T08:39:00.026Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "PocketMIDI APK for Android",
+    "metaDescription": "Download PocketMIDI APK to turn your Android device into a low-latency MIDI synthesizer and piano. Enjoy ad-free music creation.",
+    "intro": [
+      "PocketMIDI by JdevStudio is a music and audio application designed for Android users who want a reliable MIDI synthesizer and piano. Whether you are practicing at home or performing live, this tool offers responsive audio designed for musicians of all skill levels.",
+      "The application stands out by offering a completely free core experience without annoying advertisements, user tracking, or required accounts. You can easily plug in a USB keyboard or use the on-screen keys to start playing right away."
+    ],
+    "keyFeatures": [
+      {
+        "title": "USB MIDI and On-Screen Keyboard",
+        "text": "Connect any class-compliant keyboard using an OTG cable for direct routing, or use the multi-touch on-screen keyboard featuring 96-voice polyphony."
+      },
+      {
+        "title": "Built-in Instruments",
+        "text": "Start playing immediately with four included instruments: Grand Piano, Strings, Dark Pad, and Synthesizer."
+      },
+      {
+        "title": "Arpeggiator and Chord Mode",
+        "text": "Enhance your performance with customizable arpeggio patterns, tap-to-type BPM, and a chord mode that plays full chords instantly."
+      },
+      {
+        "title": "Full Synth Editor",
+        "text": "Shape your sound by adjusting waveforms, the ADSR envelope, and the low-pass filter with cutoff and resonance controls."
+      },
+      {
+        "title": "Recording and Exporting",
+        "text": "Record your sessions with a real-time piano roll and playback features, then export your creations as WAV or M4A audio files."
+      },
+      {
+        "title": "Metronome and Performance Monitor",
+        "text": "Keep time using a visual metronome with adjustable BPM and time signatures while tracking active voices and latency in real time."
+      }
+    ],
+    "benefits": [
+      "Enjoy an ad-free music creation environment.",
+      "Practice and perform offline without needing an internet connection.",
+      "Save, load, export, and import your custom presets easily.",
+      "Experience low-latency audio performance built for live playing.",
+      "Access core features completely free with no trial periods."
+    ],
+    "useCases": [
+      {
+        "title": "Live Performances",
+        "text": "Plug in a USB MIDI keyboard for reliable, low-latency synth and piano sounds during live music sets."
+      },
+      {
+        "title": "Practice and Jam Sessions",
+        "text": "Use the built-in instruments, metronome, and arpeggiator to practice timing and chords on the go."
+      },
+      {
+        "title": "Songwriting and Recording",
+        "text": "Record your musical ideas using the built-in piano roll and export them to audio formats for sharing."
+      }
+    ],
+    "pros": [
+      "Completely free core app with no ads or tracking",
+      "Low-latency audio engine targeting under 40 ms",
+      "Supports USB MIDI keyboards via OTG connection",
+      "Includes a comprehensive synth editor and arpeggiator"
+    ],
+    "cons": [
+      "Requires Android 8.0 or newer",
+      "Additional instrument sounds require optional one-time purchases"
+    ],
+    "whatsNew": "Version 5.2.0 improves jam sessions by fixing stuck notes when playing fast chords and ensuring sustained notes stay rock-solid on pitch.",
+    "faqs": [
+      {
+        "q": "Is PocketMIDI free to download and use?",
+        "a": "Yes, the core app is completely free, including four built-in instruments, the synth editor, recording tools, and more without any ads."
+      },
+      {
+        "q": "Is this original application safe to install?",
+        "a": "Yes, the application available here is original, unmodified, and safe to install on your compatible Android device."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "PocketMIDI requires Android 8.0 or a later version to run properly."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application contains no ads, tracking, subscriptions, or required account sign-ups."
+      },
+      {
+        "q": "Can I use PocketMIDI offline?",
+        "a": "Yes, the app plays fully offline. An internet connection is only needed if you wish to browse, preview, and download optional instrument add-ons."
+      },
+      {
+        "q": "Can I connect an external keyboard?",
+        "a": "Yes, you can plug in any class-compliant USB MIDI keyboard using an OTG cable."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "5.2.0",
+    "writtenAt": "2027-01-01T09:04:21.410Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-01",
+  "fetchedAt": "2027-01-01T08:38:59.770Z"
+}

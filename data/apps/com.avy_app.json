@@ -24,17 +24,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "3.0.69",
+  "version": "3.0.70",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 10, 2019",
-  "updated": "2026-12-08",
+  "updated": "2026-12-18",
   "recentChanges": "In this version of the app, we are releasing minor bug fixes and user experience improvements.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.avy_app&hl=en&gl=us",
   "privacyPolicy": "https://terms.avy.se/privacy/1.1/sv/",
   "versionHistory": [
+    {
+      "version": "3.0.70",
+      "date": "2026-12-18",
+      "changes": "In this version of the app, we are releasing minor bug fixes and user experience improvements."
+    },
     {
       "version": "3.0.69",
       "date": "2026-12-08",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-12",
-  "fetchedAt": "2026-12-20T06:27:58.211Z"
+  "fetchedAt": "2027-01-01T08:43:50.534Z"
 }

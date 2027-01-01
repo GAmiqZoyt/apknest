@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphanATZy4AFB3aTf8OafzNbOylFLbBW08yVrvdQBCO49F4TxSHAgxx-0H8XcU3TxgQ1xcpBzQASGkXtPEAFufiQxqhX8p3o"
   ],
   "video": "",
-  "score": 4.4,
-  "ratings": 152,
+  "score": 4.5,
+  "ratings": 168,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.6.1",
+  "version": "1.6.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 23, 2026",
-  "updated": "2026-12-26",
-  "recentChanges": "Bug fixes and improvements\n\n• Fixed the app sometimes closing when the floating controls disappear\n• Fixed the app sometimes closing if you exit the drawing tools while moving them\n• Fixed the countdown before recording being shown at the left edge of the screen",
+  "updated": "2026-12-28",
+  "recentChanges": "Bug fixes and improvements\n\n• Fixed the app closing when you picked a video, opened it and deleted it in the player\n• Fixed Undo in the player not going back to the video you had deleted (Android 10 and earlier)",
   "playUrl": "https://play.google.com/store/apps/details?id=biz.cloudex.android.screenrecorderpro&hl=en&gl=us",
   "privacyPolicy": "https://screenrecorderpro.cloud-ex.biz/privacy/",
   "versionHistory": [
+    {
+      "version": "1.6.2",
+      "date": "2026-12-28",
+      "changes": "Bug fixes and improvements\n\n• Fixed the app closing when you picked a video, opened it and deleted it in the player\n• Fixed Undo in the player not going back to the video you had deleted (Android 10 and earlier)"
+    },
     {
       "version": "1.6.1",
       "date": "2026-12-26",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-26T07:32:15.964Z"
+  "fetchedAt": "2027-01-01T08:40:00.993Z"
 }

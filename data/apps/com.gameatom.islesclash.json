@@ -25,17 +25,22 @@
   "ratings": 17,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
-  "adSupported": false,
-  "offersIAP": false,
+  "adSupported": true,
+  "offersIAP": true,
   "released": "May 29, 2026",
-  "updated": "2026-10-22",
-  "recentChanges": ". Improved level display\n. Adjusted mid-to-late game difficulty\n. Unit balance adjustments",
+  "updated": "2026-12-26",
+  "recentChanges": "fix bug",
   "playUrl": "https://play.google.com/store/apps/details?id=com.gameatom.islesclash&hl=en&gl=us",
-  "privacyPolicy": "http://www.hiboxgames.com/privacy",
+  "privacyPolicy": "https://www.voodoo.io/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-26",
+      "changes": "fix bug"
+    },
     {
       "version": "1.0.3",
       "date": "2026-10-22",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-29",
-  "fetchedAt": "2026-12-31T08:32:21.465Z"
+  "fetchedAt": "2027-01-01T08:43:10.807Z"
 }

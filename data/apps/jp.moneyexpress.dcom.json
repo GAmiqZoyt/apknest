@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4,
-  "ratings": 8967,
+  "ratings": 9022,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "5.13.0",
+  "version": "5.14.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 7, 2016",
-  "updated": "2026-12-10",
-  "recentChanges": "- Request a Digital Visa card for convenient online shopping.\n- Pay bills in the Philippines directly through the app.\n- Added support for Bengali.\n- Performance improvements and bug fixes for a smoother experience.",
+  "updated": "2026-12-28",
+  "recentChanges": "What&#39;s new in version 5.14?\n\n- Enhanced security with facial authentication and card information protection.\n- Upgraded card and DCOMPay experience, allowing you to choose the name printed on your Visa card.\n- Improved security for international money transfers.\n- Fixed issues with bank linking, PDF sharing, and bank search.\n\nUpdate now for a safer and more convenient DCOM experience!",
   "playUrl": "https://play.google.com/store/apps/details?id=jp.moneyexpress.dcom&hl=en&gl=us",
   "privacyPolicy": "https://sendmoney.co.jp/en/data-protection",
   "versionHistory": [
+    {
+      "version": "5.14.0",
+      "date": "2026-12-28",
+      "changes": "What&#39;s new in version 5.14?\n\n- Enhanced security with facial authentication and card information protection.\n- Upgraded card and DCOMPay experience, allowing you to choose the name printed on your Visa card.\n- Improved security for international money transfers.\n- Fixed issues with bank linking, PDF sharing, and bank search.\n\nUpdate now for a safer and more convenient DCOM experience!"
+    },
     {
       "version": "5.13.0",
       "date": "2026-12-10",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-28T08:36:20.655Z"
+  "fetchedAt": "2027-01-01T08:43:20.081Z"
 }

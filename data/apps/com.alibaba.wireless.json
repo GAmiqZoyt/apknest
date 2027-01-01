@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 2.8,
-  "ratings": 10352,
+  "ratings": 10387,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "11.75.40.0",
+  "version": "11.75.41.2",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.alibaba.wireless&hl=en&gl=us",
   "privacyPolicy": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20240910184040770/20240910184040770.html?spm=a1zaa.8161610.0.0.48e57179Kh3Tb9",
   "versionHistory": [
+    {
+      "version": "11.75.41.2",
+      "date": "2026-12-30",
+      "changes": "Fixed known issues and improved app performance and experience."
+    },
     {
       "version": "11.75.40.0",
       "date": "2026-12-24",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-31T08:18:51.488Z"
+  "fetchedAt": "2027-01-01T08:31:28.203Z"
 }

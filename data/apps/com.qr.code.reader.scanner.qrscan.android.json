@@ -11,7 +11,7 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/1t1MRTkAsLPveXC5sAQ61vSj8TqS-pVqjDwJ4AKet4P2MinlGv3HXsGWX-ln-eR5RadgqfJwQ4f_j79fIz8kQA",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphafkRRmsdDzhKifcEopc5lvp7aAPPrXrZ63ingENfRLuf1sz_s2itBqfUoMXBRRRlChmSeZEh8AfHCq1WyuxsP_usTR8kFr",
   "headerImage": "https://play-lh.googleusercontent.com/UCs89kKg8NPRHNFFo_GLde6HjZMHH4aXAyeSVQi58w2RXrOn5Iqz8Lnrb0L9ntDhLoTDWFPUWBMDvr4D53ad",
   "screenshots": [
     "https://play-lh.googleusercontent.com/q8vly664EpnPSGl4sd2g8jF0yoaMtATmzNoIj1oKyIECqv9WYgR5l-n4O6oa-ZgnsoL1mB1AGGsoAi4_ki-q",
@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 39126,
+  "ratings": 39269,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "3.27.0",
+  "version": "3.28.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.qr.code.reader.scanner.qrscan.android&hl=en&gl=us",
   "privacyPolicy": "https://qrscanner.com/atom/qrcodescanner/terms/privacypolicy.html",
   "versionHistory": [
+    {
+      "version": "3.28.0",
+      "date": "2026-12-24",
+      "changes": "Browse safely with every scan! With our new site safety verification, we&#39;ll check if a website is safe before you visit. Scanning just got smarter!"
+    },
     {
       "version": "3.27.0",
       "date": "2026-12-24",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-26",
-  "fetchedAt": "2026-12-26T07:31:40.056Z"
+  "fetchedAt": "2027-01-01T08:39:26.916Z"
 }

@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "5,000+",
   "minInstalls": 5000,
-  "version": "1.4.1",
+  "version": "1.4.2",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 30, 2026",
-  "updated": "2026-11-23",
-  "recentChanges": "• Rate Tetra without leaving the app\n• Small fixes and improvements",
+  "updated": "2026-12-28",
+  "recentChanges": "• Premium now unlocks reliably after purchase on more phones\n• Small fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.tetracalculator.app&hl=en&gl=us",
   "privacyPolicy": "https://tetracalculator.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.4.2",
+      "date": "2026-12-28",
+      "changes": "• Premium now unlocks reliably after purchase on more phones\n• Small fixes and improvements"
+    },
     {
       "version": "1.4.1",
       "date": "2026-11-23",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-26T07:33:29.430Z"
+  "fetchedAt": "2027-01-01T08:40:52.157Z"
 }

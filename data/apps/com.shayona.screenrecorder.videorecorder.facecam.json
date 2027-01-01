@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 8, 2026",
-  "updated": "2026-12-10",
-  "recentChanges": "Initial release of Screen Recorder - Facecam: record your screen with facecam, microphone or internal audio, pause and resume, and trim, crop or compress your videos.",
+  "updated": "2026-12-31",
+  "recentChanges": "Best release of Screen Recorder - Facecam: record your screen with facecam, microphone or internal audio, pause and resume, and trim, crop or compress your videos.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.shayona.screenrecorder.videorecorder.facecam&hl=en&gl=us",
   "privacyPolicy": "https://screen-recorder-facecam-pro.web.app/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-31",
+      "changes": "Best release of Screen Recorder - Facecam: record your screen with facecam, microphone or internal audio, pause and resume, and trim, crop or compress your videos."
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-10",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-26T07:32:21.373Z"
+  "fetchedAt": "2027-01-01T08:40:06.649Z"
 }

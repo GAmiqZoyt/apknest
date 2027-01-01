@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "1,000+",
   "minInstalls": 1000,
-  "version": "1.1.1",
+  "version": "1.1.2",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 28, 2026",
-  "updated": "2026-12-24",
-  "recentChanges": "• Fixed occasional startup audio leak when muted on Native ExoPlayer HW+ (c2.qti.avc.decoder)\n• Playlists: add entire folders, reorder tracks &amp; shuffle folders\n• Music Studio: fixed dock overlap, added Play All/Shuffle &amp; better lyrics matching\n• Smoother live video filters, persistent pinch-to-zoom &amp; tablet file picker fixes\n• Improved Android 15+ edge-to-edge layout &amp; display cutouts\n• Stability, subtitle &amp; Discover improvements",
+  "updated": "2027-01-01",
+  "recentChanges": "• Fixed blank screen when minimizing &amp; resuming video playback (MPV &amp; Native surface lifecycle hardening).\n• Fixed MPEG-4 &amp; legacy codecs (safe SW decode + auto SW retry) &amp; added 16+ missing formats (.rm, .alac, .ape, .wv, .aiff, .dsf, .wtv, .m4b, .ogm, etc.) across Manifest, NAS &amp; Streams.\n• Added WebM (VP8/VP9/AV1/Opus/Vorbis) local clip trimming.\n• Refreshed animated pill toggle switches with check badge &amp; haptics.\n• Fixed Music player nav bar padding.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.cmstudio.player&hl=en&gl=us",
   "privacyPolicy": "https://creativemindstudios7.blogspot.com/2026/02/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.1.2",
+      "date": "2027-01-01",
+      "changes": "• Fixed blank screen when minimizing &amp; resuming video playback (MPV &amp; Native surface lifecycle hardening).\n• Fixed MPEG-4 &amp; legacy codecs (safe SW decode + auto SW retry) &amp; added 16+ missing formats (.rm, .alac, .ape, .wv, .aiff, .dsf, .wtv, .m4b, .ogm, etc.) across Manifest, NAS &amp; Streams.\n• Added WebM (VP8/VP9/AV1/Opus/Vorbis) local clip trimming.\n• Refreshed animated pill toggle switches with check badge &amp; haptics.\n• Fixed Music player nav bar padding."
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-24",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-13",
-  "fetchedAt": "2026-12-31T08:02:07.756Z"
+  "fetchedAt": "2027-01-01T08:20:12.415Z"
 }

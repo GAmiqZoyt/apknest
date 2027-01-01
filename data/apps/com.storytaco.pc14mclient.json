@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.36",
+  "version": "1.0.38",
   "androidVersion": "7.1",
   "contentRating": "Teen",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 10, 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "recentChanges": "- fixed some bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.storytaco.pc14mclient&hl=en&gl=us",
   "privacyPolicy": "https://storytaco.com/other/privacy_eng.php",
   "versionHistory": [
+    {
+      "version": "1.0.38",
+      "date": "2026-12-24",
+      "changes": "- fixed some bugs."
+    },
     {
       "version": "1.0.36",
       "date": "2026-12-15",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-20T06:35:30.551Z"
+  "fetchedAt": "2027-01-01T08:44:37.026Z"
 }

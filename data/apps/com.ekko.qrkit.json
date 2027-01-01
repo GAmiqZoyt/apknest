@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.8.18",
+  "version": "1.8.20",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 25, 2025",
-  "updated": "2026-12-23",
-  "recentChanges": "🎉 QRKit 1.8.18\n\n✨ NEW\n• Scan more barcode types: Han Xin, DotCode, MaxiCode &amp; postal codes\n  (POSTNET, PLANET, RM4SCC, KIX, Australia Post, Japan Post, Intelligent Mail, Mailmark, Korea Post)\n\n🔧 IMPROVEMENTS\n• Postal codes and MaxiCode scan faster and more accurately\n• Camera scanning stays smooth while looking for specialized codes\n• Album photos are scanned noticeably faster\n• Cleaner scan results for shipping labels\n• More accurate barcode type names in results",
+  "updated": "2026-12-27",
+  "recentChanges": "🎉 QRKit 1.8.20\n\n✨ NEW\n• Share images to QRKit from other apps — it scans the image and highlights detected codes\n• Images with multiple codes: tap a highlighted dot to open the result you want\n\n🔧 IMPROVEMENTS\n• Rebuilt still-image scanning engine — faster album and shared-image decoding\n• Better recognition of photos of screens, resized, compressed &amp; blurry images\n• Faster postal code and special barcode format recognition\n• Improved multi-code detection in large images",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ekko.qrkit&hl=en&gl=us",
   "privacyPolicy": "https://barcodekit.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.8.20",
+      "date": "2026-12-27",
+      "changes": "🎉 QRKit 1.8.20\n\n✨ NEW\n• Share images to QRKit from other apps — it scans the image and highlights detected codes\n• Images with multiple codes: tap a highlighted dot to open the result you want\n\n🔧 IMPROVEMENTS\n• Rebuilt still-image scanning engine — faster album and shared-image decoding\n• Better recognition of photos of screens, resized, compressed &amp; blurry images\n• Faster postal code and special barcode format recognition\n• Improved multi-code detection in large images"
+    },
     {
       "version": "1.8.18",
       "date": "2026-12-23",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-26",
-  "fetchedAt": "2026-12-26T07:31:44.416Z"
+  "fetchedAt": "2027-01-01T08:39:29.656Z"
 }

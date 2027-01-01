@@ -25,17 +25,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "0.1.6",
+  "version": "0.1.8",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 9, 2026",
-  "updated": "2026-12-24",
-  "recentChanges": "Améliorations et corrections de bugs.",
+  "updated": "2026-12-31",
+  "recentChanges": "Trouvez plus facilement votre profession. Amélioration et correction de bugs.",
   "playUrl": "https://play.google.com/store/apps/details?id=ml.dgt.sigidolo&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/sigi-dolo-confidentialite",
   "versionHistory": [
+    {
+      "version": "0.1.8",
+      "date": "2026-12-31",
+      "changes": "Trouvez plus facilement votre profession. Amélioration et correction de bugs."
+    },
     {
       "version": "0.1.6",
       "date": "2026-12-24",
@@ -157,5 +162,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-28T08:23:12.530Z"
+  "fetchedAt": "2027-01-01T08:32:49.158Z"
 }

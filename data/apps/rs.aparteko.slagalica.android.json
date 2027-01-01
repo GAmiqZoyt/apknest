@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/embed/DajGzP73hCc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.1,
-  "ratings": 108520,
+  "ratings": 108550,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.102",
+  "version": "3.104",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 16, 2014",
-  "updated": "2026-11-09",
+  "updated": "2026-12-21",
   "recentChanges": "U ovom ažuriranju smo se fokusirali na poboljšanje stabilnosti i otklanjanje bagova.\nIspravili smo nekoliko problema koji su uticali na igranje i dodatno optimizovali rad igre kako bi sve teklo glatko.\nHvala što igrate i podržavate naš rad.",
   "playUrl": "https://play.google.com/store/apps/details?id=rs.aparteko.slagalica.android&hl=en&gl=us",
   "privacyPolicy": "http://www.slagalica-online.com/Privacy_Policy.html",
   "versionHistory": [
+    {
+      "version": "3.104",
+      "date": "2026-12-21",
+      "changes": "U ovom ažuriranju smo se fokusirali na poboljšanje stabilnosti i otklanjanje bagova.\nIspravili smo nekoliko problema koji su uticali na igranje i dodatno optimizovali rad igre kako bi sve teklo glatko.\nHvala što igrate i podržavate naš rad."
+    },
     {
       "version": "3.102",
       "date": "2026-11-09",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:33:45.042Z"
+  "fetchedAt": "2027-01-01T08:44:24.795Z"
 }

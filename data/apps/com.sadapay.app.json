@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/etp_FZqggriTNo5adbwh-A1lcmgINTAjOJmCGSB9hAVRL0-xNH8DbNclTNGiopQQsEbTnNHLBPlgMYH8-Z4o-es"
   ],
   "video": "",
-  "score": 4.3,
-  "ratings": 176662,
+  "score": 4.4,
+  "ratings": 180549,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "1.0.60230",
+  "version": "1.0.60279",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Apr 18, 2022",
-  "updated": "2026-12-23",
+  "updated": "2026-12-31",
   "recentChanges": "We’ve fine-tuned the app with minor bug fixes and optimizations to keep things running smoothly.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sadapay.app&hl=en&gl=us",
   "privacyPolicy": "https://sadapay.pk/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.60279",
+      "date": "2026-12-31",
+      "changes": "We’ve fine-tuned the app with minor bug fixes and optimizations to keep things running smoothly."
+    },
     {
       "version": "1.0.60230",
       "date": "2026-12-23",
@@ -61,7 +66,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2027-01-01T08:19:55.593Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "SadaPay APK: Simple Digital Payments and Cards",
@@ -157,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-25T08:10:04.964Z"
+  "fetchedAt": "2027-01-01T08:19:55.282Z"
 }

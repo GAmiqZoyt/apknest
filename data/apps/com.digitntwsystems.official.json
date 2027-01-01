@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 6041,
+  "ratings": 6408,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Oct 22, 2026",
-  "updated": "2026-12-19",
-  "recentChanges": "- Приложение теперь работает заметно быстрее и плавнее.\n- Оптимизировано использование ресурсов устройства.\n- Снижен расход заряда батареи при активной работе и в фоне.",
+  "updated": "2026-12-31",
+  "recentChanges": "- Улучшена скорость работы приложения.\n- Исправлены ошибки.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.digitntwsystems.official&hl=en&gl=us",
   "privacyPolicy": "https://digitntwsystems.com/oflvpn/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-31",
+      "changes": "- Улучшена скорость работы приложения.\n- Исправлены ошибки."
+    },
     {
       "version": "1.2.4",
       "date": "2026-12-19",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-29T08:32:28.995Z"
+  "fetchedAt": "2027-01-01T08:36:23.642Z"
 }

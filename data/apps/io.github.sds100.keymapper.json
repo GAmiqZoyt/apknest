@@ -1,0 +1,154 @@
+{
+  "appId": "io.github.sds100.keymapper",
+  "slug": "key-mapper",
+  "title": "Key Mapper",
+  "summary": "Make shortcuts for ANYTHING! Remap volume, power, keyboard, or floating buttons!",
+  "description": "Make custom macros on your keyboard or gamepad, make on-screen buttons in any app, and unlock new functionality from your volume buttons!\n\nKey Mapper supports a huge variety of buttons and keys*:\n\n- ALL your phone buttons (volume AND side key)\n- Game controllers (D-pad, ABXY, and most others)\n- Keyboards\n- Headsets and headphones\n- Fingerprint sensor\n\nNot enough keys? Design your own on-screen button layouts and remap those just like real keys!\n\n\nWhat shortcuts can I make?\n--------------------------\n\nWith over 100 individual actions, the sky is the limit.\nBuild complex macros with screen taps and gestures, keyboard inputs, open apps, control media, and even send intents directly to other apps.\n\n\nHow much control do I have?\n---------------------------\n\nTRIGGERS: You decide how to trigger a key map. Long press, double press, press as many times as you like! Combine keys on different devices, and even include your on-screen buttons.\n\nACTIONS: Design specific macros for what you want to do. Combine over 100 actions, and choose the delay between each one. Set repeating actions to automate and speed up slow tasks.\n\nCONSTRAINTS: You choose when key maps should run and when they shouldn't. Only need it in one specific app? Or when media is playing? On your lockscreen? Constrain your key maps for maximum control.\n\n* Most devices are already supported, with new devices being added over time. Let us know if it's not working for you and we can prioritize your device.\n\nNot currently supported:\n - Mouse buttons\n - Joysticks and triggers (LT,RT) on gamepads\n\n\nSecurity and accessibility services\n---------------------------\n\nThis app includes our Key Mapper Accessibility service that uses the Android Accessibility API to detect the app in focus and adapt key presses to user-defined key maps. It is also used to draw assistive Floating Button overlays on top of other apps.\n\nBy accepting to run the accessibility service, the app will monitor key strokes while you're using your device. It will also emulate swipes and pinches if you are using those actions in the app.\n\nIt will NOT collect any user data or connect to the internet to send any data anywhere.\n\nOur accessibility service is only triggered by the user when pressing a physical key on their device. It can be turned off any time by the user in the system accessibility settings.\n\nCome say hi in our Discord community!\nkeymapper.app/discord\n\nSee the code for yourself! (Open source)\ngithub.com/keymapperorg/KeyMapper\n\nRead the documentation:\nkeymapper.app",
+  "developer": "sds100",
+  "developerWebsite": "https://docs.keymapper.app/",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/2fxrXQ0nijQGn1wQvEhzmbEvG95fCaq-Dsfs21YdElspco-IONaSHP04BDgA6Z5nLRGaL1WCJ96dhD5QigrjIQ",
+  "headerImage": "https://play-lh.googleusercontent.com/vnQkmr94vrJJIjQe6pAzgLSQ90ol5hsL_EdkOaZuKA3OO-0vj4pDZ9b_C454Qi20u3-cF76QkeXe28OW4wm3",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/ohuQ0QFrjD_oeObIeOqLHLPQtikm20XXwLJw4T2ba_ul-f_cWcO964A6NCBjGdOc_FBRLjKYVZ3kfjphVTrV",
+    "https://play-lh.googleusercontent.com/-OP2QPO-AQC8wRVl-DXFbkYKTF-mKUGUHVz42aniF_YPTk0dNwTQFbTABIEWgliXmtXdHaq29bq6E7Yv80L4Ig",
+    "https://play-lh.googleusercontent.com/xwCZpxnSYXW96ra6-PSZxoclvvR_PBwkfM2bthMVKxP4MByGVB0j9cvxiOf1svV8rDHCOjKyDGfzbzO5JUvpaOo",
+    "https://play-lh.googleusercontent.com/MzmXadUeh5cu4de0alC6rja9vyeQONSEY8aVJt-Ac5of1wctahD1Q_Okzh2QEF9uh9ug1cUBJAY63VGDFgEykQ",
+    "https://play-lh.googleusercontent.com/f1xc9g2C_Yjp99U5bdpR9qv7-uFyH1t3x2LUWF7PaRT5CupN6Jjb-4rCByvbm2U5TRo5AgHVyUId7CDpSlzmLyE",
+    "https://play-lh.googleusercontent.com/ztsbbYD1YMBDd4ppXhg64sqhpURdCrnfNJcdMj11tyIPUsEt8Gfg0GZPL7K2na160xOsWKZJ2BydPC7hYzEbpPI",
+    "https://play-lh.googleusercontent.com/wUugWjzsOudL3TEQQrKiEIEAhMOKBA1MPhZMPDzuwdoZnj3kvzBcMSYtp46lZNDu0P5TtErAy-sDsasDgfUlnQ",
+    "https://play-lh.googleusercontent.com/2P2mNGQFNIKX0Omk1yWpk9Fjtp3WyoreA_MhtkuZ76VuLQ0bgfVNKI06QSjRklKy9IrxaS50lLui_GpjKjq0QQ"
+  ],
+  "video": "https://www.youtube.com/watch?v=v7l2JYP14L0",
+  "score": 3.4,
+  "ratings": 28847,
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "version": "4.7.3",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Jul 27, 2019",
+  "updated": "2026-12-19",
+  "recentChanges": "• Variables: add to, subtract from or set variables\n• Custom key map names and sort key maps by name\n• Do Not Disturb constraint\n• Broadcast whether mappings are paused so other apps can respond\n• Undo and redo changes when configuring a key map\n• Expert Mode and floating button fixes\n• Many other bug fixes and improvements\n\n📖 View the complete changelog at: http://keymapper.app/changelog",
+  "playUrl": "https://play.google.com/store/apps/details?id=io.github.sds100.keymapper&hl=en&gl=us",
+  "privacyPolicy": "https://keymapperorg.github.io/KeyMapperDocs/privacy-policy/",
+  "versionHistory": [
+    {
+      "version": "4.7.3",
+      "date": "2026-12-19",
+      "changes": "• Variables: add to, subtract from or set variables\n• Custom key map names and sort key maps by name\n• Do Not Disturb constraint\n• Broadcast whether mappings are paused so other apps can respond\n• Undo and redo changes when configuring a key map\n• Expert Mode and floating button fixes\n• Many other bug fixes and improvements\n\n📖 View the complete changelog at: http://keymapper.app/changelog"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/key-mapper/io.github.sds100.keymapper",
+    "checkedAt": "2027-01-01T08:38:45.800Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Key Mapper APK for Android - Free Download",
+    "metaDescription": "Download the official Key Mapper APK to customize your Android device. Remap volume keys, power buttons, keyboards, and create custom shortcuts easily.",
+    "intro": [
+      "Key Mapper by sds100 is a handy personalization app designed for Android users who want to take control of their device buttons and shortcuts. Whether you want to remap your volume keys, power button, keyboard, or headset, this application helps you make your device work just the way you like.",
+      "Standing out with over 100 individual actions and extensive trigger options, the app lets you build complex macros, set up floating on-screen buttons, and apply constraints so your shortcuts only work when you want them to."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Button Remapping",
+        "text": "Remap physical device keys including volume buttons, side keys, keyboards, headsets, headphones, and fingerprint sensors."
+      },
+      {
+        "title": "On-Screen Buttons",
+        "text": "Design your own custom floating button layouts on your screen and remap them just like physical keys."
+      },
+      {
+        "title": "Flexible Triggers",
+        "text": "Choose how your key maps launch by setting double presses, long presses, or repeating actions to speed up tasks."
+      },
+      {
+        "title": "Smart Constraints",
+        "text": "Set rules for when your key maps should run, such as limiting them to specific apps, the lockscreen, or when media is playing."
+      },
+      {
+        "title": "Complex Macros",
+        "text": "Combine screen taps, gestures, keyboard inputs, and app launching with custom delays between each action."
+      },
+      {
+        "title": "Game Controller Support",
+        "text": "Works with a variety of game controllers including the D-pad and ABXY buttons."
+      }
+    ],
+    "benefits": [
+      "Get more use out of your existing device buttons.",
+      "Automate slow or repetitive tasks with custom macros.",
+      "Create floating buttons for easy access on any screen.",
+      "Control your media and open apps much faster.",
+      "Tailor device behavior to specific apps and situations."
+    ],
+    "useCases": [
+      {
+        "title": "Quick App Launching",
+        "text": "Set your volume or side keys to open your most frequently used apps instantly with a double press."
+      },
+      {
+        "title": "Gaming Shortcuts",
+        "text": "Map custom macros to your game controller or keyboard to streamline your gameplay."
+      },
+      {
+        "title": "Screen Navigation",
+        "text": "Design custom on-screen floating buttons to perform swipes, pinches, or taps when physical reach is difficult."
+      }
+    ],
+    "pros": [
+      "Supports a wide variety of buttons and game controllers",
+      "Contains no advertisements",
+      "Open source code available for review",
+      "Highly customizable triggers and constraints"
+    ],
+    "cons": [
+      "Requires the Android Accessibility service to function properly",
+      "Does not currently support mouse buttons or gamepad triggers like LT and RT",
+      "Rating of 3.4 indicates it may take some setup and getting used to"
+    ],
+    "whatsNew": "The latest version 4.7.3 adds variables support, custom key map names with sorting, a Do Not Disturb constraint, undo and redo tools, and various bug fixes.",
+    "faqs": [
+      {
+        "q": "Is Key Mapper free to download?",
+        "a": "Yes, the app is free to download and use, with optional in-app purchases available."
+      },
+      {
+        "q": "Is this app safe to use?",
+        "a": "Yes, it is safe. The accessibility service it uses does not collect user data or connect to the internet to send any information anywhere."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 8.0 or newer to run."
+      },
+      {
+        "q": "Does it contain ads?",
+        "a": "No, the application does not contain any advertisements."
+      },
+      {
+        "q": "Can I use it with a game controller?",
+        "a": "Yes, it supports game controllers like the D-pad and ABXY buttons, though joysticks and triggers like LT and RT are not currently supported."
+      },
+      {
+        "q": "Do I need to grant accessibility permissions?",
+        "a": "Yes, the app requires an accessibility service to detect the app in focus, monitor keystrokes, and draw floating button overlays."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "4.7.3",
+    "writtenAt": "2027-01-01T08:48:24.931Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-01",
+  "fetchedAt": "2027-01-01T08:38:45.545Z"
+}

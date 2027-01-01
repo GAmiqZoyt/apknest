@@ -1,0 +1,158 @@
+{
+  "appId": "com.zeule.hegemonlauncher",
+  "slug": "hegemon-smart-tv-launcher",
+  "title": "Hegemon - Smart TV Launcher",
+  "summary": "Smart Android TV launcher with Trakt, Simkl and Wetrakr",
+  "description": "SMART TV LAUNCHER FOR ANDROID TV & GOOGLE TV\n\nHegemon is a free launcher for Android TV and Google TV that puts your content first: personalized rows, smart recommendations, Trakt, Simkl and WeTrakr sync, and a fast home screen built for the remote. Playing content is the only paid part, and it starts with a 7-day free trial (see Pricing).\n\nHOME SCREEN\n- Custom rows and categories: choose what to show, in which order and from where\n- Rows from your streaming apps (Android TV channels, Watch Next), Trakt, Simkl, WeTrakr and your own lists\n- Your Plex, Jellyfin and Emby libraries as rows, with the latest additions and direct play\n- Spotlight with trending titles and series currently on the air\n- Weather and clock tiles\n\nDISCOVER\n- Powerful filters, sorting and themes: superhero, heist, time travel, true story and more\n- Genre and mood browsing, actor and director based recommendations\n- Optional AI chat: say what you feel like watching and get suggestions\n\nTRAKT, SIMKL & WETRAKR\n- Trakt, Simkl and WeTrakr integration: sync your watchlist, history and progress with the tracker you use\n- Watch Next that stays up to date, with the option to remove progress everywhere\n- Favorites and custom lists\n\nPLAYER\n- Built-in player with subtitles, audio selection and other features\n- Works with external players and apps such as Stremio and Syncler\n\nWATCH TOGETHER\n- Link your own devices and sync settings, rows and lists between them\n- Add friends, share recommendations and create rooms\n- Watch party: play in sync with friends, chat by voice and move to the next episode together\n\nSCREENSAVER\n- Beautiful photos from around the world, art and space, or pictures from your own folder\n- Clock and weather, slow motion and transitions\n- Designed to protect OLED screens: elements move on their own and never stay in one place\n- Can also be chosen as the system screensaver\n\nPRIVACY\nHegemon does not collect your data and has no analytics or tracking. Your settings and history stay on your device. Social features are optional and off by default: they connect your devices and friends directly (peer to peer), so your device can reveal its IP address to the devices it connects to, and everything exchanged is encrypted. The services you choose to connect (Trakt, Simkl, WeTrakr, Plex, Jellyfin, Emby, your addons and the AI chat) are third-party services with their own terms and privacy policies, which Hegemon does not control.\n\nPRICING\nThe launcher is free. Playing content requires a subscription of 1 EUR per month, and you can try it free for 7 days first. Prices may vary by country.\n\nPERFECT FOR\n- Android TV boxes and Smart TVs\n- Google TV (Chromecast with Google TV)\n- NVIDIA Shield TV\n- Anyone who wants control over their TV home screen\n\nHegemon is not affiliated with Trakt, Simkl, Plex, Jellyfin, Emby, Stremio, Syncler or any streaming service. Hegemon does not host or provide any content.",
+  "developer": "Arsenie Bogdan Aurel",
+  "developerWebsite": "https://hegemonlauncher.xyz",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/GhKvJpK3NQsVgYLNZqbnqXwuZjwGQo4DNr8GIsvieukqJL2jXTOwdb9PPusk-n-cSws4awzz7Au_b2IA8fSdrg",
+  "headerImage": "https://play-lh.googleusercontent.com/RtUzDn1iaG8pNcXFJIpVuK78iIesy-pDwLfKqgBSn-zvuwE7f52-jOMPuKh-ibJlxKYO1FwK3zNXtC1JuW61Aw",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/DH7nMV6C7bb7KEbTwvBr0okBd8ausUQSxBXLye_9ZMVJelcXmS8CiLGiLsdLc21sC4lMv4biDfYIP3ZI86Jj-A",
+    "https://play-lh.googleusercontent.com/vHV3b-ZVqJnyynUeGuHkl1SEvf6XwRIZ8c2r4A8l9q4MjR8gaVBNFuTJRpPJXJVwllcNn_TAQgvTKSAJJooazQ",
+    "https://play-lh.googleusercontent.com/HA_DxZq-tXoZn-45-rDXvQd8iqVbmt-DkLEq2ONYjSkytasxXO7N9QgV0N3ESKLAf57NPvudxGWV4sce2g5A-uc",
+    "https://play-lh.googleusercontent.com/XVbGhDhqd3Crsj5-seevGSE9T2S-Xm0Re_B1dyHx5j217Tpf7Q4eBHyla8UIZQRXPcOA7kwcBSyra05idbouUg",
+    "https://play-lh.googleusercontent.com/QEC8zdveYncyldhx4ZT3dQQSfGP4W7eOGYUVmeqisib3Q1OTKoUAvZhG_-VfvwmgIjafXjVt8veB-Gh_g6hI4w",
+    "https://play-lh.googleusercontent.com/nNA7Nw6OuvWfkMP6sYpPkyz8UnDSqwui7cM6iyJHa6dZdmT3Q28Hoadfb0iXa0p6WqHFBYJhFne2_sjwBJ5GJQ",
+    "https://play-lh.googleusercontent.com/b-EjKy7mrThJns9hXnyrKvjZVzi5ut02pgfIii6EyDVQJaZd3KmdDUc-2MFVWUf8ttl4W9V0xn5kUnXgsBZ_IbE",
+    "https://play-lh.googleusercontent.com/wSEfwxQr80icsr-q5Q6fjIbX2klkM8d2peg2hiEE1Rbrsz7VQ92pRTVwPAZNz-PY5hCB_CS56OysGCK03i4-HA"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "version": "1.11.13",
+  "androidVersion": "7.0",
+  "contentRating": "Teen",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Oct 11, 2025",
+  "updated": "2026-11-09",
+  "recentChanges": "fixes and small new features",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.zeule.hegemonlauncher&hl=en&gl=us",
+  "privacyPolicy": "https://hegemonlauncher.xyz/privacy/",
+  "versionHistory": [
+    {
+      "version": "1.11.13",
+      "date": "2026-11-09",
+      "changes": "fixes and small new features"
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2027-01-01T08:23:50.585Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Hegemon - Smart TV Launcher APK for Android TV",
+    "metaDescription": "Download Hegemon - Smart TV Launcher APK to organize your Android TV and Google TV home screen with custom rows, sync trackers, and media libraries.",
+    "intro": [
+      "Hegemon - Smart TV Launcher is a personalization app designed by Arsenie Bogdan Aurel for Android TV and Google TV users. It works well with devices like NVIDIA Shield TV, Chromecast with Google TV, and other Smart TVs to help you take complete control of your television home screen.",
+      "The application lets you arrange your favorite streaming content, organize custom rows, and connect with media platforms and tracking services like Trakt, Simkl, and WeTrakr. It provides a clean interface built specifically for remote control navigation without tracking your personal data."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Custom Home Screen Rows",
+        "text": "Arrange your favorite categories, streaming apps, and personal lists in any order you prefer."
+      },
+      {
+        "title": "Tracker Synchronization",
+        "text": "Keep your watchlists, history, and viewing progress up to date by connecting to Trakt, Simkl, and WeTrakr."
+      },
+      {
+        "title": "Media Library Integration",
+        "text": "Bring your personal Plex, Jellyfin, and Emby media collections directly to your main screen with direct playback support."
+      },
+      {
+        "title": "Discovery and AI Recommendations",
+        "text": "Find new shows using advanced filters, mood categories, or optional AI chat suggestions based on what you feel like watching."
+      },
+      {
+        "title": "Built-in and External Players",
+        "text": "Enjoy your media using the integrated video player that supports subtitles and audio choices, or use supported external apps."
+      },
+      {
+        "title": "Watch Together Rooms",
+        "text": "Sync viewing sessions with friends, chat using voice features, and link your own devices together securely."
+      },
+      {
+        "title": "OLED-Safe Screensaver",
+        "text": "Display beautiful photos, space imagery, or your own pictures with shifting elements designed to protect sensitive screens."
+      }
+    ],
+    "benefits": [
+      "Organize your television home screen exactly how you want it.",
+      "Sync viewing progress across multiple tracking platforms automatically.",
+      "Protect your privacy with zero built-in analytics or data collection.",
+      "Access multiple media server libraries from a single interface.",
+      "Enjoy a user interface designed specifically for standard TV remote controls."
+    ],
+    "useCases": [
+      {
+        "title": "Organizing Multiple Streaming Services",
+        "text": "Bring content from various streaming channels, watch next lists, and personal media servers together into one custom layout on your Smart TV."
+      },
+      {
+        "title": "Tracking Shows and Movies",
+        "text": "Keep your watched history and watchlists fully synchronized across Trakt, Simkl, and WeTrakr without switching between different apps."
+      },
+      {
+        "title": "Hosting Virtual Watch Parties",
+        "text": "Link up with friends to watch videos in sync, chat by voice, and move to the next episode together from different locations."
+      }
+    ],
+    "pros": [
+      "No built-in analytics or tracking to protect your privacy",
+      "Extensive customization options for rows and categories",
+      "Supports integration with Plex, Jellyfin, Emby, and popular tracking services",
+      "Includes a screen-protecting screensaver mode for OLED displays"
+    ],
+    "cons": [
+      "Playing content requires a paid subscription after the 7-day free trial",
+      "Social and peer-to-peer features may reveal your IP address to connected devices",
+      "Requires Android 7.0 or higher to install and run"
+    ],
+    "whatsNew": "This update includes general bug fixes and small new features to improve overall launcher stability.",
+    "faqs": [
+      {
+        "q": "Is the Hegemon launcher free to download?",
+        "a": "Yes, downloading the app and using the launcher interface is free. However, playing content requires a paid subscription after a 7-day free trial."
+      },
+      {
+        "q": "Is Hegemon safe to use?",
+        "a": "Yes, the app does not collect your personal data and has no internal analytics or tracking. Local settings and history remain safely on your device."
+      },
+      {
+        "q": "Does this work on Android TV?",
+        "a": "Yes, it is specifically designed for Android TV boxes, Google TV devices, NVIDIA Shield TV, and general Smart TVs running Android 7.0 or newer."
+      },
+      {
+        "q": "Does Hegemon host any media content?",
+        "a": "No, Hegemon does not host or provide any media content and is not affiliated with any streaming services."
+      },
+      {
+        "q": "Can I use my Plex or Jellyfin libraries?",
+        "a": "Yes, you can add your Plex, Jellyfin, and Emby libraries as custom rows on your home screen for direct playback."
+      },
+      {
+        "q": "How does the privacy policy handle social features?",
+        "a": "Social features are entirely optional and turned off by default. When enabled, they connect your devices and friends directly using peer-to-peer encryption."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "1.11.13",
+    "writtenAt": "2027-01-01T09:06:59.854Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-01",
+  "fetchedAt": "2027-01-01T08:23:50.312Z"
+}

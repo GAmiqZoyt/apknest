@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100+",
   "minInstalls": 100,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 28, 2026",
-  "updated": "2026-12-08",
-  "recentChanges": "New: try SmoothRec instantly on a sample recording. Free exports now end with a short SmoothRec card and share with a link to the app. New yearly Pro plan. Small improvements and fixes.",
+  "updated": "2026-12-30",
+  "recentChanges": "• Auto-zoom finds your taps far more reliably, and the camera arrives as you tap\n• Fixed crashes when recording on some phones\n• Smoother, true 720p and 1080p exports, and more reliable 4K on phones that support it\n• New Pro screen, and you can switch plans in the app\n• Free exports no longer change your project&#39;s Pro look",
   "playUrl": "https://play.google.com/store/apps/details?id=com.sdcode.smoothrec&hl=en&gl=us",
   "privacyPolicy": "https://aosp-insider.github.io/privacy-policies/smoothrec/",
   "versionHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-30",
+      "changes": "• Auto-zoom finds your taps far more reliably, and the camera arrives as you tap\n• Fixed crashes when recording on some phones\n• Smoother, true 720p and 1080p exports, and more reliable 4K on phones that support it\n• New Pro screen, and you can switch plans in the app\n• Free exports no longer change your project&#39;s Pro look"
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-08",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:17.150Z"
+  "fetchedAt": "2027-01-01T08:44:38.527Z"
 }

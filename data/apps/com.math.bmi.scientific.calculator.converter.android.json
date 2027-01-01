@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 316,
+  "ratings": 345,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.23",
+  "version": "1.24",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
-  "adSupported": false,
+  "adSupported": true,
   "offersIAP": false,
   "released": "Jun 9, 2026",
-  "updated": "2026-12-09",
-  "recentChanges": "Bug fixes and stability improvements.",
+  "updated": "2026-12-31",
+  "recentChanges": "• More accurate results for percentages, negative numbers and repeated &quot;=&quot;\n• Tap a sum in History to use it again\n• Delete only the history items you choose\n• The keypad no longer moves when an ad loads\n• Currency rates load more reliably and show their time and source",
   "playUrl": "https://play.google.com/store/apps/details?id=com.math.bmi.scientific.calculator.converter.android&hl=en&gl=us",
   "privacyPolicy": "https://saaistudioprivacypolicy.blogspot.com/2026/04/privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "1.24",
+      "date": "2026-12-31",
+      "changes": "• More accurate results for percentages, negative numbers and repeated &quot;=&quot;\n• Tap a sum in History to use it again\n• Delete only the history items you choose\n• The keypad no longer moves when an ad loads\n• Currency rates load more reliably and show their time and source"
+    },
     {
       "version": "1.23",
       "date": "2026-12-09",
@@ -145,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-26T07:33:33.954Z"
+  "fetchedAt": "2027-01-01T08:40:34.792Z"
 }

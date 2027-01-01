@@ -5,7 +5,7 @@
   "summary": "Online kite game: give it line, cut it, and fly kites in the neighborhood sky!",
   "description": "Manda Busca is an online kite game made by people who grew up on the rooftop. Launch your kite, let out the line at the right time, and cut your opponent's line before they cut yours.\n\n★ REAL-TIME ONLINE KITES\nEnter a room and battle with kite flyers from all over Brazil in the neighborhood, on the beach, and in the mountains. Each map has its own wind and its own way of fighting.\n\n★ CUT AND TRIM\nThe cut is determined by the physics of the line, not luck: angle, speed, and the timing of letting out or pulling the line. Cut? Trim the fallen kite before someone else catches it.\n\n★ RANKED DUEL\nFace off against another kite flyer in a 1v1 and climb the ranks: Iron, Bronze, Silver, Gold, Emerald, Diamond, Amethyst, Challenger, and, at the very top, King of the Sky.\n\n★ TEAM ELIMINATION\nGather your group in 2v2, 3v3, or 5v5 and compete in the sky team against team. Assemble your clan and invite your friends.\n\n★ YOUR KITE COLLECTION\nKites: Ray, Fish, Carioca, Paulista, Bico, and many others, with colors, lines, and reels to customize them to your liking.\n\n★ ALSO WITHOUT INTERNET\nNo signal? Train alone in offline mode and return to online sharp.\n\nDownload Manda Busca, launch your kite, and show who's boss in the sky. Manda Busca!",
   "developer": "Beedro Games",
-  "developerWebsite": "",
+  "developerWebsite": "https://mandabusca.com",
   "genre": "Action",
   "genreId": "GAME_ACTION",
   "categories": [
@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.34",
+  "version": "1.0.35",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Dec 7, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "Novidades da 1.0.34!\n• Combate novo: o relo se ganha na técnica (serrada, entrada e direção)\n• Marimba: pegue pipas mandadas no modo livre\n• Ranqueado com ACEITAR e prêmios em Gudes para o top 100\n• Fim das travadas no meio da briga\n• Telas novas: loja do Valdir, perfil, amigos, chat, ranking, opções e passe\n• Vitória nova no fim da partida\n• Grupo entra junto na sala\n• Login do Google com o motivo do erro e botão para abrir o Play Games\nE muitas correções.",
+  "updated": "2026-12-29",
+  "recentChanges": "Novidades da 1.0.35!\n• Passe de verão a partir de 1º de janeiro\n• Garagem: corte as tiras e faça a sua própria rabiola\n• Três pipas novas: Arraia Baiana, Baruel e Flechinha\n• Zeus, Poseidon, Hades, Shenlong e Espírito com efeitos nos cortes seguidos\n• Rabiola mais cheia e voo mais solto da pipa cortada\n• A linha não gruda mais no poste nem no fio\n• Tempo da rodada na tela e placar novo\n• Descarte de pipas e linhas no inventário\n• Mais leve no celular\nE muitas correções.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.beedrogames.mandabusca&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/mandabusca-privacidade",
   "versionHistory": [
+    {
+      "version": "1.0.35",
+      "date": "2026-12-29",
+      "changes": "Novidades da 1.0.35!\n• Passe de verão a partir de 1º de janeiro\n• Garagem: corte as tiras e faça a sua própria rabiola\n• Três pipas novas: Arraia Baiana, Baruel e Flechinha\n• Zeus, Poseidon, Hades, Shenlong e Espírito com efeitos nos cortes seguidos\n• Rabiola mais cheia e voo mais solto da pipa cortada\n• A linha não gruda mais no poste nem no fio\n• Tempo da rodada na tela e placar novo\n• Descarte de pipas e linhas no inventário\n• Mais leve no celular\nE muitas correções."
+    },
     {
       "version": "1.0.34",
       "date": "2026-12-18",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-24T07:36:51.181Z"
+  "fetchedAt": "2027-01-01T08:26:57.836Z"
 }

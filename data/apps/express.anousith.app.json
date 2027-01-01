@@ -28,17 +28,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.4.0",
+  "version": "2.4.3",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 24, 2025",
-  "updated": "2026-12-24",
-  "recentChanges": "- Share and download parcel bills faster\n- Faster bill loading\n- Improve system performance.",
+  "updated": "2026-12-31",
+  "recentChanges": "- Log in faster: tap once and scan your fingerprint or face\n- Share and download parcel bills faster\n- Improve system performance.",
   "playUrl": "https://play.google.com/store/apps/details?id=express.anousith.app&hl=en&gl=us",
   "privacyPolicy": "https://app.anousith.express/nextday/policy",
   "versionHistory": [
+    {
+      "version": "2.4.3",
+      "date": "2026-12-31",
+      "changes": "- Log in faster: tap once and scan your fingerprint or face\n- Share and download parcel bills faster\n- Improve system performance."
+    },
     {
       "version": "2.4.0",
       "date": "2026-12-24",
@@ -136,5 +141,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-27",
-  "fetchedAt": "2026-12-27T07:37:04.422Z"
+  "fetchedAt": "2027-01-01T08:29:48.509Z"
 }

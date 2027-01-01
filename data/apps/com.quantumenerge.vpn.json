@@ -21,20 +21,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 501,
-  "installs": "500,000+",
-  "minInstalls": 500000,
-  "version": "1.2.3",
+  "ratings": 555,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "1.2.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Aug 27, 2024",
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "recentChanges": "Fix bugs",
   "playUrl": "https://play.google.com/store/apps/details?id=com.quantumenerge.vpn&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/quantum--vpn/privacy-policy",
   "versionHistory": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-23",
+      "changes": "Fix bugs"
+    },
     {
       "version": "1.2.3",
       "date": "2026-12-15",
@@ -142,5 +147,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-20T06:31:26.981Z"
+  "fetchedAt": "2027-01-01T08:44:05.589Z"
 }

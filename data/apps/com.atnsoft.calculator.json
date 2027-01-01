@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 5548,
+  "ratings": 5552,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.1.0",
+  "version": "2.1.1",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Aug 7, 2014",
-  "updated": "2026-11-16",
-  "recentChanges": "✓ Design: &quot;Neumorphism&quot; theme, True Black &amp; Material animations.\n✓ UX: Pinch-to-zoom text directly on expressions &amp; results, plus instant Undo.\n✓ Scientific keyboard (swipe left): trigonometry, logarithms, combinatorics, constants.\n✓ Screen Manager (up to 99), multi-selection &amp; smart search in History.\n✓ Features: advanced % and ‰, quick brackets via long press, error highlighting.\n✓ Settings: scientific/engineering notation, new number formats, Split-Screen support.",
+  "updated": "2026-12-30",
+  "recentChanges": "✓ Significantly improved voice input. Now you can speak scientific functions, percentages, per mille (‰), constants (π, e, φ), fractions (&quot;one and a half&quot;, &quot;three hundredths&quot;…), and scientific notation. Smart parentheses — just say &quot;parenthesis&quot; or &quot;bracket&quot; and it opens or closes based on context.\n✓ Added 24 new voice input languages (51 total).\n✓ Improved haptic feedback.\n✓ Minor improvements and fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.atnsoft.calculator&hl=en&gl=us",
   "privacyPolicy": "https://atnsoft.com/calculator/privacy_policy/?paid",
   "versionHistory": [
+    {
+      "version": "2.1.1",
+      "date": "2026-12-30",
+      "changes": "✓ Significantly improved voice input. Now you can speak scientific functions, percentages, per mille (‰), constants (π, e, φ), fractions (&quot;one and a half&quot;, &quot;three hundredths&quot;…), and scientific notation. Smart parentheses — just say &quot;parenthesis&quot; or &quot;bracket&quot; and it opens or closes based on context.\n✓ Added 24 new voice input languages (51 total).\n✓ Improved haptic feedback.\n✓ Minor improvements and fixes."
+    },
     {
       "version": "2.1.0",
       "date": "2026-11-16",
@@ -146,5 +151,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-26T07:33:50.916Z"
+  "fetchedAt": "2027-01-01T08:40:49.941Z"
 }
