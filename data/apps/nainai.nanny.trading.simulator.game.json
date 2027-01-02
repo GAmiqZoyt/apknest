@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 11125,
+  "ratings": 11155,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.6.01g",
+  "version": "3.1.03g",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Apr 14, 2025",
-  "updated": "2026-12-18",
-  "recentChanges": "- improved native stability in some corner cases",
+  "updated": "2026-12-24",
+  "recentChanges": "- new ad units",
   "playUrl": "https://play.google.com/store/apps/details?id=nainai.nanny.trading.simulator.game&hl=en&gl=us",
   "privacyPolicy": "https://cryptonannyapp.com/privacy",
   "versionHistory": [
+    {
+      "version": "3.1.03g",
+      "date": "2026-12-24",
+      "changes": "- new ad units"
+    },
     {
       "version": "2.6.01g",
       "date": "2026-11-23",
@@ -52,7 +57,10 @@
     "app.nanny.kolhero.game",
     "nainai.nanny.trading.simulator.game"
   ],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/cryptonanny-trading-academy/nainai.nanny.trading.simulator.game",
+    "checkedAt": "2027-01-02T08:16:24.654Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "CryptoNanny Trading Academy APK",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-20T06:38:19.164Z"
+  "fetchedAt": "2027-01-02T08:16:24.417Z"
 }

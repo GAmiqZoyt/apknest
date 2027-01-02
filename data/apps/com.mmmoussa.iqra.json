@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 127542,
+  "ratings": 128264,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "5.84.0",
+  "version": "5.84.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jan 31, 2016",
-  "updated": "2026-12-23",
-  "recentChanges": "* Better reading in landscape: Mushaf pages now use the full width of the screen for bigger text, and the word you&#39;re reciting stays near the top, so you can see more of what comes next.\n* Improved English transliteration.\n* Bug fixes and stability improvements.",
+  "updated": "2026-12-31",
+  "recentChanges": "* Spot Testing improvements, with easier range selection\n* Quran text and tafsir updates\n* Bug fixes and stability improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.mmmoussa.iqra&hl=en&gl=us",
   "privacyPolicy": "https://www.tarteel.ai/privacy",
   "versionHistory": [
+    {
+      "version": "5.84.1",
+      "date": "2026-12-31",
+      "changes": "* Spot Testing improvements, with easier range selection\n* Quran text and tafsir updates\n* Bug fixes and stability improvements"
+    },
     {
       "version": "5.84.0",
       "date": "2026-12-23",
@@ -154,5 +159,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-27T07:41:22.133Z"
+  "fetchedAt": "2027-01-02T08:10:06.586Z"
 }

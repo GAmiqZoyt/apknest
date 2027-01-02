@@ -23,7 +23,7 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 129613,
+  "ratings": 129698,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "3.1.2",
@@ -53,7 +53,11 @@
       "changes": ""
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.airtel.africa.selfcare",
+    "com.airtelafrica.retailer",
+    "com.airtelafrica.tribeplus"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-11T16:35:26.515Z"
@@ -154,5 +158,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2027-01-01T08:29:02.945Z"
+  "fetchedAt": "2027-01-02T07:58:12.913Z"
 }

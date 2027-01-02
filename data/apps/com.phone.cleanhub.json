@@ -22,10 +22,10 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 814,
+  "ratings": 862,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "1.0.16",
+  "version": "1.0.17",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -36,6 +36,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.phone.cleanhub&hl=en&gl=us",
   "privacyPolicy": "https://www.limerencing.com/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.17",
+      "date": "2026-12-27",
+      "changes": ""
+    },
     {
       "version": "1.0.16",
       "date": "2026-12-27",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-28",
-  "fetchedAt": "2026-12-28T08:31:38.305Z"
+  "fetchedAt": "2027-01-02T08:04:22.992Z"
 }

@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/3LTu5fkJvO05Ll1iupHqyYTkLdAOxjdqnjh9HAAtp_vqsRxcdUExhmmS-jYcrYChda_Ljck00-nvUvCYwfp3pA"
   ],
   "video": "https://www.youtube.com/embed/qSGwdrR1jUg?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": null,
-  "ratings": 0,
+  "score": 3.8,
+  "ratings": 3329,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.2",
+  "version": "2.7",
   "androidVersion": "7.1",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Nov 24, 2026",
-  "updated": "2026-12-19",
-  "recentChanges": "- New: build your own branch pools (roads, parking, workshop, platform)\n- Branch capacity follows the bus parking you build\n- Accidents and fires on the road, insurance and fleet safety\n- Facilities per bus: snacks, USB, meals, toilet at the coachbuilder\n- Dashboard: calendar, events and passenger reviews\n- Telolet horn up to 1 minute\n- French language\n- Many bug fixes",
+  "updated": "2026-12-30",
+  "recentChanges": "- New Drive mode: pick two cities and drive your own bus\n- Routes in Sumatra, Java, Bali, Nusa Tenggara, Kalimantan, Sulawesi\n- Toll roads or regular roads\n- Day, sunset, night and rain\n- 10 new buses: Bus 14 to 23, with 2 double deckers\n- Order up to 5 new buses at once\n- Custom livery, logo and mudflaps show in Drive\n- Steadier handling, camera settings work\n- Telolet button in Drive, driver exits through the door\n- Performance optimization",
   "playUrl": "https://play.google.com/store/apps/details?id=com.idbsstudio.busmanager&hl=en&gl=us",
   "privacyPolicy": "https://idbsstudio.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.7",
+      "date": "2026-12-30",
+      "changes": "- New Drive mode: pick two cities and drive your own bus\n- Routes in Sumatra, Java, Bali, Nusa Tenggara, Kalimantan, Sulawesi\n- Toll roads or regular roads\n- Day, sunset, night and rain\n- 10 new buses: Bus 14 to 23, with 2 double deckers\n- Order up to 5 new buses at once\n- Custom livery, logo and mudflaps show in Drive\n- Steadier handling, camera settings work\n- Telolet button in Drive, driver exits through the door\n- Performance optimization"
+    },
     {
       "version": "2.2",
       "date": "2026-12-19",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:38:43.354Z"
+  "fetchedAt": "2027-01-02T08:16:32.907Z"
 }

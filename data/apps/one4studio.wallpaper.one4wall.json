@@ -25,20 +25,25 @@
   ],
   "video": "https://www.youtube.com/watch?v=ljiYJz8esgM",
   "score": 4.4,
-  "ratings": 37162,
+  "ratings": 37174,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.5.2",
+  "version": "5.5.6",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 14, 2023",
-  "updated": "2026-12-25",
-  "recentChanges": "Bug fixes and minor improvements.",
+  "updated": "2026-12-31",
+  "recentChanges": "• You can now open the One4Wallet Lifetime Pro offer from Pro perks.",
   "playUrl": "https://play.google.com/store/apps/details?id=one4studio.wallpaper.one4wall&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/walls-privacy-policy",
   "versionHistory": [
+    {
+      "version": "5.5.6",
+      "date": "2026-12-31",
+      "changes": "• You can now open the One4Wallet Lifetime Pro offer from Pro perks."
+    },
     {
       "version": "5.5.2",
       "date": "2026-12-25",
@@ -165,5 +170,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-28T08:36:27.698Z"
+  "fetchedAt": "2027-01-02T08:09:09.302Z"
 }

@@ -23,22 +23,27 @@
     "https://play-lh.googleusercontent.com/AvEa8dY_rEhlZ_beje0J373kPVOo1nT8j0C37xPCYbjGefyyJTg63HQH3VWbWHnJ10EUN8mDu4ytq6xUbmQi_Q",
     "https://play-lh.googleusercontent.com/I43NCFju9KLx3gmUDzGOOykJXZxNxyJQpAEErXHH5-Cl8kZJ-KwKtLe-V64Lmx_RqtlUiEUuIG7ImMWu9kPTIhY"
   ],
-  "video": "",
+  "video": "https://www.youtube.com/embed/AtOGVHJN5jc?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.8,
-  "ratings": 33598,
+  "ratings": 41462,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.6001",
+  "version": "2.6201",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Feb 27, 2026",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "recentChanges": "The bus is ready. The crowd is waiting. Can you clear the color car jam?",
   "playUrl": "https://play.google.com/store/apps/details?id=bus.match.traffic.car.puzzles.parking&hl=en&gl=us",
   "privacyPolicy": "https://gloryway.games/privacyPolicy/",
   "versionHistory": [
+    {
+      "version": "2.6201",
+      "date": "2026-12-28",
+      "changes": "The bus is ready. The crowd is waiting. Can you clear the color car jam?"
+    },
     {
       "version": "2.6001",
       "date": "2026-12-16",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/color-car-jam-parking-game/bus.match.traffic.car.puzzles.parking",
+    "checkedAt": "2027-01-02T08:17:30.485Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Download Color Puzzle Jam APK for Free",
@@ -142,5 +150,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-20T06:39:31.563Z"
+  "fetchedAt": "2027-01-02T08:17:29.973Z"
 }

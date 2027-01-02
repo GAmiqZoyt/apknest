@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 49741,
+  "ratings": 50755,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "154.0",
+  "version": "156.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": true,
   "released": "Mar 18, 2026",
-  "updated": "2026-12-27",
-  "recentChanges": "What&#39;s new ☀️\n• Renewed widgets: bigger numbers and symbols, and you choose the color, text size and details yourself.\n• Rain alerts: get a notification shortly before rain starts at your places (Europe and the US).\n• Fixed: the widget could show the day&#39;s high as the current temperature.\nEnjoy the weather – and feel free to leave us a review!",
+  "updated": "2027-01-01",
+  "recentChanges": "What&#39;s new ☀️\n• Better rain graph: the 12, 24 and 72-hour views now start at the current hour, so you don&#39;t miss a shower.\n• Clearer rain alerts: the notification now tells you in how many minutes the rain starts (Europe and the US).\n• Fixed: the text above the graph could promise dry weather while more rain was on its way; the morning weather report sometimes did not arrive.\nEnjoy the weather – and feel free to leave us a review!",
   "playUrl": "https://play.google.com/store/apps/details?id=com.deeporbit.regenradarlivenl&hl=en&gl=us",
   "privacyPolicy": "https://deeporbit.ai/regenradar/regenradar-privacy-policy.html",
   "versionHistory": [
+    {
+      "version": "156.0",
+      "date": "2027-01-01",
+      "changes": "What&#39;s new ☀️\n• Better rain graph: the 12, 24 and 72-hour views now start at the current hour, so you don&#39;t miss a shower.\n• Clearer rain alerts: the notification now tells you in how many minutes the rain starts (Europe and the US).\n• Fixed: the text above the graph could promise dry weather while more rain was on its way; the morning weather report sometimes did not arrive.\nEnjoy the weather – and feel free to leave us a review!"
+    },
     {
       "version": "154.0",
       "date": "2026-12-27",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-14",
-  "fetchedAt": "2026-12-29T08:36:03.553Z"
+  "fetchedAt": "2027-01-02T08:06:33.936Z"
 }

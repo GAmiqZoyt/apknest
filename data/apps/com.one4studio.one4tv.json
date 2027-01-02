@@ -26,19 +26,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "10+",
-  "minInstalls": 10,
-  "version": "1.2.4",
+  "installs": "50+",
+  "minInstalls": 50,
+  "version": "1.2.5",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Dec 29, 2026",
-  "updated": "2026-12-29",
-  "recentChanges": "One4TV has a new app icon and a matching banner on Android TV.",
+  "updated": "2026-12-31",
+  "recentChanges": "• Links from our other One4Studio apps now open the right screen.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.one4studio.one4tv&hl=en&gl=us",
   "privacyPolicy": "https://www.one4studio.com/one4tv/privacy",
   "versionHistory": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-31",
+      "changes": "• Links from our other One4Studio apps now open the right screen."
+    },
     {
       "version": "1.2.4",
       "date": "2026-12-29",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2027-01-01",
-  "fetchedAt": "2027-01-01T08:23:28.385Z"
+  "fetchedAt": "2027-01-02T07:51:36.073Z"
 }

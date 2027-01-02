@@ -1,0 +1,154 @@
+{
+  "appId": "com.mappscreen.tvlauncher",
+  "slug": "tv-launcher-control-parental",
+  "title": "TV Launcher & Control Parental",
+  "summary": "Home TV with no ads or metrics, and parental controls on your mobile device.",
+  "description": "Only for TVs with Android TV or Google TV: it doesn't install on your phone or tablet.\n\nTV Launcher is a clean and fast home screen for Google TV and Android TV. It's ad-free, metrics-free, and includes parental controls managed from your phone.\n\nYOUR TV, YOUR WAY\n• All your apps in a clear grid, without ads or unsolicited recommendations.\n\n• Ten styles to choose from (Night, Aurora, Cinema, Pixel, Zen…), each with its own background, colors, and cards.\n\n• Widgets: weather, world clocks, news, notes, countdown timer, and network and system status.\n\n• Hide the apps you don't use and arrange the others however you like.\n\n• Content rows: \"Continue Watching\" and updates from compatible apps, right on the home screen.\n\n• Remote buttons: assign the Netflix, YouTube, Prime Video, or Disney+ button to open another app.\n\n• A welcome assistant gets your TV ready in just a couple of minutes.\n\nPARENTAL CONTROL WITHOUT A PIN\nKids always guess any PIN. That's why TV Launcher's parental controls are managed entirely from your phone:\n• Scan the TV's QR code and you'll have a control panel on your home network, without installing anything.\n\n• Decide which apps can be opened, set schedules, and time limits.\n\n• Lock the TV instantly or unlock an app temporarily, all from the comfort of your couch.\n\n• New apps are blocked until you approve them.\n\n• Nothing leaves your home: the control panel works on your Wi-Fi, without accounts or servers.\n\nPRIVACY\n• No ads, no metrics, and no accounts.\n\n• Your settings stay on the TV.\n\nACCESSIBILITY SERVICE (OPTIONAL)\nOn Google TV, you can't change the default home screen. If you enable it, TV Launcher uses the accessibility service to return when you press the Home button, to enforce parental controls (knowing which app is open and hiding it when it's not needed), and, if you choose, to change which apps the remote's app buttons open. It only receives the name of the app currently in view: it never reads what's on the screen, and nothing is accessed from the TV.",
+  "developer": "Estudio Fenix Software",
+  "developerWebsite": "https://github.com/engancha2/GoogleTV-Launcher",
+  "genre": "Personalization",
+  "genreId": "PERSONALIZATION",
+  "categories": [
+    "android-tv"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha14SyFjcTgzLxGgO6ngH3Ztg8BIaTq_3fRf8dcgXC_KTnUyFmXNwyY-e07XH_pNW393oqErwzxdkTCtyi3fgFbfTYzug",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphYLt-YndJFKV6zW4pKOKQOdqP_ZN9BY_apK-MxNn2E8qtnzU75qdb8Ab5pEP-m_ZEWDyx33lAUoxMuzd4mMpk0eShwbbFc",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZK5WehJItOjd6bh9xzzHauQbQANlDW3Mo_yHSIERoCaC1LHy4ODIHl8fO7Q6z8K0JI66CajiUseAveeSd8OjRB80LwY0Lm",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYnYlfsF-MEWLPItu5J7bZC1F2RNo9WnW0VE6U-jqiVjuxt-DymsoW9Ni7gsKb-IyPpQ2JrSnkmoGQ1C-97WUBBtPoCixk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaCOL6CUe1yzHQd-EpwcgW9bnjSi5W27Z7k6In9KpbUSrDHxrDROiKpN4fcBI1HWJhCpfp7CKUWVCRuKVBEeDIQ61mZTw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphasIKO14ibsZ9dpf_BxdOOG6moL1kUrZJsnojVqS9z_q2p1Ub1QHtVBbIObOR6I6CFZhNJvR-WWZOtQDUPwkIwKgY4Wfg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYnYlfsF-MEWLPItu5J7bZC1F2RNo9WnW0VE6U-jqiVjuxt-DymsoW9Ni7gsKb-IyPpQ2JrSnkmoGQ1C-97WUBBtPoCixk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaCOL6CUe1yzHQd-EpwcgW9bnjSi5W27Z7k6In9KpbUSrDHxrDROiKpN4fcBI1HWJhCpfp7CKUWVCRuKVBEeDIQ61mZTw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbF6cz2Nt8veRyMQ3rX6ftSCE-OUKlROkLpK7vF9Mwf4HeXuiSUMl5A2puwuuPxOMDSqs9BJE7ivM0SZpthCYSYgbxVmcI",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZK5WehJItOjd6bh9xzzHauQbQANlDW3Mo_yHSIERoCaC1LHy4ODIHl8fO7Q6z8K0JI66CajiUseAveeSd8OjRB80LwY0Lm"
+  ],
+  "video": "",
+  "score": null,
+  "ratings": 0,
+  "installs": "50+",
+  "minInstalls": 50,
+  "version": "0.2.5",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": false,
+  "released": "Dec 18, 2026",
+  "updated": "2026-12-25",
+  "recentChanges": "• Botones del mando: haz que el de Netflix, YouTube, Prime Video o Disney+ abra otra app.\n• El botón Inicio y el control parental siguen activos después de reiniciar la tele y de cada actualización.\n• Aviso si Android detiene el servicio de TV Launcher, con cómo arreglarlo.\n• Estilo Arcade: los widgets y las filas de contenido, dentro de la pantalla de la máquina.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.mappscreen.tvlauncher&hl=en&gl=us",
+  "privacyPolicy": "https://github.com/engancha2/GoogleTV-Launcher/blob/main/docs/PRIVACY.md",
+  "versionHistory": [
+    {
+      "version": "0.2.5",
+      "date": "2026-12-25",
+      "changes": "• Botones del mando: haz que el de Netflix, YouTube, Prime Video o Disney+ abra otra app.\n• El botón Inicio y el control parental siguen activos después de reiniciar la tele y de cada actualización.\n• Aviso si Android detiene el servicio de TV Launcher, con cómo arreglarlo.\n• Estilo Arcade: los widgets y las filas de contenido, dentro de la pantalla de la máquina."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": null,
+    "checkedAt": "2027-01-02T07:51:48.080Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "TV Launcher & Control Parental APK",
+    "metaDescription": "Download TV Launcher & Control Parental APK for Android TV. Enjoy an ad-free home screen and phone-managed parental controls.",
+    "intro": [
+      "TV Launcher & Control Parental is a personalization app designed exclusively for Android TV and Google TV devices. Developed by Estudio Fenix Software, it gives users a clean and organized home screen while offering handy parental management tools controlled directly from a mobile phone.",
+      "This app stands out by keeping your television environment completely free of advertisements and unwanted recommendations. With multiple visual themes, custom remote button mapping, and local Wi-Fi parental controls that do not require a PIN, it puts you in complete charge of your viewing experience."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Ad-Free Home Screen",
+        "text": "Enjoy a clean layout for all your television applications without any advertisements or unsolicited recommendations cluttering your view."
+      },
+      {
+        "title": "Multiple Visual Styles",
+        "text": "Choose from ten different design styles such as Night, Aurora, Cinema, Pixel, and Zen, each featuring unique backgrounds, colors, and cards."
+      },
+      {
+        "title": "Phone-Based Parental Control",
+        "text": "Manage your children's viewing habits by scanning a QR code with your phone over your local Wi-Fi network, completely avoiding easily guessed PIN codes."
+      },
+      {
+        "title": "Remote Button Customization",
+        "text": "Reassign the dedicated Netflix, YouTube, Prime Video, or Disney buttons on your remote control to open different applications of your choice."
+      },
+      {
+        "title": "Useful Widgets",
+        "text": "Add helpful information to your screen including weather updates, world clocks, news, personal notes, countdown timers, and system status monitors."
+      },
+      {
+        "title": "App Management",
+        "text": "Easily hide unused applications, arrange the remaining apps in a clear grid to your liking, and automatically block newly installed apps until approved."
+      }
+    ],
+    "benefits": [
+      "Keep your television screen free from annoying ads and data tracking.",
+      "Manage app access and viewing schedules conveniently from your mobile device.",
+      "Personalize the look of your TV interface with ten distinct visual themes.",
+      "Block new apps automatically to ensure children only view approved content.",
+      "Keep all your settings private and stored locally on your television."
+    ],
+    "useCases": [
+      {
+        "title": "Managing Kids' Screen Time",
+        "text": "Parents can set time limits and schedules for specific apps from their mobile phones while relaxing on the couch."
+      },
+      {
+        "title": "Cleaning Up the TV Interface",
+        "text": "Users tired of cluttered manufacturer home screens can switch to a streamlined grid layout with customized widgets."
+      },
+      {
+        "title": "Customizing Remote Shortcuts",
+        "text": "Viewers who do not subscribe to certain streaming services can repurpose those remote control buttons to launch their favorite alternative apps."
+      }
+    ],
+    "pros": [
+      "Completely free with no ads or in-app purchases",
+      "Does not require user accounts or external servers",
+      "Innovative phone-based parental controls without PIN codes",
+      "Includes ten distinct aesthetic styles and useful widgets"
+    ],
+    "cons": [
+      "Only works on Android TV and Google TV devices, not phones or tablets",
+      "Requires optional accessibility service setup on Google TV to replace the default home screen",
+      "Low current install count with no public ratings yet"
+    ],
+    "whatsNew": "You can now remap remote buttons to open different apps, and parental controls remain active after TV reboots and updates.",
+    "faqs": [
+      {
+        "q": "Is TV Launcher & Control Parental free?",
+        "a": "Yes, the app contains no ads and no in-app purchases."
+      },
+      {
+        "q": "Is it safe to download?",
+        "a": "Yes, ApkNest provides original and unmodified Android app files."
+      },
+      {
+        "q": "Does it work on Android TV?",
+        "a": "Yes, it is designed exclusively for Android TV and Google TV devices."
+      },
+      {
+        "q": "Does it work on regular phones or tablets?",
+        "a": "No, the application does not install on phones or tablets."
+      },
+      {
+        "q": "Do I need to create an account to use parental controls?",
+        "a": "No accounts or external servers are required; everything operates locally on your home Wi-Fi network."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "The app requires Android 7.0 or higher."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "0.2.5",
+    "writtenAt": "2027-01-02T08:33:48.221Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-02",
+  "fetchedAt": "2027-01-02T07:51:45.495Z"
+}

@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/1Kp_YEOsjtM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 160369,
+  "ratings": 160390,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.2.4",
+  "version": "4.2.5",
   "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.kaerosduplicatescleaner&hl=en&gl=us",
   "privacyPolicy": "https://kaeroscorps.com/privacy-policy/index.html",
   "versionHistory": [
+    {
+      "version": "4.2.5",
+      "date": "2026-12-26",
+      "changes": "+ https://kaeroscorps.bolddesk.com/kb/article/12/release-notes"
+    },
     {
       "version": "4.2.4",
       "date": "2026-07-31",
@@ -144,5 +149,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:38:39.314Z"
+  "fetchedAt": "2027-01-02T08:08:44.152Z"
 }

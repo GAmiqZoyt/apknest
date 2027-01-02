@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.9,
-  "ratings": 82871,
+  "ratings": 84634,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "22.3",
+  "version": "24.0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Mar 4, 2019",
-  "updated": "2026-12-19",
-  "recentChanges": "• New: silence the phone at each prayer time (Prayer settings)\n• Tasmee grades more tajweed: madd length, ghunnah and qalqalah at a stop; an added or missing و or ف is marked; verses read on in one breath are followed\n• The app installs again on phones without Vulkan graphics\n• Zoomed text in the reader no longer cuts the page\n• Android 12 and older: text mushaf and books show every letter in dark mode",
+  "updated": "2026-12-26",
+  "recentChanges": "• Read a khatmah together: invite family and friends by link, or join a public khatmah.\n• One khatmah page with today&#39;s wird, the whole plan and the members.\n• Tasmee: catches more mistakes and follows you better in a noisy room.\n• Prayer and dhikr reminders carry a verse or hadith.\n• Prayer widgets show the time since the last prayer.\n• Enhanced first Madinah print, and a clearer reader bar.\n• Names of Allah in at-Tirmidhi&#39;s order.\n• Safer accounts and downloads, and fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=org.goldenquran.freesoft&hl=en&gl=us",
   "privacyPolicy": "https://goldenquran.org/privacy/",
   "versionHistory": [
+    {
+      "version": "24.0",
+      "date": "2026-12-26",
+      "changes": "• Read a khatmah together: invite family and friends by link, or join a public khatmah.\n• One khatmah page with today&#39;s wird, the whole plan and the members.\n• Tasmee: catches more mistakes and follows you better in a noisy room.\n• Prayer and dhikr reminders carry a verse or hadith.\n• Prayer widgets show the time since the last prayer.\n• Enhanced first Madinah print, and a clearer reader bar.\n• Names of Allah in at-Tirmidhi&#39;s order.\n• Safer accounts and downloads, and fixes."
+    },
     {
       "version": "22.3",
       "date": "2026-12-19",
@@ -156,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-27T07:41:29.035Z"
+  "fetchedAt": "2027-01-02T08:10:12.528Z"
 }

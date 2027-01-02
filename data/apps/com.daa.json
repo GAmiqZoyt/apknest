@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1114,
-  "installs": "100,000+",
-  "minInstalls": 100000,
-  "version": "7.25.1313301",
+  "ratings": 1120,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "7.26.1323831",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 12, 2013",
   "updated": "2026-12-09",
-  "recentChanges": "We&#39;ve upgraded your airport experience with the launch of our new interactive airport map. Find your way around the airport with ease and access important locations throughout your journey. This release also includes performance improvements and bug fixes for a faster, more seamless experience.",
+  "recentChanges": "This update keeps the app running smoothly with performance improvements and bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.daa&hl=en&gl=us",
   "privacyPolicy": "https://www.dublinairport.com/privacy-policy",
   "versionHistory": [
+    {
+      "version": "7.26.1323831",
+      "date": "2026-12-09",
+      "changes": "This update keeps the app running smoothly with performance improvements and bug fixes."
+    },
     {
       "version": "7.25.1313301",
       "date": "2026-11-13",
@@ -43,7 +48,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/dublin-airport/com.daa",
+    "checkedAt": "2027-01-02T08:17:15.221Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Dublin Airport APK for Android Free Download",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-20T06:39:24.308Z"
+  "fetchedAt": "2027-01-02T08:17:14.968Z"
 }

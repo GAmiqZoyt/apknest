@@ -1,0 +1,158 @@
+{
+  "appId": "com.gaminik.i18n",
+  "slug": "gaminik-auto-screen-translate",
+  "title": "Gaminik: Auto Screen Translate",
+  "summary": "Translate 105 languages, Support Screen Automatic Translation, Manga Translation",
+  "description": "Ad-Free Forever! Get Free Unlimited Translation Points Upon Login!\nHas supported DeepL, ChatGPT, Claude, Gemini, DeepSeek, Grok, Qwen, Doubao, ChatGLM, Mistral and other advanced translation engines.\nSupport custom translation prompts and pass translation context for more accurate and personalized translations.\n\nGaminik provides the most realistic real-time translation of screen. Support translation of content such as Game, Chat, Comics, News, APP interface, Photo, etc. Support translation from 89 languages (including English, Chinese, Japanese, Korean, Thai, Russian, Arabic etc.) to 105 languages.\n\n********\nAdvantage:\n👍 Ad-Free experience, uninterrupted gameplay.\n👍 Better yet, it's smarter and supports Automatic translation.\n👍 More natural, the translation is integrated into the game screen, as if the game is natively supported.\n👍 Faster, the translation displayed as fast as 1 second.\n👍 More accurate, with the most advanced technology used for text in screen recognition and translation.\n👍 Easier to use, double-tap the floating window to translate the entire screen. Translate text in input box with one tap.\n👍 More versatile, supports automatic translation, partial screen translation, chat translation, photo translation, translation history, text copy, screenshot, etc.\n👍 More flexible, supports adding private translation engines, cloud-based text recognition (OCR), and connection to Windows OCR.\n\n********\nMore Features:\n✔️ Floating Window: Double-tap for instant full-screen translation;\n✔️ Area Selection: Translate selected screen areas for faster and more precise results;\n✔️ Drag-to-Translate Icon: Supports dragging the icon onto text for quick translation;\n✔️ Translate comics from various languages: American, Korean, Japanese (including vertical text), and more.\n✔️ Chat Translation: Real-time messaging translation + input box quick-translate;\n✔️ Photo/Camera Translation: Scan physical text via camera or gallery images;\n✔️ Offline Mode: Translation without internet connection;\n✔️ 89 Language Support: Game text recognition (including Chinese, Japanese, Korean, Thai, Russian, Arabic and other languages) → 105 Output Languages;\n✔️ Default Local OCR: Screenshot text recognition without uploading to the internet, consumes minimal data traffic;;\n✔️ Cloud & Windows OCR: Cloud-based + Windows-connected OCR for superior manga/comic text accuracy;\n✔️ Private AI Translation Engines: Custom translators + private LLMs (Qwen-Turbo, Gemma 3, etc.)\n\n********\nNew: Gaminik Reader\nA built-in browser that translates comics, web novels and articles right on the page.\n📖 Translated comic images replace the originals in place, with bilingual text display;\n📖 Tap-to-Translate, Translate as You Read, and Translate Before You Read for whole comic chapters;\n\n********\nThis app uses AccessibilityService API: (android.permission.BIND_ACCESSIBILITY_SERVICE to access the text displayed on your screen to be able to translate it)\nWhen you select \"Chat Translation Mode\" the app uses the AccessibilityService: (android.permission.BIND_ACCESSIBILITY_SERVICE is required to access text on the screen for translation). By default, it runs in \"Universal Translation Mode\" which does not use the AccessibilityService.\n\n********\nTranslation support for the source languages:\nEnglish(English)\nSpanish(español)\nPortuguese(Português)\nChinese(中文)\nFrench(français)\nGerman(Deutsch)\nItalian(italiano)\nRussian(русский)\nJapanese(日本語)\nKorean(한국어)\nThai(ไทย)\nRussian(Русский)\nArabic(العربية)\nTurkish(Türkçe)\nDutch(Nederlands)\nPolish(polski)\nIndonesian(Bahasa Indonesia)\nVietnamese(Tiếng Việt)\nHindi(हिंदी)\nSwedish(svenska)\nCzech(čeština)\nDanish(dansk)\nRomanian(română)\nHungarian(magyar)\nFinnish(suomi)\nMalay(Bahasa Malaysia)\nSlovak(slovenčina)\nCroatian(hrvatski)\nCatalan(català)\nLithuanian(lietuvių)\nSlovenian(slovenski)\n...\nand more 50+ languages",
+  "developer": "LangBag",
+  "developerWebsite": "https://www.gaminik.net/",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/QFkl81Gm2q1J6FOlkRcDgN8W2ztVead5IBE35egJRo9RiVN4rybhj_fkk6rpxhlJd8InKaTJW8nS_0CLF7Qxzw",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphbW2WxA0_3Ew7GpugzXO-TJojSXp__grnahOah85cnEJg0QsCi_7NoqMWyN3QLEzcgvC2LG18nOOrzss0x6vlYLj8xzHA8",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ6E6gxL6hGzqQv2F5sucx06aNmHf6rudmHdy5_xFWJuh3HzJYiy-RXJ2JTs7jNZjEgGkFi68R7qEKvQAJgehusi-9F8ec",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYbCs3rxChSsxdnWDK6aSR-O65_oACLkRtzPwmibL8PprNU8_lCzgobdGRBzRLj_FDDF-fk2-aQ8R-23d_GL04tFioTGds",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha8Mcr5cFVViMa_iuScPe0Gq_UUYoLnwwiSuQ7khAMN60O2_ZQnFawegWnJ2PbS-xgqZmSPgH6hhmgaYYYpfXiAdQgRBw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphakTwrEK32IC7Yh2e4bisL7nS3aUHAD8dFGtbsjr5Orr2F9I-KR2xwtjj3f65DYjF9ujdqUFm6Cc18g0YLN5DrWIWKWFX5j",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaNwQlIhZ-zghWdgVJ4IZcPAHUOAE1_7MOAmTWUhVTsnqJIpAf2xtVtrlDO1DtYUDIFrFwhamAnC-IQnzrFQ428Iy7clA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY5wN5Mtrg5z_3zEdTwcC4RIsFTbj5rcUixIFTBKMsue_iHN7nwD2pkPOBqMpCQ6PqpNULdpQcgwks_C3UA0l64P81h_UA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZRWagfhIONgUuf41y-M_iQUIg07t2WcBz5XpzR3SqYXbU35CRsQYFZRqOx6i_ERqeoUtrFqolpBm4cJN3V0IKBrVdCsX0",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphakH3JfeVaILl65PT1L_EEZ2DQ_0vHgfv9AQSSpKlfOWuoGg51oxlhJruGoyajmoTDqONTqB7iqt9xlTiFIxt0TPWZnfHUr"
+  ],
+  "video": "https://www.youtube.com/embed/VpzoMcGNVds?vq=large&rel=0&autohide=1&showinfo=0",
+  "score": 4.4,
+  "ratings": 8864,
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "version": "6.2.3",
+  "androidVersion": "8.0",
+  "contentRating": "Everyone",
+  "adSupported": false,
+  "offersIAP": true,
+  "released": "Apr 20, 2022",
+  "updated": "2026-12-26",
+  "recentChanges": "1. [Reader] / [Bookmark Management] Added support for editing bookmark images and reordering bookmarks, as well as importing and exporting bookmarks.\n2. [Reader] Added support for using a custom image as the manual translation icon.\n3. Improved the sync speed and stability of [Glossary].\n4. Improved the display quality of translated text in comic translation and photo translation.",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.gaminik.i18n&hl=en&gl=us",
+  "privacyPolicy": "https://static.langbag.com/app/html/privacy.html",
+  "versionHistory": [
+    {
+      "version": "6.2.3",
+      "date": "2026-12-26",
+      "changes": "1. [Reader] / [Bookmark Management] Added support for editing bookmark images and reordering bookmarks, as well as importing and exporting bookmarks.\n2. [Reader] Added support for using a custom image as the manual translation icon.\n3. Improved the sync speed and stability of [Glossary].\n4. Improved the display quality of translated text in comic translation and photo translation."
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/gaminik-auto-screen-translate/com.gaminik.i18n",
+    "checkedAt": "2027-01-02T08:08:07.927Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "Gaminik: Auto Screen Translate APK",
+    "metaDescription": "Download Gaminik: Auto Screen Translate APK for Android. Translate games, chats, and comics in real-time across 105 languages.",
+    "intro": [
+      "Gaminik: Auto Screen Translate is a helpful tool designed for Android users who need quick translations while using different applications. Whether you are playing a foreign game, reading international comics, or chatting with people from around the world, this app helps bridge the language gap by translating content directly on your screen.",
+      "Developed by LangBag, this application supports translating text from 89 source languages into 105 different output languages. It features a rating of 4.4 out of 5 based on over 8,800 user reviews and has achieved more than 500,000 installs on the platform. It requires Android 8.0 or newer to run properly."
+    ],
+    "keyFeatures": [
+      {
+        "title": "Real-Time Screen Translation",
+        "text": "Double-tap the floating window to instantly translate everything displayed on your screen within about one second."
+      },
+      {
+        "title": "Comic and Manga Reader",
+        "text": "Translate comic panels in place with bilingual text display, and manage your bookmarks with easy editing and reordering options."
+      },
+      {
+        "title": "Chat and Messaging Support",
+        "text": "Translate real-time messages and use the quick-translate feature right inside input boxes."
+      },
+      {
+        "title": "Multiple OCR Options",
+        "text": "Choose between default local optical character recognition, cloud-based recognition, or Windows OCR connections for better text accuracy."
+      },
+      {
+        "title": "Advanced Engine Integration",
+        "text": "Utilize popular engines and custom private AI translators to personalize your translation experience."
+      },
+      {
+        "title": "Photo and Camera Scanning",
+        "text": "Scan physical text using your device camera or translate images saved directly in your photo gallery."
+      }
+    ],
+    "benefits": [
+      "Enjoy an ad-free user experience without interruptions during gameplay.",
+      "Translate selected screen areas for much faster and more precise results.",
+      "Use offline mode to translate content even without an active internet connection.",
+      "Save translation history and easily copy text when needed.",
+      "Benefit from automatic translation features that work seamlessly in the background."
+    ],
+    "useCases": [
+      {
+        "title": "Playing Foreign Games",
+        "text": "Read game menus, quests, and dialogue natively as if the game was built in your primary language."
+      },
+      {
+        "title": "Reading International Comics",
+        "text": "Enjoy web novels and manga chapters with text automatically translating right on the page."
+      },
+      {
+        "title": "Communicating Globally",
+        "text": "Chat with international friends in real-time with instant message translation in your input boxes."
+      },
+      {
+        "title": "Translating Photos and Signs",
+        "text": "Use your camera to quickly scan and understand physical text or saved images."
+      }
+    ],
+    "pros": [
+      "Supports over 100 output languages",
+      "Fast translation speed starting at one second",
+      "Includes a built-in reader for comics and web novels",
+      "Offers both online and offline translation capabilities"
+    ],
+    "cons": [
+      "Contains in-app purchases for additional features",
+      "Requires Android 8.0 or higher to install",
+      "Accessibility service permission needed for specific chat translation modes"
+    ],
+    "whatsNew": "The latest version adds bookmark image editing and reordering, custom icons for manual translation, improved glossary sync speed, and better visual quality for comic and photo translations.",
+    "faqs": [
+      {
+        "q": "Is Gaminik: Auto Screen Translate free to download?",
+        "a": "Yes, the app is free to download and includes free translation points upon login, though it also features in-app purchases."
+      },
+      {
+        "q": "Is this original app safe to install?",
+        "a": "Yes, downloading the original APK from ApkNest ensures you get an unmodified and safe installation file for your Android device."
+      },
+      {
+        "q": "What Android version is required?",
+        "a": "You need a device running Android 8.0 or newer to use this application."
+      },
+      {
+        "q": "Does the app contain advertisements?",
+        "a": "No, the application provides an ad-free experience."
+      },
+      {
+        "q": "How many languages are supported?",
+        "a": "The app supports translation from 89 source languages into 105 different output languages."
+      },
+      {
+        "q": "Does it work without an internet connection?",
+        "a": "Yes, the app includes an offline mode for translations when you are not connected to the internet."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "6.2.3",
+    "writtenAt": "2027-01-02T08:23:37.516Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-02",
+  "fetchedAt": "2027-01-02T08:08:07.632Z"
+}

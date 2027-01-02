@@ -1,0 +1,151 @@
+{
+  "appId": "com.senatorvpn",
+  "slug": "app-senatorvpn",
+  "title": "فیلترشکن سناتور",
+  "summary": "فیلترشکن قوی و پرسرعت سناتور",
+  "description": "سناتور یک فیلتر شکن سریع و ساده برای اندروید است که امکان اتصال به سرورهای متعدد را فراهم می‌کند. رابط کاربری فارسی و طراحی ساده برنامه کمک می‌کند بدون تنظیمات پیچیده، تنها با چند لمس متصل شوید.\nفیلتر شکن قوی پرسرعت Senator دارای یوزر های بسیاری بوده و شناخته شده ترین فیلتر شکن قوی است.با دانلود فیلتر شکن قوی پرسرعت سناتور دیگر نیازی به هیچ وی پی انی ندارید.دانلود VPN همیشه چالش برانگیز ترین مسئله در زمان فعلی است.VPN قوی و پرسرعت به معنای داشتن اینترنت آزاد است.دانلود VPN پرسرعت و قوی سناتور بهترین انتخاب است.\n\nویژگی‌های سناتور:\n\n• اتصال سریع و آسان\n• سرورهای متعدد برای انتخاب بهتر\n• رابط کاربری ساده و فارسی\n• مناسب استفاده روزانه\n• امکان تغییر سریع سرور\n• به‌روزرسانی منظم برنامه و سرورها\n\nبرای استفاده، برنامه را باز کنید، سرور موردنظر را انتخاب کرده و دکمه اتصال را بزنید. در صورت کاهش سرعت یا کیفیت اتصال، می‌توانید سرور دیگری را امتحان کنید.\n\nسرعت و کیفیت اتصال ممکن است با توجه به اپراتور، نوع اینترنت، موقعیت کاربر و شرایط شبکه متفاوت باشد.\n\nسناتور برای کاربرانی طراحی شده است که به دنبال یک فیلتر شکن قوی، پرسرعت و ساده برای گوشی اندرویدی هستند.\n\nاستفاده از VpnService\nاین برنامه برای ارائه قابلیت اصلی VPN از Android VpnService استفاده می‌کند. هنگامی که کاربر اتصال VPN را فعال می‌کند، VpnService یک تونل امن در سطح دستگاه ایجاد و مدیریت می‌کند و ترافیک شبکه را از طریق اتصال VPN رمزگذاری‌شده عبور می‌دهد. استفاده از VpnService برای عملکرد اصلی برنامه ضروری است و برای تغییر، هدایت یا دستکاری ترافیک سایر برنامه‌ها با هدف درآمدزایی یا تبلیغات استفاده نمی‌شود.\nThis app uses the Android VpnService API to establish and manage a VPN connection. VpnService is the core functionality of this app and is used solely to route the user's network traffic through an encrypted tunnel to our servers, in order to protect the user's privacy and secure their connection. The VPN connection is only established after the user grants explicit permission. This app does not use VpnService to redirect, intercept, or manipulate traffic from other apps for advertising or monetization purposes.",
+  "developer": "VPNHA",
+  "developerWebsite": "https://u296793.app-ads.info",
+  "genre": "Tools",
+  "genreId": "TOOLS",
+  "categories": [
+    "apps"
+  ],
+  "icon": "https://play-lh.googleusercontent.com/OIKWm9rdo5F7Ih7JeJo5thIM_g5Lby-Trx2hqFukbrHOitS5LSm3P1pUDkW313jelCf14Ee8tUoPtRQHh2Z6lis",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZtbP5q9ktvXe5fIRWEoJV4JsBhFR9eDmYWgLbuOOk2q9CShu6kqGtBQYVYGPjhp76jVL3kD5tq0_Kd5ljTqQYgvp8Nx8Em",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ68YcMI71LTeNq2YswoqGs3D8SQvfeGnK5x61cp4RVMoXJpxrbVG9BmxzRdjHjWpY690Oci2jDKdk1T4bQaQUDjzJcXGY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYiY_ouHwUY13OZ1SlcwxS-EBIxfXwOWgnCnn8CmgbNpJAvibsZuMnMi85iDXXAG0x7Hn4Hf7cJBv_ppJSUZcuE5t6vij6I",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZrw-QB0y45fvg1LwPLtQT6JrgrRfmA9Z79JLzv8Qe8H1ed-9Eg5QAZswSXwHr4Z_8855CfMTY1L-yUmtfWXD1YqFkhIeA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZeR1XZ3dPeYmdm6qEANBHZEr25FhqqNCW_FmvZwFcvZT8Eju3XqjisMexlfZ6X7tZnSNL5OYl11x8xiSAjpfRUIbUzaX9t",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphacQiDvvP6lDZW_SMd1AsH2zOsb9L0WS9WZ_c_-Sg6o-1bNwAoT9ZQpG0tnKFWjNah5mRPEIejUfe5IJzmvF9QD7VHpE4U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ68YcMI71LTeNq2YswoqGs3D8SQvfeGnK5x61cp4RVMoXJpxrbVG9BmxzRdjHjWpY690Oci2jDKdk1T4bQaQUDjzJcXGY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphacQiDvvP6lDZW_SMd1AsH2zOsb9L0WS9WZ_c_-Sg6o-1bNwAoT9ZQpG0tnKFWjNah5mRPEIejUfe5IJzmvF9QD7VHpE4U",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZeR1XZ3dPeYmdm6qEANBHZEr25FhqqNCW_FmvZwFcvZT8Eju3XqjisMexlfZ6X7tZnSNL5OYl11x8xiSAjpfRUIbUzaX9t"
+  ],
+  "video": "",
+  "score": 4.3,
+  "ratings": 109842,
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "version": "4.0",
+  "androidVersion": "7.0",
+  "contentRating": "Everyone",
+  "adSupported": true,
+  "offersIAP": false,
+  "released": "Apr 29, 2025",
+  "updated": "2026-12-22",
+  "recentChanges": "",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.senatorvpn&hl=en&gl=us",
+  "privacyPolicy": "https://sites.google.com/view/senatorvpn/home",
+  "versionHistory": [
+    {
+      "version": "4.0",
+      "date": "2026-12-22",
+      "changes": ""
+    }
+  ],
+  "similarIds": [],
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/senator-vpn/com.senatorvpn",
+    "checkedAt": "2027-01-02T07:57:07.591Z"
+  },
+  "region": "",
+  "content": {
+    "seoTitle": "فیلترشکن سناتور APK",
+    "metaDescription": "Download Senator VPN APK for Android. A fast and simple tool by VPNHA with a Persian interface and multiple servers. Free to install.",
+    "intro": [
+      "فیلترشکن سناتور یک ابزار کاربردی و پرسرعت برای دستگاه‌های اندرویدی است که به شما کمک می‌کند به راحتی به اینترنت آزاد دسترسی داشته باشید. این برنامه توسط VPNHA توسعه یافته و با داشتن بیش از یک میلیون نصب، یکی از گزینه‌های شناخته‌شده برای کاربران است.",
+      "اگر به دنبال یک برنامه ساده با رابط کاربری فارسی هستید که بدون نیاز به تنظیمات پیچیده کار کند، این اپلیکیشن انتخاب مناسبی است. سناتور از سرویس رسمی اندروید برای ایجاد یک اتصال امن استفاده می‌کند و برای استفاده روزانه طراحی شده است."
+    ],
+    "keyFeatures": [
+      {
+        "title": "اتصال سریع و آسان",
+        "text": "می‌توانید تنها با چند لمس ساده به سرورها متصل شوید و نیازی به انجام تنظیمات پیچیده ندارید."
+      },
+      {
+        "title": "سرورهای متعدد",
+        "text": "برنامه طیف متنوعی از سرورها را در اختیار شما می‌گذارد تا بتوانید بهترین گزینه را انتخاب کنید."
+      },
+      {
+        "title": "رابط کاربری فارسی",
+        "text": "منوهای برنامه به زبان فارسی طراحی شده‌اند تا همه کاربران بتوانند به راحتی از آن استفاده کنند."
+      },
+      {
+        "title": "امکان تغییر سرور",
+        "text": "اگر سرعت اتصال کاهش یافت، به سادگی و به سرعت می‌توانید سرور خود را تغییر دهید."
+      },
+      {
+        "title": "به‌روزرسانی منظم",
+        "text": "برنامه و سرورهای آن به صورت مرتب به‌روزرسانی می‌شوند تا پایداری بهتری داشته باشند."
+      },
+      {
+        "title": "اتصال امن",
+        "text": "با استفاده از قابلیت VpnService اندروید، یک تونل رمزگذاری‌شده برای حفاظت از حریم خصوصی شما ایجاد می‌شود."
+      }
+    ],
+    "benefits": [
+      "دسترسی راحت به اینترنت آزاد در اندروید",
+      "محیط کاملاً فارسی و مناسب کاربران فارسی‌زبان",
+      "بدون نیاز به طی کردن مراحل دشوار برای اتصال",
+      "امکان تعویض سریع سرور در صورت افت کیفیت",
+      "سازگار با نیازهای استفاده روزمره"
+    ],
+    "useCases": [
+      {
+        "title": "استفاده روزمره",
+        "text": "برای کارهای روزانه در اینترنت که نیاز به یک اتصال پایدار و سریع دارید."
+      },
+      {
+        "title": "تغییر سرور سریع",
+        "text": "هنگامی که سرعت شبکه پایین می‌آید، می‌توانید به راحتی سرور خود را عوض کنید تا کیفیت بهتری بگیرید."
+      },
+      {
+        "title": "مرور امن وب",
+        "text": "هنگام اتصال به اینترنت، ترافیک شبکه شما از طریق یک تونل رمزگذاری‌شده عبور می‌کند."
+      }
+    ],
+    "pros": [
+      "اتصال ساده و سریع با چند لمس",
+      "دارای رابط کاربری فارسی و روان",
+      "سرورهای متعدد برای انتخاب بهتر",
+      "به‌روزرسانی‌های منظم برنامه"
+    ],
+    "cons": [
+      "کیفیت و سرعت اتصال به نوع اینترنت و اپراتور بستگی دارد",
+      "برنامه دارای تبلیغات است",
+      "ممکن است گاهی نیاز به تغییر دستی سرور باشد"
+    ],
+    "whatsNew": "",
+    "faqs": [
+      {
+        "q": "آیا این برنامه رایگان است؟",
+        "qfa": "بله، این برنامه به عنوان یک ابزار رایگان در دسته‌بندی ابزارها ارائه شده است.",
+        "a": "بله، این برنامه به عنوان یک ابزار رایگان ارائه شده است و نیازی به پرداخت درون‌برنامه‌ای ندارد."
+      },
+      {
+        "q": "آیا استفاده از این برنامه امن است؟",
+        "a": "این برنامه برای اتصال از رابط VpnService اندروید استفاده می‌کند و پس از تایید کاربر، یک تونل رمزگذاری‌شده برای حفاظت از حریم خصوصی می‌سازد."
+      },
+      {
+        "q": "چه نسخه‌ای از اندروید برای این برنامه لازم است؟",
+        "a": "برای نصب و اجرای این برنامه به دستگاهی با اندروید نسخه ۷.۰ یا بالاتر نیاز دارید."
+      },
+      {
+        "q": "چگونه به سرور متصل شوم؟",
+        "a": "کافی است برنامه را باز کنید، سرور مورد نظر خود را از میان گزینه‌های موجود انتخاب کنید و دکمه اتصال را بزنید."
+      },
+      {
+        "q": "اگر سرعت اتصال کم شد چه کنم؟",
+        "a": "اگر کیفیت یا سرعت اتصال کاهش یافت، می‌توانید سرور دیگری را از لیست انتخاب کنید و دوباره امتحان کنید."
+      }
+    ],
+    "generatedBy": "gemini-3.5-flash-lite",
+    "forVersion": "4.0",
+    "writtenAt": "2027-01-02T08:20:09.439Z"
+  },
+  "contentStale": false,
+  "hidden": false,
+  "addedAt": "2027-01-02",
+  "fetchedAt": "2027-01-02T07:57:07.140Z"
+}

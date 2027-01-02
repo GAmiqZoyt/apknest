@@ -12,7 +12,7 @@
     "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/5bW-wAw4MdZQEUbQf-w6jZ-9Z4W0HSC28Ocp9sYBWVu4QsyQEwF6Lo6DxmE-N_YpWgrFvrYL9ZTUeTtgzDzPYA",
-  "headerImage": "https://play-lh.googleusercontent.com/53QvFQt1K-K1B3y08lTplBc4ajko3mSlnC_h5PsGDZ_iFHOYbN7hVRRjIJvYP1V2qwtwAz31Cyj77GkJOpsPqg",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphY3R80RxyFGvgeuM-mI4i4cU7jTv6xq1svFVy4rG0kR-1_DbyQMu-SEuJsUNFOqlD5GFlN8K_neyS-2KtqPHvrB0dbJ2g",
   "screenshots": [
     "https://play-lh.googleusercontent.com/bo2iF7TkoWK5YgsBuVZdnBySykYviIizpv13lyrgN7Il9C55eH9rME1XEti_hp0tyF1dCsiERQx3J7newKI4s1o",
     "https://play-lh.googleusercontent.com/SEiBd7F2rZ_HovpuDxhdJIDBPpqTwYtysBBsbDk6RWCpGeOlxtl7T9H4XW_4Ve40aUCB5Ak3QGs8vToCgQ0hNA",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 22584,
+  "ratings": 22765,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.2.10",
+  "version": "2.2.12",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 5, 2016",
-  "updated": "2026-12-21",
+  "updated": "2026-12-30",
   "recentChanges": "Minor bug fixes.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ionicframework.qpionic711514&hl=en&gl=us",
   "privacyPolicy": "http://www.quranprogress.com/en/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "2.2.12",
+      "date": "2026-12-30",
+      "changes": "Minor bug fixes."
+    },
     {
       "version": "2.2.10",
       "date": "2026-12-21",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-27T07:41:46.279Z"
+  "fetchedAt": "2027-01-02T08:10:30.216Z"
 }

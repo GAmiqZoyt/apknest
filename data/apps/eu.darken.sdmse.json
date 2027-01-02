@@ -24,21 +24,26 @@
     "https://play-lh.googleusercontent.com/no2GvA9YsTNTNLvGbmtHuzQ7xnlmuSa08rGK82Z7zkBOM-ooslkW8PokyIa8HVF05fRgJ-9BPQLesRYUFVzu"
   ],
   "video": "",
-  "score": 4.5,
-  "ratings": 12306,
+  "score": 4.6,
+  "ratings": 12449,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "2.2.3-rc0",
+  "version": "2.3.0-rc0",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jun 1, 2024",
-  "updated": "2026-11-24",
+  "updated": "2026-12-26",
   "recentChanges": "Bug fixes and small improvements, so you get more space back with less hassle.\n\nWhat changed in this version: sdmse.darken.eu/changelog\n\nSomething broke or behaves oddly after updating? Tell me via Settings &gt; Support. It&#39;s a one-person project, so replies can take a little while, but every report gets read.",
   "playUrl": "https://play.google.com/store/apps/details?id=eu.darken.sdmse&hl=en&gl=us",
   "privacyPolicy": "https://sdmse.darken.eu/privacy",
   "versionHistory": [
+    {
+      "version": "2.3.0-rc0",
+      "date": "2026-12-26",
+      "changes": "Bug fixes and small improvements, so you get more space back with less hassle.\n\nWhat changed in this version: sdmse.darken.eu/changelog\n\nSomething broke or behaves oddly after updating? Tell me via Settings &gt; Support. It&#39;s a one-person project, so replies can take a little while, but every report gets read."
+    },
     {
       "version": "2.2.3-rc0",
       "date": "2026-11-24",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:38:18.123Z"
+  "fetchedAt": "2027-01-02T08:08:18.045Z"
 }

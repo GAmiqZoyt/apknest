@@ -25,10 +25,10 @@
   ],
   "video": "https://www.youtube.com/embed/hXyoN-pHU0U?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.3,
-  "ratings": 6285820,
+  "ratings": 6286753,
   "installs": "500,000,000+",
   "minInstalls": 500000000,
-  "version": "30.6",
+  "version": "30.6.1",
   "androidVersion": "5.0",
   "contentRating": "Everyone",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.meesho.supply&hl=en&gl=us",
   "privacyPolicy": "https://meesho.com/legal/privacy",
   "versionHistory": [
+    {
+      "version": "30.6.1",
+      "date": "2026-12-31",
+      "changes": "We&#39;ve updated your shopping experience with a smoother, more reliable checkout process and improved product recommendations to help you find exactly what you need. You&#39;ll also notice a more stable home page and faster loading times as you browse through our latest collections."
+    },
     {
       "version": "30.6",
       "date": "2026-12-24",
@@ -165,5 +170,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2027-01-01T08:25:24.644Z"
+  "fetchedAt": "2027-01-02T07:53:17.164Z"
 }

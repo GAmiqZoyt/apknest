@@ -11,8 +11,8 @@
   "categories": [
     "apps"
   ],
-  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbi3TGq9kAm6yo46x_0Unw6IEUrO_izSBdpBEeXyejvURCu101N0UEuJi79Zbr9RQVxHYeu_hmUzHtiH7ydvs0nc-Yxh6kY",
-  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphY7pw_Yc0GbjT9Z9ck_5eOwuBMLiy_jon0jSN_-ZCh6RZWBEzbm0qluzzboF1YOWHx-6MnRwIZQSpc23ySmgUGAF5alSws",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZqxVUoDCt_pKFHYJiyQy-R9eNXsPTsvyjl38bGCSePbLTKRqLCnaWHlb0UO4wDJQRqsZKJ3toZsTU6zSIlo2c6KhaaQXw",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphaqJQ3XUnOi8jB1s62B_cIhQbX_FI9VdzPJccfgUTMAJyqNK-WioY6CEU9wmAAPjtIbcjqUir5V4QaXl3TqH_DYPTiQd32c",
   "screenshots": [
     "https://play-lh.googleusercontent.com/pcsb/AEecphbASdFuDxNssbgZEuXAzdOk58n70HaLAxRY5e5srFw9j1sZrO7gTOG-oUobaLNyKK2OCCqePE2TPcexhxHAFIcXotFGzIrB",
     "https://play-lh.googleusercontent.com/pcsb/AEecphbnLUWXWMi1hcY4yUY0HJGEeTAeZmiFK-7YUhiQn66jF45C5AnAX9rEJnMAqRnIfitbeLQZZmJ2x6-3u4Uo3xLaFiinzQ",
@@ -24,19 +24,24 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "1+",
-  "minInstalls": 1,
-  "version": "1.1.0",
+  "installs": "10+",
+  "minInstalls": 10,
+  "version": "1.1.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Dec 12, 2026",
-  "updated": "2026-12-19",
-  "recentChanges": "New phonetic layout: type by English sound (P gives پ, A gives ا).",
+  "updated": "2026-12-23",
+  "recentChanges": "New app icon.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.havenza.urdukeyboard&hl=en&gl=us",
   "privacyPolicy": "https://havenzallc.space/urdukeyboard/privacy/",
   "versionHistory": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-23",
+      "changes": "New app icon."
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-19",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-21T07:34:55.145Z"
+  "fetchedAt": "2027-01-02T08:10:58.514Z"
 }

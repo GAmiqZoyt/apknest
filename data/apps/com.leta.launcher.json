@@ -2,8 +2,8 @@
   "appId": "com.leta.launcher",
   "slug": "leta-launcher",
   "title": "LeTa Launcher",
-  "summary": "148 scenarios, 37 games and an art gallery for Android TV. More than a launcher.",
-  "description": "LeTa Launcher makes your Android TV or Google TV yours: 148 home screens, 37 games, family locks and hundreds of settings. No ads, no sponsored rows.\n\n148 home screens, and many of them move\n74 home screen styles, 37 Motion worlds and 37 game tables. Cinema, Zen, a fireplace: pick the mood with a live preview first. Ready modes: Cinema, Music, Kids, Night.\n\nGame Room: 37 games\nBackgammon, Okey, Chess, King, Batak, Pishti, Sudoku and more. Phones on your home network join supported games from the browser.\n\nA TV for the whole family\n• PIN for Settings, backup, reset and smart home commands\n• Lock apps and inputs, all day or only in the Lock hours you choose\n• Profiles with their own PIN, Guest mode, Restricted mode for allowed apps\n• Kids' time: 15 minutes to 2 hours; then playback pauses until the parent PIN. It only counts the time.\n\nYours down to the detail\n• Painting Atelier: art or your photos in frames and mats\n• 25 icon languages, 17 icon collections, icon packs\n• Photo and video wallpapers, your albums, a Wallpaper of the day\n• 19 kinds of widgets: weather, calendar, news, data usage, a guest Wi-Fi QR code\n• Dock, folders, your rows, colours, focus light, animations\n• Remote key shortcuts, screen saver, sleep timer, Control Center, Music room\n• From a phone on your home network: layout, photos (approved on the TV), search, a Family note\n• Themes, backup, transfer to another TV, a Storage helper, Lite mode\n\nYour media and your smart home\nPlex, Jellyfin, Emby and Kodi libraries in your rows and search; Trakt (your own account and API key); with Pro, your Immich or WebDAV photos; Home Assistant devices and scenes; ambient lights in your home screen colours.\n\nFree and Pro\nThe Default home screen with most widgets and wallpapers, folders, PIN and backup, each game once a day, composing a painting, your first media server and the Night mode need no purchase. Pro home screens, icons and wallpapers run live on your TV for 5 minutes at no charge. LeTa Pro is an optional one-time purchase on Google Play (no subscription) that unlocks all home screens, unlimited games, Kids' time, app locks, profiles, Guest and Restricted modes, smart home and fine-tuning.\n\nKeeping LeTa as your home screen\nSome TVs open their own home screen on Home or on waking. The optional Home redirect (\"Display over other apps\" permission and a foreground service) listens only for the system's Home and wake signals; it is off until you turn it on. If Home doesn't open LeTa, a repair list in Settings guides you.\n\nSupported devices\nAndroid TV and Google TV sets, boxes, sticks and projectors with Android 8.0 or newer, and TV boxes with Google Play. Not for phones or tablets.\n\nPrivacy\nNo adverts, no LeTa account, no analytics or tracking libraries; every online feature can be switched off. https://letalauncher.com/gizlilik\n\nACCESSIBILITY SERVICE (AccessibilityService API) USAGE:\nLeTa Launcher uses the AccessibilityService API in its optional Home key helper for one purpose: to keep LeTa as your TV's home screen. The service notices when the TV's own home screen or LeTa comes to the front and receives your remote's key presses; it acts only on Home, and every other key is passed straight back, unread and unrecorded. When you press Home, leave an app, start or wake the TV, or update LeTa, LeTa opens instead of the TV's own home screen. The service is used only for this: it cannot read screen content, and no personal data is collected or shared with third parties. It is optional: you agree to the in-app disclosure and switch it on in the TV's Accessibility settings, and can turn it off there or in LeTa's Settings at any time; LeTa works without it. LeTa is not an accessibility tool for people with disabilities.\n\n19 languages. LeTa Launcher | Your TV. Your Rules.\nLeTa Launcher is independent and not affiliated with or endorsed by Google. Android TV, Google TV and Google Play are trademarks of Google LLC; other names belong to their owners.",
+  "summary": "Design your TV's home screen: 148 scenarios, 37 games, 26 kinds of widgets.",
+  "description": "Your TV's home screen, truly yours: the scene you chose, your apps where you want them, the cards you look at every day and 37 games for the whole sofa. For Android TV and Google TV. No ads, no sponsored rows.\n\n148 scenarios to come home to\nA fireplace for the evening, a cinema for film night, a calm Zen room, a game table for the weekend: 74 home screen styles, 37 Motion worlds, 37 game tables. See each one live before you choose. Ready modes: Cinema, Music, Kids, Night.\n\nGame Room: 37 games\nBackgammon, Okey, Chess, Sudoku and more, with your remote. Phones join supported games from the browser, nothing to install.\n\nAt a glance: 26 kinds of widgets\n• Weather, calendar, news, family note, guest Wi-Fi QR\n• Countdown, sun and moon, latest earthquakes, bin day\n• Prayer times and the Hijri date\n• Pro: a shared list, your subscriptions and their monthly total\n\nA TV for the whole family\n• PIN for Settings, backup, reset and smart home commands\n• Profiles with a PIN, Guest mode, Restricted mode\n• App and input locks, all day or in Lock hours; an app can have its own PIN\n• Kids' time: 15 minutes to 2 hours, then a pause until the parent PIN\n\nYours to the last detail\n• Painting Atelier: art or your photos, framed\n• 25 icon languages, 18 icon collections, icon packs\n• Photo and video wallpapers, Dock, folders, colours\n• Key shortcuts, screen saver, sleep timer\n• Control Center, Music room, Wallpaper of the day, Storage helper\n• From your phone: layout, photos, search, notes\n• Backup, transfer to another TV, Lite mode for modest boxes\n\nMedia and smart home\nPlex, Jellyfin, Emby and Kodi in your rows and search; search on your own Seerr server; Trakt (your own account and API key). With Pro: your Immich or WebDAV photos and Home Assistant with devices, light brightness, scenes, energy and a doorbell card with your door camera.\n\nFree and Pro\nThe Default home screen with most widgets and wallpapers, folders, PIN and backup, each game once a day, your first media server and the Night mode need no purchase. Pro home screens, icons and wallpapers are free to try live for 5 minutes. LeTa Pro, an optional one-time purchase on Google Play (no subscription), unlocks all home screens, unlimited games, Kids' time, app locks, profiles, Guest and Restricted modes, smart home and fine-tuning.\n\nIf your TV shows its own home screen\nThe optional Home redirect brings LeTa back (\"Display over other apps\" permission, a foreground service, off by default); it listens only for the system's Home and wake signals.\n\nDevices\nTVs and TV boxes with Google Play, Android 8.0 or newer. Not for phones or tablets.\n\nPrivacy\nNo LeTa account, no analytics or tracking libraries; every online feature can be switched off. App privacy shows who may use the microphone or camera. https://letalauncher.com/gizlilik\n\nACCESSIBILITY SERVICE (AccessibilityService API) USAGE:\nLeTa Launcher uses the AccessibilityService API in its optional Home key helper for one purpose: to keep LeTa as your TV's home screen. The service notices when the TV's own home screen or LeTa comes to the front and receives your remote's key presses; it acts only on Home, and every other key is passed straight back, unread and unrecorded. When you press Home, leave an app, start or wake the TV, or update LeTa, LeTa opens instead of the TV's own home screen. The service is used only for this: it cannot read screen content, and no personal data is collected or shared with third parties. It is optional: you agree to the in-app disclosure and switch it on in the TV's Accessibility settings, and can turn it off there or in LeTa's Settings at any time; LeTa works without it. LeTa is not an accessibility tool for people with disabilities.\n\n19 languages.\nIndependent; not affiliated with or endorsed by Google. Android TV, Google TV and Google Play are trademarks of Google LLC; other names belong to their owners.",
   "developer": "LeTa",
   "developerWebsite": "https://letalauncher.com",
   "genre": "Personalization",
@@ -12,33 +12,38 @@
     "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/Jg12a3N5KhHtoCObVEJpuy-tyJ6k1Mmm9o3g52fvQe83KAEGhHsiJ8mdDfkKheS4GH4eTMgu-SAEHTNBHjhpYw",
-  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8YKCdgbrTbd_rv-pwecENPW-RPgMbGC_CCs9x78Oghld-C4dXBryjoTdQBUEf6N-tjPNlnZ3c9F4ismz7D-fYABM-lKdm",
+  "headerImage": "https://play-lh.googleusercontent.com/pcsb/AEecphZB8-GissHS61dWjXXJcX1-yayGKtZSlxyU_Hp1WIrmS_D_X2a-C8Fw4C4irXFHxMvsaNv2Ek-qJo-kcppne0CTL4SW4SY",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/q0me4EsmRbkGeazuUQYn1WF1JM8BkKm9L8VCS64sccuHqKT0SRSa2Dwrr8GE0Ug3aE_YCfjawA6dpuacxImK5A",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphaWsaWukyjcUqqMXYvNXHmFFRKMCieZ8IFXYJyk6SIsHHNUzE1p9rTfVGTGPne8UrS-iW9VZCjfFjCCogOvs9DXLkBhdOY",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphZXB0UtWhwQJih1z8ZyTDyT7629kwjaCBWf1qzT1J15zN1pLO44gvupN_SI5RJI3Kdi1XUBOKlM4X4FZ9aoiRAoJ9bWm1Q",
-    "https://play-lh.googleusercontent.com/dZahMLf1Y5MIJ10jE8uK4RPkGDtfQYBUT4nDggY_LMgS0WSx_ozswNheCcirlWR4OR0l-xj9ToN1ZaaMOyO1og",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbapnLqT3zNYNBntFzoHSQ2sNe-_wDDnWBwyXg6UEkaB0uzhK44arBbs4t6M0Fv-7Nfok8hB6urwk6bPb5e_W3o4-KgP6s",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ4-aEQqIAc8yPqTTuZumn8ranXEjAx6SIqUpQhlQ3NC_kmDJr2r7eGm63NZDFLGsCMgUaKuzLWz7j8tU7e9VUdhV6DnOw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYUgMDVbm-L8aPcBsshLkv7Cs5pmzuCEwFGRuJM8oOHHTye2plt-1lj55Pcnkh0rH8XKVhH9xbElwrThoqKUBA7QKUsrcJO",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYJRWSXhsQjfQw3uKDGoAVndZg4PaQt0mxMBeoy-ntyJMcPV5-_IPFyapoZq9TuRkCAi0yNz3Tzyw-qg1yERzihOYUmYuB-",
     "https://play-lh.googleusercontent.com/pcsb/AEecphYnn6kVvQgU5els76VjYdNVRJV1wbq1HAhJqoHBeAyGr-xAIdFK5KMOdqATJ2zuIXRxDSXHLWTwK--45X_-L3Zt9_LU9F0",
-    "https://play-lh.googleusercontent.com/LqQCuLZVGcX9qjQm34Ygl4UMq08vgDTYP4US8VAfsmJC3zdzNVNaRuX71cGOpiwQUnGDBwFk-71L0DLD5_oFPw",
-    "https://play-lh.googleusercontent.com/pcsb/AEecphaYH5HVvsOEnAaMhgyite65DdX1NuVsu1WDZ90rHvUe-dL1J46wN4sw_AxP-p8ZkzH-FYcXRNLOSsonOlIX3NJSXvwAMXg",
-    "https://play-lh.googleusercontent.com/q0me4EsmRbkGeazuUQYn1WF1JM8BkKm9L8VCS64sccuHqKT0SRSa2Dwrr8GE0Ug3aE_YCfjawA6dpuacxImK5A"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZaGo3jKJkpgK8Gdnx0ZJljQzFRTVou0YBgXu6vd3v5h09ZLLqHGfvRAg5m0d9vva4J1_tIZ5LRuwXfXPUIzfA6kyvBQiE",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphak4ND4an2Acw2QvP-jTUZ2s8m7U_-H3Wf8P2b6VdqL3Nd6mFp6FgzyqkqcfVB1UXLTF4QOMpsXZAuOI2r3fS9l9-JDNmg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbapnLqT3zNYNBntFzoHSQ2sNe-_wDDnWBwyXg6UEkaB0uzhK44arBbs4t6M0Fv-7Nfok8hB6urwk6bPb5e_W3o4-KgP6s"
   ],
   "video": "https://www.youtube.com/embed/3_tpd7RwonA?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.9.2",
+  "version": "1.10.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 22, 2026",
-  "updated": "2026-12-18",
-  "recentChanges": "We improved app selection at startup and the return to LeTa with the Home button. Settings icons now load in the background. We reduced the work needed to exit Neon Coast and open the quick panel. Pressing Back in Quick appearance settings returns focus to the same shortcut. On TCL TVs, you can see how the optional Home button helper works before enabling it.",
+  "updated": "2026-12-24",
+  "recentChanges": "• Doorbell card: while LeTa is on screen, see when your Home Assistant doorbell rings (Pro)\n• Prayer times, Hijri date, countdown, sun and moon, earthquake and bin day cards\n• Subscriptions: monthly total, next renewals (Pro)\n• App privacy: who may use the microphone or camera\n• Shared list, home energy, light brightness (Pro)\n• Per-app PIN, Seerr search\n• Default home and Home key: LeTa comes back more reliably on start and wake\n• Performance: smoother Living Scenes and Settings, bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.leta.launcher&hl=en&gl=us",
   "privacyPolicy": "https://letalauncher.com/gizlilik",
   "versionHistory": [
+    {
+      "version": "1.10.1",
+      "date": "2026-12-24",
+      "changes": "• Doorbell card: while LeTa is on screen, see when your Home Assistant doorbell rings (Pro)\n• Prayer times, Hijri date, countdown, sun and moon, earthquake and bin day cards\n• Subscriptions: monthly total, next renewals (Pro)\n• App privacy: who may use the microphone or camera\n• Shared list, home energy, light brightness (Pro)\n• Per-app PIN, Seerr search\n• Default home and Home key: LeTa comes back more reliably on start and wake\n• Performance: smoother Living Scenes and Settings, bug fixes"
+    },
     {
       "version": "1.9.2",
       "date": "2026-12-18",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-27",
-  "fetchedAt": "2026-12-27T07:39:03.224Z"
+  "fetchedAt": "2027-01-02T08:08:50.438Z"
 }

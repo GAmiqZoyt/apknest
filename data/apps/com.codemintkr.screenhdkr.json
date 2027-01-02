@@ -23,8 +23,8 @@
   "video": "",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
+  "installs": "500+",
+  "minInstalls": 500,
   "version": "1.0.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
@@ -43,7 +43,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/screen-recorder-hd/com.codemintkr.screenhdkr",
+    "checkedAt": "2027-01-02T08:16:06.633Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Screen Recorder HD APK for Android",
@@ -143,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:23.900Z"
+  "fetchedAt": "2027-01-02T08:16:06.392Z"
 }

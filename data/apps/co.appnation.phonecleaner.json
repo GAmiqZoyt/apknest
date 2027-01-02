@@ -1,7 +1,7 @@
 {
   "appId": "co.appnation.phonecleaner",
   "slug": "swipe-photo-cleaner-clean-ai",
-  "title": "Clean AI: Swipe Photo Cleaner",
+  "title": "Clean Up Phone Storage:CleanAI",
   "summary": "Phone storage cleaner: swipe to delete duplicate photos and clean up your phone",
   "description": "Running out of storage on your phone?\n\nClean AI is an AI cleaner for Android: a swipe photo cleaner and phone storage cleaner in one app. It finds duplicate photos, similar shots, screenshots and large videos, so you can clean up your gallery and free up space in a few minutes.\n\nSwipe right to keep a photo, swipe left to delete it. Nothing is removed until you confirm.\n\nWHO IS IT FOR?\n\nPeople who see a \"storage full\" warning, parents with thousands of family photos, travelers back from a trip, and anyone whose camera roll is full of copies, screenshots and forgotten videos.\n\nWHAT CAN YOU CLEAN UP?\n\nSwipe to delete photos\nGo through your gallery one photo at a time and decide what stays. A few minutes of swiping is enough to make steady progress.\n\nDuplicate photos\nFinds exact copies, including pictures saved twice from messaging apps or downloads, and groups them so you can remove the extras in a few taps.\n\nSimilar photos\nGroups near-identical shots, such as bursts or several takes of the same moment. Keep the one you like and delete the rest.\n\nScreenshots\nCollects old receipts, tickets, codes and chat captures in one place, ready to review and clear.\n\nVideo compressor\nReduces the file size of large videos you want to keep. You choose which videos to compress and whether to keep the original.\n\nDuplicate contacts\nFinds repeated entries so you can tidy up your address book.\n\nSecret Library\nA private photo vault inside the app, protected with a PIN.\n\nStorage overview\nShows how much space your photos and videos use and how much you recovered after each cleaning session.\n\nHOW DOES IT WORK?\n\n1. Allow photo access so the app can scan your gallery.\n2. Review the groups it suggests: duplicates, similar photos, screenshots and large videos.\n3. Select what to remove, confirm, and see how much storage you freed.\n\nQUESTIONS AND ANSWERS\n\nHow do I delete duplicate photos on Android?\nOpen Clean AI, go to Duplicate photos, check the groups and confirm. The app shows the size of each group before you delete anything.\n\nIs there an app to delete photos by swiping?\nYes. Clean AI shows your photos one by one: right to keep, left to delete.\n\nAre my photos uploaded anywhere?\nNo. Photos are analyzed on your device. They are not uploaded to our servers or used to train AI models.\n\nDoes it work offline?\nCleaning works on your device. An internet connection is used for purchases and app updates.\n\nWill it make my phone faster?\nThe app frees up storage space. It does not change your phone's processor or memory performance.\n\nCan I undo a deletion?\nEvery deletion asks for your confirmation first. After you confirm, items are permanently removed from your device, so review your selection carefully.\n\nHow much does it cost?\nSome features require a paid subscription. Prices are shown in the app before you purchase, and you can cancel anytime in Google Play > Payments & subscriptions.\n\nQuestions or feedback? Contact us at admin@heyos.co.\n\nTerms of Use: https://heyos.co/terms-of-use\nPrivacy Policy: https://heyos.co/privacy-policy",
   "developer": "HEYOS",
@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.3,
-  "ratings": 1265,
+  "ratings": 1288,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "2.4.3",
+  "version": "2.4.4",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Mar 12, 2025",
-  "updated": "2026-12-26",
-  "recentChanges": "Refreshed first launch and onboarding.\nBug fixes and performance improvements.",
+  "updated": "2026-12-31",
+  "recentChanges": "We fixed issues that could appear the first time you open the app and improved overall stability.",
   "playUrl": "https://play.google.com/store/apps/details?id=co.appnation.phonecleaner&hl=en&gl=us",
   "privacyPolicy": "https://heyos.co/privacy-policy",
   "versionHistory": [
+    {
+      "version": "2.4.4",
+      "date": "2026-12-31",
+      "changes": "We fixed issues that could appear the first time you open the app and improved overall stability."
+    },
     {
       "version": "2.4.3",
       "date": "2026-12-26",
@@ -158,5 +163,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:38:44.351Z"
+  "fetchedAt": "2027-01-02T08:08:27.294Z"
 }

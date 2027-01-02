@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 1187,
+  "ratings": 1228,
   "installs": "10,000+",
   "minInstalls": 10000,
-  "version": "1.0.19",
+  "version": "1.0.20",
   "androidVersion": "6.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "May 13, 2023",
-  "updated": "2026-12-06",
-  "recentChanges": "UI/UX Fixes &amp; Improvements",
+  "updated": "2026-12-25",
+  "recentChanges": "Crash fixes &amp; UI/UX Improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pg.freememory&hl=en&gl=us",
   "privacyPolicy": "https://docs.google.com/document/d/1y_1CUWh4g7ZS8u-aqnhvqnSjwpbS2MASK1rNBRIeRkU/edit?usp=sharing",
   "versionHistory": [
+    {
+      "version": "1.0.20",
+      "date": "2026-12-25",
+      "changes": "Crash fixes &amp; UI/UX Improvements"
+    },
     {
       "version": "1.0.19",
       "date": "2026-12-06",
@@ -147,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-27T07:38:24.685Z"
+  "fetchedAt": "2027-01-02T08:08:28.000Z"
 }

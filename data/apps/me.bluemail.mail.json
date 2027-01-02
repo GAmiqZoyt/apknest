@@ -9,7 +9,8 @@
   "genre": "Productivity",
   "genreId": "PRODUCTIVITY",
   "categories": [
-    "no-play-store"
+    "no-play-store",
+    "apps"
   ],
   "icon": "https://play-lh.googleusercontent.com/Wmbp7m_jrlzbWpkGfQWRGG5b7Fo81iOZplHZpUhZE3YmCI_5-Woa8_Z-kwf1dA6oSQMXgtnKRkXQC8Wz596pVw",
   "headerImage": "https://play-lh.googleusercontent.com/X2uFHoLRRxyxBOQ-RAmHxelsPRB3lXVCt30Nrq1X2gZT2YCsExyrfN_j2rWa3bWS8YPqmuSeEr7BEWHYvkP9-Q",
@@ -25,11 +26,11 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 800261,
+  "ratings": 800280,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "2.2.456",
-  "androidVersion": "10",
+  "version": "2.2.464",
+  "androidVersion": "9",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
@@ -39,6 +40,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=me.bluemail.mail&hl=en&gl=us",
   "privacyPolicy": "https://bluemail.me/privacy",
   "versionHistory": [
+    {
+      "version": "2.2.464",
+      "date": "2026-12-28",
+      "changes": "Introducing GemAl, a cool and innovative way to create and summarize emails with the power of artificial intelligence. BlueMail GemAl can save you precious time, so you can focus on what really matters."
+    },
     {
       "version": "2.2.456",
       "date": "2026-12-23",
@@ -150,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-25",
-  "fetchedAt": "2026-12-31T08:24:42.698Z"
+  "fetchedAt": "2027-01-02T08:12:34.541Z"
 }

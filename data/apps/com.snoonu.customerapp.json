@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.6,
-  "ratings": 38667,
+  "ratings": 38929,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "5.76.1GMS2",
+  "version": "5.77.1GMS2",
   "androidVersion": "11",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Sep 27, 2024",
-  "updated": "2026-12-25",
-  "recentChanges": "Snoonu Services brings the help to you. Book car washes, home maintenance, salon visits, and more - then follow every booking from one place.\nShared Wallet lets the people you trust order from your balance. Add them by phone number, set a daily, weekly or monthly limit for each, and see every order they place. Your full balance stays private.\nSearch with a photo. Snoonu AI is now part of search, you can  use a photo from your camera or gallery, then add products to your cart right from the chat!",
+  "updated": "2026-12-30",
+  "recentChanges": "Bug fixes and improvements",
   "playUrl": "https://play.google.com/store/apps/details?id=com.snoonu.customerapp&hl=en&gl=us",
   "privacyPolicy": "https://admin.snoonu.com/page/privacy/en",
   "versionHistory": [
+    {
+      "version": "5.77.1GMS2",
+      "date": "2026-12-30",
+      "changes": "Bug fixes and improvements"
+    },
     {
       "version": "5.76.1GMS2",
       "date": "2026-12-15",
@@ -155,5 +160,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2026-12-28T08:36:11.617Z"
+  "fetchedAt": "2027-01-02T08:04:56.969Z"
 }

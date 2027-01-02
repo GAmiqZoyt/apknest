@@ -3,7 +3,7 @@
   "slug": "intent-the-chat-translator",
   "title": "Intent – The Chat translator",
   "summary": "Real-time translation for text and voice",
-  "description": "Intent — chat, call, and live in any language.\n\nIntent breaks the language barrier across every conversation in your life. Whether you're texting family abroad, on a call with a partner overseas, sitting in a foreign meeting, or meeting a stranger in a taxi — Intent translates in real time, so you stay close, present, and understood.\n\nAuto-translate every message\nCross-language relationships shouldn't fade because translating is a hassle. Intent automatically translates every incoming and outgoing message into your preferred language. Family group chats, long-distance partners, international friends — everyone types in their own language, everyone reads in theirs. Translation feels invisible, the conversation feels native.\n\nVoice & video call translation\nCross-language calls, as intimate as talking in your mother tongue. Real-time bilingual subtitles appear on screen while you hear the other person — listen and read at the same time. Perfect for calls with parents who don't speak English, partners across borders, or high-stakes conversations where every word matters.\n\nLive Caption — never miss a word\nMeetings, lectures, classrooms — even when you don't understand the language, you can follow every sentence. Place your phone on the table and Intent generates rolling bilingual subtitles in real time. Stay in the room, not behind it.\n\nFace to Face — talk to anyone, anywhere\nOne phone between you and a stranger, and you can have a real conversation. Split-screen interface shows your language right-side up to you, and the other person's language flipped toward them. Cafés, taxis, restaurants, hotels — travel and life without the language wall.\n\nStay close across languages\nDistance and language shouldn't dilute the people you love. From \"miss you\" to \"get some rest\" — Intent carries care across continents, in every language your family and friends speak.\n\nBe present in every social moment\nWhen everyone around the table is laughing, you laugh too. Live Caption keeps up with group dinners, parties, and casual gatherings, so you're never the one quietly nodding along.\n\nBuilt for the way you already chat\nText, photos, voice messages — Intent translates them all, with transcripts for voice notes and \"Translated\" tags on every bubble. The complete chat experience, fully cross-language.\n\nDownload Intent and turn every conversation — text, call, room, or table — into your language.",
+  "description": "Intent — chat, call, and live in any language.\n\nIntent breaks the language barrier across every conversation in your life. Whether you're texting family abroad, on a call with a partner overseas, sitting in a foreign meeting, or meeting a stranger in a taxi — Intent translates in real time, so you stay close, present, and understood.\n\nAuto-translate every message\nCross-language relationships shouldn't fade because translating is a hassle. Intent automatically translates every incoming and outgoing message into your preferred language. Family group chats, long-distance partners, international friends — everyone types in their own language, everyone reads in theirs. Translation feels invisible, the conversation feels native.\n\nVoice call translation\nCross-language calls, as intimate as talking in your mother tongue. Real-time bilingual subtitles appear on screen while you hear the other person — listen and read at the same time. Perfect for calls with parents who don't speak English, partners across borders, or high-stakes conversations where every word matters.\n\nLive Caption — never miss a word\nMeetings, lectures, classrooms — even when you don't understand the language, you can follow every sentence. Place your phone on the table and Intent generates rolling bilingual subtitles in real time. Stay in the room, not behind it.\n\nFace to Face — talk to anyone, anywhere\nOne phone between you and a stranger, and you can have a real conversation. Split-screen interface shows your language right-side up to you, and the other person's language flipped toward them. Cafés, taxis, restaurants, hotels — travel and life without the language wall.\n\nStay close across languages\nDistance and language shouldn't dilute the people you love. From \"miss you\" to \"get some rest\" — Intent carries care across continents, in every language your family and friends speak.\n\nBe present in every social moment\nWhen everyone around the table is laughing, you laugh too. Live Caption keeps up with group dinners, parties, and casual gatherings, so you're never the one quietly nodding along.\n\nBuilt for the way you already chat\nText, photos, voice messages — Intent translates them all, with transcripts for voice notes and \"Translated\" tags on every bubble. The complete chat experience, fully cross-language.\n\nDownload Intent and turn every conversation — text, call, room, or table — into your language.",
   "developer": "Intent Inc.",
   "developerWebsite": "https://intent.app",
   "genre": "Communication",
@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 2362,
+  "ratings": 2366,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "1.0.0.11",
+  "version": "1.1.11",
   "androidVersion": "7.0",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Oct 21, 2025",
-  "updated": "2026-12-23",
-  "recentChanges": "- Upgraded the subscription page with clearer pricing and a better visual experience.\n- Optimized the refresh mechanism and interface details when translation quota is low, ensuring timely updates.\n- Improved the account deletion process by adding a forced deletion option and clearer tips for phone-only users who cannot receive verification codes.",
+  "updated": "2026-12-31",
+  "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=app.intent.android&hl=en&gl=us",
   "privacyPolicy": "https://intent.app/privacy",
   "versionHistory": [
+    {
+      "version": "1.1.11",
+      "date": "2026-12-31",
+      "changes": ""
+    },
     {
       "version": "1.0.0.11",
       "date": "2026-12-10",
@@ -151,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:34:54.553Z"
+  "fetchedAt": "2027-01-02T08:08:01.018Z"
 }

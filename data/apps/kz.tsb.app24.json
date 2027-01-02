@@ -22,20 +22,25 @@
   ],
   "video": "",
   "score": 3.9,
-  "ratings": 86466,
+  "ratings": 86518,
   "installs": "5,000,000+",
   "minInstalls": 5000000,
-  "version": "4.40.0",
+  "version": "4.40.1",
   "androidVersion": "8.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Feb 1, 2019",
-  "updated": "2026-12-18",
+  "updated": "2026-12-28",
   "recentChanges": "improved the app so transfers and payments go through faster",
   "playUrl": "https://play.google.com/store/apps/details?id=kz.tsb.app24&hl=en&gl=us",
   "privacyPolicy": "https://mobileapp.jusan.kz/webapp/web-mobile/ui/privacy",
   "versionHistory": [
+    {
+      "version": "4.40.1",
+      "date": "2026-12-28",
+      "changes": "improved the app so transfers and payments go through faster"
+    },
     {
       "version": "4.40.0",
       "date": "2026-12-18",
@@ -48,7 +53,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/alatau-city-bank/kz.tsb.app24",
+    "checkedAt": "2027-01-02T08:17:34.696Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Alatau City Bank: Online Bank APK",
@@ -144,5 +152,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-10",
-  "fetchedAt": "2026-12-20T06:39:36.371Z"
+  "fetchedAt": "2027-01-02T08:17:34.198Z"
 }

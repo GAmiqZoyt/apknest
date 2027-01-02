@@ -24,20 +24,25 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 6554,
+  "ratings": 6576,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "7.2.2",
+  "version": "7.2.4",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Apr 18, 2017",
-  "updated": "2026-12-20",
-  "recentChanges": "• View and switch between up to five selected tafsirs in the Reader.\n• Fixed Kolkata Print page downloads and navigation from the Para list.\n• Fixed Quran audio downloads, local saving, and offline playback.\n• Improved audio download error handling for network and storage failures.\n• Improved verse highlighting and scrolling in Arabic-only mode.",
+  "updated": "2026-12-31",
+  "recentChanges": "• Fixed verse playback repeating and cleared stale audio state.\n• Reader playback now starts from the selected chapter and verse.\n• WBW toggle in Translation mode correctly updates Arabic verse display.\n• Fixed Quranul Kareem home card navigation to set IndoPak script and open Index page.\n• Improved Reader scrollbar with smooth continuous dragging and clear translucent design.\n• Improved Asma-ul-Husna nasheed downloads and fixed player conflicts.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.drmiaji.kanzulimaan&hl=en&gl=us",
   "privacyPolicy": "https://drmiaji.github.io/WebViewTemplate/privacy_policy.html",
   "versionHistory": [
+    {
+      "version": "7.2.4",
+      "date": "2026-12-31",
+      "changes": "• Fixed verse playback repeating and cleared stale audio state.\n• Reader playback now starts from the selected chapter and verse.\n• WBW toggle in Translation mode correctly updates Arabic verse display.\n• Fixed Quranul Kareem home card navigation to set IndoPak script and open Index page.\n• Improved Reader scrollbar with smooth continuous dragging and clear translucent design.\n• Improved Asma-ul-Husna nasheed downloads and fixed player conflicts."
+    },
     {
       "version": "7.2.2",
       "date": "2026-12-20",
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-15",
-  "fetchedAt": "2026-12-27T07:41:35.363Z"
+  "fetchedAt": "2027-01-02T08:10:29.493Z"
 }

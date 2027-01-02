@@ -2,8 +2,8 @@
   "appId": "com.artesoft.reel",
   "slug": "reel-screen-recorder-face-cam",
   "title": "Reel: Screen Recorder Face Cam",
-  "summary": "Record your screen with your face cam on top. No watermark, no time limit.",
-  "description": "Record a tutorial, game or reaction with your face and voice in the same MP4. Reel puts your camera in a movable Picture-in-Picture window over supported apps and games. Record your microphone and, where supported, the app’s audio too.\n\nWHAT YOU CAN RECORD\n• Walk someone through a phone setting or a new feature.\n• Show your reactions while you play a game.\n• Play a video in the app and record your commentary.\n• Explain a lesson or demonstrate a bug step by step.\n• Switch off the camera when you only need narration.\n\nCAMERA AND SOUND\nDrag the camera away from the part of the screen you want to show. Your face is already in the recording, so you don’t have to sync two videos later. Set microphone and system volume separately. Mix the audio into one track or keep separate tracks in the MP4.\n\nHOW TO RECORD\n1. Open Reel and allow camera and microphone access.\n2. Choose Picture in Picture for a floating camera.\n3. Tap Record and confirm the Android screen recording prompt.\n4. Switch to the app or game you want to show.\n5. Stop from the app or the notification. Find the MP4 in your gallery under Movies/Reel.\n\nBACKGROUND AND FRAMING\nUse the in-app camera to blur your room or replace it with an image or looping video. Background removal is unavailable in Picture in Picture. Choose fit or fill and lock the recording orientation.\n\nFREE AND PRO\nReel is free with ads and records up to 1080p with no watermark or time limit. Pro removes the ads and records at your device's native screen resolution. Choose monthly, yearly or a one-time purchase. You don't need Pro to record your screen with your face and sound.\n\nCOMPATIBILITY\nRequires Android 10 or later. Some apps block recording of protected content, and available app audio depends on the app. Make a short test recording before an important take.\n\nTerms: https://reel-studio.arte-soft.com/terms/\nPrivacy: https://reel-studio.arte-soft.com/privacy/",
+  "summary": "Record your screen with face cam and voice. No watermark or time limit.",
+  "description": "Record your screen, face and voice in one take. Explain a game while you play, or show someone which setting to tap. Then cut the video, add captions and share it, all in Reel. Free up to 1080p with ads, no watermark and no time limit.\n\nYOUR FACE, WHERE YOU WANT IT\nKeep the camera floating over other apps and drag it away from the buttons. Or choose Separate video: nothing floats on the screen, both videos stay in one file in Reel, and you choose the place of your face later in the editor.\n\nVIDEO TOO BIG TO SEND?\nChoose H.264, HEVC or AV1, whichever your phone can record. HEVC and AV1 can make smaller files. AV1 needs Android 14. H.264 opens almost everywhere. You can also make a finished video smaller.\n\nFROM A LONG VIDEO TO SHORTS\nReel looks through a long recording and suggests moments worth sharing. Save the ones you like. To change the start and end, tap Projects. Your first 10 Shorts are made on your device without Pro. Pro removes that limit.\n\nEDIT WITHOUT ANOTHER APP\nTrim, rotate and join clips. Cut out long pauses. Add captions, arrows, sound and a cover. Hide a name or a number that nobody should see. Blur or replace the background. Save a GIF.\n\nWith Reel Pro and credits, just type it: “Remove the first three seconds and double the speed.” You check the result before exporting.\n\nLOST YOUR WORDS?\nThe teleprompter follows your voice and waits when you pause. Type your text or open it from a file.\n\nGO LIVE\nWith your stream key, go live on YouTube, Twitch, TikTok, Facebook, Instagram, Kick, X, LinkedIn or your own RTMP address. Someone in the next room can watch in a browser on the same Wi-Fi.\n\nCLEAR SOUND\nRecord your microphone and, when the app allows it, the sound of the app. Mix them, or save two audio tracks and lower the game later in a compatible editor. Clean Voice lowers the noise around you. Need only your voice? Record the microphone even with the screen off.\n\nDID SOMETHING JUST HAPPEN?\nLast Moments keeps only the end of what was on your screen, so you can save the great play after you see it.\n\nKEEP IT PRIVATE\nKeep new recordings only in Reel and lock them with a password or pattern.\n\nHOW TO RECORD\n1. Open Reel and allow the camera and microphone.\n2. Choose Picture in Picture for a floating camera.\n3. Tap Record and confirm the Android prompt.\n4. Switch to the app you want to show.\n5. Stop from Reel or the notification. Find the video in your gallery, or in Reel if you chose Separate video.\n\nAI VIDEO, FACE SWAP AND MUSIC\nReplace an object, try another background or describe the music you need. AI video and music need Reel Pro and credits. Face swaps require the explicit consent of both adults. No impersonation or public figures. With your permission, AI video sends your description, any photo you add and five seconds of the original without sound to Google and, for some edits, to Pika. Blurs added on the timeline aren't included. AI music sends only your description to Google. You see the price in credits before you confirm.\n\nFREE AND PRO\nPro removes the ads and records at your screen's full resolution. Choose monthly, yearly or a one-time purchase. Buying credits alone doesn't unlock Pro.\n\nCOMPATIBILITY\nRequires Android 10 or later. Background removal isn't available in Picture in Picture. Some apps block recording of protected content. Make a short test before an important take.\n\nTerms: https://reel-studio.arte-soft.com/terms/\nPrivacy: https://reel-studio.arte-soft.com/privacy/",
   "developer": "Arte Soft",
   "developerWebsite": "http://reel-screen-recorder.arte-soft.com/",
   "genre": "Video Players & Editors",
@@ -14,31 +14,36 @@
   "icon": "https://play-lh.googleusercontent.com/TRifbVnWbuqO6Eq3jhxoAGV-NmcPpC-P35nXFdUkZabYv3FUT_TxDE3R6s2fHs8g7MKNkpiJpzYToMcf3Rhc",
   "headerImage": "https://play-lh.googleusercontent.com/DWTn9D0dgOWGLoYJ9z0nqUDHOROuQ3SKl1Ptf1KU3mgXp9I23R6LkJAYfm92grMPzfUYxjMdUdIKmOkr6qC2",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/ppbSLcOjzBm__yuSLAkL3o60oYGX3qN6ZCqjgd-N753Pru2EwpRpuJLbE0EekuhBTeflQScn93XhEDF6TfrG",
-    "https://play-lh.googleusercontent.com/CSeiD5B0Nf1x-Ai1q7C2st2tMTyZKTPtjvDznJiKNXHoh3Prk4s-B_iFzQuanGOWKrB7H3t9tEgZT3-umSBo",
-    "https://play-lh.googleusercontent.com/ktq9I_fF3miMUOtlvHPoH6lX9hYEUSz3WZCemuxq5mCacv49LgIq3lD0BmdiLAextS1ywEaCBSqp2FpGbAZY",
-    "https://play-lh.googleusercontent.com/tbTQglFj_n4FYpi4e1eWgSltb5FgftH6n6g0XshBMRIqvJaaiyj6cArZSYgPNCBHNarhHAVEj-Cxi-fgW0FTIw",
-    "https://play-lh.googleusercontent.com/-EFTLBjP3nGdmaPShTt0XnSv89v-uO0knchBeMka_3XNaUtPV2Ex1KMRbhZMovlN_FFVVlaD8-zHJS2wrK2Q",
-    "https://play-lh.googleusercontent.com/7uw1X-5taUgbbk9cc-rgv1sS6CGVtNycOuQIX9epKOgLo54CUoSbhP3N2KivYklWF9leRtpliAkHTF5N0IJBww",
-    "https://play-lh.googleusercontent.com/ICHLJe8fopEhdl4yov7N32fx90AqGZMFDThprv2nosu2TB2F3nrgfzlKwssh2grO3g6uGz7aWWG1GkQ2smCX",
-    "https://play-lh.googleusercontent.com/IyHRaE0pcWl9QE6z8rtJejfV10cxa_UbVRY_reHN5ZvAV7_-mmp7R4EYYyCV0G4qWzi5e87jRMOvIGa8gU6mIa4"
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbYwWUFFgGBLsav9pr0er23-zvIUHZ5dmfWXp-AjVlAjEAWSfZDh-7kESxJAdeGmw7j6825x7NZRQoiFmgmXbNq2wyjbFCy",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYWrJPWs63hjo0QWUw2kGkUjnqxQsbWpd9dVxFGfc-4NlXkegO6XYTAJJCS7emZc7zXNf0dH_80Jx2vmCjJuH63m-2hxF8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb9G0mV5EEj0mXwllbAKX7aiuht3tOotPyZNo80097llqqAH23FM7YlqWI_3jHPLSXUPtOrTSLUwqhN6EBREWJwKu5Uts8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaxH9Lqf3FM68Na1dZ-CZANTIpauOgqhJzXs2ohF0t0D0YLr6Bmbr3c9CZ2JhgNTWqqt74p2WdA5ivcdTWVZxRcLRq9Gw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZSoHfBOJp-_E2-M18fPTPAxo5v716yGoflZ3Os9guaYF0MA1K4jOlMg5c53o9IUxqtAMbS8_3BTef0OLOQ6EugKfU2V24",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ_i6Ibq9wiemp3AmPg6JmIj2RRvS6T8SPShgdPtG6eYLph5TKCOS-_27fRUS4LWyBF7M69dkmAY-qBiB3rNg4wn_KPHvka",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYurX9MGCyYcKfCc5ACnXNgcBE9CVIVPA-l0AvxE3yN3AUcrNThlkKCGIdd5eU7o7FeXmxWjPT66ZmBlEobRh5iAhk4-MdC",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ-5raCZ5b6xz9marppp4GqkaXh558BytrbRLw8nm3QA6CejCMQW1NLVH2COZEujM_SrOtvZa-Ex24G40_MCQkGCDfxEC0"
   ],
-  "video": "",
+  "video": "https://www.youtube.com/embed/eVT-BzOWSRM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
   "installs": "500+",
   "minInstalls": 500,
-  "version": "1.3.10",
+  "version": "1.3.15",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Nov 22, 2026",
-  "updated": "2026-12-17",
-  "recentChanges": "• Ad privacy choices: review or change them in Settings → General → Ad Privacy.\n• Reel asks for notification permission when you start recording, so you can stop from the notification.\n• Ads wait until the screen is free and never appear during a recording.\n• Stability improvements.",
+  "updated": "2027-01-02",
+  "recentChanges": "Review repeated takes and filler words before removing them. Choose from 36 caption styles and add any of 315 free sound effects. Mark the beat and automatically lower the music volume when someone speaks.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.artesoft.reel&hl=en&gl=us",
   "privacyPolicy": "https://reel-screen-recorder.arte-soft.com/privacy/",
   "versionHistory": [
+    {
+      "version": "1.3.15",
+      "date": "2027-01-02",
+      "changes": "Review repeated takes and filler words before removing them. Choose from 36 caption styles and add any of 315 free sound effects. Mark the beat and automatically lower the music volume when someone speaks."
+    },
     {
       "version": "1.3.10",
       "date": "2026-12-17",
@@ -163,5 +168,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:18.713Z"
+  "fetchedAt": "2027-01-02T08:16:02.497Z"
 }

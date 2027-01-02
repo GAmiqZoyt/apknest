@@ -25,10 +25,10 @@
   ],
   "video": "",
   "score": 4.7,
-  "ratings": 69225,
+  "ratings": 69420,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "4.12.1",
+  "version": "4.13.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.gozem&hl=en&gl=us",
   "privacyPolicy": "https://gozem.co/privacy.html",
   "versionHistory": [
+    {
+      "version": "4.13.0",
+      "date": "2026-12-24",
+      "changes": "- We have updated the application to correct sources of crashes, speed up performance and add new features"
+    },
     {
       "version": "4.12.1",
       "date": "2026-12-18",
@@ -160,5 +165,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-29T08:31:31.873Z"
+  "fetchedAt": "2027-01-02T08:01:30.619Z"
 }

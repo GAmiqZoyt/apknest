@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 273528,
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "version": "1.8.0",
+  "ratings": 289860,
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "version": "1.8.1",
   "androidVersion": "9",
   "contentRating": "Teen",
   "adSupported": false,
   "offersIAP": true,
   "released": "Jul 21, 2025",
-  "updated": "2026-11-20",
-  "recentChanges": "• You can now use the app in Hindi, Urdu, and Arabic.\n• Delete your recent photos, clear the cache, and remove your account profile.\n• We added new videos based on your suggestions.\n• Improvements for a more stable, faster experience.",
+  "updated": "2026-12-31",
+  "recentChanges": "• Reimagine your videos with the new Recast tab\n• Face detection now helps your photos get better results\n• Fixed freezes, so the app runs much smoother\n• New device? Your account is right there with you\n• Ciao! You can now use the app in Italian",
   "playUrl": "https://play.google.com/store/apps/details?id=com.deepix.animefypic&hl=en&gl=us",
   "privacyPolicy": "https://deepixai.com/privacy-policy/",
   "versionHistory": [
+    {
+      "version": "1.8.1",
+      "date": "2026-12-31",
+      "changes": "• Reimagine your videos with the new Recast tab\n• Face detection now helps your photos get better results\n• Fixed freezes, so the app runs much smoother\n• New device? Your account is right there with you\n• Ciao! You can now use the app in Italian"
+    },
     {
       "version": "1.8.0",
       "date": "2026-11-20",
@@ -150,5 +155,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-21",
-  "fetchedAt": "2026-12-29T08:32:02.188Z"
+  "fetchedAt": "2027-01-02T08:02:20.717Z"
 }

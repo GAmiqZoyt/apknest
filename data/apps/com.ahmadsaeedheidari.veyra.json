@@ -26,19 +26,24 @@
   "video": "https://www.youtube.com/embed/DBkquBmLgLU?vq=large&rel=0&autohide=1&showinfo=0",
   "score": null,
   "ratings": 0,
-  "installs": "100+",
-  "minInstalls": 100,
-  "version": "1.1.4",
+  "installs": "500+",
+  "minInstalls": 500,
+  "version": "1.2.0",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "Nov 13, 2026",
-  "updated": "2026-12-02",
-  "recentChanges": "• Record without overlay permission. The floating button is optional.\n• Recover interrupted recordings when recovery data survives, even if the temporary video is missing.\n• The timer starts after the first video frame is written. See a hint if audio is on and no signal is detected.\n• Recording better follows your FPS limit. Playback shows saved resolution and average FPS.\n• Veyra warns when storage runs low and stops to save the recording if space gets too low.",
+  "updated": "2026-12-29",
+  "recentChanges": "• New design: one big record button, illustrated tools and a short guide for new users.\n• Light and dark mode follow your phone.\n• Drag the floating button or facecam onto the X at the bottom to close it. Your recording continues.\n• New video player, with sharing and editing one tap away.\n• Clearer video editor: tools grouped by clip, look, sound and canvas, with captions shown on the preview.\n• Your newest recordings appear on the Record screen.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.ahmadsaeedheidari.veyra&hl=en&gl=us",
   "privacyPolicy": "https://veyra-privacy-policy.vercel.app",
   "versionHistory": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-29",
+      "changes": "• New design: one big record button, illustrated tools and a short guide for new users.\n• Light and dark mode follow your phone.\n• Drag the floating button or facecam onto the X at the bottom to close it. Your recording continues.\n• New video player, with sharing and editing one tap away.\n• Clearer video editor: tools grouped by clip, look, sound and canvas, with captions shown on the preview.\n• Your newest recordings appear on the Record screen."
+    },
     {
       "version": "1.1.4",
       "date": "2026-12-02",
@@ -46,7 +51,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/veyra-screen-recorder/com.ahmadsaeedheidari.veyra",
+    "checkedAt": "2027-01-02T08:16:08.054Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Veyra: Screen Recorder APK - Safe Free Download",
@@ -156,5 +164,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2026-12-20T06:36:25.324Z"
+  "fetchedAt": "2027-01-02T08:16:07.848Z"
 }

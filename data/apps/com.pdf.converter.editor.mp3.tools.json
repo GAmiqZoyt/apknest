@@ -20,21 +20,26 @@
     "https://play-lh.googleusercontent.com/2E8wP9e4rnShwbsyup6s2kFi_W-F_nT_JjjJnJkubNqjf15plKxTaKZpenos90uePs-2oCbX7XiWRfj_HDX2cCo"
   ],
   "video": "",
-  "score": 3.7,
-  "ratings": 2938,
+  "score": 3.4,
+  "ratings": 3359,
   "installs": "1,000,000+",
   "minInstalls": 1000000,
-  "version": "3.3.0",
+  "version": "3.3.1",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": true,
   "offersIAP": false,
   "released": "Apr 22, 2026",
-  "updated": "2026-10-28",
+  "updated": "2026-12-30",
   "recentChanges": "",
   "playUrl": "https://play.google.com/store/apps/details?id=com.pdf.converter.editor.mp3.tools&hl=en&gl=us",
   "privacyPolicy": "https://sites.google.com/view/pdfconverter-editorresume/%E9%A6%96%E9%A1%B5",
   "versionHistory": [
+    {
+      "version": "3.3.1",
+      "date": "2026-12-30",
+      "changes": ""
+    },
     {
       "version": "3.3.0",
       "date": "2026-10-28",
@@ -42,7 +47,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/pdf-converter-reader-editor/com.pdf.converter.editor.mp3.tools",
+    "checkedAt": "2027-01-02T08:17:23.736Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "PDF Converter: Reader & Editor APK for Android",
@@ -138,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-09",
-  "fetchedAt": "2026-12-20T06:39:27.225Z"
+  "fetchedAt": "2027-01-02T08:17:23.510Z"
 }

@@ -26,20 +26,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 2390,
+  "ratings": 2432,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.13.5",
+  "version": "1.13.6",
   "androidVersion": "8.1",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Aug 7, 2024",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "recentChanges": "Fixed an issue where Live Stream One-Way Interpretation occasionally ran into errors after screen recording was turned on.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.transgull.translator&hl=en&gl=us",
   "privacyPolicy": "https://transgull.com/about/privacy",
   "versionHistory": [
+    {
+      "version": "1.13.6",
+      "date": "2026-12-31",
+      "changes": "Fixed an issue where Live Stream One-Way Interpretation occasionally ran into errors after screen recording was turned on."
+    },
     {
       "version": "1.13.5",
       "date": "2026-12-24",
@@ -165,5 +170,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:35:02.567Z"
+  "fetchedAt": "2027-01-02T08:08:09.943Z"
 }

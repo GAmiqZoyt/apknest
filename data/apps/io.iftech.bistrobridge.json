@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.4,
-  "ratings": 1532,
+  "ratings": 1657,
   "installs": "500,000+",
   "minInstalls": 500000,
-  "version": "2.0.2",
+  "version": "2.1.0",
   "androidVersion": "7.0",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "Sep 23, 2024",
-  "updated": "2026-12-10",
-  "recentChanges": "TRAVEL LOG #16\n\nThe cat by the shop door ignored me. I said hello in three languages. The only one that waved back was the cat on the counter.\n\nAdded 43 languages to voice translation. You can now translate spoken conversations between 70 languages.",
+  "updated": "2026-12-31",
+  "recentChanges": "TRAVEL LOG #17\n\nIt’s already the new year here. I hold my phone up toward the temple bell. It isn’t midnight where you are yet, but you’ve already heard next year.\n\nAdded a simultaneous interpreting mode to voice translation.",
   "playUrl": "https://play.google.com/store/apps/details?id=io.iftech.bistrobridge&hl=en&gl=us",
   "privacyPolicy": "https://kulikuli.app/privacy",
   "versionHistory": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-31",
+      "changes": "TRAVEL LOG #17\n\nIt’s already the new year here. I hold my phone up toward the temple bell. It isn’t midnight where you are yet, but you’ve already heard next year.\n\nAdded a simultaneous interpreting mode to voice translation."
+    },
     {
       "version": "2.0.2",
       "date": "2026-12-10",
@@ -51,7 +56,10 @@
     }
   ],
   "similarIds": [],
-  "mirrorLinks": {},
+  "mirrorLinks": {
+    "apkpure": "https://apkpure.com/kuli-kuli-travel-translator/io.iftech.bistrobridge",
+    "checkedAt": "2027-01-02T08:16:11.411Z"
+  },
   "region": "",
   "content": {
     "seoTitle": "Kuli Kuli: Travel Translator APK for Android",
@@ -148,5 +156,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-20T06:37:38.314Z"
+  "fetchedAt": "2027-01-02T08:16:11.193Z"
 }

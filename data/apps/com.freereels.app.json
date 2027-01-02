@@ -24,11 +24,11 @@
     "https://play-lh.googleusercontent.com/TGeNu9poNkmme6K3-DtrvoVBxl5kdZTco4GmLz68yvqCSy6Dw5zMFTKNJrgkyDIonCJNtDH_Zgrdxz_iLtPi3g"
   ],
   "video": "https://www.youtube.com/embed/HrRn2xFddKs?vq=large&rel=0&autohide=1&showinfo=0",
-  "score": 4.7,
-  "ratings": 2136893,
+  "score": 4.6,
+  "ratings": 2137854,
   "installs": "100,000,000+",
   "minInstalls": 100000000,
-  "version": "2.6.10",
+  "version": "2.6.20",
   "androidVersion": "8.0",
   "contentRating": "Teen",
   "adSupported": true,
@@ -39,6 +39,11 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.freereels.app&hl=en&gl=us",
   "privacyPolicy": "https://free-reels.com/rules/privacy.html",
   "versionHistory": [
+    {
+      "version": "2.6.20",
+      "date": "2026-12-29",
+      "changes": "1. Added More Drama Shorts\n2. Bug Fixes and Performance Enhancements"
+    },
     {
       "version": "2.6.10",
       "date": "2026-12-22",
@@ -162,5 +167,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2027-01-01T08:36:34.558Z"
+  "fetchedAt": "2027-01-02T07:56:23.609Z"
 }

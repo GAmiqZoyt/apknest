@@ -25,7 +25,7 @@
   ],
   "video": "",
   "score": 4.8,
-  "ratings": 404103,
+  "ratings": 404282,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "8.15.0",
@@ -45,7 +45,12 @@
       "changes": "- Our downloader got better and now works on more sites.\n- Your passwords are now easier to reach: they have their own section right in Settings.\n- Stability improvements and bug fixes."
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.aloha.browser",
+    "com.alohamobile.browser",
+    "com.alohamobile.browser.lite",
+    "com.alohamobile.vpn"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/aloha-browser-private-vpn/com.aloha.browser",
     "checkedAt": "2027-01-01T08:38:03.470Z"
@@ -149,5 +154,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2027-01-01",
-  "fetchedAt": "2027-01-01T08:38:03.204Z"
+  "fetchedAt": "2027-01-02T08:12:19.068Z"
 }

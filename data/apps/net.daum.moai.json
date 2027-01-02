@@ -26,17 +26,22 @@
   "ratings": 0,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": false,
   "released": "",
-  "updated": "2026-12-15",
-  "recentChanges": "We&#39;ve improved stability and usability.",
+  "updated": "2026-12-29",
+  "recentChanges": "- 앱 안정성을 개선했습니다.\n- 일부 화면의 사용성을 다듬었습니다.",
   "playUrl": "https://play.google.com/store/apps/details?id=net.daum.moai&hl=en&gl=us",
   "privacyPolicy": "https://ai.daum.net/policy/privacy",
   "versionHistory": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-29",
+      "changes": "- 앱 안정성을 개선했습니다.\n- 일부 화면의 사용성을 다듬었습니다."
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-15",
@@ -148,5 +153,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-16",
-  "fetchedAt": "2026-12-29T08:36:21.826Z"
+  "fetchedAt": "2027-01-02T08:07:00.297Z"
 }

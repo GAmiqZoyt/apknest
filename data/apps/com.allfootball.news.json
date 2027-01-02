@@ -23,20 +23,25 @@
   ],
   "video": "",
   "score": 3.7,
-  "ratings": 111443,
+  "ratings": 111494,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
-  "version": "4.3.23",
+  "version": "4.3.24",
   "androidVersion": "7.0",
   "contentRating": "Mature 17+",
   "adSupported": true,
   "offersIAP": true,
   "released": "Oct 31, 2016",
   "updated": "2026-12-30",
-  "recentChanges": "What&#39;s new:\n• Tables, fixtures and match pages are now fully translated in more languages\n• Dates, numbers and long names now display correctly in every language\n• Fixed crashes on phones with Android 9 or older\n• Performance improvements and bug fixes",
+  "recentChanges": "What&#39;s new:\n• Performance improvements and bug fixes",
   "playUrl": "https://play.google.com/store/apps/details?id=com.allfootball.news&hl=en&gl=us",
   "privacyPolicy": "https://api-mx.allfootball.cc/legal/privacy",
   "versionHistory": [
+    {
+      "version": "4.3.24",
+      "date": "2026-12-30",
+      "changes": "What&#39;s new:\n• Performance improvements and bug fixes"
+    },
     {
       "version": "4.3.23",
       "date": "2026-12-26",
@@ -63,7 +68,12 @@
       "changes": "What&#39;s new:\n• Team pages now show the latest news in your language\n• Smoother membership status refresh\n• Performance improvements and bug fixes"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.allfootball.news",
+    "app.fitpure.android",
+    "com.seequel.chat",
+    "com.allfootballapp.score"
+  ],
   "mirrorLinks": {
     "apkpure": "https://apkpure.com/all-football-news-scores/com.allfootball.news",
     "checkedAt": "2026-12-19T06:29:40.827Z"
@@ -163,5 +173,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-11",
-  "fetchedAt": "2027-01-01T08:35:34.765Z"
+  "fetchedAt": "2027-01-02T08:12:18.363Z"
 }

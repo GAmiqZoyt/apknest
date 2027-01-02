@@ -25,7 +25,7 @@
   ],
   "video": "https://www.youtube.com/embed/2rFzdozOIGM?vq=large&rel=0&autohide=1&showinfo=0",
   "score": 4.7,
-  "ratings": 39276,
+  "ratings": 39497,
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "version": "26.8.0",
@@ -45,7 +45,18 @@
       "changes": "What’s new:\nCaptions are here: Say it, caption it. Turn your voice into captions on your timeline without typing. Rolling out across devices now\nGenerate sound effects: Create custom sound effects for your videos\nSocial sign-in: Log in with Google and Microsoft\nBug fixes and improvements\nPlus, here’s what launched this past month:\nCrop presets: Create video collages faster with adjustable preset framing\nSend to desktop: Start editing on mobile, then continue in Premiere on desktop"
     }
   ],
-  "similarIds": [],
+  "similarIds": [
+    "com.adobe.reader",
+    "com.adobe.lrmobile",
+    "com.adobe.scan.android",
+    "com.adobe.premiere",
+    "com.adobe.psmobile",
+    "com.adobe.aqua",
+    "com.adobe.spark.post",
+    "com.adobe.firefly",
+    "com.adobe.photoshop.retail",
+    "com.adobe.echosign"
+  ],
   "mirrorLinks": {
     "apkpure": null,
     "checkedAt": "2026-12-26T07:32:32.239Z"
@@ -150,5 +161,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-20",
-  "fetchedAt": "2027-01-01T08:40:10.328Z"
+  "fetchedAt": "2027-01-02T08:11:26.166Z"
 }

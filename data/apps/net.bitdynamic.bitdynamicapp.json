@@ -25,20 +25,25 @@
   ],
   "video": "",
   "score": 4.1,
-  "ratings": 8780,
+  "ratings": 8936,
   "installs": "100,000+",
   "minInstalls": 100000,
-  "version": "1.0.60",
+  "version": "1.0.62",
   "androidVersion": "10",
   "contentRating": "Everyone",
   "adSupported": false,
   "offersIAP": true,
   "released": "May 3, 2025",
-  "updated": "2026-12-04",
+  "updated": "2026-12-31",
   "recentChanges": "Fixed known issues and optimized user experience.",
   "playUrl": "https://play.google.com/store/apps/details?id=net.bitdynamic.bitdynamicapp&hl=en&gl=us",
   "privacyPolicy": "https://bitdynamic.ai/privacy-en.html",
   "versionHistory": [
+    {
+      "version": "1.0.62",
+      "date": "2026-12-31",
+      "changes": "Fixed known issues and optimized user experience."
+    },
     {
       "version": "1.0.60",
       "date": "2026-12-04",
@@ -141,5 +146,5 @@
   "contentStale": false,
   "hidden": false,
   "addedAt": "2026-12-08",
-  "fetchedAt": "2026-12-26T07:34:59.189Z"
+  "fetchedAt": "2027-01-02T08:08:06.164Z"
 }
